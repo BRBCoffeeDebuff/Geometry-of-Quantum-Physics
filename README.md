@@ -4,6 +4,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Start with [What can a shortest path explain?](PhaseGeometry.pdf)** The 12-page research note develops one possible mechanism, tests it on entangled pairs and compares two ways a hidden distance might affect timing. [Related work](RELATED_WORK.md) maps the results to published papers and preprints, including a probability-theory proof of the main converse.
 
+**[Does the geometry simplify the physics?](COMPARISON.md)** This review compares the shortest calculations for the same observable, counts the state coordinates and separates a fixed transfer per cycle from a photon-number measurement.
+
 **Follow-up — [Where the forward weights come from](ProjectionGeometry/README.md).** A real projection model gives the angular law in four coordinates and a geometric phase that single-arm intensities cannot reveal. The note derives a one-sixth error bound for a particular way of combining two systems, including a correction for missed reports. [Run the matrix checks](ProjectionGeometry/check.py).
 
 **[Can a source create a common phase rule?](SourceInteraction/README.md)** A resonant source can select the shared phase relation in a real model of pair creation. Local propagation preserves it even for unequal delays. [Pulse and propagation tests](SourceInteraction/check.py) separate that result from spin entanglement and show why the explanation stops at independent sources.
