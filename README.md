@@ -4,6 +4,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Start with [What can a shortest path explain?](PhaseGeometry.pdf)** The 12-page research note develops one possible mechanism, tests it on entangled pairs and compares two ways a hidden distance might affect timing. [Related work](RELATED_WORK.md) maps the results to published papers and preprints, including a probability-theory proof of the main converse.
 
+**Follow-up — [Where the forward weights come from](ProjectionGeometry/README.md).** A real projection model gives the angular law in four coordinates and a geometric phase that single-arm intensities cannot reveal. The note derives a one-sixth error bound for a particular way of combining two systems, including a correction for missed reports. [Run the matrix checks](ProjectionGeometry/check.py).
+
 ## What the model does
 
 Each possible outcome has a residual energy $X_i$ and a coupling strength $g_i$. The model picks the channel that needs the smallest adjustment to reach zero residual. Its squared adjustment is

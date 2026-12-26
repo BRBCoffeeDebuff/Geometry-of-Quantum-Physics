@@ -1,0 +1,13 @@
+Four real coordinates: 1000 direction pairs passed.
+Coherent loops: transmitted fraction 1/8 each, relative angle 90 degrees.
+At 60 degrees: minimal 0.7500, larger countermodel 0.5625.
+Ordinary real product / per launched trial
+Report rate     Forbidden rate     Lower bound
+      0.000         0.00000000      0.00000000
+      0.250         0.00000000      0.00000000
+      0.500         0.00000000      0.00000000
+      0.625         0.04166667      0.04166667
+      0.750         0.08333333      0.08333333
+      0.900         0.13333333      0.13333333
+      1.000         0.16666667      0.16666667
+Common phase operation: zero ideal forbidden rate, 1000 random pairs passed.
