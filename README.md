@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Can a source create a common phase rule?](SourceInteraction/README.md)** A resonant source can select the shared phase relation in a real model of pair creation. Local propagation preserves it even for unequal delays. [Pulse and propagation tests](SourceInteraction/check.py) separate that result from spin entanglement and show why the explanation stops at independent sources.
 
+**[Why can two independent sources use the same phase rule?](IndependentSources/README.md)** Relativistic geometry plus independent changes of motion or consistent local mixtures selects a common phase operation. A counterexample shows why geometry alone falls short. [Reconstruction and two-source checks](IndependentSources/check.py) include a joint Bell measurement.
+
 ## What the model does
 
 Each possible outcome has a residual energy $X_i$ and a coupling strength $g_i$. The model picks the channel that needs the smallest adjustment to reach zero residual. Its squared adjustment is

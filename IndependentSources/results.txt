@@ -1,0 +1,22 @@
+Two bins per source. Entries are invariant mass squared.
+  sum         [[16.0, 17.5], [17.5, 22.75]]
+  difference  [[4.0, 2.5], [2.5, -2.75]]
+Dimensions of linear solution spaces before normalization
+  Z      mixtures 40   with spectrum 33
+  ZX     mixtures 10   with spectrum  3
+  ZXY    mixtures  2   with spectrum  1
+Z and X already fix the sector. Y fixes the density within it.
+All 36 joint ray preparations recovered. Opposite weight 0.
+Raw real product at fully mixed input: spacelike weight 1/8.
+Context-dependent rule passes spectrum but gives different mixtures.
+  Opposite weight with Z/Z randomization 0.75, with X/X 0.
+500 independent local tests: both marginals and product statistics passed.
+Three sources: both bracketings and the nonadjacent marginal agree.
+Two singlet sources: middle opposite weight 1/2 raw, 0 balanced.
+Both singlets unchanged. All nine middle spin correlations still zero.
+Four Bell effects: each weight 1/4 balanced, 1/8 raw (+1/2 no report).
+Conditional outer pairs have the predicted Bell parities in every case.
+Four rotations exclude the difference in 4096 null pairs, 2048 parallel.
+Six relative boosts exclude the difference for 8192 in-band pairs.
+Common boosts leave every tested invariant unchanged.
+Nonuniform signs excluded for 120 patterns across 2 to 7 sources.
