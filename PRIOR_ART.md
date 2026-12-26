@@ -2,7 +2,7 @@
 
 Literature comparison · 26 December 2026 · [Original minimum rule](RELATED_WORK.md) and research notes 04–07
 
-**Most of the structures are established.** The clearest exact match is the projector identifying the imaginary units of several real systems. The closest match to our proposed next step is a 2003 paper on the topological quantization of light in a cavity. The narrowest question worth checking further in our present work is which assumptions force the shared projector for independent preparations.
+**I could not establish originality for any of the six proposals as stated.** The [comparison below](#5-originality-review) revises the initial assessment of note 06. Searching for the mathematical steps separately turned up precedents in field theory, convex geometry and classical communication. There is a difference between a previously posed problem, a known method applied to a new setting and an original solution.
 
 This review compares the premises, mathematical result and physical interpretation separately. A different derivation of a known formula may clarify the physics. Numerical reproduction of the formula does not establish a new physical prediction.
 
@@ -45,7 +45,7 @@ The following references establish the historical overlap.
 
 [Moretti and Oppio](https://arxiv.org/abs/1611.09029) derive a Poincaré-invariant complex structure, unique up to sign, for an elementary relativistic system under representation and mass assumptions. [Frembs and Döring](https://arxiv.org/pdf/2204.11471) study compatible orientations of composite quantum dynamics using a different set of assumptions. [Renou et al.](https://arxiv.org/abs/2101.10873) and [Weilenmann, Gisin and Sekatski](https://arxiv.org/abs/2502.20102) show why the precise independence and composition assumptions matter in real quantum networks.
 
-I did not locate a direct match for either of the following arguments in that literature.
+The two routes in note 06 use distinct assumptions. Section 5 compares each route with results that cover its central step.
 
 1. Requiring a causal total translation spectrum under independent changes of source motion excludes mixed relative signs. This is stronger than ordinary covariance under a common change of frame.
 2. Requiring pure local tests to remain certain and equivalent local mixtures to give identical joint densities fixes a single mixture weight for the two sectors. One pair of momentum patches with a forbidden difference then fixes that weight throughout a coherent family.
@@ -68,14 +68,74 @@ Even the algebraic trick in the scattering argument has precedent. Combining wei
 
 ## 4. Earlier tests and outcome selection
 
-- **[Note 04](ProjectionGeometry/README.md).** For the optical background see [van Dijk et al. on the Pancharatnam phase](https://pubmed.ncbi.nlm.nih.gov/20808404/). [Batle et al., equation (3)](https://arxiv.org/pdf/2405.03013) use the four Bell sign patterns in a score summed over six permutations. Their network test has different assumptions. I found no exact match for our fixed-station, trusted-preparation $1/6$ error calculation including losses. It remains a restricted counting result.
+- **[Note 04](ProjectionGeometry/README.md).** For the optical background see [van Dijk et al. on the Pancharatnam phase](https://pubmed.ncbi.nlm.nih.gov/20808404/). [Batle et al., equation (3)](https://arxiv.org/pdf/2405.03013) use the four Bell sign patterns in a score summed over six permutations. Their network test has different assumptions. The fixed-station calculation reduces to a known classical coding bound and a standard rule for accepting or rejecting trials, as shown below.
 - **[Note 05](SourceInteraction/README.md).** The sum and difference frequencies follow immediately once the two sectors and additive free generators are given. The parent conversion and finite pulses illustrate how one sector can be populated. I found no exact match for that particular simulation. Its physical relevance still requires a source-specific model.
 - **[The original minimum rule](RELATED_WORK.md).** [Oliynyk, equation (4.10)](https://arxiv.org/pdf/quant-ph/0504019) gives an equivalent comparison for the winning region. [Kadri's preprint](https://arxiv.org/abs/2612.10051) explicitly treats the smallest backward-to-forward share ratio. None of the later phase calculations establishes that a physical future boundary is needed.
 
-## 5. What to investigate before claiming a contribution
+## 5. Originality review
 
-**The strongest candidate within these notes is the selection argument in note 06.** The useful comparison is between the extra assumptions needed to select a known projector. In particular, can one replace equality of the full prepared density, including hidden sectors, with a requirement involving only independently measurable operations? A direct counterexample would also be informative.
+I compared the assumptions, the mathematical step and the conclusion of each proposal. Finding the same number elsewhere only counts as evidence of overlap if the problems can be related explicitly. Conversely, failing to find the exact apparatus or wording is weak evidence of originality.
 
-**For topology, start with the admissible fields in Rañada's model.** Check the global map, boundary conditions and normalization independently. Determine which degrees occur for nonzero fields and whether the excitation differences recover the full observed spacing. The simple amplitude rescaling test already rules out using oscillator winding alone.
+| Proposal | Closest overlap | What remains unestablished |
+|---|---|---|
+| Independent changes of source motion select a shared phase operation | Known Lorentz spectrum argument and known projector | Priority for this combination of assumptions or its finite set of boosts |
+| A forbidden pair of wave packets fixes the phase sector throughout a family | The constant-weight step follows from a theorem on positive maps | Priority for the spectral application or the full joint-state proof |
+| Four labels give a minimum error of $1/6$, with a loss correction | A three-bit random access code and optimal rejection at fixed coverage | Priority for the specific optical implementation |
+| The cavity degree must be divisible by four | Rañada explicitly posed this problem in 2003 | A proof or an admissible counterexample |
+| Shared phase restricts the cavity maps | The construction already uses duality and a quarter-period shift | A distinct restriction defined on the maps themselves |
+| Geometry fixes an absolute action per excitation | Earlier work explicitly discusses the missing scale | An independent mechanism fixing the scale in this model |
 
-This was a targeted search of paper texts, scholarly indexes, journal records and preprints. I checked the equations and assumptions cited above where accessible, and looked for follow-ups on the factor of four, including English and Spanish searches. Absence of an exact match here does not establish priority. I found no experiment in these notes that distinguishes the proposed composition from conventional complex quantum mechanics.
+### 5.1 Independent boosts and relative signs
+
+[Haag, *Local Quantum Physics*, second edition (1996)](https://doi.org/10.1007/978-3-642-61458-3), §II.5.4, theorem 5.4.1 and the discussion of (II.5.20), gives the decisive geometric step. In an additive Lorentz-invariant spectrum, combining future and past contributions from the allowed orbits produces spacelike sums. See also [Wightman, theorem 12](https://inspirehep.net/files/9cbbb33cfc8b89bea2fdd05ee716b145) on spectral additivity and [Pedro, p. 28](https://arxiv.org/pdf/1309.5280#page=28) on comparing energy signs with a massive reference in a real formulation.
+
+Haag obtains additivity from clustering. [Note 06, §2](IndependentSources/README.md#2-first-route--change-the-sources-independently) instead assumes that changing one input's motion preserves the relative sign and the resulting preparation remains admissible. A real rotation already has both conjugate frequencies. The question concerns which **relative** signs can occur when composing factors. The opposite sector contains differences $k_A-\Lambda k_B$, some of which become spacelike. The shared sector contains sums of future vectors and their overall negatives. This is how the older argument connects to the projector in §2.
+
+Haag does not state this projector result or the six-boost bound for a bounded frequency ratio. I found no exact match for the finite bound. It is an estimate under the same preparation assumption and supplies no independent justification for that assumption.
+
+### 5.2 Why a single forbidden pair is enough
+
+[Barnum and Wilce, *Information Processing in Convex Operational Theories*, theorem 1 in the preprint](https://arxiv.org/pdf/0908.2352#page=6) show that a positive linear map taking each pure ray into itself acts by a single nonnegative multiplier on each irreducible component of the state cone.
+
+Here is the reduction for [note 06, §4](IndependentSources/README.md#4-which-composition-does-this-determine). Work in a finite coherent family and fix the second input $\sigma$. Take the opposite-sector block of the joint preparation, discard the second system and average over the local quarter-turn.
+
+$$
+M_\sigma(\rho)=\mathcal{T}_A\left(\operatorname{Tr}_B\left[\Pi_+F(\rho,\sigma)\Pi_+\right]\right),
+\qquad \mathcal{T}_A(X)=\tfrac12(X+J_A X J_A^T).
+$$
+
+The trace is exactly the opposite-sector weight. Separate affinity gives a positive linear extension by setting $M_\sigma(X)=(\operatorname{tr}X) M_\sigma(X/\operatorname{tr}X)$ for each nonzero positive $X$ and $M_\sigma(0)=0$. For $\rho=P_u/2$, certainty of the local ray test confines the first system to the plane $P_u$. The sector projector commutes with that test. The average therefore gives $M_\sigma(P_u/2)=f(u,\sigma)P_u/2$. The cone of local positive matrices commuting with $J_A$ is isomorphic to the irreducible cone of complex positive semidefinite matrices. The theorem makes $f$ independent of $u$. Exchanging the roles of the systems removes the dependence on the other input.
+
+Consequently, if one pair has zero opposite-sector weight, so does every pair in the family. This deduction concerns the **weight**. The choice of spectral witness and the formula for the entire joint density require additional arguments. The reduction also retains the assumption that equivalent mixtures give identical joint densities. Merely agreeing on local statistics would leave the hidden weight unconstrained.
+
+### 5.3 Why the four-label error and loss curve recur
+
+In [note 04, §3](ProjectionGeometry/README.md#3-a-test-of-how-two-systems-fit-together), the averaged states $(I+tS_i)/N$ commute. Any station is therefore equivalent on this ensemble to reading a common eigenvalue triple and then using a classical randomized rule. Compare [Ballester, Wehner and Winter, p. 2](https://arxiv.org/pdf/quant-ph/0608014#page=2).
+
+All seven nonidentity products of distinct $S_i$ have zero trace. The single factors have traceless local generators, and the double and triple products have skew local factors. Expanding the joint eigenprojectors thus gives equal weights for all eight sign triples under the uniform prior. The checked axis is uniform and independent of the triple.
+
+The station must encode three bits using one of four messages. The receiver reads the requested bit from that message. [Piveteau et al., immediately after (11)](https://arxiv.org/pdf/2205.09602#page=4) give the optimal classical success probability $5/6$ even with unrestricted two-bit messages. Our parity constraint attains it. Half the words are legal and the rest need exactly one sign flipped. The two conditional error rates are therefore $0$ and $1/3$.
+
+At report rate $\eta$, accepting the lower-risk trials first is the optimal fixed-coverage rule of [Franc, Průša and Voráček, theorems 5–6](https://www.jmlr.org/papers/volume24/21-0048/21-0048.pdf#page=8). With equal mass on those two risks, the conditional error is
+
+$$
+P(\text{error}\mid\text{report})_{\min}=\frac{\max(0,\eta-1/2)}{3\eta},\qquad 0<\eta\le 1.
+$$
+
+The identification uses the trusted input distribution and the single fixed station. It gives no general bound on all real formulations of quantum mechanics.
+
+### 5.4 The three cavity proposals
+
+**Divisibility.** Rañada asks the exact question about $4\mid d$ immediately after (35). An original solution could still be possible. The references in §1 establish the question and its persistence in a later presentation.
+
+**A shared phase condition.** In [Rañada's equation (27)](https://arxiv.org/pdf/quant-ph/0303033#page=11) one of the two scalar maps is already shifted by a quarter period. The two scalars represent one electromagnetic field and its dual. The shared quarter-turn in note 06 acts on two independently prepared systems. A time shift of one map and equality of two phase generators have different mathematical meanings. No correspondence between them has been defined here.
+
+A precise claim would need to specify which maps pass a new, physically justified condition, explain how the condition respects equivalent representations of the field, and show that it changes the allowed degrees. For the proposed application, the key targets would be to rule out $d$ outside $4\mathbb Z$ while retaining a nonzero solution with $d=4$. This would still leave the rest of the spectrum and normalization to explain. Stipulating divisibility would assume the desired result.
+
+**The action scale.** [Rañada, *Topological electromagnetism* (1992)](https://doi.org/10.1088/0305-4470/25/6/020) explicitly introduces a constant with units of action on dimensional grounds. The 2003 construction uses $\hbar$ in (1). Requiring the same conversion across species still permits rescaling all conversions together. An independent result would have to relate the action to other specified physical inputs without inserting the same scale in the field normalization.
+
+Related recent work includes [Schmidt on quantum orientation and composition](https://arxiv.org/abs/2607.04899) and [Haj Yousef, questions 17.9–17.10](https://doi.org/10.20944/preprints202605.1526.v1) on interaction-induced orientation and the universality of action per radian. The latter is a non-peer-reviewed preprint cited as evidence that these questions have been posed. Neither citation establishes the proposed condition on cavity maps.
+
+### Scope of this review
+
+This targeted search covered paper texts, scholarly indexes, journal records and preprints, including English and Spanish searches for follow-ups to the cavity calculation. It looked for equivalent statements under spectral additivity, nondisturbing positive maps, random access codes, classification with rejection, topological electromagnetism and phase orientation. It cannot exclude an earlier equivalent treatment. No new simulations were needed for the comparison. The existing notes give no experiment that distinguishes the selected composition from conventional complex quantum mechanics.
