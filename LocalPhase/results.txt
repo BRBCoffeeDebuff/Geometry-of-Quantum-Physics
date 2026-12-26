@@ -1,0 +1,22 @@
+32 vacuum modes: normalized time generator equals the note 04 turn.
+Phase-compatible symmetric dimension 4. 100 polarization splits passed.
+Field duality and time phase differ. Each helicity gives one sign.
+  omega   peak E     energy/pi      action/pi     momentum_z/pi
+    1.0     1.0000      1.000000       1.000000         1.000000
+    1.0     2.0000      4.000000       4.000000         4.000000
+    2.0     1.0000      1.000000       0.500000         1.000000
+    2.0     1.4142      2.000000       1.000000         2.000000
+    3.0     1.3700      1.876900       0.625633         1.876900
+1000 boosts: causal phase sense preserved, null ray phase rate zero.
+Spacelike control: observer frequencies +1, 0, -1.
+Unequal scale control: wave difference square -0.5, momentum +2.5.
+Four classical modes. Initial actions 0.7, 1.1, 1.6, 0.9.
+  t=0.001   common action exchanged 0.000106325
+  t=0.100   common action exchanged 0.010608190
+  t=0.200   common action exchanged 0.021164879
+  t=0.400   common action exchanged 0.042110101
+disconnected      free scales 2, example actions [1.0, 1.0, 2.0, 2.0]
+forward only      free scales 2, example actions [1.0, 1.0, 2.0, 2.0]
+fundamental       free scales 1, example actions [1.0, 1.0, 1.0, 1.0]
+second harmonic   free scales 1, example actions [1.0, 1.0, 2.0, 2.0]
+Competing fundamental and harmonic constraints: no positive solution.

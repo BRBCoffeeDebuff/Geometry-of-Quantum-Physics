@@ -8,6 +8,8 @@ Research note 06 · 26 December 2026 · A conditional derivation, counterexample
 
 This is a constraint on which states describe free systems together. No particle sends a message or adjusts a distant clock. The calculation presupposes a local phase geometry, linear states and a physical meaning for the translation spectrum. It gives no new experimental prediction relative to ordinary complex quantum mechanics.
 
+**[Note 07 clarifies the units and the spectral premise](../LocalPhase/README.md#5-consequences-for-the-earlier-derivation).** The formulas below identify the translation wavevector with mechanical four-momentum in common action units. Without that identification, the spectral argument applies to wavevectors. A mechanical mass test can give a different answer for massive modes.
+
 ## 1. What the two possibilities mean
 
 Each free mode carries an orthogonal real quarter-turn $J_i$ with $J_i^2=-I$. The construction in [note 04](../ProjectionGeometry/README.md) is one example. We use distinguishable arms or source labels and work in flat spacetime with one time orientation, $c=\hbar=1$ and signature $(+---)$.

@@ -10,6 +10,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Why can two independent sources use the same phase rule?](IndependentSources/README.md)** Relativistic geometry plus independent changes of motion or consistent local mixtures selects a common phase operation. A counterexample shows why geometry alone falls short. [Reconstruction and two-source checks](IndependentSources/check.py) include a joint Bell measurement.
 
+**[What makes phase rotate, and what sets its energy?](LocalPhase/README.md)** A real Maxwell wave recovers the local quarter-turn and the classical action law. [Field and scattering checks](LocalPhase/check.py) show where the argument needs an additional assumption to reach a universal energy scale.
+
 ## What the model does
 
 Each possible outcome has a residual energy $X_i$ and a coupling strength $g_i$. The model picks the channel that needs the smallest adjustment to reach zero residual. Its squared adjustment is
