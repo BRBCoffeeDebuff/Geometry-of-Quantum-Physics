@@ -12,6 +12,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[What makes phase rotate, and what sets its energy?](LocalPhase/README.md)** A real Maxwell wave recovers the local quarter-turn and the classical action law. [Field and scattering checks](LocalPhase/check.py) show where the argument needs an additional assumption to reach a universal energy scale.
 
+**[Literature comparison for notes 04–07](PRIOR_ART.md)** The shared phase projector appears explicitly in the 1990s. The review traces which arguments lead to it and examines an earlier proposal to quantize light in a cavity through topology.
+
 ## What the model does
 
 Each possible outcome has a residual energy $X_i$ and a coupling strength $g_i$. The model picks the channel that needs the smallest adjustment to reach zero residual. Its squared adjustment is
