@@ -1,1 +1,44 @@
 # Geometry-of-Quantum-Physics
+
+Can a shortest-distance rule explain why quantum outcome frequencies scale with squared amplitudes? This project tests that idea with mathematical models, simulations, and independent quantum calculations.
+
+**Start with [What can a shortest path explain?](PhaseGeometry.pdf)** The 12-page research note develops one possible mechanism, tests it on entangled pairs and compares two ways a hidden distance might affect timing. [Related work](RELATED_WORK.md) maps the results to published papers and preprints, including a probability-theory proof of the main converse.
+
+## What the model does
+
+Each possible outcome has a residual energy $X_i$ and a coupling strength $g_i$. The model picks the channel that needs the smallest adjustment to reach zero residual. Its squared adjustment is
+
+$$
+T=\min_{i:g_i>0}\frac{X_i}{g_i^2}.
+$$
+
+With uniform energy shares on a fixed-total simplex, channel $i$ wins with probability $g_i^2/\sum_j g_j^2$. The converse on pages 4–5 starts with an unknown distribution of positive energy shares. Requiring one moment of the minimum to stay constant across **all** positive gain splits of a fixed total forces the uniform law. The total and the independence of the initial distribution from the gains matter.
+
+The main open question is physical. Can a dynamical model determine the gains and connect this dimensionless minimum to something a detector actually measures? The pair calculation uses both measurement settings. Matching a correlation table gives no Bell-local mechanism or evidence for extra spatial dimensions.
+
+## Tests and limits
+
+| Test | Result | Data |
+|---|---|---|
+| Oscillator | A uniform initial point on the fixed-energy shell reproduces the singlet curve. Other rotation-invariant ensembles can fail. | [Angular sweep](PhaseTests/results/oscillator.csv) |
+| Three outcomes | Directly choosing the closest endpoint gives 100% for the aligned port. The least adjustment rule gives about 66.62%, near the ideal 2/3. | [Trine](PhaseTests/results/trine.csv) |
+| Partially entangled pair | A four-channel comparison preserves an 80% local rate within sampling error as the other detector rotates. | [Pair simulation](PhaseTests/results/pair_simulation.csv) |
+| Two independent pairs | Across 3,000 configurations, the largest discrepancy from a separate four-qubit calculation was about $5\times10^{-16}$. | [All configurations](PhaseTests/results/links.csv) |
+| Splitting an output | Two residual models predict identical outcomes but different distributions for the minimum. | [Mode counts](PhaseTests/results/refinement.csv) |
+
+The data are synthetic. The network check compares two calculations. It does not establish a physical detection mechanism. Page 11 discusses a possible timing test that would require independent calibration.
+
+## Reproduce the simulations
+
+From a checkout with Python 3.12, run the following commands in a virtual environment. The reference run used NumPy 2.3.5. Running these scripts rewrites the included tables.
+
+```sh
+python3 -m pip install -r requirements.txt
+python3 PhaseTests/oscillator.py
+python3 PhaseTests/links.py
+python3 PhaseTests/verify.py
+```
+
+See the [simulation guide](PhaseTests/README.md) for the seeds, table definitions and assumptions. The PDF is the original research note. The [reading notes](RELATED_WORK.md#reading-notes) clarify the mode count and the scope of the comparison with an earlier decision tree.
+
+This is exploratory work. The repository makes no priority claim.
