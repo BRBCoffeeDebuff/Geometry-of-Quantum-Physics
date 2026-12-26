@@ -2,13 +2,15 @@
 
 Literature comparison · 26 December 2026 · [Original minimum rule](RELATED_WORK.md) and research notes 04–07
 
+**Follow-up on the two formalized proposals.** [Note 08](PhaseReference/README.md) gives a local counterexample and a conditional reference design. [Note 09](Cavity/README.md) identifies obstructions to the degree argument itself and derives a lower bound for the error of a single smooth pullback. These findings change the starting point for the earlier factor-of-four question. The spectrum in §1 is the paper's stated result and its derivation is disputed in note 09. The specific threshold and cavity estimate are candidates for review, with priority unconfirmed.
+
 **I could not establish originality for any of the six proposals as stated.** The [comparison below](#5-originality-review) revises the initial assessment of note 06. Searching for the mathematical steps separately turned up precedents in field theory, convex geometry and classical communication. There is a difference between a previously posed problem, a known method applied to a new setting and an original solution.
 
 This review compares the premises, mathematical result and physical interpretation separately. A different derivation of a known formula may clarify the physics. Numerical reproduction of the formula does not establish a new physical prediction.
 
 ## 1. The proposed winding experiment already has a close precedent
 
-In [A. F. Rañada, *Interplay of topology and quantization*](https://arxiv.org/pdf/quant-ph/0303033), Physics Letters A **310**, 434–444 (2003), the author represents electromagnetic fields through maps with additional global structure. For monochromatic radiation in a cubic cavity he obtains, in equation (35),
+In [A. F. Rañada, *Interplay of topology and quantization*](https://arxiv.org/pdf/quant-ph/0303033), Physics Letters A **310**, 434–444 (2003), the author represents electromagnetic fields through maps with additional global structure. For monochromatic radiation in a cubic cavity he proposes, in equation (35),
 
 $$
 U=\frac{d}{4}\hbar\omega.
@@ -20,7 +22,7 @@ Here $d$ is the integer degree of a map between two spaces with symmetry identif
 - **Energy spacing.** With zero excitation as the origin, the usual single-mode excitation energies are $n\hbar\omega$. A complete match would need the allowed degrees to give the required ladder. For energy differences the corresponding test is on $\Delta d$. Divisibility alone need not give every level, and the existence of solutions is distinct from which transitions dynamics permits.
 - **Scale.** The conversion from the topological fields to electromagnetic fields around equation (1) already involves $\hbar$ in physical units. Even a solution to the factor-of-four question would leave the origin of the action scale to explain.
 
-There is a quick control for [our classical mode](LocalPhase/README.md). Multiply both fields of a nonzero Maxwell mode by $\lambda>0$. Its phase winds the same number of times in a period, while $U/\omega$ changes by $\lambda^2$. Any proposed integer that is unchanged throughout this family cannot determine the action. A stronger model must explain exactly which rescaled fields cease to be admissible or where the proposed invariant becomes undefined. Rañada's global assumptions deserve a separate check before applying this control to his model.
+There is a quick control for [our classical mode](LocalPhase/README.md). Multiply both fields of a nonzero Maxwell mode by $\lambda>0$. Its phase winds the same number of times in a period, while $U/\omega$ changes by $\lambda^2$. Any proposed integer that is unchanged throughout this family cannot determine the action. A stronger model must explain exactly which rescaled fields cease to be admissible or where the proposed invariant becomes undefined. Note 09 examines the global assumptions separately.
 
 [Wernli, *Six lectures on Geometric Quantization*](https://arxiv.org/pdf/2306.00178), theorem 16 and equations (87)–(88), gives the wider mathematical context. The integrality of symplectic flux in prequantization and the Bohr–Sommerfeld condition on a closed orbit are distinct. The latter involves trivial phase holonomy for a specified connection. Its action scale is already present. Mere closure of a classical orbit supplies neither condition.
 

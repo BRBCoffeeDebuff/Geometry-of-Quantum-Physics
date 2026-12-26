@@ -12,6 +12,12 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[What makes phase rotate, and what sets its energy?](LocalPhase/README.md)** A real Maxwell wave recovers the local quarter-turn and the classical action law. [Field and scattering checks](LocalPhase/check.py) show where the argument needs an additional assumption to reach a universal energy scale.
 
+**[Can two laboratories test a shared phase rule?](PhaseReference/README.md)** Separate tests on the targets alone are insufficient. A reference-assisted comparison removes the hidden-mixture premise at the cost of extra resources. The note derives a sharp threshold for a uniform reference design.
+
+**[Can shared phase explain the factor of four in a cavity?](Cavity/README.md)** The proposed phase action fails. An audit of the displayed cavity maps identifies problems with the degree argument and a quantitative obstruction to representing a single standing mode by a smooth sphere-valued scalar for the dual field.
+
+To check the algebra in notes 08 and 09, run [checks_phase_cavity.py](checks_phase_cavity.py) with Python and SymPy (tested with 1.14.0). The checks are deterministic and independent of the earlier simulations.
+
 **[Literature and originality review for notes 04–07](PRIOR_ART.md)** The review compares six proposals with earlier work. It shows how the independent-source arguments and the one-sixth error bound use known results, and identifies the unresolved steps in the cavity proposal.
 
 ## What the model does
