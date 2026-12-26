@@ -1,0 +1,40 @@
+Local skew generator dimension 1. Scalar pair dimension 4.
+Dimensions of the spaces of real 16 x 2 conversion maps
+  sum, unrestricted spin        8
+  sum, scalar                   2
+  difference, scalar            2
+  detuned, scalar               0
+  one zero frequency, scalar    4
+Exact pulse, six areas passed. At pi/2 all pump norm transfers.
+Bare scalar coupling, split equally between the two sectors.
+  pump       T       pair yield     K=+1 fraction of pair
+   5.0     0.1      0.481161688          0.463574825
+   5.0     1.0      0.880283955          0.169541426
+   5.0     5.0      0.996231646          0.008793999
+   5.0    10.0      0.998922912          0.002210670
+   5.0    50.0      0.999920174          0.000089122
+   5.0   100.0      0.999987037          0.000022277
+   5.0   500.0      0.999999406          0.000000891
+   1.0     0.1      0.470675290          0.462379573
+   1.0     1.0      0.628147340          0.356676327
+   1.0     5.0      0.928287006          0.995041993
+   1.0    10.0      0.989938281          0.998201619
+   1.0    50.0      0.999940852          0.999909136
+   1.0   100.0      0.999939010          0.999977286
+   1.0   500.0      0.999997803          0.999999112
+   4.0     0.1      0.477453542          0.463151373
+   4.0     1.0      0.934393307          0.240877323
+   4.0     5.0      0.062851688          0.559114223
+   4.0    10.0      0.078960806          0.062556865
+   4.0    50.0      0.000207569          0.623665055
+   4.0   100.0      0.000158568          0.590472601
+   4.0   500.0      0.000039911          0.065854490
+Unprojected product seed: same yields and fractions, product correlations.
+Off-resonance bound passed for both seeds at all 21 pulse settings.
+1001 separations, arbitrary carrier delays and local rotations passed.
+100 relative phase tests: E_xx = -cos(a-b), E_zz = -1.
+Random half-turn: correlations (0, 0, -1), still K=-1.
+One local clock reflection swaps sectors in the real model.
+181 opening angles: invariant squares +12(1-cos theta) and its negative.
+Spectator identity: K_AC = K_BC = -1 implies K_AB = -1.
+Two independent real sources: cross-pair K=+1 weight 1/2.
