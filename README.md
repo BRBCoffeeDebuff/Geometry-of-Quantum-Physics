@@ -18,6 +18,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 To check the algebra in notes 08 and 09, run [checks_phase_cavity.py](checks_phase_cavity.py) with Python and SymPy (tested with 1.14.0). The checks are deterministic and independent of the earlier simulations.
 
+**[Can a continuous field exchange discrete amounts of action?](ActionTransfer/README.md)** A complete pair of rotations can transfer a fixed amount. A continuous change of the interaction preserves the integer average while individual transfers vary. The [classical tests](ActionTransfer/check.py) also track where the action scale enters.
+
 **[Literature and originality review for notes 04–07](PRIOR_ART.md)** The review compares six proposals with earlier work. It shows how the independent-source arguments and the one-sixth error bound use known results, and identifies the unresolved steps in the cavity proposal.
 
 ## What the model does
