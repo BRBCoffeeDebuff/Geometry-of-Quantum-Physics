@@ -20,6 +20,8 @@ To check the algebra in notes 08 and 09, run [checks_phase_cavity.py](checks_pha
 
 **[Can a continuous field exchange discrete amounts of action?](ActionTransfer/README.md)** A complete pair of rotations can transfer a fixed amount. A continuous change of the interaction preserves the integer average while individual transfers vary. The [classical tests](ActionTransfer/check.py) also track where the action scale enters.
 
+**[When does a returning wave transfer the same action on every cycle?](PhaseLinearity/README.md)** A restriction on the interaction can turn the integer average into an exact transfer for every starting phase. The [tests](PhaseLinearity/check.py) show how a nearly perfect return can still allow a 40% variation in the transfer.
+
 **[Literature and originality review for notes 04–07](PRIOR_ART.md)** The review compares six proposals with earlier work. It shows how the independent-source arguments and the one-sixth error bound use known results, and identifies the unresolved steps in the cavity proposal.
 
 ## What the model does
