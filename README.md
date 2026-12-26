@@ -24,6 +24,8 @@ To check the algebra in notes 08 and 09, run [checks_phase_cavity.py](checks_pha
 
 **[When does a returning wave transfer the same action on every cycle?](PhaseLinearity/README.md)** A restriction on the interaction can turn the integer average into an exact transfer for every starting phase. The [tests](PhaseLinearity/check.py) show how a nearly perfect return can still allow a 40% variation in the transfer.
 
+**[Can the closest channel receive the whole transfer?](PhaseRouting/README.md)** A classical sweep connects the minimum rule to the action actually received by each channel. The [simulations](PhaseRouting/check.py) show partial transfers near ties. The ideal slow limit still depends on the prepared action and an assumed frequency law.
+
 **[Literature and originality review for notes 04–07](PRIOR_ART.md)** The review compares six proposals with earlier work. It shows how the independent-source arguments and the one-sixth error bound use known results, and identifies the unresolved steps in the cavity proposal.
 
 ## What the model does
