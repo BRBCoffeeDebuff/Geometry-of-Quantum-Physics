@@ -1,0 +1,18 @@
+2 3200 32 target fraction 0.73710, 99% rate 0.00000
+2 3200 128 target fraction 0.94794, 99% rate 0.65531
+2 3200 512 target fraction 0.98319, 99% rate 0.90375
+2 3200 2048 target fraction 0.99441, 99% rate 0.96781
+2 6400 32 target fraction 0.73710, 99% rate 0.00000
+2 6400 128 target fraction 0.94794, 99% rate 0.65516
+2 6400 512 target fraction 0.98319, 99% rate 0.90359
+2 6400 2048 target fraction 0.99441, 99% rate 0.96781
+3 4096 32 target fraction 0.72737, 99% rate 0.00000
+3 4096 128 target fraction 0.92664, 99% rate 0.52661
+3 4096 512 target fraction 0.97743, 99% rate 0.87231
+3 4096 2048 target fraction 0.99337, 99% rate 0.95728
+3 16384 32 target fraction 0.72706, 99% rate 0.00000
+3 16384 128 target fraction 0.92644, 99% rate 0.52356
+3 16384 512 target fraction 0.97723, 99% rate 0.87189
+3 16384 2048 target fraction 0.99268, 99% rate 0.95734
+Largest change at half step on grid subsets 5.5889809953413305e-06
+Full dynamics, maximum torque error and solver disagreement 8.927303341010884e-13 3.177371317941713e-06

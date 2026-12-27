@@ -2,6 +2,10 @@
 
 Can a shortest-distance rule explain why quantum outcome frequencies scale with squared amplitudes? This project tests that idea with mathematical models, simulations, and independent quantum calculations.
 
+**[Research plan and current assignment](RESEARCH_PLAN.md)** · [Notes 13–17 and reproducible results](PhaseRouting/FollowUp/README.md)
+
+The next question is whether light minimizes a distance in a space of temporal configurations. Note 18 will distinguish this hypothesis from stationary travel time and from the dimensionless detector adjustment below.
+
 **Start with [What can a shortest path explain?](PhaseGeometry.pdf)** The 12-page research note develops one possible mechanism, tests it on entangled pairs and compares two ways a hidden distance might affect timing. [Related work](RELATED_WORK.md) maps the results to published papers and preprints, including a probability-theory proof of the main converse.
 
 **[Does the geometry simplify the physics?](COMPARISON.md)** This review compares the shortest calculations for the same observable, counts the state coordinates and separates a fixed transfer per cycle from a photon-number measurement.
@@ -25,6 +29,8 @@ To check the algebra in notes 08 and 09, run [checks_phase_cavity.py](checks_pha
 **[When does a returning wave transfer the same action on every cycle?](PhaseLinearity/README.md)** A restriction on the interaction can turn the integer average into an exact transfer for every starting phase. The [tests](PhaseLinearity/check.py) show how a nearly perfect return can still allow a 40% variation in the transfer.
 
 **[Can the closest channel receive the whole transfer?](PhaseRouting/README.md)** A classical sweep connects the minimum rule to the action actually received by each channel. The [simulations](PhaseRouting/check.py) show partial transfers near ties. The ideal slow limit still depends on the prepared action and an assumed frequency law.
+
+**[When do two detectors share a signal?](PhaseRouting/FollowUp/README.md)** Notes 13–17 bound the two measured deposits without knowing the hidden winner. They distinguish genuine sharing from action left at the center, examine the limits of waiting longer, and give [experimental tests](PhaseRouting/FollowUp/experiments.md) and [reproduction instructions](PhaseRouting/FollowUp/README.md#reproduction).
 
 **[Literature and originality review for notes 04–07](PRIOR_ART.md)** The review compares six proposals with earlier work. It shows how the independent-source arguments and the one-sixth error bound use known results, and identifies the unresolved steps in the cavity proposal.
 

@@ -1,0 +1,204 @@
+# Research plan for a geometric explanation of quantum physics
+
+[Research index](README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
+
+**Current assignment — Note 18.** Can light minimize a distance in a physical “time space”? Begin with the [two-route proof](#define-what-light-could-minimize). The existing detector score is dimensionless. No physical time coordinate or detector clock has yet been derived from it.
+
+## Progress
+
+| Note | Research question | Status |
+|---|---|---|
+| [03–12](README.md) | How do phase, the minimum adjustment and classical routing fit together? | Baseline recorded |
+| [13–17](PhaseRouting/FollowUp/README.md) | What can two measured deposits establish? | Conditional proofs and simulations recorded. Experiments proposed. |
+| [18](#define-what-light-could-minimize) | Which temporal distance could light minimize? | Next |
+| [19](#one-experiment-that-separates-the-ideas) | Can it predict a fringe when delay and phase vary independently? | Planned |
+| [20–22](#from-a-wave-to-a-detector-record) | Where do the weights, action scale and stable record come from? | Planned |
+| [23–26](#extend-the-same-rules-beyond-light) | Can those same premises explain quantum states, composite systems, matter and fields? | Planned |
+
+**How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
+
+## The guiding hypothesis
+
+**Start with light.** Suppose that between emission and detection, light follows a route in a space of possible temporal configurations. The observed path and detector event might be two consequences of minimizing one geometrically defined distance. Can the same geometry also explain the amount of action exchanged?
+
+This is the project's “time space” hypothesis. Its strongest form says the geometry is physically real. A weaker form treats time space as a way to organize possible wave histories. Keep both open and say what evidence would distinguish them. The existing notes establish a minimum adjustment in a detector model. They leave its relationship to time open.
+
+### What would a complete explanation have to do?
+
+1. From a small set of geometric objects and laws, predict how light propagates, how alternative routes interfere and how a measurable time is assigned.
+2. Derive what fixes the relative probabilities, why a particular detector records an outcome, how much it exchanges and what happens to the state afterward.
+3. Use the same rules for separated systems, matter and interacting fields. Recover familiar classical physics in its tested limits.
+
+### Three different kinds of success
+
+**Representation.** The geometry makes existing physics easier to understand. This is useful even if the equations are equivalent.
+
+**Reconstruction.** Fewer independently stated physical premises imply the quantum rules across several experiments. Every imported probability, state space and constant must be visible.
+
+**Physical discovery.** A specific difference survives ordinary wave, quantum, detector and calibration explanations in independent data. An equivalent model can succeed at the first two levels without establishing a new direction of time.
+
+### Where the investigation stands
+
+Notes 03–17 show how a quarter-cycle rotation represents phase and how a continuous sweep can favor a detector. They also expose three gaps. Phase symmetry permits different probability laws. Near ties, a finite sweep can split action. Rescaling the input changes the amount transferred. The research priority is to connect these pieces with fewer assumptions.
+
+**First decision.** Test whether an independently defined temporal geometry carries enough information to predict interference. A precise failure will tell us which version to retire.
+
+## Define what light could minimize
+
+**The first assignment is Note 18.** Define a route before asking which route is shortest. Use a source event, a specified optical apparatus and a detector worldline with a calibrated clock. The arrival event may vary along that worldline. Repeat the analysis for each possible detector.
+
+### Keep three claims separate
+
+**A. Arrival time in spacetime.** In a static, isotropic, nondispersive medium, start with travel time ∫ n(x) dℓ / c. Geometrical optics uses stationary arrival time. Several paths can contribute, including paths that are not globally shortest. Reproduce straight propagation, reflection and refraction, then test a lens with several arrival paths. [1, 2]
+
+**B. A physical time space.** Give each possible history an additional temporal coordinate or structure. Specify its units, metric or cost, admissible paths, boundary data, transformations, projected spacetime trajectory and detector coupling. State whether the rule picks one minimum, a family of stationary histories or a weighted combination. These alternatives change the physics. [3]
+
+**C. Distance in phase or detector space.** Cancel a residual zᵢ by a complex change a with zᵢ + gᵢ a = 0. The smallest squared change is R = minᵢ Xᵢ/pᵢ. Here Xᵢ = |zᵢ|² is a residual share and pᵢ = |gᵢ|² a positive normalized gain weight. R is dimensionless. Replacing it by a strictly increasing function preserves the winner but can change a proposed clock law. Derive any identification with elapsed seconds and fix its scale independently. [4]
+
+### The mathematical work order
+
+1. Write one functional C[γ] on histories γ. List the allowed inputs, symmetries and parameters. Specify the physical meaning of negative, zero, tied and unattained costs. Freeze the rule before calculating the benchmark.
+2. Test the null limit. In vacuum a light ray accumulates zero proper time. Two different null routes cannot be ranked by that number. There is no photon rest clock. A viable model must identify another quantity and say whose clock measures it.
+3. Check independence of coordinate choices, path parametrization and arbitrary phase origins. If an additional time direction is literal, require stable evolution from specified data, positive physical energy and a causal account of observations. Analyze any required constraints explicitly. [3]
+4. Derive the map from the temporal cost to a propagation phase, arrival distribution or detector score. Explain why this map is fixed. If a freely chosen function can fit any outcome, the model has made no prediction yet.
+
+**First proof target.** Model an optical network as connected segments. Start with costs that add in series and keep only the minimum among parallel routes. Vary the phase of the higher-cost route while keeping the ordering fixed. Can a detector that receives only the retained cost respond? Then allow a transported phase per route and identify exactly what information must survive recombination.
+
+**Deliverable.** A diagram, units table and proof or failure case for each version. Allow future boundary conditions as a representation. Require independent evidence for physical necessity.
+
+## One experiment that separates the ideas
+
+**Note 19.** Send a pulse through a balanced two-path interferometer. Recombine the arms at a second beam splitter. Can a model that knows how long the routes take also predict which output becomes bright?
+
+```text
+                    ┌── arm A · phase φ ──┐                ┌── plus
+pulse ── splitter ──┤                     ├── recombiner ──┤
+                    └── arm B · delay Δ ──┘                └── minus
+```
+
+### Freeze the conventional prediction first
+
+For a single input excitation, identical polarizations and lossless balanced splitters, let f(t) be a normalized complex envelope. Let Δ be the relative envelope delay and φ the total controllable relative phase, including the carrier contribution. Choose the port convention so equal, in-phase arms exit at plus. The ideal probabilities follow from recombining the two envelopes and integrating their squared magnitudes [5].
+
+$$
+P_{\pm}=\frac{1}{2}\left[1\pm\operatorname{Re}\left(e^{i\varphi}\Gamma(\Delta)\right)\right],
+\qquad \Gamma(\Delta)=\int f^*(t) f(t-\Delta)\,dt.
+$$
+
+Ordinary coherent waves give the same normalized energies. An ideal one-photon input gives one click in the lossless experiment. Matching the fringe alone does not explain that record.
+
+1. **Same delay, different phase.** At Δ = 0, vary φ from 0 to π. The ideal plus probability goes from 1 to 0. A model using only unchanged delays and setting-independent tie resolution gives the same answer twice. Retire that restricted rule if it has no other phase-sensitive input.
+2. **Same central phase, different delay.** Hold the phase at the carrier fixed and vary the envelope overlap from full to negligible. The fringe visibility should fall from 1 to near 0. Blocking one arm and adding a distinguishable polarization provide separate controls.
+3. **Change the reference.** Add a common delay to both arms. The timestamps shift together. The integrated port probabilities should be unchanged for a gate wide enough to include the full pulse.
+
+**What would count as progress?** Derive the joint port and time predictions from the frozen geometry. If adding conventional complex amplitudes restores the fringe, record exactly what the distance rule still explains. If the rule acts only when detection occurs, move it to the detector problem instead of discarding it as an optical failure.
+
+## From a wave to a detector record
+
+**Notes 20–22.** Use the same source, both arms and all detector outcomes. Work on the action scale alongside the probability problem, since success at either one leaves the other open.
+
+### 20   Where do the weights come from?
+
+Derive pᵢ from the source, propagation, analyzer and couplings before drawing any residuals. With uniform fixed-total shares, the minimum already selects port i with frequency pᵢ. Reproducing this known result earns no new explanatory credit. Derive the residual measure or show which extra assumption selects it. [4]
+
+Test binary analysis, an aligned trine, mixed states and a genuine physical mode split. An aligned trine gives 2/3 for the matching port. A literal nearest-endpoint choice gives 1. Demand consistent predictions when records are merely relabeled in software. Test sequential measurements, repeatability and disturbance.
+
+If a clock law τ = τ₀ + κR survives Note 18, calibrate τ₀ and κ independently. With first weight .25, compare 2, 3, 4 and 8 physical modes. Fixed-total uniform shares predict mean excess κ/m, independent unit exponentials predict κ. Freeze on 2 and 3, predict 4 and 8. The prescribed sweep duration T supplies no such clock.
+
+### 21   Can geometry set one unit of action?
+
+Keep the established rescaling test in front of every candidate. Doubling the input wave amplitude in Note 12 leaves normalized routing fixed and multiplies deposits by four. Any mechanism retaining that continuous freedom in individual elementary deposits fails a universal spacing test.
+
+Compare a compact phase and conjugate action, a topological sector with a physically normalized coupling, and a microscopic detector with discrete transitions. For each, locate the first dimensionful action scale. Explain why independently built detectors share it. Track whether ℏ was calibrated, assumed or derived. Deriving universal ratios after fixing one unit is meaningful. An integer alone carries no action units. [6]
+
+Require predictions for an ideal one-photon input, weak coherent light and an energy-resolving detector at two frequencies. Test level spacing, vacuum events, photon number fluctuations and energy balance. Reject a universal-spacing claim based only on a winding average or a threshold inserted by hand.
+
+### 22   Why one stable record?
+
+Specify the detector dynamics, reservoir, noise, amplification, reset and persistence time. Explain what picks an individual record, how the other possibilities cease to contribute to it and how the next measurement is affected. Distinguish suppression of interference from the selection of a unique outcome.
+
+A fixed continuous finite-time map on connected inputs cannot produce varying exact discrete outputs everywhere. Identify the changed premise. A stopping rule must include ties, misses, waiting-time tails and resource cost. The existing sweep cannot guarantee a port above 75% with finite mean waiting time. [7]
+
+**Exit test.** Predict no click, either single click, both clicks, timestamps and energy transfers on the same preparation with independently calibrated loss and dark events. Fractional rotor deposits supply no automatic counting rule. [8]
+
+## Extend the same rules beyond light
+
+**Notes 23–26.** A successful optical construction is the first part of a theory. Preserve the same physical primitives as the tests become harder. State every additional assumption when it first enters.
+
+### 23   Reconstruct the quantum state and dynamics
+
+Derive the space of distinguishable preparations, equivalences under unobserved phase, mixtures, observables and reversible transformations. Identify what enforces linear superposition, the common phase operation and probability conservation. Derive time evolution, position and momentum statistics, interference and uncertainty relations, including domains of continuous observables.
+
+Compare with geometric quantum mechanics and operational reconstructions. If a complex Hilbert space, the Born rule or unitary evolution is assumed, mark the corresponding result as conditional. A shorter derivation for one analyzer does not establish a simpler general theory. [9, 10]
+
+### 24   Compose independent systems
+
+Derive how independently prepared systems combine and how an interacting source prepares entanglement. Predict a singlet, biased entangled pairs and entanglement swapping without importing the target conditional states. Test contextuality and Bell correlations. For a global minimum, state exactly which Bell premises change. [11]
+
+Check unconditional local signs, all times, energies and missed events as a remote setting changes. A shared minimum that changes a locally visible clock when a remote port opens would signal. Reject that implementation. Preserve the distinction between a shared phase operation and synchronized clocks.
+
+### 25   Matter and identical particles
+
+Apply the geometry to a massive particle interferometer, free spreading, a bound oscillator, tunneling and spin rotations. Demand an explicit account of the spinor sign under a full turn, boson and fermion exchange, the two-photon interference dip and exclusion. Recover these from the composition and symmetry rules or mark each missing premise. [12]
+
+### 26   Relativistic fields and the classical limit
+
+Construct a local field theory or a demonstrably equivalent alternative. Define causal observables, gauge redundancy, a stable vacuum, particle creation and annihilation, and conservation laws. Start with free electromagnetic and matter fields. Then require a controlled interacting example with quantitative scattering or spectral predictions, a regulator and a meaningful removal or physical interpretation of that regulator.
+
+Recover ray optics, classical field transport and detector behavior in their appropriate limits. Test curved-spacetime propagation if time space changes the metric. A complete claim requires an account of interacting quantum physics across its tested domains. Quantum gravity is a separate extension unless the proposed geometry necessarily modifies gravity.
+
+## Decide what survives
+
+**First cycle.** Complete Note 18 and the blinded predictions for Note 19 before developing a more elaborate geometry. Keep Note 21's scaling test active from the beginning. If shortest travel time fails, move immediately to phase-sensitive histories and the detector-only minimum. If all three fail, compare alternative geometric reconstructions without preserving the original premise.
+
+### Predeclare the first comparison
+
+Use one measured pulse envelope and fixed beam-splitter transfer functions. Establish visibility, attenuation, group delay, dispersion, polarization and detector response independently. A phase plate can change several of these at once. For simulations use a transform-limited Gaussian first, then a held-out asymmetric two-pulse envelope.
+
+Set the phase origin and delay zero on calibration runs. Freeze parameters. Reserve phases π/3, π/2 and π, plus delays at half overlap and negligible overlap, for predictions. Compare the joint distribution of port, time and missing records. A sign error can survive a test of visibility alone.
+
+**Numerical acceptance.** In ideal cases compare analytic overlap, direct time integration and spectral propagation. Require absolute probability and normalization errors below 10⁻⁸ after separate time-window and resolution refinement. Deliberately remove one arm's phase and check that the test detects it. Record all failed versions.
+
+**Experimental decision.** Before collecting any data, use calibrated nuisance ranges to bound the two models' predicted distributions. Choose the phase-reversal contrast as the primary statistic. For independent launches scored 1 for a plus click and 0 otherwise, a simultaneous Hoeffding bound for two rates gives contrast error at most 0.05 with 3,506 launches per setting at 95% confidence. This example covers sampling alone. Add systematic uncertainties, handle ambiguous records conservatively and budget for any additional confirmatory contrasts. If the prediction bands overlap, report the resolution limit.
+
+### Make every result reusable
+
+Before each candidate, search by physical name and mathematical equivalent, follow citations and log the closest equation, date, status and remaining difference. Save the claim, conventional calculation, adverse control, proof or failure case, reproducible code, raw outputs and one reader explanation. Report proof, simplicity and empirical distinction separately.
+
+At each checkpoint compare independent postulates, state coordinates, fitted parameters and predicted observables on identical tasks. Classify the result as known, derived conditionally, refuted, equivalent, experimentally distinguishable or unresolved. Stop adding assumptions if they merely encode the desired answer.
+
+**Decision for the program.** Retain the smallest account that survives. A rigorous limit on what a temporal distance can explain is a successful result.
+
+## Reading map and handoff
+
+**Initial plan, 27 December 2026.** Notes 18–26 are proposed investigations. The numerical results in Notes 03–17 describe mathematical models and simulations. This plan adds no experimental observation. The references below are starting points for claim-specific priority checks.
+
+### Time, paths and interference
+
+[1] [Perlick, Fermat Principle in Finsler Spacetimes](https://arxiv.org/pdf/gr-qc/0508029#page=10), Theorem 4.2. Stationarity of arrival time for lightlike paths.
+
+[2] [Jow et al., Imaginary images and Stokes phenomena](https://arxiv.org/pdf/2103.08687#page=3), discussion of Eq. 2. Stationary phase and the limits of ray approximations in coherent lensing.
+
+[3] [Craig and Weinstein, On determinism and well-posedness in multiple time dimensions](https://arxiv.org/abs/0812.0210), §2. Constraints in a particular ultrahyperbolic wave equation. This example does not rule out every temporal geometry.
+
+[4] [Oliynyk, Eq. 4.10](https://arxiv.org/pdf/quant-ph/0504019#page=10) and [Kadri, §§II and IV](https://arxiv.org/abs/2612.10051). Existing selector geometry and competing times.
+
+[5] [Hacker et al., Phase-locking an interferometer with single-photon detections](https://arxiv.org/pdf/2305.03641#page=3), Fig. 2. Phase-dependent port counts. The envelope expression in [Note 19](#one-experiment-that-separates-the-ideas) is the ideal balanced-wave calculation.
+
+### Quantization and measurement
+
+[6] [Wernli, Six lectures on Geometric Quantization](https://arxiv.org/abs/2306.00178), Lecture 3. Check exactly where physical units enter prequantization.
+
+[7] [Project baseline, Note 12](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/tree/8caa1f03749b374b620ab6678238eb12812c4a89/PhaseRouting), §§3–6. See [Notes 13–17](PhaseRouting/FollowUp/README.md) for the finite-duration and waiting-time results.
+
+[8] [Grangier, Roger and Aspect, triggered anticorrelation](https://doi.org/10.1209/0295-5075/1/4/004), Fig. 2, and [Sekatski et al., Eqs. 1–2](https://arxiv.org/pdf/2112.11370#page=2). Photon-counting benchmarks.
+
+### Reconstruction and composition
+
+[9] [Ashtekar and Schilling, Geometrical Formulation of Quantum Mechanics](https://arxiv.org/abs/gr-qc/9706069). The conventional geometric benchmark.
+
+[10] [Chiribella, D’Ariano and Perinotti, Informational derivation of Quantum Theory](https://arxiv.org/abs/1011.6451). An operational reconstruction with explicit premises.
+
+[11] [Hensen et al., loophole-free Bell test](https://arxiv.org/abs/1508.05949). Constraints on local explanations of entangled correlations.
+
+[12] [Legero et al., Time-Resolved Two-Photon Quantum Interference](https://arxiv.org/pdf/quant-ph/0308024#page=5), Fig. 2. Joint timing and photon indistinguishability.
