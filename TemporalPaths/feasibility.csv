@@ -1,0 +1,15 @@
+records,order,test,trials,feasible,disagreements,max_lp_residual
+2,hidden,deterministic,16,14,0,
+2,first,deterministic,16,14,0,
+3,hidden,deterministic,81,63,0,
+3,hidden,half_grid,1296,1032,0,2.220e-16
+3,first,deterministic,81,47,0,
+3,first,half_grid,1296,690,0,1.110e-16
+5,hidden,deterministic,625,365,0,
+5,hidden,arbitrary,192,142,0,7.189e-10
+5,hidden,synthesized,96,96,0,3.331e-16
+5,hidden,control,10,7,0,5.551e-17
+5,first,deterministic,625,205,0,
+5,first,arbitrary,192,91,0,7.189e-10
+5,first,synthesized,96,96,0,4.441e-16
+5,first,control,10,5,0,5.551e-17
