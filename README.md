@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Notes 13–17 and reproducible results](PhaseRouting/FollowUp/README.md)
 
-The next question is whether light minimizes a distance in a space of temporal configurations. Note 18 will distinguish this hypothesis from stationary travel time and from the dimensionless detector adjustment below.
+**[Does light take the shortest route in time?](TemporalPaths/README.md)** Notes 18–19 give a limit on what a detector can learn from the winning route alone. For two independent phase switches it can report whether they match at most 75% of the time. Combining both waves can give 100%. [The timing example](TemporalPaths/waves.md) hides a perfect pattern from the two port totals.
 
 **Start with [What can a shortest path explain?](PhaseGeometry.pdf)** The 12-page research note develops one possible mechanism, tests it on entangled pairs and compares two ways a hidden distance might affect timing. [Related work](RELATED_WORK.md) maps the results to published papers and preprints, including a probability-theory proof of the main converse.
 

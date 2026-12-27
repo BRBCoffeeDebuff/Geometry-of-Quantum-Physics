@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 18.** Can light minimize a distance in a physical “time space”? Begin with the [two-route proof](#define-what-light-could-minimize). The existing detector score is dimensionless. No physical time coordinate or detector clock has yet been derived from it.
+**Current assignment — Note 20.** Can geometry fix the detector weights after both arms interfere? Start with [physical splitting and merging](#from-a-wave-to-a-detector-record). [Notes 18–19](TemporalPaths/README.md) rule out the local winner alone as a complete account of interference. Neither the time of a detection nor a unit of action has been derived from the remaining detector adjustment.
 
 ## Progress
 
@@ -10,9 +10,10 @@
 |---|---|---|
 | [03–12](README.md) | How do phase, the minimum adjustment and classical routing fit together? | Baseline recorded |
 | [13–17](PhaseRouting/FollowUp/README.md) | What can two measured deposits establish? | Conditional proofs and simulations recorded. Experiments proposed. |
-| [18](#define-what-light-could-minimize) | Which temporal distance could light minimize? | Next |
-| [19](#one-experiment-that-separates-the-ideas) | Can it predict a fringe when delay and phase vary independently? | Planned |
-| [20–22](#from-a-wave-to-a-detector-record) | Where do the weights, action scale and stable record come from? | Planned |
+| [18](TemporalPaths/minimum.md) | Which temporal distance could light minimize? | Conditional impossibility for a local winner. Exact test with arrival times. |
+| [19](TemporalPaths/waves.md) | Can it predict a fringe when delay and phase vary independently? | Both waves suffice. Simulations and test design recorded. |
+| [20](#from-a-wave-to-a-detector-record) | Where do the detector weights come from? | Next |
+| [21–22](#from-a-wave-to-a-detector-record) | What sets the action scale and creates a stable record? | Planned |
 | [23–26](#extend-the-same-rules-beyond-light) | Can those same premises explain quantum states, composite systems, matter and fields? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
@@ -41,11 +42,11 @@ This is the project's “time space” hypothesis. Its strongest form says the g
 
 Notes 03–17 show how a quarter-cycle rotation represents phase and how a continuous sweep can favor a detector. They also expose three gaps. Phase symmetry permits different probability laws. Near ties, a finite sweep can split action. Rescaling the input changes the amount transferred. The research priority is to connect these pieces with fewer assumptions.
 
-**First decision.** Test whether an independently defined temporal geometry carries enough information to predict interference. A precise failure will tell us which version to retire.
+**First decision, 27 December 2026.** Retire propagation by an arm-local minimum that passes only the winner to the detector. [The switching proof](TemporalPaths/minimum.md) permits even phase-dependent rankings. Keep both phase histories at recombination and test the minimum separately as a detector hypothesis. The original assignments below preserve the pre-computation questions.
 
 ## Define what light could minimize
 
-**The first assignment is Note 18.** Define a route before asking which route is shortest. Use a source event, a specified optical apparatus and a detector worldline with a calibrated clock. The arrival event may vary along that worldline. Repeat the analysis for each possible detector.
+**Note 18 · [Result and counterexamples](TemporalPaths/minimum.md).** Define a route before asking which route is shortest. Use a source event, a specified optical apparatus and a detector worldline with a calibrated clock. The arrival event may vary along that worldline. Repeat the analysis for each possible detector.
 
 ### Keep three claims separate
 
@@ -68,7 +69,7 @@ Notes 03–17 show how a quarter-cycle rotation represents phase and how a conti
 
 ## One experiment that separates the ideas
 
-**Note 19.** Send a pulse through a balanced two-path interferometer. Recombine the arms at a second beam splitter. Can a model that knows how long the routes take also predict which output becomes bright?
+**Note 19 · [Results and controls](TemporalPaths/waves.md).** Send a pulse through a balanced two-path interferometer. Recombine the arms at a second beam splitter. Can a model that knows how long the routes take also predict which output becomes bright?
 
 ```text
                     ┌── arm A · phase φ ──┐                ┌── plus
