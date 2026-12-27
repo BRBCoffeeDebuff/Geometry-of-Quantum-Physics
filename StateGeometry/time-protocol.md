@@ -83,3 +83,21 @@ u23  site:arxiv.org commuting linear maps on matrix algebra center standard form
 u24  "energy observable" "commuting" "dynamics" unique "Hamiltonian" group generalized probabilistic theories conserved observable energy assignment Barnum linearity complex phase
 u24  site:arxiv.org "energy" "linear" Hamiltonian conserved observable maps skew hermitian generators commuting linear maps Jordan dynamical correspondence quaternionic quantum dynamics energy observable assignment
 ~~~
+
+## Follow-up checkpoint after the frozen run
+
+At [0fb4130](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/tree/0fb4130e279768e67af72a1043496b131164bbb6) the first protocol was fixed. Initial calculation then found 0.4375 return versus 0.390625 on the shortest-path constraint, an exact equal-spacing alias and a fast balanced orbit that satisfied the three-point angle equality. The latter exposes a weakness in treating angle addition alone as proof that the intervening orbit was shortest.
+
+**Additional screen before broadening the claim.** [EPFL lecture 10, simultaneous approximation theorem, p. 8](https://www.epfl.ch/labs/disopt/wp-content/uploads/2018/09/Lecture10.pdf.pdf#page=8) and [Gupta & Short, Theorem 1](https://arxiv.org/pdf/2604.14995#page=2), public preprint with [related DOI](https://doi.org/10.1103/392k-bgpt), use simultaneous approximation for recurrence. Here reverse the roles of time and frequency. Hold a finite list of observation times fixed and vary one hidden frequency. The three-return screen was repeated for the speed test. I found no basis for claiming priority.
+
+**Exploratory checks.** Require equality of the two observed angular speeds as well as triangle equality. Test the unexpected fast case again. Challenge any noise-stable converse without a bandwidth bound by splitting one occupied level into two, one displaced by an arbitrarily high common near-alias. Plot one failing case and the approach to hidden agreement. These tests were motivated by the first run. Preserve its output and distinguish this refinement from the primary comparison.
+
+
+~~~text
+u25  "simultaneous" "aliasing" irregular sampling Nyquist arbitrarily high frequencies Dirichlet nonuniform sinusoid finite sampling approximation spectral window Eyer Bartholdi
+u25  site:arxiv.org quantum recurrence simultaneous Diophantine approximation finite frequencies quantum evolution Dirichlet recurrence time arbitrary irrational bounds
+u26  site:arxiv.org certify geodesic shortest quantum dynamics three survival probabilities time ratio irrational alias phase wrapping sampling stationarity fidelity equality
+u26  "geodesic" "times" quantum speed limit three points Mandelstam Tamm certifying equality survival probability two times speed unknown spectral bandwidth anti aliasing
+u27  site:arxiv.org astronomy periodogram irrational times Nyquist frequency irregular sampling finite timestamps high frequencies phase aliasing Koen Vanderplas identification
+u27  "Dirichlet" "simultaneous approximation" theorem pigeonhole frequencies torus returns quantitative recurrence lecture notes math
+~~~
