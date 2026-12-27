@@ -14,6 +14,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Which geometry does a phase dial select?](StateGeometry/README.md)** Note 23A shows why a perfect interference fringe can hide more directions. It gives the best match that one dial can guarantee and a four-trial check of how the dial samples states.
 
+**[When do all the pairs describe one wave?](StateGeometry/pairs.md)** Note 23B reconstructs many-path states from overlapping reversible mixers and complete pair readings. It also shows how three apparently valid fringes can predict impossible output power.
+
 **Start with [What can a shortest path explain?](PhaseGeometry.pdf)** The 12-page research note develops one possible mechanism, tests it on entangled pairs and compares two ways a hidden distance might affect timing. [Related work](RELATED_WORK.md) maps the results to published papers and preprints, including a probability-theory proof of the main converse.
 
 **[Does the geometry simplify the physics?](COMPARISON.md)** This review compares the shortest calculations for the same observable, counts the state coordinates and separates a fixed transfer per cycle from a photon-number measurement.

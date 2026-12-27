@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 23B.** [The single-dial comparison](StateGeometry/dial.md) singles out the complex bit only if the available phase control reaches all balanced states. Test how different two-path sectors fit into one many-path state space. Screen reconstructions first. Keep the requirements on [dynamics and continuous observables](#extend-the-same-rules-beyond-light) open.
+**Current assignment — Note 23C.** [Overlapping two-path mixers](StateGeometry/pairs.md) recover the finite complex state space under explicit control and tomography premises. Test which time evolutions follow, which further assumptions identify energy and whether time-space minimization correctly predicts the route. Screen prior work first.
 
 ## Progress
 
@@ -16,7 +16,8 @@
 | [21](TemporalPaths/action.md) | What sets the action scale? | Scale still required. Sharp recombination test conditional on the photon ladder. |
 | [22](TemporalPaths/record.md) | What creates a stable record? | Finite mean registration with an imported seed. Thermal bias and finite retention. |
 | [23A](StateGeometry/README.md) | Can one periodic control reach all balanced states? | Sharp dimension bound and fourth-moment check. Completeness remains a premise. |
-| [23B onward](#extend-the-same-rules-beyond-light) | How do two-path descriptions fit together? What fixes the dynamics? | Next |
+| [23B](StateGeometry/pairs.md) | How do two-path descriptions fit together? | Conditional proof, calibration failures and consistency test. |
+| [23C onward](#extend-the-same-rules-beyond-light) | What fixes the dynamics, energy and continuous observables? | Next |
 | [24–26](#extend-the-same-rules-beyond-light) | Can those same premises explain composite systems, matter and fields? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
@@ -140,6 +141,8 @@ A fixed continuous finite-time map on connected inputs cannot produce varying ex
 ### 23   Reconstruct the quantum state and dynamics
 
 **[Single-system checkpoint, 27 December 2026](StateGeometry/README.md).** A perfect fringe can miss unused directions. One additive periodic control that is independently known to reach every pure balanced state selects three real ball coordinates. This premise needs independent support. [The exact limits](StateGeometry/dial.md) include a clock that reaches the optimal bound in higher dimensions.
+
+**[Many-path checkpoint](StateGeometry/pairs.md).** Conditional on full pair information and a connected family of two-path controls that preserve outside intensities, a common complex description and all projective probabilities follow. A hidden variable visible only to a new measurement can break the argument. Reconstructing this representation leaves the actual generator and the post-measurement record open.
 
 **First comparison after Note 22.** Check published alternatives first, especially real, complex and quaternionic two-level systems and generalized probabilistic theories with spherical state spaces. Specify a single preparation, all analyzer probabilities, phase transformations, mixture equivalences and costs in real coordinates. Remove one assumption at a time. If one-system data allow multiple geometries, use composition or reversible interactions only as a new, explicitly logged premise. Keep the detector questions open in parallel.
 
