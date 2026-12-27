@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 21.** Can one geometric premise set a common action spacing and fix the amount in an individual exchange? Begin with the [action scale](#from-a-wave-to-a-detector-record) and the amplitude-rescaling counterexample. [Note 20](TemporalPaths/weights.md) gets the probabilities conditionally. It leaves the action, clock and post-measurement dynamics open.
+**Current assignment — Note 22.** What gives one stable detector record and what does it cost to reset the apparatus? Start with the [finite-time obstruction](PhaseRouting/FollowUp/README.md) and the distinction between a phase-coherent split and a recorded outcome in [Note 21](TemporalPaths/action.md). The derivation of an action unit remains open.
 
 ## Progress
 
@@ -13,8 +13,8 @@
 | [18](TemporalPaths/minimum.md) | Which temporal distance could light minimize? | Conditional impossibility for a local winner. Exact test with arrival times. |
 | [19](TemporalPaths/waves.md) | Can it predict a fringe when delay and phase vary independently? | Both waves suffice. Simulations and test design recorded. |
 | [20](TemporalPaths/weights.md) | Where do the detector weights come from? | Conditional consistency proof and limits on observing hidden shares. |
-| [21](#from-a-wave-to-a-detector-record) | What sets the action scale? | Next |
-| [22](#from-a-wave-to-a-detector-record) | What creates a stable record? | Planned |
+| [21](TemporalPaths/action.md) | What sets the action scale? | Scale still required. Sharp recombination test conditional on the photon ladder. |
+| [22](#from-a-wave-to-a-detector-record) | What creates a stable record? | Next |
 | [23–26](#extend-the-same-rules-beyond-light) | Can those same premises explain quantum states, composite systems, matter and fields? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
@@ -110,6 +110,8 @@ Test binary analysis, an aligned trine, mixed states and a genuine physical mode
 If a clock law τ = τ₀ + κR survives Note 18, calibrate τ₀ and κ independently. With first weight .25, compare 2, 3, 4 and 8 physical modes. Fixed-total uniform shares predict mean excess κ/m, independent unit exponentials predict κ. Freeze on 2 and 3, predict 4 and 8. The prescribed sweep duration T supplies no such clock.
 
 ### 21   Can geometry set one unit of action?
+
+**[Result, 27 December 2026](TemporalPaths/action.md).** The tested circle, integral sphere and covariant couplings do not supply a universal action unit. An additional two-photon compatibility bound distinguishes coherent transfer laws once the conventional number spectrum and photodetection are assumed. [Design and prior art](TemporalPaths/action-protocol.md).
 
 Keep the established rescaling test in front of every candidate. Doubling the input wave amplitude in Note 12 leaves normalized routing fixed and multiplies deposits by four. Any mechanism retaining that continuous freedom in individual elementary deposits fails a universal spacing test.
 

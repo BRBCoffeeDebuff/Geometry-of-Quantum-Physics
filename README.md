@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[What could an untouched detector tell us?](TemporalPaths/weights.md)** Note 20 tests which hidden readings would remain unchanged when the other arms are adjusted. [A pair of triangles](TemporalPaths/tags.png) shows why an unchanged count rate can hide a change in which trials win.
 
+**[Can counting turns explain the size of a photon?](TemporalPaths/action.md)** Note 21 separates phase winding, action spacing and individual exchanges. With the usual photon ladder supplied, it bounds how dark an output can be when two arms recombine, even with an inefficient detector.
+
 **Start with [What can a shortest path explain?](PhaseGeometry.pdf)** The 12-page research note develops one possible mechanism, tests it on entangled pairs and compares two ways a hidden distance might affect timing. [Related work](RELATED_WORK.md) maps the results to published papers and preprints, including a probability-theory proof of the main converse.
 
 **[Does the geometry simplify the physics?](COMPARISON.md)** This review compares the shortest calculations for the same observable, counts the state coordinates and separates a fixed transfer per cycle from a photon-number measurement.
