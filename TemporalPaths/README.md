@@ -1,6 +1,6 @@
 # Does light take the shortest route in time?
 
-Notes 18–19 · 27 December 2026 · [Project](../README.md) · [Living plan](../RESEARCH_PLAN.md) · [Previous research record](../PhaseRouting/FollowUp/README.md)
+Notes 18–20 · 27 December 2026 · [Project](../README.md) · [Living plan](../RESEARCH_PLAN.md) · [Previous research record](../PhaseRouting/FollowUp/README.md)
 
 **A detector that learns only the winning arm loses information.** Give each arm a switch. The detector has to tell whether the switches match. Even if changing either switch can change which arm wins, the best such detector is correct at most **75%** of the time on uniformly random settings. Interfering waves can be correct **100%** of the time. Keeping the arrival time alongside the output can reveal interference invisible in both separate histograms.
 
@@ -14,6 +14,8 @@ These are proofs under stated assumptions, simulations and an experimental desig
 
 * **[18 · What survives a minimum?](minimum.md)** Ordinary stationary travel time allows a saddle image. A trial extra time admits arbitrarily short projected transit and unstable waves. A transported angle changes the preferred route but fails the switching test. The exact condition on four full probability laws permits shared randomness and switching, extending the comparison beyond the setting-independent mixtures of [Del Santo & Dakić, Eqs. 2–4](https://arxiv.org/pdf/1910.04784). It relies on local offers and forbids consulting the loser. Recorded time priority adds a cumulative condition. Hidden suppression breaks the stronger loss claim. [Protocol](protocol.md) · [Simulator and linear programs](races.py) · [Checks](feasibility.csv) · [Counterexamples](controls.csv)
 * **[19 · Can two counters miss the pattern?](waves.md)** Both phase histories restore interference by ordinary linear propagation. Single-photon probabilities and coherent mean energies agree. A pulse with a phase reversal supplies a concrete example with identical port and time marginals. Earlier optical parity encoding appears in [Massa et al., Eqs. 2–5](https://arxiv.org/pdf/1802.05102). [Simulation](waves.py) · [36 ideal cases](pulses.csv) · [Convergence and failures](refine.csv) · [Instrument model](instrument.py) · [Predicted counts](counts.csv) · [Decision rule](waves.md#sample-size-and-noise-example)
+
+* **[20 · Weights and what an untouched detector can reveal](weights.md)** A simple consistency argument recovers the squared rule once linear optics and exhaustive, context-independent local records are assumed. For a uniform race a pre-existing tag compatible with *all* redistributions at a port can depend only on that port's share. A common tag compatible at two ports is independent of all shares. This applies [McNeil & Nešlehová, Proposition 3.3](https://arxiv.org/pdf/0908.3750) and uses a per-port overlap from [Moulton & Jiang, Theorem II.1](https://arxiv.org/pdf/1809.04052). The tag needs a physical readout before it could be evidence. [Source, search log and protocol](weights-protocol.md) · [Checks](weights.py) · [Triangle plot](tags.png) · [Tagged records](tags.csv) · [Analyzers](analyzers.csv)
 
 ## Simplicity and predictions
 
@@ -43,9 +45,10 @@ export MPLCONFIGDIR="$(mktemp -d)"
 python3 TemporalPaths/races.py
 python3 TemporalPaths/waves.py
 python3 TemporalPaths/instrument.py
+python3 TemporalPaths/weights.py
 git diff --stat -- TemporalPaths
 ~~~
 
-The first script enumerates all local candidate assignments and priority orders before testing mixture feasibility (SciPy HiGHS, primal and dual tolerance $10^{-9}$, fit residual under $10^{-8}$, analytical margin tolerance $10^{-12}$, seed 190018). The second checks time-bin and total probabilities to $10^{-8}$ by two delay methods and Gaussian integrals. The third evaluates an illustrative noise and power budget. The latter two are deterministic. Floating-point last digits, solver residuals and plot rendering may vary with platform. Use the thresholds in the scripts.
+The first script enumerates all local candidate assignments and priority orders before testing mixture feasibility (SciPy HiGHS, primal and dual tolerance $10^{-9}$, fit residual under $10^{-8}$, analytical margin tolerance $10^{-12}$, seed 190018). The second checks time-bin and total probabilities to $10^{-8}$ by two delay methods and Gaussian integrals. The third evaluates an illustrative noise and power budget. The second and third are deterministic. The fourth checks analyzer algebra and exact polygon areas to $10^{-12}$, then samples three sizes with seed 200019 and a simultaneous 99% band for 36 estimates. Floating-point last digits, solver residuals and plot rendering may vary with platform. Use the thresholds in the scripts.
 
-**Next question at this checkpoint.** After inspecting the tree and prior work, begin Note 20 with physical splitting versus software merging. What determines the output probabilities if two different analyzer networks represent the same coarse outcome? Check whether consistency forces a quadratic law or only relocates it to a detector assumption. Keep event probabilities separate from the clock.
+**Next question at this checkpoint.** Inspect the tree and the existing action notes before Note 21. Check the prior work on periodic phase, a physically normalized symplectic form and the action scale. Can one premise explain both spacing and individual exchanges after a single calibration? Keep the rescaling control and the absence of a clock explicit.

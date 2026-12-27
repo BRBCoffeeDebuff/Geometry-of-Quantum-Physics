@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 20.** Can geometry fix the detector weights after both arms interfere? Start with [physical splitting and merging](#from-a-wave-to-a-detector-record). [Notes 18–19](TemporalPaths/README.md) rule out the local winner alone as a complete account of interference. Neither the time of a detection nor a unit of action has been derived from the remaining detector adjustment.
+**Current assignment — Note 21.** Can one geometric premise set a common action spacing and fix the amount in an individual exchange? Begin with the [action scale](#from-a-wave-to-a-detector-record) and the amplitude-rescaling counterexample. [Note 20](TemporalPaths/weights.md) gets the probabilities conditionally. It leaves the action, clock and post-measurement dynamics open.
 
 ## Progress
 
@@ -12,8 +12,9 @@
 | [13–17](PhaseRouting/FollowUp/README.md) | What can two measured deposits establish? | Conditional proofs and simulations recorded. Experiments proposed. |
 | [18](TemporalPaths/minimum.md) | Which temporal distance could light minimize? | Conditional impossibility for a local winner. Exact test with arrival times. |
 | [19](TemporalPaths/waves.md) | Can it predict a fringe when delay and phase vary independently? | Both waves suffice. Simulations and test design recorded. |
-| [20](#from-a-wave-to-a-detector-record) | Where do the detector weights come from? | Next |
-| [21–22](#from-a-wave-to-a-detector-record) | What sets the action scale and creates a stable record? | Planned |
+| [20](TemporalPaths/weights.md) | Where do the detector weights come from? | Conditional consistency proof and limits on observing hidden shares. |
+| [21](#from-a-wave-to-a-detector-record) | What sets the action scale? | Next |
+| [22](#from-a-wave-to-a-detector-record) | What creates a stable record? | Planned |
 | [23–26](#extend-the-same-rules-beyond-light) | Can those same premises explain quantum states, composite systems, matter and fields? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
@@ -99,6 +100,8 @@ Ordinary coherent waves give the same normalized energies. An ideal one-photon i
 **Notes 20–22.** Use the same source, both arms and all detector outcomes. Work on the action scale alongside the probability problem, since success at either one leaves the other open.
 
 ### 20   Where do the weights come from?
+
+**[Result, 27 December 2026](TemporalPaths/weights.md).** A common pre-existing tag that is compatible with unchanged local statistics across all gain redistributions at two ports cannot carry information about the hidden shares. A local tag at one port has more freedom. [Simulation and prior work](TemporalPaths/weights-protocol.md).
 
 Derive pᵢ from the source, propagation, analyzer and couplings before drawing any residuals. With uniform fixed-total shares, the minimum already selects port i with frequency pᵢ. Reproducing this known result earns no new explanatory credit. Derive the residual measure or show which extra assumption selects it. [4]
 

@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Does light take the shortest route in time?](TemporalPaths/README.md)** Notes 18–19 give a limit on what a detector can learn from the winning route alone. For two independent phase switches it can report whether they match at most 75% of the time. Combining both waves can give 100%. [The timing example](TemporalPaths/waves.md) hides a perfect pattern from the two port totals.
 
+**[What could an untouched detector tell us?](TemporalPaths/weights.md)** Note 20 tests which hidden readings would remain unchanged when the other arms are adjusted. [A pair of triangles](TemporalPaths/tags.png) shows why an unchanged count rate can hide a change in which trials win.
+
 **Start with [What can a shortest path explain?](PhaseGeometry.pdf)** The 12-page research note develops one possible mechanism, tests it on entangled pairs and compares two ways a hidden distance might affect timing. [Related work](RELATED_WORK.md) maps the results to published papers and preprints, including a probability-theory proof of the main converse.
 
 **[Does the geometry simplify the physics?](COMPARISON.md)** This review compares the shortest calculations for the same observable, counts the state coordinates and separates a fixed transfer per cycle from a photon-number measurement.
