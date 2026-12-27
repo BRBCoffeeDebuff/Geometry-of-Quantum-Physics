@@ -2,13 +2,15 @@
 
 Can a shortest-distance rule explain why quantum outcome frequencies scale with squared amplitudes? This project tests that idea with mathematical models, simulations, and independent quantum calculations.
 
-**[Research plan and current assignment](RESEARCH_PLAN.md)** · [Notes 13–17 and reproducible results](PhaseRouting/FollowUp/README.md)
+**[Research plan and current assignment](RESEARCH_PLAN.md)** · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
 **[Does light take the shortest route in time?](TemporalPaths/README.md)** Notes 18–19 give a limit on what a detector can learn from the winning route alone. For two independent phase switches it can report whether they match at most 75% of the time. Combining both waves can give 100%. [The timing example](TemporalPaths/waves.md) hides a perfect pattern from the two port totals.
 
 **[What could an untouched detector tell us?](TemporalPaths/weights.md)** Note 20 tests which hidden readings would remain unchanged when the other arms are adjusted. [A pair of triangles](TemporalPaths/tags.png) shows why an unchanged count rate can hide a change in which trials win.
 
 **[Can counting turns explain the size of a photon?](TemporalPaths/action.md)** Note 21 separates phase winding, action spacing and individual exchanges. With the usual photon ladder supplied, it bounds how dark an output can be when two arms recombine, even with an inefficient detector.
+
+**[How can a detector settle on a record?](TemporalPaths/record.md)** Note 22 bounds how many trials can remain unresolved and tests a bistable pointer. It can amplify a hidden choice in finite average time. Thermal noise changes the rates, and the starting choice is still an input.
 
 **Start with [What can a shortest path explain?](PhaseGeometry.pdf)** The 12-page research note develops one possible mechanism, tests it on entangled pairs and compares two ways a hidden distance might affect timing. [Related work](RELATED_WORK.md) maps the results to published papers and preprints, including a probability-theory proof of the main converse.
 

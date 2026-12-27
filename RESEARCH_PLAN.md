@@ -1,8 +1,8 @@
 # Research plan for a geometric explanation of quantum physics
 
-[Research index](README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
+[Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 22.** What gives one stable detector record and what does it cost to reset the apparatus? Start with the [finite-time obstruction](PhaseRouting/FollowUp/README.md) and the distinction between a phase-coherent split and a recorded outcome in [Note 21](TemporalPaths/action.md). The derivation of an action unit remains open.
+**Current assignment — Note 23.** Reconstruct the simplest viable geometry of states and dynamics. Test which premises force complex amplitudes. Start with [the state-space comparison](#extend-the-same-rules-beyond-light), then carry the same assumptions into composition. [Notes 18–22](TemporalPaths/README.md) identify exactly where a temporal minimum, a supplied number spectrum and a classical amplifier leave gaps.
 
 ## Progress
 
@@ -14,8 +14,9 @@
 | [19](TemporalPaths/waves.md) | Can it predict a fringe when delay and phase vary independently? | Both waves suffice. Simulations and test design recorded. |
 | [20](TemporalPaths/weights.md) | Where do the detector weights come from? | Conditional consistency proof and limits on observing hidden shares. |
 | [21](TemporalPaths/action.md) | What sets the action scale? | Scale still required. Sharp recombination test conditional on the photon ladder. |
-| [22](#from-a-wave-to-a-detector-record) | What creates a stable record? | Next |
-| [23–26](#extend-the-same-rules-beyond-light) | Can those same premises explain quantum states, composite systems, matter and fields? | Planned |
+| [22](TemporalPaths/record.md) | What creates a stable record? | Finite mean registration with an imported seed. Thermal bias and finite retention. |
+| [23](#extend-the-same-rules-beyond-light) | Which state geometry and dynamics follow from operational assumptions? | Next |
+| [24–26](#extend-the-same-rules-beyond-light) | Can those same premises explain composite systems, matter and fields? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -44,6 +45,8 @@ This is the project's “time space” hypothesis. Its strongest form says the g
 Notes 03–17 show how a quarter-cycle rotation represents phase and how a continuous sweep can favor a detector. They also expose three gaps. Phase symmetry permits different probability laws. Near ties, a finite sweep can split action. Rescaling the input changes the amount transferred. The research priority is to connect these pieces with fewer assumptions.
 
 **First decision, 27 December 2026.** Retire propagation by an arm-local minimum that passes only the winner to the detector. [The switching proof](TemporalPaths/minimum.md) permits even phase-dependent rankings. Keep both phase histories at recombination and test the minimum separately as a detector hypothesis. The original assignments below preserve the pre-computation questions.
+
+**Second decision, 27 December 2026.** [The comparison through Note 22](TemporalPaths/README.md#simplicity-and-predictions) favors retaining the relative directions of both wave amplitudes. The detector minimum remains a possible selection algorithm with no calibrated advantage over the ordinary probabilities. Counting winding does not set an action scale. Further detector experiments need a physical specification of how the hidden comparison could be read. Test reconstruction without requiring that any of those mechanisms survive.
 
 ## Define what light could minimize
 
@@ -121,6 +124,8 @@ Require predictions for an ideal one-photon input, weak coherent light and an en
 
 ### 22   Why one stable record?
 
+**[Result, 27 December 2026](TemporalPaths/record.md).** A sign amplifier solves a different waiting problem by accessing the signed comparison itself. It has finite mean decision time. Adding thermal fluctuations changes the probabilities. It supplies no mechanism for selecting a quantum branch or exchanging one action unit. [Protocol and prior work](TemporalPaths/record-protocol.md).
+
 Specify the detector dynamics, reservoir, noise, amplification, reset and persistence time. Explain what picks an individual record, how the other possibilities cease to contribute to it and how the next measurement is affected. Distinguish suppression of interference from the selection of a unique outcome.
 
 A fixed continuous finite-time map on connected inputs cannot produce varying exact discrete outputs everywhere. Identify the changed premise. A stopping rule must include ties, misses, waiting-time tails and resource cost. The existing sweep cannot guarantee a port above 75% with finite mean waiting time. [7]
@@ -132,6 +137,8 @@ A fixed continuous finite-time map on connected inputs cannot produce varying ex
 **Notes 23–26.** A successful optical construction is the first part of a theory. Preserve the same physical primitives as the tests become harder. State every additional assumption when it first enters.
 
 ### 23   Reconstruct the quantum state and dynamics
+
+**First comparison after Note 22.** Check published alternatives first, especially real, complex and quaternionic two-level systems and generalized probabilistic theories with spherical state spaces. Specify a single preparation, all analyzer probabilities, phase transformations, mixture equivalences and costs in real coordinates. Remove one assumption at a time. If one-system data allow multiple geometries, use composition or reversible interactions only as a new, explicitly logged premise. Keep the detector questions open in parallel.
 
 Derive the space of distinguishable preparations, equivalences under unobserved phase, mixtures, observables and reversible transformations. Identify what enforces linear superposition, the common phase operation and probability conservation. Derive time evolution, position and momentum statistics, interference and uncertainty relations, including domains of continuous observables.
 
