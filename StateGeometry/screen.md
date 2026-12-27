@@ -77,3 +77,18 @@ s22  "Experimental test of phase commutativity" Procopio DOI
 s23  quaternionic two level systems Bloch parametrization quaternionic Hopf fibration S7 S4 rebit quaternionic qubit five ball matrix step trace projector transition probabilities arxiv
 s24  Procopio experimental Test of phase commutativity hypercomplex quantum theories Nature communications DOI single photons
 ~~~
+
+## Supplement before replacing the ball postulate
+
+27 December 2026, after freezing the ball tests above. This concerns a separate logical step. [Müller & Masanes, “Why bits are balls”](https://arxiv.org/pdf/1203.4516#page=10), [book chapter](https://doi.org/10.1007/978-94-017-7303-4_5), give a strict convexity and symmetry route. [Barnum & Hilgert, Theorem 6.1 and Appendix A](https://arxiv.org/pdf/1904.03753#page=26), preprint version consulted, isolate the role of transitivity on **pairs**. Use that established result with the pair premise explicit. Make no claim about the sufficiency of transitivity on single pure states alone. Public search found related later versions but did not resolve all publication metadata.
+
+
+~~~text
+b1  site:arxiv.org transitive pure states ball generalized probabilistic theories every state mixture antipodal unique orthogonal pair spectrality dimension two theorem Bloch ball bit Masanes Mueller
+b1  site:arxiv.org "Bloch ball" transitivity generalized bits spectrality every state convex combination two perfectly distinguishable states bit state space ball unique maximally mixed reversible
+b2  site:arxiv.org strongly symmetric spectral convex bodies are Jordan algebra state spaces two level systems ball capacity two proposition Barnum Hilgert 2 frames dimension proof
+b2  site:arxiv.org state space ball central symmetry transitive pure states every boundary point pure transitive dynamical ball bit theorem direction bits
+b3  "Strongly symmetric spectral convex bodies are Jordan algebra state spaces" DOI Barnum Hilgert
+b4  site:arxiv.org reversible transitivity spectral bits are balls weak symmetry two frames 2026 spectral compact convex bodies Barnum conjecture 2 bits dimensional postulates after Barnum Hilgert
+b4  "Strongly symmetric spectral convex bodies" Barnum Hilgert 2020 Algebras Representation Theory Jordan DOI Quantum
+~~~

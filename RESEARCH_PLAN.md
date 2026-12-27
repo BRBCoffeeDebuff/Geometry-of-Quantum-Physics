@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 23.** Reconstruct the simplest viable geometry of states and dynamics. Test which premises force complex amplitudes. Start with [the state-space comparison](#extend-the-same-rules-beyond-light), then carry the same assumptions into composition. [Notes 18–22](TemporalPaths/README.md) identify exactly where a temporal minimum, a supplied number spectrum and a classical amplifier leave gaps.
+**Current assignment — Note 23B.** [The single-dial comparison](StateGeometry/dial.md) singles out the complex bit only if the available phase control reaches all balanced states. Test how different two-path sectors fit into one many-path state space. Screen reconstructions first. Keep the requirements on [dynamics and continuous observables](#extend-the-same-rules-beyond-light) open.
 
 ## Progress
 
@@ -15,7 +15,8 @@
 | [20](TemporalPaths/weights.md) | Where do the detector weights come from? | Conditional consistency proof and limits on observing hidden shares. |
 | [21](TemporalPaths/action.md) | What sets the action scale? | Scale still required. Sharp recombination test conditional on the photon ladder. |
 | [22](TemporalPaths/record.md) | What creates a stable record? | Finite mean registration with an imported seed. Thermal bias and finite retention. |
-| [23](#extend-the-same-rules-beyond-light) | Which state geometry and dynamics follow from operational assumptions? | Next |
+| [23A](StateGeometry/README.md) | Can one periodic control reach all balanced states? | Sharp dimension bound and fourth-moment check. Completeness remains a premise. |
+| [23B onward](#extend-the-same-rules-beyond-light) | How do two-path descriptions fit together? What fixes the dynamics? | Next |
 | [24–26](#extend-the-same-rules-beyond-light) | Can those same premises explain composite systems, matter and fields? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
@@ -137,6 +138,8 @@ A fixed continuous finite-time map on connected inputs cannot produce varying ex
 **Notes 23–26.** A successful optical construction is the first part of a theory. Preserve the same physical primitives as the tests become harder. State every additional assumption when it first enters.
 
 ### 23   Reconstruct the quantum state and dynamics
+
+**[Single-system checkpoint, 27 December 2026](StateGeometry/README.md).** A perfect fringe can miss unused directions. One additive periodic control that is independently known to reach every pure balanced state selects three real ball coordinates. This premise needs independent support. [The exact limits](StateGeometry/dial.md) include a clock that reaches the optimal bound in higher dimensions.
 
 **First comparison after Note 22.** Check published alternatives first, especially real, complex and quaternionic two-level systems and generalized probabilistic theories with spherical state spaces. Specify a single preparation, all analyzer probabilities, phase transformations, mixture equivalences and costs in real coordinates. Remove one assumption at a time. If one-system data allow multiple geometries, use composition or reversible interactions only as a new, explicitly logged premise. Keep the detector questions open in parallel.
 

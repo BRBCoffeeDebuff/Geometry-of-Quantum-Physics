@@ -12,6 +12,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[How can a detector settle on a record?](TemporalPaths/record.md)** Note 22 bounds how many trials can remain unresolved and tests a bistable pointer. It can amplify a hidden choice in finite average time. Thermal noise changes the rates, and the starting choice is still an input.
 
+**[Which geometry does a phase dial select?](StateGeometry/README.md)** Note 23A shows why a perfect interference fringe can hide more directions. It gives the best match that one dial can guarantee and a four-trial check of how the dial samples states.
+
 **Start with [What can a shortest path explain?](PhaseGeometry.pdf)** The 12-page research note develops one possible mechanism, tests it on entangled pairs and compares two ways a hidden distance might affect timing. [Related work](RELATED_WORK.md) maps the results to published papers and preprints, including a probability-theory proof of the main converse.
 
 **[Does the geometry simplify the physics?](COMPARISON.md)** This review compares the shortest calculations for the same observable, counts the state coordinates and separates a fixed transfer per cycle from a photon-number measurement.
