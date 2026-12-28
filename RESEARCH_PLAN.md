@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 32Q.** Screen the fermion to boson correspondence and electron-to-wave preparation. Allow an arbitrary extra electron above the sea, with no holes. Determine when one neutral quantum or one chosen temporal mode can result. Keep the original charge reference and make the preparation cost explicit.
+**Current assignment — Note 32R.** Screen time concentration with harmonic weights and trace inequalities for analytic Dirichlet functions. Optimize the unconditional chance of a single wave quantum arriving inside a chosen fraction of one period over every extra electron orbital without holes. Seek an explicit small-window law, test cutoffs and specify a physical time measurement.
 
 ## Progress
 
@@ -183,8 +183,9 @@
 | [32N](Receivers/memory.md) | Can a boundary kick fix the radiated action? | Even with matched clock moments and angular energy, two charge histories give different spectra and full actions after braking. |
 | [32O](Receivers/leviton.md) | What can one phase turn count? | A filled edge gives one net electron. Equal voltage powers permit 0 or 12.96% extra pairs. |
 | [32P](Receivers/ripples.md) | Does one clean electron supply one wave quantum? | The two voltage drives have identical density counts. One quantum has probability at most 1/e. |
-| [32Q](#from-a-wave-to-a-detector-record) | Which electron could make one wave quantum? | Next |
-| [32R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [32Q](Receivers/orbital.md) | Which electron could make one wave quantum? | One rung above the charged ground state guarantees one. Its time distribution is uniform. |
+| [32R](#from-a-wave-to-a-detector-record) | How well can a single wave quantum be timed? | Next |
+| [32S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -545,7 +546,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **One hundred and twenty-fifth decision, 28 December 2026.** [Charge and waves](Receivers/ripples.md) separate on the circle. The fixed electron is compatible with 64% vacuum in the neutral waves. Their passive conversion to light requires a separate interaction.
 
-**Next assignment, 32Q.** Screen the fermion to boson correspondence and electron-to-wave preparation. Allow an arbitrary extra electron above the sea, with no holes. Determine when one neutral quantum or one chosen temporal mode can result. Keep the original charge reference and make the preparation cost explicit.
+**One hundred and twenty-sixth decision, 28 December 2026.** [The special orbital](Receivers/orbital.md) gives one quantum with certainty, given discrete energy selection. Time shaping changes the yield. For eight equal harmonics the exact conditional shape can be supplied on at most 2/9 of launches.
+
+**Simplicity check after 32Q.** The [boundary disk](Receivers/leviton.md) gives a short proof of the minimum-excitation shape. The [electronic ladder](Receivers/orbital.md) gives a simpler one-line explanation of a certain wave quantum once quantum states are supplied. The circle accounts for timing and conserved charge with one set of coordinates, but the exclusion rule, units and readout remain independent inputs. No saving in fundamental postulates or new laboratory discrepancy.
+
+**Next assignment, 32R.** Screen time concentration with harmonic weights and trace inequalities for analytic Dirichlet functions. Optimize the unconditional chance of a single wave quantum arriving inside a chosen fraction of one period over every extra electron orbital without holes. Seek an explicit small-window law, test cutoffs and specify a physical time measurement.
 
 ## Define what light could minimize
 
@@ -996,6 +1001,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[32O · Counting a turn](Receivers/leviton.md)** · A signed area and a stretching cost separate net charge from mean excitation count. Supplying an occupied sea makes the integer possible.
 
 **[32P · Charge versus waves](Receivers/ripples.md)** · The mean voltage fixes the charge. The changing voltage sets the coherent displacements. The matched pulses give identical counts but a phase-sensitive current can tell them apart.
+
+**[32Q · A sure quantum](Receivers/orbital.md)** · One clean electron at a special energy converts exactly under an ideal swap. Every other no-hole orbital has a smaller one-quantum probability. The sure quantum is monochromatic.
 
 ## Decide what survives
 

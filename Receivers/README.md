@@ -144,3 +144,11 @@ Run leviton.py and leviton_plot.py. [Refinement](leviton-step.csv), [finite sea 
 [Proof](ripples-proof.md). Cabart et al. Appendix A, von Delft and Schoeller §§2, 4 and 7. The known coherent voltage rule gives identical joint counts for the matched pulses. The signs differ. One net charge can carry no neutral oscillator quanta. A passive resonant converter is an additional physical assumption.
 
 Run ripples.py and ripples_plot.py. [Amplitudes by grade](ripples-level.csv), [tails](ripples-tail.csv), [refinement and broken signs](ripples-step.csv), [synthetic test](ripples-test.csv). Tolerance $10^{-9}$, seed 3216000. Over .40 silence rejects one fixed in-band quantum with .03 bias and 256 resets at .8 efficiency. Next remove the voltage restriction.
+
+## 32Q · Which extra electron gives one wave quantum?
+
+28 December 2026 UTC · [Source 8c5b481](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/8c5b4814c77d958c1f30a4c0af0b031b638dce17) · [Frozen comparison d2796fe](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d2796febeccae3f08ee6fad48631fb03c11e9362) · [Closest result and search log](orbital-protocol.md) · [Finding, derivation and test](orbital.md) · [Data](orbital-data.csv) · [Solver](orbital.py) · [Plot](orbital_plot.py)
+
+[Proof](orbital-proof.md). Schneider et al. Eq. (3) and Bradley et al. Eqs. (C1)–(C4) already contain the basis change. A single extra electron without original vacancies gives one wave quantum surely only one rung above the charged ground state. For eight equal harmonics the best exact yield is 2/9. A passive converter and a separately selected orbital are inputs.
+
+Run orbital.py and orbital_plot.py. Seed 3217000, tolerance $10^{-8}$. [Hops and cycles](orbital-cycles.csv), [counts](orbital-grades.csv), [independent optima](orbital-target.csv), [synthetic test](orbital-test.csv). With .02 absolute bias and 256 independent grade-two launches, more than .15 two-or-more fundamental counts rejects a guaranteed single. Next allow every spectral shape for a fixed time gate.

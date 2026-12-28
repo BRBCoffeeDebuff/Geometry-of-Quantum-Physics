@@ -433,6 +433,28 @@ For one choice of optics, making a blue pad brightest needs at least one unmatch
 
 **What changed?** We learned how to arrange two measurements that disagree with paying a brightest final pad, even when the incoming field has any history. We gained a test of a proposed law. The quantum prediction remains shorter. The same geometry has not told us why one amount of action arrives or one event becomes permanent.
 
+## 48. What a passing field leaves behind
+
+An electric pulse can leave a lasting [kick](Receivers/memory.md). Make a charge speed up four times, changing only the waits in between. It can finish at the same place, at the same time, with the same speed, and produce the same kick as another history. Even the total radiated energy in each direction can agree. A filter still hears different frequencies. A common brake makes the total wave action finite, and [the two actions differ](Receivers/memory-sky.md). A surface that keeps just the lasting change loses information that a time-resolved record would keep.
+
+## 49. Find a boundary where a turn counts
+
+Give a full row of seats one extra occupant at its upper edge. A vacancy at the other end can pay for it. A driven electronic edge realizes a version of this picture. One turn of a voltage phase counts the **net** addition when lower levels are filled and exclusion holds. [Fill a disk from the boundary phase](Receivers/leviton.md). Its signed area counts the net change. A second number, the cost of stretching its grid, counts both extra occupants and vacancies on average.
+
+![Two phase profiles with the same net change](Receivers/leviton.png)
+
+The clean pulse leaves no vacancy at the upper edge. The other drive has precisely the same power at every voltage frequency, yet can leave two electrons and one vacancy there. The disk makes the distinction visible. The occupied levels and charge unit are still supplied.
+
+## 50. Count the oscillations separately
+
+The added occupant can simply raise the top of the row. Or the row can move in waves. The two drives make [opposite oscillations](Receivers/ripples.md) around the same steady addition. Their wave counts agree. In the example the clean electron has a 64% chance of no density oscillation quanta at all. To obtain light one would still need a converter.
+
+Now select an individual electron [one energy step above the charged ground state](Receivers/orbital.md). There is only one way to spend one step on these oscillations. We get one quantum with certainty. There is a catch. Its intensity is spread evenly around the time circle. A pulse that favors a time needs several frequencies. Their relative phases matter.
+
+![How timing changes the conversion](Receivers/orbital.png)
+
+**What changed?** A steady addition, an oscillation and a time-localized signal are three different demands on a source. The circle makes the bookkeeping simple. So far, our successful example requires quantized matter at the start.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
@@ -448,6 +470,9 @@ For one choice of optics, making a blue pad brightest needs at least one unmatch
 | Can both lamps report? | Given one excitation and silent local vacuum, [both cannot](Absorption/lamps.md) | Input number, local response and the quantum probability law |
 | What can paired field samples reveal? | [Undo the splitter](Absorption/unit.md) and check the shapes of both distributions | A calibrated projection law and the oscillator model for number inference |
 | How much arrives? | [Add two square roots](Receivers/budget.md) to bound the available wave energy. A continuous transfer scales with the wave. The same phase record permits [different sharp payments](Absorption/deposit.md) | A mechanism fixing the quantum scale and the coupling to the instrument |
+| Does electric memory fix wave action? | [Reorder the waits](Receivers/memory.md) and compare spectra | A time-resolved waveform or additional source constraints |
+| Can a phase turn count an electron? | Compare [signed area and stretching](Receivers/leviton.md) on a disk | A filled edge, exclusion, a reservoir and the charge unit |
+| Does one electron make one wave quantum? | [Count the energy steps](Receivers/orbital.md) above the charged ground state | An energy-selected electron and a resonant converter |
 | Can a later choice change a mark already read? | [Test the earlier marginal](Absorption/routes.md) with a later independent switch | A clock, a genuinely closed record and a causal response law |
 | When is the result permanent? | Attempt to erase the record and recover interference | Which systems are accessible and what physically prevents reversal |
 
