@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 31J.** Screen conformal geometry, inverse boundary problems for light and Einstein matter. If an outside observer can send probes across a transparent interior and collect every electromagnetic response, can different distributions of energy still agree on every optical boundary record? Give an explicit regular construction or prove an obstruction under stated energy conditions. Test internal clock data, known local physics, ray arrival times and the full wave response separately. Identify what additional physical datum breaks the ambiguity and whether this teaches anything about action.
+**Current assignment — Note 31K.** Screen quantum electrodynamics in curved spacetime, conformal covariance of the free Maxwell field, trace anomalies and exterior measurements. Can a quantized light probe, entangled reference or photon counting recover the hidden change in 31J? Distinguish a fixed classical geometry from a coherent control of geometries, and the field-strength algebra from stress, backreaction and interactions with massive charges. Bind the claims to concrete input states, a detector model and unconditional records. Decide whether a quantum boundary explanation gains an independent observable or imports it.
 
 ## Progress
 
@@ -150,8 +150,9 @@
 | [31G](Retention/proper.md) | Can proper time supply the local phase test? | Fixed carriers cancel. A work supply evolving with the pair can erase the entire signal. |
 | [31H](Retention/plate.md) | Can a stationary boundary imitate a clock? | Every matched setting can agree on the tested lattice, even with zero added wait. Off-grid shifts can fail silently. |
 | [31I](Retention/shell.md) | Can exterior gravity identify the absorbing layer? | Every split can give the same exterior throughout a pulse. One extra interior clock resolves this two-layer case. |
-| [31J](#from-a-wave-to-a-detector-record) | Can all optical probes together locate the energy? | Next |
-| [31K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [31J](Retention/light.md) | Can every optical wave miss an energy transfer? | Yes in a conformal pair of transparent interiors, even with two additional clock rates fixed. An accelerometer resolves the pair. |
+| [31K](#from-a-wave-to-a-detector-record) | Does quantum light recover the missing geometry? | Next |
+| [31L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -428,7 +429,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Ninety-second decision, 28 December 2026.** [Weighing a receiver from outside](Retention/shell.md) cannot locate its energy even with a full record of the exterior gravitational field. A signal from inside is a different measurement. This classical example leaves the stronger quantum holographic claims open.
 
-**Next assignment, 31J.** Screen conformal geometry, inverse boundary problems for light and Einstein matter. If an outside observer can send probes across a transparent interior and collect every electromagnetic response, can different distributions of energy still agree on every optical boundary record? Give an explicit regular construction or prove an obstruction under stated energy conditions. Test internal clock data, known local physics, ray arrival times and the full wave response separately. Identify what additional physical datum breaks the ambiguity and whether this teaches anything about action.
+**Ninety-third decision, 28 December 2026.** [The optical record](Retention/light.md) misses a conformal degree of freedom. Einstein matter subject only to the dominant energy condition permits opposite internal fluxes with identical test-field responses. Pressure isotropy and matching constrain the static problem. No claim about all quantum boundary data follows.
+
+**Next assignment, 31K.** Screen quantum electrodynamics in curved spacetime, conformal covariance of the free Maxwell field, trace anomalies and exterior measurements. Can a quantized light probe, entangled reference or photon counting recover the hidden change in 31J? Distinguish a fixed classical geometry from a coherent control of geometries, and the field-strength algebra from stress, backreaction and interactions with massive charges. Bind the claims to concrete input states, a detector model and unconditional records. Decide whether a quantum boundary explanation gains an independent observable or imports it.
 
 ## Define what light could minimize
 
@@ -813,6 +816,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[31H · A clock reading without a wait](Retention/plate.md)** A stationary boundary can report a correlation between energy and phase. The full matched scan cannot certify a lapse of time. Changing the physical hold separately breaks the ambiguity in this example.
 
 **[31I · Two layers with identical exterior gravity](Retention/shell.md)** A classical stress and flux calculation permits an arbitrary local share with unchanged exterior history. Redshift and binding prevent adding local readings directly. A central clock distinguishes the two known layers.
+
+**[31J · Active optical probes](Retention/light.md)** A conformal change in a material region can redistribute energy while preserving every exterior Maxwell test-field reading. The optical record and local time at two points are insufficient. A measurement of the support force at the marked surface supplies a missing spatial derivative.
 
 ## Decide what survives
 

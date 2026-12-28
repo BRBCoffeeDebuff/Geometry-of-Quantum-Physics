@@ -243,6 +243,16 @@ The way to tell is to keep the phase setting unchanged and remove the wait from 
 
 **What this teaches about a boundary.** A surface can preserve a relationship between two waves even when either side read alone loses it. Reconstructing that relationship is useful. To reconstruct the history that caused it, we need an independent change of apparatus or an additional law.
 
+## 21. What would gravity tell a surrounding observer?
+
+In [a spherical receiver with two nested layers](Retention/shell.md), we can arrange the same pulse and the same outside gravity at every instant while changing which layer keeps the energy. A clock signal sent from the empty center distinguishes the two cases. That signal brings information from inside the receiver.
+
+Now let us go further. Make a [different body transparent](Retention/light.md). Send light through from every direction and collect the waves, including the phases. We can change the scales of space and time together inside the body so that the waves still agree. Even the clock at the center and another on a marked sphere can agree while energy crosses that sphere in opposite directions.
+
+What changed in the body? The radial and sideways pressures are allowed to differ. If the material is instead a static fluid with equal pressure in every direction, a known optical geometry and a smooth match to the exterior fix this remaining scale. Knowing the matter law can supply information the light alone was missing.
+
+**Simplicity check.** The cancellation of a common scale in distance divided by time is a useful picture. Maxwell's equations show why the picture also works for a full wave. Neither gives the detector's energy balance without additional physics. A quantum boundary description may involve measurements well beyond an optical hologram.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
