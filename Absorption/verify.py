@@ -30,7 +30,8 @@ def main():
                        "fixed.py", "fixed_plot.py",
                        "bands.py", "bands_plot.py",
                        "span.py", "span_plot.py",
-                       "split.py", "split_plot.py"):
+                       "split.py", "split_plot.py",
+                       "roll.py", "roll_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 30G.** Screen pulse shaping, stability of optimal unambiguous measurements and continuous reference frames. Round the sharp spectral edges while preserving the same two orthogonal arrival times and the energy accounting. Ask whether the need for non-atomic weight survives and how the attainable success changes. Distinguish the width of the occupied band from the spacing that fixes the orthogonal delay. Prefer a calibrated observable that tolerates occasional wrong answers.
+**Current assignment — Note 30H.** Screen dispersion cancellation, mixed-state discrimination and time measurements with a quantum reference. Keep one stationary reader and let the pulse acquire an unknown quadratic spectral phase during flight. Demand a correct label or blank for every coefficient in an interval. Compare discrete and continuous clock preparations, and distinguish a continuum of possible dispersions from a finite calibration grid. Keep the same arrival delay, sharp payment and all energy stores.
 
 ## Progress
 
@@ -121,8 +121,9 @@
 | [30D](Absorption/bands.md) | Where does the pulse bandwidth go? | The same arrival statistics can hide a sharp or a spread-out payment. A continuous input needs a matching output. |
 | [30E](Absorption/span.md) | Which clock best reads a flat band? | Through half a bandwidth two levels suffice. Beyond it three can beat every pair. |
 | [30F](Absorption/split.md) | Can a finite clock win exactly above half a bandwidth? | None wins from just over half through one bandwidth. At 0.75, 257 levels come within 10 reports per million. |
-| [30G](#from-a-wave-to-a-detector-record) | Is the need for a continuous component an artifact of abrupt spectral edges? | Next |
-| [30H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [30G](Absorption/roll.md) | Do rounded spectral edges still require a continuous clock component? | No. At fixed orthogonal delay a full raised cosine needs exactly three energies in the tested range. |
+| [30H](#from-a-wave-to-a-detector-record) | Can the surface read arrival time without knowing the dispersion? | Next |
+| [30I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -329,7 +330,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 30F.** [The window of phase arrows](ONE_PULSE.md#9-account-for-the-colors-between-the-lines) reduces the best error-free rate to one integrated length. A flat pulse, one delay and the initial clock span define the ideal comparison. A clock with d fixed levels has d minus one independent populations after phase alignment. The required coherent measurement and the outgoing spectrum are still apparatus inputs. The 257 probabilities are a calculated design, with no parameters fitted to observed labels. The geometric proof simplifies an optimization inside ordinary quantum theory. Deriving the probabilities, the action scale and the commitment to one mark still requires something more. Exact optimality has limited experimental value when a finite design comes within ten reports per million and a zero-error rule fails routine classification uncertainty.
 
-**Next assignment, 30G.** Screen pulse shaping, stability of optimal unambiguous measurements and continuous reference frames. Round the sharp spectral edges while preserving the same two orthogonal arrival times and the energy accounting. Ask whether the need for non-atomic weight survives and how the attainable success changes. Distinguish the width of the occupied band from the spacing that fixes the orthogonal delay. Prefer a calibrated observable that tolerates occasional wrong answers.
+**Sixty-fourth decision, 28 December 2026.** [Changing the pulse shape](Absorption/roll.md) reverses the claim about an exact optimum on discrete energies. A calibrated three-level reference suffices at span .75. The spectrum is twice as wide at the same mean and delay. The shape and reference coherence are separate resources.
+
+**Next assignment, 30H.** Screen dispersion cancellation, mixed-state discrimination and time measurements with a quantum reference. Keep one stationary reader and let the pulse acquire an unknown quadratic spectral phase during flight. Demand a correct label or blank for every coefficient in an interval. Compare discrete and continuous clock preparations, and distinguish a continuum of possible dispersions from a finite calibration grid. Keep the same arrival delay, sharp payment and all energy stores.
 
 ## Define what light could minimize
 
@@ -656,6 +659,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[30E · The clock preparation](Absorption/span.md)** gives a decision rule from phase arrows in each matched total and proves an exact threshold for the sufficiency of two energies. This uses orthogonal delays of a prescribed flat pulse and allows a blank report.
 
 **[30F · What finiteness costs](Absorption/split.md)** separates exact attainment from experimental resolution. No finite or purely atomic preparation is optimal in the proven interval. The 257-site design at three quarters of a bandwidth leaves less than ten additional reports per million launches available even to an unrestricted clock. A physically finite test would require an independent bound on the resources allowed.
+
+**[30G · The edge matters](Absorption/roll.md)** uses standard Nyquist shaping and a continuous inequality to compare clocks. A rounded pulse can favor a finite preparation even where the same arrival times with a flat spectrum exclude it. The sharp energy payment was specified separately.
 
 ## Decide what survives
 

@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [How close can a finite clock come?](Absorption/split.md) · At a span of three quarters of the pulse bandwidth no discrete clock is exactly optimal. A 257-level design comes within ten correct reports per million launches.
+**Current finding** · [Three clock energies suffice for a rounded pulse](Absorption/roll.md) · At a fixed delay and clock span the optimum changes from about 58.22% to 66.00% correct with no mistakes. The rounded signal occupies twice the bandwidth.
 
 | Read the absorption studies | What to look for |
 |---|---|
@@ -14,6 +14,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [30D · Where does the pulse bandwidth go?](Absorption/bands.md) | The same arrival statistics can hide a sharp or a spread-out payment. A continuous input needs a matching output. |
 | [30E · Which clock best reads a flat band?](Absorption/span.md) | Through half a bandwidth two levels suffice. Beyond it three can beat every pair. |
 | [30F · Can a finite clock win exactly above half a bandwidth?](Absorption/split.md) | None wins from just over half through one bandwidth. At 0.75, 257 levels come within 10 reports per million. |
+| [30G · Do rounded spectral edges still require a continuous clock component?](Absorption/roll.md) | No. At fixed orthogonal delay a full raised cosine needs exactly three energies in the tested range. |
 
 | Read the phase and energy studies | What to look for |
 |---|---|
