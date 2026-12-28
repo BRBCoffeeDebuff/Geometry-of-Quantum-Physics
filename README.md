@@ -92,6 +92,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Let the detector clock run](WaveHistory/arrival.md)** Two pulses agree on every instantaneous polarization reading. The [same two delays](WaveHistory/arrival.png) move their average arrivals 7.63 ps apart in the worked example.
 
+**[How many clock readings describe a pulse?](WaveHistory/lag.md)** With four input slots and three available delay steps, sixteen mean readings are necessary and sufficient for arbitrary mixtures. [Two histograms](WaveHistory/lag.png) show how the same means can hide a 50-point difference.
+
 **Start with [What can a shortest path explain?](PhaseGeometry.pdf)** The 12-page research note develops one possible mechanism, tests it on entangled pairs and compares two ways a hidden distance might affect timing. [Related work](RELATED_WORK.md) maps the results to published papers and preprints, including a probability-theory proof of the main converse.
 
 **[Does the geometry simplify the physics?](COMPARISON.md)** This review compares the shortest calculations for the same observable, counts the state coordinates and separates a fixed transfer per cycle from a photon-number measurement.

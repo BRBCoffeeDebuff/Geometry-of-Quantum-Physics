@@ -26,6 +26,11 @@ The minimum can see every intermediate phase of the retained field. Even with th
 * **Conditional limit.** With strictly forward propagation, a free clock and complete internal state at fixed guide position, a regular positive length with attained interior optima reduces to 27B under reversible composition. A hard speed constraint and a prescribed internal endpoint change that premise. Perlick Theorem 4.2 addresses lightlike rays. Gordon and Kogelnik §5 gives the ordinary mean-delay formalism.
 * **Matched-input failure.** Identical time-resolved polarization, fixed polarization spectra and carrier polarization still permit a 0.76306 RMS-width mean shift. The input chirps are detectable by additional spectral polarization measurements. [Matched inputs](arrival-input.csv) · [Controls](arrival-cases.csv) · [Refinement](arrival-refine.csv) · [Profiles](arrival-profiles.csv) · [Counts](arrival-counts.csv) · [Intervals](arrival-test.csv) · [Code](arrival.py) · [Plot](arrival_plot.py). Tolerance $10^{-9}$, seed 270300, 20,000 launches per sign, assumed bias 0.01 width per mean. Disjoint simultaneous 99% intervals in simulation. Classical and quantum envelopes agree.
 
+**27D · Exact mean-only count, 28 December 2026 UTC.** [Explanation](lag.md) · [Screen and protocol from 37f8e31](lag-protocol.md) · [Proof](lag-proof.md) · [Independent checks](lag-test.md) · [Figure](lag.png).
+
+* **Conditional theorem.** For arbitrary mixtures on $N$ times and two polarizations, stationary rotations and integer delays with sum at most $D\ge1$ need exactly $\mathbf1_{N>1}+3+6\min(N-1,D-1)$ scalar mean settings to predict every mean. This uses established integrated Stokes correlations and the observable-span principle of Peruzzo et al. Prop. 11. The count relies on the allowed readout. Equal means can conceal a half-unit probability difference in one bin. [Exact signs](lag-pairs.csv) · [Hidden correlation](lag-invisible.csv) · [Histograms](lag-shapes.csv).
+* **Checks.** [Code](lag.py) · [Ranks](lag-rank.csv) · [Holdouts](lag-holdout.csv) · [All counts](lag-counts.csv) · [Contrast](lag-test.csv) · [Plot](lag_plot.py). Seeds 270400–270403. Rank threshold $10^{-9}$, tolerance $10^{-10}$. Four input slots and three added steps require sixteen means. One synthetic contrast of −0.00615 slot falls inside ±0.12938 at 99% under the stated bias. No evidence for a shortest route or event law.
+
 ## Reproduction
 
 Use a disposable checkout with Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 and Matplotlib 3.10.8. From the repository root run
@@ -41,9 +46,11 @@ python3 -B WaveHistory/cuts.py
 python3 -B WaveHistory/cuts_plot.py
 python3 -B WaveHistory/arrival.py
 python3 -B WaveHistory/arrival_plot.py
+python3 -B WaveHistory/lag.py
+python3 -B WaveHistory/lag_plot.py
 git diff --stat -- WaveHistory
 ~~~
 
 The scripts rewrite only this directory's generated tables and figure. Use the same numerical libraries for byte comparisons and leave assertions enabled.
 
-**Next step.** Which information at the cut is exactly sufficient for the mean under every lossless time-invariant guide? Screen polarization tomography, delay operators and the converse before trying to reconstruct it with clock measurements.
+**Next step.** Test the continuous counterpart, with and without a bound on differential delay. Separate what can be learned from smooth spectral delays, finite observations and ideal access to a whole interval.
