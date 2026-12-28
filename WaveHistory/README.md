@@ -21,6 +21,7 @@ Imagine a wheel that advances as light arrives. One turn and a random starting a
 | [27I · Can a bigger store always catch up?](clusters.md) | A long enough pulse tests each fixed capacity under explicit timing and spectral assumptions. | [Many marks](clusters-proof.md) |
 | [27J · Can resonance fix one energy step?](resonance.md) | Three pushes bound continuous readout. Rounding defeats the inference. | [Energy increments](resonance-proof.md) |
 | [27K · Can an untrusted meter repeat an energy label?](repeat.md) | An arbitrary plane response faces a calibration test. A remote radius can store a tag. | [Repeated labels](repeat-proof.md) |
+| [27L · Can one random projection test an entire plane?](shadow.md) | Exact distance 0.1080 at 95% survival and zero through half survival. | [Closest classical projection](shadow-proof.md) |
 
 **Evidence.** These are conditional mathematics and synthetic tests. The [current plan](../RESEARCH_PLAN.md) separates experimental requirements from the established results. No test above establishes a universal action unit, an extra direction of time or a deviation from quantum mechanics.
 
@@ -82,6 +83,11 @@ Imagine a wheel that advances as light arrives. One turn and a random starting a
 * **Conditional converse and finite test.** Exact full-plane calibration forces a point reference by Cramér's theorem. The resulting one-count bound is known from Rivas and Luis Eq. 3.5. A finite protocol allows an arbitrary stationary meter on the oscillator plane and a Gaussian reference of unknown width. A random displacement makes uniform interpolation possible. Extra memory or a very large reset defeats the comparison.
 * **Simulation.** [Code](repeat.py) · [Zero tests](repeat-zero.csv) · [Response](repeat-grid.csv) · [Interpolation](repeat-mesh.csv) · [Independent integral](repeat-integral.csv) · [Joint counts](repeat-joint.csv) · [Scores](repeat-test.csv) · [Power](repeat-design.csv) · [Plot](repeat_plot.py). Seed 271100, deterministic tolerance $10^{-8}$. Joint outcomes at 20,000 launches require at least 8.50% large one-labeled resets in the calibrated classical model at simultaneous 99% coverage. No upper limit on such resets was measured.
 
+**27L · 28 December 2026 UTC.** [Reader](shadow.md) · [Search and protocol from 5e427df](shadow-protocol.md) · [Proof](shadow-proof.md) · [Instrument](shadow-test.md) · [Figure](shadow.png) · [Frozen e5e52c6](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e5e52c62628a56d365264345b593454b59917d8e)
+
+* **Conditional theorem.** With a fresh uniform angle, a linear quadrature and arbitrary positive planar states, one surviving excitation mixed with vacuum has an exact best classical approximation. Its [total variation distance](shadow-effect.csv) is 0.1080133 at survival 0.95 and vanishes through 0.5. Semenov and Klimov Eqs. 15–16 give the general score inequality. Here a bounded score and an exterior radial distribution saturate both bounds. Two axes, an early angle leak or a nonlinear contextual readout block the inference. Ordinary quantum theory supplies the state, scale and loss law.
+* **Verification.** [Code](shadow.py) · [Plot](shadow_plot.py) · [Circular averages](shadow-angle.csv) · [Densities](shadow-curves.csv) · [Linear optimization](shadow-linear.csv) · [Trials](shadow-test.csv) · [Histograms](shadow-data.csv) · [Precision](shadow-precision.csv) · [Radius check](shadow-reset.csv). Deterministic tolerance $10^{-8}$. Seed 271200. One 99% criterion with 0.01 readout error and 0.0015 unconditional exceptions. Synthetic mean 0.03833 exceeds 0.00427 at 300,000 launches. This comparison removes the previous reset bound and meter calibrations at the cost of a calibrated linear readout.
+
 **Clean replay · 28 December 2026 UTC.** At [a2d1c9c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a2d1c9c697f4aa28586a5c12092746f3b1794331) a disposable export reproduced all 47 tables and eight figures byte for byte, including sensitivity and negative controls. Local links passed. The earlier routing verifier checked 179,200 joint rows, 24 summaries, 36 canonical cases and the four baseline file digests.
 
 **Full replay through 27I · 28 December 2026 UTC.** The [nine-study source](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1a950ae07aecd54b043d1c25b217247668ca07fe) reproduced all 52 tables and nine figures byte for byte using the new [temporary-directory verifier](verify.py). No input tables or plots were copied into the replay.
@@ -124,9 +130,11 @@ python3 -B WaveHistory/resonance.py
 python3 -B WaveHistory/resonance_plot.py
 python3 -B WaveHistory/repeat.py
 python3 -B WaveHistory/repeat_plot.py
+python3 -B WaveHistory/shadow.py
+python3 -B WaveHistory/shadow_plot.py
 git diff --stat -- WaveHistory
 ~~~
 
 The scripts rewrite only this directory's generated tables and figures. Use the same numerical libraries for byte comparisons and leave assertions enabled.
 
-**Next step.** Study a randomly rotated linear probe of the post-measurement motion. First check Wigner negativity tests and determine whether the probe alone could make the calibration program unnecessary.
+**Next step.** Screen finite phase tests. Determine whether a small set of axes survives arbitrary hidden orientations and instrumental errors.

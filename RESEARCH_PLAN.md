@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 27L.** Screen direct phase-space and homodyne tests. Bound large resets from random projections, then test if those projections alone can settle the question.
+**Current assignment — Note 27M.** Screen finite-angle projection tests. Seek a small set of settings with a provable classical limit under arbitrary orientations and realistic errors.
 
 ## Progress
 
@@ -64,8 +64,9 @@
 | [27I](WaveHistory/clusters.md) | Can one fixed store survive increasing occupation? | Conditional impossibility for long narrowband pulses. Ordinary semiclassical counting also succeeds. |
 | [27J](WaveHistory/resonance.md) | Can resonance fix one energy step? | Three pushes bound continuous readout. Rounding defeats the inference. |
 | [27K](WaveHistory/repeat.md) | Can an untrusted meter repeat an energy label? | An arbitrary plane response faces a calibration test. A remote radius can store a tag. |
-| [27L](#from-a-wave-to-a-detector-record) | Can one linear probe replace the two apparatus checks? | Next |
-| [27M onward](#from-a-wave-to-a-detector-record) | What can a physical measurement store besides a phase-space coordinate? | Planned |
+| [27L](WaveHistory/shadow.md) | Can one random projection test an entire plane? | Exact distance 0.1080 at 95% survival and zero through half survival. |
+| [27M](#from-a-wave-to-a-detector-record) | Can a few fixed phases suffice? | Next |
+| [27N onward](#from-a-wave-to-a-detector-record) | What state or detector geometry can supply the missing measurement law? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -340,6 +341,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[27J · Energy increments](WaveHistory/resonance.md)** A classical harmonic mode absorbs continuously even at exact resonance. The quarter-step comparison uses a calibrated candidate unit and analog readout. A rounded meter or information about the push defeats the inference.
 
 **[27K · Repeated labels](WaveHistory/repeat.md)** The large-reset loophole has a lower bound under the stated one-coordinate assumptions. A linear probe could check it, but if that probe alone suffices we should simplify the protocol.
+
+**[27L · Closest classical projection](WaveHistory/shadow.md)** A fresh random phase and a linear readout replace the second meter and its calibrations. This excludes positive planar projections for the target distribution above half survival. It uses the quantum source law and leaves general detector models open.
 
 ## Decide what survives
 
