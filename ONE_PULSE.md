@@ -1,6 +1,6 @@
 # One pulse, two possible times, one detector record
 
-[Research plan](RESEARCH_PLAN.md) · [All studies](README.md) · [Phase and energy](LoopPhase/README.md) · [Absorption](Absorption/README.md)
+[Research plan](RESEARCH_PLAN.md) · [All studies](README.md) · [Phase and energy](LoopPhase/README.md) · [Absorption](Absorption/README.md) · [What the pad kept](Retention/README.md)
 
 Imagine a pulse that can reach an apparatus early or late. A recording surface may keep a trace of its arrival. A controlled delay then brings the two alternatives together. One detector lights up when the waves reinforce each other, the other when their relative sign is reversed.
 
@@ -196,6 +196,38 @@ Now switch to two lamps on fresh launches. A switch can remember where the excit
 Imagine three sealed boxes. One thermometer reads the pad. A second also senses a chamber where all the light actually ends up. In the third box a battery heats the pad while the light escapes. [All the readings can agree](Retention/pad.md). Two small changes in the experiment matter. Heat the other chamber with the pad cold. Independently check the energy supplied by all the controls.
 
 If the boundary and meter really are as assumed, a passing pair of experiments can bound the chance of one excitation overall **and** substantial energy on the marked pad. The guarantee in the worked example is over 41.7%. It allows energy to go elsewhere too. Ordinary probability gives a stronger guarantee when the thermometer responds only to energy. A geometric argument with two wave directions handles readers sensitive to phase.
+
+## 17. Can all the paths arrive while the meter stays dark?
+
+Split a pulse and delay one copy by one beat. At one exit we subtract the copies. At the other we add them. A single measured projection of a holographic surface can be blind to a wave even if we wait long enough for every route to reach it.
+
+There is one catch. The first beat has nothing to cancel it. For [a pulse three beats long](Retention/gate.md), the difference port must see at least 4.95% by the end of the third beat and 14.64% if we also wait for the final echo. Now allow [one extra flash before and one after](Retention/tails.md). Five equal flashes cancel exactly in all four comparisons involving the middle three. We can catch the failure by checking both outside times. Measuring both exits throughout is simpler when that is possible.
+
+**A map of the routes tells us when to look. A description of the measurement tells us which part of the wave we can see.**
+
+## 18. Which clock should turn?
+
+On a successful capture suppose the lamp keeps .985 of a unit and the rest gets away. An [escape alarm](Retention/escape.md) with a threshold of .04 can miss that loss on every trial. If a clock advances the whole box, including the escaping energy, the total still turns at the rate for one unit.
+
+Imagine advancing just the pad in one alternative of an interference experiment. Let a reference turn at the rate for one unit in the other. After 50 cycles the pad is three quarters of a turn behind. A 2% loss, on the other hand, would put it exactly one turn behind. [One fixed waiting time can be misleading](Retention/advance.md).
+
+![The heights of points around a semicircle give the probabilities for selecting 99 different interrogation times.](Retention/menu.png)
+
+Use a semicircle to choose one of 99 possible delays. The [finite clock proof](Retention/menu.md) explains the rule. The test works on the portion of the state where one total unit is available. No launch needs to be discarded. A separate measurement is responsible for establishing how much of that portion is present.
+
+### What each proposed check would establish
+
+All percentages below are conservative limits **if the stated tests pass**. They refer to the model's probability per launch. They are neither experimental measurements nor probabilities that the underlying laws are true.
+
+| Check | Conditional lower guarantee | Essential physical premise |
+|---|---|---|
+| [Two field readings](Absorption/unit.md) | Over 62.6% with one excitation in the reconstructed signal and none in the spare | Quantum oscillators, calibrated gains and matched projections |
+| [Pad thermometer and field test](Retention/pad.md) | Over 41.7% with one unit total and at least .90 reference units on the marked pad | A closed balance and a uniform bound on false meter responses |
+| [Exit alarm and field test](Retention/escape.md) | Over 49.8% with one unit total and at least 90% retained there | Separate site balances and complete collection of losses |
+| [Continuous clock by itself](Retention/advance.md) | Over 87% with one flag and marked pad energy within 1% of a step, whatever the source | Controlled additional evolution of that pad and an independent continuous delay |
+| [Finite clock and field test](Retention/menu.md) | Over 49.1% with one unit total and more than 99% retained there | A closed balance and coherent, calibrated action on the marked pad |
+
+The numbers answer different questions. A lamp can pass the continuous clock test while drawing all its energy from a battery. The common unresolved question is why we can turn the phase of a small part of the receiver by a known amount. A genuine elapsed-time difference would have to belong to the receiver or a clock with mass. A vacuum light ray has zero proper time along its path.
 
 ## What the geometry has earned
 

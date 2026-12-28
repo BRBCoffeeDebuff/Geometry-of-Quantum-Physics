@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A two-path deadline](Retention/gate.md) determines how much light one meter must see if the pulse fits within a known interval. The same surface can be completely dark for two independently prepared inputs. These are wave calculations and simulations.
+**Current finding** · [A local clock can reveal energy a whole-receiver clock misses](Retention/advance.md). A [finite schedule](Retention/menu.md) suffices for a 1% test on a certified single-energy sector. Coherent control of the pad and the relation between energy and phase are still assumptions. The results are analytical and simulated.
 
 | Read the retention studies | What to look for |
 |---|---|
@@ -13,6 +13,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [31C · Can pulses outside the window hide what is inside?](Retention/tails.md) | Two extra equal flashes suffice for three central ones. A weighted test survives if both ends are checked. |
 | [31D · Can one escape alarm check the marked pad?](Retention/escape.md) | An independent random choice can bound substantial retention under local conservation. A small loss remains invisible. |
 | [31E · How long should a clock advance the marked pad?](Retention/advance.md) | A 50-cycle upper limit is sharp for a uniform 1% check in one interrogation. A common clock can miss every loss. |
+| [31F · Can a finite set of clock times suffice?](Retention/menu.md) | Yes for the one-unit part. A half-period clock needs a latest setting at tick 99 for the ideal 1% check. |
 
 | Read the absorption studies | What to look for |
 |---|---|
