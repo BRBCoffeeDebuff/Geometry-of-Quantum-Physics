@@ -565,6 +565,10 @@ The [stretched sheet, the running memory and the overlap of two bell curves](Act
 
 Let the receiver write down the best possible early reading. Can it keep that paper and still make the best possible late reading on the same pulse? In the [two-part example](ActionScale/retain.md) it can keep at most **95.10%** of the late information. The turn of the early waveform overlaps what the late reading needs. Removing that direction gives the best compatible result. Measuring a fresh pulse each time hides this cost.
 
+## 68. Check what the source has to do
+
+Two triangular peaks separated by a narrow dip can make the two readings harder to combine. [Seven proposed pulses](ActionScale/tent.md) all fail at least one requirement. Those that give enough separation demand too large a peak field. The time between the two parts is already marked by a clock. Why require a dip at all?
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

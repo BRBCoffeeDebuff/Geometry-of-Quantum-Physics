@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 33M.** Screen temporal concentration, finite Carleman operators and physical pulse synthesis. Can a fixed two-lobe shape force a useful gap for the same calibrated two-response test? Account for mean field energy, temporal support and the preparation tail. Preserve the failed parabolic case as the baseline.
+**Current assignment — Note 33N.** Screen the resource cost of a vanishing-width notch. Remove the imposed zero at the early deadline and check a single continuous template against the unchanged source and response tests. Evaluate whether actually measuring the early observable adds another resource requirement.
 
 ## Progress
 
@@ -205,8 +205,9 @@
 | [33J](ActionScale/ceiling.md) | What does finite phase tolerance allow? | With half a unit in the past, .05 tolerance permits .13293 on one pulse and .5 on another. |
 | [33K](ActionScale/overlap.md) | What can a distance between two pasts tell us? | For coherent light it fixes the smallest overlap of the record distributions. One permitted field measurement attains it. |
 | [33L](ActionScale/retain.md) | Can one record attain both time limits? | For equal lobes, keeping all early information leaves at most 95.10% of the separate late optimum. The proposed symmetric test lacks precision. |
-| [33M](#from-a-wave-to-a-detector-record) | Can we enlarge the conflict without an unbounded field cost? | Next |
-| [33N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [33M](ActionScale/tent.md) | Can a narrower dip make the readings incompatible enough? | All seven designs fail either the planned response margin or the source peak limit. |
+| [33N](#from-a-wave-to-a-detector-record) | Do we need two separate peaks at all? | Next |
+| [33O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -641,7 +642,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 33L.** For one coherent amplitude and two deadlines, an ordinary real projection gives the exact cost of preserving the first optimum. Quantum commutation supplies the compatibility rule. Classical Gaussian noise matches the one-time data but assuming all readings coexist changes the two-time prediction. The first instrument design lacks the precision needed.
 
-**Next assignment, 33M.** Screen temporal concentration, finite Carleman operators and physical pulse synthesis. Can a fixed two-lobe shape force a useful gap for the same calibrated two-response test? Account for mean field energy, temporal support and the preparation tail. Preserve the failed parabolic case as the baseline.
+**One hundred and forty-eighth decision, 28 December 2026.** [Keep the source failure](ActionScale/tent.md). Bringing the lobes closer helps the sensitivity comparison but generates a growing peak in the voltage.
+
+**Simplicity check after 33M.** The seven calculations add a shape coordinate and two source caps. Retain the failure as a resource check. None supports a new physical law.
+
+**Next assignment, 33N.** Screen the resource cost of a vanishing-width notch. Remove the imposed zero at the early deadline and check a single continuous template against the unchanged source and response tests. Evaluate whether actually measuring the early observable adds another resource requirement.
 
 ## Define what light could minimize
 
@@ -1136,6 +1141,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[33K · Three ways to compute one overlap](ActionScale/overlap.md)** joins harmonic extension, a causal memory and optimal coherent-state measurement. The result depends on a known probe family and a choice of deadline.
 
 **[33L · Two readings on the same pulse](ActionScale/retain.md)** separates one-deadline overlap from a whole retained record. The classical jointly Gaussian model and the quantum field differ in what can be recorded together.
+
+**[33M · Source limits](ActionScale/tent.md)** preserves a near miss. The clock divides the waveform into two histories even when the field never turns off at the deadline.
 
 ## Decide what survives
 

@@ -112,3 +112,11 @@ Run overlap.py and overlap_plot.py, deterministic. Compare [voltage Gram matrix]
 [Proof](retain-proof.md). Lu and Wang Eqs. (5)–(6) bound two normalized information losses. The two effective amplitude directions result here from causality. Projecting the incompatible component into the later past gives an attainable .951014 total fraction after retaining perfect early information. Assumes coherent displacement, a common one-copy record, regular scores and ideal accessible field measurements.
 
 Run retain.py and retain_plot.py, deterministic. [Grid](retain-grid.csv), [tail](retain-tail.csv), [constrained direction](retain-mode.csv), [illustration](retain-wave.csv) and [bounds](retain-limit.csv) meet the $10^{-5}$ primary target. The [Gaussian design](retain-test.csv) fails to separate the balanced predictions at guaranteed .007 response accuracy. Its primary pair requires 630,356 launches. Next change the shape under a stated resource constraint.
+
+## 33M · Test the source as well as the record
+
+28 December 2026 UTC · [Source 13820da](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/13820da267a72015e9efd1f924792b21bca653ff) · [Frozen comparison d29b8de](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d29b8de86518f81c9bdc6b9088aacc8bc8813288) · [Closest result and search log](tent-protocol.md) · [Finding, derivation and test](tent.md) · [Data](tent-data.csv) · [Solver](tent.py) · [Plot](tent_plot.py)
+
+Negative design result. Bertola et al. Theorems 3.10, 3.12 and 3.15 motivate adjacent interval transfer. The [parabolic baseline](tent-reference.csv) and all seven specified triangular pairs fail either the guaranteed sensitivity gap or the unit-source peak constraint. The primary response cutoff .99372 is too high to guarantee rejection with .007 errors. No exclusion of all possible profiles.
+
+Run tent.py and tent_plot.py, deterministic. Compare [grids](tent-grid.csv) and [source waveform](tent-wave.csv). Direct overlap and time-domain energy agree with the analytic kernels to $10^{-5}$. Next allow a continuous nonzero center and distinguish the energy of a narrowing dip from that of the undipped waveform.

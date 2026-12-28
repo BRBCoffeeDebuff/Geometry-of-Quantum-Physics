@@ -20,6 +20,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [33J · What does finite phase tolerance allow?](ActionScale/ceiling.md) | With half a unit in the past, .05 tolerance permits .13293 on one pulse and .5 on another. |
 | [33K · What can a distance between two pasts tell us?](ActionScale/overlap.md) | For coherent light it fixes the smallest overlap of the record distributions. One permitted field measurement attains it. |
 | [33L · Can one record attain both time limits?](ActionScale/retain.md) | For equal lobes, keeping all early information leaves at most 95.10% of the separate late optimum. The proposed symmetric test lacks precision. |
+| [33M · Can a narrower dip make the readings incompatible enough?](ActionScale/tent.md) | All seven designs fail either the planned response margin or the source peak limit. |
 
 | Read the receiver studies | What to look for |
 |---|---|

@@ -35,7 +35,8 @@ def main():
                        "blind.py", "blind_plot.py",
                        "ceiling.py", "ceiling_plot.py",
                        "overlap.py", "overlap_plot.py",
-                       "retain.py", "retain_plot.py"):
+                       "retain.py", "retain_plot.py",
+                       "tent.py", "tent_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))
