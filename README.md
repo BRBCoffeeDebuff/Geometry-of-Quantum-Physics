@@ -96,6 +96,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[When can a hidden phase change arrival?](WaveHistory/range.md)** For a pair twelve widths apart, [every short delay guide](WaveHistory/range.png) in the tested class gives a change below 0.000160 widths. A longer control yields a whole width.
 
+**[Can halving a pulse explain the probability of a click?](WaveHistory/halves.md)** A biased detector can repeat its rule inside either half. [One more check](WaveHistory/halves.png) can expose it. The proof still needs one mark per launch.
+
 **Start with [What can a shortest path explain?](PhaseGeometry.pdf)** The 12-page research note develops one possible mechanism, tests it on entangled pairs and compares two ways a hidden distance might affect timing. [Related work](RELATED_WORK.md) maps the results to published papers and preprints, including a probability-theory proof of the main converse.
 
 **[Does the geometry simplify the physics?](COMPARISON.md)** This review compares the shortest calculations for the same observable, counts the state coordinates and separates a fixed transfer per cycle from a photon-number measurement.

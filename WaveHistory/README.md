@@ -36,6 +36,11 @@ The minimum can see every intermediate phase of the retained field. Even with th
 * **Conditional equivalence.** For bounded relative delays, a bypass mean and integrated polarization correlations out to that lag determine exactly all tested means. With scalar resonant filters one also needs the spectral intensity for general mixtures. One-sided spectra imply exact analytic uniqueness, using the reflection argument of Hegerfeldt Eqs. 7–8. No stable extrapolation to arbitrary distances follows.
 * **Precision counterexample.** At separation twelve widths the sign contrast is below 0.000160 for every pure-delay guide spending four widths, yet a longer control gives one full width. [Bound](range-bounds.csv) · [All tests](range-guides.csv) · [Resolution](range-refine.csv) · [Scalar filter](range-scalar.csv) · [Counts](range-counts.csv) · [Decisions](range-test.csv) · [Code](range_clock.py) · [Plot](range_plot.py). Seeds 270500–270501. Mean tolerance $10^{-8}$. Simulated short comparison unresolved, long comparison separated at family coverage 99% under a 0.01 width bias allowance. No choice of a single timestamp follows.
 
+**27F · 28 December 2026 UTC.** [Source 2e910c8, de Rham Eq. 1 in Kawamura and frozen tests](halves-protocol.md) · [Protocol commit](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/0b95ee7ffa168f174a9b131c8fc380d30f0422b1) · [Reader's account](halves.md) · [Proof](halves-proof.md) · [Figure](halves.png)
+
+* **Counterexample and conditional proof.** One complete chronological mark with known strength total can follow any threshold distribution causally. Even identical conditional rules inside each half allow a biased singular distribution. For a response depending only on cumulative strength with nonempty halves, repeating the rule also at the three-quarter point of the first three quarters forces the identity. The clock argument gains no action scale.
+* **Simulation.** [Code](halves.py) · [Counts](halves-bins.csv) · [Tests](halves-tests.csv) · [Resolution](halves-mesh.csv) · [Held-out](halves-unequal.csv) · [Power](halves-power.csv) · [Plot](halves_plot.py). Seed 270600, tolerance $10^{-12}$. With 100,000 launches per law and 99% simultaneous coverage plus 0.001 bias per cumulative chance, the 2.00-point threshold detected a biased law at 3.04 points. A two-threshold control passes that comparison but fails a half test. Conventional quantum theory gives every probability directly for the stated mode measurement.
+
 ## Reproduction
 
 Use a disposable checkout with Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 and Matplotlib 3.10.8. From the repository root run
@@ -55,9 +60,11 @@ python3 -B WaveHistory/lag.py
 python3 -B WaveHistory/lag_plot.py
 python3 -B WaveHistory/range_clock.py
 python3 -B WaveHistory/range_plot.py
+python3 -B WaveHistory/halves.py
+python3 -B WaveHistory/halves_plot.py
 git diff --stat -- WaveHistory
 ~~~
 
 The scripts rewrite only this directory's generated tables and figure. Use the same numerical libraries for byte comparisons and leave assertions enabled.
 
-**Next step.** Withdraw the squared-amplitude event rule. Screen whether path mixing and causal ordering of complete time-bin records can determine weights with weaker assumptions than Note 20. Explicitly compare unknown hazard rules and retain a counterexample if a gap remains.
+**Next step.** Test a wheel that advances with incident action. Seek a causal obstruction using pulses of different total strength and the same early waveform.

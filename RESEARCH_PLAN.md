@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 27F.** Withdraw the probability rule used for optical timing. Can wave geometry and causal ordering of complete records replace the preparation assumptions in Note 20? Screen earlier derivations, specify causal information and try counterexamples.
+**Current assignment — Note 27G.** Test an action-driven circle as an explanation for both the event and its amount. Compare one and two units using identical early flux, calibrated count records and prior work on threshold detection.
 
 ## Progress
 
@@ -58,8 +58,9 @@
 | [27C](WaveHistory/arrival.md) | What if the arrival time is free? | Regular guided lengths reduce to 27B. Matched input clocks can separate after the same optics. |
 | [27D](WaveHistory/lag.md) | What information suffices for all mean arrivals in a slotted guide? | Exact minimum count. Even all means can hide half the probability of an individual slot. |
 | [27E](WaveHistory/range.md) | What survives for continuous pulses? | Exact clock equivalence and unstable extrapolation. A scalar filter needs more information. |
-| [27F](#from-a-wave-to-a-detector-record) | Can the timing argument help derive the event weights? | Next |
-| [27G onward](#from-a-wave-to-a-detector-record) | What selects the event and its action? | Planned |
+| [27F](WaveHistory/halves.md) | Can chronological ordering determine probabilities? | Biased counterexample. Conditional proof from two half relations and one more check. |
+| [27G](#from-a-wave-to-a-detector-record) | Can an action-driven wheel set count and timing? | Next |
+| [27H onward](#from-a-wave-to-a-detector-record) | What supplies the detector state? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -314,6 +315,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[27D · A smaller clock state](WaveHistory/lag.md)** A restricted observable allows a smaller exact description. Full time-bin probabilities require more. Ordinary squared amplitudes and known wave transformations were used to derive the summary.
 
 **[27E · Continuous timing](WaveHistory/range.md)** An ideal scan can determine far more than a finite-precision device. The short-delay bound shows an operational limit of inferring coherence. No rule for the existence of a detection follows.
+
+**[27F · Chronological probability](WaveHistory/halves.md)** Changing the order of the argument replaces one set of assumptions about the apparatus with another. The photon count, the classical strength coordinate and a reason for the response law remain open.
 
 ## Decide what survives
 
