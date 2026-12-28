@@ -29,3 +29,24 @@ m4020  "separability" rank one U(1) invariant block zeros product separable weig
 m4021  "orthogonal" "product vectors" separability multiqubit excitation-number diagonal arbitrary holes support patterns faces fixed products zero support
 m4022  Dicke diagonal "positive" "Schur complement" entanglement criterion Hankel shifted matrix moments separability arbitrary initial weights
 ~~~
+
+## Identical pulses, additional screen
+
+After the arbitrary-support checks and before extending to a short equal-pulse rule, screened q-deformed states, superradiance and moments. **Closest identity.** [Berg and Christiansen](https://doi.org/10.1016/j.jat.2011.05.002), published Journal of Approximation Theory 2011, [Sec. 3, Eqs. (11)–(12)](https://arxiv.org/abs/1102.2723) already gives the generalized Stieltjes–Wigert sequence $(p;q)_n q^{-(n+1)^2/2}$ and a positive measure. [Boelen and Van Assche](https://doi.org/10.1016/j.jat.2014.06.012), [Eqs. (1.2)–(1.3)](https://arxiv.org/abs/1310.3960), discusses related weights. The moment representation is known and need not be rediscovered.
+
+Compare [Bassler](https://doi.org/10.1103/qxx1-xr44), published, [p. 3, steps 1–4](https://arxiv.org/abs/2504.13646), and [Bostan](https://arxiv.org/abs/2611.41890), 2026 preprint, Eq. (11), on atomic separability in Dicke superradiance from an excited ensemble. Here fresh retained probes interact in succession and need not be exchangeable. A moment test cannot be applied to their populations alone. Remaining question for nonzero histories and L identical pulses is whether the relevant survival amplitudes need a particular ratio, and whether that ratio suffices. Check complex phases and reverse the proposed magnitude condition. Compare with the general exact procedure for lengths 2–6.
+
+~~~text
+m4033  "(a;q)_n" log-normal moments q-Pochhammer Stieltjes-Wigert representing measure geometric random variable Jackson q probability
+m4034  "generalized Stieltjes-Wigert" moment problem q-Pochhammer lognormal discrete moments q^-n(n+1)/2 explicit density Christiansen
+m4035  "q-Pochhammer" log-normal distribution moment sequence q Stieltjes Wigert q-geometric mixture functional equation probability independent
+m4036  superradiance separability proof Dicke state geometric population transition probabilities q deformed bosonic master equation diagonal collective qubit moment measure 2026
+m4037  "separability" Dicke geometric sequence weighted moments q-Pochhammer q deformed spin coherent state entanglement pulse trains emitted qubits
+m4038  "sequential" bosonic stimulation "q-deformed" qubit entanglement Jaynes Cummings no emission probability geometric progression micromaser
+m4039  "q-deformed" Dicke mixtures entanglement separability lognormal moments q factorial spin coherent states resolution identity
+m4040  "Stieltjes-Wigert" polynomials Dicke states Hankel entanglement witness separability q-cavity
+m4041  quantum "sequential" generation "q-Dicke" states cavity photons commutation deformation repeated qubit emission symmetry
+m4042  "q-binomial" "moment sequence" infinite product geometric random variable mixing distribution q-Pochhammer operator moment problem
+m4043  "generalized Stieltjes-Wigert" "moment sequence" Berg Christiansen generalized Stieltjes Wigert polynomials q p q sequence Hankel
+m4044  generalized Stieltjes-Wigert polynomials moment sequence Christiansen Berg kernel polynomials q^(n+1)^2 p moments inversion
+~~~
