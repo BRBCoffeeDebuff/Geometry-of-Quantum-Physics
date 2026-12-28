@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 29R.** Return to selection of one detector event. Screen quantum erasure, redundant records and reversible versus irreversible branches against [26N](Fields/choice.md) and [27X](WaveHistory/edges.md). Compare a physical choice made at a recording surface with coherent registration of the same reports. Specify which registers the reversal can reach. Seek a sharp distinction that survives missing patches and noise. If a mere hidden label has no observable consequence, record the equivalence and move on to a physical law of selection.
+**Current assignment — Note 29S.** Screen distance-dependent collapse, phase damping and positive kernels on spaces of pure marks. Can a physical selection law depending only on the distinguishability of two recorded alternatives respect coherent superpositions of many times, independent patches and continuous duration? Require a finite counterexample or measurable test. Separate probabilistic coherence loss from an actual selected result.
 
 ## Progress
 
@@ -106,8 +106,9 @@
 | [29O](LoopPhase/independent.md) | How close can independent records come? | At 1% error across eight slots independent readers reach 21.53% correct, against 25.69% with a common answer. Uneven errors cannot beat this. |
 | [29P](LoopPhase/many.md) | How many times can a crowd distinguish? | At a quarter of the neighboring interference, independent reports can retain six groups on an eight-slot clock in the many-reader limit. |
 | [29Q](LoopPhase/votes.md) | Can every pair look independent? | Yes. At eight readers the same pair probabilities allow 53.125% and 66.667% bright returns. Pairwise independence still guarantees the group limit. |
-| [29R](#from-a-wave-to-a-detector-record) | Could reversal date an actual choice? | Next |
-| [29S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [29R](LoopPhase/patch.md) | Can a failed reversal date an outcome? | With one patch missing, even identical raw waves and pairwise recovery limits permit 71.875% or 78.738% bright. A random phase can imitate an early choice. |
+| [29S](#from-a-wave-to-a-detector-record) | Can mark distance alone set a rate of choice? | Next |
+| [29T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -274,7 +275,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 29Q.** [One pulse from source to detector](ONE_PULSE.md) joins the roadblocks in one worked example. The two-arrow picture saves effort, and the group count replaces a large statistical optimization under a conditional independence premise. Neither reduces the assumptions needed for a single event. At a supplied binary gain, the geometric comparison reduces to a uniform draw against that gain. Preserve the failed local minimum and the rescaling counterexample. Return to a choice that changes an observable.
 
-**Next assignment, 29R.** Return to selection of one detector event. Screen quantum erasure, redundant records and reversible versus irreversible branches against [26N](Fields/choice.md) and [27X](WaveHistory/edges.md). Compare a physical choice made at a recording surface with coherent registration of the same reports. Specify which registers the reversal can reach. Seek a sharp distinction that survives missing patches and noise. If a mere hidden label has no observable consequence, record the equivalence and move on to a physical law of selection.
+**Forty-ninth decision, 28 December 2026.** [Common reversal](LoopPhase/patch.md) on a two-sector orbit reduces to one binary discrimination. Partial access can conceal reversibility. Exactly matching phase noise rules out dating an irreversible event from the returned wave alone.
+
+**Next assignment, 29S.** Screen distance-dependent collapse, phase damping and positive kernels on spaces of pure marks. Can a physical selection law depending only on the distinguishability of two recorded alternatives respect coherent superpositions of many times, independent patches and continuous duration? Require a finite counterexample or measurable test. Separate probabilistic coherence loss from an actual selected result.
 
 ## Define what light could minimize
 
@@ -571,6 +574,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[29P · Many observers](LoopPhase/many.md)** · When the time is given and all reports factor, the best limiting accuracy follows from a weighted graph of the actual interference comparisons. Two shots on the same comparison can test concentration of interference. A phase-only device also passes that test.
 
 **[29Q · Checking pairs](LoopPhase/votes.md)** · The vote distribution can hide correlations from every pair. A separately measured fringe can expose a failure of full independence. In the limit even small average conditional covariances suffice for the upper bound on the number of readable groups.
+
+**[29R · Undoing a record](LoopPhase/patch.md)** · When the tested pair is hidden, recovery must work around a loop. Returning every patch changes the comparison. The exact operational interval assumes a calibrated cyclic coupling with two phase sectors.
 
 ## Decide what survives
 

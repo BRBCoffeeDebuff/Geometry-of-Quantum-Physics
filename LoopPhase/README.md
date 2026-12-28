@@ -184,3 +184,13 @@ Run <code>python3 -B LoopPhase/many.py</code> and <code>python3 -B LoopPhase/man
 Feller et al. Eqs. (3)–(4) already separate pairwise from mutual independence. Applying Fleming's bound (Grübl and Ostermann Eq. (26)) to summed signs preserves the group limit. At fixed binary agreement and contrast the sharp finite bound uses just two adjacent absolute vote margins. All pairs of eight reports can have matching probability tables while the bright fraction changes from 53.125% to 66.667%. Require at least 2,441 successes in 2,911 named launches and 263 bright results in 424 probes to reject a product, conditional on the fixed channel and .002 bias budgets. Shared noisy copies can also pass. The time of a physical choice remains open.
 
 Run <code>python3 -B LoopPhase/votes.py</code> and <code>python3 -B LoopPhase/votes_plot.py</code>. Seeds 2912171–2912172. Identity tolerance $10^{-10}$, optimization tolerance $10^{-7}$. Clean replay reproduced 107 tables and seventeen figures.
+
+## 29R · Reversing a surface with one patch missing
+
+28 December 2026 UTC · [Source c8852b0](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c8852b05e8647824aa50bd9bd036a7e61213e05e) · [Frozen comparison 58ec5fc](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/58ec5fcf5729a0936da17b842104d6cd8b6d8188) · [Closest result and search log](patch-protocol.md) · [Finding, derivation and test](patch.md) · [Data](patch-data.csv) · [Solver](patch.py) · [Plot](patch_plot.py)
+
+[Proof](patch-proof.md) · [Basis and rank](patch-random.csv) · [Unrestricted optimizer](patch_sdp.py) · [Optimization results](patch-optima.tsv) · [Thresholds](patch-cost.csv) · [Controls](patch-trials.csv)
+
+Miatto et al. Eq. (4) gives pair recovery, Nuradha et al. Eq. (5.27) the complete-graph optimization. For the stated two-sector cycle one binary state comparison gives the sharp common reversal. Identical raw signals and all the pair optima allow 71.875% or 78.738% ideal bright fraction with one patch inaccessible. In the calibrated upper device at least 749 bright in 1,036 trials challenges a perfect irreversible time record made independently on at least a quarter of launches. A corresponding phase kick duplicates every accessible prediction. No date for a choice follows. Next specify how a geometric selection rate could change recovery.
+
+Run <code>python3 -B LoopPhase/patch.py</code> and <code>python3 -B LoopPhase/patch_plot.py</code>. Seeds 2912181–2912183. Identity tolerance $10^{-9}$ except the $10^{-8}$ rank-one endpoint check. Optional CVXPY/SCS cross-check 18 cases within $10^{-6}$. Clean replay reproduced 111 tables and eighteen figures.

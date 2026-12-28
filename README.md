@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Eight readers who fool every pair check](LoopPhase/votes.md) · Two recording surfaces give identical early and late guesses for every pair of observers. On a wave spanning both times, the predicted bright fractions are 53.125% and 66.667%.
+**Current finding** · [Reversing a record with one patch missing](LoopPhase/patch.md) · Two devices pass all the same pairwise checks on the untreated wave and the best recovery for a known pair. When the pair is kept secret one can return 71.875% to the bright port and the other 78.738%. Both interactions are reversible.
 
 | Read the phase and energy studies | What to look for |
 |---|---|
@@ -25,6 +25,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [29O · How close can independent records come?](LoopPhase/independent.md) | At 1% error across eight slots independent readers reach 21.53% correct, against 25.69% with a common answer. Uneven errors cannot beat this. |
 | [29P · How many times can a crowd distinguish?](LoopPhase/many.md) | At a quarter of the neighboring interference, independent reports can retain six groups on an eight-slot clock in the many-reader limit. |
 | [29Q · Can every pair look independent?](LoopPhase/votes.md) | Yes. At eight readers the same pair probabilities allow 53.125% and 66.667% bright returns. Pairwise independence still guarantees the group limit. |
+| [29R · Can a failed reversal date an outcome?](LoopPhase/patch.md) | With one patch missing, even identical raw waves and pairwise recovery limits permit 71.875% or 78.738% bright. A random phase can imitate an early choice. |
 
 | Read the receiver studies | What to look for |
 |---|---|
