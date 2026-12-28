@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Can each lamp decide from its own wave?](ONE_PULSE.md#12-allow-both-lamps-to-fire) · With two lamps, complementary thresholds can imitate single-photon counts. More lamps expose a limit, and tiny clues about the chosen paths can defeat the test.
+**Current finding** · [Noise can hide which other lamp is illuminated](Absorption/noise.md) while adding false counts. A receiver with a copy of the noise can undo it. No inference about actual lamps follows from the noise histogram alone.
 
 | Read the absorption studies | What to look for |
 |---|---|
@@ -23,6 +23,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [30M · Can a few changes of basis test the single-excitation premise?](Absorption/triple.md) | Three perpendicular analyzer axes suffice under calibrated threshold counting. Any two can miss a pair. |
 | [30N · Can local decisions on continuous waves reproduce exclusive counts?](Absorption/locality.md) | Exactly on every split when the efficiencies sum to at most two. Tiny hidden delays can defeat the premise. |
 | [30O · Can a local optical operation erase which-pair tags?](Absorption/shuffle.md) | An ideal private mixer and attenuator can bound their use. A finite menu can leave perfectly distinguishable tags. |
+| [30P · Can added noise hide tiny differences?](Absorption/noise.md) | A conditional gap survives its extra clicks. A leaked copy defeats it. |
 
 | Read the phase and energy studies | What to look for |
 |---|---|

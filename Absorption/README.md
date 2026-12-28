@@ -143,3 +143,11 @@ Run locality.py then locality_plot.py. [Exact areas and sampling](locality-split
 **Conditional sharp bound and failed finite substitute.** [Proof](shuffle-proof.md) combines uniform sphere averaging with the common part of shifted distributions. The four-site score has an exact ceiling with independent hidden unitaries and bounded spread of input log energy at fixed common variables. A finite rotation menu can leave disjoint supports. This is an ideal model comparison. It requires stronger physical control than agreement of measured moments.
 
 Run shuffle.py then shuffle_plot.py. [Angular checks](shuffle-angular.csv) · [Overlap ranges](shuffle-range.csv) · [Broken controls](shuffle-break.csv) · [Power](shuffle-cost.csv). Seeds 3001501–3. Probability and matrix target $10^{-9}$, refinement $10^{-6}$ and 99% joint sampling coverage. A sum at least 2,560 over 4,096 challenges the stipulated local field law given .02 adverse bias. Withdraw hardware inference without independently justified isolation and mode assumptions. Next test a measured limit on detector resolution.
+
+## 30P · What it costs to hide field differences
+
+28 December 2026 UTC · [Source 064d82d](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/064d82d336c2e21fc388cc613fcda9064df45f4c) · [Frozen comparison 89432e2](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/89432e22312c9dec50f92ee0ad8d1ef6e8938cc8) · [Closest result and search log](noise-protocol.md) · [Finding, derivation and test](noise.md) · [Data](noise-data.csv) · [Solver](noise.py) · [Plot](noise_plot.py)
+
+**Conditional separation. Hardware inference withdrawn.** Combine Cohen et al. Lemma 4 with the thermal no-click rule of Mogilevtsev et al. Eq. (3), allowing for noise after loss. An independent displacement can hide small shifts while preserving a gap. A copy of the drive restores the tag without changing any noise histogram.
+
+Run noise.py then noise_plot.py. [All flags](noise-records.csv) · [Power](noise-cost.csv). Deterministic, no seed. Probability target $10^{-9}$, refinement $10^{-7}$. Score at least 2,620 over 4,096 challenges the stated field hypothesis at .02 adverse bias only given conditional input and isolation assumptions. Next measure the cost of regular payments from a shared wave.
