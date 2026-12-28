@@ -2,6 +2,8 @@
 
 28 December 2026 UTC · [Research record and reproduction](README.md) · [Prior work, source revision and tests](local-protocol.md) · [Proof](local-proof.md)
 
+**Follow-up in [26H](sensitivity.md).** The explicit half-spectrum counter below has infinite mean physical creation frequency. Its probability calculation remains valid in the local algebra. The follow-up bounds the sensitivity of smooth alternatives.
+
 Suppose a switch lets a detector listen to a passing wave for only two ticks. In one trial the line carries a single photon whose characteristic time is one tick. In another it carries the vacuum. How often can the instrument recognize the photon if it must stay quiet in 9,999 out of 10,000 vacuum trials?
 
 **For the particular pulse and one-way field below, the best hit rate lies between 5.7% and 9.9%.** This allows every binary measurement on the accessible field, even idealized ones that would be very difficult to build. A measurement of one specially shaped mode gives about 5.75%. The exact optimum at that false-alarm rate is open.

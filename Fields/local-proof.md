@@ -2,6 +2,8 @@
 
 [Physical interpretation and proposed test](local.md) · [Prior results and protocol at c6ede06](local-protocol.md) · [Reproduction](README.md)
 
+**Physical-domain update.** [26H §1](sensitivity-proof.md#1-what-fails-in-the-ideal-example) shows that the packet in §2 requires infinite mean creation frequency. No physical frequency constraint is imposed in the theorem below.
+
 The proof has two halves. First find a mode visible inside the interval whose vacuum rarely triggers the counter. Then use commuting modes to limit **every** possible measurement on the interval. The two estimates match at small false-alarm probability. Everything below assumes ordinary quantum mechanics of the specified free field.
 
 ## Statement and units

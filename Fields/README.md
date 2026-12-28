@@ -46,6 +46,12 @@
 * **Checks.** [Wave solver](quiet.py) · [Profiles](quiet-profiles.csv) · [Refinements](quiet-refinement.csv) · [Squeezes](quiet-polynomial.csv) · [Edge solver](quiet_edge.py) · [Eigenvalues](quiet-eigen.csv) · [Trials](quiet-edge.csv) · [Figure](quiet_plot.py). Deterministic. Targets $10^{-6}$ absolute on measured moments, $10^{-5}$ relative on primary noise and $10^{-4}$ on the eigenvalue.
 * **Calibration failure.** No pair meeting the [initial cap](quiet-gates.csv) found by the [finite search](quiet_gate.py). [Failed cases](quiet-feasibility.csv) and [reachable alternative](quiet-alternative.csv). The second gate count is a separate prospective design. No hardware or evidence of new physics.
 
+**26H · Photon sensitivity at a frequency budget, 28 December 2026.** [Interpretation and experiment](sensitivity.md) · [Proof and numerical methods](sensitivity-proof.md) · [Screen and comparison from 5e176c8](sensitivity-protocol.md) · [Figure](sensitivity.png).
+
+* **Correction and conditional result.** The positive interval-frequency mode in 26E has infinite physical mean creation frequency. The ideal measurement and probability theorem stand. Corso Thms. 1.3–1.6 and Akopyan on weighted boundary recovery are prior. With both signs in the interval coordinate, a single balanced counter at twice the leading minimum frequency budget retains 99.335% of the leading ideal rate for $\alpha=1/2$. Both rates vanish. No fixed multiplier retains all of it. Priority unresolved.
+* **Checks.** [Limit and independent basis](sensitivity.py) · [Rates](sensitivity-limits.csv) · [Basis and two line-search stops](sensitivity-basis.csv) · [Tail](sensitivity-tail.csv) · [Finite checks](sensitivity_finite.py) · [Inputs](sensitivity-carriers.csv) · [Finite rates](sensitivity-profiles.csv) · [Frequency moments](sensitivity-physical.csv) · [Gate counts](sensitivity-gates.csv) · [Plot](sensitivity_plot.py). Deterministic. Limiting ratio check target 0.005, actual primary discrepancy below $4\times10^{-8}$.
+* **Decision.** At $d=10^{-4}$ a five-component profile under the cap gives 5.322% photon hits. A simpler Gaussian needs a slightly larger cap. The separate four-rate proposal uses five million independent gates per rate. No device data, no accounting yet for external work, and no explanation of a unique recorded event.
+
 ## Reproduction
 
 From a clean checkout with Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 Matplotlib 3.10.8 and mpmath 1.3.0. Region checks are deterministic. The light mode check uses the seed recorded above. Keep assertions enabled. Absolute thresholds $10^{-9}$ on kernels and $10^{-11}$ on Fock and mode tests. Bitwise output can depend on the libraries.
@@ -79,7 +85,10 @@ python3 -B Fields/quiet.py
 python3 -B Fields/quiet_edge.py
 python3 -B Fields/quiet_gate.py
 python3 -B Fields/quiet_plot.py
+python3 -B Fields/sensitivity.py
+python3 -B Fields/sensitivity_finite.py
+python3 -B Fields/sensitivity_plot.py
 git diff --stat -- Fields
 ~~~
 
-**Next step.** Check the physical mean frequency of the ideal 26E counter. Screen what it costs to preserve useful one-photon overlap as well as vacuum purity. Distinguish a limiting waveform from a sequence of implementable finite-energy profiles.
+**Next step.** Screen whether a causal finite-duration coupling to a receiver can transfer these two incident quadratures. Start with the smallest linear apparatus. Define the cost of the switch and how much of the receiver’s initial state contaminates the record.
