@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A spectrum and a single flash can both miss a delay](Retention/echo.md). A two-flash experiment moves 40% of launches between two time slots while the earliest arrival stays fixed. Two coherent frequency comparisons recover the missing information in the minimal example.
+**Current finding** · [A true timing extremum](Retention/early.md) follows from a complete polarization spectrum under finite-order assumptions. The earliest compatible device releases 36% of a flash in its first slot. A different device with exactly the same spectrum releases 18%. The bound does not force its own attainment.
 
 | Read the retention studies | What to look for |
 |---|---|
@@ -24,6 +24,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [31N · What leaves a dipole’s dark direction?](Retention/cone.md) | Two models agree at every angle. Their joint polarization rates are 0.49% and 2.22%. Mixing restores agreement. |
 | [31O · How many independent polarization responses does a surface see?](Retention/surface.md) | Two with linear settings, four with complete polarimetry on an interior ray. Hidden paths can reproduce the full operation. |
 | [31P · Can a spectrum and a flash both miss a delay?](Retention/echo.md) | Yes. Two coherent flashes change a slot probability from 50% to 10% with the same earliest time and flash histogram. |
+| [31Q · Can one device win every timing comparison?](Retention/early.md) | For a fixed complete spectrum, yes. The earliest releases 36% in the first slot. An equally admissible device releases 18%. |
 
 | Read the absorption studies | What to look for |
 |---|---|

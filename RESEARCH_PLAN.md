@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 31Q.** Screen matrix minimum-phase energy theorems for polarization operations measured at every frequency. With only that spectrum fixed, is one passive causal realization earliest by every deadline for every input, polarization analyzer and retained reference? Treat rectangular factors, unknown paths, fixed baseline, losses and degeneracies explicitly. Test whether any physical principle selects the fastest realization.
+**Current assignment — Note 31R.** Review boundary interpolation, passive realizations and finite spectral metrology. Can any finite list of exact single-frequency observations impose a nontrivial early-arrival bound without a degree, memory or regularity limit? Start with a scalar loss response and a regular frequency comb. Include calibrated complex amplitudes if possible. Compare a genuinely finite-width probe and specify which additional physical resource restores useful bounds.
 
 ## Progress
 
@@ -157,8 +157,9 @@
 | [31N](Retention/cone.md) | What leaves a dipole’s dark direction? | Two models agree at every angle. Their joint polarization rates are 0.49% and 2.22%. Mixing restores agreement. |
 | [31O](Retention/surface.md) | How many independent polarization responses does a surface see? | Two with linear settings, four with complete polarimetry on an interior ray. Hidden paths can reproduce the full operation. |
 | [31P](Retention/echo.md) | Can a spectrum and a flash both miss a delay? | Yes. Two coherent flashes change a slot probability from 50% to 10% with the same earliest time and flash histogram. |
-| [31Q](#from-a-wave-to-a-detector-record) | Does a complete polarization spectrum give an attainable earliest bound? | Next |
-| [31R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [31Q](Retention/early.md) | Can one device win every timing comparison? | For a fixed complete spectrum, yes. The earliest releases 36% in the first slot. An equally admissible device releases 18%. |
+| [31R](#from-a-wave-to-a-detector-record) | Can finitely many colors constrain the earliest possible arrival? | Next |
+| [31S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -451,7 +452,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Ninety-ninth decision, 28 December 2026.** [Two coherent flashes](Retention/echo.md) expose a hidden phase in a device that agrees on every single-frequency polarization map and on the impulse histogram. The fastest permitted arrival remains fixed. No universally earlier member exists if the measured histogram admits genuinely different pulse responses.
 
-**Next assignment, 31Q.** Screen matrix minimum-phase energy theorems for polarization operations measured at every frequency. With only that spectrum fixed, is one passive causal realization earliest by every deadline for every input, polarization analyzer and retained reference? Treat rectangular factors, unknown paths, fixed baseline, losses and degeneracies explicitly. Test whether any physical principle selects the fastest realization.
+**One hundredth decision, 28 December 2026.** [The earliest cumulative response](Retention/early.md) is an attainable least-squares bound under spectral and causal assumptions. This is an application of signal processing. The geometry simplifies what a time extremum could mean, but the delayed control refutes compulsory extremization even with the same spectrum.
+
+**Next assignment, 31R.** Review boundary interpolation, passive realizations and finite spectral metrology. Can any finite list of exact single-frequency observations impose a nontrivial early-arrival bound without a degree, memory or regularity limit? Start with a scalar loss response and a regular frequency comb. Include calibrated complex amplitudes if possible. Compare a genuinely finite-width probe and specify which additional physical resource restores useful bounds.
 
 ## Define what light could minimize
 
@@ -850,6 +853,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[31O · Complete polarization at a surface](Retention/surface.md)** Two complex responses suffice for linear measurements and four are necessary with complete polarization on a noncollinear electron ray. A unitary with hidden paths gives identical polarization and reference data. This is a conditional count of amplitudes, with no claim of a unique interior or a fixed action unit.
 
 **[31P · A clock and two flashes](Retention/echo.md)** A common impulse histogram forces any ordering valid for every input and deadline to be equality. Three delay taps give a minimal counterexample to predicting arrivals from that histogram and every single-frequency response.
+
+**[31Q · A meaningful minimum](Retention/early.md)** The least total response over mathematical continuations gives an attainable maximum by each deadline. Ordinary passive filters can fail to attain it. Causality by itself leaves the actual response open.
 
 ## Decide what survives
 
