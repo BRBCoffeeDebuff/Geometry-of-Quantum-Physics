@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 28C.** Screen repeated stimulated emission, Pólya urns and complementary cloning channels. Can the same receivers generate the uniform random shares used in the original proposal? Specify the actual record, change the analyzer basis and retain unsuccessful launches. Distinguish an inference representation from a pre-existing physical selector.
+**Current assignment — Note 28D.** Screen sequential micromaser entanglement, temporal interference and one-excitation witnesses. Retain the source and column of each launch without reading whether it transferred. Test exactly which two-launch states can be mixtures of independent outputs. Find a measurement insensitive to the unknown stored direction and keep empty and double events.
 
 ## Progress
 
@@ -81,8 +81,9 @@
 | [27Z](WaveHistory/winding.md) | How much of a wave has to leave its encoding between ticks? | Independent diagonal controls have different best paths for peak and average loss. The average has a sharp speed-dependent bound. |
 | [28A](Recoil/README.md) | What does a physical receiver gain? | In a supplied one-step ladder model, the old deposits are means. A sharp bound distinguishes final counts from a coherent reading of the same receiver. |
 | [28B](Recoil/bright.md) | Can an ordinary oscillator reproduce the same transfer? | A fixed-number calibration restores the debit at a tie. The phase swing obeys a different sharp bound. |
-| [28C](#from-a-wave-to-a-detector-record) | Can the random shares arise from repeated transfers? | Next |
-| [28D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [28C](Recoil/urn.md) | Does repeated stimulation produce uniform shares? | One common random direction predicts every recorded launch from vacuum. A finite record cannot identify the old minimizing winner. |
+| [28D](#from-a-wave-to-a-detector-record) | What changes when the time of emission stays coherent? | Next |
+| [28E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -189,7 +190,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Twenty-third decision, 28 December 2026.** [Stored excitation](Recoil/bright.md) can mimic a preference even at equal detuning. The conventional stimulated-emission calculation explains the failure of the equal-step calibration. Preserve the original control with the reference columns labeled. The change of matrix element affects both distinguishability and interference.
 
-**Next assignment, 28C.** Screen repeated stimulated emission, Pólya urns and complementary cloning channels. Can the same receivers generate the uniform random shares used in the original proposal? Specify the actual record, change the analyzer basis and retain unsuccessful launches. Distinguish an inference representation from a pre-existing physical selector.
+**Twenty-fourth decision, 28 December 2026.** [A growing record](Recoil/urn.md) gives a useful shortcut even with changes of analyzer and timing. The uniform shares also have an ordinary explanation as a representation of accumulated evidence. The representation assumes that central versus active was recorded. A real uniform microscopic selector does not follow.
+
+**Next assignment, 28D.** Screen sequential micromaser entanglement, temporal interference and one-excitation witnesses. Retain the source and column of each launch without reading whether it transferred. Test exactly which two-launch states can be mixtures of independent outputs. Find a measurement insensitive to the unknown stored direction and keep empty and double events.
 
 ## Define what light could minimize
 
@@ -436,6 +439,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[28A · Receiver recoil](Recoil/README.md)** The receiver changes by exactly one level because the interaction was defined to do so. Its phase reference and its readout change the observations. An ordinary oscillator control produces different numbers even at the same tie.
 
 **[Why a full receiver attracts another step](Recoil/bright.md)** Matching the total transfer leaves a measurable difference in the [phase scan](Recoil/bright.png). This is a comparison of two conventional couplings.
+
+**[Can the receiver generate the random shares?](Recoil/urn.md)** A single direction predicts [a sequence of readings](Recoil/urn.png). Even a long finite record leaves more than one possible minimizing port.
 
 ## Decide what survives
 

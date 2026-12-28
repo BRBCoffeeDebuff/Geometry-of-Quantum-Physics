@@ -25,14 +25,14 @@ def main():
         # Start without generated files. A stale table cannot silently pass.
         for src in ROOT.glob("*.py"):
             shutil.copyfile(src, dest/src.name)
-        for script in ("check.py", "plot.py", "bright.py", "bright_plot.py"):
+        for script in ("check.py", "plot.py", "bright.py", "bright_plot.py", "urn.py", "urn_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))
     if changed:
         raise SystemExit("Missing, unexpected or changed files\n"+"\n".join(changed))
     print("Reproduced",sum(k.endswith(".csv") for k in actual),"tables and",
-          sum(k.endswith(".png") for k in actual),"figure byte for byte.")
+          sum(k.endswith(".png") for k in actual),"figures byte for byte.")
 
 
 if __name__=="__main__":

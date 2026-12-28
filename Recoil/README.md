@@ -2,7 +2,7 @@
 
 [Project plan](../RESEARCH_PLAN.md) · [Why this comparison](protocol.md) · [Derivation](proof.md) · [Experiment and checks](test.md) · [Code](check.py)
 
-**Continue to [28B · Ordinary oscillators](bright.md).**
+**Continue to [28B · Ordinary oscillators](bright.md) · [28C · A growing record](urn.md).**
 
 A source has one step of action to give. Two receivers already share one other step. When the signal arrives, the receivers together can finish with two. Does counting the final steps tell us where the new one went?
 
@@ -57,3 +57,11 @@ Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 and Matplotlib 3.10.8. No random draws
 The transition norm and bright state are established cloning theory, Fan et al. (14)–(15). A single calibration at fixed total storage reproduces transfer at all durations. It cannot restore the phase swing for one stored step. The counterexample survives arbitrary common retuning. Ordinary occupation can bias an equal-link tie. First test the central return difference, with no postselection. Level spacing and probabilities are assumed. The proposed test distinguishes apparatus models only. Next screen a series of launches into the same receivers and ask whether the old random-share premise is needed for their measurable record.
 
 Run <code>python3 -B Recoil/bright.py</code> followed by <code>python3 -B Recoil/bright_plot.py</code> with the environment above. Deterministic. The $10^{-8}$ agreement target passed. The isolated replay reproduced nine tables and two figures byte for byte, including all 28A data.
+
+## 28C · A growing record
+
+28 December 2026 UTC · [Source 154c10a](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/154c10a0dffcb817f3f6fa86561d828fb2e51505) · [Frozen comparison aa962ae](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/aa962aeef5d7e906d6e5879c746bad17bb6be2c2) · [Closest result and search log](urn-protocol.md) · [Finding, derivation and test](urn.md) · [Data](urn-data.csv) · [Solver](urn.py) · [Plot](urn_plot.py)
+
+Kumar's Eq. (1), Shenoy H et al. (3) and Brzić et al. Theorem 2 already cover the urn, sequential additions and conjugated states. With recorded success flags we obtain the full finite pulse likelihood for history-dependent readings. The simpler model samples a common random direction. Its shares are uniform from vacuum. They cannot be certified as the old minimizing winner by any finite such record. A pre-existing direction remains unproved. The proposed XX versus XZ contrast challenges phase erasure and independent sampling, with no difference from the quantum comparator. Next keep the times of transfer coherent.
+
+Run <code>python3 -B Recoil/urn.py</code> and <code>python3 -B Recoil/urn_plot.py</code> in the environment above. [Ten deterministic trees](urn-summary.csv), $10^{-8}$ tolerance, no seed. The isolated verifier reproduced 11 tables and three figures byte for byte.
