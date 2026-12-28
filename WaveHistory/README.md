@@ -2,6 +2,8 @@
 
 [Project index](../README.md) · [Active plan](../RESEARCH_PLAN.md) · [Earlier tests of time and paths](../TemporalPaths/README.md) · [Receiver record](../Fields/README.md)
 
+**[Read the synthesis of 27O–S](rule.md)** · What geometry tells us about one measured field coordinate, which assumptions it consumes and where the argument fails.
+
 ## The shortest account we have
 
 A wave can interfere with another wave because their phases enter the same sum. A minimum over an entire history can encode that motion. Within the regular, reversible models we checked, it still needs the motion as input. The clock on the detector and the phase angle of light play different roles.
@@ -44,7 +46,7 @@ All three designs use a single excitation with 95% survival. Readings are in uni
 | [Three directions](three.md) | 0.666667 | 0.666688 | The excess is real but too small at the specified precision. |
 | [Four directions](four.md) | 0.707107 | 0.749979 | Mean of at most 0.718617 for valid classical readings with the stated phase and current errors. [All-launch simulation](four-test.md) separates the models. |
 
-Each launch measures **one** component. Only the analysis compares the alternatives. The conventional prediction assumes that the first excited state already exists, with a known rule for quadrature measurements. That is the input we should examine next. The results supply no evidence that light physically travels along a second time direction.
+Each launch measures **one** component. Only the analysis compares the alternatives. The conventional prediction assumes that the first excited state already exists and a quadrature rule applies. [Two probes](paired.md) constrain that rule in quantum mechanics. [Two preparation comparisons](intersect.md) and [an efficient calibration](gain.md) recover it from exact geometric and statistical premises. [A fringe test](fringe.md) puts the statistical premise under a magnifying glass. The origin of the conditional reference law remains open. The results supply no evidence that light physically travels along a second time direction.
 
 ## Cumulative record
 
@@ -147,6 +149,8 @@ A balanced label with a common marginal, conditional disk and unconditional cont
 **Full replay through 27I · 28 December 2026 UTC.** The [nine-study source](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1a950ae07aecd54b043d1c25b217247668ca07fe) reproduced all 52 tables and nine figures byte for byte using the new [temporary-directory verifier](verify.py). No input tables or plots were copied into the replay.
 
 **Full replay through 27N · 28 December 2026 UTC.** [Source 92a77fa](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/92a77fa6bda9e0fa620f0756c1bf5bb2492445dc) reproduced 87 tables and 14 figures byte for byte in a fresh directory. The follow-up verifier also passed 179,200 joint rows, 24 summaries, 36 canonical cases, baseline file digests and controls.
+
+**Full replay through 27S · 28 December 2026 UTC.** [Source 5a4f3e5](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5a4f3e5d91bf94719411e36311b0a0bf256dce38) reproduced 114 tables and 19 figures byte for byte from the Python sources in a temporary directory. The routing verifier passed all four baseline digests, 179,200 joint rows, 24 summaries, 36 canonical cases, enclosures, controls and links. [Interpretation and limits](rule.md).
 
 ## Reproduction
 
