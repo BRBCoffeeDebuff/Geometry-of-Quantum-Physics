@@ -28,7 +28,8 @@ def main():
         for script in ("check.py", "plot.py", "bright.py", "bright_plot.py", "urn.py", "urn_plot.py",
                        "when.py", "when_plot.py", "train.py", "train_bounds.py", "train_plot.py",
                        "support.py", "identical.py", "weak.py", "support_plot.py",
-                       "robust.py", "robust_plot.py", "boundary.py", "boundary_plot.py"):
+                       "robust.py", "robust_plot.py", "boundary.py", "boundary_plot.py",
+                       "hidden_bounds.py", "hidden.py", "hidden_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 28I.** Screen three-body phases, marginal ambiguity and repeated cavity interactions. Can the [balanced counterexample](Recoil/boundary-proof.md) be realized with the actual resonant oscillator and no extra interactions? Look for two preparations indistinguishable by every pair, one with a positive 28G score and one biseparable. Quantify how much phase can be lost from an apparently complete time record and which extra measurement restores it.
+**Current assignment — Note 28J.** Screen phase cancellation in symmetric chirped two-level systems and consecutive passages. Return to the [prescribed sweep](PhaseRouting/README.md) at an exact tie in the quantized receiver model. Does the complex dynamical phase allow a transfer history invisible to every pair with a positive [28G score](Recoil/robust.md)? Vary durations only. Separate a proof from a finite search. Compare with the [resonant case](Recoil/hidden.md) and the underlying distance proposal.
 
 ## Progress
 
@@ -87,8 +87,9 @@
 | [28F](Recoil/support.md) | When is the entire train fully separable? | For identical pulses with every history possible, the survival amplitudes must form a geometric progression of nonincreasing magnitude. This also suffices. |
 | [28G](Recoil/robust.md) | Can a noisy measurement certify three-party entanglement? | A joint analyzer with three scores rules out any mixture of cuts in the model. It needs calibrated coherent gates. |
 | [28H](Recoil/boundary.md) | What can pairwise boundary fringes recover? | One exchange check can fix the joint reading for the chosen pulses. At balance even all pair data can fail. |
-| [28I](#from-a-wave-to-a-detector-record) | Can the actual pulses hide a phase from every pair? | Next |
-| [28J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [28I](Recoil/hidden.md) | Can the actual pulses hide a phase from every pair? | Yes for resonant oscillators. One extra bit recovers a fringe invisible to every pair. |
+| [28J](#from-a-wave-to-a-detector-record) | Does the prescribed sweep also hide a phase from all pairs? | Next |
+| [28K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -209,7 +210,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Twenty-ninth decision, 28 December 2026.** [Pairwise boundary interference](Recoil/boundary.md) can leave a continuous range of joint readings compatible with exactly the same counts and pair fringes. An extra exchange test fixes the reading for the 28E pulses. At balanced early weights even perfect pair records can miss entanglement in an abstract example. No time minimum, action scale or spacetime duality follows from this inverse.
 
-**Next assignment, 28I.** Screen three-body phases, marginal ambiguity and repeated cavity interactions. Can the [balanced counterexample](Recoil/boundary-proof.md) be realized with the actual resonant oscillator and no extra interactions? Look for two preparations indistinguishable by every pair, one with a positive 28G score and one biseparable. Quantify how much phase can be lost from an apparently complete time record and which extra measurement restores it.
+**Thirtieth decision, 28 December 2026.** [Three resonant pulses](Recoil/hidden.md) give a physical model with equal pair states and a controllable joint phase. The literal two-sector example fails. At least one extreme count must have nonzero weight. Both do in this design. One extra bit restores the fringe, and the joint test can certify genuine three-party entanglement. The construction still assumes a quantized input.
+
+**Next assignment, 28J.** Screen phase cancellation in symmetric chirped two-level systems and consecutive passages. Return to the [prescribed sweep](PhaseRouting/README.md) at an exact tie in the quantized receiver model. Does the complex dynamical phase allow a transfer history invisible to every pair with a positive [28G score](Recoil/robust.md)? Vary durations only. Separate a proof from a finite search. Compare with the [resonant case](Recoil/hidden.md) and the underlying distance proposal.
 
 ## Define what light could minimize
 
@@ -468,6 +471,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[28G · Imperfect symmetry](Recoil/robust.md)** Three detector scores suffice to rule out biseparable mixtures with a trusted joint measurement. The [proof](Recoil/robust-proof.md) also explains why ignoring unfavorable outcomes can give a false positive.
 
 **[28H · Incomplete boundary data](Recoil/boundary.md)** Pair interference loses the order of internal labels. The inferred joint score is sometimes exact, sometimes unstable and sometimes undetermined even with all pair density matrices.
+
+**[28I · One extra bit](Recoil/hidden.md)** A signed pair exchange reconstructs a missing fringe in a stimulated oscillator model. An exact [pulse certificate](Recoil/hidden-proof.md) and a label-resolving calculation agree. Pair-only holographic records fail this example.
 
 ## Decide what survives
 
