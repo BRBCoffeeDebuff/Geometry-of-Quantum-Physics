@@ -391,6 +391,24 @@ Could a more carefully chosen collection of directions make the same idea work i
 
 Ordinary one-photon optics gives the two predictions by squaring one matrix entry. A field with three equally bright incoherent components can tie every time and let a controller pick the winner. Then the controller has to explain the probabilities. We still stipulated a single unit before starting the contest.
 
+## 43. A counterexample hidden in the light
+
+When two independent components of a pulse do not interfere, the meter adds their energies. That is enough to defeat the last test. [Four kinds of partially coherent light](Receivers/mixed.md) reproduce all 65 settings exactly with unique winners. This is a failure of the argument if each pulse can contain unresolved modes.
+
+When the unused directions have equal background energy, one turn of a mixer exposes the imitation. With [two random rivals](Receivers/rivals.md) we can allow some inequality. But playing the same game with fainter and fainter signals would require ever better calibration. A different experiment makes the underlying idea much easier to see.
+
+## 44. The bigger side has smaller pads
+
+[Flip a sign and split a beam](Receivers/divide.md). The switch mixes two possible inputs A and B. Change the sign of B at random. One outgoing path goes directly to an orange pad. Divide the other path equally between two blue pads with an empty input to the final splitter.
+
+![The two blue pads on the bigger branch](Receivers/divide.png)
+
+A photon entering in A has probabilities 5/16, 5/16 and 6/16. The blue side gets 62.5% of the photons, even though the brightest individual pad is orange.
+
+To make either blue pad brightest, at least two thirds of the wave must reach the blue side. For any incoming wave the two signs give opposite interference terms. They cancel when we average the two possible blue shares. What remains is at most five eighths. So every wave loses at least one contest. A rule that pays a brightest final pad cannot give blue more than half the launches.
+
+The location of the decision matters. Picking a branch before the final splitter can fit these numbers. A little coherent light entering the supposedly empty port can also do it. Both would be additional physics to account for. The next question is whether a choice made earlier in the wave's history has left a readable mark.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
