@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 30Z.** Screen optical number witnesses and uncertain quadrature calibration. Can the same two surface records force substantial probability for exactly one excitation across all surviving action scales? Keep number, actual absorption and a visible flag separate. Seek an explicit lower bound, then test it against a powered or hidden receiver.
+**Current assignment — Note 31A.** Screen calorimetry, loss certification and energy-resolved instruments. Determine what boundary measurements can force a lower bound on energy retained by one designated pad before reset. Permit hidden outputs and continuous divisions, compare switched field and receiver trials and keep the flag separate. Attempt to fake the bound by moving energy through a hidden channel.
 
 ## Progress
 
@@ -140,8 +140,9 @@
 | [30W](Absorption/bracket.md) | Can paired readings bound both ends of the action scale? | Two bounded statistics can exclude whole ranges with calibrated quadratures. Single arms lose the lower bound. |
 | [30X](Absorption/grid.md) | Must the reference angle be continuously random? | A finite common menu gives a uniform bound on two scores, even for unbounded energy. |
 | [30Y](Absorption/mismatch.md) | Can a tiny relative angle error fake the lower score? | Yes. Large raw readings expose this failure under a calibrated alarm law. |
-| [30Z](#from-a-wave-to-a-detector-record) | How often is exactly one unit available? | Next |
-| [30[ onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [30Z](Absorption/unit.md) | Can the field certify one available excitation? | Over 62.6% in the target sector if four tests pass. Identical marks allow zero capture. |
+| [31A](#from-a-wave-to-a-detector-record) | What can certify payment at a detector? | Next |
+| [31B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -394,7 +395,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Eighty-second decision, 28 December 2026.** [Relative phase drift](Absorption/mismatch.md) can turn bright coherent waves into a misleading small difference. Keep a tail count on the original readings to limit the error in bounded scores. No limit on the mean energy follows.
 
-**Next assignment, 30Z.** Screen optical number witnesses and uncertain quadrature calibration. Can the same two surface records force substantial probability for exactly one excitation across all surviving action scales? Keep number, actual absorption and a visible flag separate. Seek an explicit lower bound, then test it against a powered or hidden receiver.
+**Eighty-third decision, 28 December 2026.** [One-excitation probability](Absorption/unit.md) admits a uniform lower bound without a prescribed photon cutoff or an exact action calibration. The premised oscillator and projection law remain. An energy-conserving receiver can leave the paid pad completely empty without changing any of the marks.
+
+**Simplicity check after 30Z.** [Two screens and one lamp](ONE_PULSE.md#14-what-can-two-screens-tell-us) use four real field coordinates, two measured projections per gate and one shared random angle. They require a splitter ratio, a relative phase, two gains in an independent absolute standard, a pairing clock and error budgets. The state under test is unrestricted. The forecast fixes a vacuum spare and one mixture parameter. The oscillator algebra, probability rule, passive propagation and measurement law are supplied. The geometric change of coordinates is exactly the ordinary quantum optics calculation. It exposes the information lost by ignoring a partner and removes a purity premise in the bound. A hidden output with just one capture parameter already destroys identification of the deposited energy. The boundary picture neither selects one action scale nor predicts a new observable beyond standard theory. A shortest temporal path has supplied none of these missing inputs.
+
+**Next assignment, 31A.** Screen calorimetry, loss certification and energy-resolved instruments. Determine what boundary measurements can force a lower bound on energy retained by one designated pad before reset. Permit hidden outputs and continuous divisions, compare switched field and receiver trials and keep the flag separate. Attempt to fake the bound by moving energy through a hidden channel.
 
 ## Define what light could minimize
 
@@ -759,6 +764,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[30X · Finite angular sampling](Absorption/grid.md)** bounds changes of two expectation values using a positive blurred distribution. Uniformity in the unknown state does not extend to arbitrary changes of mode with the setting.
 
 **[30Y · Relative phase mismatch](Absorption/mismatch.md)** includes a counterexample and a test that retains every reading. The claimed control needs a trustworthy alarm.
+
+**[30Z · Exactly one available excitation](Absorption/unit.md)** bounds a joint occupation probability using four scores. Three receivers with identical marks retain different energies. A record of the wave alone leaves the detector coupling open.
 
 ## Decide what survives
 

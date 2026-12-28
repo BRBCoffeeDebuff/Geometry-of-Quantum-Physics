@@ -223,3 +223,11 @@ Run grid.py then grid_plot.py. [Gaussian identities](grid-smear.csv) · [Stress 
 **Counterexample and conditional repair.** [Proof](mismatch-proof.md) uses an alarm on individual late projections before subtraction. Arbitrarily small relative angle errors can produce a false low score at unbounded coherent amplitude. A bound on the probability of large observed projections controls both score errors. It does not bound the mean energy. A silent monitor fails.
 
 Run mismatch.py then mismatch_plot.py. [Alarm bound](mismatch-tail.csv) · [Power](mismatch-test.csv) · [Readings](mismatch-sample.csv) · [Rare extremes](mismatch-rare.csv). Seed 3002501. Exact $10^{-8}$, refinement $10^{-6}$ and 99% simulation coverage. Require at most four alarms in 262,144 pairs, then compare the complete means with −.044 and .800. Next relate homodyne statistics to the occupation of one excitation at a still uncertain action scale.
+
+## 30Z · One excitation across the surviving action scales
+
+28 December 2026 UTC · [Source b888008](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b88800867e645c77d7303096a264721de49c4ed4) · [Frozen comparison dfc5b25](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/dfc5b251babb0a443b26caf777b681945de15c03) · [Closest result and search log](unit-protocol.md) · [Finding, derivation and test](unit.md) · [Data](unit-data.csv) · [Solver](unit.py) · [Plot](unit_plot.py)
+
+**Conditional bound and counterexample.** [Proof](unit-proof.md) uses phase-averaged number patterns and commuting projectors as in Morin et al., p. 2. Allowing an unknown common oscillator scale, a passing pair of field records can still certify over .626679 probability of one in the signal and zero in the spare. Continuous matched angles and independent absolute calibration are required. The same flags allow zero capture.
+
+Run unit.py and unit_plot.py. [Basis checks](unit-basis.csv) · [Limits](unit-bound.csv) · [Receivers](unit-receiver.csv) · [Power](unit-test.csv). Seeds 3002601 and 3002602. Targets $10^{-8}$, refinement $10^{-6}$ and 99% simulation coverage. All four means must pass on 524,288 pairs, with .005 adverse bias each. Next determine which receiver outputs must be measured to certify a retained energy.

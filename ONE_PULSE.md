@@ -169,6 +169,28 @@ Send 55% toward A on the first pulse. When the later share is 10%, the unique sh
 
 **A recording surface has a direction of use.** A surface read after both pulses can show a pattern depending on both. A reader asked for a result in between must already have something to read. [A square of settings](Absorption/looptest.md) separates a single global choice with direct rewards for the marks from an ordinary device that sometimes copies the earlier mark into the later one. Each experiment can be understood using classical memory. The useful geometric insight is a limit on what one optimized number can explain. The next question is what a wave physically writes into the first surface and what the next surface receives.
 
+## 14. What can two screens tell us?
+
+Tap half a pulse on the first screen and let the rest reach the second. At each screen compare the light with a reference wave. Adjust for the time the wave spent travelling. Each reading is signed. Turn the references together between launches.
+
+Draw two arrows for the inputs of the splitter, one for the pulse, one for its spare port. With the sign convention used here, **subtracting** the two readings recovers the pulse. **Adding** them recovers what came in through the spare port. Divide both answers by the square root of two. It is the same rotation of coordinates that ordinary optics uses to undo a splitter.
+
+* With [bell-shaped fluctuations](Absorption/surface.md) a smaller step in the oscillator and a little more noise can give exactly the same readings. Even a perfect reconstruction of the wave statistics leaves a choice.
+* With [a dip in the middle](Absorption/bracket.md), some of the smaller steps can be ruled out. In the worked example either screen on its own loses this constraint. Pairing the readings restores it.
+* A [finite choice of angles](Absorption/grid.md) suffices for two tests of step size. A [slight mismatch](Absorption/mismatch.md) can manufacture a misleading dip from two enormous waves. Count large readings before subtracting, and keep every launch.
+
+This is a modest example of reconstruction from a boundary record. We specify how the waves passed through the instrument, how both screens read them and how the two records were paired. It gives no evidence for an extra time direction or for a holographic law of spacetime.
+
+## 15. Did the lamp get paid?
+
+Suppose the reconstructed pulse usually contains one excitation. How sure can we be if we have yet to pin down the size of a step in the instrument's units?
+
+[Four calculations on the same pairs](Absorption/unit.md) give a conditional answer. With continuous matched angles, a passing test supports more than a 62.6% chance of exactly one excitation in the signal with the spare empty. The simulated source has 95%. The lower guarantee leaves room for calibration, counting uncertainty and different candidate oscillator scales. We used the quantum oscillator to interpret the wave shapes.
+
+![A lower limit on one excitation in the field and three ways to route its energy after making the same mark](Absorption/unit.png)
+
+Now switch to two lamps on fresh launches. A switch can remember where the excitation arrived while directing the energy into a sensitive pad, into another mode or towards both. Across all three choices the same lamp lights just as often. For the simulated source the average energy landing in the two pads together can range from zero to .95 of a unit per launch. To find out what the lamp kept, we must draw its physical boundary and account for what crosses it.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
@@ -178,6 +200,7 @@ Send 55% toward A on the first pulse. When the later share is 10%, the unique sh
 | How many arrivals can it read without mistakes? | Add phase arrows at [each matched total](Absorption/span.md) | An initial clock, pulse spectrum, accessible residual energies and a stationary reader |
 | How often does a port win? | Compare one uniform share with p | The origin of p and a physical source of the distribution |
 | Can both lamps report? | Given one excitation and silent local vacuum, [both cannot](Absorption/lamps.md) | Input number, local response and the quantum probability law |
+| What can paired field samples reveal? | [Undo the splitter](Absorption/unit.md) and check the shapes of both distributions | A calibrated projection law and the oscillator model for number inference |
 | How much arrives? | A continuous transfer scales with the wave. The same phase record permits [different sharp payments](Absorption/deposit.md) | A mechanism fixing the quantum scale and the coupling to the instrument |
 | Can a later choice change a mark already read? | [Test the earlier marginal](Absorption/routes.md) with a later independent switch | A clock, a genuinely closed record and a causal response law |
 | When is the result permanent? | Attempt to erase the record and recover interference | Which systems are accessible and what physically prevents reversal |

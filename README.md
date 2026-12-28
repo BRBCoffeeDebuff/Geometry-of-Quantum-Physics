@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A tiny relative angle error can produce a false signal](Absorption/mismatch.md) when two bright waves nearly cancel. The same record can reveal the problem if large readings are counted reliably.
+**Current finding** · [Two paired field readings](Absorption/unit.md) can constrain how often one excitation is available. Even a perfect record of which lamp lit can hide where all the energy went. The bound assumes quantum oscillators and calibrated readouts. All results are analytical or simulated.
 
 | Read the absorption studies | What to look for |
 |---|---|
@@ -33,6 +33,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [30W · Can paired readings bound both ends of the action scale?](Absorption/bracket.md) | Two bounded statistics can exclude whole ranges with calibrated quadratures. Single arms lose the lower bound. |
 | [30X · Must the reference angle be continuously random?](Absorption/grid.md) | A finite common menu gives a uniform bound on two scores, even for unbounded energy. |
 | [30Y · Can a tiny relative angle error fake the lower score?](Absorption/mismatch.md) | Yes. Large raw readings expose this failure under a calibrated alarm law. |
+| [30Z · Can the field certify one available excitation?](Absorption/unit.md) | Over 62.6% in the target sector if four tests pass. Identical marks allow zero capture. |
 
 | Read the phase and energy studies | What to look for |
 |---|---|
