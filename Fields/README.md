@@ -34,6 +34,12 @@
 * **Checks.** [Solver](local.py) · [Finite bounds](local-data.csv) · [Integral accuracy](local-accuracy.csv) · [Interval transform](local-modes.csv) · [Explicit number states](local-count.csv) · [Elementary check](local_check.py) · [Gate counts](local-gates.csv) · [Plot code](local_plot.py). Deterministic. Absolute $10^{-8}$ and relative $10^{-7}$ checks per protocol. A failed factor of two and coarse truncations are recorded.
 * **Proposal.** At radius one pulse time and $d=10^{-4}$ the best local hit rate lies between 5.7% and 9.9%. With the specified bias budget and 40,986 independent trials of each state, zero vacuum clicks and at least 4,219 photon hits reject the calibrated comparison. A detection gate cannot use the rest of the pulse. No physical implementation, laboratory trials or departure from quantum theory established.
 
+**26F · Fixed wave inputs, 28 December 2026.** [Explanation and proposed comparison](fixed.md) · [All-effects proof](fixed-proof.md) · [Screen and test plan from 0e5ef14](fixed-protocol.md) · [Figure](fixed.png).
+
+* **Conditional result.** Grimmer et al. after Eq. 26 allow changing local modes. Bruschi et al. Eqs. 15–16 and Barnett et al. Fig. 4 supply the underlying state comparisons. For fixed finite canonical inputs the best one-photon hit probability scales as $K d\log(1/d)$ for nonzero overlap. The exact coefficient is a squared radius. Even growing families need a sufficiently quiet normal mode to approach 26E. This assumes ordinary quantum theory and an arbitrary readout. The energy cost of realizing the mode is open.
+* **Checks.** [Profiles](fixed.py) · [Input table](fixed-inputs.csv) · [Refinement](fixed-smears.csv) · [Decision code](fixed_read.py) · [Rates](fixed-efficiency.csv) · [Level cutoffs](fixed-resolution.csv) · [Effect](fixed-effect.csv) · [Checks](fixed_checks.py) · [Two-mode test](fixed-two.csv) · [Failures](fixed-controls.csv) · [Gate counts](fixed-gates.csv) · [Figure code](fixed_plot.py). Deterministic. Input moment and primary probability targets $10^{-7}$, reduced states $10^{-9}$.
+* **Decision.** At $d=10^{-4}$ the chosen pair predicts 18.27 signal hits per 10,000 using phases and 15.27 using levels alone. The 20-million-gate design per preparation rejects the calibrated number-only model under the specified counts. A phase reversal and an eight-level ceiling are failure controls. No field detector built and no physical data.
+
 ## Reproduction
 
 From a clean checkout with Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 Matplotlib 3.10.8 and mpmath 1.3.0. Region checks are deterministic. The light mode check uses the seed recorded above. Keep assertions enabled. Absolute thresholds $10^{-9}$ on kernels and $10^{-11}$ on Fock and mode tests. Bitwise output can depend on the libraries.
@@ -59,7 +65,11 @@ python3 -B Fields/photon_plot.py
 python3 -B Fields/local.py
 python3 -B Fields/local_check.py
 python3 -B Fields/local_plot.py
+python3 -B Fields/fixed.py
+python3 -B Fields/fixed_read.py
+python3 -B Fields/fixed_checks.py
+python3 -B Fields/fixed_plot.py
 git diff --stat -- Fields
 ~~~
 
-**Next step.** Screen the resource cost of a time-limited detector for the 26E pulse. Start with a fixed finite set of accessible quadratures, then ask what must grow as the vacuum probability is reduced.
+**Next step.** Screen whether a finite physical frequency moment or switching budget can bound the purity of every canonical input pair inside a fixed interval. Start by ruling out counterexamples from asymmetric or strongly squeezed pairs.

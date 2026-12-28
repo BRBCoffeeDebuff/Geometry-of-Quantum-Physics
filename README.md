@@ -46,6 +46,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Can a detector recognize a photon in a short window?](Fields/local.md)** Note 26E relates the best hit rate to the fraction of a circle that the detector misses. [The bounds](Fields/local.png) separate a one-mode reading from the limit for every local measurement.
 
+**[What must a detector change?](Fields/fixed.md)** Note 26F proves a limit on every decision made from fixed wave inputs. [Keeping phase information](Fields/fixed.png) helps, while access to quieter field modes becomes necessary for very low false-alarm rates.
+
 **Start with [What can a shortest path explain?](PhaseGeometry.pdf)** The 12-page research note develops one possible mechanism, tests it on entangled pairs and compares two ways a hidden distance might affect timing. [Related work](RELATED_WORK.md) maps the results to published papers and preprints, including a probability-theory proof of the main converse.
 
 **[Does the geometry simplify the physics?](COMPARISON.md)** This review compares the shortest calculations for the same observable, counts the state coordinates and separates a fixed transfer per cycle from a photon-number measurement.
