@@ -32,6 +32,7 @@ Imagine a wheel that advances as light arrives. One turn and a random starting a
 | [27R · How much of the calibration curve must we assume?](gain.md) | Exact gain and minimum noise on an open interval suffice with the angle bound. Finite probes and small excess noise leave distinct loopholes. | [Gain and noise](gain-proof.md) |
 | [27S · Where does the bound on statistical distance come from?](fringe.md) | It is equivalent to a conditional two-axis reference test at a specified contrast. Separate binary checks are weaker. | [One shared fringe table](fringe-proof.md) |
 | [27T · Can one reference supply both the contrast and the disk?](reference.md) | Two conditional label states force the weights by agreeing on two axes. The stronger controls imply the usual measurement rule. | [A calibrated reference](reference-proof.md) |
+| [27U · Can a recorded hologram tell us who supplied the action?](hologram.md) | A balanced camera can recover the tilt with identical statistics for different signal debits. A calibrated imbalance resolves them. | [Optical holography](hologram-proof.md) |
 
 **Evidence.** These are conditional mathematics and synthetic tests. The [current plan](../RESEARCH_PLAN.md) separates experimental requirements from the established results. No test above establishes a universal action unit, an extra direction of time or a deviation from quantum mechanics.
 
@@ -149,6 +150,10 @@ A balanced label with a common marginal, conditional disk and unconditional cont
 
 An auxiliary sorting basis fixes the two reference marginals without knowing sorting frequencies. With a pure qubit calibration, coherent tags on every pair, conditional preparation in both directions and marginal independence this already gives the general measurement rule by the established parallelogram argument. Neither a choice of records nor an action scale follows. [Code](reference.py) · [Plot code](reference_plot.py) · [Bases and first numerical failure](reference-bases.csv) · [Free weights](reference-gaps.csv) · [Counts](reference-cells.csv) · [Tests](reference-trials.csv) · [Power](reference-power.csv). Seeds 272000–1, $10^{-9}$ tolerance. A fourth-power event rule with matched conditional states forces at least 10.5 percentage points of marginal change on one side for a 70/30 pair. With 2% independent erasure, 1,885 launches per setting suffice for the planned check. Either conditional mismatch can erase the conflict.
 
+**27U · 28 December 2026 UTC.** [Reader](hologram.md) · [Screen from a9e17e9](hologram-protocol.md) · [Proof](hologram-proof.md) · [Test](hologram-test.md) · [Figure](hologram.png) · [Frozen 1e08ea1](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1e08ea13462a2ef3ca80716d5d7aa8d61c6080e8)
+
+An optical boundary record recovers a relative phase pattern and can leave the source bill ambiguous. At a balanced mixer exchanging signal and reference powers preserves the count law in the flat illumination example. The exact compatible interval uses unresolved polarization. One calibrated imbalance resolves the missing component. The same recorder inherits the ambiguity even through reset. Count laws and interference are established prior work. [Code](hologram.py) · [Plot code](hologram_plot.py) · [Model](hologram-model.csv) · [Sums](hologram-checks.csv) · [Grids](hologram-grid.csv) · [Controls](hologram-controls.csv) · [Calibration](hologram-flat.csv) · [Trials](hologram-trials.csv) · [Direct images](hologram-direct.csv) · [Power](hologram-power.csv) · [Memory](hologram-memory.csv) · [Cycles](hologram-cycle.csv). Seeds 272100–2, numerical targets $10^{-10}$ and $10^{-12}$. At 60/40 the predicted signed score contrast is 1.32291, 42 launches per configuration sufficient for the specified test. The reset is a separate powered model. No inference of a universal unit.
+
 **Clean replay · 28 December 2026 UTC.** At [a2d1c9c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a2d1c9c697f4aa28586a5c12092746f3b1794331) a disposable export reproduced all 47 tables and eight figures byte for byte, including sensitivity and negative controls. Local links passed. The earlier routing verifier checked 179,200 joint rows, 24 summaries, 36 canonical cases and the four baseline file digests.
 
 **Full replay through 27I · 28 December 2026 UTC.** The [nine-study source](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1a950ae07aecd54b043d1c25b217247668ca07fe) reproduced all 52 tables and nine figures byte for byte using the new [temporary-directory verifier](verify.py). No input tables or plots were copied into the replay.
@@ -215,9 +220,11 @@ python3 -B WaveHistory/fringe.py
 python3 -B WaveHistory/fringe_plot.py
 python3 -B WaveHistory/reference.py
 python3 -B WaveHistory/reference_plot.py
+python3 -B WaveHistory/hologram.py
+python3 -B WaveHistory/hologram_plot.py
 git diff --stat -- WaveHistory
 ~~~
 
 The scripts rewrite only this directory's generated tables and figures. Use the same numerical libraries for byte comparisons and leave assertions enabled.
 
-**Next step.** Return to the individual physical record and its action cost. Screen reversible amplification, record stability, reset and detector free energy. Audit the previous store and wheel bounds before adding a premise.
+**Next step.** Audit the light-sheet and communication bounds for their dependence on quantum normalization, duration, average energy and the distinction between a record and a transmitted bit.

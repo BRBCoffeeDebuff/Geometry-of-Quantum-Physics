@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 27U.** Screen physical amplification and reversible record models. Separate energy stored in the detector from action removed from the field. Revisit the finite-time and finite-store obstructions. Test a minimal clock, source and record with an independent reset budget before proposing a new detector mechanism.
+**Current assignment — Note 27V.** Screen the light-sheet and communication bounds and subsequent results. Identify the domain, time units, reference state and quantum normalization before testing the proposed inference from information to action.
 
 ## Progress
 
@@ -73,8 +73,9 @@
 | [27R](WaveHistory/gain.md) | How much of the calibration curve must we assume? | Exact gain and minimum noise on an open interval suffice with the angle bound. Finite probes and small excess noise leave distinct loopholes. |
 | [27S](WaveHistory/fringe.md) | Where does the bound on statistical distance come from? | It is equivalent to a conditional two-axis reference test at a specified contrast. Separate binary checks are weaker. |
 | [27T](WaveHistory/reference.md) | Can one reference supply both the contrast and the disk? | Two conditional label states force the weights by agreeing on two axes. The stronger controls imply the usual measurement rule. |
-| [27U](#from-a-wave-to-a-detector-record) | Can one durable record fix one optical action payment? | Next |
-| [27V onward](#from-a-wave-to-a-detector-record) | What independent physical input would fix the action scale? | Planned |
+| [27U](WaveHistory/hologram.md) | Can a recorded hologram tell us who supplied the action? | A balanced camera can recover the tilt with identical statistics for different signal debits. A calibrated imbalance resolves them. |
+| [27V](#from-a-wave-to-a-detector-record) | Does a holographic information bound fix a payment for one recorded bit? | Next |
+| [27W onward](#from-a-wave-to-a-detector-record) | What can finite temporal boundary data reveal about earlier paths? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -392,6 +393,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[27S · One shared fringe table](WaveHistory/fringe.md)** A conditional disk with specified reference contrast is an operational form of the angle premise. With 2% meter erasure the three-bin test works in simulation. Hiding another 1% of reference signs loses the conservative separation.
 
 **[27T · A calibrated reference](WaveHistory/reference.md)** With bidirectional conditional preparation and pure-reference calibration the general measurement rule follows. It bypasses the separate distance premise. A fourth-power response fails, unless additional assumptions change.
+
+**[27U · Optical holography](WaveHistory/hologram.md)** Two setups can have identical measured histories and retention, with different mean field withdrawals. This failure concerns inference at one boundary. A known reference or a calibrated imbalance breaks it.
 
 ## Decide what survives
 
