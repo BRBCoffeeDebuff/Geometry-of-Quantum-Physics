@@ -48,3 +48,13 @@ m4691  quantum comparison of pure states equatorial qubits orthogonal identical 
 m4692  binary quantum state discrimination Helstrom Neyman Pearson lemma test positive part Tr optimal projector hypothesis testing operator upper bound exact Watrous theorem 3.4
 m4693  testing quantum memory fidelity time-bin overlapping two superposition states partial tomography Barizien boundary average fidelity graph phase width cyclic
 ~~~
+
+## Follow-up after the first solver run
+
+The first numerical check failed for odd cycles when the sign analyzer filled half the spectrum by count. The corrected rule uses the positive part. Preserve the original variant as a negative control. The opposite-bin terms in the accuracy optimizer sometimes change sign. Screened a separate question before optimizing them. How much phase can be lost between bins on opposite sides of an even ring at fixed neighboring error, without insisting on the cheapest success scale? [Jolissaint and Valette, Bull. London Math. Soc.](https://doi.org/10.1112/blms/bdt096), [Corollary 4.2 and proof](https://arxiv.org/abs/1110.0909), attribute the sharp even-cycle distortion to Linial and Magen and display the spectral gap and regular polygon. Check the corresponding mean squared chord inequality with a separate Fourier linear program for the even sizes. This is a geometry application. No extra discovery test.
+~~~text
+m4694  discrete wirtinger inequality cycle graph antipodal chords average squared length polygon Hilbert space distance adjacent spectral gap inequality Wirtinger
+m4695  distortion cycle Hilbert Euclidean embedding Enflo type antipodal chord distance regular polygon sharp inequality Linial Magen
+m4696  sharp visibility bound nearest neighbor coherence opposite time bins cycle correlation distance positive matrix quantum memory Gram Fourier
+m4697  positive matrix completion correlation cycle minimum antipodal correlation given adjacent unit vectors graph quantum temporal fidelity inequality
+~~~
