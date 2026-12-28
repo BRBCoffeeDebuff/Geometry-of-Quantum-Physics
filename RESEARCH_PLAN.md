@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 30S.** Screen physical transport across a pair of detector histories with a distance for temporal as well as spatial displacement. On a closed train of pulses can minimum total distance select whole payments and reproduce independent records? Compare forward-only transport, full boundary data and conventional single-photon counting. Identify any prepayment and any extra assumptions about time.
+**Current assignment — Note 30T.** Screen random local costs in the temporal minimum. Calibrate them on well-separated pulses before looking at short intervals. Require unchanged parameters and test both the unconditional first record and the complete two-pulse law. Decide if the calibrated randomness repairs the selection or simply removes the influence of distance.
 
 ## Progress
 
@@ -133,8 +133,9 @@
 | [30P](Absorption/noise.md) | Can added noise hide tiny differences? | A conditional gap survives its extra clicks. A leaked copy defeats it. |
 | [30Q](Absorption/balance.md) | What funds independent full payments? | Given real half waves and one unit of storage each, one sixth must move per launch in the long run. |
 | [30R](Absorption/histories.md) | Can least-transfer histories look independent? | At most half a bit per launch with unit capacity and no traffic. |
-| [30S](#from-a-wave-to-a-detector-record) | Can distance across times and places select the marks? | Next |
-| [30T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [30S](Absorption/routes.md) | Can the shortest transport select the marks? | A later setting can reverse an earlier observable. Forward-only transport picks the stronger arm. |
+| [30T](#from-a-wave-to-a-detector-record) | Can random local costs repair the temporal minimum? | Next |
+| [30U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -371,7 +372,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Seventy-fifth decision, 28 December 2026.** [Minimizing energy movement](Absorption/histories.md) restricts the histories but leaves the weights open. At unit capacity the maximum entropy is half a bit. Positive traffic reopens paths. Minimizing this cost does not explain independent arrivals.
 
-**Next assignment, 30S.** Screen physical transport across a pair of detector histories with a distance for temporal as well as spatial displacement. On a closed train of pulses can minimum total distance select whole payments and reproduce independent records? Compare forward-only transport, full boundary data and conventional single-photon counting. Identify any prepayment and any extra assumptions about time.
+**Seventy-sixth decision, 28 December 2026.** [Giving temporal transport a distance](Absorption/routes.md) fails even when both paths and the whole boundary are available. For every positive time price the specified model fails either a causal marginal check or unequal Born rates. This concerns an observable early record.
+
+**Next assignment, 30T.** Screen random local costs in the temporal minimum. Calibrate them on well-separated pulses before looking at short intervals. Require unchanged parameters and test both the unconditional first record and the complete two-pulse law. Decide if the calibrated randomness repairs the selection or simply removes the influence of distance.
 
 ## Define what light could minimize
 
@@ -722,6 +725,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[30Q · Paying the same lamp repeatedly](Absorption/balance.md)** bounds traffic even for a chosen initial fill and a controller with future knowledge. Average optical power alone cannot establish the input premise.
 
 **[30R · Counting minimum histories](Absorption/histories.md)** relates the physical funding rule to balanced recording codes. It leaves the selection of one history unresolved.
+
+**[30S · Distance across two detector histories](Absorption/routes.md)** imposes conservation on a closed block. If time displacement is cheap it predicts an observable response to a later setting. Reject this rule for a record closed before that setting.
 
 ## Decide what survives
 

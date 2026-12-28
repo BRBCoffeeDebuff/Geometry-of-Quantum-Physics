@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Choosing a least-transfer history](Absorption/histories.md) admits just 190 of 4,096 possible twelve-launch records with one unit of storage per lamp. It still leaves the probabilities among those histories unspecified.
+**Current finding** · [A later splitter setting reverses an earlier predicted mark](Absorption/routes.md) under one explicit shortest-distance rule. This rules against that rule for an already readable mark. It is a mathematical counterexample, with no observed signalling.
 
 | Read the absorption studies | What to look for |
 |---|---|
@@ -26,6 +26,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [30P · Can added noise hide tiny differences?](Absorption/noise.md) | A conditional gap survives its extra clicks. A leaked copy defeats it. |
 | [30Q · What funds independent full payments?](Absorption/balance.md) | Given real half waves and one unit of storage each, one sixth must move per launch in the long run. |
 | [30R · Can least-transfer histories look independent?](Absorption/histories.md) | At most half a bit per launch with unit capacity and no traffic. |
+| [30S · Can the shortest transport select the marks?](Absorption/routes.md) | A later setting can reverse an earlier observable. Forward-only transport picks the stronger arm. |
 
 | Read the phase and energy studies | What to look for |
 |---|---|

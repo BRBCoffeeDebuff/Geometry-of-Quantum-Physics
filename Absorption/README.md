@@ -167,3 +167,11 @@ Run balance.py then balance_plot.py. [All small optimizations](balance-checks.cs
 **Conditional rate and counterexample.** [Proof](histories-proof.md) uses the known running sum constraint and weighted graph entropy formula. With one unit stored per side, 190 of 4,096 twelve-bit records have zero traffic. Fair alternation and independent ordering of opposite pairs are both minima with different entropy. No minimum alone picks the law.
 
 Run histories.py and histories_plot.py. [Counts](histories-counts.csv) · [Weighted walks](histories-weights.csv) · [Power](histories-test.csv). Deterministic, no seed. Rates to $10^{-9}$ and derivatives to $10^{-6}$. At least 75 equal triples out of 600 challenges zero flow under the specified storage, payment and readout controls. Next price distance along the time axis itself.
+
+## 30S · Pricing distance between detector histories
+
+28 December 2026 UTC · [Source d377f7d](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d377f7df077e6a68afa4863ed9b0c58d0147b926) · [Frozen comparison 6081118](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/60811187f19596df42b337e4c9aebdcf73ba8ef1) · [Closest result and search log](routes-protocol.md) · [Finding, derivation and test](routes.md) · [Data](routes-data.csv) · [Solver](routes.py) · [Plot](routes_plot.py)
+
+**Counterexample and conditional classification.** [Proof and proposed test](routes-proof.md) apply unbalanced transport and signal causality. Cheap temporal exchange between the two lines lets later settings flip an earlier observable. Forward-only settlement gives deterministic stronger-arm wins. The assumed physical fractions, unit payment and effective temporal length are inputs.
+
+Run routes.py and routes_plot.py. [Train matchings](routes-trains.csv) · [Flags](routes-flags.csv) · [Power](routes-test.csv). Rational checks and full linear programs within $10^{-8}$, no random seed. With independently locked first records, fewer than 96 agreements in 128 challenges the primary minimum model. Investigate higher scores as possible apparatus failure. Next check whether calibrated local random biases repair both the early marginal and the full pair law.
