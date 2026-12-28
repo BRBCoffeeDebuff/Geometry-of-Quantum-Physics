@@ -180,6 +180,8 @@ A finite scan measures a sum of delayed waves. A lossless network can agree on e
 
 **Full replay through 27V · 28 December 2026 UTC.** [Source 912bee4](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/912bee47d7ec9198e465d558b573c1a35b1b3c3b) reproduced 135 tables and 22 figures byte for byte in the temporary directory. Independent staged replay of the newest study passed. All four routing baseline digests, 179,200 joint rows, 24 summaries, 36 canonical cases, enclosures, controls and links also passed.
 
+**Full replay through 27W · 28 December 2026 UTC.** [Source 4226cbc](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4226cbce2e921013cdd50565c9a702c1461747f3) reproduced 141 tables and 23 figures byte for byte in a disposable directory. Independent staged replay of the newest study passed. The four original routing digests, 179,200 joint rows, 24 summaries, 36 canonical cases, enclosures, controls and links passed.
+
 ## Reproduction
 
 For a check without modifying any results, use Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 and Matplotlib 3.10.8. Run the [verifier](verify.py) from the repository root. It copies only Python sources to a temporary folder and compares SHA-256 digests of all generated CSV and PNG files. File hashes may vary on other systems, particularly with different fonts or numerical libraries.
