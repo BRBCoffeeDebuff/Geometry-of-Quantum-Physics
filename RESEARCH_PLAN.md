@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 26I.** Test a causal physical receiver for the time-limited wave modes of Notes 26G–H. Start with linear local coupling, account for the receiver's initial noise, work of controls and bandwidth, and keep the question of a single record separate.
+**Current assignment — Note 26J.** Test approximate capture of the continually rotating 26H filters with finite controls. Keep the incident photon and vacuum, separate sensitivity from energy and work, and look for obstructions that survive arbitrarily small waveform errors.
 
 ## Progress
 
@@ -36,8 +36,9 @@
 | [26F](Fields/fixed.md) | Can fixed wave inputs keep up with retuning? | Sharp coefficient for finitely many fixed pairs. Necessary noise scaling even for growing families. |
 | [26G](Fields/quiet.md) | What physical resource limits a quiet local mode? | Two-term frequency requirement. First proposed calibration cap unverified. |
 | [26H](Fields/sensitivity.md) | Can a quiet mode still detect the desired pulse? | Sharp limiting rate at fixed frequency cost. The 26E example itself has infinite mean frequency. |
-| [26I](#extend-the-same-rules-beyond-light) | Can a timed coupling extract the chosen wave mode? | Next |
-| [26J onward](#extend-the-same-rules-beyond-light) | What fixes interactions and the classical limit? | Planned |
+| [26I](Fields/receiver.md) | Can one timed oscillator extract the chosen wave mode? | Exact 26H match fails. A polynomial example transfers with residual noise and a quantified switching cost. |
+| [26J](#extend-the-same-rules-beyond-light) | How costly is approximate capture? | Next |
+| [26K onward](#extend-the-same-rules-beyond-light) | What fixes interactions and the classical limit? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -226,6 +227,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[Physical frequency checkpoint, 28 December 2026](Fields/quiet.md).** Confining a mode to a short interval forces a frequency cost for suppressing vacuum counts. The [two-term proof](Fields/quiet-proof.md) turns the noise constraint into a half-line variational problem. The conditional result alone neither ensures useful photon sensitivity nor computes switching work.
 
 **[Sensitivity checkpoint, 28 December 2026](Fields/sensitivity.md).** The 26E ideal counter is too singular for a finite excitation-frequency budget. Keeping both signs of the stretched frequency permits efficient approximate counters. The [proof](Fields/sensitivity-proof.md) gives an exact limiting fraction with a fixed frequency multiplier. The laboratory interaction and a physical event law remain open.
+
+**[26I · A physical receiver](Fields/receiver.md)** The signed area of two time responses measures replacement of a receiver's initial state. Exact control needs more than an incident mode with cheap frequency content. A switch can radiate even when the line starts in vacuum.
 
 ## Decide what survives
 

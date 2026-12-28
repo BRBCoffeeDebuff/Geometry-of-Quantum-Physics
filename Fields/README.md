@@ -52,6 +52,12 @@
 * **Checks.** [Limit and independent basis](sensitivity.py) · [Rates](sensitivity-limits.csv) · [Basis and two line-search stops](sensitivity-basis.csv) · [Tail](sensitivity-tail.csv) · [Finite checks](sensitivity_finite.py) · [Inputs](sensitivity-carriers.csv) · [Finite rates](sensitivity-profiles.csv) · [Frequency moments](sensitivity-physical.csv) · [Gate counts](sensitivity-gates.csv) · [Plot](sensitivity_plot.py). Deterministic. Limiting ratio check target 0.005, actual primary discrepancy below $4\times10^{-8}$.
 * **Decision.** At $d=10^{-4}$ a five-component profile under the cap gives 5.322% photon hits. A simpler Gaussian needs a slightly larger cap. The separate four-rate proposal uses five million independent gates per rate. No device data, no accounting yet for external work, and no explanation of a unique recorded event.
 
+**26I · Causal mode transfer, 28 December 2026.** [Explanation and experiment](receiver.md) · [Proof](receiver-proof.md) · [Screen and frozen tests from ba55cec](receiver-protocol.md) · [Figure](receiver.png).
+
+* **Conditional proof and failure.** Lin Eq. 13, Nurdin et al. p. 8 and Kummer's equation supply prior dynamics and methods. A displacement-coupled oscillator requires forward rotation and a terminal line. Both 26H examples fail exact transfer with bounded controls. A matched cubic pulse gives 10% residual displacement for 1% residual area. Its vacuum work diverges as area to power $-2/7$ at fixed pulse and oscillator frequency. No claim of priority or universality.
+* **Checks.** [Receiver](receiver.py) · [Rotation tests](receiver-filters.csv) · [Direct propagation](receiver-ode.csv) · [Covariances](receiver-noise.csv) · [Work solver](receiver_work.py) · [Work with failed full-grid estimates](receiver-work.csv) · [Independent integral](receiver-triangle.csv) · [Edge scaling](receiver-edge.csv) · [Figure](receiver_plot.py). Deterministic. Intact transfer and balance within $10^{-7}$. Total primary energy stable within 1% after excluding a folded spectral corner. The broken spring preserves area, fails transfer.
+* **Decision.** A displacement test with 12,800 launches per coordinate would test this oscillator, assuming the stated calibration. No single record follows. No difference from conventional dynamics.
+
 ## Reproduction
 
 From a clean checkout with Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 Matplotlib 3.10.8 and mpmath 1.3.0. Region checks are deterministic. The light mode check uses the seed recorded above. Keep assertions enabled. Absolute thresholds $10^{-9}$ on kernels and $10^{-11}$ on Fock and mode tests. Bitwise output can depend on the libraries.
@@ -88,7 +94,10 @@ python3 -B Fields/quiet_plot.py
 python3 -B Fields/sensitivity.py
 python3 -B Fields/sensitivity_finite.py
 python3 -B Fields/sensitivity_plot.py
+python3 -B Fields/receiver.py
+python3 -B Fields/receiver_work.py
+python3 -B Fields/receiver_plot.py
 git diff --stat -- Fields
 ~~~
 
-**Next step.** Screen whether a causal finite-duration coupling to a receiver can transfer these two incident quadratures. Start with the smallest linear apparatus. Define the cost of the switch and how much of the receiver’s initial state contaminates the record.
+**Next step.** Screen how accurately bounded controls can approximate the continually rotating 26H filters. Compare work and bandwidth as accuracy increases. Preserve the original photon and vacuum as benchmarks.

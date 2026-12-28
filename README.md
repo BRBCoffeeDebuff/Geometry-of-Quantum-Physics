@@ -52,6 +52,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Can a quiet mode still detect the photon?](Fields/sensitivity.md)** Note 26H finds an infinite frequency cost in the ideal 26E counter. [Smooth alternatives](Fields/sensitivity.png) approach its sensitivity. One finite example sees 5.32% of the photons at one false alarm per 10,000 vacuum trials.
 
+**[What can one oscillator hear?](Fields/receiver.md)** Note 26I tests a causal receiver. The rotation of two wave components rules out exact capture of both 26H examples with bounded controls. A simpler pulse works and [reveals a switching cost](Fields/receiver.png).
+
 **Start with [What can a shortest path explain?](PhaseGeometry.pdf)** The 12-page research note develops one possible mechanism, tests it on entangled pairs and compares two ways a hidden distance might affect timing. [Related work](RELATED_WORK.md) maps the results to published papers and preprints, including a probability-theory proof of the main converse.
 
 **[Does the geometry simplify the physics?](COMPARISON.md)** This review compares the shortest calculations for the same observable, counts the state coordinates and separates a fixed transfer per cycle from a photon-number measurement.
