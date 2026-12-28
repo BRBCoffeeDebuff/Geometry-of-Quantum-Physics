@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 29A.** Screen the phase of closed displacement loops, Weyl relations, oscillator representations and time-translation covariance. Can the phase measured around a calibrated rectangle of wave displacements, together with a clock that rotates the wave, force an energy spacing in a receiver? Start from the [area objection](TemporalPaths/action.md) and the [existing ladder assumptions](Fields/ladder.md). Try a classical phase reference, a hidden spectator and a reducible representation. Locate the first assumption of an action scale, a probability law or an individual record. Compare a measured phase per area with an independently measured energy per frequency, allowing incomplete calibration.
+**Current assignment — Note 29B.** Screen energy characteristic functions, Ramsey interferometry, quantum nondemolition measurements, covariant clocks and verification of energy meters. Can a random clock rotation checked against the energy actually recorded on the same trial bound the fraction of wrong step assignments? Keep arbitrary noise and hidden levels within a stated domain. Avoid a second calibrated energy ruler or a sharpness premise. Look for aliases, back action and a finite-resolution bound.
 
 ## Progress
 
@@ -89,8 +89,9 @@
 | [28H](Recoil/boundary.md) | What can pairwise boundary fringes recover? | One exchange check can fix the joint reading for the chosen pulses. At balance even all pair data can fail. |
 | [28I](Recoil/hidden.md) | Can the actual pulses hide a phase from every pair? | Yes for resonant oscillators. One extra bit recovers a fringe invisible to every pair. |
 | [28J](Recoil/sweep.md) | Can the sweep hide a phase and certify it with this analyzer? | No. The score stays below −.010 even without requiring pair invisibility. |
-| [29A](#from-a-wave-to-a-detector-record) | Can a phase around a closed loop set the amount of an energy transfer? | Next |
-| [29B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [29A](LoopPhase/loop.md) | Does a closed loop fix one energy step? | Only with a calibrated mean law and a sharp meter on the accessible clock states. |
+| [29B](#from-a-wave-to-a-detector-record) | Can a clock check an energy reading on the same trial? | Next |
+| [29C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -215,7 +216,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Thirty-first decision, 28 December 2026.** [The programmed frequency sweep](Recoil/sweep.md) cannot produce a positive 28G score at any duration. A two-by-two bound removes the need to measure pairs. A conditional sign gate breaks the obstruction but adds a new operation. This is a limitation of the analyzer and the available controls. It does not settle whether the state is entangled. Keep the resonant demonstration as a boundary example and return to the amount of action.
 
-**Next assignment, 29A.** Screen the phase of closed displacement loops, Weyl relations, oscillator representations and time-translation covariance. Can the phase measured around a calibrated rectangle of wave displacements, together with a clock that rotates the wave, force an energy spacing in a receiver? Start from the [area objection](TemporalPaths/action.md) and the [existing ladder assumptions](Fields/ladder.md). Try a classical phase reference, a hidden spectator and a reducible representation. Locate the first assumption of an action scale, a probability law or an individual record. Compare a measured phase per area with an independently measured energy per frequency, allowing incomplete calibration.
+**Thirty-second decision, 28 December 2026.** [An area and an energy ellipse](LoopPhase/loop.md) yield a coordinate-independent candidate spacing. A clock ground state and regular quantum displacements supply the familiar ladder. Even a repeating meter can give only even readings and match all the means. The missing assumption is whether an individual reading is the clock energy.
+
+**Next assignment, 29B.** Screen energy characteristic functions, Ramsey interferometry, quantum nondemolition measurements, covariant clocks and verification of energy meters. Can a random clock rotation checked against the energy actually recorded on the same trial bound the fraction of wrong step assignments? Keep arbitrary noise and hidden levels within a stated domain. Avoid a second calibrated energy ruler or a sharpness premise. Look for aliases, back action and a finite-resolution bound.
 
 ## Define what light could minimize
 
@@ -478,6 +481,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[28I · One extra bit](Recoil/hidden.md)** A signed pair exchange reconstructs a missing fringe in a stimulated oscillator model. An exact [pulse certificate](Recoil/hidden-proof.md) and a label-resolving calculation agree. Pair-only holographic records fail this example.
 
 **[28J · The sweep defeats this analyzer](Recoil/sweep.md)** First the [pair comparison](Recoil/sweep-pairs.md) excluded exact cancellation with a positive score. A [stronger calculation](Recoil/sweep-proof.md) excludes a positive score on this sweep altogether. The pulse shape and the detector both matter.
+
+**[29A · Energy and area](LoopPhase/loop.md)** A geometric calibration survives unequal controls and fails as a derivation of individual readings. The [proof](LoopPhase/loop-proof.md) distinguishes the prepared subspace from the full apparatus.
 
 ## Decide what survives
 

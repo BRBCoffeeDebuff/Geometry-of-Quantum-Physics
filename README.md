@@ -2,9 +2,13 @@
 
 Can a shortest-distance rule explain why quantum outcome frequencies scale with squared amplitudes? This project tests that idea with mathematical models, simulations, and independent quantum calculations.
 
-**[Research plan and current assignment](RESEARCH_PLAN.md)** · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
+**[Research plan and current assignment](RESEARCH_PLAN.md)** · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A phase that every pair misses](Recoil/hidden.md). Three resonant pulses can hide a phase from every pair of outputs. One extra bit reveals the interference. [Changing to the proposed sweep](Recoil/sweep.md) makes the same entanglement test fail at every duration. Both results assume quantum probabilities and a unit of action. [What to retain](Recoil/README.md#what-to-retain)
+**Current finding** · [What the phase loop measures](LoopPhase/loop.md). A closed journey of a wave can calibrate an energy spacing when combined with a separate energy balance. Three different distributions agree on the same phase and every mean. The interpretation of a single detector reading still needs an independent test.
+
+| Read the phase and energy studies | What to look for |
+|---|---|
+| [29A · Does a closed loop fix one energy step?](LoopPhase/loop.md) | Only with a calibrated mean law and a sharp meter on the accessible clock states. |
 
 | Read the receiver studies | What to look for |
 |---|---|

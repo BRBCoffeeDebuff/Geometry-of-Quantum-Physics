@@ -1,0 +1,26 @@
+# 29 · Phase, time and the size of a transfer
+
+[Research plan](../RESEARCH_PLAN.md) · [Earlier oscillator study](../Recoil/README.md) · [The area objection](../TemporalPaths/action.md) · [The splitter and meter route](../Fields/ladder.md)
+
+Can a measurable area and a working clock explain a discrete energy exchange? Read the findings first, then the proofs. These are mathematical results, simulations and proposed instrument tests. Each entry below links its search record and decision. The next assignment is at the top of the [plan](../RESEARCH_PLAN.md).
+
+## Replay
+
+Run with Python 3.12.14 from the repository root. Pinned numerical versions are in [requirements.txt](requirements.txt). Use a disposable environment. The [verifier](verify.py) copies only Python sources, regenerates every CSV and PNG in a temporary folder and compares their SHA-256 digests to the tracked results. Plot bytes depend on font and rendering versions. Run the named scripts directly only in a disposable copy because they write their tables and plots beside the source.
+
+~~~sh
+python3 -m venv /tmp/phase-replay
+. /tmp/phase-replay/bin/activate
+python3 -m pip install -r LoopPhase/requirements.txt
+python3 -B LoopPhase/verify.py
+~~~
+
+## 29A · The area and the energy ruler
+
+28 December 2026 UTC · [Source 27b2d65](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/27b2d6515314ca9207d113aaafa533e3978b9740) · [Frozen comparison e5612ba](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e5612ba12a9d8e2cf4493141f8a446c5010efd29) · [Closest result and search log](loop-protocol.md) · [Finding, derivation and test](loop.md) · [Data](loop-data.csv) · [Solver](loop.py) · [Plot](loop_plot.py)
+
+[Proof and failures](loop-proof.md) · [Exposure and score](loop-energy.csv) · [Finite calibration](loop-finite.csv) · [Truncation](loop-cutoff.csv)
+
+The regular representation theorem (Dereziński, Theorem 4) and the one-plane Williamson reduction are prior work. A measured area and the determinant of a mean energy ellipse give a coordinate-independent candidate energy. Sharp readings confined to the prepared clock space and a full quadratic mean law force exactly this spacing. A classical phase connection, a hidden two-state meter and a sharp nonlinear calibration reproduce different subsets of the data. They defeat stronger claims. Neither the action scale nor one physical record was derived. A separate cosine reading would distinguish the three named models in 49 independent trials under the stated tight calibration. Next screen a joint clock and energy measurement that can bound mismatches with no sharpness premise.
+
+Run <code>python3 -B LoopPhase/loop.py</code> and <code>python3 -B LoopPhase/loop_plot.py</code>. No random sampling. Nominal tolerance $10^{-9}$. Isolated replay reproduced four tables and one figure.
