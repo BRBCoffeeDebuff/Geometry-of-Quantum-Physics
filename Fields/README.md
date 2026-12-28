@@ -76,6 +76,11 @@
 * **Failures and checks.** Four clock samples can miss winding five. Winding nine passes a quarter-turn splitter comparison too. No uniform finite-setting stability for unbounded windings. [Propagation and spectra](ladder.py) · [Splitter tests](ladder-split.csv) · [Grid failure](ladder-grid.csv) · [Clock weights](ladder-weights.csv) · [Aliases](ladder-alias.csv) · [Plot](ladder_plot.py). Deterministic, $10^{-8}$ comparison target. The omitted-port ray law is independent. Whether the two remaining families force the kernel without a tangent is open.
 * **Proposal.** Use 9,738 vacuum and 38,952 signed trials with calibrated phase control and resolution to test the first weight. No empirical evidence or priority claim. Next separate the clock spectrum from measured energy.
 
+**26M · A meter for one turn, 28 December 2026.** [Reader explanation](energy.md) · [Prior work and frozen plan from ff7f61c](energy-protocol.md) · [Proof, independent checks and rejection rules](energy-proof.md) · [Figure](energy.png).
+
+* **Conditional proof and counterexample.** Independent splitting forces a sum of single-step responses on the reconstructed span. All closed conversions still allow gamma fluctuations with the right mean. One scale comparison and conversion balance on a pulse constrain the scatter even with unknown higher conversions. A sufficient network propagates an exact calibration. The numerical unit, device assumptions and origin of one event remain open. Smirnov Eq. 5, Harper et al. Thm. 1 and Alsmeyer–Mallein Remark 1.3 cover core mathematical ingredients.
+* **Reproduction.** [Propagation and sampling](energy.py) · [Figure code](energy_plot.py) · [Sector probabilities](energy-sectors.csv) · [Refinement and controls](energy-data.csv) · [Quadrature](energy-integrals.csv) · [Link ranks](energy-network.csv) · [Pulse samples summarized](energy-sample.csv) · [Intervals](energy-tests.csv). Seed 261300, $2\times10^{-11}$ numerical tolerance, 200,000 launches per setting and simultaneous 99% intervals with assumed bias 0.001 per mean. The noisy meter passes conversion and fails scaling in simulation. No empirical departure. Common gain drift defeats the inference. The direct two-score estimate is simpler for scatter alone.
+
 ## Reproduction
 
 From a clean checkout with Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 Matplotlib 3.10.8 and mpmath 1.3.0. Region checks are deterministic. The light mode check uses the seed recorded above. Keep assertions enabled. Absolute thresholds $10^{-9}$ on kernels and $10^{-11}$ on Fock and mode tests. Bitwise output can depend on the libraries.
@@ -125,7 +130,9 @@ python3 -B Fields/probe_rates.py
 python3 -B Fields/probe_plot.py
 python3 -B Fields/ladder.py
 python3 -B Fields/ladder_plot.py
+python3 -B Fields/energy.py
+python3 -B Fields/energy_plot.py
 git diff --stat -- Fields
 ~~~
 
-**Next step.** Screen stationary additive energy measurements and resonant conversion. Begin with the energy calibration of just one frequency under passive splitting. Distinguish conditional scale universality from its numerical value.
+**Next step.** Screen an energy-conserving detector exchange and a subsequent reversal test for the destruction of coherence by a single record. Keep all losses and inaccessible memories explicit.

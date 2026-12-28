@@ -129,3 +129,16 @@ m1692  single-photon calorimetry test energy conservation distribution coherent 
 m1693  "a simple method to find all solutions to the functional equation" Alsmeyer Mallein doi journal
 m1694  Schilling Bernstein functions 2010 Theorem 5.2 subprobability convolution semigroup ISBN De Gruyter DOI
 ~~~
+
+## Additional screen during analysis
+
+After running the primary simulation, I checked the direct one-mode estimate against [Saldanha et al., NIM A (2017)](https://doi.org/10.1016/j.nima.2017.02.086), [Eqs. 7–9](https://arxiv.org/pdf/1602.03150). They recover the single-photoelectron mean and variance from compound-Poisson pulse moments with background removal. Recovering single-step response statistics without isolating individual steps is prior work. Our shorter alternative uses log Laplace transforms to estimate the variance of a bounded score under a zero-background premise. No change to the simulated sample, rule or hypothesis. Web m1695–98 and scholarly m1699–1700 on the same date.
+
+~~~text
+m1695  "compound Poisson" "Laplacian" detector calibration Poisson brightness fixed response log characteristic function single photoelectron variance exponential score self convolution
+m1696  photon counter compound Poisson intensity doubling test Laplace transform jump dispersion deterministic jumps Panjer Jensen detector response calibration
+m1697  distribution of photodetector pulse height single photon resolution second moment photomultiplier model independent calibration Poisson photons finite data PMT
+m1698  nonparametric compound Poisson decompounding Laplace transform estimate jump distribution variance single event nonnegative detector response
+m1699  quantum detector calibration phase insensitive coherent states energy variance nonlinear scaling known photon number individual measurement Poisson strength
+m1700  decompounding method of moments cumulants compound Poisson log Laplace transform variance single photon response calibration photomultiplier
+~~~
