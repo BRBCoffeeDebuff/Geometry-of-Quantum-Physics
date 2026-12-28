@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 27E.** Which correlations determine every mean for continuous pulses? Compare ideal delay scans, finite clocks and extra dispersion. Identify which differences in actual records remain invisible.
+**Current assignment — Note 27F.** Withdraw the probability rule used for optical timing. Can wave geometry and causal ordering of complete records replace the preparation assumptions in Note 20? Screen earlier derivations, specify causal information and try counterexamples.
 
 ## Progress
 
@@ -57,8 +57,9 @@
 | [27B](WaveHistory/cuts.md) | Do general smooth costs escape this conclusion? | Exact reversible composition forces a local drift. A hidden phase or a finite sample can defeat inference. |
 | [27C](WaveHistory/arrival.md) | What if the arrival time is free? | Regular guided lengths reduce to 27B. Matched input clocks can separate after the same optics. |
 | [27D](WaveHistory/lag.md) | What information suffices for all mean arrivals in a slotted guide? | Exact minimum count. Even all means can hide half the probability of an individual slot. |
-| [27E](#define-what-light-could-minimize) | What survives for a continuum of arrival times? | Next |
-| [27F onward](#define-what-light-could-minimize) | What selects the motion, event and action? | Planned |
+| [27E](WaveHistory/range.md) | What survives for continuous pulses? | Exact clock equivalence and unstable extrapolation. A scalar filter needs more information. |
+| [27F](#from-a-wave-to-a-detector-record) | Can the timing argument help derive the event weights? | Next |
+| [27G onward](#from-a-wave-to-a-detector-record) | What selects the event and its action? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -111,6 +112,8 @@ Keep the two angles of a pure qubit, the shared preparation and a binary outcome
 **Eighth decision, 28 December 2026.** [The two-guide test](WaveHistory/join.md) lets the complete wave history adjust to the apparatus. A one-amplitude description fails even when each pair admits its own cost. If all physical amplitudes are included and transmission is lossless, the regular quadratic minimum merely enforces the drift supplied in advance. Keep the ordinary two-wave calculation as the simplest predictor. Check how much of the failure follows from quadratic structure and how much follows from the use of a free output.
 
 **Ninth decision, 28 December 2026.** [The smooth-cost theorem](WaveHistory/cuts-proof.md) removes quadratic structure. The remaining hypotheses concern the accessible state, a fixed interval, free final state and reliable composition at every cut. Testing more arbitrary local penalties will not explain the motion within that class. Go back to a specified detector position and an arrival time allowed to vary. Identify what selects an observed event, how the clock is read and whether the result differs from ordinary wave propagation. Do not equate the phase of the wave with a second position of the detector.
+
+**Tenth decision, 28 December 2026.** [Free arrival](WaveHistory/arrival.md) and [mean timing](WaveHistory/lag.md) teach us how much phase information a clock needs. [The continuous bound](WaveHistory/range.md) separates mathematical uniqueness from useful prediction. The mean only requires certain correlations, fewer coordinates than the full mixed wave. This helps experiment design. The argument still starts with the complete complex amplitudes, stationary lossless propagation and the very rule connecting squared magnitudes to recorded events that we set out to explain. No advantage over ordinary optics has appeared for a single known device. Stop optimizing the mean and reopen that probability assumption.
 
 ## Define what light could minimize
 
@@ -309,6 +312,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[27C · Free arrival](WaveHistory/arrival.md)** A regular guide can include an arrival clock in its free state and still needs a velocity law. Constraining speed instead can select an earliest arrival. The measured pulse mean requires more phase information than the instantaneous polarization at every time.
 
 **[27D · A smaller clock state](WaveHistory/lag.md)** A restricted observable allows a smaller exact description. Full time-bin probabilities require more. Ordinary squared amplitudes and known wave transformations were used to derive the summary.
+
+**[27E · Continuous timing](WaveHistory/range.md)** An ideal scan can determine far more than a finite-precision device. The short-delay bound shows an operational limit of inferring coherence. No rule for the existence of a detection follows.
 
 ## Decide what survives
 

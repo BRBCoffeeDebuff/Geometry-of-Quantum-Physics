@@ -31,6 +31,11 @@ The minimum can see every intermediate phase of the retained field. Even with th
 * **Conditional theorem.** For arbitrary mixtures on $N$ times and two polarizations, stationary rotations and integer delays with sum at most $D\ge1$ need exactly $\mathbf1_{N>1}+3+6\min(N-1,D-1)$ scalar mean settings to predict every mean. This uses established integrated Stokes correlations and the observable-span principle of Peruzzo et al. Prop. 11. The count relies on the allowed readout. Equal means can conceal a half-unit probability difference in one bin. [Exact signs](lag-pairs.csv) · [Hidden correlation](lag-invisible.csv) · [Histograms](lag-shapes.csv).
 * **Checks.** [Code](lag.py) · [Ranks](lag-rank.csv) · [Holdouts](lag-holdout.csv) · [All counts](lag-counts.csv) · [Contrast](lag-test.csv) · [Plot](lag_plot.py). Seeds 270400–270403. Rank threshold $10^{-9}$, tolerance $10^{-10}$. Four input slots and three added steps require sixteen means. One synthetic contrast of −0.00615 slot falls inside ±0.12938 at 99% under the stated bias. No evidence for a shortest route or event law.
 
+**27E · Continuous clocks, 28 December 2026 UTC.** [Explanation](range.md) · [Screen from 25e2753](range-protocol.md) · [Proof](range-proof.md) · [Checks](range-test.md) · [Figure](range.png).
+
+* **Conditional equivalence.** For bounded relative delays, a bypass mean and integrated polarization correlations out to that lag determine exactly all tested means. With scalar resonant filters one also needs the spectral intensity for general mixtures. One-sided spectra imply exact analytic uniqueness, using the reflection argument of Hegerfeldt Eqs. 7–8. No stable extrapolation to arbitrary distances follows.
+* **Precision counterexample.** At separation twelve widths the sign contrast is below 0.000160 for every pure-delay guide spending four widths, yet a longer control gives one full width. [Bound](range-bounds.csv) · [All tests](range-guides.csv) · [Resolution](range-refine.csv) · [Scalar filter](range-scalar.csv) · [Counts](range-counts.csv) · [Decisions](range-test.csv) · [Code](range_clock.py) · [Plot](range_plot.py). Seeds 270500–270501. Mean tolerance $10^{-8}$. Simulated short comparison unresolved, long comparison separated at family coverage 99% under a 0.01 width bias allowance. No choice of a single timestamp follows.
+
 ## Reproduction
 
 Use a disposable checkout with Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 and Matplotlib 3.10.8. From the repository root run
@@ -48,9 +53,11 @@ python3 -B WaveHistory/arrival.py
 python3 -B WaveHistory/arrival_plot.py
 python3 -B WaveHistory/lag.py
 python3 -B WaveHistory/lag_plot.py
+python3 -B WaveHistory/range_clock.py
+python3 -B WaveHistory/range_plot.py
 git diff --stat -- WaveHistory
 ~~~
 
 The scripts rewrite only this directory's generated tables and figure. Use the same numerical libraries for byte comparisons and leave assertions enabled.
 
-**Next step.** Test the continuous counterpart, with and without a bound on differential delay. Separate what can be learned from smooth spectral delays, finite observations and ideal access to a whole interval.
+**Next step.** Withdraw the squared-amplitude event rule. Screen whether path mixing and causal ordering of complete time-bin records can determine weights with weaker assumptions than Note 20. Explicitly compare unknown hazard rules and retain a counterexample if a gap remains.
