@@ -561,6 +561,10 @@ Compare two possible coherent light pulses. Keep the parts already seen and comp
 
 The [stretched sheet, the running memory and the overlap of two bell curves](ActionScale/overlap.md) give the same number after a simple conversion. This gives the time geometry a physical use without making the wave choose a future path. A vacuum and a single photon can have the same mean field. Their example shows where this particular explanation stops.
 
+## 67. Keep the first piece of paper
+
+Let the receiver write down the best possible early reading. Can it keep that paper and still make the best possible late reading on the same pulse? In the [two-part example](ActionScale/retain.md) it can keep at most **95.10%** of the late information. The turn of the early waveform overlaps what the late reading needs. Removing that direction gives the best compatible result. Measuring a fresh pulse each time hides this cost.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

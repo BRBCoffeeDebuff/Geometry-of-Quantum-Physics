@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [The closest possible futures tell us what we can learn now](ActionScale/overlap.md). For two coherent light pulses the least action distance between completions gives the smallest overlap of their measurement records at a deadline. A finite voltage calculation nearly reaches it.
+**Current finding** · [Keeping the best early reading can cost information later](ActionScale/retain.md). For one coherent pulse, retaining all the early information leaves at most 95.10% of the separate late optimum. A proposed symmetric test fails its precision target.
 
 | Read the action scale studies | What to look for |
 |---|---|
@@ -19,6 +19,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [33I · Can a deadline report ignore a broadband phase turn?](ActionScale/blind.md) | Only a constant continuous report can do this on all real histories. Finite precision changes the conclusion. |
 | [33J · What does finite phase tolerance allow?](ActionScale/ceiling.md) | With half a unit in the past, .05 tolerance permits .13293 on one pulse and .5 on another. |
 | [33K · What can a distance between two pasts tell us?](ActionScale/overlap.md) | For coherent light it fixes the smallest overlap of the record distributions. One permitted field measurement attains it. |
+| [33L · Can one record attain both time limits?](ActionScale/retain.md) | For equal lobes, keeping all early information leaves at most 95.10% of the separate late optimum. The proposed symmetric test lacks precision. |
 
 | Read the receiver studies | What to look for |
 |---|---|
