@@ -1,0 +1,15 @@
+# 32G · Fixed finite comparison before simulation
+
+28 December 2026 UTC · [Original search and protocol](third-protocol.md) · [Prior commit 1eeef99](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1eeef993219b9e3694a157a6d08e3dbe1bd5af0d)
+
+## Proposed implication
+
+Use ordered coordinates A, B, C. Quantum preparation is A alone. In the test basis inspect output $hA+\sqrt{1-h^2}B$ with $h=.10$, opposite output $\sqrt{1-h^2}A-hB$, and C. In 64 probes use one designated nominally dark output $(3B+e^{i\phi}C)/\sqrt{10}$, with $\phi=j\pi/2$ for $0\le j<4$. Split its normalized orthogonal companion $(-B+3e^{i\phi}C)/\sqrt{10}$ equally against A at phases $k\pi/16$ for $0\le k<16$. Choose fresh settings after preparation.
+
+If the designated test output is maximal, even tied, then $|B|^2\ge.4(1-|C|^2)$ and $|C|^2\le.5$ for a unit vector. For some probe phase the dark share is at least .36 and for a suitable second phase the residuals are balanced well enough to force a strict win. Prove this in detail. Check the stability if recorded or implemented shares differ by a uniform small amount. Test the other four registered values of h as sensitivity checks only. Show what changes when a density matrix replaces a unit vector.
+
+## One primary test
+
+* Use independent trials with 32,768 test choices and 524,288 probe choices randomly interleaved, selecting the 64 probes uniformly and independently in the probe group. For each launch keep a three-bit record including no clicks. Success means exactly the designated detector alone. Reject if test successes are at least 225 **and** pooled probe successes at most 12. Use a split at test probability .0048 for the analytic size certificate. Aim for size below .01 and miss below .05 against test probability at least .0090 and probe probability at most .000010.
+* In the stated classical class require a fixed incident pure wave drawn independently of the setting on each launch, and response by largest energy, with a uniform per-port perturbation of at most .001 in the normalized energies. A true forced win has conditional registration probability at least .95. Allow .0005 total additive excess on test probability for false flags, state mismatches or exceptional events after propagation to the test side. Do not assume marginal mean efficiency implies conditional efficiency. Determine whether the inequality still holds. If these hypotheses cannot be justified, limit the claim accordingly.
+* Ideal optical benchmark one input photon, detector efficiency .96 inclusive of common collection, independent dark probability .000002 per ready detector per gate. Check vacuum and 1% two-photon sensitivity. Use seed 3207001 for simulated three-bit counts with 99% simultaneous prediction checks. Also simulate the hidden winner rule near the implication boundary and a maximally mixed wave with deliberately programmed ties. The latter must be retained if it defeats the pure-state restriction. Check a Haar average separately. No discovery inference from tuning multiple challenge angles. All claims concern specific routing models. No real measurements.
