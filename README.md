@@ -12,6 +12,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [31B · Can every route arrive and still leave a dark port?](Retention/gate.md) | Yes for independent paths. One bounded pulse gives a sharp floor that changes at the last echo. |
 | [31C · Can pulses outside the window hide what is inside?](Retention/tails.md) | Two extra equal flashes suffice for three central ones. A weighted test survives if both ends are checked. |
 | [31D · Can one escape alarm check the marked pad?](Retention/escape.md) | An independent random choice can bound substantial retention under local conservation. A small loss remains invisible. |
+| [31E · How long should a clock advance the marked pad?](Retention/advance.md) | A 50-cycle upper limit is sharp for a uniform 1% check in one interrogation. A common clock can miss every loss. |
 
 | Read the absorption studies | What to look for |
 |---|---|

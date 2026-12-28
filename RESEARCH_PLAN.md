@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 31E.** Screen local time translations, characteristic functions of energy transfer and periodicity tests. Compare advancing the entire receiver with advancing only the marked pad. Can the second experiment recognize a fractional payment without knowing the absolute action scale, and what can finitely many noisy delays establish? Revisit 25B and 29B first.
+**Current assignment — Note 31F.** Screen discrete sign uncertainty and finite-interval clock design. Use the independently certified single-energy sector to test a 1% pad deficit with finitely many delays. Keep every launch, including arbitrary populations outside that sector. Seek a sharp time comparison, calibration tolerances and counterexamples.
 
 ## Progress
 
@@ -145,8 +145,9 @@
 | [31B](Retention/gate.md) | Can every route arrive and still leave a dark port? | Yes for independent paths. One bounded pulse gives a sharp floor that changes at the last echo. |
 | [31C](Retention/tails.md) | Can pulses outside the window hide what is inside? | Two extra equal flashes suffice for three central ones. A weighted test survives if both ends are checked. |
 | [31D](Retention/escape.md) | Can one escape alarm check the marked pad? | An independent random choice can bound substantial retention under local conservation. A small loss remains invisible. |
-| [31E](#from-a-wave-to-a-detector-record) | Does advancing one local clock identify a fractional payment? | Next |
-| [31F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [31E](Retention/advance.md) | How long should a clock advance the marked pad? | A 50-cycle upper limit is sharp for a uniform 1% check in one interrogation. A common clock can miss every loss. |
+| [31F](#from-a-wave-to-a-detector-record) | Can a finite clock menu test the single-energy sector? | Next |
+| [31G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -411,7 +412,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Eighty-seventh decision, 28 December 2026.** [Monitoring escape](Retention/escape.md) replaces a pad calibration with a complete energy inventory and a trusted response. With an independently selected exit the alarm catches enough of any substantial spill. Identical recorded probabilities still allow zero exact payments.
 
-**Next assignment, 31E.** Screen local time translations, characteristic functions of energy transfer and periodicity tests. Compare advancing the entire receiver with advancing only the marked pad. Can the second experiment recognize a fractional payment without knowing the absolute action scale, and what can finitely many noisy delays establish? Revisit 25B and 29B first.
+**Eighty-eighth decision, 28 December 2026.** [A local phase advance](Retention/advance.md) tests a pad's energy relative to the input frequency, using the known relation between them. Logan's extremum sets the shortest maximum delay in this test. A shared advance carries no information about the division. Arbitrary large energies can defeat any fixed finite schedule.
+
+**Next assignment, 31F.** Screen discrete sign uncertainty and finite-interval clock design. Use the independently certified single-energy sector to test a 1% pad deficit with finitely many delays. Keep every launch, including arbitrary populations outside that sector. Seek a sharp time comparison, calibration tolerances and counterexamples.
 
 ## Define what light could minimize
 
@@ -786,6 +789,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[31C · Pulse edges](Retention/tails.md)** gives a sharp trade between outside energy and visible differences. The model needs a single incident field, two calibrated delays and access to neighboring times.
 
 **[31D · Escape alarm](Retention/escape.md)** combines both marks with a late random port measurement. Recovery of a local energy projection still assumes independent sites, no external energy, a complete boundary and a specified state preparation.
+
+**[31E · Local time](Retention/advance.md)** applies a known sign extremum to the smallest detectable energy error. It requires control of one local generator. Advancing the whole system has a different physical meaning.
 
 ## Decide what survives
 
