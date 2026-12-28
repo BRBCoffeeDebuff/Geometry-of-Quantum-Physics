@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 31B.** Screen wave observability, trapped modes, passive network monitoring and finite-time energy bounds. Can a recording surface check a hidden output by waiting for every geometrical route to reach it? Start with the smallest pair of paths, include relative phase and the unrecorded port, and compare the shortest arrival with the time needed for a worst-case guarantee.
+**Current assignment — Note 31C.** Screen concentration inequalities, discrete boundary penalties and pulse-tail models. For one monitored difference port with a full nominal gate, replace a strict input window by an upper bound on the energy outside. Find the least tail fraction that can fake zero, the sharp lower guarantee below it and a check using both outer time intervals.
 
 ## Progress
 
@@ -142,8 +142,9 @@
 | [30Y](Absorption/mismatch.md) | Can a tiny relative angle error fake the lower score? | Yes. Large raw readings expose this failure under a calibrated alarm law. |
 | [30Z](Absorption/unit.md) | Can the field certify one available excitation? | Over 62.6% in the target sector if four tests pass. Identical marks allow zero capture. |
 | [31A](Retention/pad.md) | How much is retained by the marked pad? | A conditional 41.7% joint guarantee. Identical readings can hide a battery or a second chamber. |
-| [31B](#from-a-wave-to-a-detector-record) | How long must a surface watch to bound hidden energy? | Next |
-| [31C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [31B](Retention/gate.md) | Can every route arrive and still leave a dark port? | Yes for independent paths. One bounded pulse gives a sharp floor that changes at the last echo. |
+| [31C](#from-a-wave-to-a-detector-record) | How much light outside the input gate can hide the rest? | Next |
+| [31D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -402,7 +403,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Eighty-fourth decision, 28 December 2026.** [Checking the marked pad](Retention/pad.md) with a scalar or phase-sensitive reader can establish a joint energy probability under a calibrated low-energy response and a closed energy boundary. A perfectly reconstructed external record can fail to identify internal payments.
 
-**Next assignment, 31B.** Screen wave observability, trapped modes, passive network monitoring and finite-time energy bounds. Can a recording surface check a hidden output by waiting for every geometrical route to reach it? Start with the smallest pair of paths, include relative phase and the unrecorded port, and compare the shortest arrival with the time needed for a worst-case guarantee.
+**Eighty-fifth decision, 28 December 2026.** [A finite two-path pulse](Retention/gate.md) leaves a minimum at one observed port because the first and last copies lack partners. Hard temporal support and a vacant spare do the work. The same geometry admits perfect darkness with an extra input.
+
+**Next assignment, 31C.** Screen concentration inequalities, discrete boundary penalties and pulse-tail models. For one monitored difference port with a full nominal gate, replace a strict input window by an upper bound on the energy outside. Find the least tail fraction that can fake zero, the sharp lower guarantee below it and a check using both outer time intervals.
 
 ## Define what light could minimize
 
@@ -771,6 +774,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[30Z · Exactly one available excitation](Absorption/unit.md)** bounds a joint occupation probability using four scores. Three receivers with identical marks retain different energies. A record of the wave alone leaves the detector coupling open.
 
 **[31A · Retained energy at the marked site](Retention/pad.md)** gives an angle bound for a meter that responds to superpositions and a simpler bound for a scalar response law. The strongest failed control produces exactly the same readings with a completely empty pad.
+
+**[31B · Arrival and cancellation](Retention/gate.md)** uses the same two travel times for each pulse. The measured field combination fixes what the screen can see. The continuous extremum exposes a failed finite grid.
 
 ## Decide what survives
 
