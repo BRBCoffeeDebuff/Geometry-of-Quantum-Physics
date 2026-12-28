@@ -455,6 +455,40 @@ Now select an individual electron [one energy step above the charged ground stat
 
 **What changed?** A steady addition, an oscillation and a time-localized signal are three different demands on a source. The circle makes the bookkeeping simple. So far, our successful example requires quantized matter at the start.
 
+## 51. Which part of the clock can one quantum occupy?
+
+Open a [gate](Receivers/arc.md) for a sixteenth of a turn. Keep the rule that each input adds just one electron and leaves no vacancies in the original filled row. Count a launch only if it gives a single density quantum **and** the clock places it inside that gate. A certain quantum with uniform time succeeds in 6.25% of launches. A carefully shaped electron does better, about 17.74%, by giving up certainty. Even the best clock that follows time shifts cannot beat 19.4% under these assumptions.
+
+A very short mark takes high frequencies. Their energy costs more, and an electron added above the full row has a smaller overlap with those single waves. At an [average of two energy steps](Receivers/energygate.md) a simple sum of fractions limits the in-gate probability to three times the gate fraction. Prepare a wave quantum directly instead, allowing vacancies, and it can exceed that limit with the same average energy. The examples use a wider spread of energies.
+
+## 52. Does checking for a vacancy matter?
+
+Imagine asking a helper to see whether **any** original seat has been emptied. They keep a record but never show you the answer. Should your clock change?
+
+![Timing with and without a vacancy check](Receivers/vacancy.png)
+
+[In one example](Receivers/vacancy.md) the check leaves every energy probability unchanged and reduces the in-gate singles from 12.47% to 7.51%. The two parts of the wave can no longer interfere once they leave distinguishable records. Use separate preparations if you want to measure the vacancy rate without changing the state being timed.
+
+## 53. Let the ring grow
+
+The one quantum that was guaranteed used the ring's lowest frequency. [Stretch the ring](Receivers/longring.md) and that frequency drops. Holding the quantum at a fixed positive energy spoils the guarantee. An instrument missing the slowest waves can still report one very often.
+
+![Counting fast waves on longer rings](Receivers/longring.png)
+
+There is another trap. Let a pair of slow quanta each have a fifty-fifty chance of reaching the counter. Half of these pairs register as a single. In the [two-step example](Receivers/filter.md), losing power raises the fraction of single reports from 50% to 75%. Every launch is included.
+
+## 54. Did the hidden waves keep a clue?
+
+Make a table. List possible visible frequencies down the side and the energy left in slow waves across the top. If one visible frequency leaves little energy and another leaves a lot, the slow waves can tell the difference. A single count need not give a repeatable wave. If every row of the amplitude table is a scaled copy of the first, the clue disappears.
+
+[The pure shape](Receivers/purity.md) requires multiplying each successive electron amplitude above the floor by the same complex number. The best long-ring rate then approaches 52.76%. Without the purity requirement, the best number rate approaches 82.85%. At that rate almost all the information about the visible frequency is in correlations with the rest of the wave.
+
+![One report versus a repeatable wave](Receivers/purity.png)
+
+There is a [test with room for measurement error](Receivers/ratepurity.md). Miss the first 63 harmonics and resolve the rest. A single rate of at least 82% forces purity below 59.13% in this model. Combine two independent copies at a balanced splitter. With the stated calibration of the instruments, a high single rate and too few coincidences together would contradict the source model.
+
+**What changed?** A surface that retains all relevant amplitudes can give a much richer account of a wave than a single phase or a minimum distance. Which details survive the measurement changes what the next instrument can predict. We can calculate that loss of information given quantum laws. We still need those laws to assign probabilities, fix an energy unit and explain what is recorded.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
@@ -473,6 +507,9 @@ Now select an individual electron [one energy step above the charged ground stat
 | Does electric memory fix wave action? | [Reorder the waits](Receivers/memory.md) and compare spectra | A time-resolved waveform or additional source constraints |
 | Can a phase turn count an electron? | Compare [signed area and stretching](Receivers/leviton.md) on a disk | A filled edge, exclusion, a reservoir and the charge unit |
 | Does one electron make one wave quantum? | [Count the energy steps](Receivers/orbital.md) above the charged ground state | An energy-selected electron and a resonant converter |
+| How tightly can a single be timed? | Bound the [wave height at a fixed energy](Receivers/energygate.md) | A specified source, vacancy control and a covariant time report |
+| Does a single report imply a single wave? | [Count only the fast waves](Receivers/longring.md) | A calibrated frequency response and number resolution |
+| Is the visible wave repeatable? | Compare [rows of amplitudes](Receivers/purity.md), then [interfere independent copies](Receivers/ratepurity.md) | Known preparation family, coherent number selection and independent sources |
 | Can a later choice change a mark already read? | [Test the earlier marginal](Absorption/routes.md) with a later independent switch | A clock, a genuinely closed record and a causal response law |
 | When is the result permanent? | Attempt to erase the record and recover interference | Which systems are accessible and what physically prevents reversal |
 

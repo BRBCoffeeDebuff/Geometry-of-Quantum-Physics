@@ -200,3 +200,11 @@ Run filter.py and filter_plot.py. Seed 3222000, [partition and derivative checks
 [Proof](purity-proof.md). Schneider et al. Eq. (3) and Knirsch et al. Lemma 2.1 imply a geometric amplitude tail for exact purity. At a sharp positive threshold the large-ring optimum is .52761 under this requirement. The unrestricted count optimum is .82850 and its maximizing grade has vanishing purity. Slow waves retain spectral information.
 
 Run purity.py and purity_plot.py. [Finite checks](purity-check.csv) at $10^{-9}$, [curves](purity-curve.csv), [limit](purity-limit.csv). Seed 3223000. [Pair records](purity-record.csv) and [test](purity-test.csv) use 16,384 attempts per arm and .005 bias. A contrast above .03 rejects equal interference rates for common and independently randomized phases. Next bound approximate purity.
+
+## 32X · Can high counts and high purity coexist within measurement error?
+
+28 December 2026 UTC · [Source b5436bd](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b5436bd63990b685bfda416d0eb1e864aaf79800) · [Frozen comparison 1ec79f2](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1ec79f20296265cc11bdaa4e5df8076124da9ed3) · [Closest result and search log](ratepurity-protocol.md) · [Finding, derivation and test](ratepurity.md) · [Data](ratepurity-data.csv) · [Solver](ratepurity.py) · [Plot](ratepurity_plot.py)
+
+[Proof](ratepurity-proof.md). Wei and Goldbart following Eq. (5) and Meyer-Scott et al. Eqs. (22)–(23) give the overlap background. A bound using orthogonal total-energy sectors survives arbitrary mixtures of vacancy-free orbitals. At first visible harmonic 64 and singles at least .820, purity is below .59123. Near the long-ring count optimum even coherent packets lose purity.
+
+Run ratepurity.py and ratepurity_plot.py. Seed 3224000. [Rational calculation](ratepurity-certificate.csv), [challenges](ratepurity-check.csv) at $10^{-9}$ and [synthetic records](ratepurity-test.csv). For independent copies, .9 efficiency per output and .001 bias in each rate, reject if singles exceed .824 and opposite-output coincidences fall below .10731 per attempted pair. Use 524,288 launches plus 524,288 pairs. Next challenge the sharp threshold assumption.

@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 32X.** Screen robust rate and purity bounds for joint amplitudes with energy selection. Derive a finite-precision incompatibility between close-to-optimal count rates and high purity, allowing coherent or mixed orbitals. Avoid extrapolating an exact rank-one classification to a noisy measurement.
+**Current assignment — Note 32Y.** Screen a frequency-dependent vacuum splitter and imperfect number collection. Replace the sharp floor by partial transmissions around it. Test whether the single-rate and interference bound survives with independently calibrated responses, including the many unseen modes and mixtures. Separate conversion loss from output counter loss.
 
 ## Progress
 
@@ -190,8 +190,9 @@
 | [32U](Receivers/longring.md) | Does a sure wave quantum survive a long ring? | The sure energy vanishes. At a fixed positive floor the best one-resolved rate approaches 82.85%. |
 | [32V](Receivers/filter.md) | Can selective loss improve the single count? | Half collection of slow waves can raise apparent singles from 50% to 75%. This gain vanishes for the optimized upper-frequency range on a long ring. |
 | [32W](Receivers/purity.md) | When does one resolved quantum have a definite shape? | A geometric tail is necessary for a pure single. Its best large-ring yield is 52.76%, compared with 82.85% for unrestricted counting. |
-| [32X](#from-a-wave-to-a-detector-record) | How pure can a nearly rate-optimal wave be? | Next |
-| [32Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [32X](Receivers/ratepurity.md) | How pure can a nearly rate-optimal wave be? | At a floor of harmonic 64, singles at or above 82% imply purity below 59.13% even for mixed orbital preparations. |
+| [32Y](#from-a-wave-to-a-detector-record) | Can a smooth frequency response evade the two-rate test? | Next |
+| [32Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -568,7 +569,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **One hundred and thirty-second decision, 28 December 2026.** [A pure visible wave](Receivers/purity.md) requires proportional rows of the joint amplitudes. A geometric electron spectrum above the threshold prevents the residual wave from carrying which-frequency information. The exact purity result needs a finite-precision counterpart.
 
-**Next assignment, 32X.** Screen robust rate and purity bounds for joint amplitudes with energy selection. Derive a finite-precision incompatibility between close-to-optimal count rates and high purity, allowing coherent or mixed orbitals. Avoid extrapolating an exact rank-one classification to a noisy measurement.
+**One hundred and thirty-third decision, 28 December 2026.** [A tolerance for a real counter](Receivers/ratepurity.md) follows by bounding the contribution of every energy diagonal to a product state. No fit to the unknown orbital is needed. The near-optimal count rate forces low purity even in superpositions.
+
+**Simplicity check after 32X.** The [one-line energy bound](Receivers/energygate.md) and [table of leftover energy](Receivers/purity.md) are the simplest explanations in this group. The table predicts a [finite test](Receivers/ratepurity.md) even for unknown orbital shapes. These are wins for explanation and constraints on an engineered source. A surface is useful for encoding phases and correlations, not evidence of a physical extra time coordinate. No simplification of the fundamental postulates or measured disagreement with standard quantum mechanics has been obtained.
+
+**Next assignment, 32Y.** Screen a frequency-dependent vacuum splitter and imperfect number collection. Replace the sharp floor by partial transmissions around it. Test whether the single-rate and interference bound survives with independently calibrated responses, including the many unseen modes and mixtures. Separate conversion loss from output counter loss.
 
 ## Define what light could minimize
 
@@ -1033,6 +1038,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[32V · Counting through loss](Receivers/filter.md)** · Passive loss can improve one-count probability. A number-resolving counter and a binary counter can report opposite trends. Full-band filter optimization remains open.
 
 **[32W · The unread spectrum](Receivers/purity.md)** · Requiring the entire resolved single to have one pure shape reduces the optimal large-ring rate to 52.76%. Counting the waves alone can hide near-total loss of temporal purity.
+
+**[32X · Measurable purity bound](Receivers/ratepurity.md)** · At a sharp floor of 64 the model predicts a coincidence floor given the single rate, even when the input orbital varies. The estimate is conservative. Shared randomness between copies can break the inference.
 
 ## Decide what survives
 
