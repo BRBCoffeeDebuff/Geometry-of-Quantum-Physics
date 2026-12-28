@@ -2,6 +2,8 @@
 
 [Project index](../README.md) · [Active plan](../RESEARCH_PLAN.md) · [Earlier tests of time and paths](../TemporalPaths/README.md) · [Receiver record](../Fields/README.md)
 
+**[Holography and the energy of a mark](hologram.md)** · [The boundary research plan](../RESEARCH_PLAN.md#holography-as-a-core-geometric-question)
+
 **[Read the synthesis of 27O–T](rule.md)** · What geometry tells us about one measured field coordinate, which assumptions it consumes and where the argument fails.
 
 ## The shortest account we have
@@ -163,6 +165,8 @@ An optical boundary record recovers a relative phase pattern and can leave the s
 **Full replay through 27S · 28 December 2026 UTC.** [Source 5a4f3e5](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5a4f3e5d91bf94719411e36311b0a0bf256dce38) reproduced 114 tables and 19 figures byte for byte from the Python sources in a temporary directory. The routing verifier passed all four baseline digests, 179,200 joint rows, 24 summaries, 36 canonical cases, enclosures, controls and links. [Interpretation and limits](rule.md).
 
 **Full replay through 27T · 28 December 2026 UTC.** [Source 243d463](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/243d4634185631340d602ded57157994aca638d2) reproduced all 119 tables and 20 figures byte for byte. The routing verifier again passed all four baseline digests, 179,200 joint rows, 24 summaries, 36 canonical cases, enclosures, controls and links. The new study also passed a separate staged export and replay. [Two derivations and their costs](rule.md).
+
+**Full replay through 27U · 28 December 2026 UTC.** [Source 3ababc9](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3ababc94dbc3ce24b55f1dfecefb329fd885e758) reproduced all 129 tables and 21 figures byte for byte. The earlier routing verifier passed all four baseline digests, 179,200 joint rows, 24 summaries, 36 canonical cases, enclosures, controls and links.
 
 ## Reproduction
 
