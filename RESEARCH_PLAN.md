@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 25A.** [The finite four-channel router](Composition/remote.md) fails as a separated readout. Keep it only as a shared apparatus. Screen how spatial translations, free propagation and interferometry work for a massive particle. Identify which geometry fixes dispersion and which extra premises supply mass, boosts and the action calibration. The measurement mechanism remains open.
+**Current assignment — Note 25B.** [Free flight](Matter/free.md) required boost symmetry. Screen what a rigid rotation of an oscillator's phase plane forces, including spectral spacing, absolute phase and detector records. Keep tunneling and exchange next.
 
 ## Progress
 
@@ -22,7 +22,8 @@
 | [24A](Composition/contact.md) | Can one reversible contact determine the joint geometry? | Conditional proof for unequal finite sizes, orientation and energy calibration. |
 | [24B](Composition/source.md) | What produces entanglement, swapping and the observed correlations? | Established quantum predictions reproduced with explicit gates and loss. |
 | [24C](Composition/remote.md) | Can one four-port router serve two distant detectors? | Proposed local action fails with four strictly positive gains. Analytical proof and numerical error budget. |
-| [25A onward](#extend-the-same-rules-beyond-light) | Do the same premises explain massive particles, spin and exchange? | Next |
+| [25A](Matter/free.md) | Do packet spreading and recoil select the free kinetic law? | Counterexample, conditional boost proof and refocusing test. |
+| [25B onward](#extend-the-same-rules-beyond-light) | Which geometric premises suffice for the remaining matter and exchange tests? | Next |
 | [26](#extend-the-same-rules-beyond-light) | What fixes relativistic fields and the classical limit? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
@@ -176,6 +177,8 @@ Check unconditional local signs, all times, energies and missed events as a remo
 First check the literature on translation symmetry, boost covariance, projective phase and dispersion on a line. Compare a massive-particle interference phase and packet spreading with alternatives that share the same position geometry. Check the external assumptions needed for the conventional kinetic term. Reuse the [domain analysis](StateGeometry/pixels.md) and separate arrival time from preparation phase.
 
 Apply the geometry to a massive particle interferometer, free spreading, a bound oscillator, tunneling and spin rotations. Demand an explicit account of the spinor sign under a full turn, boson and fermion exchange, the two-photon interference dip and exclusion. Recover these from the composition and symmetry rules or mark each missing premise. [12]
+
+**[Free motion checkpoint](Matter/README.md).** Full boosts fix dispersion up to calibration and frame. One kick size plus widths does not. A known input phase or two additional mode preparations give stronger tests. Check the kinetic term separately before attributing a bound-state result to the potential.
 
 ### 26   Relativistic fields and the classical limit
 
