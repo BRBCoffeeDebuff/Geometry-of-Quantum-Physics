@@ -152,3 +152,11 @@ Run echo.py and echo_plot.py. [Beats](echo-beats.csv) · [Compatible disk](echo-
 **Application of an established operator extremum.** [Proof](early-proof.md) translates temporal Schur complements to polarization, references and a passive loss completion. One outer factor attains the earliest cumulative bound for every pulse. A delayed, spectrally equivalent network refutes automatic selection. Single-slot and time-dependent interpretations fail.
 
 Run early.py and early_plot.py. [Spectral refinement](early-refine.csv) · [Design](early-design.csv) · [Counts](early-test.csv). Seeds 3117000–2, $10^{-9}$ identities, $10^{-6}$ well-conditioned convergence and 99% joint count ranges. At 2,048 launches reject mandatory selection below .27 in the first slot subject to .03 calibration tolerance. Spectral zeros slow convergence and undersampling can invalidate a numerical bound. Next test sparse spectral access without a known degree.
+
+## 31R · Steady colors and finite bands give different timing bounds
+
+28 December 2026 UTC · [Source a626002](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a6260020f41f812b8121a966d782a8797ebfe92e) · [Frozen comparison 9c94e6d](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9c94e6d1e585f9bbad7c7dd1273c3c96b7894084) · [Closest result and search log](colors-protocol.md) · [Finding, derivation and test](colors.md) · [Data](colors-data.csv) · [Solver](colors.py) · [Plot](colors_plot.py)
+
+**Constructive failure and sharp bound.** [Proof](colors-proof.md) adapts boundary interpolation to exact matrix samples and arbitrary finite prompt windows. Eight exact dark frequencies can hide 98.01% immediate transfer. With two full half-band means .81 and .09, at most .27 can emerge immediately. Finite filters approach this limit. No quantum distinction.
+
+Run colors.py and colors_plot.py. [Matrix](colors-matrix.csv) · [Ring convergence](colors-refine.csv) · [Smoothed bands](colors-bands.csv) · [Exact means](colors-fixed.csv) · [Counts](colors-test.csv). Seeds 3118000–2, $10^{-9}$ identities, $10^{-6}$ refinement and 99% joint count ranges. At 32,768 independent attempts per setting require a violation after lowering the prompt fraction and raising the band fractions by .02. Next test whether finite pairs of flashes suffice.

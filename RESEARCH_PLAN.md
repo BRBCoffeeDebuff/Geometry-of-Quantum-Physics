@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 31R.** Review boundary interpolation, passive realizations and finite spectral metrology. Can any finite list of exact single-frequency observations impose a nontrivial early-arrival bound without a degree, memory or regularity limit? Start with a scalar loss response and a regular frequency comb. Include calibrated complex amplitudes if possible. Compare a genuinely finite-width probe and specify which additional physical resource restores useful bounds.
+**Current assignment — Note 31S.** Screen covariance extension, passive spectral caps and prediction error from finitely many time-lag correlations. Use a single flash and neighboring coherent pairs of known phases, recording total success for each. What is the sharp largest first-slot probability for a passive stationary device? Test the ordinary unconstrained optimum for physical feasibility. Account for the cost of collecting late events and the possibility of a genuinely finite readout.
 
 ## Progress
 
@@ -158,8 +158,9 @@
 | [31O](Retention/surface.md) | How many independent polarization responses does a surface see? | Two with linear settings, four with complete polarimetry on an interior ray. Hidden paths can reproduce the full operation. |
 | [31P](Retention/echo.md) | Can a spectrum and a flash both miss a delay? | Yes. Two coherent flashes change a slot probability from 50% to 10% with the same earliest time and flash histogram. |
 | [31Q](Retention/early.md) | Can one device win every timing comparison? | For a fixed complete spectrum, yes. The earliest releases 36% in the first slot. An equally admissible device releases 18%. |
-| [31R](#from-a-wave-to-a-detector-record) | Can finitely many colors constrain the earliest possible arrival? | Next |
-| [31S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [31R](Retention/colors.md) | Can finitely many colors constrain prompt arrival? | Isolated points cannot without memory limits. Two full half-band averages of 81% and 9% cap prompt arrival at 27%. |
+| [31S](#from-a-wave-to-a-detector-record) | Can short flash pairs bound what leaves immediately? | Next |
+| [31T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -454,7 +455,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **One hundredth decision, 28 December 2026.** [The earliest cumulative response](Retention/early.md) is an attainable least-squares bound under spectral and causal assumptions. This is an application of signal processing. The geometry simplifies what a time extremum could mean, but the delayed control refutes compulsory extremization even with the same spectrum.
 
-**Next assignment, 31R.** Review boundary interpolation, passive realizations and finite spectral metrology. Can any finite list of exact single-frequency observations impose a nontrivial early-arrival bound without a degree, memory or regularity limit? Start with a scalar loss response and a regular frequency comb. Include calibrated complex amplitudes if possible. Compare a genuinely finite-width probe and specify which additional physical resource restores useful bounds.
+**One hundred and first decision, 28 December 2026.** [Discrete colors and broad bands](Retention/colors.md) constrain different things. Exact complex point data permit arbitrarily different early windows. A logarithmic spectral bound from two finite bands is sharp, yet measuring those bands and collecting the entire tail require additional control.
+
+**Next assignment, 31S.** Screen covariance extension, passive spectral caps and prediction error from finitely many time-lag correlations. Use a single flash and neighboring coherent pairs of known phases, recording total success for each. What is the sharp largest first-slot probability for a passive stationary device? Test the ordinary unconstrained optimum for physical feasibility. Account for the cost of collecting late events and the possibility of a genuinely finite readout.
 
 ## Define what light could minimize
 
@@ -855,6 +858,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[31P · A clock and two flashes](Retention/echo.md)** A common impulse histogram forces any ordering valid for every input and deadline to be equality. Three delay taps give a minimal counterexample to predicting arrivals from that histogram and every single-frequency response.
 
 **[31Q · A meaningful minimum](Retention/early.md)** The least total response over mathematical continuations gives an attainable maximum by each deadline. Ordinary passive filters can fail to attain it. Causality by itself leaves the actual response open.
+
+**[31R · What finitely many colors imply](Retention/colors.md)** A finite set of exact complex scattering matrices permits prompt or delayed devices when memory is unrestricted. Two band averages give a real bound on immediate transmission, with no new physics.
 
 ## Decide what survives
 
