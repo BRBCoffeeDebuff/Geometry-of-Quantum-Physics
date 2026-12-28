@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 29O.** Screen repeated path measurements, positive matrix fidelity, discrete nonlinear optimization and inhomogeneous markers. Determine whether two conditionally independent reports on the [29N clock](LoopPhase/witness.md) do best with identical translated error patterns. Seek rigorous upper bounds or a specific failure. Retain the hidden drift control and separate error on individual edges from the average.
+**Current assignment — Note 29P.** Screen many independent environment fragments, redundant discrimination and coherence preserved on subspaces. On the finite [29O clock](LoopPhase/independent.md), test the identical translated solution at three and more observers. At fixed measured mean contrast and a growing number of records seek a sharp limit, finite-size bounds, and a measurement that would expose concentration on a few neighboring pairs. Distinguish conditional factorization from a shared noisy answer.
 
 ## Progress
 
@@ -103,8 +103,9 @@
 | [29L](LoopPhase/overlap.md) | Can a boundary preserve nearby phases and reverse distant ones? | Yes. For 32 arrival times, .961% neighboring error allows a complete fringe reversal half a turn away. |
 | [29M](LoopPhase/arrival.md) | How well could the recording surface reveal one arrival? | At 1% neighboring error, at most 19.96% of 32 uniform arrivals can be guessed from a separate record. The same error allows a blind guess. |
 | [29N](LoopPhase/witness.md) | Can two observers both reach the single-reader limit? | Yes if they share their mistakes. At intermediate errors conditional independence rules this out. Even the signal and either one report can hide the difference. |
-| [29O](#from-a-wave-to-a-detector-record) | How close to the shared limit can independent records come? | Next |
-| [29P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [29O](LoopPhase/independent.md) | How close can independent records come? | At 1% error across eight slots independent readers reach 21.53% correct, against 25.69% with a common answer. Uneven errors cannot beat this. |
+| [29P](#from-a-wave-to-a-detector-record) | What happens when many observers read one recording surface? | Next |
+| [29Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -263,7 +264,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Forty-fifth decision, 28 December 2026.** [Two witnesses](LoopPhase/witness.md) may share a noisy answer. Their measured disagreement limits their accuracy. Agreement cannot date the event.
 
-**Next assignment, 29O.** Screen repeated path measurements, positive matrix fidelity, discrete nonlinear optimization and inhomogeneous markers. Determine whether two conditionally independent reports on the [29N clock](LoopPhase/witness.md) do best with identical translated error patterns. Seek rigorous upper bounds or a specific failure. Retain the hidden drift control and separate error on individual edges from the average.
+**Forty-sixth decision, 28 December 2026.** [Independent reports](LoopPhase/independent.md) have a sharp region via a weighted cyclic matrix. The single-report test avoids matching observers, but has little margin for systematics. Prefer the direct two-report test where the specific alternative is suitable.
+
+**Next assignment, 29P.** Screen many independent environment fragments, redundant discrimination and coherence preserved on subspaces. On the finite [29O clock](LoopPhase/independent.md), test the identical translated solution at three and more observers. At fixed measured mean contrast and a growing number of records seek a sharp limit, finite-size bounds, and a measurement that would expose concentration on a few neighboring pairs. Distinguish conditional factorization from a shared noisy answer.
 
 ## Define what light could minimize
 
@@ -554,6 +557,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[29M · A separate timestamp](LoopPhase/arrival.md)** · The best guessing rate from the rest of the apparatus is bounded by squared distances between neighboring wave records. A one-parameter two-direction shape attains the bound. The test assumes the quantum rule for reading a marker and cannot tell whether any particular observer actually read one.
 
 **[29N · Two witnesses](LoopPhase/witness.md)** · Agreement, information about the true slot and loss of interference are different observables. Saturating the individual limit forces agreement at interior errors. A shared noisy answer suffices. The actual event rule remains open.
+
+**[29O · Independent timing limits](LoopPhase/independent.md)** · An exact upper bound survives asymmetric resolution. Conditional independence gives a measurable restriction distinct from the one imposed by the wave law alone. The reference instrument supplies the statistical assumptions.
 
 ## Decide what survives
 

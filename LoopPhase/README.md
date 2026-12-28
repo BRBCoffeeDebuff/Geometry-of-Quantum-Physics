@@ -154,3 +154,13 @@ Run <code>python3 -B LoopPhase/arrival.py</code> and <code>python3 -B LoopPhase/
 Uffink and Hilgevoord Eq. (8) gives the overlap idea. Ozawa Theorem 1 does not cover arbitrary noisy answers. A sharp two-site bound shows that simultaneous optimal observers must agree for interior errors. Conditional independence excludes saturation. Two channels with identical signal and individual report statistics can have 15.26% or 100% agreement. A 611-pair test of a 20% shared answer mixture at .002 bias uses no hidden labels. A shared offset can imitate the effect. An exploratory search over identical independent markers gave no improvement over a cyclic profile. It supplies no proof. Next resolve the unrestricted product problem.
 
 Run <code>python3 -B LoopPhase/witness.py</code> and <code>python3 -B LoopPhase/witness_plot.py</code>. Seeds 2912141–2912143. Tolerance $10^{-8}$. Isolated replay reproduced 83 tables and fourteen figures.
+
+## 29O · The best two independent records
+
+28 December 2026 UTC · [Source ed005d0](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ed005d02984c4621bd0b3948c875259e32f9c2c5) · [Frozen comparison cf712ef](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/cf712ef3960a56cd33066a588c77b2a7c577408a) · [Closest result and search log](independent-protocol.md) · [Finding, derivation and test](independent.md) · [Data](independent-data.csv) · [Solver](independent.py) · [Plot](independent_plot.py)
+
+[Proof](independent-proof.md) · [Cycle matrices](independent-matrix.csv) · [Random checks](independent-random.csv) · [Search](independent-search.csv) · [Controls](independent-controls.csv) · [Rational certificate](independent-cover.csv) · [Test cost](independent-cost.csv) · [Synthetic batches](independent-trials.csv)
+
+Mori Eq. (42) gives the single-loop variance factor. With weights chosen in proportion to the observed neighboring affinities the matrix bound controls their root mean square, yielding the optimal two-reader curve even at uneven resolution. At eight slots and 1% error mean accuracy is at most 21.53% under conditional independence, compared with 25.69% for copies. The one-report design needs 49,119 trials with .0005 bias. It cannot distinguish the matched devices of 29N. A biased prior defeats the bound. Next test higher multiplicity.
+
+Run <code>python3 -B LoopPhase/independent.py</code> and <code>python3 -B LoopPhase/independent_plot.py</code>. Seeds 2912151–2912153 and 305, tolerance $10^{-8}$. Clean replay reproduced 91 tables and fifteen figures.

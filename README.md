@@ -22,6 +22,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [29L · Can a boundary preserve nearby phases and reverse distant ones?](LoopPhase/overlap.md) | Yes. For 32 arrival times, .961% neighboring error allows a complete fringe reversal half a turn away. |
 | [29M · How well could the recording surface reveal one arrival?](LoopPhase/arrival.md) | At 1% neighboring error, at most 19.96% of 32 uniform arrivals can be guessed from a separate record. The same error allows a blind guess. |
 | [29N · Can two observers both reach the single-reader limit?](LoopPhase/witness.md) | Yes if they share their mistakes. At intermediate errors conditional independence rules this out. Even the signal and either one report can hide the difference. |
+| [29O · How close can independent records come?](LoopPhase/independent.md) | At 1% error across eight slots independent readers reach 21.53% correct, against 25.69% with a common answer. Uneven errors cannot beat this. |
 
 | Read the receiver studies | What to look for |
 |---|---|

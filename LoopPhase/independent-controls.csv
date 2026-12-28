@@ -1,0 +1,6 @@
+case,P,contrast,nominal_cap,conditional_tv
+known_prior,0.5,1,0.125,0
+flat_prior,0.125,1,0.125,0
+drifting_offset,0.2061015487983,0.9604,0.25693075301,0.01732518284385
+shared_shift,0.25693075301,0,1,0.8474294780187
+one_edge,0.875,0.125,0.935416665379,0
