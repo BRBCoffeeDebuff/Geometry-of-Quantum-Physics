@@ -84,3 +84,13 @@ Run <code>python3 -B LoopPhase/null_cost.py</code>, <code>python3 -B LoopPhase/n
 Shirts Eqs. (4)–(6) give the thermal tilt and Pinelis Theorem 2.1 covers separate tails. A single score and a cold mean force the equilibrium step with a true zero anchor. The sharp two-sided bound gives a finite error test. The binary warm empty fraction is .20 for a fixed step versus 1/6 in the split example. The 17,352-pair comparison needs .002 control of the directional probability. A drifting clock copies this gap. A hidden empty-state energy and an unrelated late report defeat wider claims. Next use two deliberately prepared mixtures to examine a late report directly.
 
 Run <code>python3 -B LoopPhase/thermal.py</code> and <code>python3 -B LoopPhase/thermal_plot.py</code>. Seed 291207, $10^{-9}$ analytical tolerance. Four mesh spacings, final optimization gap below $1.17\times10^{-6}$. Isolated replay reproduced 33 tables and seven figures.
+
+## 29H · Two brightness settings and a later report
+
+28 December 2026 UTC · [Source 63097b9](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/63097b9e138ecc19db8612a495d5b706685286a1) · [Frozen comparison a54a7b8](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a54a7b8289c0fdbe8a888299a1785914e1dcbde3) · [Closest result and search log](pulse-protocol.md) · [Finding, derivation and test](pulse.md) · [Data](pulse-data.csv) · [Solver](pulse.py) · [Plot](pulse_plot.py)
+
+[Proof](pulse-proof.md) · [Linear programs](pulse-lp.csv) · [Fock simulation](pulse-fock.csv) · [Coherence failure](pulse-coherence.csv) · [Trials](pulse-trials.csv) · [Costs](pulse-cost.csv)
+
+Kanamori et al. §2.2 give the squared-loss identity. The two calibrated Poisson preparations measure a transformed analog error and give a sharp uniform linear penalty for misassigned integer reports. A fixed-phase counterexample matches both histograms and fails 74.12% of the time on the randomized target. A .0002 score budget and 924,200 launches distinguish perfect reports from at least 10% wrong. The single score cannot separate 1% from 10%. Prefer 29B where feasible. A correct label can still lack any corresponding energy transfer. Next use forward and reverse heat currents to test the physical debit.
+
+Run <code>python3 -B LoopPhase/pulse.py</code> and <code>python3 -B LoopPhase/pulse_plot.py</code>. Seeds 291208 and 291209, nominal tolerance $10^{-9}$. Isolated replay reproduced 39 tables and eight plots.

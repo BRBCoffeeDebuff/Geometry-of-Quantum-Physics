@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A two-temperature test](LoopPhase/thermal.md) can exclude fluctuating equilibrium energies with an independent mean and a true zero. A meter that introduces its error after preparation can pass even when every nonempty report is wrong.
+**Current finding** · [Two light levels](LoopPhase/pulse.md) can bound the error of an energy label with a trusted randomized phase. A fixed-phase counterexample passes both histograms and fails on 74% of the test input. The next question is what the receiver actually gained.
 
 | Read the phase and energy studies | What to look for |
 |---|---|
@@ -15,6 +15,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [29E · What does the closest combination of earlier waves predict?](LoopPhase/reach.md) | Its squared mismatch is the sharp upper limit on the next dark fraction after perfect finite calibration. Every smaller value is possible. |
 | [29F · Can the distance be measured by subtraction?](LoopPhase/null.md) | Two power readings bound it with full collection. A single holographic mode can miss the entire residual. |
 | [29G · Can equilibrium exclude fluctuating payments?](LoopPhase/thermal.md) | Thermal energy is fixed by equality with a true empty state and a calibrated mean. A late meter can still be wrong on every occupied trial. |
+| [29H · Can two ordinary pulses test a later energy report?](LoopPhase/pulse.md) | Two bounded scores check a meter on a trusted phase mixture. Fixed-phase calibration can miss 74% errors. |
 
 | Read the receiver studies | What to look for |
 |---|---|

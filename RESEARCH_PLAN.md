@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 29H.** Screen detector tomography, state-dependent measurement errors and statistical estimation of likelihood ratios. Can two phase-randomized pulses of different brightness certify an arbitrary late report against a clock label using only two bounded averages? Compare to [29B](LoopPhase/clock.md), retain misses and test preparation leakage.
+**Current assignment — Note 29I.** Screen heat exchange fluctuation theorems, hidden currents and equality after coarse measurement. Can temperature changes and time reversal test the energy actually received at each of two ports from aggregate balances and reported labels? Test hidden work, spectator channels and whether a port can be certified without assuming a ladder.
 
 ## Progress
 
@@ -96,8 +96,9 @@
 | [29E](LoopPhase/reach.md) | What does the closest combination of earlier waves predict? | Its squared mismatch is the sharp upper limit on the next dark fraction after perfect finite calibration. Every smaller value is possible. |
 | [29F](LoopPhase/null.md) | Can the distance be measured by subtraction? | Two power readings bound it with full collection. A single holographic mode can miss the entire residual. |
 | [29G](LoopPhase/thermal.md) | Can equilibrium exclude fluctuating payments? | Thermal energy is fixed by equality with a true empty state and a calibrated mean. A late meter can still be wrong on every occupied trial. |
-| [29H](#from-a-wave-to-a-detector-record) | Can two ordinary pulses test an individual report? | Next |
-| [29I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [29H](LoopPhase/pulse.md) | Can two ordinary pulses test a later energy report? | Two bounded scores check a meter on a trusted phase mixture. Fixed-phase calibration can miss 74% errors. |
+| [29I](#from-a-wave-to-a-detector-record) | Can reversing a transfer check which receiver was paid? | Next |
+| [29J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -238,7 +239,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Thirty-eighth decision, 28 December 2026.** [Two thermal preparations](LoopPhase/thermal.md) and one calibrated mean test equilibrium energy sharpness. A hidden reference or error added after preparation defeats the inference about detector payment.
 
-**Next assignment, 29H.** Screen detector tomography, state-dependent measurement errors and statistical estimation of likelihood ratios. Can two phase-randomized pulses of different brightness certify an arbitrary late report against a clock label using only two bounded averages? Compare to [29B](LoopPhase/clock.md), retain misses and test preparation leakage.
+**Thirty-ninth decision, 28 December 2026.** [Two pulse settings](LoopPhase/pulse.md) replace a controlled clock with two trusted probability laws. The bound is costly and does not show who paid. A correct answer can be an electronic tag.
+
+**Next assignment, 29I.** Screen heat exchange fluctuation theorems, hidden currents and equality after coarse measurement. Can temperature changes and time reversal test the energy actually received at each of two ports from aggregate balances and reported labels? Test hidden work, spectator channels and whether a port can be certified without assuming a ladder.
 
 ## Define what light could minimize
 
@@ -515,6 +518,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[29F · Direct optical subtraction](LoopPhase/null.md)** · The last path alone normalizes the residual. A camera seeing only one mode can report perfect cancellation even though a later order test fails completely.
 
 **[29G · Thermal energy and later readings](LoopPhase/thermal.md)** · The warm empty fraction can constrain energy fluctuations through a sharp two-sided inequality. A noisy later meter can evade it completely.
+
+**[29H · Two light levels](LoopPhase/pulse.md)** · The change of brightness replaces an unobserved cross term in a squared error. Correct late reports are distinguishable from some false ones. The phase preparation, assignment rates and physical payments remain separate.
 
 ## Decide what survives
 
