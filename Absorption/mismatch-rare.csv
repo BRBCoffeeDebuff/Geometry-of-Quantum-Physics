@@ -1,0 +1,4 @@
+probability,radius,added_action,max_low_shift,max_high_shift
+1e-07,100,0.0005,4e-07,1e-07
+1e-07,1000000,50000,4e-07,1e-07
+1e-07,10000000000,5000000000000,4e-07,1e-07

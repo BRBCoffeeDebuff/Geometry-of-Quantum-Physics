@@ -215,3 +215,11 @@ Run bracket.py and bracket_plot.py. [Hermite integration](bracket-basis.csv) · 
 **Conditional uniform bound.** [Proof](grid-proof.md) combines positive Husimi smoothing with a variation bound around each angular orbit. Modified scores retain both endpoint tests at 8,192 common angles without an energy cutoff. If the source learns the reference setting it can imitate the wrong conclusion. Variable relative error remains outside the proof.
 
 Run grid.py then grid_plot.py. [Gaussian identities](grid-smear.csv) · [Stress tests](grid-stress.csv) · [Samples](grid-sample.csv) · [Design](grid-test.csv). Seed 3002401. Exact $10^{-8}$, refinement $10^{-6}$, joint sampling 99%. Lower mean below −.035 and upper above .800 in 131,072 independent pairs test the outer scales with .005 mean uncertainty. Next assess independent angle errors at the two screens.
+
+## 30Y · When the reference axes do not track
+
+28 December 2026 UTC · [Source c67374b](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c67374b4636d0fc5dbc6872193bce32924450c5d) · [Frozen comparison bbece52](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/bbece52dd578345c72af069f539375829f664a80) · [Closest result and search log](mismatch-protocol.md) · [Finding, derivation and test](mismatch.md) · [Data](mismatch-data.csv) · [Solver](mismatch.py) · [Plot](mismatch_plot.py)
+
+**Counterexample and conditional repair.** [Proof](mismatch-proof.md) uses an alarm on individual late projections before subtraction. Arbitrarily small relative angle errors can produce a false low score at unbounded coherent amplitude. A bound on the probability of large observed projections controls both score errors. It does not bound the mean energy. A silent monitor fails.
+
+Run mismatch.py then mismatch_plot.py. [Alarm bound](mismatch-tail.csv) · [Power](mismatch-test.csv) · [Readings](mismatch-sample.csv) · [Rare extremes](mismatch-rare.csv). Seed 3002501. Exact $10^{-8}$, refinement $10^{-6}$ and 99% simulation coverage. Require at most four alarms in 262,144 pairs, then compare the complete means with −.044 and .800. Next relate homodyne statistics to the occupation of one excitation at a still uncertain action scale.
