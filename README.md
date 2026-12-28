@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [When do two clock levels suffice?](Absorption/span.md) · Equal amplitudes at the endpoints give the most error-free time reports until the clock spans half a pulse bandwidth. Above that, a third level can beat every pair.
+**Current finding** · [How close can a finite clock come?](Absorption/split.md) · At a span of three quarters of the pulse bandwidth no discrete clock is exactly optimal. A 257-level design comes within ten correct reports per million launches.
 
 | Read the absorption studies | What to look for |
 |---|---|
@@ -13,6 +13,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [30C · Does sustained use select a fixed energy gain?](Absorption/fixed.md) | The midpoint wins on integer spans. A clock spanning four-thirds of a gap breaks the rule. |
 | [30D · Where does the pulse bandwidth go?](Absorption/bands.md) | The same arrival statistics can hide a sharp or a spread-out payment. A continuous input needs a matching output. |
 | [30E · Which clock best reads a flat band?](Absorption/span.md) | Through half a bandwidth two levels suffice. Beyond it three can beat every pair. |
+| [30F · Can a finite clock win exactly above half a bandwidth?](Absorption/split.md) | None wins from just over half through one bandwidth. At 0.75, 257 levels come within 10 reports per million. |
 
 | Read the phase and energy studies | What to look for |
 |---|---|

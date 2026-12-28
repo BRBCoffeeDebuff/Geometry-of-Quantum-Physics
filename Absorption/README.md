@@ -6,7 +6,7 @@ A time shift changes the relative phase of two colors. Interference with a clock
 
 ## Replay
 
-Run from the repository root with Python 3.12.14. Use a disposable environment. The [verifier](verify.py) starts with code alone in a temporary directory and compares every generated CSV and PNG byte against this branch. Matplotlib rendering can vary with fonts and platform. Direct scripts replace the corresponding local outputs. [Shared code](common.py) includes the exact binomial design and a search for a sufficient sample size, with no claim of minimality.
+Run from the repository root with Python 3.12.14. Use a disposable environment. The [verifier](verify.py) starts with code and the 30F integer witness in a temporary directory and compares every generated CSV and PNG byte against this branch. Matplotlib rendering can vary with fonts and platform. Direct scripts replace the corresponding local outputs. [Shared code](common.py) includes the exact binomial design and a search for a sufficient sample size, with no claim of minimality.
 
 ~~~sh
 python3 -m venv /tmp/absorption-env
@@ -21,6 +21,7 @@ python3 -B Absorption/verify.py
 python3 -m pip install cvxpy==1.7.5 clarabel==0.11.1 scs==3.4.0
 OPENBLAS_NUM_THREADS=1 python3 -B Absorption/deposit_cone.py
 OPENBLAS_NUM_THREADS=1 python3 -B Absorption/span_cone.py
+OPENBLAS_NUM_THREADS=1 python3 -B Absorption/split_cone.py
 ~~~
 
 ## 30A · The same label statistics permit different sharp gains
@@ -62,3 +63,11 @@ Run bands.py then bands_plot.py. [Phase and bandwidth controls](bands-control.cs
 **Conditional theorem and sharp counterexample.** Binary unambiguous discrimination at a fixed total is established. [Proof](span-proof.md) optimizes the entire initial energy distribution. Equal coherent endpoint weights win up to half a bandwidth. Above it, three levels can beat any pair. This requires a flat band, a specified delay, a freely engineered conserving reader and accessible outgoing energies. With those supplied, geometry gives a projection proof inside ordinary quantum mechanics.
 
 Run span.py then span_plot.py. [Random spectra](span-check.csv) · [Smooth clock](span-smooth.csv) · [Optional solver](span_cone.py) and [grid optima](span-cone.tsv) · [Power](span-cost.csv). Seeds 3000501–2, operator tolerance $10^{-9}$, cone tolerance $10^{-6}$. A correct count minus four times the wrong count of at least 1,969 in 4,836 challenges a quarter-width clock under .005 mean bias. Next decide if any finite number of levels can attain the optimum above half a bandwidth.
+
+## 30F · Exact optimum and finite precision are different questions
+
+28 December 2026 UTC · [Source 8988316](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/8988316e1b9dab1ddc207e8f60bd371509395e23) · [Frozen comparison 12606a9](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/12606a924a23083c1f3694251e70a0ab95be4cca) · [Closest result and search log](split-protocol.md) · [Finding, derivation and test](split.md) · [Data](split-data.csv) · [Solver](split.py) · [Plot](split_plot.py)
+
+**Conditional proof and failed experimental design.** [Splitting a single level](split-proof.md) rules out exclusively discrete optimal preparations for spans above half a bandwidth through one bandwidth. This is a moving integral of lengths, distinct from the pairwise energies of Balagué et al. The pulse edges, error-free decision rule and availability of continuous residual energies matter. At span .75, 257 levels leave less than .00000927 extra probability available. No evidence of a fundamental continuous clock follows.
+
+Run split.py then split_plot.py. [Standalone integer checker](split_cert.py) · [Witness](split-witness.tsv) · [Optional generation](split_cone.py) and [mesh comparison](split-cone.tsv) · [385 splits](split-check.csv) · [Unused range](split-slack.csv) · [Failed trial design](split-cost.csv). Seeds 3000601–2, $10^{-9}$ in direct checks and $10^{-6}$ for optional solver agreement. Check the integer witness before relying on a numerical optimizer. The zero-wrong rule falls to .28650 power at the stated .00005 misclassification allowance. Withdraw it. Next change the flat spectrum without losing orthogonality of the two arrival states.

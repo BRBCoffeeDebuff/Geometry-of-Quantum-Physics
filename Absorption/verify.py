@@ -22,13 +22,15 @@ def main():
         dest.mkdir()
         env = dict(os.environ, OPENBLAS_NUM_THREADS="1", OMP_NUM_THREADS="4",
                    MPLCONFIGDIR=str(Path(scratch)/"mpl"), XDG_CACHE_HOME=scratch, MPLBACKEND="Agg")
-        # Start without generated files. A stale table cannot silently pass.
+        # Copy the integer certificate as input. No generated CSV or PNG can silently pass.
+        shutil.copyfile(ROOT/"split-witness.tsv", dest/"split-witness.tsv")
         for src in ROOT.glob("*.py"):
             shutil.copyfile(src, dest/src.name)
         for script in ("deposit.py","deposit_plot.py", "sequence.py", "sequence_plot.py",
                        "fixed.py", "fixed_plot.py",
                        "bands.py", "bands_plot.py",
-                       "span.py", "span_plot.py"):
+                       "span.py", "span_plot.py",
+                       "split.py", "split_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

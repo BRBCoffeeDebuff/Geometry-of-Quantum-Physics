@@ -103,12 +103,25 @@ Now send another pulse. The clock can fill up or run down. [The order of the pay
 
 Could there be one preferred payment for a long run? [Paying 5.5 each time](Absorption/fixed.md) works best when the clock can hold one unit and we can add a level halfway up. Give it room for four-thirds of a unit and a payment of 5 plus one-third does better. The quantity being maximized is the chance of a whole string of correct labels in the long run. These are possible paths through the **energy levels of the receiver**. They tell us nothing directly about a path through spacetime. We are still supplying the colors, the allowed energy changes and the law for turning amplitudes into probabilities.
 
+## 9. Account for the colors between the lines
+
+Real pulses contain a spread of frequencies. Keep the rule that one lamp gets exactly 5 energy units. Now imagine the contribution at 5.06. Where can the .06 go? [The rest of the receiver](Absorption/bands.md) must be able to take up a continuous spread if the signal disappears. Two surfaces can read the same arrival labels while one puts this spread in the clock and the other puts it in the lamp.
+
+Give the surface room for that energy and ask a simpler question. How well can the clock distinguish two arrivals if the receiver may stay silent but must never give a wrong answer?
+
+For a pulse with a flat energy band, move a window across the clock levels. At a particular total energy keep just the levels that fit with a color in the pulse. Draw each allowed contribution as an arrow. Its length is the weight of that clock energy. Its angle is the phase difference between arrivals at that color. When the arrows close, the receiver can tell the arrivals apart perfectly at that total. An open gap between the first and last arrows tells us how many trials must go unanswered. This is the ordinary quantum overlap drawn one total energy at a time.
+
+[Two clock levels suffice](Absorption/span.md) up to half a bandwidth of initial energy range. Above that and up to one full bandwidth [no discrete clock is exactly best](Absorption/split.md). At three quarters of a bandwidth a clock with 257 levels gives about 582,199 correct reports in a million launches on average. No change to the initial clock in that range could add ten more. The remaining launches have no answer. A design can be close to the best allowed by the apparatus while still leaving many pulses unread.
+
+The geometry is in the space of phase comparisons. This construction neither locates a path in spacetime nor derives a physical law committing the receiver to a single permanent mark.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
 |---|---|---|
 | Which way does interference change? | Add the two phase arrows | Propagation, boundary conditions and a calibrated relative phase |
 | What could the surface distinguish? | Measure overlaps. For many readers, [count groups](LoopPhase/many.md) | A fixed recording interaction, readout and conditions on correlations |
+| How many arrivals can it read without mistakes? | Add phase arrows at [each matched total](Absorption/span.md) | An initial clock, pulse spectrum, accessible residual energies and a stationary reader |
 | How often does a port win? | Compare one uniform share with p | The origin of p and a physical source of the distribution |
 | How much arrives? | A continuous transfer scales with the wave. The same phase record permits [different sharp payments](Absorption/deposit.md) | A mechanism fixing the quantum scale and the coupling to the instrument |
 | When is the result permanent? | Attempt to erase the record and recover interference | Which systems are accessible and what physically prevents reversal |
