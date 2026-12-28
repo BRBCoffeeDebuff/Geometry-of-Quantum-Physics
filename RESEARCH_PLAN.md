@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 29I.** Screen heat exchange fluctuation theorems, hidden currents and equality after coarse measurement. Can temperature changes and time reversal test the energy actually received at each of two ports from aggregate balances and reported labels? Test hidden work, spectator channels and whether a port can be certified without assuming a ladder.
+**Current assignment — Note 29J.** Screen reverse measurement instruments, fluctuation theorems with feedback and absolute irreversibility. Include a finite writable memory in [29I](LoopPhase/exchange.md). Does resetting it to blank before both directions invalidate the inference? Seek a preparation and bounded correction using recorded endpoints. Count the reset cost and lost trials, and state which premise would still select a unique event.
 
 ## Progress
 
@@ -97,8 +97,9 @@
 | [29F](LoopPhase/null.md) | Can the distance be measured by subtraction? | Two power readings bound it with full collection. A single holographic mode can miss the entire residual. |
 | [29G](LoopPhase/thermal.md) | Can equilibrium exclude fluctuating payments? | Thermal energy is fixed by equality with a true empty state and a calibrated mean. A late meter can still be wrong on every occupied trial. |
 | [29H](LoopPhase/pulse.md) | Can two ordinary pulses test a later energy report? | Two bounded scores check a meter on a trusted phase mixture. Fixed-phase calibration can miss 74% errors. |
-| [29I](#from-a-wave-to-a-detector-record) | Can reversing a transfer check which receiver was paid? | Next |
-| [29J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [29I](LoopPhase/exchange.md) | Can reversal check which receiver was paid? | Three temperature settings suffice for an exact conditional test. Two equal-temperature receivers can conceal a quarter diversion. |
+| [29J](#from-a-wave-to-a-detector-record) | Can a record be written and still be tested by reversal? | Next |
+| [29K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -241,7 +242,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Thirty-ninth decision, 28 December 2026.** [Two pulse settings](LoopPhase/pulse.md) replace a controlled clock with two trusted probability laws. The bound is costly and does not show who paid. A correct answer can be an electronic tag.
 
-**Next assignment, 29I.** Screen heat exchange fluctuation theorems, hidden currents and equality after coarse measurement. Can temperature changes and time reversal test the energy actually received at each of two ports from aggregate balances and reported labels? Test hidden work, spectator channels and whether a port can be certified without assuming a ladder.
+**Fortieth decision, 28 December 2026.** [Testing a physical payment](LoopPhase/exchange.md) requires a temperature comparison for each independent direction of energy change. A hidden thermal mode defeats the test. The label must also pair correctly under reversal.
+
+**Simplicity check after 29I.** Optical subtraction, thermal reweighting, randomized pulse scores and reversed exchanges answer four different questions. In order they test a bound on interference, energy in equilibrium, a meter report and physical endpoint changes. Each is conventional measurement theory. Only the optical comparison reduced a planned measurement cost, and only under tight systematic control. Neither temporal distance minimization nor holographic storage yet explains a universal action unit, a single outcome or an empirical departure from quantum physics.
+
+**Next assignment, 29J.** Screen reverse measurement instruments, fluctuation theorems with feedback and absolute irreversibility. Include a finite writable memory in [29I](LoopPhase/exchange.md). Does resetting it to blank before both directions invalidate the inference? Seek a preparation and bounded correction using recorded endpoints. Count the reset cost and lost trials, and state which premise would still select a unique event.
 
 ## Define what light could minimize
 
@@ -520,6 +525,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[29G · Thermal energy and later readings](LoopPhase/thermal.md)** · The warm empty fraction can constrain energy fluctuations through a sharp two-sided inequality. A noisy later meter can evade it completely.
 
 **[29H · Two light levels](LoopPhase/pulse.md)** · The change of brightness replaces an unobserved cross term in a squared error. Correct late reports are distinguishable from some false ones. The phase preparation, assignment rates and physical payments remain separate.
+
+**[29I · Which account changed?](LoopPhase/exchange.md)** · Reversal gives one projection of the actual payment vector. A temperature basis tests all components under strict assumptions. The proof gives a way to check a proposed payment and no reason why that payment should be universal.
 
 ## Decide what survives
 

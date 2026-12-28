@@ -94,3 +94,13 @@ Run <code>python3 -B LoopPhase/thermal.py</code> and <code>python3 -B LoopPhase/
 Kanamori et al. §2.2 give the squared-loss identity. The two calibrated Poisson preparations measure a transformed analog error and give a sharp uniform linear penalty for misassigned integer reports. A fixed-phase counterexample matches both histograms and fails 74.12% of the time on the randomized target. A .0002 score budget and 924,200 launches distinguish perfect reports from at least 10% wrong. The single score cannot separate 1% from 10%. Prefer 29B where feasible. A correct label can still lack any corresponding energy transfer. Next use forward and reverse heat currents to test the physical debit.
 
 Run <code>python3 -B LoopPhase/pulse.py</code> and <code>python3 -B LoopPhase/pulse_plot.py</code>. Seeds 291208 and 291209, nominal tolerance $10^{-9}$. Isolated replay reproduced 39 tables and eight plots.
+
+## 29I · Endpoint energy changes and reported destinations
+
+28 December 2026 UTC · [Source fdda740](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/fdda74015320f381ee2619035f098f978f3ab2d6) · [Frozen comparison 985fabb](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/985fabb91f767f4d30a6ba3da65435e5c8bd3d80) · [Closest result and search log](exchange-protocol.md) · [Finding, derivation and test](exchange.md) · [Data](exchange-data.csv) · [Solver](exchange.py) · [Plot](exchange_plot.py)
+
+[Proof](exchange-proof.md) · [Work and label controls](exchange-controls.csv) · [Omitted mode](exchange-hidden.csv) · [Loose bounds](exchange-random.csv) · [Primary cost](exchange-cost.csv) · [Simulated batches](exchange-trials.csv) · [Simpler two-device test](exchange-label.csv)
+
+Andrieux et al. Eq. (28) supplies the finite exchange identity. Otsubo et al. Eq. (9) gives a related variational score. Under complete thermal accounting and reversible labels, exact equality for three independent temperature rows fixes the actual endpoint changes. Equal receiver temperatures alone miss a quarter diversion in a resonant model. Cooling A alone changes reverse B rates to 4.97% and 3.02%. A two-device test needs 2,018 preparations at .001 probability bias. The broader aggregate design needs 12.69 million at .001 score bias and the random error bounds were vacuous. An unobserved thermal mode can hide 39.32% source changes. Next include the memory that makes the record.
+
+Run <code>python3 -B LoopPhase/exchange.py</code> and <code>python3 -B LoopPhase/exchange_plot.py</code>. Seeds 2912091 and 2912092, nominal tolerance $10^{-9}$. Isolated replay reproduced 46 tables and nine figures.
