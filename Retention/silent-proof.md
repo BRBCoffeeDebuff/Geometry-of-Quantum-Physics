@@ -14,6 +14,8 @@ Use an ideal instrument with **one exclusive, exhaustive time record** and ordin
 
 The nearest [operational and functional equation results](silent-protocol.md) already treat consistency, binary self-similarity and normalization. This is a conditional analysis for an arrival instrument. Additivity over exclusive records and the relation between physically distinct packets are both used explicitly.
 
+**Cross-check against [27F](../WaveHistory/halves-proof.md), added during the 31W audit.** Its Eq. (1) already analyzes the same binary recursion, with an initially arbitrary half bias and a common response function supplied. Its Eq. (2) adds a nine-of-twelve test to fix the bias. Here exchange and causal consistency imply a common response and remove the bias, so only a second-half restart is needed. The finite comparison is different. The recursion itself is established and both routes still start with one record.
+
 ## Proof with a stability bound
 
 By causal consistency and exchange with any common complement, every two initial blocks of weight $x$ have the same chance, say $F(x)$. In fact their chances both equal one minus the chance of that complement. Thus $F(x)+F(1-x)=1$ and $F(1/2)=1/2$. One fixed half pulse H now suffices for all restart tests. A record by the end of $H(X/\sqrt2)$ occurs either in H or in its following segment, giving

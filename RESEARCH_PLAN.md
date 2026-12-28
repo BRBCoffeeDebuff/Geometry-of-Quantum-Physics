@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 31W.** Screen probabilistic process certification, mode-dependent passive loss and heralded filters. Use raw correct-slot returns, wrong-slot counts and a coherent probe. Seek a sharp lower bound for the joint return of an arbitrary late packet with unequal transmissions. Try to separate absorption from coherent disturbance and test whether a finite calibration can tolerate appreciable known loss. No conditioning away missing events.
+**Current assignment — Note 31X.** Audit the one-record premise in 27F and 31U. Screen random measures, void probabilities, optical thinning and conditional protocols. Allow empty launches, multiple records and coincident marks. Determine whether comparisons of quiet fractions can force a fixed number of distinct times and what physical conditions would turn that into a claim about one excitation. Seek sharp finite bounds or a counterexample.
 
 ## Progress
 
@@ -163,8 +163,9 @@
 | [31T](Retention/reject.md) | What can rejected light alone establish by a deadline? | The same first two ticks permit 25%, 9% or zero prompt transmission. One two-pulse setting certifies the upper limit. |
 | [31U](Retention/silent.md) | What does a quiet half imply about arrival probabilities? | An ideal single record, causal consistency, exchange and a fresh start after a silent half force squared time weights. Two threshold controls separate the assumptions. |
 | [31V](Retention/tail.md) | Does silence preserve the rest of the wave? | Timing alone cannot tell. With eight perfect slots, one coherent return of 99% certifies at least 96.03% for every late packet. |
-| [31W](#from-a-wave-to-a-detector-record) | Can the phase check survive unequal losses? | Next |
-| [31X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [31W](Retention/loss.md) | Can the phase check survive unequal losses? | Yes. The worst case concentrates phase error in the two weakest slots. Wrong-slot returns require a separate allowance. |
+| [31X](#from-a-wave-to-a-detector-record) | Can silent intervals force a single mark? | Next |
+| [31Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -473,7 +474,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 31V.** [The phase check](ONE_PULSE.md#31-does-the-wave-get-a-fresh-start-too) uses d slot calibrations and one coherent return to bound every pulse in the perfect case. A full complex tag Gram matrix would use d(d−1) real off-diagonal coordinates. The bound needs one measured overlap instead, plus a trusted phase reference and single-excitation preparation. With an early component the imperfect comparison uses four raw rates, a calibrated weight and a matched analyzer. No fit enters. Conventional quantum mechanics already gives the unchanged late component for a genuinely isolated early receiver. The convex-hull argument shortens the analysis when this isolation is uncertain, with no reduction in quantum postulates. Unequal loss is an immediate experimental limitation.
 
-**Next assignment, 31W.** Screen probabilistic process certification, mode-dependent passive loss and heralded filters. Use raw correct-slot returns, wrong-slot counts and a coherent probe. Seek a sharp lower bound for the joint return of an arbitrary late packet with unequal transmissions. Try to separate absorption from coherent disturbance and test whether a finite calibration can tolerate appreciable known loss. No conditioning away missing events.
+**One hundred and sixth decision, 28 December 2026.** [Unequal losses](Retention/loss.md) can be tolerated without discarding any launch. A segment between the tips of the two weakest arrows gives the sharp guarantee with zero wrong-slot returns. The result assumes the single-excitation sector. Retire this calibration issue as an explanation of the existence of that sector.
+
+**Next assignment, 31X.** Audit the one-record premise in 27F and 31U. Screen random measures, void probabilities, optical thinning and conditional protocols. Allow empty launches, multiple records and coincident marks. Determine whether comparisons of quiet fractions can force a fixed number of distinct times and what physical conditions would turn that into a claim about one excitation. Seek sharp finite bounds or a counterexample.
 
 ## Define what light could minimize
 
@@ -884,6 +887,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[31U · The first quiet half](Retention/silent.md)** A two-order pulse experiment exposes the assumption behind a normalized fresh start. Its timing predictions follow from a binary recursion. Equal splitting alone and a causal threshold are insufficient. The same ideal probabilities arise with different descriptions of individual events.
 
 **[31V · The wave after silence](Retention/tail.md)** Direct time measurements cannot establish a complete fresh start. A single additional coherent state tests phase preservation once individual slots are calibrated. The exact bound allows hidden records and a reference. The proposed imperfect calibration is extremely demanding, even in simulation.
+
+**[31W · Unequal losses](Retention/loss.md)** Two unequal arrows yield the sharp all-input guarantee, including arbitrary unobserved tags. Losing light entirely and returning it in the wrong time slot have different implications. This is a conditional channel calculation. The existence of a single incident excitation is still a premise.
 
 ## Decide what survives
 
