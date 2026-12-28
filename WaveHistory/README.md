@@ -27,6 +27,7 @@ Imagine a wheel that advances as light arrives. One turn and a random starting a
 | [27O · How much can two ordinary pulses predict about one excitation?](paired.md) | Exact histogram region under quantum measurement assumptions. A classical wave matches the probes. | [Two opposite pulses](paired-proof.md) |
 | [27P · How narrow must calibration pulses be?](narrow.md) | Distance and exact pulse calibration force Born probabilities only with arbitrarily small widths. A nearest-point rule fails mixture independence. | [Width criterion](narrow-proof.md) |
 | [27Q · Can the branch weights themselves be inferred?](intersect.md) | Two preparations of the same difference force the coordinate rule under one-width calibration, angle contraction and a restricted mixture identity. | [Two mixtures](intersect-proof.md) |
+| [27R · How much of the calibration curve must we assume?](gain.md) | Exact gain and minimum noise on an open interval suffice with the angle bound. Finite probes and small excess noise leave distinct loopholes. | [Gain and noise](gain-proof.md) |
 
 **Evidence.** These are conditional mathematics and synthetic tests. The [current plan](../RESEARCH_PLAN.md) separates experimental requirements from the established results. No test above establishes a universal action unit, an extra direction of time or a deviation from quantum mechanics.
 
@@ -132,6 +133,10 @@ Each launch measures **one** component. Only the analysis compares the alternati
 * **Conditional reconstruction.** Compare Lax Theorems 2–3 and Cavendish Theorem 1 and SMQC. Under global angle contraction and calibration on translated Gaussian amplitudes of one width, require the output segments for a positive pair and its sum/difference to intersect. Two choices with a common difference determine its law and both unknown weights. Density and the 27P limit give the Born coordinate law. Conditional preparation matching and equality of totals do essential work. This result assumes a Hilbert geometry and refers to one coordinate measurement.
 * **Checks.** [Code](intersect.py) · [Plot](intersect_plot.py) · [Exact scores](intersect-certificate.csv) · [Linear bounds](intersect-limits.csv) · [Weights](intersect-weights.csv) · [Joint records](intersect-data.csv) · [Simulations](intersect-test.csv). At 0.001 mismatch a rational nine-bin certificate gives less than 9% in the central band on one excitation. A repeated setup leaves over 36% possible in the relaxed comparison. Numerical tolerance $10^{-8}$, seed 271700, 200,000 launches per setting, two 99% simultaneous tests with bias 0.001 per probability. The rejected 27P model changes the unconditional rates. Verifying the full agreement premise is much more demanding.
 
+**27R · 28 December 2026 UTC.** [Reader](gain.md) · [Prior results from d8e95da](gain-protocol.md) · [Proof](gain-proof.md) · [Instrument test](gain-test.md) · [Figure](gain.png) · [Frozen d2e44fb](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d2e44fbb8bc2507ef4d28bf88a7dae3e12b70fa6)
+
+Exact mean and minimum variance on any open interval force the normal law given the angle bound, with regularity derived by finite differences. Combine with 27Q to extend to the mode. Classical efficiency is prior work. Covariance gives stability for the probes. Random rounding defeats a total variation extension at arbitrarily small extra variance. A reflection defeats finite calibration even with perfect histograms. Neither explains individual outcomes. [Code](gain.py) · [Plot](gain_plot.py) · [Secants](gain-slope.csv) · [Projection](gain-span.csv) · [Integration](gain-grid.csv) · [Simulations](gain-trials.csv). Seed 271800, tolerance $10^{-9}$ on squared norms. At 0.01 systematic error per expectation the specified cosine distinguishes the jittered grid and normal models with 32 independent launches at 1% size and 95% power. No new fundamental contrast.
+
 **Clean replay · 28 December 2026 UTC.** At [a2d1c9c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a2d1c9c697f4aa28586a5c12092746f3b1794331) a disposable export reproduced all 47 tables and eight figures byte for byte, including sensitivity and negative controls. Local links passed. The earlier routing verifier checked 179,200 joint rows, 24 summaries, 36 canonical cases and the four baseline file digests.
 
 **Full replay through 27I · 28 December 2026 UTC.** The [nine-study source](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1a950ae07aecd54b043d1c25b217247668ca07fe) reproduced all 52 tables and nine figures byte for byte using the new [temporary-directory verifier](verify.py). No input tables or plots were copied into the replay.
@@ -188,9 +193,11 @@ python3 -B WaveHistory/narrow.py
 python3 -B WaveHistory/narrow_plot.py
 python3 -B WaveHistory/intersect.py
 python3 -B WaveHistory/intersect_plot.py
+python3 -B WaveHistory/gain.py
+python3 -B WaveHistory/gain_plot.py
 git diff --stat -- WaveHistory
 ~~~
 
 The scripts rewrite only this directory's generated tables and figures. Use the same numerical libraries for byte comparisons and leave assertions enabled.
 
-**Next step.** Check whether full Gaussian output calibration can be replaced by independent mean and noise measurements. Screen statistical equality conditions and retain finite-precision counterexamples.
+**Next step.** Ask whether the statistical angle postulate can be derived from a calibrated two-path reference and conditional interference. Check for probability rules hidden in that calibration first.

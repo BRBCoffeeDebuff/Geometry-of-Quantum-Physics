@@ -122,6 +122,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Can the branch weights themselves be inferred?](WaveHistory/intersect.md)** A shared peak cancels in a difference of state vectors. That gives a second constraint on the same unknown law and fixes the branch weights under explicit premises. [Drawing](WaveHistory/intersect.png) · [Finite test](WaveHistory/intersect-test.md).
 
+**[How much of the calibration curve must we assume?](WaveHistory/gain.md)** At the geometric limit, a meter’s mean and noise fix a whole bell curve. [Two failures](WaveHistory/gain.png) separate the ideal theorem from precision in a laboratory.
+
 **Start with [What can a shortest path explain?](PhaseGeometry.pdf)** The 12-page research note develops one possible mechanism, tests it on entangled pairs and compares two ways a hidden distance might affect timing. [Related work](RELATED_WORK.md) maps the results to published papers and preprints, including a probability-theory proof of the main converse.
 
 **[Does the geometry simplify the physics?](COMPARISON.md)** This review compares the shortest calculations for the same observable, counts the state coordinates and separates a fixed transfer per cycle from a photon-number measurement.
