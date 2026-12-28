@@ -84,6 +84,19 @@
 
 This is the project's “time space” hypothesis. Its strongest form says the geometry is physically real. A weaker form treats time space as a way to organize possible wave histories. Keep both open and say what evidence would distinguish them. The existing notes establish a minimum adjustment in a detector model. They leave its relationship to time open.
 
+### Holography as a core geometric question
+
+**How much of a wave's history can a surface remember?** Treat the boundary description as a candidate organizing principle alongside the temporal distance hypothesis. Ask what the surface stores, how another surface reconstructs it, what a finite observation loses and whether the same data account for the action delivered to the apparatus. Never identify the physical path of light with a shortest curve in the space of descriptions without a dynamical argument.
+
+| Direction | First claim to try to break | Required comparison |
+|---|---|---|
+| **Optical holography** | A measured boundary interference pattern determines both the field and the energy removed from it. | [27U design](WaveHistory/hologram-protocol.md). Compare phase-sensitive reconstruction with cases where the individual beam powers are hidden, then change one splitter setting. Count the reference, retention and reset. |
+| **Temporal boundary data** | The phase on a surface over a finite interval distinguishes a minimum-time route from a coherent sum over arrivals. | Use the retarded wave equation with a specified incoming field as the baseline. Define aperture, bandwidth, dispersion and boundary conditions. Seek distinct delayed histories with identical accessible data. Include destructive interference, later arrivals and loss. Compare information lost by a minimum with [the two switches](TemporalPaths/minimum.md) and [the finite-delay result](WaveHistory/range.md). |
+| **Gravitational holography** | A boundary information or area constraint fixes an individual transfer of action or determines the probabilities. | Audit the units and hypotheses of [the quantum light-sheet result](https://arxiv.org/abs/1404.5635) and [the communication bound](https://arxiv.org/abs/1611.05821) first. Distinguish conditional bounds on averages from individual readings. For a model of spatial reconstruction, test which degrees of freedom a boundary region recovers in [a specified code](https://arxiv.org/abs/1503.06237), then compare with its conventional quantum description. |
+| **Possible common explanation** | The same rule for composing adjacent regions predicts a phase, a causal response, a probability and a unit of action. | Write the map in both directions, identify what gets discarded, and exhibit a held-out test. Count all assumptions about the Hilbert space, probability, calibration, state, boundary clock, geometry and constants. Retire any claimed derivation that puts the answer into the encoding. |
+
+The first direction is laboratory wave optics. In gravitational dualities such as [AdS/CFT](https://arxiv.org/abs/hep-th/9711200), a boundary theory can describe a higher-dimensional gravitational system under particular assumptions. [Ryu and Takayanagi, Eq. (1.5)](https://arxiv.org/pdf/hep-th/0603001#page=1) relate a boundary region's entanglement entropy to a minimal bulk surface in a static holographic setting. That surface has a different role from a ray, an optical detector and a wave history. A laboratory hologram by itself does not establish this duality for our spacetime. The scientific reason to compare them is the common question of which interior facts can be recovered from which boundary data.
+
 ### What would a complete explanation have to do?
 
 1. From a small set of geometric objects and laws, predict how light propagates, how alternative routes interfere and how a measurable time is assigned.
