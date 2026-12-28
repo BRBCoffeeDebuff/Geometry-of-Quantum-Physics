@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 33H.** Screen causal spectral factors, half integrals, and minimum continuation energy. Given a real pulse up to a deadline, determine the largest irreversible credit safe against every future continuation. Specify the class of futures, test attainability and distinguish a causal accounting device from instantaneous photon flux.
+**Current assignment — Note 33I.** Screen causal phase-invariant records, uniqueness from positive frequencies, relativistic localization and analytic signals. Does a finite-time functional of a real field history survive invariance under the full broadband quarter turn? Specify its domain and continuity. Check finite accuracy, energy constraints and the difference between a full trace rotation and a local rotation of two accessible channels.
 
 ## Progress
 
@@ -200,8 +200,9 @@
 | [33E](ActionScale/local.md) | How much of a thermal system must be exchanged? | The transition and the support of its energy commutator suffice, even with a correlated exterior. A missing neighbor can hide every error. |
 | [33F](ActionScale/arrival.md) | Can a sharply fixed energy change launch a signal? | No for every branch of a local channel under the same fixed generator. An arbitrarily weak link still works given enough time. |
 | [33G](ActionScale/boundary.md) | Can the action of a light pulse be a minimum? | Yes. Extend its integrated field from a time boundary. The minimum gives the action and the conjugate gives the quarter turn. A local interval sum fails. |
-| [33H](#from-a-wave-to-a-detector-record) | What can have been paid safely by a deadline? | Next |
-| [33I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [33H](ActionScale/credit.md) | How much can be assigned by a deadline? | The past half integral gives the sharp guarantee. Only 92.15% is safe when the sample pulse ends. The minimizing continuation can require infinite energy. |
+| [33I](#from-a-wave-to-a-detector-record) | Can an exactly causal record ignore broadband phase? | Next |
+| [33J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -616,7 +617,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 33G.** The surface unifies three formulas for a continuous wave. A spectrum is faster for numerical prediction. The geometry still presupposes wave propagation, real field calibration and, for count predictions, the quantum action and probability law.
 
-**Next assignment, 33H.** Screen causal spectral factors, half integrals, and minimum continuation energy. Given a real pulse up to a deadline, determine the largest irreversible credit safe against every future continuation. Specify the class of futures, test attainability and distinguish a causal accounting device from instantaneous photon flux.
+**One hundred and forty-third decision, 28 December 2026.** [Credit only what future light cannot undo](ActionScale/credit.md). The one-sided square root of the spectral weight gives a real causal account. Its instantaneous value is different from the two-quadrature optical flux. No photon readout has been derived.
+
+**Simplicity check after 33H.** The causal calculation and the minimum surface have the same eventual total. Keeping one past integral replaces knowledge of future data for an optimal conservative estimate. The resulting real filter is phase sensitive. A rule for integer detector outcomes is still missing.
+
+**Next assignment, 33I.** Screen causal phase-invariant records, uniqueness from positive frequencies, relativistic localization and analytic signals. Does a finite-time functional of a real field history survive invariance under the full broadband quarter turn? Specify its domain and continuity. Check finite accuracy, energy constraints and the difference between a full trace rotation and a local rotation of two accessible channels.
 
 ## Define what light could minimize
 
@@ -1101,6 +1106,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[33F · A deadline for launch](ActionScale/arrival.md)** · One-shift operations commute as channels with the clock. That blocks delayed influence if all local branches qualify. With small but finite spread, late transfer survives.
 
 **[33G · A boundary in time](ActionScale/boundary.md)** · A minimum and phase quadrature describe the action of a complete history. The sign of a later pulse matters. The depth variable is a mathematical scale.
+
+**[33H · Safe action by a deadline](ActionScale/credit.md)** · A causal half integral settles the minimum-continuation question. The limit depends on which futures are allowed. This is a continuous accounting result.
 
 ## Decide what survives
 

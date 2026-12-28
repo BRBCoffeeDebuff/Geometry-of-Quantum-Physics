@@ -539,6 +539,12 @@ Measure the signed field of a traveling light pulse. Draw its running integral a
 
 Flip the second of two separated pulses. The power history is identical, but the two surfaces fit together differently. At a delay of three units the action changes from 1.685 to 1.845. In ordinary wave language the sign redistributes energy among colors and low frequencies carry more action per joule. The time-boundary construction gives that fact a geometry. Its depth is smoothing scale, and light still travels according to the specified wave equation.
 
+## 63. Leave the future open
+
+At the very end of the first pulse, is the entire action of that pulse safe to credit? No. [Send a carefully chosen wave afterwards](ActionScale/credit.md). In this example it brings the complete action down by more than seven percent.
+
+There is a useful causal rule. Weight every past value of the signed field by the inverse square root of its age. Square the resulting memory and integrate it with the stated normalization. At the end of this pulse the answer is 92.15% of the isolated amount. No permitted future can force it lower. As silence continues the memory fades and the cumulative amount approaches the full total. The instrument has gained information about what can no longer happen. It has not received extra power during silence.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
