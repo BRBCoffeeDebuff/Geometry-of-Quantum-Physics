@@ -100,6 +100,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Can a wheel count the light?](WaveHistory/wheel.md)** Counting turns explains one timing distribution given a random start. [Close pairs](WaveHistory/wheel.png) expose the cost of paying a full unit at each mark.
 
+**[Can bursts of light pay for close marks?](WaveHistory/gaps.md)** A calibrated mean spectrum limits how often a small store can pay twice quickly. [Simulation and sharpness checks](WaveHistory/gaps.png) let the waveform and delivered amount vary from trial to trial.
+
 **Start with [What can a shortest path explain?](PhaseGeometry.pdf)** The 12-page research note develops one possible mechanism, tests it on entangled pairs and compares two ways a hidden distance might affect timing. [Related work](RELATED_WORK.md) maps the results to published papers and preprints, including a probability-theory proof of the main converse.
 
 **[Does the geometry simplify the physics?](COMPARISON.md)** This review compares the shortest calculations for the same observable, counts the state coordinates and separates a fixed transfer per cycle from a photon-number measurement.

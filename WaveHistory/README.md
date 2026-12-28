@@ -46,6 +46,11 @@ The minimum can see every intermediate phase of the retained field. Even with th
 * **Counterexample and sharp conditional bound.** Systematic sampling on a circle gives the first mark with a uniform initial angle. More turns give incorrect fluctuations. For fixed smooth delivered action, the range of the balance is exactly the least initial-store capacity when preload may depend on the random seed. Infeasible mass is the minimum record-law distance with known total. Paltani Eq. 4 gives the exact small-capacity formula. A preprogrammed large store can match every time. Action per mark is imported.
 * **Checks.** [Code](wheel.py) · [Linear programs](wheel-constraints.csv) · [Ideal samples](wheel-feasibility.csv) · [Mesh](wheel-mesh.csv) · [Starting angle](wheel-angle.csv) · [Detector](wheel-detector.csv) · [Scores](wheel-test.csv) · [Gaps](wheel-gaps.csv) · [Plot](wheel_plot.py). Seeds 270700–1, tolerance $10^{-10}$. The ideal finite law and independent constraints pass. Two close marks are a robust one-sided test at 99% with assumptions in the instrument note. Simulations give 1 versus 1,940 such launches out of 10,000 for the wheel and the quantum comparator. No experiment.
 
+**27H · 28 December 2026 UTC.** [Source 6792e8c, prior results and plan](gaps-protocol.md) · [Frozen comparison](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ed3464d891aaaefadac832e6564fa865b330863d) · [Explanation](gaps.md) · [Proof](gaps-proof.md) · [Detector](gaps-test.md) · [Figure](gaps.png)
+
+* **Conditional obstruction.** The average spectrum limits the mean score from a pair of marks even with arbitrary random input and correlated detector state. A cap on the score handles finite timing and a bounded average of out-of-band action. Koivurova et al. Eqs. 10–11 define the spectrum, Lazar Eq. 4 bounds spacing in an integrate-and-fire model. The reservoir, continuous supply, unit payments and physical timing still need independent justification. A large programmed store escapes.
+* **Controls and numerics.** [Code](gaps.py) · [Full-gap density](gaps-density.csv) · [Quadrature](gaps-quad.csv) · [Adverse pulses](gaps-rare.csv) · [Counts](gaps-counts.csv) · [Scores](gaps-test.csv) · [Contributions](gaps-parts.csv) · [Power](gaps-design.csv) · [Sensitivity](gaps-sensitivity.csv) · [Plot](gaps_plot.py). Seed 270800, deterministic checks within $10^{-8}$. At 300,000 synthetic launches the quantum score 3.562 exceeds the 2.604 one-sided 1% threshold. A larger store gives 3.561 and the wheel 0.629. Slower clocks can remove the guarantee. No empirical evidence.
+
 ## Reproduction
 
 Use a disposable checkout with Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 and Matplotlib 3.10.8. From the repository root run
@@ -69,9 +74,11 @@ python3 -B WaveHistory/halves.py
 python3 -B WaveHistory/halves_plot.py
 python3 -B WaveHistory/wheel.py
 python3 -B WaveHistory/wheel_plot.py
+python3 -B WaveHistory/gaps.py
+python3 -B WaveHistory/gaps_plot.py
 git diff --stat -- WaveHistory
 ~~~
 
 The scripts rewrite only this directory's generated tables and figure. Use the same numerical libraries for byte comparisons and leave assertions enabled.
 
-**Next step.** Let pulse shape fluctuate. Test whether limited bandwidth can replace a known wave profile in the storage argument and whether ordinary spectral measurements could bound the exceptions.
+**Next step.** Screen counts in short intervals and extreme spacings of many arrivals. Test whether one fixed store can cover all photon numbers given only a mean spectral budget, with a conservative treatment of loss and dead time.
