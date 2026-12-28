@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [An unknown path changes which clock can work](Absorption/chirp.md) · Comparing colors equally far above and below the carrier removes an unknown quadratic phase. Even a small uncalibrated distortion can turn some formerly correct labels into errors.
+**Current finding** · [How fine must the clock be?](Absorption/comb.md) · Comparing nearly mirrored colors can survive an unknown phase. The number of occupied clock energies needed for a fixed advantage grows in proportion to the phase uncertainty. Most pulses still go unanswered.
 
 | Read the absorption studies | What to look for |
 |---|---|
@@ -16,6 +16,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [30F · Can a finite clock win exactly above half a bandwidth?](Absorption/split.md) | None wins from just over half through one bandwidth. At 0.75, 257 levels come within 10 reports per million. |
 | [30G · Do rounded spectral edges still require a continuous clock component?](Absorption/roll.md) | No. At fixed orthogonal delay a full raised cosine needs exactly three energies in the tested range. |
 | [30H · Can the surface read arrival time without knowing the dispersion?](Absorption/chirp.md) | Mirrored frequency offsets can reject an even phase. A purely discrete clock cannot guarantee zero mistakes over an interval and still answer. |
+| [30I · Can a finite clock cope with unknown dispersion?](Absorption/comb.md) | Yes, with some errors. A fixed advantage costs linearly many occupied energies as uncertainty grows. |
 
 | Read the phase and energy studies | What to look for |
 |---|---|

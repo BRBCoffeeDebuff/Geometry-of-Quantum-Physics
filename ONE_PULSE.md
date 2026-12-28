@@ -115,6 +115,16 @@ For a pulse with a flat energy band, move a window across the clock levels. At a
 
 The geometry is in the space of phase comparisons. This construction neither locates a path in spacetime nor derives a physical law committing the receiver to a single permanent mark.
 
+## 10. Compare the colors the glass treats alike
+
+Change the flat spectrum to one that fades to zero at the edges. Widen the band to keep the same two arrival times distinguishable. Now [three clock energies can be exactly best](Absorption/roll.md) within the same energy budget. The shape of the pulse matters.
+
+Next, put some glass in front of the reader. Suppose it gives every color an extra phase proportional to the **square** of its distance from the central color. Which two colors should we compare before we know how much glass is there?
+
+Choose one a quarter unit above the center and the other a quarter below. Both receive the same extra turn. Their relative angle still distinguishes the two arrivals. A different law, such as the cube of the offset, spoils that cancellation. [Exactly mirrored pairs](Absorption/chirp.md) need a spread of clock energies to match the continuous range of totals. [A finite clock](Absorption/comb.md) can get close if a few wrong reports are allowed.
+
+The smallest calculation is to subtract the two extra phases. It tells us why some information can survive an unknown path. The surface can use that information only if it can combine those alternatives, deliver the required payment and accommodate everything left over. A drawing with just two lamps can hide many internal states.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
