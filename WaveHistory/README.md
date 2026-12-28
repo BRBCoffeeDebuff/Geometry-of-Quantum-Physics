@@ -2,7 +2,7 @@
 
 [Project index](../README.md) · [Active plan](../RESEARCH_PLAN.md) · [Earlier tests of time and paths](../TemporalPaths/README.md) · [Receiver record](../Fields/README.md)
 
-**[Holography and the energy of a mark](hologram.md)** · [A moving pulse](window.md) · [Detecting the first arrival](comb.md) · [Losing one output](edges.md) · [The boundary research plan](../RESEARCH_PLAN.md#holography-as-a-core-geometric-question)
+**[Holography and the energy of a mark](hologram.md)** · [A moving pulse](window.md) · [Detecting the first arrival](comb.md) · [Losing one output](edges.md) · [The clock](ticker.md) · [Between checks](winding.md) · [The boundary research plan](../RESEARCH_PLAN.md#holography-as-a-core-geometric-question)
 
 **[Read the synthesis of 27O–T](rule.md)** · What geometry tells us about one measured field coordinate, which assumptions it consumes and where the argument fails.
 
@@ -39,6 +39,7 @@ Imagine a wheel that advances as light arrives. One turn and a random starting a
 | [27W · Can a finite scan certify the first arrival?](comb.md) | A precise delay budget decides this for a candidate pure delay. Matching every field and slope can still conceal 12.5% of the energy early. | [Recovering the leading edge](comb-proof.md) |
 | [27X · Does the shape of a boundary tell us which times can interfere?](edges.md) | Even every cut spectrum in a reference experiment can miss which named pair is protected. Conditional data on the lost edge settle the question in this family. | [A missing output](edges-proof.md) |
 | [27Y · Can an encoded clock tick perfectly and still lose the phase?](ticker.md) | Independent clocks face a sharp recovery bound in this array. One joint interaction removes it. The clock rate is supplied. | [A clock between ticks](ticker-proof.md) |
+| [27Z · How much of a wave has to leave its encoding between ticks?](winding.md) | Independent diagonal controls have different best paths for peak and average loss. The average has a sharp speed-dependent bound. | [Geometry between checks](winding-proof.md) |
 
 **Evidence.** These are conditional mathematics and synthetic tests. The [current plan](../RESEARCH_PLAN.md) separates experimental requirements from the established results. No test above establishes a universal action unit, an extra direction of time or a deviation from quantum mechanics.
 
@@ -176,6 +177,10 @@ Fixed four-column arrays allow no weight changes for three symbols and a simplex
 
 The Eastin–Knill result and Liu–Zhou bounds precede this optimization. For the 27X four-level family an exact continuous relative phase generated independently at the outputs permits at most 75% entanglement fidelity after one erasure. A harmonic mean gives the exact initial error, with a sharp recovery envelope. A joint interaction on two outputs removes the conflict. Continuous motion through the original timing slots fails even more directly. The proposed midpoint test checks a particular path. The methods, 84 full fits, 6,545 mesh points and failures are in the test note. The frequency, time standard, state, unit of action and quantum measurement rule remain inputs.
 
+**27Z · 28 December 2026 UTC.** [Reader](winding.md) · [Screen from feeb1d2](winding-protocol.md) · [Proof](winding-proof.md) · [Test and sampling failure](winding-test.md) · [Plot](winding.png) · [Frozen 10a8354](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/10a8354d2c20e4be1e7f362472b0f8d04e296742)
+
+For the 27X array and fixed output phases at a logical sign gate, all independent diagonal paths have a worst-input excursion and, with bounded relative speed, a pooled random-stop bound. The sharp objectives differ. Khoury et al. already give the equal-weight contour and Ehara–Haruna study endpoint angle costs. Here a weighted count of full relative turns controls an integral of directly testable populations. A coarse grid actually missed a peak. The tests retain it, a faster pulse, a moving projection, a wrong gate and a joint control. Baseline quantum wave propagation suffices. No action payment follows from this winding.
+
 **Clean replay · 28 December 2026 UTC.** At [a2d1c9c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a2d1c9c697f4aa28586a5c12092746f3b1794331) a disposable export reproduced all 47 tables and eight figures byte for byte, including sensitivity and negative controls. Local links passed. The earlier routing verifier checked 179,200 joint rows, 24 summaries, 36 canonical cases and the four baseline file digests.
 
 **Full replay through 27I · 28 December 2026 UTC.** The [nine-study source](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1a950ae07aecd54b043d1c25b217247668ca07fe) reproduced all 52 tables and nine figures byte for byte using the new [temporary-directory verifier](verify.py). No input tables or plots were copied into the replay.
@@ -262,9 +267,11 @@ python3 -B WaveHistory/edges.py
 python3 -B WaveHistory/edges_plot.py
 python3 -B WaveHistory/ticker.py
 python3 -B WaveHistory/ticker_plot.py
+python3 -B WaveHistory/winding.py
+python3 -B WaveHistory/winding_plot.py
 git diff --stat -- WaveHistory
 ~~~
 
 The scripts rewrite only this directory's generated tables and figures. Use the same numerical libraries for byte comparisons and leave assertions enabled.
 
-**Next step.** Screen local cyclic phase paths at a fixed endpoint. Check how much of a wave has to leave the encoding in between exact ticks. Distinguish the initial-rate comparison, worst label and average.
+**Next step.** Review Notes 10–12, 21 and the measurement accounting in Fields. Screen a dynamical rotor as a physical recipient of a phase-dependent transfer. Test what a measured recoil distribution can distinguish from an externally imposed angle.

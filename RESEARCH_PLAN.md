@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 27Z.** Screen the full path between two exact ticks. Compare local diagonal controls, topological phase bounds and a joint interaction. Specify the retained state, phase equivalences and loss observer. Test the role of unequal weights and the difference between worst and average.
+**Current assignment — Note 28A.** Revisit the returning wave of Notes 10–12 with a dynamical phase reference. Screen rotor recoil, full counting statistics, angular wave functions and phase winding. Compare individual transfers and their means on the same apparatus, identifying the action scale explicitly.
 
 ## Progress
 
@@ -78,8 +78,9 @@
 | [27W](WaveHistory/comb.md) | Can a finite scan certify the first arrival? | A precise delay budget decides this for a candidate pure delay. Matching every field and slope can still conceal 12.5% of the energy early. |
 | [27X](WaveHistory/edges.md) | Does the shape of a boundary tell us which times can interfere? | Even every cut spectrum in a reference experiment can miss which named pair is protected. Conditional data on the lost edge settle the question in this family. |
 | [27Y](WaveHistory/ticker.md) | Can an encoded clock tick perfectly and still lose the phase? | Independent clocks face a sharp recovery bound in this array. One joint interaction removes it. The clock rate is supplied. |
-| [27Z](#from-a-wave-to-a-detector-record) | Can a different continuous phase path avoid leaving the encoding? | Next |
-| [28 onward](#from-a-wave-to-a-detector-record) | Can the same law explain the recipient and fixed amount of an individual transfer? | Planned |
+| [27Z](WaveHistory/winding.md) | How much of a wave has to leave its encoding between ticks? | Independent diagonal controls have different best paths for peak and average loss. The average has a sharp speed-dependent bound. |
+| [28A](#from-a-wave-to-a-detector-record) | What does a physical rotor receive on one trial? | Next |
+| [28B onward](#from-a-wave-to-a-detector-record) | How could the same dynamics choose the port and the amount? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -178,7 +179,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Twentieth decision, 28 December 2026.** [A running phase](WaveHistory/ticker.md) and a correct sequence of snapshots impose different conditions. With a specific reference-state error measure, the four-level family admits an exact calculation of the least error over independent generators. At perfect one-erasure recovery those generators cannot continuously turn a protected relative phase. A coherent interaction acting on two outputs suffices. These results assume the usual charge, clock, wave and readout rules. Adding an energy unit by convention would not derive it.
 
-**Next assignment, 27Z.** Can an alternative continuous local control avoid the midpoint failure while producing exactly the same tick? Start with phase shifters diagonal in the fixed labels. Search geometric phase bounds, optimal control, transversal gate structure and leakage. Distinguish an error in the relative phase from population outside the whole encoded subspace. Compare different paths, worst labels, averaging, sparse sampling, joint control and unequal weights. Then reassess whether these boundary ideas can address the amount of action delivered on a single event.
+**Twenty-first decision, 28 December 2026.** [Between ticks](WaveHistory/winding.md), independent phase-only controls must leave the encoding for at least one input at some time if all four components are present. With a speed cap, two simple cuts of the component weights determine the smallest total exposure. Uniform weights force different paths for the best peak and best mean. A joint control or a co-moving readout changes the result. No dimensionful quantity has been obtained from the integer turns.
+
+**Next assignment, 28A.** Replace the prescribed detector angle in the returning-wave experiment with a dynamical rotor. Read [Note 10](ActionTransfer/README.md), [Note 11](PhaseLinearity/README.md), [Note 12](PhaseRouting/README.md), [Note 21](TemporalPaths/action.md) and the [energy accounting](Fields/energy.md). Screen optical orbital angular momentum, the kicked rotor, full counting statistics, geometric pumping and limits of Fourier distributions before deriving or testing anything. Compare the full transfer law to the classical impulse, its mean and a single fixed shift. Track the assumptions needed for quantization, energy conservation and a physical record.
 
 ## Define what light could minimize
 
@@ -419,6 +422,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[27X · A missing output](WaveHistory/edges.md)** A classical time label survives every single erasure. The relative phase of two labels may fail. The conditional record in the lost edge determines how much phase survives in this family.
 
 **[27Y · A clock between ticks](WaveHistory/ticker.md)** At a fixed one-erasure fidelity, a sharp curve bounds the best initial phase tracking error in the four-level family. Exact independent continuous tracking requires sacrificing part of the erasure protection. A joint field can keep both.
+
+**[27Z · Geometry between checks](WaveHistory/winding.md)** The finite path and initial tangent ask different questions. In the uniform model, independent phase shifters can minimize the worst excursion or the pooled exposure but cannot minimize both at once. This winding constrains an interference record.
 
 ## Decide what survives
 

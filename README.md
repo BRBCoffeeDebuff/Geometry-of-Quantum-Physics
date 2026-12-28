@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Holography is now a core research question](RESEARCH_PLAN.md#holography-as-a-core-geometric-question)** · [The first optical test](WaveHistory/hologram.md) shows how four phase steps reveal the direction of a wave while leaving the individual beam powers uncertain. [A pulse in a fixed time window](WaveHistory/window.md) tests the connection between geometry, energy and information. [A temporal scan](WaveHistory/comb.md) can conceal the first arrival of light. [A small quantum code](WaveHistory/edges.md) distinguishes remembering the time from preserving the phase.
 
+**[A clock built from three outputs](WaveHistory/ticker.md)** · [Two different minima](WaveHistory/winding.md) show why a rule for choosing a path has to say what is being minimized.
+
 **[From two overlapping waves to a probability law](WaveHistory/rule.md)** · Notes 27O–T give two conditional derivations for one field coordinate, [a three-bin test](WaveHistory/fringe.md) and [a shortcut using a calibrated reference](WaveHistory/reference.md). The choice of an individual record and the unit of action remain open.
 
 **[What four directions can tell us about light](WaveHistory/four.md)** · [Compare three designs and their limits](WaveHistory/README.md#where-the-argument-now-stops). A linear reading of a classical wave faces a sharp geometric restriction, regardless of its earlier route. The quantum test case still assumes a single excitation.
@@ -141,6 +143,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 **[Does the shape of a boundary tell us which times can interfere?](WaveHistory/edges.md)** Two encodings have identical entanglement spectra for all cuts of one reference state. Different pairs of fixed clock labels retain full interference. [Compare the fringes](WaveHistory/edges.png).
 
 **[Can an encoded clock tick perfectly and still lose the phase?](WaveHistory/ticker.md)** The independent rotations pass every scheduled check. Halfway they can have only [25% overlap probability](WaveHistory/ticker.png) with the target. A harmonic mean gives the smallest initial error.
+
+**[How much of a wave has to leave its encoding between ticks?](WaveHistory/winding.md)** A phase winding forces an excursion between checks. The [smallest peak and the smallest average](WaveHistory/winding.png) select different paths. Random stops can expose the effect.
 
 **Start with [What can a shortest path explain?](PhaseGeometry.pdf)** The 12-page research note develops one possible mechanism, tests it on entangled pairs and compares two ways a hidden distance might affect timing. [Related work](RELATED_WORK.md) maps the results to published papers and preprints, including a probability-theory proof of the main converse.
 
