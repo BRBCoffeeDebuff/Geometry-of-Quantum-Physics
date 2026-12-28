@@ -44,3 +44,13 @@ Run <code>python3 -B LoopPhase/clock.py</code> and <code>python3 -B LoopPhase/cl
 Ozawa Theorem 7.3 covers perfect state-dependent correlation. The ordered overlap is known. For one rotating probe branch the exact range of sequential error now includes arbitrary effects, degenerate clock levels and extra labels. Three input and output levels with 25% alarms allow 33⅓% to 75% wrong on the sequential test. At bias .005 the proposed 1% versus 10% test needs 4,000 trials with the specified thresholds, compared to 290 for the chosen randomized design. Retain the coherent test for phase sensitivity. Next inspect whether the underlying translation algebra had to be assumed.
 
 Run <code>python3 -B LoopPhase/coherent.py</code> and <code>python3 -B LoopPhase/coherent_plot.py</code>. Seed 291203. Direct tolerance $10^{-9}$ and isolated replay of 11 tables and three figures. For the optional verification add CVXPY 1.7.5, Clarabel 0.11.1 and SCS 3.4.0 in a separate environment. Run <code>python3 -B LoopPhase/coherent_sdp.py</code> and repeat with <code>--solver SCS</code>. The solver tolerance against analytical endpoints is $10^{-6}$.
+
+## 29D · One input and two orders
+
+28 December 2026 UTC · [Source e359124](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e359124e79685138a9d0889b528f4e14a83f6eec) · [Frozen comparison 9e601b6](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9e601b6690aa2d25facc56cb26d03739c54f139c) · [Closest result and search log](order-protocol.md) · [Finding, derivation and test](order.md) · [Data](order-data.csv) · [Solver](order.py) · [Plot](order_plot.py)
+
+[Proof](order-proof.md) · [Path and convergence](order-path.csv) · [Local stability](order-local.csv) · [Trial cost](order-cost.csv)
+
+Digernes and Varadarajan §3.2 supply the standard multiplier result. Here only one ray is tested. With two continuous unitary groups, unit visibility of every order pair forces a signed area law on the accessible span. Finite measurements can bound a specified journey. A grating passes every integer calibration and gives 49.87% dark at a half step, versus zero for the linear mask. The eight-trial test assumes one percentage point of total bias. Ordinary coherent optics predicts both outcomes. Next ask when an independently characterized input could extend the implication from a local window.
+
+Run <code>python3 -B LoopPhase/order.py</code> and <code>python3 -B LoopPhase/order_plot.py</code>. Deterministic spatial refinement from 128 to 2,048 cells per width. Error $3.97\times10^{-10}$ against a $10^{-9}$ target. Isolated replay reproduced 15 tables and four plots. Corrected the section number of the Białończyk reference after freezing.

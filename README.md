@@ -4,13 +4,14 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [What the phase loop measures](LoopPhase/loop.md). A closed journey of a wave can calibrate an energy spacing when combined with a separate energy balance. Three different distributions agree on the same phase and every mean. The interpretation of a single detector reading still needs an independent test.
+**Current finding** · [What one prepared wave can establish](LoopPhase/order.md). If every pair of continuous, additive pushes preserves perfect interference in both orders, one area rule governs all accessible states. A ripple can pass every whole-step calibration and send almost half the signal to the dark output at half a step. The [energy measurement](LoopPhase/loop.md) remains a separate problem.
 
 | Read the phase and energy studies | What to look for |
 |---|---|
 | [29A · Does a closed loop fix one energy step?](LoopPhase/loop.md) | Only with a calibrated mean law and a sharp meter on the accessible clock states. |
 | [29B · Can a clock check an energy reading on the same trial?](LoopPhase/clock.md) | A binary alarm measures the wrong-label rate on phase-randomized inputs. Coherence breaks the identity. |
 | [29C · How much does keeping the phase change the answer?](LoopPhase/coherent.md) | Sharp error bounds depend on the number of labels. A third report changes even the two-level case. |
+| [29D · Can the area law be inferred from one wave?](LoopPhase/order.md) | Yes for continuous additive unitary controls with perfect contrast everywhere. Integer steps can completely miss a ripple. |
 
 | Read the receiver studies | What to look for |
 |---|---|
