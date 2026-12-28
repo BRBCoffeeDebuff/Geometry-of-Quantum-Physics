@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 32L.** Screen calibrated inversion as a check of arbitrary energy redistribution before a late choice. At the same plane admit any three-path wave and no division into timing classes. Compare a direct brightest-pad report to the energy left outside a matched return. Find a sharp bound or a counterexample. Test replacement of the calibrated energy reading by a click.
+**Current assignment — Note 32M.** Screen dilution of a matched return into several pads as a way to expose unmatched light even under the same final brightest-pad rule. Optimize the smallest two-setting apparatus, count independently empty inputs, quantify loss and distinguish hidden pre-switch redistribution from post-switch decisions.
 
 ## Progress
 
@@ -178,8 +178,9 @@
 | [32I](Receivers/rivals.md) | What does an almost dark exit require? | A uniform positive background deficit fails at sufficiently low amplitude. A finite ensemble cannot reproduce all settings without fully isotropic ties. |
 | [32J](Receivers/divide.md) | What does a physical division of one exit reveal? | At most 50% for a brightest final pad versus 62.5% for a photon. Two settings suffice with an independently controlled empty input. |
 | [32K](Receivers/deadline.md) | When does an earlier choice cost a later phase? | Early phase loss or a brightest final pad gives a sharp combined ceiling of 1.5. Coherent labels can evade it. |
-| [32L](#from-a-wave-to-a-detector-record) | How much light must fail to return if a blue pad wins? | Next |
-| [32M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [32L](Receivers/returngap.md) | How much light must miss the return? | A known distance bound gives 15.85% per blue winner in the selected test. A return meter reporting just the brightest exit can hide it all. |
+| [32M](#from-a-wave-to-a-detector-record) | Can the same winner rule on both settings still be tested? | Next |
+| [32N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -528,7 +529,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **One hundred and twentieth decision, 28 December 2026.** [A late phase question](Receivers/deadline.md) keeps the decision time adaptive. A hidden label coexisting with coherent amplitudes cannot be dated by this test. A 1% vacuum component defeats the nominal power target.
 
-**Next assignment, 32L.** Screen calibrated inversion as a check of arbitrary energy redistribution before a late choice. At the same plane admit any three-path wave and no division into timing classes. Compare a direct brightest-pad report to the energy left outside a matched return. Find a sharp bound or a counterexample. Test replacement of the calibrated energy reading by a click.
+**One hundred and twenty-first decision, 28 December 2026.** [The calibrated inverse](Receivers/returngap.md) replaces assumptions about a decision time by an energy measurement. Changing the meter to another brightest-pad selector destroys the test.
+
+**Next assignment, 32M.** Screen dilution of a matched return into several pads as a way to expose unmatched light even under the same final brightest-pad rule. Optimize the smallest two-setting apparatus, count independently empty inputs, quantify loss and distinguish hidden pre-switch redistribution from post-switch decisions.
 
 ## Define what light could minimize
 
@@ -969,6 +972,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[32J · One divided exit](Receivers/divide.md)** One sign flip and a physical splitter give the simplest exclusion so far of a minimum over final energy transfers. Earlier selection and a weak auxiliary can each reproduce the photon distribution.
 
 **[32K · A late phase change](Receivers/deadline.md)** The two timing rules obey a common bound even with targeted early decisions. An invisible label with a coherent wave passes. Restore an energy comparison before adding assumptions about the decision time.
+
+**[32L · Energy missing at a return](Receivers/returngap.md)** The shortest movement that changes a winning label gives a sharp wrong-exit energy. Ordinary winner counts lose that information. A calibrated inverse or a different apparatus is needed.
 
 ## Decide what survives
 
