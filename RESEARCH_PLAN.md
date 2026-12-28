@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 32F.** Check earlier hemisphere models, their uniqueness theorems and the project's direction and ensemble results before deriving anything. For one calibrated unit with all analyzer directions sampled uniformly, characterize the classical models of least average energy movement. Can the same minimizing model reproduce every pure-state probability? Separate what is derived from what is encoded in the distribution. Test imperfect and finite directional coverage.
+**Current assignment — Note 32G.** Screen higher-dimensional symmetric hidden-state models and classical simulations of a quantum channel. With one incoming unit in three paths, choose any basis and move all energy to a port with maximum incident share. Can any ensemble reproduce every pure-state Born probability? Allow contextual comparisons, ties and singular measures. Separate older no-go results from any direct finite test of this particular winner rule.
 
 ## Progress
 
@@ -172,8 +172,9 @@
 | [32C](Receivers/partner.md) | Does a clue about the partner matter? | It breaks the singles cutoff. Subtracting doubles restores a conditional .660 classical ceiling versus .735 predicted for the photon mixture. |
 | [32D](Receivers/budget.md) | How much could one arm deliver? | Exactly .44137 extra units per launch are needed to reproduce the specified full energy records with continuous waves. A transfer model attains it. |
 | [32E](Receivers/axes.md) | What if both settings can move energy? | The same two meters in three bases require 21.13% transfer for a localized unit under complete capture. Every set of three winner frequencies is equally cheap. |
-| [32F](#from-a-wave-to-a-detector-record) | Do all orientations force the probabilities? | Next |
-| [32G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [32F](Receivers/hemisphere.md) | Do all orientations force the probabilities? | The pure-state data select the known cosine law among minimum-cost ensembles. Minimization alone leaves the distribution free. |
+| [32G](#from-a-wave-to-a-detector-record) | Can the nearest occupied port work with three paths? | Next |
+| [32H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -506,7 +507,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **One hundred and fourteenth decision, 28 December 2026.** [Turn the analyzer](Receivers/axes.md) instead of changing the meters. Choice of the minimum cost fixes no single-unit winner frequencies on the three axes. The cost survives equal equipment, provided storage, losses and mode coverage are audited.
 
-**Next assignment, 32F.** Check earlier hemisphere models, their uniqueness theorems and the project's direction and ensemble results before deriving anything. For one calibrated unit with all analyzer directions sampled uniformly, characterize the classical models of least average energy movement. Can the same minimizing model reproduce every pure-state probability? Separate what is derived from what is encoded in the distribution. Test imperfect and finite directional coverage.
+**One hundred and fifteenth decision, 28 December 2026.** [The hemisphere model](Receivers/hemisphere.md) already fits a qubit. Its physical interpretation would require mean pre-transfer polarization two thirds. A fully aligned classical wave costs a third of a unit per launch to reproduce the same rates.
+
+**Next assignment, 32G.** Screen higher-dimensional symmetric hidden-state models and classical simulations of a quantum channel. With one incoming unit in three paths, choose any basis and move all energy to a port with maximum incident share. Can any ensemble reproduce every pure-state Born probability? Allow contextual comparisons, ties and singular measures. Separate older no-go results from any direct finite test of this particular winner rule.
 
 ## Define what light could minimize
 
@@ -935,6 +938,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[32D · Use the energy readings](Receivers/budget.md)** A classical wave bound follows by adding the square roots of the two measured output energies. For one flag, the ordered coupling gives the least extra energy a model must supply. Including double-pad gains tightens the example. Both number calibration and loss accounting belong to the instrument comparison. Neither winding nor a temporal minimum fixes the size of a payment.
 
 **[32E · A minimum without probabilities](Receivers/axes.md)** A classical wave can point along any of eight equally good diagonals. Their signs can implement arbitrary biases on all three measured axes. The geometry of the Stokes ball gives an exact transfer cost, including for a pair of units, while leaving a choice of ensemble.
+
+**[32F · All angles](Receivers/hemisphere.md)** Uniform area in a projected disk gives the known qubit probabilities. A uniform curved surface or a fixed input gives different rates at the same minimum cost. A separate polarization test distinguishes these physical interpretations when its readings precede any transfer.
 
 ## Decide what survives
 
