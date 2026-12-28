@@ -58,6 +58,12 @@
 * **Checks.** [Receiver](receiver.py) · [Rotation tests](receiver-filters.csv) · [Direct propagation](receiver-ode.csv) · [Covariances](receiver-noise.csv) · [Work solver](receiver_work.py) · [Work with failed full-grid estimates](receiver-work.csv) · [Independent integral](receiver-triangle.csv) · [Edge scaling](receiver-edge.csv) · [Figure](receiver_plot.py). Deterministic. Intact transfer and balance within $10^{-7}$. Total primary energy stable within 1% after excluding a folded spectral corner. The broken spring preserves area, fails transfer.
 * **Decision.** A displacement test with 12,800 launches per coordinate would test this oscillator, assuming the stated calibration. No single record follows. No difference from conventional dynamics.
 
+**26J · Approximate collection, 28 December 2026.** [Physical picture and test](approx.md) · [Proof](approx-proof.md) · [Prior work and comparison from f32abff](approx-protocol.md) · [Figure](approx.png).
+
+* **Conditional proof.** Su and Ralph Eq. 9 uses the singular clock. Zero spacing and Xin et al. p. 2 on quarter-period squeezing are prior. At fixed residual area, $\log(1/E_*)\sim(\sigma^2/2)\log^2\Lambda$ for both 26H targets. Positive springs and bounded net endpoint work suffice. The construction uses instantaneous jumps and large temporary energy. No priority or laboratory claim.
+* **Checks.** [Independent rates and ODE](approx.py) · [All rates](approx-rates.csv) · [ODE errors](approx-ode.csv) · [Calibration code](approx_control.py) · [Signs](approx-certificates.csv) · [Control accuracy](approx-synthesis.csv) · [Schedules](approx-switches.csv) · [Energy estimates](approx_work.py) · [Bounds](approx-work.csv) · [Plot](approx_plot.py). Deterministic. Rate agreement target $10^{-5}$, actual maximum discrepancy below $7\times10^{-10}$. Fixed the full Gaussian norm and added assertions.
+* **Decision.** At taper start 4 the mixed profile misses the vacuum budget. Omitting the final transform in single4 raises the predicted vacuum rate to 84.64%. The 1,400-launch comparison per setting tests calibration only. The assumed number projection remains unexplained.
+
 ## Reproduction
 
 From a clean checkout with Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 Matplotlib 3.10.8 and mpmath 1.3.0. Region checks are deterministic. The light mode check uses the seed recorded above. Keep assertions enabled. Absolute thresholds $10^{-9}$ on kernels and $10^{-11}$ on Fock and mode tests. Bitwise output can depend on the libraries.
@@ -97,7 +103,11 @@ python3 -B Fields/sensitivity_plot.py
 python3 -B Fields/receiver.py
 python3 -B Fields/receiver_work.py
 python3 -B Fields/receiver_plot.py
+python3 -B Fields/approx.py
+python3 -B Fields/approx_control.py
+python3 -B Fields/approx_work.py
+python3 -B Fields/approx_plot.py
 git diff --stat -- Fields
 ~~~
 
-**Next step.** Screen how accurately bounded controls can approximate the continually rotating 26H filters. Compare work and bandwidth as accuracy increases. Preserve the original photon and vacuum as benchmarks.
+**Next step.** Screen the physical readout of empty versus occupied oscillator into a finite probe. Test excitation numbers that alias the vacuum. Separate reversible correlation, quantized action and one irreversible record.

@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 26J.** Test approximate capture of the continually rotating 26H filters with finite controls. Keep the incident photon and vacuum, separate sensitivity from energy and work, and look for obstructions that survive arbitrarily small waveform errors.
+**Current assignment — Note 26K.** Replace the assumed empty-versus-occupied projection with an explicit interaction between the collected oscillator and a finite probe. Screen prior work on dispersive phase readout and vacuum tests. Test false vacuum results, action balance and record formation separately. Reassess which quantum assumptions the geometry still imports.
 
 ## Progress
 
@@ -37,8 +37,9 @@
 | [26G](Fields/quiet.md) | What physical resource limits a quiet local mode? | Two-term frequency requirement. First proposed calibration cap unverified. |
 | [26H](Fields/sensitivity.md) | Can a quiet mode still detect the desired pulse? | Sharp limiting rate at fixed frequency cost. The 26E example itself has infinite mean frequency. |
 | [26I](Fields/receiver.md) | Can one timed oscillator extract the chosen wave mode? | Exact 26H match fails. A polynomial example transfers with residual noise and a quantified switching cost. |
-| [26J](#extend-the-same-rules-beyond-light) | How costly is approximate capture? | Next |
-| [26K onward](#extend-the-same-rules-beyond-light) | What fixes interactions and the classical limit? | Planned |
+| [26J](Fields/approx.md) | How costly is approximate capture? | Sharp leading error versus peak frequency for two pulses. Net work and temporary control demands differ. |
+| [26K](#extend-the-same-rules-beyond-light) | Can a finite probe read out occupation? | Next |
+| [26L onward](#extend-the-same-rules-beyond-light) | What fixes interactions and the classical limit? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -71,6 +72,10 @@ Notes 03–17 show how a quarter-cycle rotation represents phase and how a conti
 **Second decision, 27 December 2026.** [The comparison through Note 22](TemporalPaths/README.md#simplicity-and-predictions) favors retaining the relative directions of both wave amplitudes. The detector minimum remains a possible selection algorithm with no calibrated advantage over the ordinary probabilities. Counting winding does not set an action scale. Further detector experiments need a physical specification of how the hidden comparison could be read. Test reconstruction without requiring that any of those mechanisms survive.
 
 **Third decision, 28 December 2026.** Geometry has helped isolate [which operations determine a wave state](StateGeometry/pairs.md) and [how joint states could be built](Composition/contact.md). Simple minimization still fails at [time evolution](StateGeometry/time.md), [remote detector action](Composition/remote.md) and [two barriers](Matter/barrier.md). A rotation sign and an exchange sign are separate choices in nonrelativistic geometry. Carry both into the field test. No universal action, one-event law or measured advantage has emerged.
+
+**Fourth decision, 28 December 2026.** [Wave collection](Fields/approx.md) is a useful place to keep the geometry. An arrow through two quadratures shows which waves a receiver can follow, and its swept area tells how much the receiver forgets. The ordinary oscillator equations give the same answer. The stretched time is a relabeling of a laboratory interval. No measured evidence identifies it as a space of shorter paths for light.
+
+For this example keep four inputs visible in both accounts. We choose the quantum field and its action scale, prepare the vacuum or a specified photon, prescribe an oscillator with two time-dependent controls, and assume a final number test with quantum probabilities. Geometry simplified the third step. It has yet to replace any of the four. Turning up the control speed further is a poor way to address the last step. Test an actual interaction that writes the proposed distinction into a second system. If the analysis still needs the same ideal test on that system, record exactly which part of the measurement problem moved there.
 
 ## Define what light could minimize
 
@@ -229,6 +234,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[Sensitivity checkpoint, 28 December 2026](Fields/sensitivity.md).** The 26E ideal counter is too singular for a finite excitation-frequency budget. Keeping both signs of the stretched frequency permits efficient approximate counters. The [proof](Fields/sensitivity-proof.md) gives an exact limiting fraction with a fixed frequency multiplier. The laboratory interaction and a physical event law remain open.
 
 **[26I · A physical receiver](Fields/receiver.md)** The signed area of two time responses measures replacement of a receiver's initial state. Exact control needs more than an incident mode with cheap frequency content. A switch can radiate even when the line starts in vacuum.
+
+**[26J · Approximate capture](Fields/approx.md)** Bounded peak frequency limits matching of both wave components. A matched sequence can approach either 26H profile at fixed attenuation, assuming ideal spring jumps and unlimited transient energy. The terminal number projection remains a separate postulate.
 
 ## Decide what survives
 
