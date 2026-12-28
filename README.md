@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [An exchange test can see behind identical spectra](ActionScale/swap.md). Three averages on two independent thermal samples distinguish the hidden pairings. Sharing labels between copies can give a false positive. Exchanging unrelated labels can hide a real signal.
+**Current finding** · [A two-spin check can certify a global energy step](ActionScale/local.md). Under a global thermal preparation, include the sites directly affected by the operation. The test remains exact with a correlated exterior. A stationary state alone is insufficient.
 
 | Read the action scale studies | What to look for |
 |---|---|
@@ -12,6 +12,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [33B · Can ordering thermal clocks force one action scale?](ActionScale/order.md) | Only with an additional frequency ordering for all group sizes. The first mismatch can be too rare to see. |
 | [33C · Do two thermal curves fix the transfer?](ActionScale/mirror.md) | Crossing two pairs changes every gap invisibly. A mean transfer or a calibrated two-copy null detects it. |
 | [33D · Can independent samples check the gap?](ActionScale/swap.md) | A signed swap comparison suffices. Shared labels or unobserved spectators can spoil the inference. |
+| [33E · How much of a thermal system must be exchanged?](ActionScale/local.md) | The transition and the support of its energy commutator suffice, even with a correlated exterior. A missing neighbor can hide every error. |
 
 | Read the receiver studies | What to look for |
 |---|---|

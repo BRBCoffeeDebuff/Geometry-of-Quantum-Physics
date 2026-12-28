@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 33E.** Screen local thermal constraints and Hamiltonian learning. Does the same exact gap test work on a small region containing the transition and its direct interactions, even with a correlated exterior? Test omitted neighbors, quantum interactions and finite tolerance without assuming an isolated reduced Gibbs law.
+**Current assignment — Note 33F.** Screen fixed energy shifts, dynamical symmetries, operator spreading, and thermal speed limits. Can a locally certified sharp energy change produce a later signal under the same autonomous Hamiltonian? Separate a heralded update from unconditional signaling. Seek a finite-time bound from the measured mismatch, and a control where the energy used for certification differs from the subsequent generator.
 
 ## Progress
 
@@ -197,8 +197,9 @@
 | [33B](ActionScale/order.md) | Can ordering thermal clocks force one action scale? | Only with an additional frequency ordering for all group sizes. The first mismatch can be too rare to see. |
 | [33C](ActionScale/mirror.md) | Do two thermal curves fix the transfer? | Crossing two pairs changes every gap invisibly. A mean transfer or a calibrated two-copy null detects it. |
 | [33D](ActionScale/swap.md) | Can independent samples check the gap? | A signed swap comparison suffices. Shared labels or unobserved spectators can spoil the inference. |
-| [33E](#from-a-wave-to-a-detector-record) | How much of a thermal system must we exchange? | Next |
-| [33F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [33E](ActionScale/local.md) | How much of a thermal system must be exchanged? | The transition and the support of its energy commutator suffice, even with a correlated exterior. A missing neighbor can hide every error. |
+| [33F](#from-a-wave-to-a-detector-record) | Can an exact energy step propagate a fresh signal? | Next |
+| [33G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -601,7 +602,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 33D.** The squared-distance picture gives a direct comparison without a coherent double. The measurement uses three batches and millions of pairs. Ignoring independent spectators is justified, but control over an interacting exterior is still an open cost.
 
-**Next assignment, 33E.** Screen local thermal constraints and Hamiltonian learning. Does the same exact gap test work on a small region containing the transition and its direct interactions, even with a correlated exterior? Test omitted neighbors, quantum interactions and finite tolerance without assuming an isolated reduced Gibbs law.
+**One hundred and fortieth decision, 28 December 2026.** [Keep the direct neighbors](ActionScale/local.md). An exact thermal equality on a finite patch decides the global gap of one operation. The proof uses a sum of one sign. The same assertion fails on a merely stationary input.
+
+**Simplicity check after 33E.** One local inner product replaces reconstructing the exterior. The global thermal state is still an assumption. A stationary counterexample and the missing-neighbor control show what cannot be inferred from the two-spin picture.
+
+**Next assignment, 33F.** Screen fixed energy shifts, dynamical symmetries, operator spreading, and thermal speed limits. Can a locally certified sharp energy change produce a later signal under the same autonomous Hamiltonian? Separate a heralded update from unconditional signaling. Seek a finite-time bound from the measured mismatch, and a control where the energy used for certification differs from the subsequent generator.
 
 ## Define what light could minimize
 
@@ -1080,6 +1085,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[33C · A hidden pairing](ActionScale/mirror.md)** · Matching the totals does not pair the endpoints. The thermal double gives a squared-distance test. A reciprocal mean measurement gives a shorter proof.
 
 **[33D · Swap before or after](ActionScale/swap.md)** · Replacing a coherent pair with independent thermal copies is possible. The proposed decision is sensitive to uncontrolled correlations and loss of purity.
+
+**[33E · Local thermal test](ActionScale/local.md)** · A small region can certify an energy change on the whole finite Gibbs system. The inferred property concerns a given operation. It does not explain when or why the operation occurs.
 
 ## Decide what survives
 

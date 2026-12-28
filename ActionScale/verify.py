@@ -27,7 +27,8 @@ def main():
         for script in ("edge.py", "edge_plot.py",
                        "order.py", "order_plot.py",
                        "mirror.py", "mirror_plot.py",
-                       "swap.py", "swap_plot.py"):
+                       "swap.py", "swap_plot.py",
+                       "local.py", "local_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

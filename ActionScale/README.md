@@ -48,3 +48,11 @@ Run mirror.py and mirror_plot.py. [Matrices and transition sums](mirror-check.cs
 [Proof](swap-proof.md). Ekert et al. Eq. (2) and Huggins et al. Eq. (2) supply the trace techniques. A three-term gap test works without a purification. All [single-sample words](swap-words.csv) in the restricted algebra remain blind. Piani's spectator factor and [correlated controls](swap-controls.csv) expose the limitations.
 
 Run swap.py and swap_plot.py. [Projector outcomes](swap-events.csv) agree with the norm and purified calculations at $10^{-11}$. [Signed estimates](swap-test.csv) seed 3304001. Reject above .004 on the primary design with three batches of $2^{22}$ independent pairs and .0005 total bias. A four-state spectator defeats the decision. Next determine what can safely be excluded from the exchange.
+
+## 33E · Keep only the direct interaction region
+
+28 December 2026 UTC · [Source a5e707a](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a5e707a3b0844e91040332ec276c5dd54fbbfb9a) · [Frozen comparison 96f0a17](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/96f0a1731b5874229b045f15aab6163889c91494) · [Closest result and search log](local-protocol.md) · [Finding, derivation and test](local.md) · [Data](local-data.csv) · [Solver](local.py) · [Plot](local_plot.py)
+
+[Conditional proof](local-proof.md). Compare the local support of Bairey et al. Eq. (3) and energy–entropy balance Eq. (33b). Pair the reduced mismatch with the local energy commutator. All spectral terms have one sign. No exterior independence or approximation of a marginal Gibbs state is needed. A missing neighbor or a [stationary preparation](local-broken.csv) defeats the inference.
+
+Run local.py and local_plot.py. Spectral and matrix tolerance $10^{-10}$, seed 3305001, [signed records](local-test.csv). At known range a two-spin exchange rejects above .004 with .0005 absolute bias under the stated independent sampling. Weak coupling .05 is missed. Next test whether a precisely fixed change can produce later motion.

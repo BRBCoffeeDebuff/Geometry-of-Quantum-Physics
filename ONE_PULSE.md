@@ -521,6 +521,12 @@ Make two independent thermal samples. Exchange them before a trial change and co
 
 This removes the need to keep a fixed phase between the two preparations. But include a completely unrelated label, equally likely to be any of four colors, in the exchange and the signal shrinks by four. How much of the device must really be included?
 
+## 60. Include the neighbor
+
+A spin at the end of a row can cost more or less to flip depending on the next spin. Symmetry can hide that entire difference from measurements of the first spin alone. Include its neighbor in the [thermal comparison](ActionScale/local.md). For a chain with interactions only between adjoining spins, that is enough to test an exact step even if the rest of the row is strongly correlated.
+
+Why does it work? An unexpectedly expensive change always has too little thermal weight at its destination. A cheaper one has too much. Multiply each weight error by the corresponding energy error with signs reversed. The contributions cannot cancel. The energy change involves only the two spins, so the sum can be checked there.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
