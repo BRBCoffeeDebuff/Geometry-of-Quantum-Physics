@@ -276,4 +276,4 @@ git diff --stat -- WaveHistory
 
 The scripts rewrite only this directory's generated tables and figures. Use the same numerical libraries for byte comparisons and leave assertions enabled.
 
-**Next step.** Review Notes 10–12, 21 and the measurement accounting in Fields. Screen a dynamical rotor as a physical recipient of a phase-dependent transfer. Test what a measured recoil distribution can distinguish from an externally imposed angle.
+**Continue to [28A · Reading the recoil](../Recoil/README.md).** The clock calculations leave the amount of action open. The next model supplies receivers that can change levels and tests exactly what the readout would say. See the [current assignment](../RESEARCH_PLAN.md).
