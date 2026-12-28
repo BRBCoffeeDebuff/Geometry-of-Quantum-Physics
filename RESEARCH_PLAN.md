@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 31L.** Screen optical and timelike lens rigidity, radial inverse scattering and Jacobi geometry. For a static transparent sphere, can null and massive paths launched at one known boundary speed recover the local length and time scale that free light misses? Give the shortest geometric construction, its coverage conditions and a failure example. Track any imported clock, energy or action standard. Compare direct geodesics and a finite precision inverse check. Keep stationary phase and literal path selection separate.
+**Current assignment — Note 31M.** Screen the universality of the action constant, phase matching and relativistic recoil. Given a phase four-vector and an independently measured energy-momentum for an isolated traveling object, what does Lorentz geometry force? Can closed scattering between light and matter fix a common conversion without first assuming photon number, a quantum mode ladder or the Planck relation? Test the smallest nontrivial event and explicit ordinary wave countermodels. Separate a universal ratio from a universal amount per event and an absolute value. Compare existing recoil and Compton data before proposing any test.
 
 ## Progress
 
@@ -152,8 +152,9 @@
 | [31I](Retention/shell.md) | Can exterior gravity identify the absorbing layer? | Every split can give the same exterior throughout a pulse. One extra interior clock resolves this two-layer case. |
 | [31J](Retention/light.md) | Can every optical wave miss an energy transfer? | Yes in a conformal pair of transparent interiors, even with two additional clock rates fixed. An accelerometer resolves the pair. |
 | [31K](Retention/quantum.md) | Does free quantum light see the hidden flow? | Every exterior record can agree, even with an entangled reference. A genuine one-arm phase shift is visible. |
-| [31L](#from-a-wave-to-a-detector-record) | Can massive paths restore the missing scale? | Next |
-| [31M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [31L](Retention/lens.md) | Can a massive path reveal the missing scale? | Two angle scans recover a monotone static spherical geometry. They leave the probe mass and unit of action undetermined. |
+| [31M](#from-a-wave-to-a-detector-record) | Can light and matter share an action scale through recoil? | Next |
+| [31N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -434,7 +435,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Ninety-fourth decision, 28 December 2026.** [Counting quantum light](Retention/quantum.md) adds no discrimination to a conformally invariant exterior experiment. An anomaly in local stress, an overall phase and a relative phase in one arm have distinct measurement implications. The characteristic geometry and its quantum pairing explain the null. The action normalization remains an input.
 
-**Next assignment, 31L.** Screen optical and timelike lens rigidity, radial inverse scattering and Jacobi geometry. For a static transparent sphere, can null and massive paths launched at one known boundary speed recover the local length and time scale that free light misses? Give the shortest geometric construction, its coverage conditions and a failure example. Track any imported clock, energy or action standard. Compare direct geodesics and a finite precision inverse check. Keep stationary phase and literal path selection separate.
+**Ninety-fifth decision, 28 December 2026.** [Two angular scans](Retention/lens.md) separate spatial and temporal scales using a common depth coordinate. The construction assumes calibrated massive probes and uses standard geometry. More angular scans cannot supply the missing relation between mass and phase.
+
+**Next assignment, 31M.** Screen the universality of the action constant, phase matching and relativistic recoil. Given a phase four-vector and an independently measured energy-momentum for an isolated traveling object, what does Lorentz geometry force? Can closed scattering between light and matter fix a common conversion without first assuming photon number, a quantum mode ladder or the Planck relation? Test the smallest nontrivial event and explicit ordinary wave countermodels. Separate a universal ratio from a universal amount per event and an absolute value. Compare existing recoil and Compton data before proposing any test.
 
 ## Define what light could minimize
 
@@ -823,6 +826,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[31J · Active optical probes](Retention/light.md)** A conformal change in a material region can redistribute energy while preserving every exterior Maxwell test-field reading. The optical record and local time at two points are insufficient. A measurement of the support force at the marked surface supplies a missing spatial derivative.
 
 **[31K · Quantum light at the boundary](Retention/quantum.md)** Known conformal covariance extends the classical ambiguity to complete exterior experiments on the free quantum field. An overall field phase cannot act as a path reference. Branches of a controlled geometry require further physics.
+
+**[31L · Drawing clock rates from paths](Retention/lens.md)** Assuming monotone turning radii, light and one massive launch speed reconstruct a static spherical spacetime. The mass normalization cancels. This does not select a path or fix an amount of energy.
 
 ## Decide what survives
 
