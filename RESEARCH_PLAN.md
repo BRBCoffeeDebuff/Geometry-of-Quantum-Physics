@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 31V.** Screen null-result measurements, causal instruments, and nondisturbance of later interference. Can measured early and late probabilities establish that after silence the remaining wave retains its relative phases? Separate an isolated earlier receiver from one that can touch future modes. Seek the smallest additional measurement that bounds failure without confusing a missed photon with survival.
+**Current assignment — Note 31W.** Screen probabilistic process certification, mode-dependent passive loss and heralded filters. Use raw correct-slot returns, wrong-slot counts and a coherent probe. Seek a sharp lower bound for the joint return of an arbitrary late packet with unequal transmissions. Try to separate absorption from coherent disturbance and test whether a finite calibration can tolerate appreciable known loss. No conditioning away missing events.
 
 ## Progress
 
@@ -162,8 +162,9 @@
 | [31S](Retention/pairs.md) | What do two short pulses reveal about the first instant? | 80% and 20% pair transmissions bound the first part of a single flash by 22.991%. A finite passive device approaches 22.936%. |
 | [31T](Retention/reject.md) | What can rejected light alone establish by a deadline? | The same first two ticks permit 25%, 9% or zero prompt transmission. One two-pulse setting certifies the upper limit. |
 | [31U](Retention/silent.md) | What does a quiet half imply about arrival probabilities? | An ideal single record, causal consistency, exchange and a fresh start after a silent half force squared time weights. Two threshold controls separate the assumptions. |
-| [31V](#from-a-wave-to-a-detector-record) | Does silence preserve the rest of the wave? | Next |
-| [31W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [31V](Retention/tail.md) | Does silence preserve the rest of the wave? | Timing alone cannot tell. With eight perfect slots, one coherent return of 99% certifies at least 96.03% for every late packet. |
+| [31W](#from-a-wave-to-a-detector-record) | Can the phase check survive unequal losses? | Next |
+| [31X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -468,7 +469,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 31U.** [From temporal distance to timing probabilities](ONE_PULSE.md#28-what-could-light-minimize) separates the geometry of a limit from the law of a record. At L ticks the finite reconstruction uses up to L² measured real numbers and L complex input coefficients. Its shortest two-setting check uses one intensity ratio, one relative phase, one clock, two measured rates and no fitted response function. Ordinary energy accounting gives that check directly. The single-report probability argument starts with the same normalized wave as the usual time projection, then adds one exhaustive time record, causal consistency, whole-block exchange and a half restart. It replaces the squared probability law for that measurement with testable equalities. The uniform-threshold version adds one hidden scalar and its distribution. Neither reduces the physical inputs needed across measurements. The doubled and reversed pulse comparisons remain useful guides to what a surface can reveal. They provide no evidence of a new direction in spacetime, a compulsory shortest history, a universal unit of action or a departure from quantum mechanics.
 
-**Next assignment, 31V.** Screen null-result measurements, causal instruments, and nondisturbance of later interference. Can measured early and late probabilities establish that after silence the remaining wave retains its relative phases? Separate an isolated earlier receiver from one that can touch future modes. Seek the smallest additional measurement that bounds failure without confusing a missed photon with survival.
+**One hundred and fifth decision, 28 December 2026.** [The wave after silence](Retention/tail.md) can have an intact time record and a reversed phase. The nearest point of a convex hull controls the worst coherent return even with unseen records. The finite test for almost perfect slots rarely qualifies once realistic loss enters. Preserve that failure.
+
+**Simplicity check after 31V.** [The phase check](ONE_PULSE.md#31-does-the-wave-get-a-fresh-start-too) uses d slot calibrations and one coherent return to bound every pulse in the perfect case. A full complex tag Gram matrix would use d(d−1) real off-diagonal coordinates. The bound needs one measured overlap instead, plus a trusted phase reference and single-excitation preparation. With an early component the imperfect comparison uses four raw rates, a calibrated weight and a matched analyzer. No fit enters. Conventional quantum mechanics already gives the unchanged late component for a genuinely isolated early receiver. The convex-hull argument shortens the analysis when this isolation is uncertain, with no reduction in quantum postulates. Unequal loss is an immediate experimental limitation.
+
+**Next assignment, 31W.** Screen probabilistic process certification, mode-dependent passive loss and heralded filters. Use raw correct-slot returns, wrong-slot counts and a coherent probe. Seek a sharp lower bound for the joint return of an arbitrary late packet with unequal transmissions. Try to separate absorption from coherent disturbance and test whether a finite calibration can tolerate appreciable known loss. No conditioning away missing events.
 
 ## Define what light could minimize
 
@@ -877,6 +882,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[31T · What was rejected](Retention/reject.md)** A finite record of rejected light gives a sharp upper limit, attained by one passive device among many. The shortest useful experiment needs two settings and energy accounting. A universal fastest law fails even in a very small network.
 
 **[31U · The first quiet half](Retention/silent.md)** A two-order pulse experiment exposes the assumption behind a normalized fresh start. Its timing predictions follow from a binary recursion. Equal splitting alone and a causal threshold are insufficient. The same ideal probabilities arise with different descriptions of individual events.
+
+**[31V · The wave after silence](Retention/tail.md)** Direct time measurements cannot establish a complete fresh start. A single additional coherent state tests phase preservation once individual slots are calibrated. The exact bound allows hidden records and a reference. The proposed imperfect calibration is extremely demanding, even in simulation.
 
 ## Decide what survives
 

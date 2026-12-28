@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [When will a detector fire?](Retention/silent.md) With one record, causal early response, exchange of whole blocks and a fresh start after a silent half, the arrival probability equals the wave weight. The three-pulse example shows exactly how a detector can fail each comparison.
+**Current finding** · [Can timing tell us whether the wave survived?](Retention/tail.md) Three devices have identical arrival statistics and give 50%, 0% and 25% at a recombined output. A coherent test bounds what could be hidden. [The timing law](Retention/silent.md) itself needs distinct physical assumptions.
 
 | Read the retention studies | What to look for |
 |---|---|
@@ -29,6 +29,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [31S · What do two short pulses reveal about the first instant?](Retention/pairs.md) | 80% and 20% pair transmissions bound the first part of a single flash by 22.991%. A finite passive device approaches 22.936%. |
 | [31T · What can rejected light alone establish by a deadline?](Retention/reject.md) | The same first two ticks permit 25%, 9% or zero prompt transmission. One two-pulse setting certifies the upper limit. |
 | [31U · What does a quiet half imply about arrival probabilities?](Retention/silent.md) | An ideal single record, causal consistency, exchange and a fresh start after a silent half force squared time weights. Two threshold controls separate the assumptions. |
+| [31V · Does silence preserve the rest of the wave?](Retention/tail.md) | Timing alone cannot tell. With eight perfect slots, one coherent return of 99% certifies at least 96.03% for every late packet. |
 
 | Read the absorption studies | What to look for |
 |---|---|

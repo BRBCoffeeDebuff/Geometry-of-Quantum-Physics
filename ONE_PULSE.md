@@ -315,6 +315,14 @@ Send three pulses with weights one third, one half and one sixth. The last is a 
 
 The total is $1/2+p/2+p=1$. Thus $p=1/3$. The [full proof and two failed substitutes](Retention/silent.md) show why the assumptions matter. The standard projection rule gives the same result in one step. This explanation makes some of its physical requirements visible. It still needs an instrument that makes one record.
 
+## 31. Does the wave get a fresh start too?
+
+Give the first pulse half the weight, the second and third a quarter each. The detector reports those times in exactly those proportions. On another set of launches, bring the two later pulses together. With the original phase the bright output gets half of all launches. A reversed sign gives zero. A perfectly distinct hidden mark for each time gives a quarter. All three devices passed the timing check.
+
+A [single coherent test](Retention/tail.md) helps. Check each late slot separately. If all are preserved perfectly, spread a photon evenly across eight slots and measure its chance of returning to that same combination. A 99% return guarantees at least 96.03% for every combination. Draw a unit arrow for what the environment keeps of each slot. The test tells us the length of their average. Even the shortest weighted sum has a limit on how small it can become.
+
+This geometry answers a specific question within ordinary quantum mechanics. If the apparatus can lose photons, missing signals complicate the test. In our trial design a loss of just one in ten thousand already prevents a conclusion.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
