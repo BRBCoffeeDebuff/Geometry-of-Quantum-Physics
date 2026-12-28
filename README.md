@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Two lamps can hide many states](Absorption/room.md) · Uncertainty in the glass can force a receiver to retain more internal alternatives behind the same two labels. Even an unrestricted initial clock in the energy budget cannot remove that cost.
+**Current finding** · [What can hide in a nearly fixed payment?](Absorption/width.md) · A narrow energy interval can carry many distinct wave shapes. Measuring the relative time of the two receiving systems reveals a cost that their energy range alone misses.
 
 | Read the absorption studies | What to look for |
 |---|---|
@@ -18,6 +18,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [30H · Can the surface read arrival time without knowing the dispersion?](Absorption/chirp.md) | Mirrored frequency offsets can reject an even phase. A purely discrete clock cannot guarantee zero mistakes over an interval and still answer. |
 | [30I · Can a finite clock cope with unknown dispersion?](Absorption/comb.md) | Yes, with some errors. A fixed advantage costs linearly many occupied energies as uncertainty grows. |
 | [30J · How many hidden states must two lamps retain?](Absorption/room.md) | A fixed timing advantage costs increasing numbers of accepted states even with an arbitrary clock in the same energy span. |
+| [30K · Can a narrow spread in payment hide the missing states?](Absorption/width.md) | Yes. With a relative time gate there is a cost in the product of energy width and time window. |
 
 | Read the phase and energy studies | What to look for |
 |---|---|

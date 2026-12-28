@@ -125,6 +125,18 @@ Choose one a quarter unit above the center and the other a quarter below. Both r
 
 The smallest calculation is to subtract the two extra phases. It tells us why some information can survive an unknown path. The surface can use that information only if it can combine those alternatives, deliver the required payment and accommodate everything left over. A drawing with just two lamps can hide many internal states.
 
+## 11. Look behind the two lamps
+
+If two different pairs of colors can light the same lamp, what becomes of the difference between them? In a reversible machine the difference must survive somewhere, or some of the signal must be rejected. [The two-lamp calculation](Absorption/room.md) counts how many distinct final states the machine needs to read useful timing information through unknown glass.
+
+It is tempting to count two states, one for each lamp. That misses an important possibility. Suppose the meter can take any energy between 5 and 5.02, leaving the rest in another part of the receiver. Draw the amplitude of each possible division as a wave across that little band.
+
+![One arch and eight half-waves fit into the same energy band. Comparing the two outgoing times reveals the difference.](Absorption/width.png)
+
+Both shapes fit. One produces most of its relative time readings near zero. The other produces them in two groups far apart. Ordinary Fourier analysis predicts this from the number of turns across the band. [The width calculation](Absorption/width.md) shows that a narrower band can hold the same information if the experiment accepts a wider range of relative times. The time difference here is between the two systems sharing the energy. It does not measure the time the light spent in transit.
+
+**The unresolved step.** So far we have told the model what qualifies as a report, including which lamp is allowed to receive energy. What would actually prevent both lamps from firing, or neither?
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

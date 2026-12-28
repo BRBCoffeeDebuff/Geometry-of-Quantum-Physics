@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 30K.** Screen time and bandwidth concentration, energy partition and detector resolution. Relax the exact payment to a narrow energy interval with only one residual state per split. Can that interval replace all extra storage? Test how the answer changes with a bound on the relative time spread conjugate to the energy split. Keep that spread separate from the observed arrival delay.
+**Current assignment — Note 30L.** Return to the two actual recipients. Screen single-photon anticorrelation, calibrated local vacuum responses, correlated instruments and one-excitation coherence. Remove the exclusive-output assumption. For two separated local instruments with all four click patterns allowed, bound coincidences from independent arm and vacuum calibrations. Test whether shared detector resources change a sharp bound. Include misses and a source impurity allowance. Separate the imported one-excitation law from what local interaction can enforce.
 
 ## Progress
 
@@ -125,8 +125,9 @@
 | [30H](Absorption/chirp.md) | Can the surface read arrival time without knowing the dispersion? | Mirrored frequency offsets can reject an even phase. A purely discrete clock cannot guarantee zero mistakes over an interval and still answer. |
 | [30I](Absorption/comb.md) | Can a finite clock cope with unknown dispersion? | Yes, with some errors. A fixed advantage costs linearly many occupied energies as uncertainty grows. |
 | [30J](Absorption/room.md) | How many hidden states must two lamps retain? | A fixed timing advantage costs increasing numbers of accepted states even with an arbitrary clock in the same energy span. |
-| [30K](#from-a-wave-to-a-detector-record) | Can a narrow spread in payment hide all the missing states? | Next |
-| [30L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [30K](Absorption/width.md) | Can a narrow spread in payment hide the missing states? | Yes. With a relative time gate there is a cost in the product of energy width and time window. |
+| [30L](#from-a-wave-to-a-detector-record) | Can local responses explain exclusive reports without assuming them? | Next |
+| [30M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -343,7 +344,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Sixty-seventh decision, 28 December 2026.** [Two lamps](Absorption/room.md) fix a public label count. The rank of the accepted output space is a separate resource. A bound uniform over input clocks forces this rank to grow with dispersion uncertainty, even when no effort is made to reconstruct the incoming pulse.
 
-**Next assignment, 30K.** Screen time and bandwidth concentration, energy partition and detector resolution. Relax the exact payment to a narrow energy interval with only one residual state per split. Can that interval replace all extra storage? Test how the answer changes with a bound on the relative time spread conjugate to the energy split. Keep that spread separate from the observed arrival delay.
+**Sixty-eighth decision, 28 December 2026.** [A continuous payment band](Absorption/width.md) can store arbitrarily many orthogonal shapes. A fixed time window limits their use. The resulting action dimension in the time-bandwidth formula comes from the supplied quantum phase convention.
+
+**Simplicity check after 30K.** [Behind the two lamps](ONE_PULSE.md#11-look-behind-the-two-lamps) one dimensionless product bounds a measurement with continuous energy sharing. The problem has one conserved total, one split coordinate and two output labels. It needs the spectrum, delay, dispersion law, clock and accepted interaction of 30I, plus a calibrated energy band, Fourier phase convention and time gate. The signed score and fraction inside the gate are observable. No outcome data were used to fit parameters. Geometry makes a hidden capacity visible. The quantum calculation is just as short, and the energy-to-frequency conversion has already supplied the action scale. Pause further optimizations of the timing reader. The central question is still why an actual transfer should be exclusive.
+
+**Next assignment, 30L.** Return to the two actual recipients. Screen single-photon anticorrelation, calibrated local vacuum responses, correlated instruments and one-excitation coherence. Remove the exclusive-output assumption. For two separated local instruments with all four click patterns allowed, bound coincidences from independent arm and vacuum calibrations. Test whether shared detector resources change a sharp bound. Include misses and a source impurity allowance. Separate the imported one-excitation law from what local interaction can enforce.
 
 ## Define what light could minimize
 
@@ -678,6 +683,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[30I · A finite clock](Absorption/comb.md)** separates the number of initially occupied energies from their span. A wider uncertainty in spectral phase costs finer energy spacing when a fixed advantage is required. The construction also uses hidden output states.
 
 **[30J · Unobserved states](Absorption/room.md)** counts the directions behind a label at the same total energy, including environmental states. A rank limit and a restriction to a few initial clock energies lead to independent tests. Neither singles out a quantum of action.
+
+**[30K · A narrow payment](Absorption/width.md)** tests a continuum of genuine energy partitions. The usual Fourier time window controls how much information that interval can conceal without any additional states. The action scale is present from the start.
 
 ## Decide what survives
 
