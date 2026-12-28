@@ -137,6 +137,24 @@ Both shapes fit. One produces most of its relative time readings near zero. The 
 
 **The unresolved step.** So far we have told the model what qualifies as a report, including which lamp is allowed to receive energy. What would actually prevent both lamps from firing, or neither?
 
+## 12. Allow both lamps to fire
+
+Here are three different questions about the same-looking record.
+
+**If there is one excitation, can both lamps fire?** Give each lamp a local interaction and let it stay silent on vacuum. The double report is impossible on the part of the wave in the first arm, and impossible on the part in the second. It therefore remains impossible when we add the amplitudes. [The full argument](Absorption/lamps.md) includes losses and shared detector states. It still presupposes a one-excitation input.
+
+**Can we check the input?** With suitable counters, [three analyzer settings](Absorption/triple.md) can uncover extra photons. Look at the two arms directly, then at their sum and difference, then repeat after a quarter turn in one arm. A pair can hide from the first two settings together. Across all three, perfect counters catch any pair in opposite outputs with probability at least one third. We used the same quarter turn as in the first picture. We also used the physical assumption that all incident modes reach the counters in the same way.
+
+**Can classical waves imitate single reports?** With two lamps, yes. Use the random number X from the minimum rule in section 3 as one lamp's threshold and give the other the threshold 1 − X. Each now needs only its own fraction. They always agree on a single winner apart from exact ties.
+
+Now consider four lamps and choose a pair to receive equal shares. What would each lamp do with half a wave? Under the assumption that its answer at fixed shared randomness stays the same whichever partner was chosen, two lamps ready to fire would sometimes be picked together. To avoid every double, at most one can be ready. A random pair includes that lamp only half the time. [The exact calculation](Absorption/locality.md) works with unequal efficiencies and every split.
+
+![The triangle of possible answers and the efficiency threshold for imitating the entire record](Absorption/locality.png)
+
+There is an important catch. A timing clue in the wave can tell a lamp which partner was selected even if the measured delay histograms match. [Mixing the optical modes](Absorption/shuffle.md) helps under ideal assumptions. A finite list of rotations may leave distinguishable clues. The restriction is on information at the moment of response. It says nothing about a general source that can send a chosen particle along a particular route.
+
+The modest success is a separation of causes. A local interaction can forbid a double **given** one excitation. A calibrated analyzer can test an assumed number law. A complementary threshold can copy statistics. None supplies the action that would let one lamp receive a full payment out of a continuously divided wave.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
@@ -145,6 +163,7 @@ Both shapes fit. One produces most of its relative time readings near zero. The 
 | What could the surface distinguish? | Measure overlaps. For many readers, [count groups](LoopPhase/many.md) | A fixed recording interaction, readout and conditions on correlations |
 | How many arrivals can it read without mistakes? | Add phase arrows at [each matched total](Absorption/span.md) | An initial clock, pulse spectrum, accessible residual energies and a stationary reader |
 | How often does a port win? | Compare one uniform share with p | The origin of p and a physical source of the distribution |
+| Can both lamps report? | Given one excitation and silent local vacuum, [both cannot](Absorption/lamps.md) | Input number, local response and the quantum probability law |
 | How much arrives? | A continuous transfer scales with the wave. The same phase record permits [different sharp payments](Absorption/deposit.md) | A mechanism fixing the quantum scale and the coupling to the instrument |
 | When is the result permanent? | Attempt to erase the record and recover interference | Which systems are accessible and what physically prevents reversal |
 

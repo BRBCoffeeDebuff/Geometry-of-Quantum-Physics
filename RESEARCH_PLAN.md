@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 30O.** Screen optical mode randomization and optical attenuation as a way to conceal the chosen partner. Can independent secret rotations suppress tags in a bounded family of incident modes even for discontinuous detector laws? Try a private attenuator for small total-intensity differences. Compare mean power loss with the usable four-site gap and break the model with finite or leaked controls.
+**Current assignment — Note 30P.** Screen calibrated field resolution, additive optical noise and the response of photon counters to a displaced state. Can a single characterized noise input limit sensitivity to tiny tags and preserve the four-site score under the same preparation? Charge the noise for causing its own reports, test access to a copy of the noise and separate a bound on averaged responses from one at fixed common variables. If control relies on the same hidden assumptions, retire the proposed hardware inference and return to the mechanism for an individual payment.
 
 ## Progress
 
@@ -129,8 +129,9 @@
 | [30L](Absorption/lamps.md) | Can local responses explain exclusive reports without assuming them? | Yes, given one excitation, silence on vacuum and perfect response. Shared preparation can double the independent coincidence ceiling with imperfect responses. |
 | [30M](Absorption/triple.md) | Can a few changes of basis test the single-excitation premise? | Three perpendicular analyzer axes suffice under calibrated threshold counting. Any two can miss a pair. |
 | [30N](Absorption/locality.md) | Can local decisions on continuous waves reproduce exclusive counts? | Exactly on every split when the efficiencies sum to at most two. Tiny hidden delays can defeat the premise. |
-| [30O](#from-a-wave-to-a-detector-record) | Can a local optical operation erase which-pair tags while retaining the gap? | Next |
-| [30P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [30O](Absorption/shuffle.md) | Can a local optical operation erase which-pair tags? | An ideal private mixer and attenuator can bound their use. A finite menu can leave perfectly distinguishable tags. |
+| [30P](#from-a-wave-to-a-detector-record) | Can a measured noise floor replace an ideal optical randomizer? | Next |
+| [30Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -357,7 +358,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Seventy-first decision, 28 December 2026.** [Local wave comparisons](Absorption/locality.md) reproduce every two-port record with one complementary threshold pair. Across more ports there is an exact loss threshold. A hidden time tag defeats a check of marginal histograms. Additional local information must be controlled.
 
-**Next assignment, 30O.** Screen optical mode randomization and optical attenuation as a way to conceal the chosen partner. Can independent secret rotations suppress tags in a bounded family of incident modes even for discontinuous detector laws? Try a private attenuator for small total-intensity differences. Compare mean power loss with the usable four-site gap and break the model with finite or leaked controls.
+**Seventy-second decision, 28 December 2026.** [Independent optical mixing](Absorption/shuffle.md) suppresses angular tags in the ideal model and bounds what a small energy tag can do. A finite list of settings can fail at any spacing. No inference about real instruments follows from the moment checks alone.
+
+**Simplicity check after 30O.** [Allow both lamps to fire](ONE_PULSE.md#12-allow-both-lamps-to-fire) puts the conditional exclusion, the three-axis number test and the continuous-wave alternative side by side. For a balanced pulse the local bound uses two response probabilities per site. The source test uses two independent aggregate frequencies, three settings and a common efficiency. The wave construction needs two shared random numbers and a threshold per site. The last test adds a mode inventory, one private unitary and attenuator at each station, and a conditional bound on energy spread. None has fitted outcome parameters. The triangle argument removes a lot of algebra. The private controls increase the number of physical assumptions. A field-only explanation of a full payment to a single winner remains missing. No part of these calculations identifies the comparison of distances with physical motion through time.
+
+**Next assignment, 30P.** Screen calibrated field resolution, additive optical noise and the response of photon counters to a displaced state. Can a single characterized noise input limit sensitivity to tiny tags and preserve the four-site score under the same preparation? Charge the noise for causing its own reports, test access to a copy of the noise and separate a bound on averaged responses from one at fixed common variables. If control relies on the same hidden assumptions, retire the proposed hardware inference and return to the mechanism for an individual payment.
 
 ## Define what light could minimize
 
@@ -700,6 +705,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[30M · Three settings](Absorption/triple.md)** makes a two-path count assumption testable within the usual optical detector model. Three axes minimize the largest risk of a hidden pair. The statement changes if modes are missed or the input learns the chosen axis.
 
 **[30N · Local wave decisions](Absorption/locality.md)** exposes the difference between unchanged local statistics and a fixed local response to identical input. Shared thresholds suffice at low efficiency. A tiny tag can simulate a perfect result if the station can identify the partner.
+
+**[30O · Private optical mixing](Absorption/shuffle.md)** makes the distinction between wave direction and norm useful. Independent continuous controls give a conditional bound. A finite menu, an extra optical mode or a leaked control can defeat it. These failure cases limit the present experiment.
 
 ## Decide what survives
 

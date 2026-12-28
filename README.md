@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Can each lamp decide from the wave it sees?](Absorption/locality.md) · Two lamps can mimic every split with complementary thresholds. Across more lamps the exact criterion is that the efficiencies sum to at most two, provided the same local pulse carries no extra routing information.
+**Current finding** · [Can each lamp decide from its own wave?](ONE_PULSE.md#12-allow-both-lamps-to-fire) · With two lamps, complementary thresholds can imitate single-photon counts. More lamps expose a limit, and tiny clues about the chosen paths can defeat the test.
 
 | Read the absorption studies | What to look for |
 |---|---|
@@ -22,6 +22,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [30L · Can local responses explain exclusive reports without assuming them?](Absorption/lamps.md) | Yes, given one excitation, silence on vacuum and perfect response. Shared preparation can double the independent coincidence ceiling with imperfect responses. |
 | [30M · Can a few changes of basis test the single-excitation premise?](Absorption/triple.md) | Three perpendicular analyzer axes suffice under calibrated threshold counting. Any two can miss a pair. |
 | [30N · Can local decisions on continuous waves reproduce exclusive counts?](Absorption/locality.md) | Exactly on every split when the efficiencies sum to at most two. Tiny hidden delays can defeat the premise. |
+| [30O · Can a local optical operation erase which-pair tags?](Absorption/shuffle.md) | An ideal private mixer and attenuator can bound their use. A finite menu can leave perfectly distinguishable tags. |
 
 | Read the phase and energy studies | What to look for |
 |---|---|
