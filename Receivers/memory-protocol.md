@@ -1,0 +1,45 @@
+# 32N · Can electromagnetic memory specify an amount of action?
+
+28 December 2026 UTC · [Source 8ba444b](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/8ba444b519d590380968e622aad0e64ba0135aae) · [Research plan](../RESEARCH_PLAN.md)
+
+## Screen
+
+* Ordinary electric memory and its relation to large gauge transformations are established. See [Hamada, Noumi and Shiu, §2, Eqs. (2.15)–(2.17)](https://arxiv.org/pdf/1803.00738) on leading and subleading information, [Pasterski, §4](https://arxiv.org/pdf/1505.00716) on kicks, and [Liénard–Wiechert potentials and the electromagnetic memory effect, 2026 manuscript](https://arxiv.org/pdf/2609.20872), Eq. (13), Eqs. (31)–(35) and §VI on radiation, the laboratory limit and endpoint velocities. [New electromagnetic memories, Eqs. (11)–(13)](https://arxiv.org/pdf/1703.06588) treats a distinct circulation/phase measurement. Do not identify an electric kick with an unreferenced phase or a winding.
+* [Artru, classical spectral sum rules, Eqs. (2.2)–(2.4), (3.1)–(3.3)](https://arxiv.org/pdf/2003.03820) gives the retarded-time trajectory transform and angular energy sum rule. [Interference from double scattering, Eq. (2), §III](https://arxiv.org/pdf/1703.05792) already treats frequency-dependent interference between separate accelerations. Changing their separation alone can change the spectrum. We ask what fails even with **both** endpoint positions and velocities, fixed duration, angular energy and the first two temporal radiation moments all matched.
+* [Prabhu, Satishchandran and Wald, Eqs. (4.72)–(4.75)](https://arxiv.org/pdf/2203.14334) explain nonzero memory representations. [Oertel, 2026 preprint, Eqs. (2.18), (A.1)–(A.4)](https://arxiv.org/pdf/2605.06774) specifies the zero-frequency detector and order of limits. [Detector Resolution, near Eq. (30)](https://arxiv.org/pdf/2606.08879) distinguishes dressed observables and soft factors. [Electromagnetic Memory as a Collider Observable, discussion after Eq. (6)](https://arxiv.org/pdf/2611.31107) treats memory correlators. We use a prescribed conserved current and finite positive-frequency bands. No new scattering formalism.
+* [Bounded sources, Eqs. (1)–(5)](https://arxiv.org/pdf/physics/0003064) and the [previous line model](../Fields/source-cost.md) make the zero-area and photon-number problems explicit. Never assign a finite unrestricted photon number to a persistent step. Check a common brake with zero final velocity. The [laboratory proposal](https://doi.org/10.1088/1361-6382/ad8542) is a measurement neighbor, not calibration for this comparison.
+* Screened radiation theory, asymptotic charges, classical and quantum detection, collinear interference, later work and nearby compact pulse proposals. Full texts where cited by equation, partial or index access elsewhere, no exhaustive citation search. A negative search cannot establish priority.
+
+## Frozen test
+
+Use one prescribed charge moving along a line in flat spacetime. Normalize the source time by one ramp time $\tau$, the velocity by $c$, and displacement by $c\tau$. Begin at rest. Apply four identical linear velocity increments of .1 each over one tick starting at $(0,2,7,9)$ or $(0,4,5,9)$. Coast between ramps and beyond the last ramp. Also test both with the same one-tick brake from .4 to zero at tick 12. Distinguish the fixed-duration comparison from an overall time rescaling. Try a smooth ramp, an unequal timing, a zero and a nonzero memory, and a direction outside the aperture.
+
+1. Derive or refute equality of the memory, first retarded-time moment, endpoints and full angular energy. Compare the classical mode action $\int dE/\omega$ in finite bands and for the braked motions in the entire spectrum. Test a putative compact phase from a specified loop. Account for retarded time, the source work, finite range and bandwidth. Compare free radiation from the same prescribed classical current in Maxwell theory and quantum optics.
+2. For the unbraked pair test the band $|\omega\tau-\pi/2|\le.01$, $|\cos\theta|\le.005$ relative to the motion. Normalize the angular spectral energy by the square of the transverse integrated radiation amplitude for one entire acceleration from rest to .4. Use the mean over that rectangle clipped to [0,1] after normalizing. A coordinate and time average is deterministic. Seek a uniform separation above .25 between scores. Use held-out velocity increment .08 and quadrature away from the equator. Compare a time-grid integration to Gaussian quadrature and the equatorial analytic transform, with separate mesh and spectral refinements. Algebra and smooth quadrature tolerance $10^{-9}$. Resolve the full-action difference independently to $10^{-5}$.
+3. Illustrative trial design compares two independent groups of 2,048 pulses with score bias up to .03 per group. Reject equality of mean scores for second minus first above .14. Aim for size below .01 and missed rejection below .05 at ideal separation .30. Simulate bounded detector noise and a control applying the same pulse to both groups using seed 3214000. Specify what is actually measured and whether this tests fundamental physics. No trial exclusions.
+
+## Search ledger
+
+~~~text
+n6814  electromagnetic memory effect classical radiation zero mode integrated electric field finite pulse null infinity energy soft photon number divergent adiabatic memory duration
+n6815  electromagnetic memory electromagnetic pulse finite duration energy minimum fixed memory kick charge radiation velocity change point charges changing acceleration Lienard-Wiechert large gauge
+n6816  infrared quantum field theory scattering memory arbitrary low energy soft photons fixed electromagnetic memory radiated energy photon number Faddeev Kulish Prabhu Satishchandran Wald
+n6817  electromagnetic memory quantum soft photon modes large gauge angle phase Wilson loop compact U(1) electric memory zero frequency soft photon number energy divergences 2026
+n6818  unipolar electromagnetic pulses area theorem finite sources bounded electromagnetic memory nonzero time integrated field radiation adiabatic scaling
+n6819  finite time gauge invariant detector electromagnetic memory measurable Aharonov Bohm effect charged test particle velocity kick soft theorem finite aperture
+n6820  electromagnetic memory full quantum treatment soft modes coherent state distinguishability finite measurement infrared sector soft photon emission details 2025 2026
+n6821  radiated energy for given electromagnetic memory lower bound L2 fixed duration radiative field Cauchy Schwarz electromagnetic memory inequality gravitational memory 2026
+n6822  electromagnetic memory unit of action fixed by quantization compact phase soft radiation Wilson lines holonomy Josephson voltage area SFQ 2π pulse energy quantization
+n6823  Josephson pulse energy fixed voltage time area different waveform impedance same flux quantization elementary SFQ number photons voltage pulse transmission line Ohmic coherent states single flux quantum
+n6824  quantized Lorentzian voltage pulses levitons finite width photon energy pulse action emitted excitations electron quantum optics Levitov Lesovik Keeling no extra pairs
+n6825  electromagnetic memory finite time source electromagnetic pulse integral finite aperture soft radiation infrared photon number quantum photon detection 2026
+n6826  minimum electromagnetic energy at fixed electric memory time large gauge charge angular distributions radiative memory pulse flux soft theorem charge memory distinction
+n6827  electric dipole radiation memory soft photons infrared divergence photon number endpoint velocities bremsstrahlung quantum point charge soft spectrum history classical photon number
+n6828  finite time electromagnetic memory detector Oertel QED memory charged particle scattering subleading soft theorem first moment electromagnetic radiation energy angular flux
+n6829  radiation classical acceleration four pulses trajectory same bremsstrahlung soft spectrum coherence autocorrelation radiation spectra identical energy total number logarithmic Lienard exact formula
+n6830  interference two separated accelerations charged particle classical spectrum bremsstrahlung time delay low frequency electromagnetic radiation multi foil radiation spectral minima formation length
+n6831  electromagnetic soft theorem orbital angular momentum u moment classical radiative electric field kick subleading position charges first time moment 4D boundary memory formula
+n6832  Electromagnetic memory large gauge symmetries Wilson loop at null infinity phase charged particle phase U1 compact electromagnetic memory displacement photon number soft classical distinguishability
+n6833  Lienard Wiechert angular distribution energy formula Fourier spectral energy point charge Jackon SI retarded time acceleration classical radiation far field frequency denominator 2025
+n6834  finite energy same endpoint trajectory radiation spectra angle-dependent soft photon production equal energy different frequencies four collinear velocity kicks classical electrodynamics
+~~~
