@@ -155,6 +155,20 @@ There is an important catch. A timing clue in the wave can tell a lamp which par
 
 The modest success is a separation of causes. A local interaction can forbid a double **given** one excitation. A calibrated analyzer can test an assumed number law. A complementary threshold can copy statistics. None supplies the action that would let one lamp receive a full payment out of a continuously divided wave.
 
+## 13. Who pays for a run of wins?
+
+There is a difference between information and energy. [Blurring the field](Absorption/noise.md) at a recording surface can obscure a small clue about where the other half went. If the reader has a copy of the blur it can subtract it. Even perfect knowledge of the winner leaves the energy question open.
+
+**Give each lamp half a unit on each pulse.** Allow it to store up to one unit. If the same lamp wins three times, even a full store and three incoming halves cannot pay three whole units. [Count the histories](Absorption/histories.md) and only 190 out of 4,096 twelve-pulse sequences survive without extra help. Let the lamps exchange energy and they can pay for ordinary independent wins. [At least a sixth of a unit per pulse](Absorption/balance.md) must move in the long run. A simple rule attains it by waiting until a store would run dry or spill over. Having a mean intensity of one half does not establish this physical split on each trial.
+
+**Now try a shortcut along time.** Draw the history of each lamp as a line. Give the gap between two pulses a length of a quarter of the distance across the lines. Allow energy to move along either line in either direction. Pick the nearest arrangement that funds one whole payment per pulse.
+
+![The first answer changes when only the later setting is varied in the minimum-distance model](Absorption/routes.png)
+
+Send 55% toward A on the first pulse. When the later share is 10%, the unique shortest solution lights A first. At 90% it lights B first. If the earlier mark was already visible before that later choice, [the model has failed](Absorption/routes.md). Adding [random advantages at the lamps](Absorption/bias.md) can soften the dependence and still fail the test. Ordinary quantum mechanics predicts 55% for either later setting. So does a particle sent to A with that probability. Both accounts supply the whole particle.
+
+**A recording surface has a direction of use.** A surface read after both pulses can show a pattern depending on both. A reader asked for a result in between must already have something to read. [A square of settings](Absorption/looptest.md) separates a single global choice with direct rewards for the marks from an ordinary device that sometimes copies the earlier mark into the later one. Each experiment can be understood using classical memory. The useful geometric insight is a limit on what one optimized number can explain. The next question is what a wave physically writes into the first surface and what the next surface receives.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
@@ -165,6 +179,7 @@ The modest success is a separation of causes. A local interaction can forbid a d
 | How often does a port win? | Compare one uniform share with p | The origin of p and a physical source of the distribution |
 | Can both lamps report? | Given one excitation and silent local vacuum, [both cannot](Absorption/lamps.md) | Input number, local response and the quantum probability law |
 | How much arrives? | A continuous transfer scales with the wave. The same phase record permits [different sharp payments](Absorption/deposit.md) | A mechanism fixing the quantum scale and the coupling to the instrument |
+| Can a later choice change a mark already read? | [Test the earlier marginal](Absorption/routes.md) with a later independent switch | A clock, a genuinely closed record and a causal response law |
 | When is the result permanent? | Attempt to erase the record and recover interference | Which systems are accessible and what physically prevents reversal |
 
 **Verdict.** Geometry simplifies the description of interference and the limits on recording. The shortest-route hypothesis has lost one local version. The calculations still use quantum or classical wave laws, and the detector model adds assumptions. There is no end-to-end derivation or measured departure from quantum physics here. The [research plan](RESEARCH_PLAN.md) tracks which additional physical premises each proposed explanation needs.

@@ -1,6 +1,6 @@
 # 30U · One-way response and minimum-cost histories
 
-28 December 2026 UTC · [Source 69ecf16](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/69ecf1678dfe8cfbdb06e445bccd1e0c5d7ca690) · [Three-setting test](bias.md)
+28 December 2026 UTC · [Source 69ecf16](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/69ecf1676be7ac7d97e8edb8dbe75f1db2c8a203) · [Three-setting test](bias.md)
 
 ## Screen and claim
 

@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Random detector advantages do not rescue the two-line minimum](Absorption/bias.md) if their distribution stays fixed. Two distant control measurements cap a short-interval repeat probability at 4.5% in the worked example, compared with 50% for independent photons.
+**Current finding** · [A simple memory passes every two-setting check but violates a loop test](Absorption/looptest.md) for a single history minimum with local rewards. [A separate two-pulse test](Absorption/routes.md) shows how one proposed distance would let a later setting change an earlier visible mark. Both are mathematical results.
 
 | Read the absorption studies | What to look for |
 |---|---|
@@ -28,6 +28,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [30R · Can least-transfer histories look independent?](Absorption/histories.md) | At most half a bit per launch with unit capacity and no traffic. |
 | [30S · Can the shortest transport select the marks?](Absorption/routes.md) | A later setting can reverse an earlier observable. Forward-only transport picks the stronger arm. |
 | [30T · Do random detector advantages restore independence?](Absorption/bias.md) | A three-setting inequality survives arbitrary correlations at fixed law. |
+| [30U · Can a single history minimum allow one-way response?](Absorption/looptest.md) | A loop of controls excludes an ordinary memory when each dial rewards only its own displayed mark. |
 
 | Read the phase and energy studies | What to look for |
 |---|---|

@@ -183,3 +183,11 @@ Run routes.py and routes_plot.py. [Train matchings](routes-trains.csv) · [Flags
 **Conditional exclusion.** [Proof](bias-proof.md) uses calibration and event inclusion with arbitrary joint hidden costs at fixed law. Two distant controls at 2.25% imply a 4.5% upper bound for the same destination at short distance versus 50% for independent photons. Changing the random cost law breaks the inference. Fully calibrated local costs leave an unconditional dependence of the first answer on the later setting.
 
 Run bias.py and bias_plot.py. [Atoms](bias-atoms.csv) · [All flags](bias-flags.csv) · [Power](bias-test.csv). Seed 3002001, $10^{-8}$ integral tolerance and 99% simultaneous sampling coverage. At least 614 points in 8,192 blocks challenges this fixed-law hypothesis with .02 adverse mean error. Next seek a metric-independent causality check.
+
+## 30U · A one-way memory and a loop of settings
+
+28 December 2026 UTC · [Source 69ecf16](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/69ecf1676be7ac7d97e8edb8dbe75f1db2c8a203) · [Frozen comparison 520a09e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/520a09e5a3c5534d06447bb6ad2bad0b8e974338) · [Closest result and search log](looptest-protocol.md) · [Finding, derivation and test](looptest.md) · [Data](looptest-data.csv) · [Solver](looptest.py) · [Plot](looptest_plot.py)
+
+**Established mathematics and conditional exclusion.** [Proof](looptest-proof.md) applies cyclic monotonicity to any hidden cost for every history, provided each knob changes only the reward for its own visible mark. Causal one-way copying passes all two-setting versions but exceeds the twenty-setting ceiling by .125 per trial. A controller that writes a new output after choosing a history is outside the model.
+
+Run looptest.py then looptest_plot.py. [Complete settings](looptest-settings.csv) · [Sampling](looptest-sample.csv) · [Power](looptest-test.csv). Seed 3002101. Exact target $10^{-9}$ plus 99% joint sampling coverage. A sum of 512 in 8,192 challenges the single minimum with .015 adverse bias. Identifying real controls with costs requires an independent physical law. Next test causal propagation between two recording surfaces.
