@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 32E.** Read 30M, 31A, 32D and prior work on classical versus quantum Stokes measurements and energy localization before computing. Replace the two different readouts by the same isolated pair of calorimeters in several random bases chosen after preparation. Ask for the minimum average transfer across all settings, even when both pads may secretly exchange energy. Include unobserved modes and losses. Check whether this removes a measurement premise or merely changes the apparatus.
+**Current assignment — Note 32F.** Check earlier hemisphere models, their uniqueness theorems and the project's direction and ensemble results before deriving anything. For one calibrated unit with all analyzer directions sampled uniformly, characterize the classical models of least average energy movement. Can the same minimizing model reproduce every pure-state probability? Separate what is derived from what is encoded in the distribution. Test imperfect and finite directional coverage.
 
 ## Progress
 
@@ -171,8 +171,9 @@
 | [32B](Receivers/blur.md) | Can random loss hide an arm difference? | For four stations the ceiling stays at two thirds through 50% input distinguishability with independent private controls. Partner clues are excluded. |
 | [32C](Receivers/partner.md) | Does a clue about the partner matter? | It breaks the singles cutoff. Subtracting doubles restores a conditional .660 classical ceiling versus .735 predicted for the photon mixture. |
 | [32D](Receivers/budget.md) | How much could one arm deliver? | Exactly .44137 extra units per launch are needed to reproduce the specified full energy records with continuous waves. A transfer model attains it. |
-| [32E](#from-a-wave-to-a-detector-record) | Can changing the basis remove the special role of a dark-port meter? | Next |
-| [32F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [32E](Receivers/axes.md) | What if both settings can move energy? | The same two meters in three bases require 21.13% transfer for a localized unit under complete capture. Every set of three winner frequencies is equally cheap. |
+| [32F](#from-a-wave-to-a-detector-record) | Do all orientations force the probabilities? | Next |
+| [32G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -503,7 +504,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 32D.** The triangle inequality is now enough to rule out a local continuous energy payment for a specified record, however the winner was selected. The extra measurements are much harder than detecting a click. Light in a definite number state and calibrated quantum energy readout already supply the conventional prediction. A common geometry of time and action has not yet replaced those inputs. The next comparison should use the same meters in every setting.
 
-**Next assignment, 32E.** Read 30M, 31A, 32D and prior work on classical versus quantum Stokes measurements and energy localization before computing. Replace the two different readouts by the same isolated pair of calorimeters in several random bases chosen after preparation. Ask for the minimum average transfer across all settings, even when both pads may secretly exchange energy. Include unobserved modes and losses. Check whether this removes a measurement premise or merely changes the apparatus.
+**One hundred and fourteenth decision, 28 December 2026.** [Turn the analyzer](Receivers/axes.md) instead of changing the meters. Choice of the minimum cost fixes no single-unit winner frequencies on the three axes. The cost survives equal equipment, provided storage, losses and mode coverage are audited.
+
+**Next assignment, 32F.** Check earlier hemisphere models, their uniqueness theorems and the project's direction and ensemble results before deriving anything. For one calibrated unit with all analyzer directions sampled uniformly, characterize the classical models of least average energy movement. Can the same minimizing model reproduce every pure-state probability? Separate what is derived from what is encoded in the distribution. Test imperfect and finite directional coverage.
 
 ## Define what light could minimize
 
@@ -930,6 +933,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[32C · Keep the doubles](Receivers/partner.md)** A partner-dependent optical field can imitate the high single-report fraction at a conditional diameter of .2. It pays with double reports. Reusing the earlier penalty restores a gap of .07486 in mean score, conditional on the full information budget. Neither score says how much energy a pad receives.
 
 **[32D · Use the energy readings](Receivers/budget.md)** A classical wave bound follows by adding the square roots of the two measured output energies. For one flag, the ordered coupling gives the least extra energy a model must supply. Including double-pad gains tightens the example. Both number calibration and loss accounting belong to the instrument comparison. Neither winding nor a temporal minimum fixes the size of a payment.
+
+**[32E · A minimum without probabilities](Receivers/axes.md)** A classical wave can point along any of eight equally good diagonals. Their signs can implement arbitrary biases on all three measured axes. The geometry of the Stokes ball gives an exact transfer cost, including for a pair of units, while leaving a choice of ensemble.
 
 ## Decide what survives
 

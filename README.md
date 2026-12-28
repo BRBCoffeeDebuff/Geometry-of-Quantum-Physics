@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [What one arm could deliver](Receivers/budget.md) In a two-setting example a continuous wave needs an average of **0.44137 reference energy units per launch** from outside the receiving arm to reproduce all the predicted readings. An explicit transfer model attains the limit. Conditional proof and simulations only.
+**Current finding** · [One pair of meters](Receivers/axes.md) Under complete capture a wave needs at least 21.13% redistribution to localize a unit in three random bases. Every choice of the three outcome rates can attain that minimum. No probability rule follows.
 
 | Read the receiver studies | What to look for |
 |---|---|
@@ -12,6 +12,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [32B · Can random loss hide an arm difference?](Receivers/blur.md) | For four stations the ceiling stays at two thirds through 50% input distinguishability with independent private controls. Partner clues are excluded. |
 | [32C · Does a clue about the partner matter?](Receivers/partner.md) | It breaks the singles cutoff. Subtracting doubles restores a conditional .660 classical ceiling versus .735 predicted for the photon mixture. |
 | [32D · How much could one arm deliver?](Receivers/budget.md) | Exactly .44137 extra units per launch are needed to reproduce the specified full energy records with continuous waves. A transfer model attains it. |
+| [32E · What if both settings can move energy?](Receivers/axes.md) | The same two meters in three bases require 21.13% transfer for a localized unit under complete capture. Every set of three winner frequencies is equally cheap. |
 
 | Read the retention studies | What to look for |
 |---|---|
