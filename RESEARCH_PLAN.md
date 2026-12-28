@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 31X.** Audit the one-record premise in 27F and 31U. Screen random measures, void probabilities, optical thinning and conditional protocols. Allow empty launches, multiple records and coincident marks. Determine whether comparisons of quiet fractions can force a fixed number of distinct times and what physical conditions would turn that into a claim about one excitation. Seek sharp finite bounds or a counterexample.
+**Current assignment — Note 31Y.** Screen controlled thinning, photon counting and correlations measured with random time masks. Can the difference between blocking whole bins and spreading the same loss uniformly isolate multiple excitations sharing one recorded time? Seek the sharpest unconditional bound or show what a classical pulse can imitate. Include detector saturation, common losses, arbitrary input states and tests with no upper photon-number cutoff.
 
 ## Progress
 
@@ -164,8 +164,9 @@
 | [31U](Retention/silent.md) | What does a quiet half imply about arrival probabilities? | An ideal single record, causal consistency, exchange and a fresh start after a silent half force squared time weights. Two threshold controls separate the assumptions. |
 | [31V](Retention/tail.md) | Does silence preserve the rest of the wave? | Timing alone cannot tell. With eight perfect slots, one coherent return of 99% certifies at least 96.03% for every late packet. |
 | [31W](Retention/loss.md) | Can the phase check survive unequal losses? | Yes. The worst case concentrates phase error in the two weakest slots. Wrong-slot returns require a separate allowance. |
-| [31X](#from-a-wave-to-a-detector-record) | Can silent intervals force a single mark? | Next |
-| [31Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [31X](Retention/void.md) | Can silent intervals force a single mark? | A gap in possible silence rates forces one distinct time under a restart hypothesis. A bundle or a saturated counter can look identical. |
+| [31Y](#from-a-wave-to-a-detector-record) | Can a time mask expose two excitations at one recorded time? | Next |
+| [31Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -476,7 +477,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **One hundred and sixth decision, 28 December 2026.** [Unequal losses](Retention/loss.md) can be tolerated without discarding any launch. A segment between the tips of the two weakest arrows gives the sharp guarantee with zero wrong-slot returns. The result assumes the single-excitation sector. Retire this calibration issue as an explanation of the existence of that sector.
 
-**Next assignment, 31X.** Audit the one-record premise in 27F and 31U. Screen random measures, void probabilities, optical thinning and conditional protocols. Allow empty launches, multiple records and coincident marks. Determine whether comparisons of quiet fractions can force a fixed number of distinct times and what physical conditions would turn that into a claim about one excitation. Seek sharp finite bounds or a counterexample.
+**One hundred and seventh decision, 28 December 2026.** [Quiet intervals](Retention/void.md) make the number of distinct times a consequence of a void law under moving cuts. A single fixed origin fails, and even the complete time law leaves unresolved multiplicity. Keep the circle as a way to compare records.
+
+**Next assignment, 31Y.** Screen controlled thinning, photon counting and correlations measured with random time masks. Can the difference between blocking whole bins and spreading the same loss uniformly isolate multiple excitations sharing one recorded time? Seek the sharpest unconditional bound or show what a classical pulse can imitate. Include detector saturation, common losses, arbitrary input states and tests with no upper photon-number cutoff.
 
 ## Define what light could minimize
 
@@ -889,6 +892,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[31V · The wave after silence](Retention/tail.md)** Direct time measurements cannot establish a complete fresh start. A single additional coherent state tests phase preservation once individual slots are calibrated. The exact bound allows hidden records and a reference. The proposed imperfect calibration is extremely demanding, even in simulation.
 
 **[31W · Unequal losses](Retention/loss.md)** Two unequal arrows yield the sharp all-input guarantee, including arbitrary unobserved tags. Losing light entirely and returning it in the wrong time slot have different implications. This is a conditional channel calculation. The existence of a single incident excitation is still a premise.
+
+**[31X · Distinct times](Retention/void.md)** One report need not be assumed for the timing calculation when a strong quiet-interval restart holds at every cut. This identifies an occupied location. It leaves the number and size of its payments open. A finite window can certify only clustering without a spacing premise.
 
 ## Decide what survives
 

@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [The two weakest time slots](Retention/loss.md) set the worst possible return in a lossy phase test. The sharp guarantee counts all launches and allows unequal losses. It needs a separate check for returns at the wrong time.
+**Current finding** · [Can empty intervals count marks?](Retention/void.md) With randomized cuts and exact restart, a half-silence probability strictly between a quarter and one forces a single distinct recorded time. Two simultaneous arrivals can still look identical.
 
 | Read the retention studies | What to look for |
 |---|---|
@@ -31,6 +31,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [31U · What does a quiet half imply about arrival probabilities?](Retention/silent.md) | An ideal single record, causal consistency, exchange and a fresh start after a silent half force squared time weights. Two threshold controls separate the assumptions. |
 | [31V · Does silence preserve the rest of the wave?](Retention/tail.md) | Timing alone cannot tell. With eight perfect slots, one coherent return of 99% certifies at least 96.03% for every late packet. |
 | [31W · Can the phase check survive unequal losses?](Retention/loss.md) | Yes. The worst case concentrates phase error in the two weakest slots. Wrong-slot returns require a separate allowance. |
+| [31X · Can silent intervals force a single mark?](Retention/void.md) | A gap in possible silence rates forces one distinct time under a restart hypothesis. A bundle or a saturated counter can look identical. |
 
 | Read the absorption studies | What to look for |
 |---|---|
