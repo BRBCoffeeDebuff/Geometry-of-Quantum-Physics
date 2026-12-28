@@ -28,6 +28,12 @@
 * **Checks.** [Continuum code](photon.py) · [Optima](photon-optima.csv) · [Limits](photon-limits.csv) · [Curve](photon-envelope.csv) · [Spectral target](photon-wave.csv) · [High precision](photon_precision.py) · [Independent code](photon_check.py) · [Constrained bins](photon-independent.csv) · [Time evolution](photon-replay.csv) · [Waveforms](photon-trace.csv) · [Homodyne](photon-meter.csv) · [Plot](photon_plot.py). No random inputs. Continuum identities and replay at $10^{-8}$, independent optimization target $10^{-5}$.
 * **Decision.** Averaging two orthogonal classical phases gives the photon mean curve. A different bounded statistic distinguishes the specified preparations for a calibrated receiver in 5,478 launches per setting with simultaneous tolerance 0.05. This is standard quantum optics, with no data taken. The stored fraction is not a click probability.
 
+**26E · A local detector and the vacuum, 28 December 2026.** [Explanation and experimental limits](local.md) · [Conditional proof](local-proof.md) · [Prior work and protocol from 49c6318](local-protocol.md) · [Figure](local.png).
+
+* **Prior and conditional results.** Falcone and Conti Eq. 8 bound a local detector with an exterior approximant. Lashkari Eqs. 101–102 give conformal moments for a current excitation. For the specified incoming photon and one chiral interval the best hit probability at vacuum probability $d$ scales as $K_\alpha d^\alpha\log(1/d)$, with $\alpha$ the inaccessible angular fraction. One local packet counter attains the leading coefficient. Originality unresolved. The model assumes the quantum field, probability law and ideal effects.
+* **Checks.** [Solver](local.py) · [Finite bounds](local-data.csv) · [Integral accuracy](local-accuracy.csv) · [Interval transform](local-modes.csv) · [Explicit number states](local-count.csv) · [Elementary check](local_check.py) · [Gate counts](local-gates.csv) · [Plot code](local_plot.py). Deterministic. Absolute $10^{-8}$ and relative $10^{-7}$ checks per protocol. A failed factor of two and coarse truncations are recorded.
+* **Proposal.** At radius one pulse time and $d=10^{-4}$ the best local hit rate lies between 5.7% and 9.9%. With the specified bias budget and 40,986 independent trials of each state, zero vacuum clicks and at least 4,219 photon hits reject the calibrated comparison. A detection gate cannot use the rest of the pulse. No physical implementation, laboratory trials or departure from quantum theory established.
+
 ## Reproduction
 
 From a clean checkout with Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 Matplotlib 3.10.8 and mpmath 1.3.0. Region checks are deterministic. The light mode check uses the seed recorded above. Keep assertions enabled. Absolute thresholds $10^{-9}$ on kernels and $10^{-11}$ on Fock and mode tests. Bitwise output can depend on the libraries.
@@ -50,7 +56,10 @@ python3 -B Fields/photon.py
 python3 -B Fields/photon_check.py
 python3 -B Fields/photon_precision.py
 python3 -B Fields/photon_plot.py
+python3 -B Fields/local.py
+python3 -B Fields/local_check.py
+python3 -B Fields/local_plot.py
 git diff --stat -- Fields
 ~~~
 
-**Next step.** Screen the vacuum false-alarm cost of a detector confined to a bounded region, contrasting ideal mode projections with a causal local interaction.
+**Next step.** Screen the resource cost of a time-limited detector for the 26E pulse. Start with a fixed finite set of accessible quadratures, then ask what must grow as the vacuum probability is reduced.

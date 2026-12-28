@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 26E.** Test whether a bounded local detector could identify a photon while remaining exactly silent in vacuum. Screen known no-go results first. Look for a quantitative cost in accessible false positives or missed events.
+**Current assignment — Note 26F.** Test the cost of a physical detector. Screen fixed finite sets of time-limited wave couplings first. Compare their best hit rates and false alarms to Note 26E and track time resolution, energy, the readout rule and any regulator.
 
 ## Progress
 
@@ -32,8 +32,9 @@
 | [26B](Fields/light.md) | Do causal electromagnetic fields fix fluctuations or an action unit? | Common normalization conditional on local generation. Scale and state open. |
 | [26C](Fields/source.md) | What can an interacting source and field exchange? | Sharp deadline bound, half-period exception and a logarithmic photon cost for coherent signals. |
 | [26D](Fields/photon.md) | How much of a single photon can be stored at one instant? | Fixed-mean bound, two-wave replay and a distinguishable homodyne statistic. |
-| [26E](#extend-the-same-rules-beyond-light) | What does a strictly local detector miss? | Next |
-| [26F onward](#extend-the-same-rules-beyond-light) | What fixes interactions and the classical limit? | Planned |
+| [26E](Fields/local.md) | How much can a strictly local detector recognize? | Matching small-noise bounds for one photon in a chiral interval. Finite-rate gap remains. |
+| [26F](#extend-the-same-rules-beyond-light) | What does a time-limited physical detector cost? | Next |
+| [26G onward](#extend-the-same-rules-beyond-light) | What fixes interactions and the classical limit? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -214,6 +215,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[Source checkpoint, 28 December 2026](Fields/source.md).** A specified lossless circuit supplies an exact scattering and storage problem. The optimum is a projection of two time-reversed responses. The [mean photon cost](Fields/source-cost.md) of almost saturating the finite-time limit can diverge while total energy stays fixed. A passive circuit still releases the energy and gives no one-event law.
 
 **[One-photon checkpoint, 28 December 2026](Fields/photon.md).** Exact positive-frequency input at prescribed mean energy yields a sharp two-row bound. Two real waveforms a quarter turn apart suffice for its mean. The preparation and homodyne distributions require quantum assumptions. The exact spectrum has time tails, and the mode measurement is a global idealization.
+
+**[Local detector checkpoint, 28 December 2026](Fields/local.md).** For a one-way current with one specified photon, the angular fraction left out of the time window determines the exponent in a sharp asymptotic detection bound. The [proof](Fields/local-proof.md) assumes the quantum field and its probability rule. An ideal local effect is enough for the bound. Its physical realization and a single irreversible record remain open.
 
 ## Decide what survives
 
