@@ -79,6 +79,14 @@ There is still a useful limit. Now let the pulse span eight possible times. In t
 
 The geometric calculation uses one picture throughout. Take the square root of the fraction in each distinguishable output. These lengths form the coordinates of a point on a unit sphere. Moving the point requires a turn. Demanding that some outputs carry reports, or that earlier reports remain readable, changes which turns are possible. This is a distance between observable patterns. The same calculation leaves open the route light traveled, the energy paid for a record, and why one output is observed.
 
+## 7. Give the apparatus an energy budget
+
+So far we could address early and late like two input sockets. Replace them by the same pulse arriving at two different times. Include every clock and power supply used during the interaction. If the signal energy is bounded below and the device strictly conserves energy, [returning both pulses perfectly](LoopPhase/translate.md) leaves the surface no way to tell them apart. This breaks a premise of the ideal model. Photodetectors that absorb their inputs have a different job.
+
+Allow a small change of the returned pulse. Now two frequencies give a simple example. Their relative phase flips after half a beat, making two distinguishable clock readings. Two energy levels of the surface can feed the same final energy when one supplies a gap to the wave and the other takes one back. Those starting levels must then be [two gaps apart](LoopPhase/ladder.md). To compare a changed frequency with an unchanged one, levels **one gap apart** matter instead.
+
+That difference has a consequence for holography. Two surfaces can give [exactly the same returned wave for every input](LoopPhase/reader.md), yet a reader without another clock can guess the time on 50% of trials with one surface and 81.06% with the other. Even a perfect reconstruction of the returning field cannot reveal which memory was available. These are predictions for a controlled two-frequency model. It still assumes the energy gap and quantum measurement probabilities.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

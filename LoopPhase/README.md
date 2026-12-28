@@ -264,3 +264,13 @@ Run <code>python3 -B LoopPhase/translate.py</code> and <code>python3 -B LoopPhas
 Karasawa and Ozawa Eqs. (26)–(27) give the complete NOT endpoint, and Navascués and Popescu Eqs. (32)–(34) give the POVM sine profile. With partial exchange, the optimal error follows from two alternating sequences and one angle. Widths four and five gaps give exactly the same 1.456% error at 40% frequency change. The revised two-gap design challenges the model at 945 scores in 1,097 launches. It replaces the looser width test. No label required. Next determine whether an optimal reference can actually leave usable information.
 
 Run <code>python3 -B LoopPhase/ladder.py</code> and <code>python3 -B LoopPhase/ladder_plot.py</code>. Seeds 2912701–2912702. Matrix tolerance $10^{-8}$, optional solver tolerance $10^{-6}$. Five solver warnings retained. Clean replay reproduced 154 tables and 25 figures.
+
+## 29Z · The same returning wave can hide different answers
+
+28 December 2026 UTC · [Source a843317](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a843317c0c6f87cfbacfa5d18be8cb661760ea54) · [Frozen comparison c455247](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c455247082ec5179442cb37fc765d402f69fa706) · [Closest result and search log](reader-protocol.md) · [Finding, derivation and test](reader.md) · [Data](reader-data.csv) · [Solver](reader.py) · [Plot](reader_plot.py)
+
+[Proof](reader-proof.md) · [Near the optimum](reader-near.csv) · [Random devices](reader-random.csv) · [Trial design](reader-cost.csv)
+
+Navascués and Popescu Eqs. (32)–(34) give the adjacent-level reference calculation. Heinosaari et al. Theorem 3 characterizes unrestricted Pauli compatibility. With an energy-invariant reader and the optimal 29Y wave score, two gaps allow no sign information while three permit 81.06% correct with an identical returned channel. Even a selected answer cannot be perfect at the optimum. Near it, rare perfect answers are possible. A score of at least 58,658 in 70,866 independent launches challenges the two-gap model and its calibration. Next remove the return constraint and price the energy left in an absorbing detector.
+
+Run <code>python3 -B LoopPhase/reader.py</code> and <code>python3 -B LoopPhase/reader_plot.py</code>. Seeds 2912801–2912802. Probability tolerance $10^{-9}$ and kernel cutoff $10^{-11}$. Clean replay reproduced 158 tables and 26 figures.

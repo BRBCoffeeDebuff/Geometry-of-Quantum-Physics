@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 29Z.** Screen coherence modes, invariant time readout and finite-reference measurements. Do two energy ranges with the [same best wave](LoopPhase/ladder.md) give the same readable time information? Require any output pointer to commute with apparatus energy, include all phase references and seek a robust test of near-optimal devices.
+**Current assignment — Note 30A.** Screen energy-conserving absorption, phase discrimination and work storage. Let a two-frequency pulse disappear into one of two distinguishable detectors. Require a common, sharp increase of the receiving detector energy on each conclusive launch. Allow a finite reference and an inconclusive branch. Which pairs of label accuracy and deposit can be obtained? Vary the carrier, the reference spectrum and the reset requirement. Account separately for the energy spent by a clock and the assumed relation between frequency and energy.
 
 ## Progress
 
@@ -114,8 +114,9 @@
 | [29W](LoopPhase/survival.md) | Can a report survive repeated checks at finite cost? | Any finite schedule is possible for the compatible wave snapshots. Maintaining a smooth distribution of first reports costs unbounded total rotation as checks become arbitrarily frequent. |
 | [29X](LoopPhase/translate.md) | Can a surface mark true arrival times and return both pulses intact? | No under strict energy conservation, a common initial apparatus and a pulse spectrum bounded below. Two frequency inputs reveal a disturbance floor. |
 | [29Y](LoopPhase/ladder.md) | How well can finite energy support preserve the two times? | A single angle solves the best return at specified frequency exchange. Four and five energy gaps can give the same optimum. |
-| [29Z](#from-a-wave-to-a-detector-record) | Can a device with optimal time return leave a readable time label? | Next |
-| [29[ onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [29Z](LoopPhase/reader.md) | Can the same returned wave hide different records? | Yes. At the best return score, the reader can have 50% or 81.06% success on exactly the same signal channel. The better memory still has no perfect answers. |
+| [30A](#from-a-wave-to-a-detector-record) | Can absorption settle both the recipient and the amount of a transfer? | Next |
+| [30B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -302,7 +303,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Fifty-sixth decision, 28 December 2026.** [Alternating energy levels](LoopPhase/ladder.md) give a sharp error bound for a closed surface. Extra energy range sometimes has no value for the return. The optimal constructions require coherence across two gaps. Test their value as timing records.
 
-**Next assignment, 29Z.** Screen coherence modes, invariant time readout and finite-reference measurements. Do two energy ranges with the [same best wave](LoopPhase/ladder.md) give the same readable time information? Require any output pointer to commute with apparatus energy, include all phase references and seek a robust test of near-optimal devices.
+**Fifty-seventh decision, 28 December 2026.** [The two-gap and three-gap devices](LoopPhase/reader.md) reconstruct the same wave, while their usable records differ even under full signal tomography. A phase comparison across one gap is a separate resource from the two-gap coherence helping the wave return. Both the reader access and calibration count.
+
+**Simplicity check after 29Z.** [Time shifts and the energy budget](ONE_PULSE.md#7-give-the-apparatus-an-energy-budget) explain the failure of the undisturbed recorder with a single overlap identity. In the two-frequency example a comparison of amplitudes one or two energy gaps apart predicts how good the returned wave and a guess can be. The wave optimum depends on the range in gap units and a specified exchange probability. Reading the record additionally requires the reference coherences and a rule for which measurements are available. No parameters were fitted to data. These are conditional improvements in calculation and explanation. Standard quantum theory provides all the dynamics, probabilities and the energy scale. The two-gap construction has no way to identify a unique recipient from its returned field alone.
+
+**Next assignment, 30A.** Screen energy-conserving absorption, phase discrimination and work storage. Let a two-frequency pulse disappear into one of two distinguishable detectors. Require a common, sharp increase of the receiving detector energy on each conclusive launch. Allow a finite reference and an inconclusive branch. Which pairs of label accuracy and deposit can be obtained? Vary the carrier, the reference spectrum and the reset requirement. Account separately for the energy spent by a clock and the assumed relation between frequency and energy.
 
 ## Define what light could minimize
 
@@ -615,6 +620,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[29X · Real delays and energy conservation](LoopPhase/translate.md)** separates independently addressable sockets from time translates. The earlier recorder needs disturbance or another resource in a closed physical account. A histogram test is sharp at fixed measured fluxes.
 
 **[29Y · A finite reference](LoopPhase/ladder.md)** characterizes the optimal timing error at fixed mean frequency change. A larger range can fail to help. The calculation leaves the reading of the memory open.
+
+**[29Z · Identical waves with different memories](LoopPhase/reader.md)** distinguishes the best time guess from an unambiguous report. The matched channel gives no record count by itself. The next study permits absorption.
 
 ## Decide what survives
 
