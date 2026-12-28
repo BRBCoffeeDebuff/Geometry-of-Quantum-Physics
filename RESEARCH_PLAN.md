@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 26R.** Set aside controller optimization. Can operational equivalence and calibrated path responses fix which probability measure to use for a whole receiver history? Screen the binary case, test the necessary preparation assumptions and look for an independently checkable consequence.
+**Current assignment — Note 26S.** How much of the mixture assumption is necessary? Screen a single chord length in all orientations. Check the singular separations and what a finite or average calibration can actually guarantee.
 
 ## Progress
 
@@ -45,8 +45,9 @@
 | [26O](Fields/watch.md) | What assumption selects one monitoring history? | The evidence geometry gives sharp conditional speed limits. Record probabilities were supplied. |
 | [26P](Fields/deadline.md) | Does the average interference curve certify the speed limit? | A hidden deadline refutes the inference. All-scale restart tests identify the rate for independent schedules. |
 | [26Q](Fields/adaptive.md) | Can adaptive strength change the decision limit? | A sharp inverse-cap scaling and an infinite mean peak at saturation. Conventional feedback. |
-| [26R](#extend-the-same-rules-beyond-light) | What forces the distribution of an entire record? | Next |
-| [26S onward](#extend-the-same-rules-beyond-light) | What fixes interactions and the classical limit? | Planned |
+| [26R](Fields/chords.md) | What forces the distribution of an entire record? | Conditional proof, finite test and two lookalike failures. |
+| [26S](#extend-the-same-rules-beyond-light) | Do comparisons at one separation suffice? | Next |
+| [26T onward](#extend-the-same-rules-beyond-light) | Can the mixture assumption be motivated by a physical operation? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -261,6 +262,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[26P · Hidden deadlines](Fields/deadline.md)** A common exponential launch curve permits very different evidence clocks. Bounded strength removes exact finite certainty. A finite restart signal survives ordinary capping. Treat this as an apparatus test. Independent schedules and adaptive monitoring require separate proofs.
 
 **[26Q · Adaptive monitoring](Fields/adaptive.md)** Reallocating strength to undecided records improves some comparisons without altering the unobserved wave channel. The regularity assumption matters even at a fixed finite target confidence. These designs retain the path measure. Return to the physical premise that selects it before optimizing another apparatus.
+
+**[26R · The probability of a history](Fields/chords.md)** Equal-midpoint mixtures and sharp final labels suffice to fix the weights of two calibrated response laws. A shallow finite test can miss a nonlinear control. The fair-choice and mixture assumptions still need justification.
 
 ## Decide what survives
 

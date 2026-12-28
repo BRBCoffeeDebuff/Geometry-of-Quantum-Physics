@@ -103,6 +103,11 @@
 * **Conditional bounds.** The stopped random walk is known from Oreshkov and Brun, p. 2. Keeping the entire launch dephasing curve, adaptive measurement attains the abrupt binary contrast with finite mean integrated rate but necessarily infinite mean peak. A finite cap forces an inverse-cap gap up to constants. No derivation of the path probability measure. A cap of two makes the proposed controller worse than constant monitoring.
 * **Reproduction.** [Simulation](adaptive.py) · [Plot](adaptive_plot.py) · [Rate and peak limits](adaptive-cost.csv) · [Discrete checks](adaptive-steps.csv) · [Sample](adaptive-rates.csv) · [Decision](adaptive-decision.csv). Seed 261700. Killed heat kernel by two methods within $10^{-9}$. At fourfold cap the predicted contrast 0.71792 beats the 0.68269 independent Gaussian limit. Simulated lower limit 0.70078 at 99% including a provisional 0.002 bias per rate. Ordinary quantum feedback explains the effect.
 
+**26R · Equal mixtures and whole records, 28 December 2026.** [Reader](chords.md) · [Screen and design from 70129a2](chords-protocol.md) · [Proof and controls](chords-proof.md) · [Figure](chords.png).
+
+* **Conditional proof.** A private fair choice, indistinguishability of equal-midpoint mixtures and a calibrated sharp terminal path force every binary-path history law to be the intensity-weighted mixture of the two pole laws. No phase blindness required. MacGregor Theorem 2.6 already gives the simpler axial scalar argument. Ordinary quantum effects give the ideal result directly. Neither route supplies the existence of events.
+* **Finite test.** [Code](chords.py) · [Held-out inputs](chords-errors.csv) · [Depth failures](chords-depth.csv) · [Settings](chords-settings.csv) · [Counts](chords-counts.csv) · [Test](chords-test.csv) · [Plot](chords_plot.py). Agreement of two fair bits can shift by about five points under either 0.25% label error or a nonlinear control with small midpoint defects. Reject the joint ideal assumptions only for the specified comparison beyond the error budget. The three-input counts do not certify the premise for all history events.
+
 ## Reproduction
 
 From a clean checkout with Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 Matplotlib 3.10.8 and mpmath 1.3.0. Region checks are deterministic. The light mode check uses the seed recorded above. Keep assertions enabled. Absolute thresholds $10^{-9}$ on kernels and $10^{-11}$ on Fock and mode tests. Bitwise output can depend on the libraries.
@@ -162,7 +167,9 @@ python3 -B Fields/deadline.py
 python3 -B Fields/deadline_plot.py
 python3 -B Fields/adaptive.py
 python3 -B Fields/adaptive_plot.py
+python3 -B Fields/chords.py
+python3 -B Fields/chords_plot.py
 git diff --stat -- Fields
 ~~~
 
-**Next step.** Revisit the record probabilities themselves. Screen whether operationally indistinguishable preparations and calibrated definite-path responses fix the law of all monitoring histories. Check if local ensemble consistency can be justified without smuggling in the Born rule.
+**Next step.** Screen whether mixtures of one fixed separation in all orientations already constrain the preparation law. Test the antipodal degeneracy and errors before appealing to steering.
