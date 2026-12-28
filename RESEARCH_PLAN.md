@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 32A.** Screen divisibility of receiver response, classical photodetection, anticorrelation and coincidence tests. Does a geometry unchanged by subdividing a recording surface force an exponential quiet probability? Test independent parts, a shared threshold and a fixed-action source under the same division. Derive a finite, observable bound or show what remains invisible.
+**Current assignment — Note 32B.** Screen random loss, phase scrambling and field distinguishability. Can a calibrated random operation on each arm limit how much a receiver can infer about its role, while preserving single-photon exclusion? Include unknown pulse brightness, high resolution and unmonitored labels. Seek a finite robust test or a sharp counterexample.
 
 ## Progress
 
@@ -167,8 +167,9 @@
 | [31X](Retention/void.md) | Can silent intervals force a single mark? | A gap in possible silence rates forces one distinct time under a restart hypothesis. A bundle or a saturated counter can look identical. |
 | [31Y](Retention/mask.md) | Can one counter expose a shared slot? | Two ways of dimming give sharp bounds under calibrated loss. A laser also gives an excess. |
 | [31Z](Retention/region.md) | Do classical waves fit both quiet rates? | The exact region excludes the single-photon example under Poisson detection. A threshold counter restores agreement. |
-| [32A](#from-a-wave-to-a-detector-record) | What does subdividing the receiver force? | Next |
-| [32B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [32A](Receivers/pair.md) | Can two random receivers check a common wave? | The reference misses and doubles force at least 55.82% role-dependent answers in a classical table. Equal marginals can hide them. |
+| [32B](#from-a-wave-to-a-detector-record) | Can random optical controls hide the arm label? | Next |
+| [32C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -487,7 +488,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 31Z.** The drawings of unequal arrows, gaps on a circle and possible pairs of rates all remove nuisance variables. One single count of distinct times followed from a restart rule, while one unit of action did not. The conventional generating function and the standard convex hull method remain the shortest calculations. An extra time coordinate has supplied no predictive gain. Test the composition of the receiver before adding any geometry.
 
-**Next assignment, 32A.** Screen divisibility of receiver response, classical photodetection, anticorrelation and coincidence tests. Does a geometry unchanged by subdividing a recording surface force an exponential quiet probability? Test independent parts, a shared threshold and a fixed-action source under the same division. Derive a finite, observable bound or show what remains invisible.
+**One hundred and tenth decision, 28 December 2026.** [Random pair routing](Receivers/pair.md) gives a conditional exclusion without independent detectors. It needs a common incident field and partner-independent responses. A hidden arm label imitates all four rates, so keep the failure.
+
+**Next assignment, 32B.** Screen random loss, phase scrambling and field distinguishability. Can a calibrated random operation on each arm limit how much a receiver can infer about its role, while preserving single-photon exclusion? Include unknown pulse brightness, high resolution and unmonitored labels. Seek a finite robust test or a sharp counterexample.
 
 ## Define what light could minimize
 
@@ -906,6 +909,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[31Y · Hidden pairs](Retention/mask.md)** A common slot switch makes two photons succeed or fail together at the shutter. Exact extrema include very bright pulses and need no upper number cutoff. In four slots with 80% efficiency, a slot containing a pair guarantees about 6.16 percentage points of expected contrast at the optimal shutter probability. Photodetection remains an assumption.
 
 **[31Z · The classical region](Retention/region.md)** Keep both quiet probabilities. Averaging classical sources fills a convex region whose lower edge sometimes requires a straight segment. The test assumes the response law and survives arbitrary classical brightness fluctuations. A continuous pulse with a random threshold fits the same two readings.
+
+**[32A · Subdivision and pair routing](Receivers/pair.md)** Independent cells and invariance under arbitrary cuts force exponential silence. Geometry alone lacks independence. Assigning a split wave to two random receivers makes the remaining premise explicit. The distance to a polygon of possible records measures how often a model must assign different responses to the two arms.
 
 ## Decide what survives
 

@@ -2,9 +2,13 @@
 
 Can a shortest-distance rule explain why quantum outcome frequencies scale with squared amplitudes? This project tests that idea with mathematical models, simulations, and independent quantum calculations.
 
-**[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
+**[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Two quiet rates](Retention/region.md) In a four-slot test a single photon lies 1.23 percentage points outside the classical region for Poisson photodetection. A continuous field with a random threshold fits both rates. This is a prediction, with no laboratory data.
+**Current finding** · [Two random receivers](Receivers/pair.md) A four-station test can exclude an equal-wave explanation even with shared detector noise. An arm label restores all of the predicted rates. The test is simulated.
+
+| Read the receiver studies | What to look for |
+|---|---|
+| [32A · Can two random receivers check a common wave?](Receivers/pair.md) | The reference misses and doubles force at least 55.82% role-dependent answers in a classical table. Equal marginals can hide them. |
 
 | Read the retention studies | What to look for |
 |---|---|

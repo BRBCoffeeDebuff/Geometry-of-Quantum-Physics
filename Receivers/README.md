@@ -1,0 +1,26 @@
+# 32 · How do receivers work together?
+
+[Project index](../README.md) · [Current plan](../RESEARCH_PLAN.md) · [One pulse](../ONE_PULSE.md) · [Earlier retention questions](../Retention/README.md)
+
+A wave can spread over an entire surface. What stops two places making a mark? These studies change the partition, addressing and physical inputs of the receivers. Their evidence is mathematical and simulated. No real detectors were used.
+
+## Replay
+
+Use Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 and Matplotlib 3.10.8. In a clean copy from the repository root run
+
+~~~sh
+python3 -m venv /tmp/receiver-env
+. /tmp/receiver-env/bin/activate
+python3 -m pip install -r Absorption/requirements.txt
+python3 -B Receivers/verify.py
+~~~
+
+The [verifier](verify.py) replays the notes here in a temporary directory and compares all generated CSV and PNG files byte for byte. Rendering can depend on installed fonts. Each direct script run rewrites its own tables or figure. For the input studies see the separate [retention replay](../Retention/README.md#replay).
+
+## 32A · Ask two receivers at random
+
+28 December 2026 UTC · [Source ae55cee](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ae55ceed15657625e26eb785f66718ee070e8855) · [Frozen comparison d5f9941](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d5f99412b8a3445e181d4cbeee453ff654e4540f) · [Closest result and search log](pair-protocol.md) · [Finding, derivation and test](pair.md) · [Data](pair-data.csv) · [Solver](pair.py) · [Plot](pair_plot.py)
+
+[Proof](pair-proof.md) · Conditional bound under random ordered addressing. Liang et al. Eqs. (12)–(13) and Fontana and Semeraro Eqs. (3.2)–(3.3) handle a common table. Given distinct possible answers by arm, the two observed failure rates determine the minimum share of changed answers. A 55.82% share suffices for the example, with every local rate unchanged. An equal wave assumption is testable only together with restrictions on routing and hidden cues.
+
+Run pair.py and pair_plot.py. Seed 3201001. Exhaustive identities to $10^{-9}$ and independent linear programs to $10^{-7}$. [Division](pair-split.csv) · [Models](pair-models.csv) · [Polygon](pair-curves.csv) · [Counts](pair-test.csv) · [Ordered routes](pair-routes.csv) · [Local rates](pair-local.csv) · [Power](pair-design.csv). Reject the common table above 70% singles among 16,384 launches with .010 systematic allowance. Size below $1.8\,10^{-8}$ if the assumptions hold. Next test whether a random wave transformation can limit distinguishability of arms.
