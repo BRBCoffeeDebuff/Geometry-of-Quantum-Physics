@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 26U.** Can perfect verification in a single matching basis replace the full conditional preparation law? Screen pure-state faces and countermodels with residual source information. Check all unconditional records first.
+**Current assignment — Note 26V.** Can the four tagged responses themselves be fixed using only axial symmetry, verification and both marginal independence conditions? Allow four different unknown functions. Do not assume equality to directly prepared inputs.
 
 ## Progress
 
@@ -48,8 +48,9 @@
 | [26R](Fields/chords.md) | What forces the distribution of an entire record? | Conditional proof, finite test and two lookalike failures. |
 | [26S](Fields/square.md) | Do comparisons at one separation suffice? | One rotating square, classified exceptions, optimal mean square sensitivity and a uniform bound. |
 | [26T](Fields/steering.md) | Can a single tagged source supply both mixtures? | Half-turn cancellation with conditional preparation. Countermodels and a sharp missing-tag cost. |
-| [26U](#extend-the-same-rules-beyond-light) | Does a matching verification determine every subsequent response? | Next |
-| [26V onward](#extend-the-same-rules-beyond-light) | Which readout and dynamical premises remain independent? | Planned |
+| [26U](Fields/verify.md) | Does a matching verification determine every subsequent response? | No. Explicit three-spin counterexample with both marginal checks and exact bounds. |
+| [26V](#extend-the-same-rules-beyond-light) | Can the tagged records be predicted without a direct comparison? | Next |
+| [26W onward](#extend-the-same-rules-beyond-light) | Which readout and dynamical premises remain independent? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -274,6 +275,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[26S · The square test](Fields/square.md)** The full continuum of rotations at one known height can replace arbitrary equal-midpoint comparisons for a measurable response. Two special interior heights miss valid nonlinear probability laws. The tests classify the preparation assumption. They still require it.
 
 **[26T · Unknown tag rates](Fields/steering.md)** A half turn cancels the unknowns for one pair source with two tag bases. Matching individual conditional responses remains an assumption. The missing-tag calculation quantifies a failure that leaves both local totals intact.
+
+**[26U · Single-axis verification](Fields/verify.md)** The proposed substitution fails even with fixed system size and common rotations. Equality of all later responses requires that the pass space contain no operationally distinguishable alternatives. Retain the counterexample and test the tagged family alone.
 
 ## Decide what survives
 

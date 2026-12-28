@@ -120,6 +120,11 @@
 
 **Replay through 26T, 28 December 2026 UTC.** On a clean export of the Git index, the first 55 calculations and plots through 26S reproduced all 140 CSV and PNG files byte for byte. The baseline verifier checked 179,200 joint rows, 24 summaries and 36 canonical cases. A separate clean export reran the two 26T scripts and reproduced its five tables and figure byte for byte. Local links passed. These checks exercise the stored models. They do not verify physical premises or experimental outcomes.
 
+**26U · What does a perfect check establish? 28 December 2026.** [Reader](verify.md) · [Screen and design from 5717fe2](verify-protocol.md) · [Proof and count test](verify-proof.md) · [Figure](verify.png).
+
+* **Counterexample.** Wilce's sharpness and the zero gap in Zhu and Hayashi Eq. 1 identify the issue. Three aligned votes and one vote plus a singlet pass the same alignment test. A turn gives 89.6% versus 80% with no distant dependence of either marginal. [Full patterns](verify-patterns.csv) · [Conditional comparison](verify-counts.csv).
+* **Conditional bounds.** The maximum gap is about 9.62 percentage points for this pair of curves, 38.49 points for arbitrary axially invariant perfect passers, 86.60 for all perfect passers of this test, up to rounding. [Tensor and spectral solver](verify.py) · [Checks](verify-checks.csv) · [Angles](verify-angles.csv) · [Plot](verify_plot.py). Synthetic primary comparison narrowly exceeds its 99% simultaneous band. Both readings are ordinary quantum predictions.
+
 ## Reproduction
 
 From a clean checkout with Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0, Matplotlib 3.10.8 and mpmath 1.3.0. Region checks are deterministic. The light mode check uses the seed recorded above. Keep assertions enabled. Absolute thresholds $10^{-9}$ on kernels and $10^{-11}$ on Fock and mode tests. Bitwise output can depend on the libraries.
@@ -186,7 +191,9 @@ python3 -B Fields/square.py
 python3 -B Fields/square_plot.py
 python3 -B Fields/steering.py
 python3 -B Fields/steering_plot.py
+python3 -B Fields/verify.py
+python3 -B Fields/verify_plot.py
 git diff --stat -- Fields
 ~~~
 
-**Next step.** Screen whether perfect verification of the claimed pure preparation in one basis suffices for conditional equivalence in other bases. Construct a preparation carrying extra information if it does not. Audit which operational purity or composition premise excludes it.
+**Next step.** Screen a narrower question using only the tagged preparations. Can independence of both marginals, axial response and direction verification force a two-path probability rule for the tagged trials even if all four angular response functions may differ?
