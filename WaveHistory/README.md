@@ -25,6 +25,7 @@ Imagine a wheel that advances as light arrives. One turn and a random starting a
 | [27M · How many rulers does it take to expose an ordinary arrow?](three.md) | Three in the ideal case. Our simple triangle test fails the planned precision. | [Three rulers](three-proof.md) |
 | [27N · Can four directions make the test practical?](four.md) | An exact projection identity yields a measurable margin under stated errors. | [Four projections](four-proof.md) |
 | [27O · How much can two ordinary pulses predict about one excitation?](paired.md) | Exact histogram region under quantum measurement assumptions. A classical wave matches the probes. | [Two opposite pulses](paired-proof.md) |
+| [27P · How narrow must calibration pulses be?](narrow.md) | Distance and exact pulse calibration force Born probabilities only with arbitrarily small widths. A nearest-point rule fails mixture independence. | [Width criterion](narrow-proof.md) |
 
 **Evidence.** These are conditional mathematics and synthetic tests. The [current plan](../RESEARCH_PLAN.md) separates experimental requirements from the established results. No test above establishes a universal action unit, an extra direction of time or a deviation from quantum mechanics.
 
@@ -120,6 +121,11 @@ Each launch measures **one** component. Only the analysis compares the alternati
 * **Conditional theorem and counterexample.** Valente et al. Eqs. 2–6 already estimate quadratures using randomized phases. With two opposite phase-locked pulses, known overlaps and a common quantum measurement, a probability box and an affinity constraint characterize every possible absolute target histogram. At $a=0.28$ the ideal fine-bin prediction lies in $[0.75246,0.77659]$ despite detector ambiguity. A classical noisy field duplicates the calibration. A hidden input label can break the extrapolation.
 * **Checks.** [Design](paired_design.py) · [Settings](paired-design.csv) · [Code](paired.py) · [Plot](paired_plot.py) · [Two meters](paired-bins.csv) · [Refinement](paired-envelope.csv) · [Optimization](paired-optimizer.csv) · [Counts](paired-data.csv) · [Power](paired-power.csv) · [Tests](paired-test.csv). Independent constrained optimization and explicit effects agree to $10^{-8}$. Seed 271500, two million calibration trials, one 99% prediction, strength uncertainty 0.0002 and mean allowance 0.00001. Lower limit 0.74354 above 0.71862 in simulation. The 95% meter control fails to certify. The Born measurement premise remains.
 
+**27P · 28 December 2026 UTC.** [Reader](narrow.md) · [Search from 2faf3b6](narrow-protocol.md) · [Theorem](narrow-proof.md) · [Example and checks](narrow-test.md) · [Figure](narrow.png) · [Frozen 9bd2707](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9bd27078ffb8b5205e993516c8af0867a55a3e6f)
+
+* **Conditional theorem and rejected alternative.** Lax, Theorems 2–3, covers projective eigenspace calibration. With global statistical angle contraction and exact Gaussian calibrations at every center, a sequence of widths tending to zero forces the Born position law. Any positive width floor admits a covariant nearest-point counterexample. The counterexample fails mixture independence, changing unconditional central probability by 0.02028 for the indicated steering setting. Reject it under standard steering and no-signalling. The exact positive result assumes unlimited calibration resolution.
+* **Checks.** [Solver](narrow.py) · [Plot](narrow_plot.py) · [Central probabilities](narrow-model.csv) · [Curves](narrow-curves.csv) · [Independent fits](narrow-grid.csv) · [Metric checks](narrow-metric.csv) · [Widths](narrow-squeeze.csv) · [Simulated trials](narrow-test.csv). Integration tolerance $10^{-8}$, projection norm errors below 0.005 on the finest mesh. Seed 271600, 100,000 per example, one-sided 99% and 0.005 systematic allowance. Ordinary and alternative central predictions 3.09% and 32.56%. No evidence of anomalous physics.
+
 **Clean replay · 28 December 2026 UTC.** At [a2d1c9c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a2d1c9c697f4aa28586a5c12092746f3b1794331) a disposable export reproduced all 47 tables and eight figures byte for byte, including sensitivity and negative controls. Local links passed. The earlier routing verifier checked 179,200 joint rows, 24 summaries, 36 canonical cases and the four baseline file digests.
 
 **Full replay through 27I · 28 December 2026 UTC.** The [nine-study source](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1a950ae07aecd54b043d1c25b217247668ca07fe) reproduced all 52 tables and nine figures byte for byte using the new [temporary-directory verifier](verify.py). No input tables or plots were copied into the replay.
@@ -172,9 +178,11 @@ python3 -B WaveHistory/four.py
 python3 -B WaveHistory/four_plot.py
 python3 -B WaveHistory/paired.py
 python3 -B WaveHistory/paired_plot.py
+python3 -B WaveHistory/narrow.py
+python3 -B WaveHistory/narrow_plot.py
 git diff --stat -- WaveHistory
 ~~~
 
 The scripts rewrite only this directory's generated tables and figures. Use the same numerical libraries for byte comparisons and leave assertions enabled.
 
-**Next step.** Determine whether a law that cannot enhance distinguishability and agrees on ordinary pulses must obey the squared-amplitude measurement rule.
+**Next step.** Screen what a restricted equivalence between two preparations can recover without taking Gaussian widths to zero. Audit every input probability in that equivalence.
