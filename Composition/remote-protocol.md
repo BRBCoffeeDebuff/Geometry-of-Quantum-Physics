@@ -45,3 +45,17 @@ e9  site:arxiv.org "no-signalling" finite collapse rates measurement local hidde
 e10  site:arxiv.org short time transition probability expansion quantum evolution fourth order variance detuning coherent excitation perturbative finite time weak driving pulse Fourier transform probability detuning variance
 e10  site:arxiv.org detector energy classical model quantum measurement simplex hidden interactions Sassoli de Bianchi Kadri measurement "simplex" on sphere scatter phase detector dynamics
 ~~~
+
+## Follow-up verification after the first grid
+
+[First run 81dcf5d](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/tree/81dcf5dc0d225d0c560c982684f118119d2bedb5) gave a primary difference about −0.00722. Refinement residuals alone are insufficient to bound the true integral. Independently enclose the two $T=8$ means with 64-point Gauss–Legendre cubature in each of three variables and 512 classical fourth-order Runge–Kutta steps. Target a deterministic error allowance of 0.0001 per mean. This verification was added after seeing the first result. Keep that result and its design unchanged. Check analytic continuation in one variable at a time, propagation of time error using unitarity, and input and arithmetic error separately. Record any floating-point assumptions.
+
+Use the classical polynomial exactness and positive weights of [DLMF §3.5(v), Gauss quadrature](https://dlmf.nist.gov/3.5#v), the Legendre recurrences [§18.9](https://dlmf.nist.gov/18.9) and the Bernstein ellipse estimate [Trefethen, Theorem 8.2, as summarized here](https://www.chebfun.org/examples/approx/EntireBound.html). The checks apply standard numerical analysis, with no originality claim for these methods.
+
+
+~~~text
+e11  Bernstein ellipse analytic Chebyshev polynomial error Theorem 8.2 Trefethen Gauss quadrature positive weights bounded approximation error convergence theorem
+e11  site:dlmf.nist.gov Gauss Legendre weights nodes derivative Legendre formula quadrature weights error Gauss beta
+e12  classical Runge Kutta 4 order conditions tableau theorem nonautonomous ODE RK4 local truncation error lecture notes Cauchy estimates Taylor complex time rigorous bound
+e12  site:dlmf.nist.gov 18.9 Legendre recurrence polynomial derivative Gauss quadrature 3.5 Gauss Legendre weights
+~~~
