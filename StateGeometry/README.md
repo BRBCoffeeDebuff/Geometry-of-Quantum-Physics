@@ -1,6 +1,8 @@
-# Which geometry does a phase dial select?
+# From phase dials to the motion of a wave
 
 [Project index](../README.md) · [Living plan](../RESEARCH_PLAN.md) · [Previous research record](../TemporalPaths/README.md)
+
+**[Did the wave take the shortest route?](time.md)** A 75/25 input gives 43.75% return where a shortcut predicts 39.0625%. Even a very long route can hide between readings. [Three returns](time.md#4-a-three-return-converse) say more under ideal timing. The physical energy scale is still an input.
 
 **One dial can reach every pure balanced state of a complex two-path system.** The same claim fails for a real bit or a larger ball of states. Yet a larger space can give the exact same bright and dark fringe as the complex bit. Experiments restricted to the states that one dial reaches cannot exclude unused directions.
 
@@ -21,6 +23,12 @@
 * **Failure cases.** Free fringe phases can imply negative power. Disconnected controls and hidden information defeat the reconstruction. Two calibration and sign errors caught numerically are preserved as regression tests.
 * **Checks.** [144 frame calibrations](frames.csv) · [Sign constraints](orientations.csv) · [Six-setting comparison](triangle.csv) · [Precision and rejection rule](pairs.md#a-measurable-consistency-test). A specified phase inconsistency gives −0.1220 in an affine contrast where both classical waves and quantum mechanics give +0.0704. The inconsistent theory fails algebraically. No test here separates those two standard models.
 
+**23C · Stationary motion, 27–28 December 2026.** [Results, proofs and precision](time.md) · [Prior work, source 8e93f3e and design](time-protocol.md) · [Fixed tests at 0fb4130](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/tree/0fb4130e279768e67af72a1043496b131164bbb6) · [First results and follow-up design at 65e7cf0](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/tree/65e7cf0ffe613b65136b0e6b338ea27f094d5d2e)
+
+* **Prior results.** Affine Wigner symmetry and a stationary reversible clock give unitary evolution. Barnum et al., Definition 30 and Brešar & Zhao, Corollary 3.3 explain the energy premise. Fröwis et al., Proposition 1 characterizes minimum-time motion. Galvão & Brod, Eq. 3 bounds three overlaps. No priority claim.
+* **Conditional proof and failure.** At irrationally related intervals with positive angles summing below a right angle, exact angle addition and matching speeds certify a shortest segment. Angle addition alone can hide many turns. At finite precision any fixed finite list can miss unbounded path length without spectral control. [What remains measurable](time.md#5-what-is-stable-under-finite-precision) is phase concentration. A common action constant across systems remains unproved.
+* **Checks.** [Examples](arcs.csv) · [480 seeded systems](orbit-tests.csv) · [Alias sequence](wrapping.csv) · [Follow-up rate test](rates.csv) · [Energy freedom](energy.csv) · [Figure](arcs.png). The [proposed experiment](time.md#worked-design-and-the-ordinary-calculation) uses one primary comparison with simultaneous uncertainty. All data in this study are artificial.
+
 ## Reproduction
 
 From the root in a disposable checkout, use Python 3.12.14 and [the existing NumPy, SciPy and Matplotlib pins](../PhaseRouting/requirements.txt). The scripts regenerate only the corresponding data and graphics in this directory. Leave assertions enabled.
@@ -34,6 +42,8 @@ export MPLCONFIGDIR="$(mktemp -d)"
 python3 -B StateGeometry/dial.py
 python3 -B StateGeometry/figure.py
 python3 -B StateGeometry/pairs.py
+python3 -B StateGeometry/orbits.py
+python3 -B StateGeometry/arcs.py
 git diff --stat -- StateGeometry
 ~~~
 
@@ -41,4 +51,6 @@ git diff --stat -- StateGeometry
 
 [Mixer reconstruction](pairs.py) uses seed 230024 and a frozen maximum absolute error of $10^{-10}$. The negative controls are intentional. The real and complex matrix exponentials have independent state representations.
 
-**Next step.** Screen time evolution on the recovered states, identify what fixes a physical clock and energy, and test whether a shortest route is compatible with a stationary reversible evolution.
+[Stationary evolution](orbits.py) uses seed 230025 and absolute tolerance $10^{-10}$ for the bounded comparisons and rank cut. [Rate check and plot](arcs.py) read the orbit outputs. Rebuild plots after data.
+
+**Next step.** Screen the passage from a finite detector to continuous translation symmetry before deriving any unbounded observable. Check position, momentum, boundary conditions and the physical action scale separately.
