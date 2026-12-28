@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 32K.** Return to time and the boundary record. Screen delayed-choice and path-information experiments. Can an irreversible early branch choice rescue the divided-exit rule while allowing later coherent recombination? Compare the same incoming pulse, the record and all final outputs, including missed trials. Separate a hidden label from a physically readable mark and check what an active eraser changes.
+**Current assignment — Note 32L.** Screen calibrated inversion as a check of arbitrary energy redistribution before a late choice. At the same plane admit any three-path wave and no division into timing classes. Compare a direct brightest-pad report to the energy left outside a matched return. Find a sharp bound or a counterexample. Test replacement of the calibrated energy reading by a click.
 
 ## Progress
 
@@ -177,8 +177,9 @@
 | [32H](Receivers/mixed.md) | Can unresolved modes save the rule? | Four rank-two pulses fit all 65 settings with strict wins. An angular test excludes their equal-background family. |
 | [32I](Receivers/rivals.md) | What does an almost dark exit require? | A uniform positive background deficit fails at sufficiently low amplitude. A finite ensemble cannot reproduce all settings without fully isotropic ties. |
 | [32J](Receivers/divide.md) | What does a physical division of one exit reveal? | At most 50% for a brightest final pad versus 62.5% for a photon. Two settings suffice with an independently controlled empty input. |
-| [32K](#from-a-wave-to-a-detector-record) | When does a branch decision become a physical record? | Next |
-| [32L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [32K](Receivers/deadline.md) | When does an earlier choice cost a later phase? | Early phase loss or a brightest final pad gives a sharp combined ceiling of 1.5. Coherent labels can evade it. |
+| [32L](#from-a-wave-to-a-detector-record) | How much light must fail to return if a blue pad wins? | Next |
+| [32M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -525,7 +526,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 32J.** The two signs are a simpler test than a three-dimensional search or a calibration of vanishing brightness differences. They require an independent limit on the empty port. A unitary and the squared-amplitude rule still predict all three rates more economically. No tested minimum explains the amount of action. Return to the time at which a candidate mark can be read from the boundary before crediting a hidden selection with a physical event.
 
-**Next assignment, 32K.** Return to time and the boundary record. Screen delayed-choice and path-information experiments. Can an irreversible early branch choice rescue the divided-exit rule while allowing later coherent recombination? Compare the same incoming pulse, the record and all final outputs, including missed trials. Separate a hidden label from a physically readable mark and check what an active eraser changes.
+**One hundred and twentieth decision, 28 December 2026.** [A late phase question](Receivers/deadline.md) keeps the decision time adaptive. A hidden label coexisting with coherent amplitudes cannot be dated by this test. A 1% vacuum component defeats the nominal power target.
+
+**Next assignment, 32L.** Screen calibrated inversion as a check of arbitrary energy redistribution before a late choice. At the same plane admit any three-path wave and no division into timing classes. Compare a direct brightest-pad report to the energy left outside a matched return. Find a sharp bound or a counterexample. Test replacement of the calibrated energy reading by a click.
 
 ## Define what light could minimize
 
@@ -964,6 +967,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[32I · Weak signals with two rivals](Receivers/rivals.md)** Matching all settings without a programmed uniform field requires arbitrarily low relative deficits and unbounded contrast ratios. A proof at a positive deficit cannot be continued directly to zero.
 
 **[32J · One divided exit](Receivers/divide.md)** One sign flip and a physical splitter give the simplest exclusion so far of a minimum over final energy transfers. Earlier selection and a weak auxiliary can each reproduce the photon distribution.
+
+**[32K · A late phase change](Receivers/deadline.md)** The two timing rules obey a common bound even with targeted early decisions. An invisible label with a coherent wave passes. Restore an energy comparison before adding assumptions about the decision time.
 
 ## Decide what survives
 

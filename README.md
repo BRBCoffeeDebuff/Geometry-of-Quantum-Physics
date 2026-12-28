@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [One divided exit](Receivers/divide.md) The brightest final pad can be on the less likely side. With an empty auxiliary input and a random sign, the brightest-pad rule permits at most 50% on the divided side. A photon gives 62.5%. An earlier decision or stray coherent light can evade the comparison.
+**Current finding** · [A choice and a later phase](Receivers/deadline.md) Can the wave rescue the brightest-pad rule by choosing early on just the losing trials? An irreversible phase-blind choice leaves too little interference. A hidden label preserving both waves evades this comparison.
 
 | Read the receiver studies | What to look for |
 |---|---|
@@ -18,6 +18,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [32H · Can unresolved modes save the rule?](Receivers/mixed.md) | Four rank-two pulses fit all 65 settings with strict wins. An angular test excludes their equal-background family. |
 | [32I · What does an almost dark exit require?](Receivers/rivals.md) | A uniform positive background deficit fails at sufficiently low amplitude. A finite ensemble cannot reproduce all settings without fully isotropic ties. |
 | [32J · What does a physical division of one exit reveal?](Receivers/divide.md) | At most 50% for a brightest final pad versus 62.5% for a photon. Two settings suffice with an independently controlled empty input. |
+| [32K · When does an earlier choice cost a later phase?](Receivers/deadline.md) | Early phase loss or a brightest final pad gives a sharp combined ceiling of 1.5. Coherent labels can evade it. |
 
 | Read the retention studies | What to look for |
 |---|---|
