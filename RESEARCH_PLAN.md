@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 30E.** Screen discrimination under time translations, finite reference frames and extremal convolutions. Allow every incident total energy an accepted final channel, then ask how accurately a finite clock can read a true delay. For a flat band and its first orthogonal shift, optimize unambiguous time reports over arbitrary initial clock spectra at fixed span. Challenge endpoint and smooth clocks and identify what can actually be measured.
+**Current assignment — Note 30F.** Screen optimal measures, phase references and variations of convex curves. Allow an initial clock spanning more than half but less than one pulse bandwidth. Can any finite number of distinct energies attain the best error-free reading? Test moving or splitting individual weights. If finite optima fail, quantify what can still be certified with a finite apparatus and a finite resolution.
 
 ## Progress
 
@@ -119,8 +119,9 @@
 | [30B](Absorption/sequence.md) | How many arrivals can one clock read? | A perfect record costs one usable level per pulse. With mistakes allowed, order matters. |
 | [30C](Absorption/fixed.md) | Does sustained use select a fixed energy gain? | The midpoint wins on integer spans. A clock spanning four-thirds of a gap breaks the rule. |
 | [30D](Absorption/bands.md) | Where does the pulse bandwidth go? | The same arrival statistics can hide a sharp or a spread-out payment. A continuous input needs a matching output. |
-| [30E](#from-a-wave-to-a-detector-record) | Which clock best reads a finite-band pulse without guessing? | Next |
-| [30F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [30E](Absorption/span.md) | Which clock best reads a flat band? | Through half a bandwidth two levels suffice. Beyond it three can beat every pair. |
+| [30F](#from-a-wave-to-a-detector-record) | Can any finite clock attain the wider optimum? | Next |
+| [30G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -321,7 +322,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Sixty-first decision, 28 December 2026.** [A finite incident band](Absorption/bands.md) requires a continuous component somewhere on successful output in the closed model. The reference or the receiving meter can supply that range with identical time scores. Replacing a pulse by isolated lines can reverse the conclusion.
 
-**Next assignment, 30E.** Screen discrimination under time translations, finite reference frames and extremal convolutions. Allow every incident total energy an accepted final channel, then ask how accurately a finite clock can read a true delay. For a flat band and its first orthogonal shift, optimize unambiguous time reports over arbitrary initial clock spectra at fixed span. Challenge endpoint and smooth clocks and identify what can actually be measured.
+**Sixty-second decision, 28 December 2026.** [The shortest useful clock](Absorption/span.md) puts equal weight at opposite ends of a short energy interval. Adding a third arrow can improve the timing record once the interval exceeds half a bandwidth. The best wide clock remains to be determined.
+
+**Next assignment, 30F.** Screen optimal measures, phase references and variations of convex curves. Allow an initial clock spanning more than half but less than one pulse bandwidth. Can any finite number of distinct energies attain the best error-free reading? Test moving or splitting individual weights. If finite optima fail, quantify what can still be certified with a finite apparatus and a finite resolution.
 
 ## Define what light could minimize
 
@@ -644,6 +647,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[30C · Repeated fixed payments](Absorption/fixed.md)** separates a long-run optimum, a best short experiment and a universal law. Conditional recovery of the clock on correct reports fails as evidence of a reusable reference unless correctness itself can be certified.
 
 **[30D · Finite-band absorption](Absorption/bands.md)** forces the receiving surface to account for a continuous energy spread. A matching continuum in the clock or the meter gives the same labels. Timing alone cannot locate the energy.
+
+**[30E · The clock preparation](Absorption/span.md)** gives a decision rule from phase arrows in each matched total and proves an exact threshold for the sufficiency of two energies. This uses orthogonal delays of a prescribed flat pulse and allows a blank report.
 
 ## Decide what survives
 

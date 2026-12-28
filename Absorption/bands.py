@@ -41,7 +41,7 @@ def readout(X,exact):
     assert max(s)<1+TOL
     t=np.sqrt(np.maximum(0.,1.-s*s))
     LD=(l*np.r_[t,np.ones(2-len(t))])@l.conj().T
-    RD=(rh.conj().T*t)@rh
+    RD=(rh.conj().T*np.r_[t,np.ones(d-len(t))])@rh
     U=np.block([[RD,-V.conj().T],[V,LD]])
     assert np.max(abs(U.conj().T@U-np.eye(d+2)))<TOL
     return U

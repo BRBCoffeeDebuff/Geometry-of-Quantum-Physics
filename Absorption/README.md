@@ -20,6 +20,7 @@ python3 -B Absorption/verify.py
 ~~~sh
 python3 -m pip install cvxpy==1.7.5 clarabel==0.11.1 scs==3.4.0
 OPENBLAS_NUM_THREADS=1 python3 -B Absorption/deposit_cone.py
+OPENBLAS_NUM_THREADS=1 python3 -B Absorption/span_cone.py
 ~~~
 
 ## 30A · The same label statistics permit different sharp gains
@@ -53,3 +54,11 @@ Run fixed.py then fixed_plot.py. [Changed spans and levels](fixed-control.csv) �
 **Prior spectral obstruction and conditional scoring formulas.** Janzing Lemma 2 excludes an unmatched continuous-to-discrete shift. [Proof](bands-proof.md) applies it to absorption and uses conditional overlaps of true delayed pulses. Two receivers give identical time scores while only one makes an exact payment. A finite display precision cannot supply physical energy storage. Sharp asymptotic conservation, the initial reference and free rotations inside each sector are premises.
 
 Run bands.py then bands_plot.py. [Phase and bandwidth controls](bands-control.csv) · [Broken grid](bands-grid.csv) · [Continuous clock](bands-clock.csv) · [Power](bands-cost.csv). Seed 3000401, operator tolerance $10^{-9}$ and continuum integration target $10^{-5}$. At least 100 joint reports in 171 challenges the specified combined width of .24 under .005 adverse bias. Same quantum predictions. Next allow all necessary residual energies and optimize the initial clock for a flat band.
+
+## 30E · An exact threshold for the clock that reads a flat band
+
+28 December 2026 UTC · [Source ae35e82](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ae35e829c8fffb2b864d6f775a9c8e27a94f66ce) · [Frozen comparison d721893](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d721893f45d777808eef6080a6dcbf1853b8729c) · [Closest result and search log](span-protocol.md) · [Finding, derivation and test](span.md) · [Data](span-data.csv) · [Solver](span.py) · [Plot](span_plot.py)
+
+**Conditional theorem and sharp counterexample.** Binary unambiguous discrimination at a fixed total is established. [Proof](span-proof.md) optimizes the entire initial energy distribution. Equal coherent endpoint weights win up to half a bandwidth. Above it, three levels can beat any pair. This requires a flat band, a specified delay, a freely engineered conserving reader and accessible outgoing energies. With those supplied, geometry gives a projection proof inside ordinary quantum mechanics.
+
+Run span.py then span_plot.py. [Random spectra](span-check.csv) · [Smooth clock](span-smooth.csv) · [Optional solver](span_cone.py) and [grid optima](span-cone.tsv) · [Power](span-cost.csv). Seeds 3000501–2, operator tolerance $10^{-9}$, cone tolerance $10^{-6}$. A correct count minus four times the wrong count of at least 1,969 in 4,836 challenges a quarter-width clock under .005 mean bias. Next decide if any finite number of levels can attain the optimum above half a bandwidth.
