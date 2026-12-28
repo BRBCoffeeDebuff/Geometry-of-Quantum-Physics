@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 28H.** Return to temporal geometry and holography. Screen whether a boundary record of transfer counts and two-time interference determines the relative phases of different emission histories and the [new three-party score](Recoil/robust.md). Name every measured correlation, keep unresolved labels explicit, and compare with a conventional reconstruction and counterexamples. Test stability before interpreting a unique inverse as observable.
+**Current assignment — Note 28I.** Screen three-body phases, marginal ambiguity and repeated cavity interactions. Can the [balanced counterexample](Recoil/boundary-proof.md) be realized with the actual resonant oscillator and no extra interactions? Look for two preparations indistinguishable by every pair, one with a positive 28G score and one biseparable. Quantify how much phase can be lost from an apparently complete time record and which extra measurement restores it.
 
 ## Progress
 
@@ -86,8 +86,9 @@
 | [28E](Recoil/train.md) | Can every pair be separable while the train is entangled? | Yes. One explicit three-pulse state is genuinely tripartite entangled. The stronger claim uses exact symmetry. |
 | [28F](Recoil/support.md) | When is the entire train fully separable? | For identical pulses with every history possible, the survival amplitudes must form a geometric progression of nonincreasing magnitude. This also suffices. |
 | [28G](Recoil/robust.md) | Can a noisy measurement certify three-party entanglement? | A joint analyzer with three scores rules out any mixture of cuts in the model. It needs calibrated coherent gates. |
-| [28H](#from-a-wave-to-a-detector-record) | How much of a history is in boundary interference? | Next |
-| [28I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [28H](Recoil/boundary.md) | What can pairwise boundary fringes recover? | One exchange check can fix the joint reading for the chosen pulses. At balance even all pair data can fail. |
+| [28I](#from-a-wave-to-a-detector-record) | Can the actual pulses hide a phase from every pair? | Next |
+| [28J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -206,7 +207,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Twenty-eighth decision, 28 December 2026.** [A joint readout](Recoil/robust.md) can certify the stronger three-party claim without assuming exact input symmetry. Counting only the favorable sector fails. Even a two-register entangled pair can beat the old cut witness. The new operator uses ordinary quantum dynamics and trades a stronger statement for more passages and a more demanding readout.
 
-**Next assignment, 28H.** Return to temporal geometry and holography. Screen whether a boundary record of transfer counts and two-time interference determines the relative phases of different emission histories and the [new three-party score](Recoil/robust.md). Name every measured correlation, keep unresolved labels explicit, and compare with a conventional reconstruction and counterexamples. Test stability before interpreting a unique inverse as observable.
+**Twenty-ninth decision, 28 December 2026.** [Pairwise boundary interference](Recoil/boundary.md) can leave a continuous range of joint readings compatible with exactly the same counts and pair fringes. An extra exchange test fixes the reading for the 28E pulses. At balanced early weights even perfect pair records can miss entanglement in an abstract example. No time minimum, action scale or spacetime duality follows from this inverse.
+
+**Next assignment, 28I.** Screen three-body phases, marginal ambiguity and repeated cavity interactions. Can the [balanced counterexample](Recoil/boundary-proof.md) be realized with the actual resonant oscillator and no extra interactions? Look for two preparations indistinguishable by every pair, one with a positive 28G score and one biseparable. Quantify how much phase can be lost from an apparently complete time record and which extra measurement restores it.
 
 ## Define what light could minimize
 
@@ -463,6 +466,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[When do independent preparations suffice?](Recoil/support.md)** The [weak-pulse comparison](Recoil/support.png) shows how closely two transfer rates can agree even as the joint states differ.
 
 **[28G · Imperfect symmetry](Recoil/robust.md)** Three detector scores suffice to rule out biseparable mixtures with a trusted joint measurement. The [proof](Recoil/robust-proof.md) also explains why ignoring unfavorable outcomes can give a false positive.
+
+**[28H · Incomplete boundary data](Recoil/boundary.md)** Pair interference loses the order of internal labels. The inferred joint score is sometimes exact, sometimes unstable and sometimes undetermined even with all pair density matrices.
 
 ## Decide what survives
 
