@@ -56,7 +56,11 @@ def design():
     return l,m,v,lo,hi
 
 
-if __name__=='__main__':
+def reproduce():
     l,m,v,lo,hi=design()
     save("paired-design",[dict(lam=l,first=m,second=v,lo=lo,hi=hi,
          nominal=infer(m,l,0.),guarded=infer(m-BIAS,l),required=target(l))])
+
+
+if __name__=='__main__':
+    reproduce()

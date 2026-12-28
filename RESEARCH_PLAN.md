@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 27O.** Screen the reconstruction of a single excitation’s measured distribution from ordinary displaced pulses. Check which state, action and measurement assumptions remain.
+**Current assignment — Note 27P.** Screen Fisher and fidelity contraction arguments. Compare sharp eigenstate calibration with ordinary coherent-pulse calibration before assuming linear probabilities.
 
 ## Progress
 
@@ -67,8 +67,9 @@
 | [27L](WaveHistory/shadow.md) | Can one random projection test an entire plane? | Exact distance 0.1080 at 95% survival and zero through half survival. |
 | [27M](WaveHistory/three.md) | How many rulers does it take to expose an ordinary arrow? | Three in the ideal case. Our simple triangle test fails the planned precision. |
 | [27N](WaveHistory/four.md) | Can four directions make the test practical? | An exact projection identity yields a measurable margin under stated errors. |
-| [27O](#from-a-wave-to-a-detector-record) | What can ordinary displacements tell us about one excitation? | Next |
-| [27P onward](#from-a-wave-to-a-detector-record) | How does this geometry constrain an individual measurement record? | Planned |
+| [27O](WaveHistory/paired.md) | How much can two ordinary pulses predict about one excitation? | Exact histogram region under quantum measurement assumptions. A classical wave matches the probes. |
+| [27P](#from-a-wave-to-a-detector-record) | Can distance alone replace the common quantum measurement rule? | Next |
+| [27Q onward](#from-a-wave-to-a-detector-record) | Which additional operational principle constrains the actual record? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -355,6 +356,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[27M · Three rulers](WaveHistory/three.md)** The drawing is shorter than the continuous-angle construction. The ideal bound is sharp. Its precision requirement at 95% survival is prohibitive and repeating the score makes it fragile to misalignment.
 
 **[27N · Four projections](WaveHistory/four.md)** The two slopes balance all ideal classical orientations. The margin survives explicit errors in simulation. This rules out a simple representation of the readout if the quantum distribution is observed. It still takes the single-excitation state as input. Retire the search for more scores.
+
+**[27O · Two opposite pulses](WaveHistory/paired.md)** We can dispense with a target quadrature formula for this bound. The common positive quantum measurement and input overlaps still supply the crucial restriction. An identical probe response can hide different physics.
 
 ## Decide what survives
 

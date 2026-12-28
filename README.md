@@ -116,6 +116,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Can four directions make the test practical?](WaveHistory/four.md)** Four phase settings give a short inequality with room for the stated calibration errors. Simulation separates the target from linear classical projections. Clipping the meter can fake the result. [Picture](WaveHistory/four.png) · [Test](WaveHistory/four-test.md).
 
+**[How much can two ordinary pulses predict about one excitation?](WaveHistory/paired.md)** Two phase-locked pulses constrain an unseen excitation if the same positive quantum meter applies. Even two perfectly known histograms can leave the meter ambiguous. [Illustration](WaveHistory/paired.png) · [Test](WaveHistory/paired-test.md).
+
 **Start with [What can a shortest path explain?](PhaseGeometry.pdf)** The 12-page research note develops one possible mechanism, tests it on entangled pairs and compares two ways a hidden distance might affect timing. [Related work](RELATED_WORK.md) maps the results to published papers and preprints, including a probability-theory proof of the main converse.
 
 **[Does the geometry simplify the physics?](COMPARISON.md)** This review compares the shortest calculations for the same observable, counts the state coordinates and separates a fixed transfer per cycle from a photon-number measurement.
