@@ -26,6 +26,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[What makes a free particle spread?](Matter/free.md)** Note 25A constructs a different motion law with the same packet width and recoil fringes on a grid. [Refocusing the wave](Matter/free.png) exposes the difference, provided the camera sees the faint outer peaks.
 
+**[Can one moving wave reveal an energy ladder?](Matter/orbit.md)** Note 25B derives the relative spacings from one ideal orbit under a closed, autonomous wave law. [An example](Matter/orbit.png) shows how regular checks can miss a shifted level.
+
 **Start with [What can a shortest path explain?](PhaseGeometry.pdf)** The 12-page research note develops one possible mechanism, tests it on entangled pairs and compares two ways a hidden distance might affect timing. [Related work](RELATED_WORK.md) maps the results to published papers and preprints, including a probability-theory proof of the main converse.
 
 **[Does the geometry simplify the physics?](COMPARISON.md)** This review compares the shortest calculations for the same observable, counts the state coordinates and separates a fixed transfer per cycle from a photon-number measurement.

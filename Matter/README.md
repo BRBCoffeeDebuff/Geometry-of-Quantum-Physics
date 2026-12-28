@@ -15,9 +15,15 @@
 * **Independent checks.** [Free code](free.py) · [Moments](packets.csv) · [Profiles](profiles.csv) · [Recoil](kicks.csv) · [Trace distances](prediction.csv) · [Refinement and coarse failures](free-refinement.csv) · [Focus code](focus.py) · [Cropped wings](focus.csv) · [Images](focused-images.csv) · [Plot code](plot.py).
 * **Operational comparison.** A 0.3586% change in the velocity contrast survives in the convex example. Missing wings can spoil the alternative one-image test. [Systematic and sampling limits](free.md#an-instrument-and-a-rejection-rule). Ordinary waves and single-particle quantum theory agree at the same generator. No measurements made.
 
+**25B · Motion in a trap, 28 December 2026.** [Reader's guide and proofs](orbit.md) · [Prior work and protocol from 57e7caa](orbit-protocol.md)
+
+* **Conditional proof.** A displaced Gaussian following the exact rotation as a ray forces every adjacent generator spacing on the scalar line, given autonomous unitary dynamics. Janszky et al. on the circle span and Mayer and Knill Theorem 1 on input sets are close precedents. With noisy measurements, a sharp error conversion on a Poisson circle and randomized observation times imply common spectral intervals. [Illustration](orbit.png).
+* **Failures.** Sixteen equally spaced readings can miss a level shift that causes 39.48% failures under the randomized schedule. Pure loss invalidates the unitary bound. Scalar offsets drop out. The action scale, individual transition and detector record are still separate.
+* **Checks.** [Code](orbit.py) · [Sharpness](orbit-sharp.csv) · [Haar checks](orbit-random.csv) · [Angular refinement](orbit-grid.csv) · [Loss](orbit-loss.csv) · [Time comparison](orbit-time.csv) · [Numerical checks](orbit-accuracy.csv) · [Motion](orbit-path.csv) · [Conditional confidence calculation](orbit-bands.csv) · [Plot](orbit_plot.py). Seed 250002 for 216 Haar matrices. Tolerance $10^{-9}$ for final absolute probability checks and $10^{-4}$ relative for sharpness. One 95% upper limit on a hypothetical binary failure rate supplies all spectral guarantees. No physical data.
+
 ## Reproduction
 
-Use a disposable copy. Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 and Matplotlib 3.10.8. No random numbers. Keep assertions enabled. The absolute target on final moments and coherence is $10^{-8}$. Last digits and plot rendering can vary by library.
+Use a disposable copy. Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 and Matplotlib 3.10.8. Free flight uses no random numbers. The oscillator checks use the seed above. Keep assertions enabled. The absolute target on final moments and coherence is $10^{-8}$. Last digits and plot rendering can vary by library.
 
 ~~~sh
 python3 -m venv .venv
@@ -27,7 +33,9 @@ export OPENBLAS_NUM_THREADS=1
 python3 -B Matter/free.py
 python3 -B Matter/focus.py
 python3 -B Matter/plot.py
+python3 -B Matter/orbit.py
+python3 -B Matter/orbit_plot.py
 git diff --stat -- Matter
 ~~~
 
-**Next step.** Screen how much of the bound oscillator spectrum follows from rotation of the measured phase plane. Check which extra assumptions fix spacing, the half-step and actual counts. Keep the tunneling and exchange tests in the plan.
+**Next step.** Screen tunneling through a barrier. Contrast minimizing a positive distance in the forbidden region with exact transmission including reflections. Test which change of apparatus leaves a proposed distance invariant but changes a measurable outcome.
