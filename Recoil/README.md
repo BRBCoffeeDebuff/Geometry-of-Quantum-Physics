@@ -2,7 +2,7 @@
 
 [Project plan](../RESEARCH_PLAN.md) · [Why this comparison](protocol.md) · [Derivation](proof.md) · [Experiment and checks](test.md) · [Code](check.py)
 
-**Continue to [28B · Ordinary oscillators](bright.md) · [28C · A growing record](urn.md).**
+**Continue to [28B · Ordinary oscillators](bright.md) · [28C · A growing record](urn.md) · [28D · Coherent times](when.md).**
 
 A source has one step of action to give. Two receivers already share one other step. When the signal arrives, the receivers together can finish with two. Does counting the final steps tell us where the new one went?
 
@@ -65,3 +65,11 @@ Run <code>python3 -B Recoil/bright.py</code> followed by <code>python3 -B Recoil
 Kumar's Eq. (1), Shenoy H et al. (3) and Brzić et al. Theorem 2 already cover the urn, sequential additions and conjugated states. With recorded success flags we obtain the full finite pulse likelihood for history-dependent readings. The simpler model samples a common random direction. Its shares are uniform from vacuum. They cannot be certified as the old minimizing winner by any finite such record. A pre-existing direction remains unproved. The proposed XX versus XZ contrast challenges phase erasure and independent sampling, with no difference from the quantum comparator. Next keep the times of transfer coherent.
 
 Run <code>python3 -B Recoil/urn.py</code> and <code>python3 -B Recoil/urn_plot.py</code> in the environment above. [Ten deterministic trees](urn-summary.csv), $10^{-8}$ tolerance, no seed. The isolated verifier reproduced 11 tables and three figures byte for byte.
+
+## 28D · Coherent times
+
+28 December 2026 UTC · [Source ad71c5e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ad71c5e588b6f899da9b4dc4daa9ddb2e050a697) · [Frozen comparison 2da358d](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/2da358de9a0c766a8a20de04535d3e31bd0e5452) · [Closest result and search log](when-protocol.md) · [Finding, derivation and test](when.md) · [Data](when-data.csv) · [Solver](when.py) · [Plot](when_plot.py)
+
+Ghosh et al. (11)–(13) give the single-mode amplitudes. Chou et al. (4) gives the related coherence criterion. For an arbitrary number of symmetric ports we have an exact separability classification of two retained launch registers. Compare the second pulse at the initial total and one higher. Trace out the sources and the time fringe is lost. A single uncalibrated quadrature can also conceal it. The test probes separability within ordinary quantum physics. No action spacing or hidden path has been derived. Next test whether a longer record can hide entanglement from every pair.
+
+Run <code>python3 -B Recoil/when.py</code> and <code>python3 -B Recoil/when_plot.py</code> with the same environment. No sampling, $10^{-8}$ tolerance. [Pulse scan](when-scan.csv). Replay reproduced 13 tables and four figures. Independent earlier regression checks reproduced 157 tables, 26 figures, 179,200 routing records, 24 summaries and 36 canonical cases. Baseline digests passed.

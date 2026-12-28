@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Can the receiver generate the random shares?](Recoil/urn.md)** A single direction predicts [a sequence of readings](Recoil/urn.png). Even a long finite record leaves more than one possible minimizing port.
 
+**[Can the time of transfer matter?](Recoil/when.md)** Two launch histories have the same counts and different [interference](Recoil/when.png). A comparison of two calibrated pulses identifies when the registers are entangled.
+
 **[What did the detector actually receive?](Recoil/README.md)** A quantum ladder converts the earlier continuous deposits into average counts under a particular coupling. [Reading the final numbers](Recoil/recoil.png) can leave room for interference. The action unit still enters as an assumption.
 
 **[Holography is now a core research question](RESEARCH_PLAN.md#holography-as-a-core-geometric-question)** · [The first optical test](WaveHistory/hologram.md) shows how four phase steps reveal the direction of a wave while leaving the individual beam powers uncertain. [A pulse in a fixed time window](WaveHistory/window.md) tests the connection between geometry, energy and information. [A temporal scan](WaveHistory/comb.md) can conceal the first arrival of light. [A small quantum code](WaveHistory/edges.md) distinguishes remembering the time from preserving the phase.
