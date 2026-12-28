@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Two sources with the same mean energy](Receivers/energygate.md) can have different timing limits. In a 1/32 gate the no-vacancy electron stays below 9.375%. A directly prepared single gives 19.52% in the model. The clock and quantum ladder remain assumptions.
+**Current finding** · [Checking for vacancies](Receivers/vacancy.md) can change the chance of timing a single quantum from 12.47% to 7.51% with no energy change. Even when all trials count, the order of the measurements matters.
 
 | Read the receiver studies | What to look for |
 |---|---|
@@ -27,6 +27,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [32Q · Which electron could make one wave quantum?](Receivers/orbital.md) | One rung above the charged ground state guarantees one. Its time distribution is uniform. |
 | [32R · How well can one wave quantum be timed?](Receivers/arc.md) | A 1/16 gate catches at most 19.4% of launches from this electron source. The calculated optimum is 17.74%. |
 | [32S · What does a finite energy budget do to timing?](Receivers/energygate.md) | At two mean energy steps the restricted electron gives at most three gate widths. A direct single can exceed that at the same mean. |
+| [32T · Could rare vacancies explain an excess in the gate?](Receivers/vacancy.md) | The vacancy probability relative to gate width matters. A prior check can alter timing, even at unchanged energy. |
 
 | Read the retention studies | What to look for |
 |---|---|

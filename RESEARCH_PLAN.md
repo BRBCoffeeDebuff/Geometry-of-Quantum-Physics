@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 32T.** Screen stability of probabilities under small subspace leakage. Bound the timing change from rare vacancies, distinguish coherent contamination from a classical mixture and ask whether a shrinking vacancy rate can sustain a growing timing advantage at fixed mean energy. Keep finite gates and controls explicit.
+**Current assignment — Note 32U.** Screen the continuum limit, permutation cycle counts and soft excitations of one added electron. Increase circumference at fixed observed frequency and fixed grade energy in physical units. Distinguish counting all modes from resolving only modes above a positive threshold. Seek a sharp probability of a single detectable quantum.
 
 ## Progress
 
@@ -186,8 +186,9 @@
 | [32Q](Receivers/orbital.md) | Which electron could make one wave quantum? | One rung above the charged ground state guarantees one. Its time distribution is uniform. |
 | [32R](Receivers/arc.md) | How well can one wave quantum be timed? | A 1/16 gate catches at most 19.4% of launches from this electron source. The calculated optimum is 17.74%. |
 | [32S](Receivers/energygate.md) | What does a finite energy budget do to timing? | At two mean energy steps the restricted electron gives at most three gate widths. A direct single can exceed that at the same mean. |
-| [32T](#from-a-wave-to-a-detector-record) | Could rare vacancies explain an excess in the gate? | Next |
-| [32U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [32T](Receivers/vacancy.md) | Could rare vacancies explain an excess in the gate? | The vacancy probability relative to gate width matters. A prior check can alter timing, even at unchanged energy. |
+| [32U](#from-a-wave-to-a-detector-record) | Does a sure wave quantum survive a long ring? | Next |
+| [32V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -556,7 +557,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **One hundred and twenty-eighth decision, 28 December 2026.** [Equal mean energy](Receivers/energygate.md) leaves a sharp difference between an added electron and a directly prepared wave quantum. Large fluctuations in the latter allow higher timing peaks. A low budget can favor silence.
 
-**Next assignment, 32T.** Screen stability of probabilities under small subspace leakage. Bound the timing change from rare vacancies, distinguish coherent contamination from a classical mixture and ask whether a shrinking vacancy rate can sustain a growing timing advantage at fixed mean energy. Keep finite gates and controls explicit.
+**One hundred and twenty-ninth decision, 28 December 2026.** [Vacancies and timing](Receivers/vacancy.md) require separate calibration. Measuring the occupancy on a launch can alter its time statistics. Even rare incoherent errors can dominate a narrow gate.
+
+**Next assignment, 32U.** Screen the continuum limit, permutation cycle counts and soft excitations of one added electron. Increase circumference at fixed observed frequency and fixed grade energy in physical units. Distinguish counting all modes from resolving only modes above a positive threshold. Seek a sharp probability of a single detectable quantum.
 
 ## Define what light could minimize
 
@@ -1013,6 +1016,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[32R · Timing a quantum](Receivers/arc.md)** · Weighting each harmonic by the allowed electron overlap turns the time gate into a logarithmic kernel. The best per-launch probability inside a narrow gate falls as its width times the logarithm of its inverse.
 
 **[32S · Energy budgets](Receivers/energygate.md)** · The restricted electron and a direct wave have different timing costs at the same mean energy. The direct construction pays in energy variance.
+
+**[32T · Checking a vacancy](Receivers/vacancy.md)** · A binary measurement of the initial occupations can change timing. At fixed mean energy, use an error tolerance relative to the gate width.
 
 ## Decide what survives
 

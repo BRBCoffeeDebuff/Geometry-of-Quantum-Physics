@@ -168,3 +168,11 @@ Run arc.py and arc_plot.py. Seed 3218000. [Harmonics](arc-spectrum.csv), [cells]
 [Proof](energygate-proof.md). Ilyin et al. Theorem 2.1 and the critical torus expansion (3.15) supply the methods. The low-budget optimum uses the silent charged state. At two steps, the no-vacancy source gives at most three gate widths in probability. A directly prepared single has no uniform ratio bound at the same mean. [Exploratory question](energygate-extension-protocol.md) at [bb3ca82](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/bb3ca82d82e35d0ec07c18be3cc895730a135d8f) fixes the higher-order comparison after the first control.
 
 Run energygate.py and energygate_plot.py. Seed 3219000. [Optimization](energygate-search.csv), [widths](energygate-step.csv), [control](energygate-direct.csv), [refinement](energygate-extension.csv). Tolerance $10^{-7}$. [Synthetic test](energygate-test.csv) rejects above .13 with .01 upward error and 4,096 launches. Account for vacancies next.
+
+## 32T · Can rare vacancies explain an excess in the gate?
+
+28 December 2026 UTC · [Source b410d12](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b410d12e9b3a9f034f7eaaae77d6efe143a66dd3) · [Frozen comparison 398c999](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/398c9997126e440d580ead493545ba2303dd3ce9) · [Closest result and search log](vacancy-protocol.md) · [Finding, derivation and test](vacancy.md) · [Data](vacancy-data.csv) · [Solver](vacancy.py) · [Plot](vacancy_plot.py)
+
+[Proof](vacancy-proof.md). Wood and Gambetta Proposition 1 and Landau–Pollak Theorem 1 in the cited formulation give the background. Vacancy population divided by gate fraction controls the asymptotic effect of preparation errors at fixed mean grade. A prior binary check can remove interference while preserving energy and keeping both records.
+
+Run vacancy.py and vacancy_plot.py. [Hops](vacancy-hops.csv), [time resolution](vacancy-step.csv), [rare mixtures](vacancy-rare.csv). Seed 3220000, tolerance $10^{-8}$. [Test](vacancy-test.csv) rejects equal rates above .02 contrast with .005 bias and 32,768 launches per arm. An unmodeled disturbance can imitate this. Next test large rings and finite low-frequency detection.
