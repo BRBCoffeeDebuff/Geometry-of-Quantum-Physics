@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Keeping the best early reading can cost information later](ActionScale/retain.md). For one coherent pulse, retaining all the early information leaves at most 95.10% of the separate late optimum. A proposed symmetric test fails its precision target.
+**Current finding** · [One continuous pulse, two readings](ActionScale/onepeak.md). A minimum over possible futures predicts the [overlap of coherent records](ActionScale/overlap.md). Keeping two readable answers on one pulse tests an additional quantum compatibility constraint. The new source passes the design limits. No experiment or departure from quantum mechanics has been demonstrated.
 
 | Read the action scale studies | What to look for |
 |---|---|
@@ -21,6 +21,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [33K · What can a distance between two pasts tell us?](ActionScale/overlap.md) | For coherent light it fixes the smallest overlap of the record distributions. One permitted field measurement attains it. |
 | [33L · Can one record attain both time limits?](ActionScale/retain.md) | For equal lobes, keeping all early information leaves at most 95.10% of the separate late optimum. The proposed symmetric test lacks precision. |
 | [33M · Can a narrower dip make the readings incompatible enough?](ActionScale/tent.md) | All seven designs fail either the planned response margin or the source peak limit. |
+| [33N · Do we need two separate peaks?](ActionScale/onepeak.md) | One peak passes the source limits and separates two ideal record models at the planned accuracy. No quantum deviation. |
 
 | Read the receiver studies | What to look for |
 |---|---|

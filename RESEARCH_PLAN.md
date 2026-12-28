@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 33N.** Screen the resource cost of a vanishing-width notch. Remove the imposed zero at the early deadline and check a single continuous template against the unchanged source and response tests. Evaluate whether actually measuring the early observable adds another resource requirement.
+**Current assignment — Note 33O.** Screen finite-separation information tradeoffs, joint measurement fidelity and non-Gaussian tests. Can one bound two responses from complete finite-setting histograms without assuming linear mean response, Gaussian noise or differentiable scores? Keep the single peak and causal one-copy restrictions. Begin with the classical overlap of two binary coarse grainings, then test whether coarse graining alone destroys the gap.
 
 ## Progress
 
@@ -206,8 +206,9 @@
 | [33K](ActionScale/overlap.md) | What can a distance between two pasts tell us? | For coherent light it fixes the smallest overlap of the record distributions. One permitted field measurement attains it. |
 | [33L](ActionScale/retain.md) | Can one record attain both time limits? | For equal lobes, keeping all early information leaves at most 95.10% of the separate late optimum. The proposed symmetric test lacks precision. |
 | [33M](ActionScale/tent.md) | Can a narrower dip make the readings incompatible enough? | All seven designs fail either the planned response margin or the source peak limit. |
-| [33N](#from-a-wave-to-a-detector-record) | Do we need two separate peaks at all? | Next |
-| [33O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [33N](ActionScale/onepeak.md) | Do we need two separate peaks? | One peak passes the source limits and separates two ideal record models at the planned accuracy. No quantum deviation. |
+| [33O](#from-a-wave-to-a-detector-record) | Can a finite set of raw records test the conflict without the linear Gaussian calibration? | Next |
+| [33P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -646,7 +647,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 33M.** The seven calculations add a shape coordinate and two source caps. Retain the failure as a resource check. None supports a new physical law.
 
-**Next assignment, 33N.** Screen the resource cost of a vanishing-width notch. Remove the imposed zero at the early deadline and check a single continuous template against the unchanged source and response tests. Evaluate whether actually measuring the early observable adds another resource requirement.
+**One hundred and forty-ninth decision, 28 December 2026.** [Remove the forced zero](ActionScale/onepeak.md). One continuous action coordinate clears both source constraints. With the declared error allowances the two-response predictions have .00279 separation for finite classical weights. The early ideal filter has infinite mean frequency. The finite replacements are individually feasible in the field model.
+
+**Simplicity check after 33N.** The single peak removes a shape parameter and a forced zero. Its action distance has a direct operational meaning for coherent signals. The joint prediction uses the quantum commutator and the measured response model. Nothing in this argument selects a unique outcome or derives the absolute value of the quantum of action.
+
+**Next assignment, 33O.** Screen finite-separation information tradeoffs, joint measurement fidelity and non-Gaussian tests. Can one bound two responses from complete finite-setting histograms without assuming linear mean response, Gaussian noise or differentiable scores? Keep the single peak and causal one-copy restrictions. Begin with the classical overlap of two binary coarse grainings, then test whether coarse graining alone destroys the gap.
 
 ## Define what light could minimize
 
@@ -1143,6 +1148,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[33L · Two readings on the same pulse](ActionScale/retain.md)** separates one-deadline overlap from a whole retained record. The classical jointly Gaussian model and the quantum field differ in what can be recorded together.
 
 **[33M · Source limits](ActionScale/tent.md)** preserves a near miss. The clock divides the waveform into two histories even when the field never turns off at the deadline.
+
+**[33N · The clock divides one pulse](ActionScale/onepeak.md)** removes the assumption that two successive readings require two peaks. It also exposes a control cost that action alone misses.
 
 ## Decide what survives
 

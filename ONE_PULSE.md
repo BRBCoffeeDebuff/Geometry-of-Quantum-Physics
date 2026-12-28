@@ -569,10 +569,17 @@ Let the receiver write down the best possible early reading. Can it keep that pa
 
 Two triangular peaks separated by a narrow dip can make the two readings harder to combine. [Seven proposed pulses](ActionScale/tent.md) all fail at least one requirement. Those that give enough separation demand too large a peak field. The time between the two parts is already marked by a clock. Why require a dip at all?
 
+## 69. Remove the dip
+
+One triangular peak will do. Ask for the first reading at the top and the next one at the end. The [single-peak design](ActionScale/onepeak.md) requires a gentler field and separates two calibrated predictions about what can be written down together. A dip that looks vanishingly small can still carry a full pulse's worth of energy. The same geometry that predicts the best reading at each time also tells us why a single classical list of those readings is an extra assumption.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
 |---|---|---|
+| What can be distinguished by one deadline? | [Minimize the action difference between completions](ActionScale/overlap.md) | Coherent inputs, vacuum fluctuations, phase reference and action scale |
+| Can the best readings be kept together? | [Check one quarter-turn overlap](ActionScale/retain.md) | One preparation, causality and quantum measurement compatibility |
+| Can the source pass the two-reading test? | [Let the clock divide a single peak](ActionScale/onepeak.md) | Calibrated receiver, bandwidth, noise, isolation and an actual joint readout |
 | Which way does interference change? | Add the two phase arrows | Propagation, boundary conditions and a calibrated relative phase |
 | What could the surface distinguish? | Measure overlaps. For many readers, [count groups](LoopPhase/many.md) | A fixed recording interaction, readout and conditions on correlations |
 | How many arrivals can it read without mistakes? | Add phase arrows at [each matched total](Absorption/span.md) | An initial clock, pulse spectrum, accessible residual energies and a stationary reader |

@@ -120,3 +120,11 @@ Run retain.py and retain_plot.py, deterministic. [Grid](retain-grid.csv), [tail]
 Negative design result. Bertola et al. Theorems 3.10, 3.12 and 3.15 motivate adjacent interval transfer. The [parabolic baseline](tent-reference.csv) and all seven specified triangular pairs fail either the guaranteed sensitivity gap or the unit-source peak constraint. The primary response cutoff .99372 is too high to guarantee rejection with .007 errors. No exclusion of all possible profiles.
 
 Run tent.py and tent_plot.py, deterministic. Compare [grids](tent-grid.csv) and [source waveform](tent-wave.csv). Direct overlap and time-domain energy agree with the analytic kernels to $10^{-5}$. Next allow a continuous nonzero center and distinguish the energy of a narrowing dip from that of the undipped waveform.
+
+## 33N · One peak suffices
+
+28 December 2026 UTC · [Source 4babd1a](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4babd1aec7d738d121749077a01082568b3d0114) · [Frozen comparison e07cbd1](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e07cbd19bd3b03ea0b0fef42d936a329e2381a4b) · [Closest result and search log](onepeak-protocol.md) · [Finding, derivation and test](onepeak.md) · [Data](onepeak-data.csv) · [Solver](onepeak.py) · [Plot](onepeak_plot.py)
+
+[Proof](onepeak-proof.md). The Hilbert overlap and Lu–Wang tradeoff from 33L apply without forcing the input to vanish at the first deadline. The [narrowing dip](onepeak-notch.csv) retains a full unit-template energy even as its action goes to zero. Compare the transmission-line scaling in Eqs. (37)–(40) of the cited PNAS article. A single continuous peak meets both template bounds. The ideal early meter has infinite mean frequency.
+
+Run onepeak.py and onepeak_plot.py, deterministic. Energy and overlap checks at $10^{-5}$. [Finite meters](onepeak-meter.csv), [weights](onepeak-weights.csv), [waveform](onepeak-wave.csv), [joint check](onepeak-joint.csv). At 315,178 Gaussian launches per sign, .007 simultaneous accuracy separates the .98602 upper and .98881 lower limits for the weaker normalized response. Only the classical jointly accessible model is distinguished from standard quantum physics. Next remove the transfer-linearity and Gaussian noise assumptions if possible.
