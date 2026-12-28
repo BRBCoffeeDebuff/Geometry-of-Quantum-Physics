@@ -104,3 +104,13 @@ Run <code>python3 -B LoopPhase/pulse.py</code> and <code>python3 -B LoopPhase/pu
 Andrieux et al. Eq. (28) supplies the finite exchange identity. Otsubo et al. Eq. (9) gives a related variational score. Under complete thermal accounting and reversible labels, exact equality for three independent temperature rows fixes the actual endpoint changes. Equal receiver temperatures alone miss a quarter diversion in a resonant model. Cooling A alone changes reverse B rates to 4.97% and 3.02%. A two-device test needs 2,018 preparations at .001 probability bias. The broader aggregate design needs 12.69 million at .001 score bias and the random error bounds were vacuous. An unobserved thermal mode can hide 39.32% source changes. Next include the memory that makes the record.
 
 Run <code>python3 -B LoopPhase/exchange.py</code> and <code>python3 -B LoopPhase/exchange_plot.py</code>. Seeds 2912091 and 2912092, nominal tolerance $10^{-9}$. Isolated replay reproduced 46 tables and nine figures.
+
+## 29J · Reversing a written record
+
+28 December 2026 UTC · [Source bbc43f7](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/bbc43f75861f7c9870bbe9740ae268f5b2c71475) · [Frozen comparison 31092a6](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/31092a602ee0447a213c3ff2bee021d23a361880) · [Closest result and search log](memory-protocol.md) · [Finding, derivation and test](memory.md) · [Data](memory-data.csv) · [Solver](memory.py) · [Plot](memory_plot.py)
+
+[Proof](memory-proof.md) · [Missing codes](memory-support.csv) · [Five-state memory](memory-counter.csv) · [Random gates](memory-random.csv) · [Sample size](memory-cost.csv) · [Simulated batches](memory-trials.csv)
+
+Murashita et al. Eq. (12) and Funo et al. Eqs. (96)–(99) cover the support correction. A fresh reverse blank can hide all actual exchanges from label frequencies and energy means at every temperature. A random bit distinguishes the two specified devices with return rates 50% and 54.482%. The design uses 2,160 launches under a .001 error budget. Full energy histograms also separate them. The five-code counter works with a fresh reverse blank by symmetry. The smallest maximum weight can increase variance. The event rule and a physical reverse remain inputs. Next test whether the reverse can be implemented just on the visible states.
+
+Run <code>python3 -B LoopPhase/memory.py</code> and <code>python3 -B LoopPhase/memory_plot.py</code>. Seeds 2912101 and 2912102, tolerance $10^{-9}$. Isolated replay reproduced 52 tables and ten figures.

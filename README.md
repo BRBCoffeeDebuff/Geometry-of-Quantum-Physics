@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Which receiver actually gained energy?](LoopPhase/exchange.md) Equal-temperature receivers can hide a quarter diversion from every source label and mean balance. Cooling one separately reveals it in a reversible model. An unobserved thermal mode can defeat the inference even with three temperature settings.
+**Current finding** · [Reversing a detector](LoopPhase/memory.md) with a blank memory can hide every transfer from energy means and flag frequencies. Starting the reverse test with a random bit distinguishes two explicit devices. The protocol assumes a rule for producing records.
 
 | Read the phase and energy studies | What to look for |
 |---|---|
@@ -17,6 +17,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [29G · Can equilibrium exclude fluctuating payments?](LoopPhase/thermal.md) | Thermal energy is fixed by equality with a true empty state and a calibrated mean. A late meter can still be wrong on every occupied trial. |
 | [29H · Can two ordinary pulses test a later energy report?](LoopPhase/pulse.md) | Two bounded scores check a meter on a trusted phase mixture. Fixed-phase calibration can miss 74% errors. |
 | [29I · Can reversal check which receiver was paid?](LoopPhase/exchange.md) | Three temperature settings suffice for an exact conditional test. Two equal-temperature receivers can conceal a quarter diversion. |
+| [29J · Can a blank detector check its own reversal?](LoopPhase/memory.md) | Two devices can agree on every flag and mean while one hides every transfer. A random reverse bit separates them. |
 
 | Read the receiver studies | What to look for |
 |---|---|
