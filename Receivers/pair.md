@@ -38,3 +38,7 @@ Choose one of the twelve ordered routes for each herald. Keep both bits, every m
 This removes the need for a Poisson response, identical counters or independent detector noise from the **exclusion bound**. It adds a routing requirement. Equal mean power does not certify indistinguishable inputs. A local field polarization, a hidden timing cue, switch electronics or a pre-existing particle in one arm can all invalidate the table premise. Choosing a pair also changes the quantum state delivered to the array. This is neither a Bell test nor a demonstration of a universal action unit. A boundary geometry tells us which answers could have coexisted. The single-excitation input remains an assumption.
 
 **Next question.** Can deliberately randomizing the fields sent down the two paths bound the value of any residual arm label, without trusting the sensitivity curve of the receiver?
+
+## Earlier project result located during the cross-check
+
+[30N, “When doubles are possible”](../Absorption/locality-proof.md#when-doubles-are-possible), already gives the random-pair construction and both the disagreement and penalized ceilings. That earlier study also contains the stronger all-split efficiency result. The part isolated here is the minimum cost of changing a response **between the two arm roles** from the separate frequencies of misses and doubles. It excludes a message about the other address. The original literature checkpoint missed this internal overlap, found on a later comparison with [30O](../Absorption/shuffle.md).

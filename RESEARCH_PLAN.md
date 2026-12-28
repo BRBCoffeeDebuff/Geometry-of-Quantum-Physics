@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 32B.** Screen random loss, phase scrambling and field distinguishability. Can a calibrated random operation on each arm limit how much a receiver can infer about its role, while preserving single-photon exclusion? Include unknown pulse brightness, high resolution and unmonitored labels. Seek a finite robust test or a sharp counterexample.
+**Current assignment — Note 32C.** Screen and directly compare 30N–P and 32A–B on the same four-station preparation. Let hidden optical clues vary with the partner as well as the arm. Does the earlier decision survive, and can a simpler observable retain a separation? Preserve the original decision regardless of the result.
 
 ## Progress
 
@@ -168,8 +168,9 @@
 | [31Y](Retention/mask.md) | Can one counter expose a shared slot? | Two ways of dimming give sharp bounds under calibrated loss. A laser also gives an excess. |
 | [31Z](Retention/region.md) | Do classical waves fit both quiet rates? | The exact region excludes the single-photon example under Poisson detection. A threshold counter restores agreement. |
 | [32A](Receivers/pair.md) | Can two random receivers check a common wave? | The reference misses and doubles force at least 55.82% role-dependent answers in a classical table. Equal marginals can hide them. |
-| [32B](#from-a-wave-to-a-detector-record) | Can random optical controls hide the arm label? | Next |
-| [32C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [32B](Receivers/blur.md) | Can random loss hide an arm difference? | For four stations the ceiling stays at two thirds through 50% input distinguishability with independent private controls. Partner clues are excluded. |
+| [32C](#from-a-wave-to-a-detector-record) | Does learning the partner defeat the test? | Next |
+| [32D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -490,7 +491,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **One hundred and tenth decision, 28 December 2026.** [Random pair routing](Receivers/pair.md) gives a conditional exclusion without independent detectors. It needs a common incident field and partner-independent responses. A hidden arm label imitates all four rates, so keep the failure.
 
-**Next assignment, 32B.** Screen random loss, phase scrambling and field distinguishability. Can a calibrated random operation on each arm limit how much a receiver can infer about its role, while preserving single-photon exclusion? Include unknown pulse brightness, high resolution and unmonitored labels. Seek a finite robust test or a sharp counterexample.
+**One hundred and eleventh decision, 28 December 2026.** [Random optical controls](Receivers/blur.md) give an exact ceiling for two roles. [30O](Absorption/shuffle.md) already has the optical construction, and permits a different variation with the partner address. The distinction matters to a real experiment.
+
+**Next assignment, 32C.** Screen and directly compare 30N–P and 32A–B on the same four-station preparation. Let hidden optical clues vary with the partner as well as the arm. Does the earlier decision survive, and can a simpler observable retain a separation? Preserve the original decision regardless of the result.
 
 ## Define what light could minimize
 
@@ -911,6 +914,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[31Z · The classical region](Retention/region.md)** Keep both quiet probabilities. Averaging classical sources fills a convex region whose lower edge sometimes requires a straight segment. The test assumes the response law and survives arbitrary classical brightness fluctuations. A continuous pulse with a random threshold fits the same two readings.
 
 **[32A · Subdivision and pair routing](Receivers/pair.md)** Independent cells and invariance under arbitrary cuts force exponential silence. Geometry alone lacks independence. Assigning a split wave to two random receivers makes the remaining premise explicit. The distance to a polygon of possible records measures how often a model must assign different responses to the two arms.
+
+**[32B · A path label in the light](Receivers/blur.md)** The shield against a small difference between two arms comes from conditional independence of the local optical changes and the geometry of the allowed response probabilities. The operation itself appears in 30O. Shared losses, a copied setting or an extra mode invalidate the inference.
 
 ## Decide what survives
 
