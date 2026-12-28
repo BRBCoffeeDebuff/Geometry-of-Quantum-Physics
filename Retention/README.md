@@ -40,3 +40,11 @@ Run gate.py and gate_plot.py. [Slots](gate-slots.csv) · [Grid failure](gate-edg
 **Conditional sharp bound.** [Proof](tails-proof.md) uses graph localization and quadratic elimination. With N central samples per longest chain and L exterior samples at each end, zero is possible if and only if the allowed guard-to-center ratio reaches $2L/N$. No hard support assumed. One missing guard or an extra independent input defeats the stated test.
 
 Run tails.py and tails_plot.py. [Matrix checks](tails-dual.csv) · [Controls](tails-controls.csv) · [Samples](tails-sample.csv) · [Power](tails-test.csv). Seeds 3103001 and 3103002, identity $10^{-8}$, optimization $10^{-6}$, 99% sampling bands. At N = 3 with L = 1, score below .045 in 65,536 launches challenges mean central energy at least .60 with .003 adverse score bias. Next test a simpler change of reference when the goal is to bound escape from the paid pad.
+
+## 31D · A randomly chosen exit and both marks
+
+28 December 2026 UTC · [Source 4347700](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/434770089b6aedce9c43974c0de9e13d201bc798) · [Frozen comparison de7a024](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/de7a0243588ccac49dca5d1f4215a021b8574c32) · [Closest result and search log](escape-protocol.md) · [Finding, derivation and test](escape.md) · [Data](escape-data.csv) · [Solver](escape.py) · [Plot](escape_plot.py)
+
+**Conditional bound and indistinguishable distributions.** [Proof](escape-proof.md) combines 30Z with local spectral conservation and a calibrated coincidence veto. After a passing test, more than 49.8% of launches occupy the single sector with at least 90% retained on the marked pad. Unseen heat and a premature setting invalidate the premises. A 1.5% diversion can escape the alarm on every nominal success.
+
+Run escape.py and escape_plot.py. [Full law](escape-law.csv) · [Operators](escape-operators.csv) · [Meshes](escape-mesh.csv) · [Trials](escape-sample.csv) · [Power](escape-test.csv). Seeds 3104001 and 3104002. Target $10^{-9}$, 99% sample bands. Require mean below .100 on 65,536 launches with .003 adverse bias, plus input and calibration tests. Next compare a common time advance with a controlled advance at the marked pad only.

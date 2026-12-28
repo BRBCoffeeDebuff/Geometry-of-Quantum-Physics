@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 31D.** Screen randomized phase measurements and local conservation tests. Can a bounded reading on one escape port, combined with all flags and 30Z, certify near-unit retention without measuring the pad? Allow occupations outside the single sector to be arbitrary, try continuous divisions and a missed output, and test whether any exact amount follows.
+**Current assignment — Note 31E.** Screen local time translations, characteristic functions of energy transfer and periodicity tests. Compare advancing the entire receiver with advancing only the marked pad. Can the second experiment recognize a fractional payment without knowing the absolute action scale, and what can finitely many noisy delays establish? Revisit 25B and 29B first.
 
 ## Progress
 
@@ -144,8 +144,9 @@
 | [31A](Retention/pad.md) | How much is retained by the marked pad? | A conditional 41.7% joint guarantee. Identical readings can hide a battery or a second chamber. |
 | [31B](Retention/gate.md) | Can every route arrive and still leave a dark port? | Yes for independent paths. One bounded pulse gives a sharp floor that changes at the last echo. |
 | [31C](Retention/tails.md) | Can pulses outside the window hide what is inside? | Two extra equal flashes suffice for three central ones. A weighted test survives if both ends are checked. |
-| [31D](#from-a-wave-to-a-detector-record) | Can monitoring escaped energy replace a pad measurement? | Next |
-| [31E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [31D](Retention/escape.md) | Can one escape alarm check the marked pad? | An independent random choice can bound substantial retention under local conservation. A small loss remains invisible. |
+| [31E](#from-a-wave-to-a-detector-record) | Does advancing one local clock identify a fractional payment? | Next |
+| [31F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -408,7 +409,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Eighty-sixth decision, 28 December 2026.** [Checking the neighboring times](Retention/tails.md) removes strict temporal support in the ideal delay circuit. A finite difference and two exterior energies can bound a central mean. This still leaves the receiver energy budget and the cost of collecting every relevant mode.
 
-**Next assignment, 31D.** Screen randomized phase measurements and local conservation tests. Can a bounded reading on one escape port, combined with all flags and 30Z, certify near-unit retention without measuring the pad? Allow occupations outside the single sector to be arbitrary, try continuous divisions and a missed output, and test whether any exact amount follows.
+**Eighty-seventh decision, 28 December 2026.** [Monitoring escape](Retention/escape.md) replaces a pad calibration with a complete energy inventory and a trusted response. With an independently selected exit the alarm catches enough of any substantial spill. Identical recorded probabilities still allow zero exact payments.
+
+**Next assignment, 31E.** Screen local time translations, characteristic functions of energy transfer and periodicity tests. Compare advancing the entire receiver with advancing only the marked pad. Can the second experiment recognize a fractional payment without knowing the absolute action scale, and what can finitely many noisy delays establish? Revisit 25B and 29B first.
 
 ## Define what light could minimize
 
@@ -781,6 +784,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[31B · Arrival and cancellation](Retention/gate.md)** uses the same two travel times for each pulse. The measured field combination fixes what the screen can see. The continuous extremum exposes a failed finite grid.
 
 **[31C · Pulse edges](Retention/tails.md)** gives a sharp trade between outside energy and visible differences. The model needs a single incident field, two calibrated delays and access to neighboring times.
+
+**[31D · Escape alarm](Retention/escape.md)** combines both marks with a late random port measurement. Recovery of a local energy projection still assumes independent sites, no external energy, a complete boundary and a specified state preparation.
 
 ## Decide what survives
 
