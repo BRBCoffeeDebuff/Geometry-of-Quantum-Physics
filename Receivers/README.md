@@ -176,3 +176,11 @@ Run energygate.py and energygate_plot.py. Seed 3219000. [Optimization](energygat
 [Proof](vacancy-proof.md). Wood and Gambetta Proposition 1 and Landau–Pollak Theorem 1 in the cited formulation give the background. Vacancy population divided by gate fraction controls the asymptotic effect of preparation errors at fixed mean grade. A prior binary check can remove interference while preserving energy and keeping both records.
 
 Run vacancy.py and vacancy_plot.py. [Hops](vacancy-hops.csv), [time resolution](vacancy-step.csv), [rare mixtures](vacancy-rare.csv). Seed 3220000, tolerance $10^{-8}$. [Test](vacancy-test.csv) rejects equal rates above .02 contrast with .005 bias and 32,768 launches per arm. An unmodeled disturbance can imitate this. Next test large rings and finite low-frequency detection.
+
+## 32U · Does a sure wave quantum survive a long ring?
+
+28 December 2026 UTC · [Source ba55bbb](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ba55bbb4bbaeddb44147fed09c600497a1e20a40) · [Frozen comparison 372e9bb](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/372e9bb4ca6200ae76af2168de467bba55a70c51) · [Closest result and search log](longring-protocol.md) · [Finding, derivation and test](longring.md) · [Data](longring-data.csv) · [Solver](longring.py) · [Plot](longring_plot.py)
+
+[Proof and ties](longring-proof.md). Schneider et al. Eq. (3), Ford Theorems 1.1–1.2 and Finch pp. 1–2 give the prior laws. The optimal visible single approaches .8284995 at an energy ratio $1+\sqrt e$. The true single at that energy disappears. The distinction requires a sharp threshold with perfect collection above it.
+
+Run longring.py and longring_plot.py. [Enumeration](longring-enum.csv) tolerance $10^{-10}$, [sizes](longring-step.csv), [limit](longring-limit.csv), [sample](longring-test.csv) seed 3221000. At first resolved index 64 reject above .8885115 with .02 upward bias and 2,048 resets. Next vary passive collection.

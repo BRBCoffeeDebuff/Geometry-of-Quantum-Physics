@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 32U.** Screen the continuum limit, permutation cycle counts and soft excitations of one added electron. Increase circumference at fixed observed frequency and fixed grade energy in physical units. Distinguish counting all modes from resolving only modes above a positive threshold. Seek a sharp probability of a single detectable quantum.
+**Current assignment — Note 32V.** Screen passive, frequency-dependent collection of the harmonic counts. Check whether a high-pass threshold maximizes the chance of one registered quantum at a fixed input grade, allowing arbitrary independent transmission factors. Seek an exact result, a counterexample or a robust bound.
 
 ## Progress
 
@@ -187,8 +187,9 @@
 | [32R](Receivers/arc.md) | How well can one wave quantum be timed? | A 1/16 gate catches at most 19.4% of launches from this electron source. The calculated optimum is 17.74%. |
 | [32S](Receivers/energygate.md) | What does a finite energy budget do to timing? | At two mean energy steps the restricted electron gives at most three gate widths. A direct single can exceed that at the same mean. |
 | [32T](Receivers/vacancy.md) | Could rare vacancies explain an excess in the gate? | The vacancy probability relative to gate width matters. A prior check can alter timing, even at unchanged energy. |
-| [32U](#from-a-wave-to-a-detector-record) | Does a sure wave quantum survive a long ring? | Next |
-| [32V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [32U](Receivers/longring.md) | Does a sure wave quantum survive a long ring? | The sure energy vanishes. At a fixed positive floor the best one-resolved rate approaches 82.85%. |
+| [32V](#from-a-wave-to-a-detector-record) | Can selective loss improve the single count? | Next |
+| [32W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -559,7 +560,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **One hundred and twenty-ninth decision, 28 December 2026.** [Vacancies and timing](Receivers/vacancy.md) require separate calibration. Measuring the occupancy on a launch can alter its time statistics. Even rare incoherent errors can dominate a narrow gate.
 
-**Next assignment, 32U.** Screen the continuum limit, permutation cycle counts and soft excitations of one added electron. Increase circumference at fixed observed frequency and fixed grade energy in physical units. Distinguish counting all modes from resolving only modes above a positive threshold. Seek a sharp probability of a single detectable quantum.
+**One hundred and thirtieth decision, 28 December 2026.** [Counting only fast waves](Receivers/longring.md) maps the threshold exactly to permutation cycles. A single resolved count can hide many slow quanta. The sharp threshold optimum has an exact discrete rule.
+
+**Next assignment, 32V.** Screen passive, frequency-dependent collection of the harmonic counts. Check whether a high-pass threshold maximizes the chance of one registered quantum at a fixed input grade, allowing arbitrary independent transmission factors. Seek an exact result, a counterexample or a robust bound.
 
 ## Define what light could minimize
 
@@ -1018,6 +1021,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[32S · Energy budgets](Receivers/energygate.md)** · The restricted electron and a direct wave have different timing costs at the same mean energy. The direct construction pays in energy variance.
 
 **[32T · Checking a vacancy](Receivers/vacancy.md)** · A binary measurement of the initial occupations can change timing. At fixed mean energy, use an error tolerance relative to the gate width.
+
+**[32U · A long ring](Receivers/longring.md)** · The certain quantum goes soft. Perfect counting above a positive floor has a different maximum, calculable by a shuffle of numbered cards.
 
 ## Decide what survives
 

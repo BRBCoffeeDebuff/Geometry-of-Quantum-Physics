@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Checking for vacancies](Receivers/vacancy.md) can change the chance of timing a single quantum from 12.47% to 7.51% with no energy change. Even when all trials count, the order of the measurements matters.
+**Current finding** · [The long ring](Receivers/longring.md) separates one resolved quantum from one in total. An ideal fixed frequency floor permits 82.85% single responses in the limit even as the fraction with just one quantum in the whole wave goes to zero.
 
 | Read the receiver studies | What to look for |
 |---|---|
@@ -28,6 +28,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [32R · How well can one wave quantum be timed?](Receivers/arc.md) | A 1/16 gate catches at most 19.4% of launches from this electron source. The calculated optimum is 17.74%. |
 | [32S · What does a finite energy budget do to timing?](Receivers/energygate.md) | At two mean energy steps the restricted electron gives at most three gate widths. A direct single can exceed that at the same mean. |
 | [32T · Could rare vacancies explain an excess in the gate?](Receivers/vacancy.md) | The vacancy probability relative to gate width matters. A prior check can alter timing, even at unchanged energy. |
+| [32U · Does a sure wave quantum survive a long ring?](Receivers/longring.md) | The sure energy vanishes. At a fixed positive floor the best one-resolved rate approaches 82.85%. |
 
 | Read the retention studies | What to look for |
 |---|---|
