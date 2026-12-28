@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 29K.** Screen adjoint instruments, reverse channels and probabilistic simulation. For [29J](LoopPhase/memory.md), can a fresh device on the visible systems alone reproduce the weighted reverse contribution? Separate full coherent reversal, thermal inputs, and merely fitting a mean. Find a sharp operational cost and a failure under incomplete knowledge.
+**Current assignment — Note 29L.** Screen positive matrix completion, phase synchronization, quantum memory and channel transposition. If a boundary wave may occupy any adjacent pair of arrival bins without revealing the pair, is the [29K](LoopPhase/reverse.md) cost set by two bins or by the full train? Find a sharp error tradeoff for a periodic clock. Test a broken phase link and the case of a known pair.
 
 ## Progress
 
@@ -99,8 +99,9 @@
 | [29H](LoopPhase/pulse.md) | Can two ordinary pulses test a later energy report? | Two bounded scores check a meter on a trusted phase mixture. Fixed-phase calibration can miss 74% errors. |
 | [29I](LoopPhase/exchange.md) | Can reversal check which receiver was paid? | Three temperature settings suffice for an exact conditional test. Two equal-temperature receivers can conceal a quarter diversion. |
 | [29J](LoopPhase/memory.md) | Can a blank detector check its own reversal? | Two devices can agree on every flag and mean while one hides every transfer. A random reverse bit separates them. |
-| [29K](#from-a-wave-to-a-detector-record) | Can a new meter replace physical reversal of every stored bit? | Next |
-| [29L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [29K](LoopPhase/reverse.md) | How much of a wave must be reversed? | The largest disjoint coherent group sets a sharp one-use cost. A joint final reading can bypass reversal for the payment test. |
+| [29L](#from-a-wave-to-a-detector-record) | Do overlapping short waves require a long coherent memory? | Next |
+| [29M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -249,7 +250,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Forty-first decision, 28 December 2026.** [A writable memory](LoopPhase/memory.md) changes the reversal test. Count returns to blank under randomized preparation. Prefer direct energy histograms when available. A reverse return still presupposes an outcome rule.
 
-**Next assignment, 29K.** Screen adjoint instruments, reverse channels and probabilistic simulation. For [29J](LoopPhase/memory.md), can a fresh device on the visible systems alone reproduce the weighted reverse contribution? Separate full coherent reversal, thermal inputs, and merely fitting a mean. Find a sharp operational cost and a failure under incomplete knowledge.
+**Forty-second decision, 28 December 2026.** [Reversing a wave](LoopPhase/reverse.md) and estimating one thermal average require different resources. Keep the wave calculation as a geometric result. Prefer a joint support check to distinguish the two quarter-diversion devices.
+
+**Next assignment, 29L.** Screen positive matrix completion, phase synchronization, quantum memory and channel transposition. If a boundary wave may occupy any adjacent pair of arrival bins without revealing the pair, is the [29K](LoopPhase/reverse.md) cost set by two bins or by the full train? Find a sharp error tradeoff for a periodic clock. Test a broken phase link and the case of a known pair.
 
 ## Define what light could minimize
 
@@ -532,6 +535,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[29I · Which account changed?](LoopPhase/exchange.md)** · Reversal gives one projection of the actual payment vector. A temperature basis tests all components under strict assumptions. The proof gives a way to check a proposed payment and no reason why that payment should be universal.
 
 **[29J · The bit to reverse](LoopPhase/memory.md)** · A randomized initial memory and unconditioned returns repair the exchange comparison. Matching fresh-blank records can give a false pass at every temperature. Erasing a record and choosing a record remain separate questions.
+
+**[29K · Wave or average?](LoopPhase/reverse.md)** · A single call to an unknown forward device can simulate a scaled reverse wave or check a thermal mean. The two costs differ. The restricted detector example can often be settled from a single forbidden output category.
 
 ## Decide what survives
 

@@ -114,3 +114,13 @@ Run <code>python3 -B LoopPhase/exchange.py</code> and <code>python3 -B LoopPhase
 Murashita et al. Eq. (12) and Funo et al. Eqs. (96)–(99) cover the support correction. A fresh reverse blank can hide all actual exchanges from label frequencies and energy means at every temperature. A random bit distinguishes the two specified devices with return rates 50% and 54.482%. The design uses 2,160 launches under a .001 error budget. Full energy histograms also separate them. The five-code counter works with a fresh reverse blank by symmetry. The smallest maximum weight can increase variance. The event rule and a physical reverse remain inputs. Next test whether the reverse can be implemented just on the visible states.
 
 Run <code>python3 -B LoopPhase/memory.py</code> and <code>python3 -B LoopPhase/memory_plot.py</code>. Seeds 2912101 and 2912102, tolerance $10^{-9}$. Isolated replay reproduced 52 tables and ten figures.
+
+## 29K · The wave that has to survive
+
+28 December 2026 UTC · [Source ea6fc81](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ea6fc8135a3b96f197666572405792af4c1db4bd) · [Frozen comparison 4dd8a54](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4dd8a541745114a1240480aff63fd6409c7eebc5) · [Closest result and search log](reverse-protocol.md) · [Finding, derivation and test](reverse.md) · [Data](reverse-data.csv) · [Solver](reverse.py) · [Plot](reverse_plot.py)
+
+[Proof](reverse-proof.md) · [Broken promise](reverse-broken.csv) · [Entangled checks](reverse-reference.csv) · [Hidden phases](reverse-hidden.csv) · [Thermal scores](reverse-thermal.csv) · [Sample size](reverse-cost.csv)
+
+Zhu et al. §III A give the channel transpose by projection, Quintino et al. Theorem 2 the unitary optimum, and Song et al. Eq. (14) the thermal use of a mixed input. For one use of an arbitrary instrument, exact transposition within disjoint groups costs a normalization equal to dimension times largest group times maximum flag weight. Replacing the input proves necessity. Forward joint scores reproduce both earlier thermal gaps. One contradiction gives a 115-launch design under .001 calibration for the quarter model only. No individual selection or universal step follows. Next check overlapping arrival windows.
+
+Run <code>python3 -B LoopPhase/reverse.py</code> and <code>python3 -B LoopPhase/reverse_plot.py</code>. Seeds 2912111 and 2912112, tolerance $10^{-9}$. Isolated replay reproduced 58 tables and eleven figures.
