@@ -136,3 +136,11 @@ Run memory.py, [memory_sky.py](memory_sky.py) and memory_plot.py. Seed 3214000. 
 [Derivation](leviton-proof.md). Keeling et al. Eqs. (4)–(9), Dubois et al. Eqs. (6)–(8) and (17) and the Fourier degree formula give the ingredients. Degree counts net electrons in a free filled chiral sea. Harmonic disk cost counts particles plus vacancies on average. Equal voltage powers allow 0 versus .1296 probability of an extra pair. Units, exclusion and the reservoir remain inputs.
 
 Run leviton.py and leviton_plot.py. [Refinement](leviton-step.csv), [finite sea and empty control](leviton-finite.csv), [synthetic test](leviton-test.csv). Tolerance $10^{-9}$, seed 3215000. Eight-level hole contrast above .06 rejects equal rates with .01 bias and 2,048 independent preparations per drive. The next count is in density modes.
+
+## 32P · How many waves does a single electron make?
+
+28 December 2026 UTC · [Source 9fc3ace](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9fc3ace9fb7636216898c3260c03583847366bc5) · [Frozen comparison df851a4](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/df851a4c889fa2fc7f84652637f35f22e86cc507) · [Closest result and search log](ripples-protocol.md) · [Finding, derivation and test](ripples.md) · [Data](ripples-data.csv) · [Solver](ripples.py) · [Plot](ripples_plot.py)
+
+[Proof](ripples-proof.md). Cabart et al. Appendix A, von Delft and Schoeller §§2, 4 and 7. The known coherent voltage rule gives identical joint counts for the matched pulses. The signs differ. One net charge can carry no neutral oscillator quanta. A passive resonant converter is an additional physical assumption.
+
+Run ripples.py and ripples_plot.py. [Amplitudes by grade](ripples-level.csv), [tails](ripples-tail.csv), [refinement and broken signs](ripples-step.csv), [synthetic test](ripples-test.csv). Tolerance $10^{-9}$, seed 3216000. Over .40 silence rejects one fixed in-band quantum with .03 bias and 256 resets at .8 efficiency. Next remove the voltage restriction.

@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A disk that counts electrons](Receivers/leviton.md) gives one net charge for a phase turn on a filled electronic edge. Two drives with identical harmonic powers leave 0 versus 12.96% extra pairs. The filled states and charge unit enter as physical assumptions.
+**Current finding** · [One electron and its density waves](Receivers/ripples.md) shows why adding a charge need not launch a single wave quantum. Two voltages produce opposite waves with identical counts. The filled electronic system and the charge unit are assumed.
 
 | Read the receiver studies | What to look for |
 |---|---|
@@ -23,6 +23,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [32M · Can counts test the same final rule on both settings?](Receivers/fan.md) | Yes. Divide the matched return and rotate the other two exits. A photon has 54% ideal success versus a 50% ceiling. |
 | [32N · Can a boundary kick fix the radiated action?](Receivers/memory.md) | Even with matched clock moments and angular energy, two charge histories give different spectra and full actions after braking. |
 | [32O · What can one phase turn count?](Receivers/leviton.md) | A filled edge gives one net electron. Equal voltage powers permit 0 or 12.96% extra pairs. |
+| [32P · Does one clean electron supply one wave quantum?](Receivers/ripples.md) | The two voltage drives have identical density counts. One quantum has probability at most 1/e. |
 
 | Read the retention studies | What to look for |
 |---|---|
