@@ -39,6 +39,12 @@
 * **Failure and utility.** Fewer settings can cost enormous statistical precision. Shchesnovich Table I anticipates the hidden-mode reversal. Appending an unobserved antisymmetric pair and reversing statistics leaves every visible path count unchanged. [Figure](exchange.png) · [Code](exchange.py) · [Plot](exchange_plot.py).
 * **Checks.** [Designs](exchange-designs.csv) · [Block limits](exchange-limit.csv) · [Precision](exchange-margins.csv) · [Particle counts](exchange-outputs.csv) · [Hidden label](exchange-hidden.csv). Seed 250005, absolute tolerance $10^{-10}$. At $d=8$ tiny gaps required 65-digit rechecks. The 400-trial design assumes known internal dimension, one particle per input and absolute bias at most 1%.
 
+**25F · Time gates, 28 December 2026.** [Illustrated proof and counterexamples](timing.md) · [Searches and frozen comparison from c88e1b2](timing-protocol.md)
+
+* **Conditional proof for review.** Specht et al. Fig. 2 measured an enhancement with phase shaping. For a hard time-difference window the absolute excess for product photons is at most $1/12$ per ideal trial. Four pulses reach it. A triangular weight prevents reversals for matched response. Priority of the sharp bound is open. [Figure](timing.png).
+* **Checks and failures.** [Simulation](timing.py) · [Plot](timing_plot.py) · [All tags](timing-tags.csv) · [Outcomes](timing-counts.csv) · [Changes](timing-contrast.csv) · [Sector checks](timing-checks.csv) · [Signed tests](timing-random.csv). Seed 250006, tolerance $10^{-10}$. A clock offset defeats the triangle. The planned classical factor of two fails for absolute changes. [Direct wave check](timing_waves.py) · [Results](timing-waves.csv).
+* **Proposal.** For the specified source and electronics, test changes of +0.05138 and −0.03825 using 60,000 triggers per label and simultaneous tolerance 0.02302, conditional on calibration. Ordinary photon theory suffices. No data taken.
+
 ## Reproduction
 
 Use a disposable copy. Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 and Matplotlib 3.10.8. The exchange checks use mpmath 1.3.0. Free flight uses no random numbers. Seeds for the other checks are given above. Keep assertions enabled. The absolute target on final moments and coherence is $10^{-8}$. Last digits and plot rendering can vary by library.
@@ -59,7 +65,10 @@ python3 -B Matter/spin.py
 python3 -B Matter/spin_plot.py
 python3 -B Matter/exchange.py
 python3 -B Matter/exchange_plot.py
+python3 -B Matter/timing.py
+python3 -B Matter/timing_waves.py
+python3 -B Matter/timing_plot.py
 git diff --stat -- Matter
 ~~~
 
-**Next step.** Screen the time-resolved two-photon test, finite efficiency, missed events, background and input contamination. Determine how much of an apparent exchange reversal these readout effects alone can mimic.
+**Next step.** Screen spin and statistics for positive-energy relativistic free fields with local observables. Separate which assumptions fix the sign from those that merely encode it.

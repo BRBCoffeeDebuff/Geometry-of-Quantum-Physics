@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 25F.** [The exchange proof](Matter/exchange.md) assumes a specified particle number, full access to internal labels and ideal split probabilities. Screen the timestamp and click comparison for a pulsed two-photon experiment. Audit what loss, timing and source errors might hide. Carry the missing connection between spin and statistics to relativistic fields.
+**Current assignment — Note 26A.** Screen the link between spin and statistics for free relativistic fields. Identify which combination of locality, energy, norm and field content excludes each wrong sign. Test causal observables as well as field brackets.
 
 ## Progress
 
@@ -27,8 +27,9 @@
 | [25C](Matter/barrier.md) | Can a positive forbidden distance determine transmission? | Quantitative bound for one hill. Resonance counterexample and delay comparison for two. |
 | [25D](Matter/spin.md) | How can two rotations reveal a minus sign? | Exact calibration bounds and a counterexample to identifying exchange by rotations alone. |
 | [25E](Matter/exchange.md) | How many mode settings can reveal exchange? | Minimum count with complete internal control. An extra hidden singlet reverses the result. |
-| [25F onward](#extend-the-same-rules-beyond-light) | Which geometric premises suffice for the remaining matter and exchange tests? | Next |
-| [26](#extend-the-same-rules-beyond-light) | What fixes relativistic fields and the classical limit? | Planned |
+| [25F](Matter/timing.md) | Can timing manufacture an exchange reversal? | Sharp cutoff bound, failed classical factor and full detector model. |
+| [26A](#26---relativistic-fields-and-the-classical-limit) | What links spin and statistics in free relativistic fields? | Next |
+| [26B onward](#extend-the-same-rules-beyond-light) | What fixes relativistic fields, interactions and the classical limit? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -59,6 +60,8 @@ Notes 03–17 show how a quarter-cycle rotation represents phase and how a conti
 **First decision, 27 December 2026.** Retire propagation by an arm-local minimum that passes only the winner to the detector. [The switching proof](TemporalPaths/minimum.md) permits even phase-dependent rankings. Keep both phase histories at recombination and test the minimum separately as a detector hypothesis. The original assignments below preserve the pre-computation questions.
 
 **Second decision, 27 December 2026.** [The comparison through Note 22](TemporalPaths/README.md#simplicity-and-predictions) favors retaining the relative directions of both wave amplitudes. The detector minimum remains a possible selection algorithm with no calibrated advantage over the ordinary probabilities. Counting winding does not set an action scale. Further detector experiments need a physical specification of how the hidden comparison could be read. Test reconstruction without requiring that any of those mechanisms survive.
+
+**Third decision, 28 December 2026.** Geometry has helped isolate [which operations determine a wave state](StateGeometry/pairs.md) and [how joint states could be built](Composition/contact.md). Simple minimization still fails at [time evolution](StateGeometry/time.md), [remote detector action](Composition/remote.md) and [two barriers](Matter/barrier.md). A rotation sign and an exchange sign are separate choices in nonrelativistic geometry. Carry both into the field test. No universal action, one-event law or measured advantage has emerged.
 
 ## Define what light could minimize
 
@@ -191,6 +194,8 @@ Apply the geometry to a massive particle interferometer, free spreading, a bound
 **[Rotation checkpoint](Matter/spin.md).** Comparing the order of orthogonal half-turns cancels arbitrary common device phases. There are sharp predictions from noisy single-device scores. The spatial spin response still has to be calibrated. Exchange remains a separate premise in the nonrelativistic model.
 
 **[Exchange checkpoint](Matter/exchange.md).** One unknown preparation can reveal exchange under complete mode control with $2d-1$ settings. Full averaging with $d^2$ settings is often more useful. An uncontrolled internal degree of freedom can conceal the sign. Carry actual photon timing and readout separately.
+
+**[Timing checkpoint, 28 December 2026](Matter/timing.md).** A hard coincidence cutoff can give an excess of 1/12 per pair for independent ideal photons. The alternative triangular weight protects the sign for matched responses. A common timing calibration is essential. The predicted factor of two in classical absolute changes was wrong. [The independent field calculation](Matter/timing-waves.csv) retains that failure.
 
 ### 26   Relativistic fields and the classical limit
 
