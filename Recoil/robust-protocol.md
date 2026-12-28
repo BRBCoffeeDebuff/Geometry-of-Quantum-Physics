@@ -14,7 +14,7 @@
 
 ## Frozen design and checks
 
-Use vacuum, two degenerate oscillator ports, coherent resonant [areas](train.md) $(3,15,5)\pi/8$, one excitation per fresh source, a stored three-level register of the source and column per passage. Interactions are off before the analyzer. The standard quantum model uses precisely the same state and readout, predicted by direct propagation and independently by integrating the common direction. A classical record of the times leaves a mixture of products. A classical simulator allowed an arbitrary joint response is outside this comparison. No experimental observations or new fundamental laws.
+Use vacuum, two degenerate oscillator ports, coherent resonant [areas](train.md) $(6,15,5)\pi/8$, one excitation per fresh source, a stored three-level register of the source and column per passage. Interactions are off before the analyzer. The standard quantum model uses precisely the same state and readout, predicted by direct propagation and independently by integrating the common direction. A classical record of the times leaves a mixture of products. A classical simulator allowed an arbitrary joint response is outside this comparison. No experimental observations or new fundamental laws.
 
 * Fix the state and geometry. Search observables preserving total transfers, with the same port convention at all times. Try the previous one-cut test, alignment with both desired coherent sectors, a pair-only search and a less restricted joint instrument. Choose one fixed score in $[-1,1]$ for independent future measurements. Prefer a low-complexity score retaining most of the best verified signal. Report unsuccessful restrictions and optimization issues. Test exact rational matrix certificates for all cuts, bound the spectral range and compare with full evolution to absolute $10^{-8}$. No reliance on semidefinite solver feasibility alone.
 * Test phase drift, occupation dephasing, unequal links, isotropic noise and a broken time record. Hold out the earlier identical-pulse example, and the chirp and a different seed. Include explicit biseparable challenges with entangled pairs. Verify the whole output distribution on the main design. Reproduce the one-cut result before replacing its readout.
@@ -58,4 +58,30 @@ m4085  "biseparable" "Genuine" partial transposes PPT mixtures fidelity projecto
 m4086  "genuine multipartite" efficient entanglement verification "leakage" swaps antisymmetric outside space fidelity entanglement estimation two measurements support
 m4087  2026 pair marginals separable certification entanglement witness genuine tripartite 2-body measurements superradiant states W 3 qutrits
 m4088  "genuine multipartite entanglement" shared reference frame local flags unknown degrees freedom number conserving quantum optics photon counting modes swap number superselection
+~~~
+
+## Correction to pulse transcription
+
+The intended source and explicit comparison throughout were the primary triple of 28E. Its first area is **3π/4**, which is **6π/8**. The initial version of this protocol and the first design search transcribed it as 3π/8. Corrected after checking the signs of the off-diagonal elements against [the fixed target](train-state.csv). The first search was for another state. Retain that setting as a negative calibration control. Its numerical design scores for pair, ordered, exchanged-label and unrestricted searches were .0078593, .0620228, .0569271 and .0620228 respectively. No data were taken. The prospective instrument remains a single test on the original target.
+
+## Follow-up after numerical design, before robustness checks
+
+The two fixed-total sectors suggested a pair of three-component directions with the sign of the final coordinate reversed. [Schwemmer et al.](https://doi.org/10.1103/PhysRevLett.114.180501), PRL 2015, [Eqs. (5)–(6) and following witness](https://arxiv.org/abs/1410.2367), already analyze W and anti-state mixtures using biseparable overlap limits. [Lougovski et al.](https://doi.org/10.1088/1367-2630/11/6/063029), New J. Phys. 2009, [Eqs. (2)–(6) and Sec. III](https://arxiv.org/abs/0903.0851), treat the vacuum and multiple-excitation loopholes in testing mode entanglement by interference. Our target retains both ordered one- and two-transfer subspaces with arbitrary internal labels. Derive a product bound checked on each physical cut, including unconstrained states outside symmetric support. No claim of priority for a witness made of projectors.
+
+Keep the simple candidate with vectors $(1,1,\pm\sqrt3)/\sqrt5$ on the occupied site or the missing site respectively. Assign scores $1/4$ for alignment, $-1$ for the complementary directions and $-1/2$ for zero or three transfers. Keep this one fixed, even if a numerical optimum is better. Test dephasing by Gaussian launch phase errors, deterministic offsets, link mismatch, loss and maximally mixed noise. Check the earlier wrong first pulse and also loss of any internal-label alignment in the analyzer. Report safety limits with every launch retained. Calibrated three-level registers per site, flagged external levels counted conservatively. Bound unflagged errors in the actual instrument separately.
+
+
+~~~text
+m4089  "W" "anti-W" witness "genuine" tripartite entanglement biseparable mixture complementary phased Dicke projector maximal overlap one two excitations opposite phase signs weighted
+m4090  "tripartite" "W" "anti-W" states entanglement criteria GHZ no-correlation subspace projection witness coefficients robustness
+m4091  genuine multipartite entanglement W state and flipped W opposite phase general projector sum weights biseparability analytical three qubits
+m4092  "fully decomposable" analytic witness arbitrary basis occupation preserving mixture of W states and two excitation opposite coherence number sectors biseparability
+m4093  "entanglement witness" "W states" double excitation single photon orthogonal modes correlations hidden path tensor biseparable norm sum product bound
+m4094  "quantum" entanglement witnesses superselection charge "internal degrees" which time coherence ordered labels mode distinguishability three pulse projector biseparable position of hole
+m4095  "three" "multipartite" entanglement projectors multiple W-states min max biseparable joint support witness arbitrary qudits 2026
+m4096  conditional multipartite entanglement witness genuine robust projector phased W three-body overlap W and Dicke anti-state correlations biseparability
+m4097  "multi-mode" "single-photon" GME witness no assumptions internal label modes paths conditional polarity stored atomic ensembles three partition
+m4098  "genuine multipartite entanglement" excitation subspaces witness spectral norm multiple excitations biseparability single-photon path multi-mode qudits internal occupation
+m4099  "partially distinguishable" witnesses entanglement internal degrees of freedom qudit local vacuum temporal photons phases three qubits Bell biseparable
+m4100  "genuinely entangled" "two-dimensional" W and anti-W subspaces geometric measure projectors overlap 3 qubits
 ~~~
