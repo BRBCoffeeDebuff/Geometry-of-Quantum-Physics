@@ -78,6 +78,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Two ways to pass the same test](Fields/verify.md)** Three aligned votes or one vote plus a singlet pass the same verification and respond differently after a turn. [Proof](Fields/verify-proof.md) · [Figure](Fields/verify.png).
 
+**[Four unknown curves collapse to one](Fields/axes.md)** With a separate angle law for every tag, the two stations' marginal checks plus perfect endpoint tests force a common squared-amplitude rule in this family. [Proof and exceptional heights](Fields/axes-proof.md) · [Figure](Fields/axes.png).
+
 **Start with [What can a shortest path explain?](PhaseGeometry.pdf)** The 12-page research note develops one possible mechanism, tests it on entangled pairs and compares two ways a hidden distance might affect timing. [Related work](RELATED_WORK.md) maps the results to published papers and preprints, including a probability-theory proof of the main converse.
 
 **[Does the geometry simplify the physics?](COMPARISON.md)** This review compares the shortest calculations for the same observable, counts the state coordinates and separates a fixed transfer per cycle from a photon-number measurement.

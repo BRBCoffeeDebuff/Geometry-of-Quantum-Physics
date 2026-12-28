@@ -125,6 +125,11 @@
 * **Counterexample.** Wilce's sharpness and the zero gap in Zhu and Hayashi Eq. 1 identify the issue. Three aligned votes and one vote plus a singlet pass the same alignment test. A turn gives 89.6% versus 80% with no distant dependence of either marginal. [Full patterns](verify-patterns.csv) · [Conditional comparison](verify-counts.csv).
 * **Conditional bounds.** The maximum gap is about 9.62 percentage points for this pair of curves, 38.49 points for arbitrary axially invariant perfect passers, 86.60 for all perfect passers of this test, up to rounding. [Tensor and spectral solver](verify.py) · [Checks](verify-checks.csv) · [Angles](verify-angles.csv) · [Plot](verify_plot.py). Synthetic primary comparison narrowly exceeds its 99% simultaneous band. Both readings are ordinary quantum predictions.
 
+**26V · Four different angle laws, 28 December 2026.** [Reader](axes.md) · [Screen and design from 3b658c2](axes-protocol.md) · [Proof](axes-proof.md) · [Figure](axes.png).
+
+* **Conditional result.** Keep one source and two tag bases. Endpoints, marginal independence and individual axial laws force common tagged record weights at the selected height. No equality with directly prepared waves is needed. Caves et al. Eqs. 4.9–4.11 give the rotation method for one function. [Six-axis check per pair](axes-settings.csv) · [Rational bounds](axes-certificate.csv) · [Angular modes](axes-gram.csv).
+* **Counterexamples and checks.** Nonlinear angle laws pass at squared heights 1/7 and 1/3 under the stated assumptions. A non-axial control preserves both marginals and matched endpoints. [Code](axes.py) · [Joint comparisons](axes-comparison.csv) · [Counts](axes-counts.csv) · [Test](axes-test.csv) · [Plot](axes_plot.py). The primary joint contrast rejects equal-angle response for that toy control. An actual realization and direct preparation equivalence do not follow.
+
 ## Reproduction
 
 From a clean checkout with Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0, Matplotlib 3.10.8 and mpmath 1.3.0. Region checks are deterministic. The light mode check uses the seed recorded above. Keep assertions enabled. Absolute thresholds $10^{-9}$ on kernels and $10^{-11}$ on Fock and mode tests. Bitwise output can depend on the libraries.
@@ -193,7 +198,9 @@ python3 -B Fields/steering.py
 python3 -B Fields/steering_plot.py
 python3 -B Fields/verify.py
 python3 -B Fields/verify_plot.py
+python3 -B Fields/axes.py
+python3 -B Fields/axes_plot.py
 git diff --stat -- Fields
 ~~~
 
-**Next step.** Screen a narrower question using only the tagged preparations. Can independence of both marginals, axial response and direction verification force a two-path probability rule for the tagged trials even if all four angular response functions may differ?
+**Next step.** Screen physical realizations of hidden azimuth under exact collective rotations. Test whether one fixed encoded pair source with a three-spin majority readout can retain the tag geometry and verification and still defeat the axial assumption.
