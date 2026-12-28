@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 30T.** Screen random local costs in the temporal minimum. Calibrate them on well-separated pulses before looking at short intervals. Require unchanged parameters and test both the unconditional first record and the complete two-pulse law. Decide if the calibrated randomness repairs the selection or simply removes the influence of distance.
+**Current assignment — Note 30U.** Screen what any single minimum over a history implies for one-way response. Can local changes of the costs of marks at two times affect later marginals without affecting earlier ones? Check integrability, degeneracies, direct readout and a causal counterexample. Distinguish physically calibrated controls from formal costs.
 
 ## Progress
 
@@ -134,8 +134,9 @@
 | [30Q](Absorption/balance.md) | What funds independent full payments? | Given real half waves and one unit of storage each, one sixth must move per launch in the long run. |
 | [30R](Absorption/histories.md) | Can least-transfer histories look independent? | At most half a bit per launch with unit capacity and no traffic. |
 | [30S](Absorption/routes.md) | Can the shortest transport select the marks? | A later setting can reverse an earlier observable. Forward-only transport picks the stronger arm. |
-| [30T](#from-a-wave-to-a-detector-record) | Can random local costs repair the temporal minimum? | Next |
-| [30U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [30T](Absorption/bias.md) | Do random detector advantages restore independence? | A three-setting inequality survives arbitrary correlations at fixed law. |
+| [30U](#from-a-wave-to-a-detector-record) | Can a single history minimum allow one-way response? | Next |
+| [30V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -374,7 +375,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Seventy-sixth decision, 28 December 2026.** [Giving temporal transport a distance](Absorption/routes.md) fails even when both paths and the whole boundary are available. For every positive time price the specified model fails either a causal marginal check or unequal Born rates. This concerns an observable early record.
 
-**Next assignment, 30T.** Screen random local costs in the temporal minimum. Calibrate them on well-separated pulses before looking at short intervals. Require unchanged parameters and test both the unconditional first record and the complete two-pulse law. Decide if the calibrated randomness repairs the selection or simply removes the influence of distance.
+**Seventy-seventh decision, 28 December 2026.** [Hidden additive costs](Absorption/bias.md) can fit every distant pair but fail on short spacings. Even two distant control numbers can constrain every joint bias distribution that stays fixed. Retire this specific repair.
+
+**Next assignment, 30U.** Screen what any single minimum over a history implies for one-way response. Can local changes of the costs of marks at two times affect later marginals without affecting earlier ones? Check integrability, degeneracies, direct readout and a causal counterexample. Distinguish physically calibrated controls from formal costs.
 
 ## Define what light could minimize
 
@@ -727,6 +730,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[30R · Counting minimum histories](Absorption/histories.md)** relates the physical funding rule to balanced recording codes. It leaves the selection of one history unresolved.
 
 **[30S · Distance across two detector histories](Absorption/routes.md)** imposes conservation on a closed block. If time displacement is cheap it predicts an observable response to a later setting. Reject this rule for a record closed before that setting.
+
+**[30T · Local random advantages](Absorption/bias.md)** constrain repeated outcomes by a three-setting comparison. The assumption that hidden cost distributions stay fixed matters.
 
 ## Decide what survives
 

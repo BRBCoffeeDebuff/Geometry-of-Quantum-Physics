@@ -175,3 +175,11 @@ Run histories.py and histories_plot.py. [Counts](histories-counts.csv) · [Weigh
 **Counterexample and conditional classification.** [Proof and proposed test](routes-proof.md) apply unbalanced transport and signal causality. Cheap temporal exchange between the two lines lets later settings flip an earlier observable. Forward-only settlement gives deterministic stronger-arm wins. The assumed physical fractions, unit payment and effective temporal length are inputs.
 
 Run routes.py and routes_plot.py. [Train matchings](routes-trains.csv) · [Flags](routes-flags.csv) · [Power](routes-test.csv). Rational checks and full linear programs within $10^{-8}$, no random seed. With independently locked first records, fewer than 96 agreements in 128 challenges the primary minimum model. Investigate higher scores as possible apparatus failure. Next check whether calibrated local random biases repair both the early marginal and the full pair law.
+
+## 30T · Local random costs and the order of the marks
+
+28 December 2026 UTC · [Source f25e356](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f25e35628d866807f1894a8d95b3b19ffb395468) · [Frozen comparison 1462245](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/14622456670c07b35eb98eae68a96d893717e566) · [Closest result and search log](bias-protocol.md) · [Finding, derivation and test](bias.md) · [Data](bias-data.csv) · [Solver](bias.py) · [Plot](bias_plot.py)
+
+**Conditional exclusion.** [Proof](bias-proof.md) uses calibration and event inclusion with arbitrary joint hidden costs at fixed law. Two distant controls at 2.25% imply a 4.5% upper bound for the same destination at short distance versus 50% for independent photons. Changing the random cost law breaks the inference. Fully calibrated local costs leave an unconditional dependence of the first answer on the later setting.
+
+Run bias.py and bias_plot.py. [Atoms](bias-atoms.csv) · [All flags](bias-flags.csv) · [Power](bias-test.csv). Seed 3002001, $10^{-8}$ integral tolerance and 99% simultaneous sampling coverage. At least 614 points in 8,192 blocks challenges this fixed-law hypothesis with .02 adverse mean error. Next seek a metric-independent causality check.

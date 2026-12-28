@@ -1,0 +1,5 @@
+event,full_box,atoms,may_short,must_long,violations
+AA,0,225,16,25,0
+BB,0,225,16,25,0
+AA,1,225,16,25,0
+BB,1,225,16,25,0
