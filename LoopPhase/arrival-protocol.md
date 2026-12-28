@@ -50,3 +50,15 @@ m4723  probability guessing computational basis states from environment given fi
 m4724  quantum information disturbance tradeoff state estimation dephasing channel adjacent pulses optimal interference visibility minimum error distinguishability channel paths leakage operational tests uniform phases
 m4725  quantum measurement error tradeoff observable complementary information spread witness disturbance Wootters Zurek path detector phase loss visibility unconditional Englert N-path
 ~~~
+
+## Geometric follow-up after the first fit
+
+The extremum suggested an explicit distance profile. [Jorgenson, Karlsson and Smajlović, J. Math. Anal. Appl.](https://www.sciencedirect.com/science/article/pii/S0022247X24003767), [Proposition 7](https://arxiv.org/abs/2305.00202), compute the discrete-circle resolvent, including more general twisted conditions. Compare the untwisted two-direction kernel with one exponential of the minimum circular distance, fitting each to the same measured error. Keep the named readout fixed. Test sizes 3 through 64 from the original grid. Count any ties and do not interpret a fit as the actual motion of a wave.
+
+First run exposed cancellation at exact zero surviving error when the survival probability was .8. An error of order machine epsilon at a square-root endpoint produced a $3.51\,10^{-8}$ discrepancy. Evaluate squared differences and the norm in discarded modes directly. The position-space optimizer also returned one non-success status. Retain that row and verify the bound separately.
+~~~text
+m4726  cycle graph inverse tridiagonal circulant Green function closed form geometric decay shortest path distance Laplacian periodic lattice two exponentials
+m4727  massive Green function discrete Laplacian on cycle hyperbolic cosine Chebyshev resolvent formula n cycle periodization
+m4728  cyclic symmetric discrimination detector state wave packet minimizing neighboring visibility for fixed central mass cyclic exponential profile optimal uncertainty sharp path detector Green function normalized height nearest path cutoff
+m4729  "The resolvent kernel on the discrete circle" DOI Jorgenson
+~~~
