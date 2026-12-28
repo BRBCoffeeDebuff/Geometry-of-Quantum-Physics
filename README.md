@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [The long ring](Receivers/longring.md) separates one resolved quantum from one in total. An ideal fixed frequency floor permits 82.85% single responses in the limit even as the fraction with just one quantum in the whole wave goes to zero.
+**Current finding** · [An apparent single can be a split pair](Receivers/filter.md). Holding the preparation fixed while losing some power can raise single reports from 50% to 75%. The probability of actually making one quantum has not increased.
 
 | Read the receiver studies | What to look for |
 |---|---|
@@ -29,6 +29,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [32S · What does a finite energy budget do to timing?](Receivers/energygate.md) | At two mean energy steps the restricted electron gives at most three gate widths. A direct single can exceed that at the same mean. |
 | [32T · Could rare vacancies explain an excess in the gate?](Receivers/vacancy.md) | The vacancy probability relative to gate width matters. A prior check can alter timing, even at unchanged energy. |
 | [32U · Does a sure wave quantum survive a long ring?](Receivers/longring.md) | The sure energy vanishes. At a fixed positive floor the best one-resolved rate approaches 82.85%. |
+| [32V · Can selective loss improve the single count?](Receivers/filter.md) | Half collection of slow waves can raise apparent singles from 50% to 75%. This gain vanishes for the optimized upper-frequency range on a long ring. |
 
 | Read the retention studies | What to look for |
 |---|---|

@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 32V.** Screen passive, frequency-dependent collection of the harmonic counts. Check whether a high-pass threshold maximizes the chance of one registered quantum at a fixed input grade, allowing arbitrary independent transmission factors. Seek an exact result, a counterexample or a robust bound.
+**Current assignment — Note 32W.** Screen the purity of a single resolved quantum after tracing over slower waves. Return to the sharp frequency floor. Classify the incident orbitals giving a pure conditional wave, bound the associated unconditional yield and compare with the count optimum. Specify an interference check without hiding missed launches.
 
 ## Progress
 
@@ -188,8 +188,9 @@
 | [32S](Receivers/energygate.md) | What does a finite energy budget do to timing? | At two mean energy steps the restricted electron gives at most three gate widths. A direct single can exceed that at the same mean. |
 | [32T](Receivers/vacancy.md) | Could rare vacancies explain an excess in the gate? | The vacancy probability relative to gate width matters. A prior check can alter timing, even at unchanged energy. |
 | [32U](Receivers/longring.md) | Does a sure wave quantum survive a long ring? | The sure energy vanishes. At a fixed positive floor the best one-resolved rate approaches 82.85%. |
-| [32V](#from-a-wave-to-a-detector-record) | Can selective loss improve the single count? | Next |
-| [32W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [32V](Receivers/filter.md) | Can selective loss improve the single count? | Half collection of slow waves can raise apparent singles from 50% to 75%. This gain vanishes for the optimized upper-frequency range on a long ring. |
+| [32W](#from-a-wave-to-a-detector-record) | When does one resolved quantum have a definite shape? | Next |
+| [32X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -562,7 +563,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **One hundred and thirtieth decision, 28 December 2026.** [Counting only fast waves](Receivers/longring.md) maps the threshold exactly to permutation cycles. A single resolved count can hide many slow quanta. The sharp threshold optimum has an exact discrete rule.
 
-**Next assignment, 32V.** Screen passive, frequency-dependent collection of the harmonic counts. Check whether a high-pass threshold maximizes the chance of one registered quantum at a fixed input grade, allowing arbitrary independent transmission factors. Seek an exact result, a counterexample or a robust bound.
+**One hundred and thirty-first decision, 28 December 2026.** [Passive collection](Receivers/filter.md) changes single reports without changing the preparation. Frequency thresholds with one partially open edge are optimal if at most two detected quanta fit. The unrestricted optimum is unresolved.
+
+**Next assignment, 32W.** Screen the purity of a single resolved quantum after tracing over slower waves. Return to the sharp frequency floor. Classify the incident orbitals giving a pure conditional wave, bound the associated unconditional yield and compare with the count optimum. Specify an interference check without hiding missed launches.
 
 ## Define what light could minimize
 
@@ -1023,6 +1026,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[32T · Checking a vacancy](Receivers/vacancy.md)** · A binary measurement of the initial occupations can change timing. At fixed mean energy, use an error tolerance relative to the gate width.
 
 **[32U · A long ring](Receivers/longring.md)** · The certain quantum goes soft. Perfect counting above a positive floor has a different maximum, calculable by a shuffle of numbered cards.
+
+**[32V · Counting through loss](Receivers/filter.md)** · Passive loss can improve one-count probability. A number-resolving counter and a binary counter can report opposite trends. Full-band filter optimization remains open.
 
 ## Decide what survives
 

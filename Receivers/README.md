@@ -184,3 +184,11 @@ Run vacancy.py and vacancy_plot.py. [Hops](vacancy-hops.csv), [time resolution](
 [Proof and ties](longring-proof.md). Schneider et al. Eq. (3), Ford Theorems 1.1–1.2 and Finch pp. 1–2 give the prior laws. The optimal visible single approaches .8284995 at an energy ratio $1+\sqrt e$. The true single at that energy disappears. The distinction requires a sharp threshold with perfect collection above it.
 
 Run longring.py and longring_plot.py. [Enumeration](longring-enum.csv) tolerance $10^{-10}$, [sizes](longring-step.csv), [limit](longring-limit.csv), [sample](longring-test.csv) seed 3221000. At first resolved index 64 reject above .8885115 with .02 upward bias and 2,048 resets. Next vary passive collection.
+
+## 32V · Can passive loss improve the one-count rate?
+
+28 December 2026 UTC · [Source 4668287](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/466828710f193f7feb7063c4b715c3759a48b7cf) · [Frozen comparison d8442dc](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d8442dcac49998b1591f1a8e579d161c77430dd0) · [Closest result and search log](filter-protocol.md) · [Finding, derivation and test](filter.md) · [Data](filter-data.csv) · [Solver](filter.py) · [Plot](filter_plot.py)
+
+[Proof](filter-proof.md). Ford Theorems 1.1–1.2 give the generating function and cycle law. At two steps, losing half the fundamental power raises apparent singles from .50 to .75. For modes above one third of the available energy, a threshold with one partial edge is optimal and its gain vanishes at large grade. A general upper bound excludes certainty. The unrestricted sharp maximum is unresolved.
+
+Run filter.py and filter_plot.py. Seed 3222000, [partition and derivative checks](filter-check.csv) to $10^{-8}$. [Optimization](filter-opt.csv) and [synthetic test](filter-test.csv). A contrast above .12 rejects equality with .025 bias and 1,024 launches per arm. Next ask whether the single has a definite temporal mode.
