@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 30H.** Screen dispersion cancellation, mixed-state discrimination and time measurements with a quantum reference. Keep one stationary reader and let the pulse acquire an unknown quadratic spectral phase during flight. Demand a correct label or blank for every coefficient in an interval. Compare discrete and continuous clock preparations, and distinguish a continuum of possible dispersions from a finite calibration grid. Keep the same arrival delay, sharp payment and all energy stores.
+**Current assignment — Note 30I.** Screen finite frequency combs, approximate dispersion cancellation and resource bounds. Try rounding the mirrored frequencies to a finite clock ladder while preserving every total energy exactly. Bound the number of initial levels needed for a fixed signed score over a bounded range of unknown quadratic phases. Separate clock size, energy span, residual energy and unresolved memory.
 
 ## Progress
 
@@ -122,8 +122,9 @@
 | [30E](Absorption/span.md) | Which clock best reads a flat band? | Through half a bandwidth two levels suffice. Beyond it three can beat every pair. |
 | [30F](Absorption/split.md) | Can a finite clock win exactly above half a bandwidth? | None wins from just over half through one bandwidth. At 0.75, 257 levels come within 10 reports per million. |
 | [30G](Absorption/roll.md) | Do rounded spectral edges still require a continuous clock component? | No. At fixed orthogonal delay a full raised cosine needs exactly three energies in the tested range. |
-| [30H](#from-a-wave-to-a-detector-record) | Can the surface read arrival time without knowing the dispersion? | Next |
-| [30I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [30H](Absorption/chirp.md) | Can the surface read arrival time without knowing the dispersion? | Mirrored frequency offsets can reject an even phase. A purely discrete clock cannot guarantee zero mistakes over an interval and still answer. |
+| [30I](#from-a-wave-to-a-detector-record) | How closely can a finite clock imitate perfect dispersion cancellation? | Next |
+| [30J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -332,7 +333,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Sixty-fourth decision, 28 December 2026.** [Changing the pulse shape](Absorption/roll.md) reverses the claim about an exact optimum on discrete energies. A calibrated three-level reference suffices at span .75. The spectrum is twice as wide at the same mean and delay. The shape and reference coherence are separate resources.
 
-**Next assignment, 30H.** Screen dispersion cancellation, mixed-state discrimination and time measurements with a quantum reference. Keep one stationary reader and let the pulse acquire an unknown quadratic spectral phase during flight. Demand a correct label or blank for every coefficient in an interval. Compare discrete and continuous clock preparations, and distinguish a continuum of possible dispersions from a finite calibration grid. Keep the same arrival delay, sharp payment and all energy stores.
+**Sixty-fifth decision, 28 December 2026.** [An unknown quadratic phase](Absorption/chirp.md) makes equal and opposite frequency offsets the surviving comparison. A continuous part of the initial clock suffices with coherent preparation and appropriate memory. Purely singular energy support fails for an exactly error-free interval guarantee. The result changes if mistakes are permitted.
+
+**Next assignment, 30I.** Screen finite frequency combs, approximate dispersion cancellation and resource bounds. Try rounding the mirrored frequencies to a finite clock ladder while preserving every total energy exactly. Bound the number of initial levels needed for a fixed signed score over a bounded range of unknown quadratic phases. Separate clock size, energy span, residual energy and unresolved memory.
 
 ## Define what light could minimize
 
@@ -661,6 +664,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[30F · What finiteness costs](Absorption/split.md)** separates exact attainment from experimental resolution. No finite or purely atomic preparation is optimal in the proven interval. The 257-site design at three quarters of a bandwidth leaves less than ten additional reports per million launches available even to an unrestricted clock. A physically finite test would require an independent bound on the resources allowed.
 
 **[30G · The edge matters](Absorption/roll.md)** uses standard Nyquist shaping and a continuous inequality to compare clocks. A rounded pulse can favor a finite preparation even where the same arrival times with a flat spectrum exclude it. The sharp energy payment was specified separately.
+
+**[30H · An unknown path](Absorption/chirp.md)** distinguishes a reference with real energy density from a countable spectrum under an ideal zero-error guarantee. The finite experiment can only test specific reference restrictions. Ordinary coherent interference accounts for the even-phase cancellation.
 
 ## Decide what survives
 

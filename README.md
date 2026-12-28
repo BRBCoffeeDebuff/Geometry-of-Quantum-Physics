@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Three clock energies suffice for a rounded pulse](Absorption/roll.md) · At a fixed delay and clock span the optimum changes from about 58.22% to 66.00% correct with no mistakes. The rounded signal occupies twice the bandwidth.
+**Current finding** · [An unknown path changes which clock can work](Absorption/chirp.md) · Comparing colors equally far above and below the carrier removes an unknown quadratic phase. Even a small uncalibrated distortion can turn some formerly correct labels into errors.
 
 | Read the absorption studies | What to look for |
 |---|---|
@@ -15,6 +15,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [30E · Which clock best reads a flat band?](Absorption/span.md) | Through half a bandwidth two levels suffice. Beyond it three can beat every pair. |
 | [30F · Can a finite clock win exactly above half a bandwidth?](Absorption/split.md) | None wins from just over half through one bandwidth. At 0.75, 257 levels come within 10 reports per million. |
 | [30G · Do rounded spectral edges still require a continuous clock component?](Absorption/roll.md) | No. At fixed orthogonal delay a full raised cosine needs exactly three energies in the tested range. |
+| [30H · Can the surface read arrival time without knowing the dispersion?](Absorption/chirp.md) | Mirrored frequency offsets can reject an even phase. A purely discrete clock cannot guarantee zero mistakes over an interval and still answer. |
 
 | Read the phase and energy studies | What to look for |
 |---|---|
