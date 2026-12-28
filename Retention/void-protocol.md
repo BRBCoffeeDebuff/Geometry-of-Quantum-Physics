@@ -46,3 +46,15 @@ n6552  conditional law given all points lie in subinterval invariance scaling or
 n6553  point process probability empty interval scales multiplicative self similarity persistence probability void intervals stationary point process random fractal β log periodic multiplicative half scaling circle
 n6554  fundamental limits 2503.17480 photon number statistics multiplexed on off detectors published DOI 0502060 experimental reconstruction of photon statistics without counting photons DOI
 ~~~
+
+## Follow-up screen on correlated pairs
+
+Before testing the low-survival branch, compare [Demers and Young, *Escape rates and conditionally invariant measures*](https://math.nyu.edu/~lsy/papers/holes.pdf), Eq. (2) and the geometric construction following it on p. 4. A distribution can reproduce itself after losing mass. Geometric weights on successive inverse images are prior. The question here is whether this can coexist with a uniform origin and exactly two distinct marks, with a specified half survival. Compare a dyadic family to independent two and three arrivals, including the case of identical half rates. Check exact finite levels and a geometric mixture at half rate one eighth. No new rejection tests.
+
+~~~text
+n6555  cyclically exchangeable points on circle conditional both points in semicircle distribution invariant under doubling conditioned half restart fixed point distribution dyadic spacing
+n6556  stationary point process conditional given all points in half rescale restriction fixed point binomial conditional self similarity thinning uniform order statistics Cantor discrete measures
+n6557  tent map inverse branches killed Markov geometric stopping conditional invariant measures dyadic pairs full doubling map dyadic rational points gaps conditionally invariant measures atomic holes
+n6558  conditioning two random uniform points inside interval scaled stationary circle characterization conditional truncation independence homogeneous conditional measures two points 1/2 probability order statistics
+n6559  stationary point process self-similar void probability arcs functional equation F(x/2) F(x) maximum likelihood power-law distribution multiplicative circle arcs
+~~~
