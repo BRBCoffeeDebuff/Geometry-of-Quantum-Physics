@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A phase that every pair misses](Recoil/hidden.md). Three sources pass a common receiver. In a calculated example even complete information about every pair misses a phase. One extra bit makes the [interference visible](Recoil/hidden.png). A boundary storing only counts and pair states loses this information. The model still assumes quantum probabilities and a unit of action. [What to retain](Recoil/README.md#what-to-retain)
+**Current finding** · [A phase that every pair misses](Recoil/hidden.md). Three resonant pulses can hide a phase from every pair of outputs. One extra bit reveals the interference. [Changing to the proposed sweep](Recoil/sweep.md) makes the same entanglement test fail at every duration. Both results assume quantum probabilities and a unit of action. [What to retain](Recoil/README.md#what-to-retain)
 
 | Read the receiver studies | What to look for |
 |---|---|
@@ -17,6 +17,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [28G · Can a noisy measurement certify three-party entanglement?](Recoil/robust.md) | A joint analyzer with three scores rules out any mixture of cuts in the model. It needs calibrated coherent gates. |
 | [28H · What can pairwise boundary fringes recover?](Recoil/boundary.md) | One exchange check can fix the joint reading for the chosen pulses. At balance even all pair data can fail. |
 | [28I · Can the actual pulses hide a phase from every pair?](Recoil/hidden.md) | Yes for resonant oscillators. One extra bit recovers a fringe invisible to every pair. |
+| [28J · Can the sweep hide a phase and certify it with this analyzer?](Recoil/sweep.md) | No. The score stays below −.010 even without requiring pair invisibility. |
 
 **[Holography is now a core research question](RESEARCH_PLAN.md#holography-as-a-core-geometric-question)** · [The first optical test](WaveHistory/hologram.md) shows how four phase steps reveal the direction of a wave while leaving the individual beam powers uncertain. [A pulse in a fixed time window](WaveHistory/window.md) tests the connection between geometry, energy and information. [A temporal scan](WaveHistory/comb.md) can conceal the first arrival of light. [A small quantum code](WaveHistory/edges.md) distinguishes remembering the time from preserving the phase.
 
