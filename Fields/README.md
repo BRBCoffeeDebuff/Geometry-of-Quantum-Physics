@@ -135,6 +135,11 @@
 * **Conditional quantum theorem.** At a nonzero interior height, four perfect tests force any fixed deterministic qubit channel followed by collective odd-spin majority to act as one spin for that readout. D'Ariano and Macchiavello Eqs. 23–25 use the related weight shift for continuous phase covariance. Here discrete support and normalization suffice. [Sector test](majority-sectors.csv) · [Full tensor test](majority-full.csv) · [Code](majority.py) · [Plot](majority_plot.py).
 * **Failures.** Five spins at height zero give a [30.13-point conditional gap](majority-five.csv). [All launches](majority-counts.csv) · [Primary interval](majority-test.csv). With an unbounded number of spins even [ignoring the input](majority-size.csv) can pass to arbitrary precision at the original height. At three spins the [certified gap](majority-gap.csv) gives a square-root bound, with the [power necessary](majority-small.csv). All of this uses standard quantum theory.
 
+**26X · A size-independent calibration, 28 December 2026.** [Physical picture](sphere.md) · [Protocol from 3d4e0c4](sphere-protocol.md) · [Proof](sphere-proof.md) · [Figure](sphere.png).
+
+* **Conditional sharp bound.** With one trusted singlet, a fixed quantum channel and an odd majority, [81 weighted axes](sphere-axes.csv) detect at least one sixth of the weight outside ideal spin-half transmission in the mean. An invariant three-spin channel saturates every matched-axis scheme. Chen, Li and Zhu Theorem 3 treats bounded spin with a different projector. [Polynomial](sphere-polynomial.csv) · [Rational inequalities](sphere-certificate.csv) · [Failed orders](sphere-attempts.csv) · [Code](sphere_certificate.py).
+* **Checks and cost.** A [25-axis failure](sphere-gaps.csv) is physically attainable. Both poles require additional preparations. [Sign counts](sphere-by-axis.csv) · [Two upper limits](sphere-counts.csv) · [Crossed axes](sphere-local.csv) · [Matrix and simulation code](sphere.py) · [Plot](sphere_plot.py). Seed 262400. The ideal simulation excludes 10% outside weight at simultaneous 99% confidence with an assumed 0.001 bias budget. This is a calibration within quantum mechanics.
+
 ## Reproduction
 
 From a clean checkout with Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0, Matplotlib 3.10.8 and mpmath 1.3.0. Region checks are deterministic. The light mode check uses the seed recorded above. Keep assertions enabled. Absolute thresholds $10^{-9}$ on kernels and $10^{-11}$ on Fock and mode tests. Bitwise output can depend on the libraries.
@@ -207,7 +212,10 @@ python3 -B Fields/axes.py
 python3 -B Fields/axes_plot.py
 python3 -B Fields/majority.py
 python3 -B Fields/majority_plot.py
+python3 -B Fields/sphere_certificate.py
+python3 -B Fields/sphere.py
+python3 -B Fields/sphere_plot.py
 git diff --stat -- Fields
 ~~~
 
-**Next step.** Screen size-independent tests of an unknown collective majority receiver. Compare isotropic calibration with finite direction sets and state exactly what new source operations are needed.
+**Next step.** Screen how tightly this mean can control a single probability when input and readout axes differ. Separate coherent rotations from mixing and escape into higher spins.

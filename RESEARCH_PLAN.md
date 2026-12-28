@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 26X.** Can a better choice of test directions bound a collective receiver's error independently of the number of spins? Screen isotropic calibration, finite frames and explicit high-spin failures. State the cost in available source operations.
+**Current assignment — Note 26Y.** What is the largest error in one probability compatible with the matched average? Compare coherent rotations, ordinary noise and leakage into arbitrary higher spins.
 
 ## Progress
 
@@ -51,8 +51,9 @@
 | [26U](Fields/verify.md) | Does a matching verification determine every subsequent response? | No. Explicit three-spin counterexample with both marginal checks and exact bounds. |
 | [26V](Fields/axes.md) | Can the tagged records be predicted without a direct comparison? | Conditional four-function theorem with angular exceptions and a finite tag check. |
 | [26W](Fields/majority.md) | Can real collective rotations hide an extra direction? | Exact channel restriction at interior heights. Five-spin equatorial failure. No uniform bound in size. |
-| [26X](#extend-the-same-rules-beyond-light) | Which calibrations control arbitrary receiver sizes? | Next |
-| [26Y onward](#extend-the-same-rules-beyond-light) | Which readout and dynamical premises remain independent? | Planned |
+| [26X](Fields/sphere.md) | Which calibrations control arbitrary receiver sizes? | 81 weighted axes attain the best possible bound on outside weight. |
+| [26Y](#extend-the-same-rules-beyond-light) | What can one probability still hide? | Next |
+| [26Z onward](#extend-the-same-rules-beyond-light) | Which readout and dynamical premises remain independent? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -283,6 +284,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[26V · Conditional angle laws](Fields/axes.md)** For the specified source geometry, four different axial functions suffice to force a common tagged law. This removes the direct-preparation identification. A counterexample in the larger class of arbitrary joint tables retains both local marginals. Seek a physical realization or exclusion of that loophole.
 
 **[26W · Collective rotations](Fields/majority.md)** A fixed deterministic quantum channel ties the four tests together. Odd-spin majority is forced into the spin-half sector at nonzero interior height under perfect verification, but approximate verification is unsafe without a size bound. The operational theorem in 26V cannot use this as an independent derivation of the quantum premises.
+
+**[26X · Cover the sphere](Fields/sphere.md)** One finite set of matched directions reaches the sharp isotropic bound on the weight outside ideal transmission. The argument uses the ordinary quantum channel formalism and a trusted two-pole preparation. The 25-axis candidate falls short.
 
 ## Decide what survives
 
