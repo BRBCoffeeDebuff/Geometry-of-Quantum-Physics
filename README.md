@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [How often can one quantum arrive inside a short gate?](Receivers/arc.md) A chosen sixteenth of a period can capture about 17.74% of launches from the no-hole electron source. An analytic cap of 19.4% holds for every covariant clock with correct number readout. A different source can exceed it.
+**Current finding** · [Two sources with the same mean energy](Receivers/energygate.md) can have different timing limits. In a 1/32 gate the no-vacancy electron stays below 9.375%. A directly prepared single gives 19.52% in the model. The clock and quantum ladder remain assumptions.
 
 | Read the receiver studies | What to look for |
 |---|---|
@@ -26,6 +26,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [32P · Does one clean electron supply one wave quantum?](Receivers/ripples.md) | The two voltage drives have identical density counts. One quantum has probability at most 1/e. |
 | [32Q · Which electron could make one wave quantum?](Receivers/orbital.md) | One rung above the charged ground state guarantees one. Its time distribution is uniform. |
 | [32R · How well can one wave quantum be timed?](Receivers/arc.md) | A 1/16 gate catches at most 19.4% of launches from this electron source. The calculated optimum is 17.74%. |
+| [32S · What does a finite energy budget do to timing?](Receivers/energygate.md) | At two mean energy steps the restricted electron gives at most three gate widths. A direct single can exceed that at the same mean. |
 
 | Read the retention studies | What to look for |
 |---|---|

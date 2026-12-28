@@ -160,3 +160,11 @@ Run orbital.py and orbital_plot.py. Seed 3217000, tolerance $10^{-8}$. [Hops and
 [Proof](arc-proof.md). Schneider et al. Eq. (3), Arcozzi et al. §2.3, Grebenkov (3.15)–(3.17) and Busch et al. (1)–(4). The exact positive-frequency restriction operator bounds all covariant clocks with faithful number selection. A three-term expansion isolates the imaginary contribution. At 1/16 numerics give 17.74%, with an analytic ceiling below 19.4% per launch under the no-hole source assumption.
 
 Run arc.py and arc_plot.py. Seed 3218000. [Harmonics](arc-spectrum.csv), [cells](arc-time.csv), [narrow gates](arc-asymptotic.csv), [Gram controls](arc-readout.csv), tolerance $2\times10^{-5}$. [Synthetic test](arc-test.csv) rejects above .254 with .02 bias and 2,048 launches. Next impose a uniform bound on the mean input energy.
+
+## 32S · Do two sources buy the same timing for the same mean energy?
+
+28 December 2026 UTC · [Source 0ac8a4f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/0ac8a4f48439be990ba30736d5bed45473cfa5c4) · [Frozen comparison eff4a89](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/eff4a890d49dc848df8f31740c66bceca3dee0b2) · [Closest result and search log](energygate-protocol.md) · [Finding, derivation and test](energygate.md) · [Data](energygate-data.csv) · [Solver](energygate.py) · [Plot](energygate_plot.py)
+
+[Proof](energygate-proof.md). Ilyin et al. Theorem 2.1 and the critical torus expansion (3.15) supply the methods. The low-budget optimum uses the silent charged state. At two steps, the no-vacancy source gives at most three gate widths in probability. A directly prepared single has no uniform ratio bound at the same mean. [Exploratory question](energygate-extension-protocol.md) at [bb3ca82](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/bb3ca82d82e35d0ec07c18be3cc895730a135d8f) fixes the higher-order comparison after the first control.
+
+Run energygate.py and energygate_plot.py. Seed 3219000. [Optimization](energygate-search.csv), [widths](energygate-step.csv), [control](energygate-direct.csv), [refinement](energygate-extension.csv). Tolerance $10^{-7}$. [Synthetic test](energygate-test.csv) rejects above .13 with .01 upward error and 4,096 launches. Account for vacancies next.

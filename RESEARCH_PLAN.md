@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 32S.** Screen sharp periodic interpolation and effective resolution at fixed mean energy. Test whether a uniform mean electron-energy budget removes the logarithmic gain for narrow time gates. Find sharp coefficients and optimizing input cost, including the silent ground state and arbitrary mixtures.
+**Current assignment — Note 32T.** Screen stability of probabilities under small subspace leakage. Bound the timing change from rare vacancies, distinguish coherent contamination from a classical mixture and ask whether a shrinking vacancy rate can sustain a growing timing advantage at fixed mean energy. Keep finite gates and controls explicit.
 
 ## Progress
 
@@ -185,8 +185,9 @@
 | [32P](Receivers/ripples.md) | Does one clean electron supply one wave quantum? | The two voltage drives have identical density counts. One quantum has probability at most 1/e. |
 | [32Q](Receivers/orbital.md) | Which electron could make one wave quantum? | One rung above the charged ground state guarantees one. Its time distribution is uniform. |
 | [32R](Receivers/arc.md) | How well can one wave quantum be timed? | A 1/16 gate catches at most 19.4% of launches from this electron source. The calculated optimum is 17.74%. |
-| [32S](#from-a-wave-to-a-detector-record) | What does a finite source budget do to timing? | Next |
-| [32T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [32S](Receivers/energygate.md) | What does a finite energy budget do to timing? | At two mean energy steps the restricted electron gives at most three gate widths. A direct single can exceed that at the same mean. |
+| [32T](#from-a-wave-to-a-detector-record) | Could rare vacancies explain an excess in the gate? | Next |
+| [32U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -553,7 +554,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **One hundred and twenty-seventh decision, 28 December 2026.** [A small arc](Receivers/arc.md) on a disk measures the chance of one quantum and a time mark. Coherent positive frequencies give a logarithmic short-gate enhancement. The full bound survives any covariant clock faithful to the single sector.
 
-**Next assignment, 32S.** Screen sharp periodic interpolation and effective resolution at fixed mean energy. Test whether a uniform mean electron-energy budget removes the logarithmic gain for narrow time gates. Find sharp coefficients and optimizing input cost, including the silent ground state and arbitrary mixtures.
+**One hundred and twenty-eighth decision, 28 December 2026.** [Equal mean energy](Receivers/energygate.md) leaves a sharp difference between an added electron and a directly prepared wave quantum. Large fluctuations in the latter allow higher timing peaks. A low budget can favor silence.
+
+**Next assignment, 32T.** Screen stability of probabilities under small subspace leakage. Bound the timing change from rare vacancies, distinguish coherent contamination from a classical mixture and ask whether a shrinking vacancy rate can sustain a growing timing advantage at fixed mean energy. Keep finite gates and controls explicit.
 
 ## Define what light could minimize
 
@@ -1008,6 +1011,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[32Q · A sure quantum](Receivers/orbital.md)** · One clean electron at a special energy converts exactly under an ideal swap. Every other no-hole orbital has a smaller one-quantum probability. The sure quantum is monochromatic.
 
 **[32R · Timing a quantum](Receivers/arc.md)** · Weighting each harmonic by the allowed electron overlap turns the time gate into a logarithmic kernel. The best per-launch probability inside a narrow gate falls as its width times the logarithm of its inverse.
+
+**[32S · Energy budgets](Receivers/energygate.md)** · The restricted electron and a direct wave have different timing costs at the same mean energy. The direct construction pays in energy variance.
 
 ## Decide what survives
 
