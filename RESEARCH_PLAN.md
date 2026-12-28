@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 32N.** Return to holography and the action unit. Screen electromagnetic memory, compact phase, soft radiation and large gauge transformations before extending the model. For a specified finite aperture and clock, determine whether the same boundary phase change can accompany different radiated energies or actions. Separate a measured memory, charge or winding from a quantum normalization. Identify precisely the role of sources, zero modes, detector bandwidth and any infrared cutoff. Compare the shortest Maxwell and quantum accounts before adding a temporal metric.
+**Current assignment — Note 32O.** Screen voltage pulses on an ideal single electronic channel, minimal excitations and phase winding. Test when one turn guarantees a net charge, exactly one excitation or a definite wave action. Locate the filling, readout and units. Keep empty states and finite lower edges as controls. Compare two pulses with the same winding.
 
 ## Progress
 
@@ -180,8 +180,9 @@
 | [32K](Receivers/deadline.md) | When does an earlier choice cost a later phase? | Early phase loss or a brightest final pad gives a sharp combined ceiling of 1.5. Coherent labels can evade it. |
 | [32L](Receivers/returngap.md) | How much light must miss the return? | A known distance bound gives 15.85% per blue winner in the selected test. A return meter reporting just the brightest exit can hide it all. |
 | [32M](Receivers/fan.md) | Can counts test the same final rule on both settings? | Yes. Divide the matched return and rotate the other two exits. A photon has 54% ideal success versus a 50% ceiling. |
-| [32N](#from-a-wave-to-a-detector-record) | Can a permanent electromagnetic phase change fix one action unit? | Next |
-| [32O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [32N](Receivers/memory.md) | Can a boundary kick fix the radiated action? | Even with matched clock moments and angular energy, two charge histories give different spectra and full actions after braking. |
+| [32O](#from-a-wave-to-a-detector-record) | When can one phase turn carry exactly one electron? | Next |
+| [32P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -536,7 +537,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 32M.** A perpendicular to a plane gives a reusable answer about what a surface can distinguish. Turning two exits exposes energy that winner counts would hide. These are geometric simplifications of the comparison. For the actual photon prediction the conventional calculation is still shorter. The timing question cannot be settled from an invisible label, the payment was assumed, and the boundary tests show no new physics of spacetime. Set aside final energy minimization. Check whether a lasting electromagnetic change visible at a surface carries enough information to fix the action.
 
-**Next assignment, 32N.** Return to holography and the action unit. Screen electromagnetic memory, compact phase, soft radiation and large gauge transformations before extending the model. For a specified finite aperture and clock, determine whether the same boundary phase change can accompany different radiated energies or actions. Separate a measured memory, charge or winding from a quantum normalization. Identify precisely the role of sources, zero modes, detector bandwidth and any infrared cutoff. Compare the shortest Maxwell and quantum accounts before adding a temporal metric.
+**One hundred and twenty-third decision, 28 December 2026.** [Memory and color](Receivers/memory.md) agree on the boundary kick but separate action from energy. The ordinary electric loop already needs a phase calibration. Preserve the [all-angle sign check](Receivers/memory-sky.md) and move to a material realization of a phase winding.
+
+**Next assignment, 32O.** Screen voltage pulses on an ideal single electronic channel, minimal excitations and phase winding. Test when one turn guarantees a net charge, exactly one excitation or a definite wave action. Locate the filling, readout and units. Keep empty states and finite lower edges as controls. Compare two pulses with the same winding.
 
 ## Define what light could minimize
 
@@ -981,6 +984,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[32L · Energy missing at a return](Receivers/returngap.md)** The shortest movement that changes a winning label gives a sharp wrong-exit energy. Ordinary winner counts lose that information. A calibrated inverse or a different apparatus is needed.
 
 **[32M · Two ways of counting](Receivers/fan.md)** With arbitrary hidden energy distributions at a common three-path surface the optimized comparison still excludes the brightest-pad rule under controlled auxiliary inputs. Stop varying that rule. Investigate the origin of the amount transferred.
+
+**[32N · Memory and a finite photon action](Receivers/memory.md)** Four accelerations and a common brake show that a permanent kick, first time moment, endpoints and angular energy do not determine the radiative action. The full time-resolved wave contains more information.
 
 ## Decide what survives
 
