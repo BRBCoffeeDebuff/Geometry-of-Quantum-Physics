@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 30N.** Screen anticorrelated thresholds, contextuality on a triangle, graph cuts and loss. Keep classical wave intensities at the detector input and allow arbitrary common randomness, with no carrier of a chosen route. Can independent local decisions using only the local field reproduce one exclusive click for every split? Compare two ports, then randomly illuminate just two of three or more identical locations. Give an efficiency threshold and state how hidden context, dark events or missed records could break it.
+**Current assignment — Note 30O.** Screen optical mode randomization and optical attenuation as a way to conceal the chosen partner. Can independent secret rotations suppress tags in a bounded family of incident modes even for discontinuous detector laws? Try a private attenuator for small total-intensity differences. Compare mean power loss with the usable four-site gap and break the model with finite or leaked controls.
 
 ## Progress
 
@@ -128,8 +128,9 @@
 | [30K](Absorption/width.md) | Can a narrow spread in payment hide the missing states? | Yes. With a relative time gate there is a cost in the product of energy width and time window. |
 | [30L](Absorption/lamps.md) | Can local responses explain exclusive reports without assuming them? | Yes, given one excitation, silence on vacuum and perfect response. Shared preparation can double the independent coincidence ceiling with imperfect responses. |
 | [30M](Absorption/triple.md) | Can a few changes of basis test the single-excitation premise? | Three perpendicular analyzer axes suffice under calibrated threshold counting. Any two can miss a pair. |
-| [30N](#from-a-wave-to-a-detector-record) | Can local decisions on continuous waves reproduce exclusive counts? | Next |
-| [30O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [30N](Absorption/locality.md) | Can local decisions on continuous waves reproduce exclusive counts? | Exactly on every split when the efficiencies sum to at most two. Tiny hidden delays can defeat the premise. |
+| [30O](#from-a-wave-to-a-detector-record) | Can a local optical operation erase which-pair tags while retaining the gap? | Next |
+| [30P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -354,7 +355,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Seventieth decision, 28 December 2026.** [Three settings](Absorption/triple.md) test the supplied number law with two unknown input ports and a characterized threshold instrument. A classical independent Poisson readout fails the worked example. Allowing other detector laws is an important remaining challenge.
 
-**Next assignment, 30N.** Screen anticorrelated thresholds, contextuality on a triangle, graph cuts and loss. Keep classical wave intensities at the detector input and allow arbitrary common randomness, with no carrier of a chosen route. Can independent local decisions using only the local field reproduce one exclusive click for every split? Compare two ports, then randomly illuminate just two of three or more identical locations. Give an efficiency threshold and state how hidden context, dark events or missed records could break it.
+**Seventy-first decision, 28 December 2026.** [Local wave comparisons](Absorption/locality.md) reproduce every two-port record with one complementary threshold pair. Across more ports there is an exact loss threshold. A hidden time tag defeats a check of marginal histograms. Additional local information must be controlled.
+
+**Next assignment, 30O.** Screen optical mode randomization and optical attenuation as a way to conceal the chosen partner. Can independent secret rotations suppress tags in a bounded family of incident modes even for discontinuous detector laws? Try a private attenuator for small total-intensity differences. Compare mean power loss with the usable four-site gap and break the model with finite or leaked controls.
 
 ## Define what light could minimize
 
@@ -695,6 +698,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[30L · Two local lamps](Absorption/lamps.md)** allows four possible records and proves a sharp bound from vacuum and one-excitation calibrations. Exclusivity at ideal response is conditional on the input number. A common switch can mimic the largest allowed coincidence rate, while joint probe measurements can reveal additional resources.
 
 **[30M · Three settings](Absorption/triple.md)** makes a two-path count assumption testable within the usual optical detector model. Three axes minimize the largest risk of a hidden pair. The statement changes if modes are missed or the input learns the chosen axis.
+
+**[30N · Local wave decisions](Absorption/locality.md)** exposes the difference between unchanged local statistics and a fixed local response to identical input. Shared thresholds suffice at low efficiency. A tiny tag can simulate a perfect result if the station can identify the partner.
 
 ## Decide what survives
 

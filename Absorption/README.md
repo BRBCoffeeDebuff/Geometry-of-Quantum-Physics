@@ -127,3 +127,11 @@ Run lamps.py then lamps_plot.py. [Four records](lamps-records.csv) · [Recovery 
 **Conditional count benchmark.** [Proof](triple-proof.md) combines the established two-copy geometry and threshold counting with a two-port test. One or two active bases miss a physical pair. Three orthogonal analyzer axes give the best minimum double rate. The loss curve of Sekatski et al. Eq. (62) bounds the weaker score for arbitrary numbers. The input number description and detector model are assumed.
 
 Run triple.py then triple_plot.py. [Calibrated inference](triple-infer.csv) · [Loss check](triple-loss.csv) · [Blind-mode and setting controls](triple-break.csv) · [Power](triple-cost.csv). Seed 3001301. Probability tolerance $10^{-9}$ and optimization target $10^{-6}$. At efficiency .8 a signed sum at least 45,000 over 65,536 trials challenges at most .8 one-photon weight under .005 mean bias. Next compare local responses to continuous wave fractions.
+
+## 30N · Local field responses with shared randomness
+
+28 December 2026 UTC · [Source acd7511](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/acd7511c73eab612b3e21ef389e7d5e7cc0d0b5c) · [Frozen comparison 5149643](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5149643253ab6be1fa4392ba72406bf158a1bc0a) · [Closest result and search log](locality-protocol.md) · [Finding, derivation and test](locality.md) · [Data](locality-data.csv) · [Solver](locality.py) · [Plot](locality_plot.py)
+
+**Sharp conditional classification and failed isolation check.** [Proof](locality-proof.md) applies the known triangle obstruction, pair counting and fixed-size sampling. A local field response can imitate every imperfect single report exactly if and only if the efficiencies sum to at most two. It may exploit arbitrary prior shared randomness. Hidden partner information breaks the premise even with unchanged timing histograms.
+
+Run locality.py then locality_plot.py. [Exact areas and sampling](locality-splits.csv) · [Records and controls](locality-records.csv) · [Power](locality-cost.csv). Seeds 3001401 and 3001402. Area target $10^{-9}$, optimizer $10^{-6}$ and 99% joint sampling allowance. A sum of at least 1,240 over 2,048 challenges the four-site local model with .02 adverse score bias. Narrow claim only. Next investigate hiding tiny partner tags from the local receiver.
