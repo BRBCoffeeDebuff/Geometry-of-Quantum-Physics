@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 30L.** Return to the two actual recipients. Screen single-photon anticorrelation, calibrated local vacuum responses, correlated instruments and one-excitation coherence. Remove the exclusive-output assumption. For two separated local instruments with all four click patterns allowed, bound coincidences from independent arm and vacuum calibrations. Test whether shared detector resources change a sharp bound. Include misses and a source impurity allowance. Separate the imported one-excitation law from what local interaction can enforce.
+**Current assignment — Note 30M.** Screen number certification with threshold detectors, squashing models, random polarization bases and multiphoton path states. Can a few passive changes of basis certify the one-excitation premise against arbitrary joint two-port input, including unresolved internal modes? Find the minimum settings, handle inefficient counters, preserve misses and compare against earlier splitter anticorrelation tests.
 
 ## Progress
 
@@ -126,8 +126,9 @@
 | [30I](Absorption/comb.md) | Can a finite clock cope with unknown dispersion? | Yes, with some errors. A fixed advantage costs linearly many occupied energies as uncertainty grows. |
 | [30J](Absorption/room.md) | How many hidden states must two lamps retain? | A fixed timing advantage costs increasing numbers of accepted states even with an arbitrary clock in the same energy span. |
 | [30K](Absorption/width.md) | Can a narrow spread in payment hide the missing states? | Yes. With a relative time gate there is a cost in the product of energy width and time window. |
-| [30L](#from-a-wave-to-a-detector-record) | Can local responses explain exclusive reports without assuming them? | Next |
-| [30M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [30L](Absorption/lamps.md) | Can local responses explain exclusive reports without assuming them? | Yes, given one excitation, silence on vacuum and perfect response. Shared preparation can double the independent coincidence ceiling with imperfect responses. |
+| [30M](#from-a-wave-to-a-detector-record) | Can a few changes of basis test the single-excitation premise? | Next |
+| [30N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -348,7 +349,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 30K.** [Behind the two lamps](ONE_PULSE.md#11-look-behind-the-two-lamps) one dimensionless product bounds a measurement with continuous energy sharing. The problem has one conserved total, one split coordinate and two output labels. It needs the spectrum, delay, dispersion law, clock and accepted interaction of 30I, plus a calibrated energy band, Fourier phase convention and time gate. The signed score and fraction inside the gate are observable. No outcome data were used to fit parameters. Geometry makes a hidden capacity visible. The quantum calculation is just as short, and the energy-to-frequency conversion has already supplied the action scale. Pause further optimizations of the timing reader. The central question is still why an actual transfer should be exclusive.
 
-**Next assignment, 30L.** Return to the two actual recipients. Screen single-photon anticorrelation, calibrated local vacuum responses, correlated instruments and one-excitation coherence. Remove the exclusive-output assumption. For two separated local instruments with all four click patterns allowed, bound coincidences from independent arm and vacuum calibrations. Test whether shared detector resources change a sharp bound. Include misses and a source impurity allowance. Separate the imported one-excitation law from what local interaction can enforce.
+**Sixty-ninth decision, 28 December 2026.** [Two local lamps](Absorption/lamps.md) can be exclusive even when both are allowed to fire. The proof starts with an excitation already restricted to one particle. Marginal calibrations alone can miss a shared resource. Keep the distinction between a logical exclusion and a mechanism choosing an individual event.
+
+**Next assignment, 30M.** Screen number certification with threshold detectors, squashing models, random polarization bases and multiphoton path states. Can a few passive changes of basis certify the one-excitation premise against arbitrary joint two-port input, including unresolved internal modes? Find the minimum settings, handle inefficient counters, preserve misses and compare against earlier splitter anticorrelation tests.
 
 ## Define what light could minimize
 
@@ -685,6 +688,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[30J · Unobserved states](Absorption/room.md)** counts the directions behind a label at the same total energy, including environmental states. A rank limit and a restriction to a few initial clock energies lead to independent tests. Neither singles out a quantum of action.
 
 **[30K · A narrow payment](Absorption/width.md)** tests a continuum of genuine energy partitions. The usual Fourier time window controls how much information that interval can conceal without any additional states. The action scale is present from the start.
+
+**[30L · Two local lamps](Absorption/lamps.md)** allows four possible records and proves a sharp bound from vacuum and one-excitation calibrations. Exclusivity at ideal response is conditional on the input number. A common switch can mimic the largest allowed coincidence rate, while joint probe measurements can reveal additional resources.
 
 ## Decide what survives
 
