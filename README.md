@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [An apparent single can be a split pair](Receivers/filter.md). Holding the preparation fixed while losing some power can raise single reports from 50% to 75%. The probability of actually making one quantum has not increased.
+**Current finding** · [The slow waves can reveal the frequency of a visible single](Receivers/purity.md). In a long ring a sharp frequency floor permits 82.85% single reports. Requiring a pure single at every ring size changes the best limiting rate to 52.76%.
 
 | Read the receiver studies | What to look for |
 |---|---|
@@ -30,6 +30,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [32T · Could rare vacancies explain an excess in the gate?](Receivers/vacancy.md) | The vacancy probability relative to gate width matters. A prior check can alter timing, even at unchanged energy. |
 | [32U · Does a sure wave quantum survive a long ring?](Receivers/longring.md) | The sure energy vanishes. At a fixed positive floor the best one-resolved rate approaches 82.85%. |
 | [32V · Can selective loss improve the single count?](Receivers/filter.md) | Half collection of slow waves can raise apparent singles from 50% to 75%. This gain vanishes for the optimized upper-frequency range on a long ring. |
+| [32W · When does one resolved quantum have a definite shape?](Receivers/purity.md) | A geometric tail is necessary for a pure single. Its best large-ring yield is 52.76%, compared with 82.85% for unrestricted counting. |
 
 | Read the retention studies | What to look for |
 |---|---|

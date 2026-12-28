@@ -192,3 +192,11 @@ Run longring.py and longring_plot.py. [Enumeration](longring-enum.csv) tolerance
 [Proof](filter-proof.md). Ford Theorems 1.1–1.2 give the generating function and cycle law. At two steps, losing half the fundamental power raises apparent singles from .50 to .75. For modes above one third of the available energy, a threshold with one partial edge is optimal and its gain vanishes at large grade. A general upper bound excludes certainty. The unrestricted sharp maximum is unresolved.
 
 Run filter.py and filter_plot.py. Seed 3222000, [partition and derivative checks](filter-check.csv) to $10^{-8}$. [Optimization](filter-opt.csv) and [synthetic test](filter-test.csv). A contrast above .12 rejects equality with .025 bias and 1,024 launches per arm. Next ask whether the single has a definite temporal mode.
+
+## 32W · When does one count give a definite visible wave?
+
+28 December 2026 UTC · [Source 148612e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/148612e42873ec65b579fcd61da4c98047a11ed1) · [Frozen comparison 0f296b6](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/0f296b6c1a999436339bdd9f468148bc31d991c1) · [Closest result and search log](purity-protocol.md) · [Finding, derivation and test](purity.md) · [Data](purity-data.csv) · [Solver](purity.py) · [Plot](purity_plot.py)
+
+[Proof](purity-proof.md). Schneider et al. Eq. (3) and Knirsch et al. Lemma 2.1 imply a geometric amplitude tail for exact purity. At a sharp positive threshold the large-ring optimum is .52761 under this requirement. The unrestricted count optimum is .82850 and its maximizing grade has vanishing purity. Slow waves retain spectral information.
+
+Run purity.py and purity_plot.py. [Finite checks](purity-check.csv) at $10^{-9}$, [curves](purity-curve.csv), [limit](purity-limit.csv). Seed 3223000. [Pair records](purity-record.csv) and [test](purity-test.csv) use 16,384 attempts per arm and .005 bias. A contrast above .03 rejects equal interference rates for common and independently randomized phases. Next bound approximate purity.

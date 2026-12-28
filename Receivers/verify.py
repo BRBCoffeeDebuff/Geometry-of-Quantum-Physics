@@ -45,7 +45,8 @@ def main():
                        "energygate.py", "energygate_plot.py",
                        "vacancy.py", "vacancy_plot.py",
                        "longring.py", "longring_plot.py",
-                       "filter.py", "filter_plot.py"):
+                       "filter.py", "filter_plot.py",
+                       "purity.py", "purity_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))
