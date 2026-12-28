@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Two balancing diagrams](Retention/recoil.md) can explain why light and matter share a conversion between phase and momentum under a specified interaction. Classical waves satisfy the same balances while exchanging continuously variable action. The [two-speed reconstruction](Retention/lens.md) shows which part of a static geometry can be inferred from paths alone.
+**Current finding** · [Two identical brightness patterns hide different polarization transfer](Retention/cone.md). Measuring an outgoing polarization separates an axis-preserving fit from ordinary electron scattering. Allowing waves to mix the two polarizations restores agreement on these readings. The [energy relation](Retention/recoil.md) alone supplies no probabilities.
 
 | Read the retention studies | What to look for |
 |---|---|
@@ -21,6 +21,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [31K · Does free quantum light see the hidden flow?](Retention/quantum.md) | Every exterior record can agree, even with an entangled reference. A genuine one-arm phase shift is visible. |
 | [31L · Can a massive path reveal the missing scale?](Retention/lens.md) | Two angle scans recover a monotone static spherical geometry. They leave the probe mass and unit of action undetermined. |
 | [31M · Do light and matter share one action scale?](Retention/recoil.md) | A closed phase match can fix ratios. Equal exchanges can still vary continuously. |
+| [31N · What leaves a dipole’s dark direction?](Retention/cone.md) | Two models agree at every angle. Their joint polarization rates are 0.49% and 2.22%. Mixing restores agreement. |
 
 | Read the absorption studies | What to look for |
 |---|---|

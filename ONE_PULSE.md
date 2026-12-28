@@ -273,6 +273,12 @@ Imagine drawing the collision in phase arrows and again in energy and momentum a
 
 A direct conservation calculation needs no phase drawing to predict the relation between the two angles. Four ordinary interacting waves can share the same phase geometry and exchange continuously variable amounts. The drawing helps identify the missing assumption about how much travels in one packet.
 
+## 25. Can the surface tell how the light turned?
+
+Suppose two descriptions give the same brightness of scattered light in every direction for every orientation of the incident electric field. What else can the surface measure? [Keep the outgoing polarization](Retention/cone.md). Near a direction where a vibrating charge would look motionless, a fitted model that keeps the two polarization axes separate predicts about one fifth as many of a particular joint record as an electron does.
+
+One more input changes the verdict. Allow the wave model to copy each axis into both outgoing axes and discard the relative phases. With coefficients taken from the electron formula, this construction gives both linear readings exactly. To predict the recorded events, it still needs an independent counting rule. The electron calculation supplies the weights from the interaction. The geometric picture earns its place by identifying a missing measurement.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

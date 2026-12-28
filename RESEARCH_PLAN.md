@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 31N.** Review polarized Compton measurements and the spinless, classical and spin-half calculations. Can transverse geometry plus the measured recoil law predict the rate where a dipole would be dark? Use the same initial polarization and measured aperture. Check finite angular acceptance, contamination and the independent cost of normalizing rates. Identify which physical input a disagreement would isolate.
+**Current assignment — Note 31O.** Screen complete Compton polarization transfer, classical coherency matrices and the minimum number of hidden amplitudes. At one resolved ray can all boundary polarization data, including circular polarization and a retained reference, force a microscopic spin interpretation? Calculate what the data can actually certify. Distinguish random ordinary fields, quantum channels and a lossless device with unobserved modes. Find an explicit equivalence or a distinguishing measurement. Track calibration and degeneracies.
 
 ## Progress
 
@@ -154,8 +154,9 @@
 | [31K](Retention/quantum.md) | Does free quantum light see the hidden flow? | Every exterior record can agree, even with an entangled reference. A genuine one-arm phase shift is visible. |
 | [31L](Retention/lens.md) | Can a massive path reveal the missing scale? | Two angle scans recover a monotone static spherical geometry. They leave the probe mass and unit of action undetermined. |
 | [31M](Retention/recoil.md) | Do light and matter share one action scale? | A closed phase match can fix ratios. Equal exchanges can still vary continuously. |
-| [31N](#from-a-wave-to-a-detector-record) | What scatters into a dipole’s dark direction? | Next |
-| [31O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [31N](Retention/cone.md) | What leaves a dipole’s dark direction? | Two models agree at every angle. Their joint polarization rates are 0.49% and 2.22%. Mixing restores agreement. |
+| [31O](#from-a-wave-to-a-detector-record) | What can all polarization measurements certify? | Next |
+| [31P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -440,7 +441,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Ninety-sixth decision, 28 December 2026.** [Simultaneous closure](Retention/recoil.md) at a generic four-component reaction ties together the ratios under explicit alignment and matching hypotheses. An ordinary four-wave interaction conserves the same combinations while moving an arbitrary small action. The angle rule is standard recoil physics. It remains silent on the distribution of deflections.
 
-**Next assignment, 31N.** Review polarized Compton measurements and the spinless, classical and spin-half calculations. Can transverse geometry plus the measured recoil law predict the rate where a dipole would be dark? Use the same initial polarization and measured aperture. Check finite angular acceptance, contamination and the independent cost of normalizing rates. Identify which physical input a disagreement would isolate.
+**Ninety-seventh decision, 28 December 2026.** [Polarization-resolved recoil](Retention/cone.md) shows how a surface that measures only intensity can miss transfer between polarizations. A wider class of ordinary wave responses fits the two linear readouts. Dipole projection is useful at low energy, while the specified electron interaction predicts more.
+
+**Next assignment, 31O.** Screen complete Compton polarization transfer, classical coherency matrices and the minimum number of hidden amplitudes. At one resolved ray can all boundary polarization data, including circular polarization and a retained reference, force a microscopic spin interpretation? Calculate what the data can actually certify. Distinguish random ordinary fields, quantum channels and a lossless device with unobserved modes. Find an explicit equivalence or a distinguishing measurement. Track calibration and degeneracies.
 
 ## Define what light could minimize
 
@@ -833,6 +836,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[31L · Drawing clock rates from paths](Retention/lens.md)** Assuming monotone turning radii, light and one massive launch speed reconstruct a static spherical spacetime. The mass normalization cancels. This does not select a path or fix an amount of energy.
 
 **[31M · Phase and recoil](Retention/recoil.md)** Noncollinear scattering can equate action ratios once a unit phase balance and a closed mechanical balance are given. This leaves the wave amplitudes, calibrated scale and probabilities open.
+
+**[31N · A nominally dark direction](Retention/cone.md)** The polarized electron formula and a fitted axis-preserving rule agree in intensity for every direction and separate in a joint polarization record. Incoherent mixing can produce both linear readings. Absolute rates and individual-event statistics need extra assumptions.
 
 ## Decide what survives
 
