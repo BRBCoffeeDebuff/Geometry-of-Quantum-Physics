@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 24B.** [One contact](Composition/contact.md) fixes the finite joint state space under explicit assumptions. Determine what a specified physical interaction actually prepares, including biased pairs and a singlet. Derive the analyzer response for swapping from independent sources. Audit unconditioned local statistics, timing and loss separately. Screen prior work first.
+**Current assignment — Note 25A.** [The finite four-channel router](Composition/remote.md) fails as a separated readout. Keep it only as a shared apparatus. Screen how spatial translations, free propagation and interferometry work for a massive particle. Identify which geometry fixes dispersion and which extra premises supply mass, boosts and the action calibration. The measurement mechanism remains open.
 
 ## Progress
 
@@ -20,8 +20,10 @@
 | [23C](StateGeometry/time.md) | Is stationary evolution a shortest route? What fixes its energy? | Shortest-route claim refuted in invariant ray geometry. Three-return test and limits. Energy scale still free. |
 | [23D](StateGeometry/pixels.md) | What can a finite image say about momentum? | Conditional continuum construction, sharp limit with missing light and controls. |
 | [24A](Composition/contact.md) | Can one reversible contact determine the joint geometry? | Conditional proof for unequal finite sizes, orientation and energy calibration. |
-| [24B onward](#24-compose-independent-systems) | What produces entanglement and which records can be seen locally? | Next |
-| [25–26](#extend-the-same-rules-beyond-light) | Can those same premises explain matter and fields? | Planned |
+| [24B](Composition/source.md) | What produces entanglement, swapping and the observed correlations? | Established quantum predictions reproduced with explicit gates and loss. |
+| [24C](Composition/remote.md) | Can one four-port router serve two distant detectors? | Proposed local action fails with four strictly positive gains. Analytical proof and numerical error budget. |
+| [25A onward](#extend-the-same-rules-beyond-light) | Do the same premises explain massive particles, spin and exchange? | Next |
+| [26](#extend-the-same-rules-beyond-light) | What fixes relativistic fields and the classical limit? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -159,7 +161,7 @@ Compare with geometric quantum mechanics and operational reconstructions. If a c
 
 ### 24 Compose independent systems
 
-**[Contact checkpoint](Composition/README.md).** A fixed reversible correlating pulse plus full local control and complete local statistics forces global positivity up to phase sense in the finite model. Local tests without a contact do not suffice. Preserving energy gaps on restriction is a separate premise. Work through the actual preparation and readout next.
+**[Contact checkpoint](Composition/README.md).** A fixed reversible correlating pulse plus full local control and complete local statistics forces global positivity up to phase sense in the finite model. Local tests without a contact do not suffice. Preserving energy gaps on restriction is a separate premise. The actual preparation and readout are tested below.
 
 Begin with [the previous projection result](ProjectionGeometry/README.md) and the distinction between shared operations and synchronized phases. Test candidate composition rules first on two independently calibrated two-path systems. Record separately which states local measurements distinguish, which predictions require an interaction, and whether local probabilities force positivity for global measurements. Find a counterexample before adding extra structure if possible.
 
@@ -167,7 +169,11 @@ Derive how independently prepared systems combine and how an interacting source 
 
 Check unconditional local signs, all times, energies and missed events as a remote setting changes. A shared minimum that changes a locally visible clock when a remote port opens would signal. Reject that implementation. Preserve the distinction between a shared phase operation and synchronized clocks.
 
+**[Source and locality checkpoint](Composition/README.md).** Explicit rotation and exchange gates reproduce the singlet, biased links, swapping and known Bell and contextuality tests. The full local record including misses can be kept invariant with ordinary local instruments. The proposed finite joint routing readout instead exposes a setting-dependent center remainder even for product inputs. Retain this as a failed model of separated meters. A common center with access to both settings is not a Bell-local mechanism. Keep measurement selection and quantized exchange open.
+
 ### 25   Matter and identical particles
+
+First check the literature on translation symmetry, boost covariance, projective phase and dispersion on a line. Compare a massive-particle interference phase and packet spreading with alternatives that share the same position geometry. Check the external assumptions needed for the conventional kinetic term. Reuse the [domain analysis](StateGeometry/pixels.md) and separate arrival time from preparation phase.
 
 Apply the geometry to a massive particle interferometer, free spreading, a bound oscillator, tunneling and spin rotations. Demand an explicit account of the spinor sign under a full turn, boson and fermion exchange, the two-photon interference dip and exclusion. Recover these from the composition and symmetry rules or mark each missing premise. [12]
 

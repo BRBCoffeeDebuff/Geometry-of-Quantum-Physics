@@ -25,14 +25,8 @@ static inline State shift(const State& u, const State& v, double step) {
     for(int i=0;i<5;++i) y[i]=u[i]+step*v[i];
     return y;
 }
-extern "C" void propagate(int n, int steps, double T, const double* shares,
-                          const double* gains, double* output) {
-    // Subtract 0.5 I throughout. Global phase cannot affect the output powers.
-    std::vector<Sweep> sweep(2*steps+1);
-    for(int i=0;i<=2*steps;++i) {
-        double s=double(i)/(2*steps), a=std::sin(std::acos(-1.)*s);
-        sweep[i]={-.7+1.4*s*s*(3.-2.*s),.2*a*a};
-    }
+static void integrate(int n, int steps, double T, const double* shares,
+                      const double* gains, double* output, const std::vector<Sweep>& sweep) {
     double dt=T/steps;
     #pragma omp parallel for schedule(static)
     for(int j=0;j<n;++j) {
@@ -52,4 +46,23 @@ extern "C" void propagate(int n, int steps, double T, const double* shares,
         }
         for(int i=0;i<5;++i) output[5*j+i]=std::norm(u[i]);
     }
+}
+
+extern "C" void propagate(int n, int steps, double T, const double* shares,
+                          const double* gains, double* output) {
+    // Subtract 0.5 I throughout. Global phase cannot affect the output powers.
+    std::vector<Sweep> sweep(2*steps+1);
+    for(int i=0;i<=2*steps;++i) {
+        double s=double(i)/(2*steps), a=std::sin(std::acos(-1.)*s);
+        sweep[i]={-.7+1.4*s*s*(3.-2.*s),.2*a*a};
+    }
+    integrate(n,steps,T,shares,gains,output,sweep);
+}
+
+extern "C" void checked(int n, int steps, double T, const double* shares,
+                        const double* gains, double* output, const double* samples) {
+    std::vector<Sweep> sweep(2*steps+1);
+    for(int k=0;k<=2*steps;++k)
+        sweep[k]={samples[2*k],samples[2*k+1]};
+    integrate(n,steps,T,shares,gains,output,sweep);
 }

@@ -22,6 +22,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[What joins two quantum systems?](Composition/README.md)** Note 24A asks what one reversible interaction can force when the devices have different numbers of paths. A loop of three contacts exposes incompatible phase conventions.
 
+**[What did the source actually prepare?](Composition/source.md)** Note 24B produces biased pairs, a singlet and swapped correlations from specified gates. [Note 24C](Composition/remote.md) finds a problem for separated detectors. With all four channels kept, a distant setting changes the proposed local action even for a product input. [See the result](Composition/remote.png).
+
 **Start with [What can a shortest path explain?](PhaseGeometry.pdf)** The 12-page research note develops one possible mechanism, tests it on entangled pairs and compares two ways a hidden distance might affect timing. [Related work](RELATED_WORK.md) maps the results to published papers and preprints, including a probability-theory proof of the main converse.
 
 **[Does the geometry simplify the physics?](COMPARISON.md)** This review compares the shortest calculations for the same observable, counts the state coordinates and separates a fixed transfer per cycle from a photon-number measurement.
