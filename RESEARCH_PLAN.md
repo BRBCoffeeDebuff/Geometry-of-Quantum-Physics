@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 26S.** How much of the mixture assumption is necessary? Screen a single chord length in all orientations. Check the singular separations and what a finite or average calibration can actually guarantee.
+**Current assignment — Note 26T.** Can one partially entangled source and two distant tag measurements supply the square mixtures? Audit fairness and conditional preparation independently. Test no-signalling countermodels and losses before inferring the probability rule.
 
 ## Progress
 
@@ -46,8 +46,9 @@
 | [26P](Fields/deadline.md) | Does the average interference curve certify the speed limit? | A hidden deadline refutes the inference. All-scale restart tests identify the rate for independent schedules. |
 | [26Q](Fields/adaptive.md) | Can adaptive strength change the decision limit? | A sharp inverse-cap scaling and an infinite mean peak at saturation. Conventional feedback. |
 | [26R](Fields/chords.md) | What forces the distribution of an entire record? | Conditional proof, finite test and two lookalike failures. |
-| [26S](#extend-the-same-rules-beyond-light) | Do comparisons at one separation suffice? | Next |
-| [26T onward](#extend-the-same-rules-beyond-light) | Can the mixture assumption be motivated by a physical operation? | Planned |
+| [26S](Fields/square.md) | Do comparisons at one separation suffice? | One rotating square, classified exceptions, optimal mean square sensitivity and a uniform bound. |
+| [26T](#extend-the-same-rules-beyond-light) | Can a single tagged source supply both mixtures? | Next |
+| [26U onward](#extend-the-same-rules-beyond-light) | Which readout and dynamical premises remain independent? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -88,6 +89,10 @@ For this example keep four inputs visible in both accounts. We choose the quantu
 **Fifth decision, 28 December 2026.** [The splitter](Fields/ladder.md) explains which clock levels occur on a prepared span assuming quantum rays, independent products and specified operating laws. [Calorimetry](Fields/energy.md) shows the extra assumption needed to assign a fixed energy to a level. [Reversal](Fields/choice.md) separates storing one step from choosing a classical label. Together these results clarify the chain of assumptions. The conventional oscillator and projection rules still give shorter predictions. There is no evidence from these calculations for propagation by shortest distance in time space.
 
 Keep one complex amplitude per prepared mode, one vacuum calibration per frequency, one common measured action scale where the conversion network suffices, and the actual receiver controls. The longer account trades the assumed oscillator spectrum for measured splitter, conversion and scale laws. It retains the independent probability and readout premises. A stochastic path explanation must identify the origin of its path probabilities and give the correct unconditional interference when the record is ignored.
+
+**Sixth decision, 28 December 2026.** [Continuous observation](Fields/watch.md), [random deadlines](Fields/deadline.md) and [feedback](Fields/adaptive.md) can give different record histories with the same average interference. A wave equation for the unread system alone cannot choose among them. When a receiver ends in the right path, [two calibrated history distributions](Fields/chords.md) and [one square of preparations](Fields/square.md) suffice to recover their intensity weights under exact operational assumptions.
+
+The geometry now gives a simpler way to specify and try to falsify the mixture premise. A single two-path input has two real coordinates. The square fixes the relation between four settings with no fitted shape parameters. It still requires all orientations, private randomness and the existence of a record. The quantum effect rule predicts every diagonal equality directly. We have gained a conditional converse and an experimental design, with no reduction yet in the premises needed for a physical event, an action scale or a clock. The original minimum in a proposed time space supplies none of these steps. Audit how an apparatus could generate the required mixtures before using them to explain probabilities.
 
 ## Define what light could minimize
 
@@ -264,6 +269,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[26Q · Adaptive monitoring](Fields/adaptive.md)** Reallocating strength to undecided records improves some comparisons without altering the unobserved wave channel. The regularity assumption matters even at a fixed finite target confidence. These designs retain the path measure. Return to the physical premise that selects it before optimizing another apparatus.
 
 **[26R · The probability of a history](Fields/chords.md)** Equal-midpoint mixtures and sharp final labels suffice to fix the weights of two calibrated response laws. A shallow finite test can miss a nonlinear control. The fair-choice and mixture assumptions still need justification.
+
+**[26S · The square test](Fields/square.md)** The full continuum of rotations at one known height can replace arbitrary equal-midpoint comparisons for a measurable response. Two special interior heights miss valid nonlinear probability laws. The tests classify the preparation assumption. They still require it.
 
 ## Decide what survives
 

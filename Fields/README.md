@@ -108,6 +108,11 @@
 * **Conditional proof.** A private fair choice, indistinguishability of equal-midpoint mixtures and a calibrated sharp terminal path force every binary-path history law to be the intensity-weighted mixture of the two pole laws. No phase blindness required. MacGregor Theorem 2.6 already gives the simpler axial scalar argument. Ordinary quantum effects give the ideal result directly. Neither route supplies the existence of events.
 * **Finite test.** [Code](chords.py) · [Held-out inputs](chords-errors.csv) · [Depth failures](chords-depth.csv) · [Settings](chords-settings.csv) · [Counts](chords-counts.csv) · [Test](chords-test.csv) · [Plot](chords_plot.py). Agreement of two fair bits can shift by about five points under either 0.25% label error or a nonlinear control with small midpoint defects. Reject the joint ideal assumptions only for the specified comparison beyond the error budget. The three-input counts do not certify the premise for all history events.
 
+**26S · A single rigid square, 28 December 2026.** [Reader](square.md) · [Search and comparison frozen from 130f98f](square-protocol.md) · [Proof](square-proof.md) · [Figure](square.png).
+
+* **Conditional theorem.** On the pure two-path sphere, every rotation of one private equal-mixture square suffices for affine event laws with measurability, except for squared heights 0, 1/7, 1/3 and 1. The fifth-degree exception is the tetrahedral cancellation in Caves et al. Eq. 4.17. Best worst-case mean square sensitivity 0.30923888 at squared height 0.23584166. [Rational certificate](square_certificate.py) · [Root](square-optimum.csv) · [Global cover](square-cover.csv) · [Low degrees](square-spectrum.csv).
+* **Independent checks.** [Code](square.py) · [Quadrature and rotations](square-checks.csv) · [Failures](square-controls.csv) · [Scan](square-scan.csv) · [Plot](square_plot.py). [Synthetic trials](square-counts.csv) expose the fifth-degree control at the chosen height under the stated simultaneous 99% band. The usual quantum prediction gives zero difference. A finite pass cannot certify the full continuum. The mixture premise and presence of an event remain assumptions.
+
 ## Reproduction
 
 From a clean checkout with Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 Matplotlib 3.10.8 and mpmath 1.3.0. Region checks are deterministic. The light mode check uses the seed recorded above. Keep assertions enabled. Absolute thresholds $10^{-9}$ on kernels and $10^{-11}$ on Fock and mode tests. Bitwise output can depend on the libraries.
@@ -169,7 +174,10 @@ python3 -B Fields/adaptive.py
 python3 -B Fields/adaptive_plot.py
 python3 -B Fields/chords.py
 python3 -B Fields/chords_plot.py
+python3 -B Fields/square_certificate.py
+python3 -B Fields/square.py
+python3 -B Fields/square_plot.py
 git diff --stat -- Fields
 ~~~
 
-**Next step.** Screen whether mixtures of one fixed separation in all orientations already constrain the preparation law. Test the antipodal degeneracy and errors before appealing to steering.
+**Next step.** Screen one partially entangled source with two tag bases. Ask which physical assumptions force fair tags and the conditional responses of the four square vertices. Try no-signalling countermodels before treating any tag as a prepared pure state.
