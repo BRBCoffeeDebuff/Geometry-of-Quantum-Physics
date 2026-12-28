@@ -140,6 +140,11 @@
 * **Conditional sharp bound.** With one trusted singlet, a fixed quantum channel and an odd majority, [81 weighted axes](sphere-axes.csv) detect at least one sixth of the weight outside ideal spin-half transmission in the mean. An invariant three-spin channel saturates every matched-axis scheme. Chen, Li and Zhu Theorem 3 treats bounded spin with a different projector. [Polynomial](sphere-polynomial.csv) · [Rational inequalities](sphere-certificate.csv) · [Failed orders](sphere-attempts.csv) · [Code](sphere_certificate.py).
 * **Checks and cost.** A [25-axis failure](sphere-gaps.csv) is physically attainable. Both poles require additional preparations. [Sign counts](sphere-by-axis.csv) · [Two upper limits](sphere-counts.csv) · [Crossed axes](sphere-local.csv) · [Matrix and simulation code](sphere.py) · [Plot](sphere_plot.py). Seed 262400. The ideal simulation excludes 10% outside weight at simultaneous 99% confidence with an assumed 0.001 bias budget. This is a calibration within quantum mechanics.
 
+**26Y · Error on one new measurement, 28 December 2026.** [Reader](event.md) · [Screen from cda03fc](event-protocol.md) · [Proof](event-proof.md) · [Figure](event.png).
+
+* **Conditional sharp bound.** In the 26X model up to 0.25258% matched error $e$, the largest shift in any one sign probability is at most $\sqrt{3e/2}$. The unitary case of Kueng et al. Theorem 2 already reaches this. Here it remains extremal with arbitrary quantum channels into odd collective receivers. [Damping and higher-spin failures at larger errors](event-models.csv) · [160 random channels, seed 262500](event-holdouts.csv) · [Code](event.py) · [Figure script](event_plot.py).
+* **Precision failure.** [Simulated checks](event-counts.csv) with seed 262501 exclude a five-point change for the ideal receiver. The rotated one misses the precision target despite a true four-point error. [Zero rounding check](event-zero.csv) · [Prospective power](event-power.csv). Four statements, 99% family coverage, 0.0002 bias per rate. No independent origin of the quantum probability law or measured difference.
+
 ## Reproduction
 
 From a clean checkout with Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0, Matplotlib 3.10.8 and mpmath 1.3.0. Region checks are deterministic. The light mode check uses the seed recorded above. Keep assertions enabled. Absolute thresholds $10^{-9}$ on kernels and $10^{-11}$ on Fock and mode tests. Bitwise output can depend on the libraries.
@@ -215,7 +220,9 @@ python3 -B Fields/majority_plot.py
 python3 -B Fields/sphere_certificate.py
 python3 -B Fields/sphere.py
 python3 -B Fields/sphere_plot.py
+python3 -B Fields/event.py
+python3 -B Fields/event_plot.py
 git diff --stat -- Fields
 ~~~
 
-**Next step.** Screen how tightly this mean can control a single probability when input and readout axes differ. Separate coherent rotations from mixing and escape into higher spins.
+**Next step.** Return to the propagation question in Note 27A. Compare free-end minimization of a positive cost on complete wave histories with ordinary coherent evolution. The maximal interval of the Note 26Y bound remains open.

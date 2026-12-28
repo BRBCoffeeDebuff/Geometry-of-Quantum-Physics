@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 26Y.** What is the largest error in one probability compatible with the matched average? Compare coherent rotations, ordinary noise and leakage into arbitrary higher spins.
+**Current assignment — Note 27A.** Can minimizing a positive local cost of a whole wave history explain propagation through successive sections? Screen finite-horizon control and geometric transport before testing what the output alone can show.
 
 ## Progress
 
@@ -52,8 +52,9 @@
 | [26V](Fields/axes.md) | Can the tagged records be predicted without a direct comparison? | Conditional four-function theorem with angular exceptions and a finite tag check. |
 | [26W](Fields/majority.md) | Can real collective rotations hide an extra direction? | Exact channel restriction at interior heights. Five-spin equatorial failure. No uniform bound in size. |
 | [26X](Fields/sphere.md) | Which calibrations control arbitrary receiver sizes? | 81 weighted axes attain the best possible bound on outside weight. |
-| [26Y](#extend-the-same-rules-beyond-light) | What can one probability still hide? | Next |
-| [26Z onward](#extend-the-same-rules-beyond-light) | Which readout and dynamical premises remain independent? | Planned |
+| [26Y](Fields/event.md) | What can one probability still hide? | A sharp low-error rotation bound. Counterexamples at large error. |
+| [27A](#define-what-light-could-minimize) | Does a minimum over whole histories imply wave transport? | Next |
+| [27B onward](#define-what-light-could-minimize) | Which dynamical premises would still need to be supplied? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -98,6 +99,10 @@ Keep one complex amplitude per prepared mode, one vacuum calibration per frequen
 **Sixth decision, 28 December 2026.** [Continuous observation](Fields/watch.md), [random deadlines](Fields/deadline.md) and [feedback](Fields/adaptive.md) can give different record histories with the same average interference. A wave equation for the unread system alone cannot choose among them. When a receiver ends in the right path, [two calibrated history distributions](Fields/chords.md) and [one square of preparations](Fields/square.md) suffice to recover their intensity weights under exact operational assumptions.
 
 The geometry now gives a simpler way to specify and try to falsify the mixture premise. A single two-path input has two real coordinates. The square fixes the relation between four settings with no fitted shape parameters. It still requires all orientations, private randomness and the existence of a record. The quantum effect rule predicts every diagonal equality directly. We have gained a conditional converse and an experimental design, with no reduction yet in the premises needed for a physical event, an action scale or a clock. The original minimum in a proposed time space supplies none of these steps. Audit how an apparatus could generate the required mixtures before using them to explain probabilities.
+
+**Seventh decision, 28 December 2026.** [One correct tag test](Fields/verify.md) cannot identify the entire preparation. [Four angular responses](Fields/axes.md) recover the quantum weights under symmetry and no signalling. Collective receivers can hide a second direction. [Testing both poles](Fields/sphere.md) controls that failure within ordinary quantum mechanics, and [one small turn](Fields/event.md) gives the largest probability shift at low error. This is a useful calibration result. It does not explain how a wave yields one record.
+
+Keep the two angles of a pure qubit, the shared preparation and a binary outcome in view. The operational argument uses fewer preparation equivalences but still requires symmetry about each mark, reliable outcomes and ordinary probability. The quantitative receiver bound reintroduces the quantum state and channel rules. There is no empirical gain over the short quantum calculation. Leave the instrument optimization here and return to the user's time-space idea. The next test lets the minimum see both phases and the whole intervening history. A useful geometry should constrain the transport law without writing the desired wave equation into the cost.
 
 ## Define what light could minimize
 
@@ -286,6 +291,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[26W · Collective rotations](Fields/majority.md)** A fixed deterministic quantum channel ties the four tests together. Odd-spin majority is forced into the spin-half sector at nonzero interior height under perfect verification, but approximate verification is unsafe without a size bound. The operational theorem in 26V cannot use this as an independent derivation of the quantum premises.
 
 **[26X · Cover the sphere](Fields/sphere.md)** One finite set of matched directions reaches the sharp isotropic bound on the weight outside ideal transmission. The argument uses the ordinary quantum channel formalism and a trusted two-pole preparation. The 25-axis candidate falls short.
+
+**[26Y · The largest individual shift](Fields/event.md)** The unitary bound remains sharp at low error in the full calibrated family. Use this for an instrument check. It presupposes the quantum probability rule.
 
 ## Decide what survives
 
