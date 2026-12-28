@@ -208,3 +208,11 @@ Run purity.py and purity_plot.py. [Finite checks](purity-check.csv) at $10^{-9}$
 [Proof](ratepurity-proof.md). Wei and Goldbart following Eq. (5) and Meyer-Scott et al. Eqs. (22)–(23) give the overlap background. A bound using orthogonal total-energy sectors survives arbitrary mixtures of vacancy-free orbitals. At first visible harmonic 64 and singles at least .820, purity is below .59123. Near the long-ring count optimum even coherent packets lose purity.
 
 Run ratepurity.py and ratepurity_plot.py. Seed 3224000. [Rational calculation](ratepurity-certificate.csv), [challenges](ratepurity-check.csv) at $10^{-9}$ and [synthetic records](ratepurity-test.csv). For independent copies, .9 efficiency per output and .001 bias in each rate, reject if singles exceed .824 and opposite-output coincidences fall below .10731 per attempted pair. Use 524,288 launches plus 524,288 pairs. Next challenge the sharp threshold assumption.
+
+## 32Y · Does the two-rate bound tolerate a gradual response?
+
+28 December 2026 UTC · [Source dff1789](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/dff1789b5b4cc65e435e7bea819909e82e8b6d59) · [Frozen comparison 424dd68](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/424dd6849e9de916da50c73f5fc447f30b7f65da) · [Closest result and search log](ramp-protocol.md) · [Finding, derivation and test](ramp.md) · [Data](ramp-data.csv) · [Solver](ramp.py) · [Plot](ramp_plot.py)
+
+[Proof](ramp-proof.md). Degiovanni et al. Eqs. (12)–(13) and Meyer-Scott et al. Eqs. (22)–(23) give the vacuum coupling and partial trace context. The separated energy array survives independent losses, including a lost and a collected quantum of the same frequency. A weighted transmission error of .001 still allows a bound. At .010 this method gives none.
+
+Run ramp.py and ramp_plot.py. [Rational bound](ramp-certificate.csv), [binomial checks](ramp-check.csv) to $10^{-9}$, [packet tests](ramp-state.csv), [synthetic records](ramp-test.csv) seed 3225000. Reject when singles exceed .824 and coincidences fall below .09285 with .001 additional rate bias and 524,288 independent trials per estimate. This requires a tail calibration, energy cutoff or a further argument.

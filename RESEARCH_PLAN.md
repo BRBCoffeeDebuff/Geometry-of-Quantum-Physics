@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 32Y.** Screen a frequency-dependent vacuum splitter and imperfect number collection. Replace the sharp floor by partial transmissions around it. Test whether the single-rate and interference bound survives with independently calibrated responses, including the many unseen modes and mixtures. Separate conversion loss from output counter loss.
+**Current assignment — Note 32Z.** Screen finite-energy continuity and source calibration. Eliminate the infinite-frequency calibration premise if possible. Given a finite measured response band, bound the unseen grade contribution to singles and coincidences. Check whether a measured mean alone can be certified from finite data without a source assumption. Then return to the physical origin of the ladder and action scale.
 
 ## Progress
 
@@ -191,8 +191,9 @@
 | [32V](Receivers/filter.md) | Can selective loss improve the single count? | Half collection of slow waves can raise apparent singles from 50% to 75%. This gain vanishes for the optimized upper-frequency range on a long ring. |
 | [32W](Receivers/purity.md) | When does one resolved quantum have a definite shape? | A geometric tail is necessary for a pure single. Its best large-ring yield is 52.76%, compared with 82.85% for unrestricted counting. |
 | [32X](Receivers/ratepurity.md) | How pure can a nearly rate-optimal wave be? | At a floor of harmonic 64, singles at or above 82% imply purity below 59.13% even for mixed orbital preparations. |
-| [32Y](#from-a-wave-to-a-detector-record) | Can a smooth frequency response evade the two-rate test? | Next |
-| [32Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [32Y](Receivers/ramp.md) | Can a smooth response evade the two-rate test? | An eight-step ramp with .001 weighted error still gives a 9.685% coincidence floor at 82% singles. The method fails at .010. |
+| [32Z](#from-a-wave-to-a-detector-record) | Which finite calibration would make the interference test decisive? | Next |
+| [33A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -573,7 +574,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 32X.** The [one-line energy bound](Receivers/energygate.md) and [table of leftover energy](Receivers/purity.md) are the simplest explanations in this group. The table predicts a [finite test](Receivers/ratepurity.md) even for unknown orbital shapes. These are wins for explanation and constraints on an engineered source. A surface is useful for encoding phases and correlations, not evidence of a physical extra time coordinate. No simplification of the fundamental postulates or measured disagreement with standard quantum mechanics has been obtained.
 
-**Next assignment, 32Y.** Screen a frequency-dependent vacuum splitter and imperfect number collection. Replace the sharp floor by partial transmissions around it. Test whether the single-rate and interference bound survives with independently calibrated responses, including the many unseen modes and mixtures. Separate conversion loss from output counter loss.
+**One hundred and thirty-fourth decision, 28 December 2026.** [A gradual receiver](Receivers/ramp.md) allows independent losses and the same energy argument. The all-harmonic error budget needs a physical tail guarantee. Constant unknown loss over an infinite ladder defeats this estimate.
+
+**Next assignment, 32Z.** Screen finite-energy continuity and source calibration. Eliminate the infinite-frequency calibration premise if possible. Given a finite measured response band, bound the unseen grade contribution to singles and coincidences. Check whether a measured mean alone can be certified from finite data without a source assumption. Then return to the physical origin of the ladder and action scale.
 
 ## Define what light could minimize
 
@@ -1040,6 +1043,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[32W · The unread spectrum](Receivers/purity.md)** · Requiring the entire resolved single to have one pure shape reduces the optimal large-ring rate to 52.76%. Counting the waves alone can hide near-total loss of temporal purity.
 
 **[32X · Measurable purity bound](Receivers/ratepurity.md)** · At a sharp floor of 64 the model predicts a coincidence floor given the single rate, even when the input orbital varies. The estimate is conservative. Shared randomness between copies can break the inference.
+
+**[32Y · Graded collection](Receivers/ramp.md)** · The visible and residual waves can share a frequency. Their joint-state table is still organized by the leftover energy. An error bound on the full response can be hard to establish.
 
 ## Decide what survives
 
