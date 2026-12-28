@@ -88,3 +88,11 @@ Run credit.py and credit_plot.py without random inputs. [Deadline checks](credit
 [Proof](blind-proof.md). Yafaev Eqs. (1.2)–(1.4) supply the dense block of the turn. For one real broadband history, a causal invariant continuous deadline statistic is constant, even on an action ball. A nonnegative action-bounded assignment vanishes without continuity. There is no uniform approximate version for an unspecified target on a ball. Long tails and the particular common phase operation matter.
 
 Run blind.py and blind_plot.py, deterministic. Compare [pulse](blind-pulse.csv), [delay scan](blind-delay.csv), [two channels](blind-channels.csv) and [grid](blind-grid.csv) to independent calculations, absolute tolerance $10^{-6}$ for refined profiles and relative $10^{-10}$ for inverse costs. At .1 delay, the causal account changes by .05418. Reject invariance for a measured difference above .02 if each error is bounded by .01. Next fix the target before tolerances are allowed.
+
+## 33J · A prescribed past at finite phase tolerance
+
+28 December 2026 UTC · [Source 064ec54](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/064ec54f28c4a10e63afcea02551645142dbb369) · [Frozen comparison 35ca01d](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/35ca01d6e64824b75dfecc399da6724fdd1f65e8) · [Closest result and search log](ceiling-protocol.md) · [Finding, derivation and test](ceiling.md) · [Data](ceiling-data.csv) · [Solver](ceiling.py) · [Plot](ceiling_plot.py)
+
+[Proof](ceiling-proof.md). The Pasch–Hausdorff envelope in Gutev p. 6 applies to a graph of paired pasts. Priced quadratic controls and feasible [comparison paths](ceiling-path.csv) bound the optimum. For the primary past at .05 absolute tolerance two turns give .13293. A higher oscillation rate permits full credit. The envelope is sharp for one deadline on a real action ball. No frequency or power limit, no quantum readout identification.
+
+Run ceiling.py and ceiling_plot.py, deterministic. [Independent checks](ceiling-check.csv), [brackets](ceiling-bracket.csv), [resolution](ceiling-grid.csv) and [all lengths](ceiling-scan.csv) meet $10^{-5}$ absolute tolerances. [Proposed pairs](ceiling-design.csv) reject .05 symmetry above .054 given simultaneous .002 report errors. Next check whether the causal distance itself is an operational quantum overlap.

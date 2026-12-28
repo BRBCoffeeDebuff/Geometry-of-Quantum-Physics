@@ -551,6 +551,10 @@ A recorder says zero at noon for a light pulse scheduled to begin just afterward
 
 The [one-wire result](ActionScale/blind.md) is stronger. Under the stated continuity and bandwidth assumptions, a recorder that always ignores this turn also has to ignore the signal. Providing two independent components that rotate into each other at each instant gives a way out. Finite experimental precision gives another.
 
+## 65. Allow a small phase error
+
+Give the recorder five points of leeway each time you turn a wave. Keep what it has already seen, choose a different future, then turn again. If the new past carries very little action, the original reading cannot have been large. Two such comparisons [limit one reading to 13.29% of the budget](ActionScale/ceiling.md), even though half the budget has already accumulated in the running memory. Another waveform escapes the limit completely.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Can a deadline report ignore phase?](ActionScale/blind.md) On one real broadband history, exact insensitivity to a common quarter turn forces a continuous causal report to be constant. A finite experimental tolerance leaves a substantial loophole.
+**Current finding** · [A finite-precision phase test](ActionScale/ceiling.md) gives a sharp limit on what a causal meter can credit. Even if every past has half a unit of action, the permitted reading depends strongly on the pulse shape.
 
 | Read the action scale studies | What to look for |
 |---|---|
@@ -17,6 +17,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [33G · Can the action of a light pulse be a minimum?](ActionScale/boundary.md) | Yes. Extend its integrated field from a time boundary. The minimum gives the action and the conjugate gives the quarter turn. A local interval sum fails. |
 | [33H · How much can be assigned by a deadline?](ActionScale/credit.md) | The past half integral gives the sharp guarantee. Only 92.15% is safe when the sample pulse ends. The minimizing continuation can require infinite energy. |
 | [33I · Can a deadline report ignore a broadband phase turn?](ActionScale/blind.md) | Only a constant continuous report can do this on all real histories. Finite precision changes the conclusion. |
+| [33J · What does finite phase tolerance allow?](ActionScale/ceiling.md) | With half a unit in the past, .05 tolerance permits .13293 on one pulse and .5 on another. |
 
 | Read the receiver studies | What to look for |
 |---|---|
