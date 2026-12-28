@@ -113,9 +113,16 @@
 * **Conditional theorem.** On the pure two-path sphere, every rotation of one private equal-mixture square suffices for affine event laws with measurability, except for squared heights 0, 1/7, 1/3 and 1. The fifth-degree exception is the tetrahedral cancellation in Caves et al. Eq. 4.17. Best worst-case mean square sensitivity 0.30923888 at squared height 0.23584166. [Rational certificate](square_certificate.py) · [Root](square-optimum.csv) · [Global cover](square-cover.csv) · [Low degrees](square-spectrum.csv).
 * **Independent checks.** [Code](square.py) · [Quadrature and rotations](square-checks.csv) · [Failures](square-controls.csv) · [Scan](square-scan.csv) · [Plot](square_plot.py). [Synthetic trials](square-counts.csv) expose the fifth-degree control at the chosen height under the stated simultaneous 99% band. The usual quantum prediction gives zero difference. A finite pass cannot certify the full continuum. The mixture premise and presence of an event remain assumptions.
 
+**26T · Does the source have to supply a fair coin? 28 December 2026.** [Reader](steering.md) · [Screen and test from 76005eb](steering-protocol.md) · [Proof](steering-proof.md) · [Figure](steering.png).
+
+* **Conditional result.** A paired half turn cancels unknown tag weights for one partially entangled source and two bases, given no dependence of either marginal on distant settings and an explicit conditional preparation law. Cavendish Theorem 1 and SMQC already connect no-signalling to quantum measurement probabilities with different assumptions. [Three countermodels](steering-failures.csv) isolate each independent premise. No-signalling alone fails.
+* **Cost and checks.** [Solver](steering.py) · [4,285 optimization cases](steering-lp.csv) · [Numerical checks](steering-checks.csv) · [Counts](steering-counts.csv) · [Test](steering-test.csv) · [Plot](steering_plot.py). For the 26S fifth-degree alternative, arbitrary outcome-dependent erasure can hide the discrepancy starting at 11.95% missing tags. The independent-erasure simulation rejects a specified independent tag sampler under the simultaneous 99% budget. No evidence against standard quantum mechanics.
+
+**Replay through 26T, 28 December 2026 UTC.** On a clean export of the Git index, the first 55 calculations and plots through 26S reproduced all 140 CSV and PNG files byte for byte. The baseline verifier checked 179,200 joint rows, 24 summaries and 36 canonical cases. A separate clean export reran the two 26T scripts and reproduced its five tables and figure byte for byte. Local links passed. These checks exercise the stored models. They do not verify physical premises or experimental outcomes.
+
 ## Reproduction
 
-From a clean checkout with Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 Matplotlib 3.10.8 and mpmath 1.3.0. Region checks are deterministic. The light mode check uses the seed recorded above. Keep assertions enabled. Absolute thresholds $10^{-9}$ on kernels and $10^{-11}$ on Fock and mode tests. Bitwise output can depend on the libraries.
+From a clean checkout with Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0, Matplotlib 3.10.8 and mpmath 1.3.0. Region checks are deterministic. The light mode check uses the seed recorded above. Keep assertions enabled. Absolute thresholds $10^{-9}$ on kernels and $10^{-11}$ on Fock and mode tests. Bitwise output can depend on the libraries.
 
 ~~~sh
 python3 -m venv .venv
@@ -177,7 +184,9 @@ python3 -B Fields/chords_plot.py
 python3 -B Fields/square_certificate.py
 python3 -B Fields/square.py
 python3 -B Fields/square_plot.py
+python3 -B Fields/steering.py
+python3 -B Fields/steering_plot.py
 git diff --stat -- Fields
 ~~~
 
-**Next step.** Screen one partially entangled source with two tag bases. Ask which physical assumptions force fair tags and the conditional responses of the four square vertices. Try no-signalling countermodels before treating any tag as a prepared pure state.
+**Next step.** Screen whether perfect verification of the claimed pure preparation in one basis suffices for conditional equivalence in other bases. Construct a preparation carrying extra information if it does not. Audit which operational purity or composition premise excludes it.

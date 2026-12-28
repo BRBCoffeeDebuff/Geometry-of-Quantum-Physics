@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 26T.** Can one partially entangled source and two distant tag measurements supply the square mixtures? Audit fairness and conditional preparation independently. Test no-signalling countermodels and losses before inferring the probability rule.
+**Current assignment — Note 26U.** Can perfect verification in a single matching basis replace the full conditional preparation law? Screen pure-state faces and countermodels with residual source information. Check all unconditional records first.
 
 ## Progress
 
@@ -47,8 +47,9 @@
 | [26Q](Fields/adaptive.md) | Can adaptive strength change the decision limit? | A sharp inverse-cap scaling and an infinite mean peak at saturation. Conventional feedback. |
 | [26R](Fields/chords.md) | What forces the distribution of an entire record? | Conditional proof, finite test and two lookalike failures. |
 | [26S](Fields/square.md) | Do comparisons at one separation suffice? | One rotating square, classified exceptions, optimal mean square sensitivity and a uniform bound. |
-| [26T](#extend-the-same-rules-beyond-light) | Can a single tagged source supply both mixtures? | Next |
-| [26U onward](#extend-the-same-rules-beyond-light) | Which readout and dynamical premises remain independent? | Planned |
+| [26T](Fields/steering.md) | Can a single tagged source supply both mixtures? | Half-turn cancellation with conditional preparation. Countermodels and a sharp missing-tag cost. |
+| [26U](#extend-the-same-rules-beyond-light) | Does a matching verification determine every subsequent response? | Next |
+| [26V onward](#extend-the-same-rules-beyond-light) | Which readout and dynamical premises remain independent? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -271,6 +272,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[26R · The probability of a history](Fields/chords.md)** Equal-midpoint mixtures and sharp final labels suffice to fix the weights of two calibrated response laws. A shallow finite test can miss a nonlinear control. The fair-choice and mixture assumptions still need justification.
 
 **[26S · The square test](Fields/square.md)** The full continuum of rotations at one known height can replace arbitrary equal-midpoint comparisons for a measurable response. Two special interior heights miss valid nonlinear probability laws. The tests classify the preparation assumption. They still require it.
+
+**[26T · Unknown tag rates](Fields/steering.md)** A half turn cancels the unknowns for one pair source with two tag bases. Matching individual conditional responses remains an assumption. The missing-tag calculation quantifies a failure that leaves both local totals intact.
 
 ## Decide what survives
 
