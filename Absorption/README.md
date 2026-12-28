@@ -159,3 +159,11 @@ Run noise.py then noise_plot.py. [All flags](noise-records.csv) · [Power](noise
 **Conditional exact rate.** [Proof and test](balance-proof.md) specialize the Ghomrasni–Łochowski corridor minimum. Given one real half payment per side, one whole paid mark and one unit of storage per side, fair independent destinations require gross traffic of one sixth per launch asymptotically. A random alternating order has fair marginals without traffic. A separately powered marker evades the premise.
 
 Run balance.py then balance_plot.py. [All small optimizations](balance-checks.csv) · [Histories](balance-paths.csv) · [Readout](balance-flags.csv) · [Power](balance-test.csv). Seeds 3001701–3. Deterministic target $10^{-8}$ and 99% joint sampling coverage. Reject the stipulated .03 flow budget above 260 reconstructed units per 4,096 gates subject to the calibration limits. Next count how many histories can minimize traffic.
+
+## 30R · How many least-transfer histories survive?
+
+28 December 2026 UTC · [Source aa1466e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/aa1466e92dc3b1204624cb54645f0becfebaa04a) · [Frozen comparison 638a55e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/638a55e6395b4590c271e7738593be989a6be270) · [Closest result and search log](histories-protocol.md) · [Finding, derivation and test](histories.md) · [Data](histories-data.csv) · [Solver](histories.py) · [Plot](histories_plot.py)
+
+**Conditional rate and counterexample.** [Proof](histories-proof.md) uses the known running sum constraint and weighted graph entropy formula. With one unit stored per side, 190 of 4,096 twelve-bit records have zero traffic. Fair alternation and independent ordering of opposite pairs are both minima with different entropy. No minimum alone picks the law.
+
+Run histories.py and histories_plot.py. [Counts](histories-counts.csv) · [Weighted walks](histories-weights.csv) · [Power](histories-test.csv). Deterministic, no seed. Rates to $10^{-9}$ and derivatives to $10^{-6}$. At least 75 equal triples out of 600 challenges zero flow under the specified storage, payment and readout controls. Next price distance along the time axis itself.

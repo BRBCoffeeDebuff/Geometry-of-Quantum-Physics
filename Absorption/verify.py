@@ -41,7 +41,8 @@ def main():
                        "locality.py", "locality_plot.py",
                        "shuffle.py", "shuffle_plot.py",
                        "noise.py", "noise_plot.py",
-                       "balance.py", "balance_plot.py"):
+                       "balance.py", "balance_plot.py",
+                       "histories.py", "histories_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

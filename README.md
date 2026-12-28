@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · If [two lamps must fund full marks from real half waves](Absorption/balance.md) and each can store one unit, independent fair destinations require at least one sixth of a unit in movement per launch in the long run. Quantum theory does not require those half payments.
+**Current finding** · [Choosing a least-transfer history](Absorption/histories.md) admits just 190 of 4,096 possible twelve-launch records with one unit of storage per lamp. It still leaves the probabilities among those histories unspecified.
 
 | Read the absorption studies | What to look for |
 |---|---|
@@ -25,6 +25,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [30O · Can a local optical operation erase which-pair tags?](Absorption/shuffle.md) | An ideal private mixer and attenuator can bound their use. A finite menu can leave perfectly distinguishable tags. |
 | [30P · Can added noise hide tiny differences?](Absorption/noise.md) | A conditional gap survives its extra clicks. A leaked copy defeats it. |
 | [30Q · What funds independent full payments?](Absorption/balance.md) | Given real half waves and one unit of storage each, one sixth must move per launch in the long run. |
+| [30R · Can least-transfer histories look independent?](Absorption/histories.md) | At most half a bit per launch with unit capacity and no traffic. |
 
 | Read the phase and energy studies | What to look for |
 |---|---|
