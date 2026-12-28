@@ -234,3 +234,13 @@ Run <code>python3 -B LoopPhase/speed.py</code> and <code>python3 -B LoopPhase/sp
 Uzdin and Gat Eqs. (8)–(10) price a lossy embedding. Nakahira et al. solve the unconstrained symmetric discrimination problem. With a fixed blank pointer, one extra constraint on the matched output gives both the minimum endpoint cost and the price of tracking a whole curve. Some wrong answers allow useful labels for no extra motion. At four slots and four units of exposure, six matched reports in 69 launches challenge a .01 radian overhead and its calibration. Reading a label once leaves its persistence unproved. Next examine repeated inspections.
 
 Run <code>python3 -B LoopPhase/pointer.py</code> and <code>python3 -B LoopPhase/pointer_plot.py</code>. Seed 2912401. Pointer tolerance $10^{-9}$ and length tolerance $10^{-4}$. The coarse mesh and coarse propagation can miss. Clean replay reproduced 139 tables and 22 figures. The independent 24-case optimization uses the optional environment in the proof.
+
+## 29W · An answer at the deadline or a history of answers?
+
+28 December 2026 UTC · [Source b7cfe87](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b7cfe87279af95ba350017ea63807a1aaffbe71a) · [Frozen comparison 3db75a3](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3db75a30b4e112262d58c74b76e2f0b9e2de29fd) · [Closest result and search log](survival-protocol.md) · [Finding, derivation and test](survival.md) · [Data](survival-data.csv) · [Solver](survival.py) · [Plot](survival_plot.py)
+
+[Proof](survival-proof.md) · [Matrix evolutions](survival-check.csv) · [Reused pointer](survival-reuse.csv) · [Trial design](survival-cost.csv)
+
+Facchi and Pascazio Eq. (2.7) give repeated survival and Ciccarello et al. §5.8 describe diverging coupling in collision models. For fixed blank checks, prescribed residual waves and error-free lasting labels, the angular price per interval is sharp. A smooth history costs order square root of the number of equal inspections. Delaying all reports until the last check keeps the total finite but demands a growing peak. In a binary run at peak two, at least 12 reporting launches in 25 over 16 checks challenge the budget and inspection assumptions. No individual occurrence has been derived. Next replace freely controlled labels with physical time translates under energy conservation.
+
+Run <code>python3 -B LoopPhase/survival.py</code> and <code>python3 -B LoopPhase/survival_plot.py</code>. Seeds 2912501–2912502, matrix tolerance $10^{-9}$. Clean replay reproduced 143 tables and 23 figures. Prior reports copied into fresh storage work, while simply re-reading one coherent flag fails.

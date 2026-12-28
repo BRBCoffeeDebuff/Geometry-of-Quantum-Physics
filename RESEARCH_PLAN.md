@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 29W.** Screen repeated interrogation, finite interaction, durable flags and continuous monitoring. Can a [terminal pointer](LoopPhase/pointer.md) become a persistent, independently checkable record with bounded joint motion? Seek a quantitative tradeoff for finite observation resolution. Separate an uninspected memory from a sequence of actual reads.
+**Current assignment — Note 29X.** Screen the Wigner–Araki–Yanase measurement limit, time-reference resources and time translation symmetry. Replace freely addressed arrival labels by true time translates of one positive-energy pulse. Can a strictly energy-conserving surface keep the named waves intact and acquire the [required marks](LoopPhase/survival.md)? Bound the disturbance if ideal preservation fails. Count any external clock, power source and conversion from angle to deposited action.
 
 ## Progress
 
@@ -111,8 +111,9 @@
 | [29T](LoopPhase/when.md) | How soon can a clock report an exact time? | A dim Fourier output bounds the exact record fraction. Keeping unresolved amplitudes can reach the bound at every scheduled inspection. The same wave permits no report. |
 | [29U](LoopPhase/speed.md) | How fast can the returning wave change? | One measured fraction certifies a sharp worst error for bounded joint motion. A later correction can remove the error entirely. |
 | [29V](LoopPhase/pointer.md) | Can a label come for free? | A fixed blank pointer can give useful, fallible answers at no extra rotation. Perfect reports require extra motion. |
-| [29W](#from-a-wave-to-a-detector-record) | Can a report survive repeated checks at finite cost? | Next |
-| [29X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [29W](LoopPhase/survival.md) | Can a report survive repeated checks at finite cost? | Any finite schedule is possible for the compatible wave snapshots. Maintaining a smooth distribution of first reports costs unbounded total rotation as checks become arbitrarily frequent. |
+| [29X](#from-a-wave-to-a-detector-record) | Can an energy-conserving surface mark true arrival times without changing the named pulses? | Next |
+| [29Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -291,7 +292,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Fifty-third decision, 28 December 2026.** [One terminal reading](LoopPhase/pointer.md) has a sharp price at any required accuracy and reporting rate. The same pulse pattern permits a blank screen or informative reports. An accurate report can disappear on a later check.
 
-**Next assignment, 29W.** Screen repeated interrogation, finite interaction, durable flags and continuous monitoring. Can a [terminal pointer](LoopPhase/pointer.md) become a persistent, independently checkable record with bounded joint motion? Seek a quantitative tradeoff for finite observation resolution. Separate an uninspected memory from a sequence of actual reads.
+**Fifty-fourth decision, 28 December 2026.** [Repeated inspections](LoopPhase/survival.md) constrain an entire history. At eight arrival times, keeping the ideal timing law over 4,096 inspections costs 19.40 radians. A last-only report with the same final probability costs 1.44, concentrated at the end. No finite strength delivers either in the limit.
+
+**Simplicity check after 29W.** [One drawing of the output fractions](ONE_PULSE.md#6-test-the-same-surface-three-ways) now serves the wave, a pointer and a dated record. For n modes, the unread calculation needs n probabilities with one normalization. The terminal price needs one additional coincidence fraction. The timing calculation needs the report rate and interval at each check. With the channel and clock supplied there are no fitted parameters. Quantum mechanics gives the same answers and supplies the amplitude and probability laws. The controlled construction adds a blank memory, a readout convention and new storage for dated answers. Keep the geometric bounds as tests of devices. Retire the inference that the least turn selects an event or prices its deposited action.
+
+**Next assignment, 29X.** Screen the Wigner–Araki–Yanase measurement limit, time-reference resources and time translation symmetry. Replace freely addressed arrival labels by true time translates of one positive-energy pulse. Can a strictly energy-conserving surface keep the named waves intact and acquire the [required marks](LoopPhase/survival.md)? Bound the disturbance if ideal preservation fails. Count any external clock, power source and conversion from angle to deposited action.
 
 ## Define what light could minimize
 
@@ -598,6 +603,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[29U · The cost of changing the wave](LoopPhase/speed.md)** gives a sharp uniform error, an explicit device and a single-output test. This uses a joint speed budget and an external clock. There is still no reason for a physical event or an action spacing.
 
 **[29V · A readable label](LoopPhase/pointer.md)** adds a fixed, initially blank pointer. One extra matched-output fraction determines the sharp terminal price. Error-free labels require extra motion. A second read changes the statistics in a binary example.
+
+**[29W · Timing an enduring report](LoopPhase/survival.md)** prices the ideal first-report distribution with scheduled blank inspections. The geometry separates a reusable pointer and a history of reports. Both descriptions still assume controllable arrival sectors.
 
 ## Decide what survives
 

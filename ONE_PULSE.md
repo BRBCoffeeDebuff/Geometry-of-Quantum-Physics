@@ -69,6 +69,16 @@ We tried a stronger idea. Perhaps the distance between two possible marks tells 
 
 There is still a useful limit. Now let the pulse span eight possible times. In the [clock example](LoopPhase/when.md), one dim output gets 1.373% of launches. On trials carrying a perfect record, an equal wave would send one eighth there on average. So **at most 10.98% of launches can already carry an error-free time label**. The same interference permits zero labels. The dim port rules out some accounts of what has happened without specifying the actual history.
 
+## 6. Test the same surface three ways
+
+**Look at the wave.** Recombine the pulses so that an undisturbed wave would return to a single bright output. A [finite interaction](LoopPhase/speed.md) can move amplitude out of that output only so fast. The earliest displaced fraction can grow at most as the square of the time. Ideal exponential loss of contrast starts faster.
+
+**Look at the screen.** A [fixed blank screen](LoopPhase/pointer.md) can acquire some fallible information while the wave follows its least costly course. For a perfectly reliable report, some of the amplitude returning to the bright output must also move the screen. That extra rotation has a measurable lower bound.
+
+**Check whether the answer stays put.** In a two-time model, [reading a reusable pointer](LoopPhase/survival.md) only at the deadline produces an answer on 63% of launches. Checking it sixteen times cuts the chance of ever seeing an answer to 9%. A recorder with fresh storage can keep the original schedule, at an increasing cost as we demand finer time resolution.
+
+The geometric calculation uses one picture throughout. Take the square root of the fraction in each distinguishable output. These lengths form the coordinates of a point on a unit sphere. Moving the point requires a turn. Demanding that some outputs carry reports, or that earlier reports remain readable, changes which turns are possible. This is a distance between observable patterns. The same calculation leaves open the route light traveled, the energy paid for a record, and why one output is observed.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
