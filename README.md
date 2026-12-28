@@ -42,6 +42,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[How much of a pulse can a resonator hold?](Fields/source.md)** Note 26C finds when a waveform can be balanced for free. A weak late correction can cost [many low-frequency photons](Fields/source-cost.md) even at fixed energy. [See the comparison](Fields/source.png).
 
+**[How much energy can one photon leave in a resonator?](Fields/photon.md)** Note 26D bounds the mean energy at a chosen instant. [Two classical replays](Fields/photon.png) reproduce that mean. Another measurement distinguishes the preparations.
+
 **Start with [What can a shortest path explain?](PhaseGeometry.pdf)** The 12-page research note develops one possible mechanism, tests it on entangled pairs and compares two ways a hidden distance might affect timing. [Related work](RELATED_WORK.md) maps the results to published papers and preprints, including a probability-theory proof of the main converse.
 
 **[Does the geometry simplify the physics?](COMPARISON.md)** This review compares the shortest calculations for the same observable, counts the state coordinates and separates a fixed transfer per cycle from a photon-number measurement.

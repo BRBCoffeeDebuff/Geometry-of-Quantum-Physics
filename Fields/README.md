@@ -22,6 +22,12 @@
 * **Checks.** [Kirchhoff evolution and step inputs](source.py) · [Loading](source-loading.csv) · [Ports](source-port.csv) · [Refinement](source-checks.csv) · [Timing exception and numerical failure](source-exceptions.csv) · [Short deadlines](source-short.csv) · [Waveforms](source-pulses.csv) · [Scattering](source-scatter.csv). [Photon code](source_cost.py) · [Cost](source-cost.csv) · [Photon integral checks](source-refine.csv) · [Missed frequencies](source-infrared.csv) · [Vacuum divergence](source-vacuum.csv) · [Plot](source_plot.py).
 * **Decision.** Coherent excess and classical circuit energies agree. Doubled voltage quadruples the stored signal. A proposed two-waveform power test uses 5,478 launches per setting, simultaneous absolute tolerance 0.03 conditional on calibration. No irreversible event or action scale follows. Deterministic tolerances $10^{-9}$ for circuit evolution, $10^{-5}$ for voltage bins and $10^{-6}$ for cost quadratures. The half-period check uses 60 digits after a small positive difference was missed by a threshold.
 
+**26D · One-photon loading, 28 December 2026.** [Proof, replay and homodyne comparison](photon.md) · [Prior work and frozen test from 7a2bba8](photon-protocol.md) · [Figure](photon.png).
+
+* **Conditional bound.** Yamamoto and James Eq. 14 is a white-noise memory result. Tsang Eq. 17 treats a band-limited free energy density. The present exact circuit and positive-frequency, fixed-mean input give 87.7294% at mean resonance for damping ratio 0.4. The energy-independent ceiling is 90.2623%, approached as the mean energy vanishes. An apparent equality in a weak-coupling control needed [higher precision](photon-precision.csv). Priority open.
+* **Checks.** [Continuum code](photon.py) · [Optima](photon-optima.csv) · [Limits](photon-limits.csv) · [Curve](photon-envelope.csv) · [Spectral target](photon-wave.csv) · [High precision](photon_precision.py) · [Independent code](photon_check.py) · [Constrained bins](photon-independent.csv) · [Time evolution](photon-replay.csv) · [Waveforms](photon-trace.csv) · [Homodyne](photon-meter.csv) · [Plot](photon_plot.py). No random inputs. Continuum identities and replay at $10^{-8}$, independent optimization target $10^{-5}$.
+* **Decision.** Averaging two orthogonal classical phases gives the photon mean curve. A different bounded statistic distinguishes the specified preparations for a calibrated receiver in 5,478 launches per setting with simultaneous tolerance 0.05. This is standard quantum optics, with no data taken. The stored fraction is not a click probability.
+
 ## Reproduction
 
 From a clean checkout with Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 Matplotlib 3.10.8 and mpmath 1.3.0. Region checks are deterministic. The light mode check uses the seed recorded above. Keep assertions enabled. Absolute thresholds $10^{-9}$ on kernels and $10^{-11}$ on Fock and mode tests. Bitwise output can depend on the libraries.
@@ -40,7 +46,11 @@ python3 -B Fields/light_plot.py
 python3 -B Fields/source.py
 python3 -B Fields/source_cost.py
 python3 -B Fields/source_plot.py
+python3 -B Fields/photon.py
+python3 -B Fields/photon_check.py
+python3 -B Fields/photon_precision.py
+python3 -B Fields/photon_plot.py
 git diff --stat -- Fields
 ~~~
 
-**Next step.** Screen the maximum instantaneous excess for one incident photon in the same circuit. Check whether the best waveform can have a sharp start, and distinguish energy from a detector probability.
+**Next step.** Screen the vacuum false-alarm cost of a detector confined to a bounded region, contrasting ideal mode projections with a causal local interaction.
