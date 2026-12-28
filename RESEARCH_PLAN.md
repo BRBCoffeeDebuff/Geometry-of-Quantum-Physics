@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 27G.** Test an action-driven circle as an explanation for both the event and its amount. Compare one and two units using identical early flux, calibrated count records and prior work on threshold detection.
+**Current assignment — Note 27H.** Drop the fixed waveform on each launch. Seek a time-separation bound at given bandwidth and study what an averaged spectrum can establish.
 
 ## Progress
 
@@ -59,8 +59,9 @@
 | [27D](WaveHistory/lag.md) | What information suffices for all mean arrivals in a slotted guide? | Exact minimum count. Even all means can hide half the probability of an individual slot. |
 | [27E](WaveHistory/range.md) | What survives for continuous pulses? | Exact clock equivalence and unstable extrapolation. A scalar filter needs more information. |
 | [27F](WaveHistory/halves.md) | Can chronological ordering determine probabilities? | Biased counterexample. Conditional proof from two half relations and one more check. |
-| [27G](#from-a-wave-to-a-detector-record) | Can an action-driven wheel set count and timing? | Next |
-| [27H onward](#from-a-wave-to-a-detector-record) | What supplies the detector state? | Planned |
+| [27G](WaveHistory/wheel.md) | Can an action-driven wheel set count and timing? | One turn works with an assumed scale and random start. Nearby marks require storage. |
+| [27H](#from-a-wave-to-a-detector-record) | Can arbitrary pulse fluctuations invalidate that cost? | Next |
+| [27I onward](#from-a-wave-to-a-detector-record) | What supplies the detector state and action scale? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -317,6 +318,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[27E · Continuous timing](WaveHistory/range.md)** An ideal scan can determine far more than a finite-precision device. The short-delay bound shows an operational limit of inferring coherence. No rule for the existence of a detection follows.
 
 **[27F · Chronological probability](WaveHistory/halves.md)** Changing the order of the argument replaces one set of assumptions about the apparatus with another. The photon count, the classical strength coordinate and a reason for the response law remain open.
+
+**[27G · Paying per mark](WaveHistory/wheel.md)** The first turn matches the desired law. Subsequent turns expose a storage cost even for a receiver with arbitrary timing logic. A sufficiently large programmed store can duplicate the quantum record. A bound on action actually delivered in each short interval is the fragile premise.
 
 ## Decide what survives
 

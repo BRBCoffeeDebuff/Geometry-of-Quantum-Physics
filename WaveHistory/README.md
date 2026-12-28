@@ -41,6 +41,11 @@ The minimum can see every intermediate phase of the retained field. Even with th
 * **Counterexample and conditional proof.** One complete chronological mark with known strength total can follow any threshold distribution causally. Even identical conditional rules inside each half allow a biased singular distribution. For a response depending only on cumulative strength with nonempty halves, repeating the rule also at the three-quarter point of the first three quarters forces the identity. The clock argument gains no action scale.
 * **Simulation.** [Code](halves.py) · [Counts](halves-bins.csv) · [Tests](halves-tests.csv) · [Resolution](halves-mesh.csv) · [Held-out](halves-unequal.csv) · [Power](halves-power.csv) · [Plot](halves_plot.py). Seed 270600, tolerance $10^{-12}$. With 100,000 launches per law and 99% simultaneous coverage plus 0.001 bias per cumulative chance, the 2.00-point threshold detected a biased law at 3.04 points. A two-threshold control passes that comparison but fails a half test. Conventional quantum theory gives every probability directly for the stated mode measurement.
 
+**27G · 28 December 2026 UTC.** [Source 2004af7 and prior work](wheel-protocol.md) · [Frozen comparison](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/84448a01e4c2de122b168c50ae8272ad3bf50eeb) · [Explanation](wheel.md) · [Proof](wheel-proof.md) · [Instrument](wheel-test.md) · [Figure](wheel.png)
+
+* **Counterexample and sharp conditional bound.** Systematic sampling on a circle gives the first mark with a uniform initial angle. More turns give incorrect fluctuations. For fixed smooth delivered action, the range of the balance is exactly the least initial-store capacity when preload may depend on the random seed. Infeasible mass is the minimum record-law distance with known total. Paltani Eq. 4 gives the exact small-capacity formula. A preprogrammed large store can match every time. Action per mark is imported.
+* **Checks.** [Code](wheel.py) · [Linear programs](wheel-constraints.csv) · [Ideal samples](wheel-feasibility.csv) · [Mesh](wheel-mesh.csv) · [Starting angle](wheel-angle.csv) · [Detector](wheel-detector.csv) · [Scores](wheel-test.csv) · [Gaps](wheel-gaps.csv) · [Plot](wheel_plot.py). Seeds 270700–1, tolerance $10^{-10}$. The ideal finite law and independent constraints pass. Two close marks are a robust one-sided test at 99% with assumptions in the instrument note. Simulations give 1 versus 1,940 such launches out of 10,000 for the wheel and the quantum comparator. No experiment.
+
 ## Reproduction
 
 Use a disposable checkout with Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 and Matplotlib 3.10.8. From the repository root run
@@ -62,9 +67,11 @@ python3 -B WaveHistory/range_clock.py
 python3 -B WaveHistory/range_plot.py
 python3 -B WaveHistory/halves.py
 python3 -B WaveHistory/halves_plot.py
+python3 -B WaveHistory/wheel.py
+python3 -B WaveHistory/wheel_plot.py
 git diff --stat -- WaveHistory
 ~~~
 
 The scripts rewrite only this directory's generated tables and figure. Use the same numerical libraries for byte comparisons and leave assertions enabled.
 
-**Next step.** Test a wheel that advances with incident action. Seek a causal obstruction using pulses of different total strength and the same early waveform.
+**Next step.** Let pulse shape fluctuate. Test whether limited bandwidth can replace a known wave profile in the storage argument and whether ordinary spectral measurements could bound the exceptions.
