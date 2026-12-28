@@ -279,6 +279,14 @@ Suppose two descriptions give the same brightness of scattered light in every di
 
 One more input changes the verdict. Allow the wave model to copy each axis into both outgoing axes and discard the relative phases. With coefficients taken from the electron formula, this construction gives both linear readings exactly. To predict the recorded events, it still needs an independent counting rule. The electron calculation supplies the weights from the interaction. The geometric picture earns its place by identifying a missing measurement.
 
+## 26. Can we count what is hidden inside?
+
+Stay with a single deflected ray. A surface observer can prepare a straight-line oscillation at every angle and measure any straight-line component that comes out. [Two independent responses](Retention/surface.md) then suffice to fit the electron calculation. Give the observer circular polarization as well and the minimum rises to four. Very near forward scattering the fourth contribution can be too small to resolve.
+
+To see the limit, build a box with four unobserved paths whose responses have the prescribed weights. A photon going through this network can produce every recorded polarization probability of the electron calculation, even when a partner stays outside. Recoil and missing energy are different measurements. This is one sense in which measurements on a surface can characterize a process yet leave its physical realization unsettled.
+
+We have been comparing individual frequencies. A pulse offers another way to look inside. Comparing its frequencies against one another can make a relative delay observable. The [next assignment](RESEARCH_PLAN.md) asks whether those extra data could separate travel time from time spent in storage.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
@@ -286,6 +294,7 @@ One more input changes the verdict. Allow the wave model to copy each axis into 
 | Which way does interference change? | Add the two phase arrows | Propagation, boundary conditions and a calibrated relative phase |
 | What could the surface distinguish? | Measure overlaps. For many readers, [count groups](LoopPhase/many.md) | A fixed recording interaction, readout and conditions on correlations |
 | How many arrivals can it read without mistakes? | Add phase arrows at [each matched total](Absorption/span.md) | An initial clock, pulse spectrum, accessible residual energies and a stationary reader |
+| What can a surface reconstruct? | Compare [two families of paths](Retention/lens.md) or [count polarization responses](Retention/surface.md) | A matter model and allowed probes. Even a complete optical transformation can have several implementations |
 | How often does a port win? | Compare one uniform share with p | The origin of p and a physical source of the distribution |
 | Can both lamps report? | Given one excitation and silent local vacuum, [both cannot](Absorption/lamps.md) | Input number, local response and the quantum probability law |
 | What can paired field samples reveal? | [Undo the splitter](Absorption/unit.md) and check the shapes of both distributions | A calibrated projection law and the oscillator model for number inference |

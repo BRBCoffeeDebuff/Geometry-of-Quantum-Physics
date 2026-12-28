@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 31O.** Screen complete Compton polarization transfer, classical coherency matrices and the minimum number of hidden amplitudes. At one resolved ray can all boundary polarization data, including circular polarization and a retained reference, force a microscopic spin interpretation? Calculate what the data can actually certify. Distinguish random ordinary fields, quantum channels and a lossless device with unobserved modes. Find an explicit equivalence or a distinguishing measurement. Track calibration and degeneracies.
+**Current assignment — Note 31P.** Screen causal scattering theory, delay operators, spectral factorization and two-frequency polarization measurements. In a passive stationary optical device, can two interiors yield identical polarization operations at every individual frequency and differ on the timing of one pulse? Remove a common clock shift. Test whether the missing cross-frequency information fixes a least delay, identifies propagation versus storage, or still allows inequivalent implementations. Start with two coherent frequencies and a controlled internal path. Include an absolute time reference, causality and an explicit loss channel. Compare conventional pulse propagation and the proposed temporal distance rule on the same all-launch record.
 
 ## Progress
 
@@ -155,8 +155,9 @@
 | [31L](Retention/lens.md) | Can a massive path reveal the missing scale? | Two angle scans recover a monotone static spherical geometry. They leave the probe mass and unit of action undetermined. |
 | [31M](Retention/recoil.md) | Do light and matter share one action scale? | A closed phase match can fix ratios. Equal exchanges can still vary continuously. |
 | [31N](Retention/cone.md) | What leaves a dipole’s dark direction? | Two models agree at every angle. Their joint polarization rates are 0.49% and 2.22%. Mixing restores agreement. |
-| [31O](#from-a-wave-to-a-detector-record) | What can all polarization measurements certify? | Next |
-| [31P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [31O](Retention/surface.md) | How many independent polarization responses does a surface see? | Two with linear settings, four with complete polarimetry on an interior ray. Hidden paths can reproduce the full operation. |
+| [31P](#from-a-wave-to-a-detector-record) | Can a pulse reveal hidden delay after complete single-frequency measurements? | Next |
+| [31Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -443,7 +444,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Ninety-seventh decision, 28 December 2026.** [Polarization-resolved recoil](Retention/cone.md) shows how a surface that measures only intensity can miss transfer between polarizations. A wider class of ordinary wave responses fits the two linear readouts. Dipole projection is useful at low energy, while the specified electron interaction predicts more.
 
-**Next assignment, 31O.** Screen complete Compton polarization transfer, classical coherency matrices and the minimum number of hidden amplitudes. At one resolved ray can all boundary polarization data, including circular polarization and a retained reference, force a microscopic spin interpretation? Calculate what the data can actually certify. Distinguish random ordinary fields, quantum channels and a lossless device with unobserved modes. Find an explicit equivalence or a distinguishing measurement. Track calibration and degeneracies.
+**Ninety-eighth decision, 28 December 2026.** [Complete polarization data](Retention/surface.md) bound the minimum number of incoherent responses to a single ray. For the electron calculation a full-rank operation does not identify a unique interior. Even a reference entangled with that ray experiences the same operation in a hidden-path network.
+
+**Simplicity check after 31O.** [The reader's guide](ONE_PULSE.md#23-what-if-we-send-something-slower-than-light) compares what an observer can infer in three cases. Two angular scans reconstruct two static radial functions with one calibrated speed and a complete set of return angles. The geometric argument explains a missing scale and uses the standard geodesic equations. Two outgoing directions give an energy ratio for a free target with known mass. Adding four phase vectors, parallelism and a one-for-one match exposes a possible common action scale, without improving the recoil prediction. Finally a two-component polarization with 16 independent real response coefficients at one ray can be inferred from 16 unconditional transmission probabilities. The four hidden-path amplitudes are one factorization. With a specified charge, mass, energy, initial spin distribution and coupling, conventional quantum electrodynamics fixes the coefficients across rays. The fitted network borrows those coefficients. No new fundamental constant, rule for individual outcomes or experimentally distinct prediction has emerged. Keep the geometric reconstructions and failures. Return to pulse timing before attributing a physical distance to an inferred phase.
+
+**Next assignment, 31P.** Screen causal scattering theory, delay operators, spectral factorization and two-frequency polarization measurements. In a passive stationary optical device, can two interiors yield identical polarization operations at every individual frequency and differ on the timing of one pulse? Remove a common clock shift. Test whether the missing cross-frequency information fixes a least delay, identifies propagation versus storage, or still allows inequivalent implementations. Start with two coherent frequencies and a controlled internal path. Include an absolute time reference, causality and an explicit loss channel. Compare conventional pulse propagation and the proposed temporal distance rule on the same all-launch record.
 
 ## Define what light could minimize
 
@@ -838,6 +843,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[31M · Phase and recoil](Retention/recoil.md)** Noncollinear scattering can equate action ratios once a unit phase balance and a closed mechanical balance are given. This leaves the wave amplitudes, calibrated scale and probabilities open.
 
 **[31N · A nominally dark direction](Retention/cone.md)** The polarized electron formula and a fitted axis-preserving rule agree in intensity for every direction and separate in a joint polarization record. Incoherent mixing can produce both linear readings. Absolute rates and individual-event statistics need extra assumptions.
+
+**[31O · Complete polarization at a surface](Retention/surface.md)** Two complex responses suffice for linear measurements and four are necessary with complete polarization on a noncollinear electron ray. A unitary with hidden paths gives identical polarization and reference data. This is a conditional count of amplitudes, with no claim of a unique interior or a fixed action unit.
 
 ## Decide what survives
 

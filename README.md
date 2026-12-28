@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Two identical brightness patterns hide different polarization transfer](Retention/cone.md). Measuring an outgoing polarization separates an axis-preserving fit from ordinary electron scattering. Allowing waves to mix the two polarizations restores agreement on these readings. The [energy relation](Retention/recoil.md) alone supplies no probabilities.
+**Current finding** · [What can a surface learn about a hidden interaction?](Retention/surface.md) For one deflected ray the full polarization record requires four independent responses in the electron model. Two suffice with linear polarizers alone. A different interior can implement the same operation. The [next test](RESEARCH_PLAN.md) asks what a short pulse adds through phase differences between frequencies.
 
 | Read the retention studies | What to look for |
 |---|---|
@@ -22,6 +22,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [31L · Can a massive path reveal the missing scale?](Retention/lens.md) | Two angle scans recover a monotone static spherical geometry. They leave the probe mass and unit of action undetermined. |
 | [31M · Do light and matter share one action scale?](Retention/recoil.md) | A closed phase match can fix ratios. Equal exchanges can still vary continuously. |
 | [31N · What leaves a dipole’s dark direction?](Retention/cone.md) | Two models agree at every angle. Their joint polarization rates are 0.49% and 2.22%. Mixing restores agreement. |
+| [31O · How many independent polarization responses does a surface see?](Retention/surface.md) | Two with linear settings, four with complete polarimetry on an interior ray. Hidden paths can reproduce the full operation. |
 
 | Read the absorption studies | What to look for |
 |---|---|

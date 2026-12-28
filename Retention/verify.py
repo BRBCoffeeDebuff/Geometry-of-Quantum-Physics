@@ -37,7 +37,8 @@ def main():
                        "quantum.py", "quantum_plot.py",
                        "lens.py", "lens_plot.py",
                        "recoil.py", "recoil_plot.py",
-                       "cone.py", "cone_plot.py"):
+                       "cone.py", "cone_plot.py",
+                       "surface.py", "surface_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))
