@@ -38,6 +38,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[What ties exchange to spin?](Fields/sign.md)** Note 26A shows why two separated regions expose the wrong statistics in free relativistic fields. [An example](Fields/sign.png) shows how a numerical cutoff can make even the accepted rule appear to fail.
 
+**[What fixes the weight of a light wave?](Fields/light.md)** Note 26B gives a conditional reason for one field normalization across frequencies and polarizations. [A detector counterexample](Fields/light.png) shows why four precise readings cannot fix it. The action unit remains unknown.
+
 **Start with [What can a shortest path explain?](PhaseGeometry.pdf)** The 12-page research note develops one possible mechanism, tests it on entangled pairs and compares two ways a hidden distance might affect timing. [Related work](RELATED_WORK.md) maps the results to published papers and preprints, including a probability-theory proof of the main converse.
 
 **[Does the geometry simplify the physics?](COMPARISON.md)** This review compares the shortest calculations for the same observable, counts the state coordinates and separates a fixed transfer per cycle from a photon-number measurement.
