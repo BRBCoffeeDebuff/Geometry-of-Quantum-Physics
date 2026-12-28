@@ -2,7 +2,7 @@
 
 Can a shortest-distance rule explain why quantum outcome frequencies scale with squared amplitudes? This project tests that idea with mathematical models, simulations, and independent quantum calculations.
 
-**[Research plan and current assignment](RESEARCH_PLAN.md)** · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
+**[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
 **Current finding** · [Eight readers who fool every pair check](LoopPhase/votes.md) · Two recording surfaces give identical early and late guesses for every pair of observers. On a wave spanning both times, the predicted bright fractions are 53.125% and 66.667%.
 

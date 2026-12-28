@@ -1,0 +1,74 @@
+# One pulse, two possible times, one detector record
+
+[Research plan](RESEARCH_PLAN.md) · [All studies](README.md) · [Latest technical checkpoint](LoopPhase/votes.md)
+
+Imagine a pulse that can reach an apparatus early or late. A recording surface may keep a trace of its arrival. A controlled delay then brings the two alternatives together. One detector lights up when the waves reinforce each other, the other when their relative sign is reversed.
+
+**If light takes the shortest route through time, why should changing the phase on the other route matter?** That is the first question a geometric explanation must answer. Even a correct prediction of the bright fraction leaves two more questions. Which detector makes a permanent mark on this launch? How much did it receive?
+
+~~~text
+                      early ─── surface ─── delay ───╮
+source ─── splitter ──┤                              ├── recombine ── two outputs
+                      late ──── surface ─────────────╯
+                                   │
+                            possible records
+~~~
+
+This guide puts existing results side by side. Each proposed instrument uses its own stated controls. No single laboratory experiment has joined these steps.
+
+## 1. Carry two angles to the meeting point
+
+One wave can be drawn as an arrow with cosine and sine components. A quarter cycle rotates the arrow by 90 degrees. Length stays the same. When two arrows meet, turning one can change their sum from twice as long to zero. This rotation lives in the description of the wave. The polarization can stay fixed.
+
+![A quarter turn changes relative phase and the combined intensity](PhaseRouting/FollowUp/quarter.png)
+
+For balanced, perfectly matched waves the bright fraction is $(1+\cos\phi)/2$. The one-photon prediction for the **probability** of that output is the same number. These two calculations use linear superposition and a squared length. The second also assumes the quantum probability rule.
+
+Give each path its own switch to reverse its sign. Equal switches should light one port, unequal switches the other. A fixed local ranking of the four possible offers has a best offer. With its switch in place the same offer wins both ways the opposite switch can be set. A device given only the winning offer must fail at least once in four. Randomizing the ranking independently of the switches preserves the bound.
+
+[The two-switch proof](TemporalPaths/minimum.md) rules out that specific information loss. A global rule can still use both paths. [The test with a variable delay](TemporalPaths/waves.md) spells out what it must reproduce. A stationary optical travel time, a distance between state vectors and the time recorded at a detector are three different quantities.
+
+## 2. Ask what the surface remembers
+
+Optical holography gives a simple way to read phase. Mix a field with a known reference and turn the reference in quarter steps. The opposite brightness differences reveal the two components. Without independent power calibration, swapping the signal and reference powers can preserve the pattern while changing the energy taken from the signal by a factor of nine. [See the two indistinguishable holograms](WaveHistory/hologram.md).
+
+For a different experiment, let the early and late alternatives leave normalized states $a$ and $b$ on an initially blank recorder. After matching the two waveforms, the bright probability is
+
+$$
+p=\left\|\frac{a+e^{i\phi}b}{2}\right\|^2
+=\frac{1+\operatorname{Re}(e^{i\phi}\langle a,b\rangle)}{2}.
+$$
+
+Identical traces let the two waves cancel completely at the right phase. Perfectly distinguishable traces have zero overlap, giving half at each output for every phase. This is the short quantum calculation. In an ordinary wave analogue the traces can be orthogonal field modes and the answer is a power fraction.
+
+**A worked example.** The [eight-reader model](LoopPhase/votes.md) gives identical early and late answer probabilities for every pair of observers in two devices. Yet their full traces can overlap by $1/16$ or $1/3$. At zero phase these give $17/32$ or $2/3$ bright. A pair of observers can miss information carried by the whole surface. This is a concrete boundary question. [Gravitational holography](WaveHistory/window.md) needs its own assumptions and tests.
+
+## 3. Put the minimum at the detector
+
+Continue with $p=2/3$. Give the two detector channels squared gains $p$ and $1-p$. Draw a hidden share X uniformly in $[0,1]$. Compare the squared adjustments needed to cancel two residual waves,
+
+$$
+\frac{X}{p}\quad\text{and}\quad\frac{1-X}{1-p}.
+$$
+
+At $X=0.6$ the scores are 0.9 and 1.2. The first wins. In general it wins precisely for $X<p$. The frequency is p because the winning interval has that length. This is the [known selector](PhaseRouting/README.md). The gain, uniform draw and comparison rule were supplied. For this binary prediction, sampling a uniform number and comparing it with p is shorter.
+
+It is harder to move a physical quantity. [The sweep model](PhaseRouting/FollowUp/README.md) can move nearly all of a continuously prepared action to the winning port in a slow limit. At an exact tie with equal links, both meters receive half of what left the center. Near a tie, finite sweeps can produce two appreciable deposits. A fractional meter reading has no automatic translation into a photon click.
+
+## 4. Follow the payment and the mark separately
+
+Double the classical wave amplitude and the deposited action quadruples. Every normalized direction and every winning comparison can stay the same. A direction cannot fix what this rescaling changes.
+
+In the conventional oscillator model an energy step at angular frequency $\omega$ is $\hbar\omega$. The action step is $\hbar$. A finite time pulse can contain a range of frequencies, so the single-mode energy formula alone does not specify its measured energy histogram. [Counting phase turns](TemporalPaths/action.md) leaves the conversion scale open. [One excitation stored across two receivers](Fields/choice.md) can still be coherently reversed. Counting a single occupied receiver at the end does not tell us when reversal became impossible.
+
+## What the geometry has earned
+
+| Question | Shortest useful account so far | Physical input still needed |
+|---|---|---|
+| Which way does interference change? | Add the two phase arrows | Propagation, boundary conditions and a calibrated relative phase |
+| What could the surface distinguish? | Measure overlaps. For many readers, [count groups](LoopPhase/many.md) | A fixed recording interaction, readout and conditions on correlations |
+| How often does a port win? | Compare one uniform share with p | The origin of p and a physical source of the distribution |
+| How much arrives? | A continuous transfer scales with the prepared wave. The quantum ladder gives discrete steps | A mechanism fixing the quantum scale and the coupling to the instrument |
+| When is the result permanent? | Attempt to erase the record and recover interference | Which systems are accessible and what physically prevents reversal |
+
+**Verdict.** Geometry simplifies the description of interference and the limits on recording. The shortest-route hypothesis has lost one local version. The calculations still use quantum or classical wave laws, and the detector model adds assumptions. There is no end-to-end derivation or measured departure from quantum physics here. The [next experiment to analyze](RESEARCH_PLAN.md) asks what a reversal can tell us about the time of a choice.

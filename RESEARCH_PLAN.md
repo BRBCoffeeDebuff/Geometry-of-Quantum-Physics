@@ -1,6 +1,6 @@
 # Research plan for a geometric explanation of quantum physics
 
-[Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
+[Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
 **Current assignment — Note 29R.** Return to selection of one detector event. Screen quantum erasure, redundant records and reversible versus irreversible branches against [26N](Fields/choice.md) and [27X](WaveHistory/edges.md). Compare a physical choice made at a recording surface with coherent registration of the same reports. Specify which registers the reversal can reach. Seek a sharp distinction that survives missing patches and noise. If a mere hidden label has no observable consequence, record the equivalence and move on to a physical law of selection.
 
@@ -271,6 +271,8 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 **Forty-seventh decision, 28 December 2026.** [Grouping times](LoopPhase/many.md) beats the equal-resolution design starting at three readers in an eight-slot example. The optimal limiting success is the largest allowed number of groups divided by the number of slots. This counts accessible distinctions and leaves the selection of an actual arrival open.
 
 **Forty-eighth decision, 28 December 2026.** [Measured pairs](LoopPhase/votes.md) bound an entire recorder's performance. Conditional pairwise independence preserves the many-reader group count, but the product fringe law fails even with every two-reader probability checked. The two measured fractions can test that failure.
+
+**Simplicity check after 29Q.** [One pulse from source to detector](ONE_PULSE.md) joins the roadblocks in one worked example. The two-arrow picture saves effort, and the group count replaces a large statistical optimization under a conditional independence premise. Neither reduces the assumptions needed for a single event. At a supplied binary gain, the geometric comparison reduces to a uniform draw against that gain. Preserve the failed local minimum and the rescaling counterexample. Return to a choice that changes an observable.
 
 **Next assignment, 29R.** Return to selection of one detector event. Screen quantum erasure, redundant records and reversible versus irreversible branches against [26N](Fields/choice.md) and [27X](WaveHistory/edges.md). Compare a physical choice made at a recording surface with coherent registration of the same reports. Specify which registers the reversal can reach. Seek a sharp distinction that survives missing patches and noise. If a mere hidden label has no observable consequence, record the equivalence and move on to a physical law of selection.
 
