@@ -143,3 +143,18 @@ m1037  site:arxiv.org "positive frequency" "compact support" "modular" compact t
 m1038  "Gaussian" "time-limited" signal "negative-frequency" energy bound negative spectral content minimal uncertainty exponential
 m1039  "local modes" sharp bounds energy "mixedness" Grimmer energy lower upper bound vacuum quantum control quadrature variance high frequency smearing profiles Gao
 ~~~
+
+## Additional feasibility check before choosing a physical example
+
+28 December 2026 UTC. The rapid-decay examples do not meet the proposed cap of 2. Before treating the gate design as feasible, try a finite expansion in integrated Legendre polynomials. Use [DLMF 10.60.7](https://dlmf.nist.gov/10.60#E7) for the Fourier amplitudes and [10.22.57](https://dlmf.nist.gov/10.22#E57) for their Gram matrices. Vary the relative shapes of both quadratures. Look for any normalized orthogonal pair below the cap, or preserve a failed search and provide a separate reachable calibration example. This is a feasibility check, with no extremality claim from finite optimization. Additional web searches follow.
+
+~~~text
+m1040  "local modes" "mean energy" Gaussian mixedness smearing lowest possible energy fixed field support canonical pair optimal Legendre basis chiral current
+m1041  positive energy time limited pair minimum mean photon frequency real antisymmetric Legendre spherical Bessel Weber Schafheitlin identity
+m1042  site:dlmf.nist.gov product of Bessel functions integral t^-lambda Weber Schafheitlin 10.22.57
+m1043  site:dlmf.nist.gov Legendre Fourier transform spherical bessel plane wave expansion Legendre polynomials
+m1044  "compact support" "local modes" detector entanglement mixedness "polynomial" smearing vacuum canonical solution optimal ground energy harmonic oscillator RQP
+m1045  site:arxiv.org minimum excitation energy of localized modes QFT smearing functions Legendre polynomials canonical oscillator mean frequency bound entanglement grades
+m1046  site:arxiv.org "minimum energy" "local mode" localization cost quantum field theory Gaussian oscillator excitation local fields Knight states vacuum
+m1047  "localized modes" "variance" ground state field oscillator Gaussian compact support minimum excitation energy mean frequency optimum smearing
+~~~
