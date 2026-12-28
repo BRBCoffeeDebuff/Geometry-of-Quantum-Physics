@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 26C.** Couple a dynamical source to the field. Screen an exactly controllable interaction with a spectral or scattering prediction. Track work, stability, the regulator and the difference between energy exchange and a recorded event.
+**Current assignment — Note 26D.** Compare the same resonator for an exact single photon and a coherent pulse. Screen positive-frequency localization, the maximum excess energy and the distinction between a temporary excitation and a recorded click.
 
 ## Progress
 
@@ -30,8 +30,9 @@
 | [25F](Matter/timing.md) | Can timing manufacture an exchange reversal? | Sharp cutoff bound, failed classical factor and full detector model. |
 | [26A](Fields/sign.md) | What links spin and statistics in free relativistic fields? | Established locality result, quantitative check and a cutoff artifact. |
 | [26B](Fields/light.md) | Do causal electromagnetic fields fix fluctuations or an action unit? | Common normalization conditional on local generation. Scale and state open. |
-| [26C](#extend-the-same-rules-beyond-light) | What can an interacting source and field exchange? | Next |
-| [26D onward](#extend-the-same-rules-beyond-light) | What fixes interactions and the classical limit? | Planned |
+| [26C](Fields/source.md) | What can an interacting source and field exchange? | Sharp deadline bound, half-period exception and a logarithmic photon cost for coherent signals. |
+| [26D](#extend-the-same-rules-beyond-light) | How much of a single photon can be stored at one instant? | Next |
+| [26E onward](#extend-the-same-rules-beyond-light) | What fixes detection, interactions and the classical limit? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -208,6 +209,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[Locality checkpoint, 28 December 2026](Fields/sign.md).** Spacelike commutativity of observables, together with the usual free-field representations and positive-energy quantization, excludes both wrong assignments in the scalar and Dirac examples. The vacuum mean and one spinor component can each miss the violation. The result rests on established field theory. [Comparison and reproduction](Fields/README.md).
 
 **[Free-light checkpoint, 28 December 2026](Fields/light.md).** Causal commutation permits many positive mode weights. If the same free fields must also give a local quadratic generator with finitely many derivatives, only a common constant remains. Classical brackets share this result. This leaves both the action scale and the single detector record open.
+
+**[Source checkpoint, 28 December 2026](Fields/source.md).** A specified lossless circuit supplies an exact scattering and storage problem. The optimum is a projection of two time-reversed responses. The [mean photon cost](Fields/source-cost.md) of almost saturating the finite-time limit can diverge while total energy stays fixed. A passive circuit still releases the energy and gives no one-event law.
 
 ## Decide what survives
 

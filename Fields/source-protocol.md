@@ -138,3 +138,18 @@ m629  site:arxiv.org "photon" "logarithmic" infrared energy regularization memor
 m630  site:arxiv.org "finite" "mean photon number" "Varvelis" transmission line 2026 short microwave pulses photon number constraints
 m631  "zero integral" "optimal control" harmonic oscillator resonator time reversal pulse zero DC voltage area optimal loading finite horizon oscillator energy maximum
 ~~~
+
+## Follow-up on the tied example
+
+After the half-period control at revision 447a8e0 gave the same maximum, screen a narrower question before generalizing. Can equality also occur away from a half period? Compare the singular values and the integrated response column for critical damping, overdamping and two additional underdamped ratios, including offsets of 0.1% either side of one half period. Check the identity on normalized matrices at $10^{-10}$ absolute precision. This is an exploratory subcase of the Gramian comparison above. The same prior references apply. No further hypothesis about a new resonance is assumed. Web queries on 28 December 2026 UTC except scholarly search m637.
+
+~~~text
+m632  "zero area" optimal pulse exact equality half period harmonic oscillator maximizing stored energy control bipolar damped LC
+m633  "finite time" Gramian "half period" two equal eigenvalues damped oscillator control zero mean input equal energy loading resonator
+m634  "controllability gramian" damped harmonic oscillator explicit eigenvalues time reversal pulses optimal rotation half period energy reachability matched filter
+m635  site:arxiv.org exact eigenvalues harmonic oscillator controllability Gramian damped force half period zero average constrained reachability
+m636  site:arxiv.org half cycle control pulses zero integral time reversed resonant oscillator loading cost energy zero-frequency projection shell
+m637  site:arxiv.org second order systems controllability oscillator energy optimal transfer bipolar pulse integral zero time reversing damping finite time phase equal maxima degeneracy
+m638  "harmonic oscillator" "zero mean" optimal pulse area control gramian storage energy half period singular direction finite time free emission
+m639  unipolar microwave pulse integral zero equality absorption resonator damped half cycles pulse optimal threshold zero area oscillator phase extremal
+~~~

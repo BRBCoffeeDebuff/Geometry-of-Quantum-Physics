@@ -16,14 +16,20 @@
 * **Failures.** Causality alone does not suffice. A local derivative filter can match any finite set of positive readings. A sharp cutoff can mimic nonlocality. Vacuum noise and response are separate. [Slab calculations](light.py) · [Slabs](light-slabs.csv) · [Refinements](light-checks.csv) · [Profiles](light-profile.csv) · [3D mode calculations](light_modes.py) · [Mode checks](light-modes.csv) · [Finite fit](light-fit.csv) · [Figure code](light_plot.py).
 * **Check and limits.** Seed 260002. Opposite displacements in an emulator give 0.08825 vacuum standard deviations of change for the intentionally nonlocal weights. The calibrated design calls for 7,552 launches per setting. No physical data, no advantage over ordinary field theory and no derivation of a unique click.
 
+**26C · Loading a wave source, 28 December 2026.** [Reader explanation and circuit proof](source.md) · [Photon cost theorem](source-cost.md) · [Originality and frozen tests from f79599b](source-protocol.md) · [Figure](source.png).
+
+* **Conditional results for review.** Gough Eqs. 13–15, 21–22 give the boundary dynamics. Bader et al. Fig. 4 treats finite cavity pulses. Varvelis et al. preprint Eqs. 34 and 37 give the voltage-area condition and photon integral. At fixed duration, removing the constant input direction typically changes the optimal short-time energy from linear to cubic. A delayed correction trades energy against duration. The least coherent photon cost grows logarithmically in inverse relative shortfall with a sharp leading coefficient. Exact half-period ties avoid this cost. Priority open.
+* **Checks.** [Kirchhoff evolution and step inputs](source.py) · [Loading](source-loading.csv) · [Ports](source-port.csv) · [Refinement](source-checks.csv) · [Timing exception and numerical failure](source-exceptions.csv) · [Short deadlines](source-short.csv) · [Waveforms](source-pulses.csv) · [Scattering](source-scatter.csv). [Photon code](source_cost.py) · [Cost](source-cost.csv) · [Photon integral checks](source-refine.csv) · [Missed frequencies](source-infrared.csv) · [Vacuum divergence](source-vacuum.csv) · [Plot](source_plot.py).
+* **Decision.** Coherent excess and classical circuit energies agree. Doubled voltage quadruples the stored signal. A proposed two-waveform power test uses 5,478 launches per setting, simultaneous absolute tolerance 0.03 conditional on calibration. No irreversible event or action scale follows. Deterministic tolerances $10^{-9}$ for circuit evolution, $10^{-5}$ for voltage bins and $10^{-6}$ for cost quadratures. The half-period check uses 60 digits after a small positive difference was missed by a threshold.
+
 ## Reproduction
 
-From a clean checkout with Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 and Matplotlib 3.10.8. Region checks are deterministic. The light mode check uses the seed recorded above. Keep assertions enabled. Absolute thresholds $10^{-9}$ on kernels and $10^{-11}$ on Fock and mode tests. Bitwise output can depend on the libraries.
+From a clean checkout with Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 Matplotlib 3.10.8 and mpmath 1.3.0. Region checks are deterministic. The light mode check uses the seed recorded above. Keep assertions enabled. Absolute thresholds $10^{-9}$ on kernels and $10^{-11}$ on Fock and mode tests. Bitwise output can depend on the libraries.
 
 ~~~sh
 python3 -m venv .venv
 . .venv/bin/activate
-python3 -m pip install -r PhaseRouting/requirements.txt
+python3 -m pip install -r Matter/requirements.txt
 export OPENBLAS_NUM_THREADS=1
 python3 -B Fields/regions.py
 python3 -B Fields/sign.py
@@ -31,7 +37,10 @@ python3 -B Fields/sign_plot.py
 python3 -B Fields/light.py
 python3 -B Fields/light_modes.py
 python3 -B Fields/light_plot.py
+python3 -B Fields/source.py
+python3 -B Fields/source_cost.py
+python3 -B Fields/source_plot.py
 git diff --stat -- Fields
 ~~~
 
-**Next step.** Screen a reversible dynamical source coupled to a field. Compare a local action and an ordinary quantum or classical interaction at the same measured energy. Include spectral shifts, a regulator, work and the fate of the apparent single-quantum event.
+**Next step.** Screen the maximum instantaneous excess for one incident photon in the same circuit. Check whether the best waveform can have a sharp start, and distinguish energy from a detector probability.
