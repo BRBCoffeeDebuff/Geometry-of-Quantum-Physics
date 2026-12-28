@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 29N.** Screen quantum Darwinism, spectrum broadcast structure, redundant records and information disturbance. In [29M](LoopPhase/arrival.md) can two separated fragments each attain the one-observer limit? Compare copying a common noisy label with conditionally independent physical registrations. Allow nonuniform errors, use a common channel, count lost trials and identify a joint test that could separate these cases without assuming when the record was selected.
+**Current assignment — Note 29O.** Screen repeated path measurements, positive matrix fidelity, discrete nonlinear optimization and inhomogeneous markers. Determine whether two conditionally independent reports on the [29N clock](LoopPhase/witness.md) do best with identical translated error patterns. Seek rigorous upper bounds or a specific failure. Retain the hidden drift control and separate error on individual edges from the average.
 
 ## Progress
 
@@ -102,8 +102,9 @@
 | [29K](LoopPhase/reverse.md) | How much of a wave must be reversed? | The largest disjoint coherent group sets a sharp one-use cost. A joint final reading can bypass reversal for the payment test. |
 | [29L](LoopPhase/overlap.md) | Can a boundary preserve nearby phases and reverse distant ones? | Yes. For 32 arrival times, .961% neighboring error allows a complete fringe reversal half a turn away. |
 | [29M](LoopPhase/arrival.md) | How well could the recording surface reveal one arrival? | At 1% neighboring error, at most 19.96% of 32 uniform arrivals can be guessed from a separate record. The same error allows a blind guess. |
-| [29N](#from-a-wave-to-a-detector-record) | Do two independent witnesses cost more phase coherence? | Next |
-| [29O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [29N](LoopPhase/witness.md) | Can two observers both reach the single-reader limit? | Yes if they share their mistakes. At intermediate errors conditional independence rules this out. Even the signal and either one report can hide the difference. |
+| [29O](#from-a-wave-to-a-detector-record) | How close to the shared limit can independent records come? | Next |
+| [29P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -260,7 +261,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Forty-fourth decision, 28 December 2026.** [A time record](LoopPhase/arrival.md) has a sharp guessing limit that survives loss when every launch counts. The optimal mark adds both circular directions. The one-exponential minimum-distance form fails in four or more bins. Neither shape fixes the actual detector history.
 
-**Next assignment, 29N.** Screen quantum Darwinism, spectrum broadcast structure, redundant records and information disturbance. In [29M](LoopPhase/arrival.md) can two separated fragments each attain the one-observer limit? Compare copying a common noisy label with conditionally independent physical registrations. Allow nonuniform errors, use a common channel, count lost trials and identify a joint test that could separate these cases without assuming when the record was selected.
+**Forty-fifth decision, 28 December 2026.** [Two witnesses](LoopPhase/witness.md) may share a noisy answer. Their measured disagreement limits their accuracy. Agreement cannot date the event.
+
+**Next assignment, 29O.** Screen repeated path measurements, positive matrix fidelity, discrete nonlinear optimization and inhomogeneous markers. Determine whether two conditionally independent reports on the [29N clock](LoopPhase/witness.md) do best with identical translated error patterns. Seek rigorous upper bounds or a specific failure. Retain the hidden drift control and separate error on individual edges from the average.
 
 ## Define what light could minimize
 
@@ -549,6 +552,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[29L · Local fringes and a whole clock](LoopPhase/overlap.md)** · A hidden ramp can reverse a distant fringe. The sharp circle bound concerns phases. The cost of simulating reversal depends on whether the pair is known. Neither result establishes a hidden route or a unique event.
 
 **[29M · A separate timestamp](LoopPhase/arrival.md)** · The best guessing rate from the rest of the apparatus is bounded by squared distances between neighboring wave records. A one-parameter two-direction shape attains the bound. The test assumes the quantum rule for reading a marker and cannot tell whether any particular observer actually read one.
+
+**[29N · Two witnesses](LoopPhase/witness.md)** · Agreement, information about the true slot and loss of interference are different observables. Saturating the individual limit forces agreement at interior errors. A shared noisy answer suffices. The actual event rule remains open.
 
 ## Decide what survives
 

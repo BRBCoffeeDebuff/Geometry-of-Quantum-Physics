@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [How well could the surface remember an arrival?](LoopPhase/arrival.md) With 32 equally likely slots and 1% mean neighboring error, a separate record permits at most 19.96% correct guesses. An ordinary phase change gives the same error with no useful record. The test includes missed arrivals.
+**Current finding** · [Two observers can share the same mistake](LoopPhase/witness.md). In an eight-slot model both are correct 25.69% of the time. The returning light and either individual report stay unchanged while agreement rises from 15.26% to 100%.
 
 | Read the phase and energy studies | What to look for |
 |---|---|
@@ -21,6 +21,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [29K · How much of a wave must be reversed?](LoopPhase/reverse.md) | The largest disjoint coherent group sets a sharp one-use cost. A joint final reading can bypass reversal for the payment test. |
 | [29L · Can a boundary preserve nearby phases and reverse distant ones?](LoopPhase/overlap.md) | Yes. For 32 arrival times, .961% neighboring error allows a complete fringe reversal half a turn away. |
 | [29M · How well could the recording surface reveal one arrival?](LoopPhase/arrival.md) | At 1% neighboring error, at most 19.96% of 32 uniform arrivals can be guessed from a separate record. The same error allows a blind guess. |
+| [29N · Can two observers both reach the single-reader limit?](LoopPhase/witness.md) | Yes if they share their mistakes. At intermediate errors conditional independence rules this out. Even the signal and either one report can hide the difference. |
 
 | Read the receiver studies | What to look for |
 |---|---|
