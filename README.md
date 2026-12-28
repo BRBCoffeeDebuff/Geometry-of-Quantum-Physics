@@ -134,6 +134,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Can a recorded hologram tell us who supplied the action?](WaveHistory/hologram.md)** The same [hologram](WaveHistory/hologram.png) can record the same wave direction with ninefold different signal contributions. The reference light and memory reset have separate budgets.
 
+**[Does a holographic information bound fix a payment for one recorded bit?](WaveHistory/window.md)** The same [message](WaveHistory/window.png) can be read with the same precision at different energies in a fixed observation interval. The receiver has to follow the pulse.
+
 **Start with [What can a shortest path explain?](PhaseGeometry.pdf)** The 12-page research note develops one possible mechanism, tests it on entangled pairs and compares two ways a hidden distance might affect timing. [Related work](RELATED_WORK.md) maps the results to published papers and preprints, including a probability-theory proof of the main converse.
 
 **[Does the geometry simplify the physics?](COMPARISON.md)** This review compares the shortest calculations for the same observable, counts the state coordinates and separates a fixed transfer per cycle from a photon-number measurement.

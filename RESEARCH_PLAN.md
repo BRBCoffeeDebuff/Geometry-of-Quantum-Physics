@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 27V.** Screen the light-sheet and communication bounds and subsequent results. Identify the domain, time units, reference state and quantum normalization before testing the proposed inference from information to action.
+**Current assignment — Note 27W.** Read earlier finite-delay and phase-switch results. Screen retarded wave reconstruction from partial boundary data, time reversal, inverse scattering, finite bandwidth and earliest-arrival estimates. Compare first support, group delay and coherent sums and retest the temporal minimum.
 
 ## Progress
 
@@ -74,8 +74,9 @@
 | [27S](WaveHistory/fringe.md) | Where does the bound on statistical distance come from? | It is equivalent to a conditional two-axis reference test at a specified contrast. Separate binary checks are weaker. |
 | [27T](WaveHistory/reference.md) | Can one reference supply both the contrast and the disk? | Two conditional label states force the weights by agreeing on two axes. The stronger controls imply the usual measurement rule. |
 | [27U](WaveHistory/hologram.md) | Can a recorded hologram tell us who supplied the action? | A balanced camera can recover the tilt with identical statistics for different signal debits. A calibrated imbalance resolves them. |
-| [27V](#from-a-wave-to-a-detector-record) | Does a holographic information bound fix a payment for one recorded bit? | Next |
-| [27W onward](#from-a-wave-to-a-detector-record) | What can finite temporal boundary data reveal about earlier paths? | Planned |
+| [27V](WaveHistory/window.md) | Does a holographic information bound fix a payment for one recorded bit? | It bounds an average and presupposes quantum normalization. A retimed message can cost more energy with the same accessible information. |
+| [27W](#from-a-wave-to-a-detector-record) | Can a finite boundary record distinguish first arrival from interfering paths? | Next |
+| [27X onward](#from-a-wave-to-a-detector-record) | Which bulk properties are actually fixed by a restricted boundary? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -397,6 +398,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[27T · A calibrated reference](WaveHistory/reference.md)** With bidirectional conditional preparation and pure-reference calibration the general measurement rule follows. It bypasses the separate distance premise. A fourth-power response fails, unless additional assumptions change.
 
 **[27U · Optical holography](WaveHistory/hologram.md)** Two setups can have identical measured histories and retention, with different mean field withdrawals. This failure concerns inference at one boundary. A known reference or a calibrated imbalance breaks it.
+
+**[27V · A moving pulse](WaveHistory/window.md)** The geometry selects a least-energy representative of a reparametrization family. Signal energy times the viewing interval and mean occupation have different behavior. No action unit was derived.
 
 ## Decide what survives
 

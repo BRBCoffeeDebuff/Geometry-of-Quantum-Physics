@@ -35,6 +35,7 @@ Imagine a wheel that advances as light arrives. One turn and a random starting a
 | [27S · Where does the bound on statistical distance come from?](fringe.md) | It is equivalent to a conditional two-axis reference test at a specified contrast. Separate binary checks are weaker. | [One shared fringe table](fringe-proof.md) |
 | [27T · Can one reference supply both the contrast and the disk?](reference.md) | Two conditional label states force the weights by agreeing on two axes. The stronger controls imply the usual measurement rule. | [A calibrated reference](reference-proof.md) |
 | [27U · Can a recorded hologram tell us who supplied the action?](hologram.md) | A balanced camera can recover the tilt with identical statistics for different signal debits. A calibrated imbalance resolves them. | [Optical holography](hologram-proof.md) |
+| [27V · Does a holographic information bound fix a payment for one recorded bit?](window.md) | It bounds an average and presupposes quantum normalization. A retimed message can cost more energy with the same accessible information. | [A moving pulse](window-proof.md) |
 
 **Evidence.** These are conditional mathematics and synthetic tests. The [current plan](../RESEARCH_PLAN.md) separates experimental requirements from the established results. No test above establishes a universal action unit, an extra direction of time or a deviation from quantum mechanics.
 
@@ -156,6 +157,10 @@ An auxiliary sorting basis fixes the two reference marginals without knowing sor
 
 An optical boundary record recovers a relative phase pattern and can leave the source bill ambiguous. At a balanced mixer exchanging signal and reference powers preserves the count law in the flat illumination example. The exact compatible interval uses unresolved polarization. One calibrated imbalance resolves the missing component. The same recorder inherits the ambiguity even through reset. Count laws and interference are established prior work. [Code](hologram.py) · [Plot code](hologram_plot.py) · [Model](hologram-model.csv) · [Sums](hologram-checks.csv) · [Grids](hologram-grid.csv) · [Controls](hologram-controls.csv) · [Calibration](hologram-flat.csv) · [Trials](hologram-trials.csv) · [Direct images](hologram-direct.csv) · [Power](hologram-power.csv) · [Memory](hologram-memory.csv) · [Cycles](hologram-cycle.csv). Seeds 272100–2, numerical targets $10^{-10}$ and $10^{-12}$. At 60/40 the predicted signed score contrast is 1.32291, 42 launches per configuration sufficient for the specified test. The reset is a separate powered model. No inference of a universal unit.
 
+**27V · 28 December 2026 UTC.** [Reader](window.md) · [Prior results from 60c2728](window-protocol.md) · [Proof](window-proof.md) · [Readout and checks](window-test.md) · [Plot](window.png) · [Frozen 88df5a4](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/88df5a4408122bb77ad95f510e69db02b7accfb6)
+
+The light-sheet and communication estimates presuppose the quantum normalization. For a chiral current, transport along a known Möbius symmetry preserves all interval discrimination tasks with correspondingly moved measurements. Ordinary energy varies and has a unique minimum along the orbit. Number is preserved. A fixed detector loses the message. This is an application of existing field theory, no universal bit payment or new gravity effect. [Code](window.py) · [Figure code](window_plot.py) · [Pulses](window-pulses.csv) · [Mesh](window-mesh.csv) · [Fourier check](window-fourier.csv) · [Minimum](window-minimum.csv) · [Trials](window-trials.csv) · [Power](window-power.csv). Seed 272200. Relative tolerance $10^{-7}$ on energies and $10^{-5}$ on nonzero variances. At 2% erasure the fixed versus transported error difference is 0.392. 122 per setting suffice under the stated adverse budgets.
+
 **Clean replay · 28 December 2026 UTC.** At [a2d1c9c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a2d1c9c697f4aa28586a5c12092746f3b1794331) a disposable export reproduced all 47 tables and eight figures byte for byte, including sensitivity and negative controls. Local links passed. The earlier routing verifier checked 179,200 joint rows, 24 summaries, 36 canonical cases and the four baseline file digests.
 
 **Full replay through 27I · 28 December 2026 UTC.** The [nine-study source](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1a950ae07aecd54b043d1c25b217247668ca07fe) reproduced all 52 tables and nine figures byte for byte using the new [temporary-directory verifier](verify.py). No input tables or plots were copied into the replay.
@@ -226,9 +231,11 @@ python3 -B WaveHistory/reference.py
 python3 -B WaveHistory/reference_plot.py
 python3 -B WaveHistory/hologram.py
 python3 -B WaveHistory/hologram_plot.py
+python3 -B WaveHistory/window.py
+python3 -B WaveHistory/window_plot.py
 git diff --stat -- WaveHistory
 ~~~
 
 The scripts rewrite only this directory's generated tables and figures. Use the same numerical libraries for byte comparisons and leave assertions enabled.
 
-**Next step.** Audit the light-sheet and communication bounds for their dependence on quantum normalization, duration, average energy and the distinction between a record and a transmitted bit.
+**Next step.** Screen holographic reconstruction with partial temporal boundary data. Check what a retarded wave determines about multiple arrivals and a minimum-time rule, paying attention to the existing finite-bandwidth studies.
