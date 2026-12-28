@@ -170,6 +170,18 @@ def run():
             test("off",(0.,0.,0.)),test("three",p,3,1,"phase"),
             test("other",(.37,2.,3.4),2,2,"mixed"),test("chirp",(3,8,5),mode="chirp"),
             test("slow",(8,8,8),m=3,mode="chirp")]
+    _, base, v, radius = inspect(2,0,p)
+    witness_rows = []
+    for r in rows:
+        if r["m"]!=2:
+            continue
+        a = tuple(r[k] for k in ("A","B","C"))
+        tau,_ = temporal(2,r["K"],a,r["mode"],bool(r["recorded"]))
+        value = -np.vdot(v, compress(tau,2) @ v).real/radius
+        witness_rows.append(dict(case=r["label"],ideal=value,response=.92*.96*value))
+    assert abs(witness_rows[0]["ideal"]+rows[0]["normalized"])<1.e-12
+    assert witness_rows[2]["ideal"]<0
+    save("train-fixed",witness_rows)
     save("train-data",rows)
     effect = -.92*.96*rows[0]["normalized"]
     n = ceil(2*((sqrt(log(100))+sqrt(log(20)))/(effect-.020))**2)

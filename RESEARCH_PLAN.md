@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 28E.** Screen sequential cavity emission and separability of mixtures of symmetric states. Can a longer train with no entangled pair still rule out a mixture of independent launches? Keep internal port labels unknown, separate full separability from genuine multipartite entanglement and compare a low-order timing test to tomography.
+**Current assignment — Note 28F.** Use the [support and moment screen](Recoil/train-protocol.md). Determine when the direction can be removed from the full separability question for arbitrarily many launches. Establish an exact amplitude test including zeros, and identify where a small perturbation makes that test inappropriate.
 
 ## Progress
 
@@ -83,8 +83,9 @@
 | [28B](Recoil/bright.md) | Can an ordinary oscillator reproduce the same transfer? | A fixed-number calibration restores the debit at a tie. The phase swing obeys a different sharp bound. |
 | [28C](Recoil/urn.md) | Does repeated stimulation produce uniform shares? | One common random direction predicts every recorded launch from vacuum. A finite record cannot identify the old minimizing winner. |
 | [28D](Recoil/when.md) | What does keeping the transfer times coherent change? | An exact two-launch entanglement test survives unknown internal directions. Recording the time destroys that coherence. |
-| [28E](#from-a-wave-to-a-detector-record) | Can every pair be separable while the train is entangled? | Next |
-| [28F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [28E](Recoil/train.md) | Can every pair be separable while the train is entangled? | Yes. One explicit three-pulse state is genuinely tripartite entangled. The stronger claim uses exact symmetry. |
+| [28F](#from-a-wave-to-a-detector-record) | Can an entire pulse train be a mixture of independent launches? | Next |
+| [28G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -195,7 +196,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Twenty-fifth decision, 28 December 2026.** [Coherent transfer times](Recoil/when.md) require more information than the individual labels. The two-launch separability condition needs only three probabilities when phases are preserved. The statement concerns two registers connected by the receivers. It supplies no spacelike mechanism or departure from standard dynamics.
 
-**Next assignment, 28E.** Screen sequential cavity emission and separability of mixtures of symmetric states. Can a longer train with no entangled pair still rule out a mixture of independent launches? Keep internal port labels unknown, separate full separability from genuine multipartite entanglement and compare a low-order timing test to tomography.
+**Twenty-sixth decision, 28 December 2026.** [Three retained launches](Recoil/train.md) have a small exact test. The ideal model predicts genuine tripartite entanglement with every pair separable at one setting. The calibrated single measurement only certifies one cut. Pair readings alone should not be treated as a complete test of a time-based account.
+
+**Next assignment, 28F.** Use the [support and moment screen](Recoil/train-protocol.md). Determine when the direction can be removed from the full separability question for arbitrarily many launches. Establish an exact amplitude test including zeros, and identify where a small perturbation makes that test inappropriate.
 
 ## Define what light could minimize
 
@@ -446,6 +449,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[Can the receiver generate the random shares?](Recoil/urn.md)** A single direction predicts [a sequence of readings](Recoil/urn.png). Even a long finite record leaves more than one possible minimizing port.
 
 **[Can the time of transfer matter?](Recoil/when.md)** Two launch histories have the same counts and different [interference](Recoil/when.png). A comparison of two calibrated pulses identifies when the registers are entangled.
+
+**[What can three launches hide?](Recoil/train.md)** One ideal pulse sequence gives genuine three-party entanglement even though [every pair is separable](Recoil/train.png). The proposed readout tests a weaker claim.
 
 ## Decide what survives
 

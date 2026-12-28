@@ -2,7 +2,7 @@
 
 [Project plan](../RESEARCH_PLAN.md) · [Why this comparison](protocol.md) · [Derivation](proof.md) · [Experiment and checks](test.md) · [Code](check.py)
 
-**Continue to [28B · Ordinary oscillators](bright.md) · [28C · A growing record](urn.md) · [28D · Coherent times](when.md).**
+**Continue to [28B · Ordinary oscillators](bright.md) · [28C · A growing record](urn.md) · [28D · Coherent times](when.md) · [28E · Three launches](train.md).**
 
 A source has one step of action to give. Two receivers already share one other step. When the signal arrives, the receivers together can finish with two. Does counting the final steps tell us where the new one went?
 
@@ -73,3 +73,11 @@ Run <code>python3 -B Recoil/urn.py</code> and <code>python3 -B Recoil/urn_plot.p
 Ghosh et al. (11)–(13) give the single-mode amplitudes. Chou et al. (4) gives the related coherence criterion. For an arbitrary number of symmetric ports we have an exact separability classification of two retained launch registers. Compare the second pulse at the initial total and one higher. Trace out the sources and the time fringe is lost. A single uncalibrated quadrature can also conceal it. The test probes separability within ordinary quantum physics. No action spacing or hidden path has been derived. Next test whether a longer record can hide entanglement from every pair.
 
 Run <code>python3 -B Recoil/when.py</code> and <code>python3 -B Recoil/when_plot.py</code> with the same environment. No sampling, $10^{-8}$ tolerance. [Pulse scan](when-scan.csv). Replay reproduced 13 tables and four figures. Independent earlier regression checks reproduced 157 tables, 26 figures, 179,200 routing records, 24 summaries and 36 canonical cases. Baseline digests passed.
+
+## 28E · Three launches
+
+28 December 2026 UTC · [Source cc0baf7](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/cc0baf7202cd64a32baf4ced4e1233a403ea7599) · [Frozen comparison 30f26a1](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/30f26a1a3aee3078253abd7ee60b59557797f270) · [Closest result and search log](train-protocol.md) · [Finding, derivation and test](train.md) · [Data](train-data.csv) · [Solver](train.py) · [Plot](train_plot.py)
+
+Pair separability with joint entanglement is known, including Miklin et al. (5). The [follow-up analysis](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/133841cac637fc9ad5bdf35a50c44646cb615058) uses the symmetric support argument of Augusiak et al. to prove genuine tripartite entanglement for one ideal sequence with separable pairs. The fixed witness tests one cut only. Loss of coherence and measurement mismatch can hide the effect. This is still standard quantum dynamics. Next classify longer records and missing amplitudes.
+
+Run <code>python3 -B Recoil/train.py</code>, <code>python3 -B Recoil/train_bounds.py</code> and <code>python3 -B Recoil/train_plot.py</code> with the same environment. No draws, $10^{-8}$ tolerance plus [integer bounds](train-bounds.csv). [Design scan](train-scan.csv) · [Analyzer](train-analyzer.csv) · [Fixed controls](train-fixed.csv) · [Scalar matrix](train-state.csv). All 19 tables and five figures replayed byte for byte.

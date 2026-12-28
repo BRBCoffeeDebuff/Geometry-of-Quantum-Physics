@@ -26,7 +26,7 @@ def main():
         for src in ROOT.glob("*.py"):
             shutil.copyfile(src, dest/src.name)
         for script in ("check.py", "plot.py", "bright.py", "bright_plot.py", "urn.py", "urn_plot.py",
-                       "when.py", "when_plot.py"):
+                       "when.py", "when_plot.py", "train.py", "train_bounds.py", "train_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))
