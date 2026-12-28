@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [The work supply can erase the clock signal](Retention/proper.md). Exchanging internal energies between floors could realize the [local phase test](Retention/menu.md) with independently controlled pulses. An energy-conserving exchange and exact joint inverse under the same free evolution give zero at every wait. These are mathematical and simulated findings.
+**Current finding** · [A clock reading without a wait](Retention/plate.md). A stationary phase reader reproduces 99 timed readings at each of 201 specified energies, even at zero added wait. A work gap between the available levels can defeat it. The test distinguishes a phase pattern from elapsed time, and leaves the action scale unexplained. These are proofs and simulations.
 
 | Read the retention studies | What to look for |
 |---|---|
@@ -15,6 +15,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [31E · How long should a clock advance the marked pad?](Retention/advance.md) | A 50-cycle upper limit is sharp for a uniform 1% check in one interrogation. A common clock can miss every loss. |
 | [31F · Can a finite set of clock times suffice?](Retention/menu.md) | Yes for the one-unit part. A half-period clock needs a latest setting at tick 99 for the ideal 1% check. |
 | [31G · Can proper time supply the local phase test?](Retention/proper.md) | Fixed carriers cancel. A work supply evolving with the pair can erase the entire signal. |
+| [31H · Can a stationary boundary imitate a clock?](Retention/plate.md) | Every matched setting can agree on the tested lattice, even with zero added wait. Off-grid shifts can fail silently. |
 
 | Read the absorption studies | What to look for |
 |---|---|

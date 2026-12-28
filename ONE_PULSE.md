@@ -235,6 +235,14 @@ Put the marked storage device upstairs and a known energy downstairs. Compare le
 
 There is a catch. Where did the work to lift the greater energy come from? If a store pays for that difference, runs freely alongside both clocks and participates in the exact reversal, its phase cancels the signal. In [the worked example](Retention/proper.md), a 1.5% shortage gives nearly certain warning with externally phased pulses and no warning with the closed reversible exchange. Both calculations use the same height and wait. That makes the choice of control a physical part of the explanation.
 
+## 20. Could the same record appear without the wait?
+
+Yes, on a specified grid of energies. In one instrument, set the two clocks running. In a second, let the work store pass through a device that turns the phase a little more for each step of stored energy. Give this second device a setting corresponding to each wait. Now [the curves agree](Retention/plate.md), even when the second instrument does no extra waiting.
+
+The way to tell is to keep the phase setting unchanged and remove the wait from both. At one setting the first gives no warning and the second gives almost certain warning. The second device needs a calibrated angle for each energy step. It can miss a transfer lying between available steps entirely.
+
+**What this teaches about a boundary.** A surface can preserve a relationship between two waves even when either side read alone loses it. Reconstructing that relationship is useful. To reconstruct the history that caused it, we need an independent change of apparatus or an additional law.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
