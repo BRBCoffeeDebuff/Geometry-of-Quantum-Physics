@@ -4,12 +4,13 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Compare five clocks with three](ActionScale/order.md). A known ordering argument gives a common action scale only under a second physical premise. With a finite number of clocks there is an exact range of surviving slopes. An apparent reversal can cost mechanical work.
+**Current finding** · [Two rate curves can hide a wrong transfer on every event](ActionScale/mirror.md). A four-state counterexample works at every temperature. One mechanical mean or a coherent two-copy comparison reveals the missing information under calibrated assumptions.
 
 | Read the action scale studies | What to look for |
 |---|---|
 | [33A · Does a turn fix an action?](ActionScale/edge.md) | Matched charge, speed and waveform permit different energies. Quantum compactness fixes a dimensionless coefficient once quantization is supplied. |
 | [33B · Can ordering thermal clocks force one action scale?](ActionScale/order.md) | Only with an additional frequency ordering for all group sizes. The first mismatch can be too rare to see. |
+| [33C · Do two thermal curves fix the transfer?](ActionScale/mirror.md) | Crossing two pairs changes every gap invisibly. A mean transfer or a calibrated two-copy null detects it. |
 
 | Read the receiver studies | What to look for |
 |---|---|

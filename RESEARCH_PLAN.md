@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 33C.** Screen thermal detailed balance with hidden transitions. For one clock line test whether a correct absorption to emission ratio at every bath temperature forces the same mechanical energy in each transition. Keep thermal reweighting and degeneracy. Look for a small counterexample and the least additional information that could resolve it.
+**Current assignment — Note 33D.** Screen two independent thermal samples, swap measurements and randomized overlaps as a replacement for the coherent thermal double. Ask whether an exact null can certify every active mechanical gap for a general transition operator. Determine whether a one-copy probe can already do the job, and quantify the cost of mixed spectator states.
 
 ## Progress
 
@@ -195,8 +195,9 @@
 | [32Z](Receivers/finiteband.md) | Can finite calibration control unseen high grades? | Yes for this source. Count calibrated harmonics to bound all higher grades without a mean energy premise. |
 | [33A](ActionScale/edge.md) | Does a turn fix an action? | Matched charge, speed and waveform permit different energies. Quantum compactness fixes a dimensionless coefficient once quantization is supplied. |
 | [33B](ActionScale/order.md) | Can ordering thermal clocks force one action scale? | Only with an additional frequency ordering for all group sizes. The first mismatch can be too rare to see. |
-| [33C](#from-a-wave-to-a-detector-record) | Can a thermal spectrum prove an individual energy step? | Next |
-| [33D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [33C](ActionScale/mirror.md) | Do two thermal curves fix the transfer? | Crossing two pairs changes every gap invisibly. A mean transfer or a calibrated two-copy null detects it. |
+| [33D](#from-a-wave-to-a-detector-record) | Can independent thermal samples replace the coherent pair? | Next |
+| [33E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -591,7 +592,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 33B.** A ratio of two local log odds replaces an enormous joint measurement under the common-temperature model. Neither comparison explains why the energy order should track clock order. A hidden difference between temperatures can give precisely the same data.
 
-**Next assignment, 33C.** Screen thermal detailed balance with hidden transitions. For one clock line test whether a correct absorption to emission ratio at every bath temperature forces the same mechanical energy in each transition. Keep thermal reweighting and degeneracy. Look for a small counterexample and the least additional information that could resolve it.
+**One hundred and thirty-eighth decision, 28 December 2026.** [The thermal line misses the pairing](ActionScale/mirror.md). A four-state counterexample survives every temperature. A calibrated thermal double converts the gap test into a distance. When available, the mechanical mean comparison is simpler.
+
+**Simplicity check after 33C.** The paired state shows geometrically which information is missing from the rates. A single energy balance is less demanding when possible. Neither result supplies an absolute scale or removes the assumptions of equilibrium and reciprocal coupling.
+
+**Next assignment, 33D.** Screen two independent thermal samples, swap measurements and randomized overlaps as a replacement for the coherent thermal double. Ask whether an exact null can certify every active mechanical gap for a general transition operator. Determine whether a one-copy probe can already do the job, and quantify the cost of mixed spectator states.
 
 ## Define what light could minimize
 
@@ -1066,6 +1071,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[33A · Boundary charge and energy](ActionScale/edge.md)** · Compactness leaves continuous neutral waves. Distinguish a dimensionless relation between response and quantum action from a derivation of a physical action unit.
 
 **[33B · Thermal order](ActionScale/order.md)** · Complete passivity for a clock generator forces a common slope under the joint Gibbs hypothesis. Ordinary mechanical passivity alone leaves the slope undetermined.
+
+**[33C · A hidden pairing](ActionScale/mirror.md)** · Matching the totals does not pair the endpoints. The thermal double gives a squared-distance test. A reciprocal mean measurement gives a shorter proof.
 
 ## Decide what survives
 

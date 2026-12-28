@@ -32,3 +32,11 @@ Run edge.py and edge_plot.py, no random inputs. Compare [time evolution](edge-pr
 [Proof](order-proof.md). Skrzypczyk et al. Eqs. (8)–(9) already give the activation interval. With independent Gibbs clocks only an extra passivity rule for angular generators forces a common action. A reversal need not produce mechanical work. Exact finite bounds use neighboring fractions. [Costs](order-cost.csv) make large-group comparisons unattractive. Use local odds under the trusted bath model.
 
 Run order.py and order_plot.py. [Microscopic strings](order-check.csv) through ten clocks at tolerance $10^{-11}$. [One test](order-test.csv) with seed 3302001 and one million groups rejects a clock-order reversal null by a .001 upper tail at .505, given 1% relative calibration per rare pattern. Different temperatures defeat the scale inference. Next check whether unresolved absorption and emission can conceal variable energy transfers.
+
+## 33C · Identical thermal curves and different transfers
+
+28 December 2026 UTC · [Source f4cd15d](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f4cd15dce7292af7811357aebb380a00a3dfba01) · [Frozen comparison 2bbf9a4](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/2bbf9a48a606629e582709795ca890fd1c7a0e93) · [Closest result and search log](mirror-protocol.md) · [Finding, derivation and test](mirror.md) · [Data](mirror-data.csv) · [Solver](mirror.py) · [Plot](mirror_plot.py)
+
+[Proof and counterexample](mirror-proof.md). The energy match used before the Kennard–Stepanov Eq. (3) cannot be recovered from two rates alone. A crossed four-state map changes every gap while leaving both curves invariant. A reciprocal mean check uses Jensen. Cottrell et al. Eqs. (2.1)–(2.5) motivate a two-copy interference null for the same gap.
+
+Run mirror.py and mirror_plot.py. [Matrices and transition sums](mirror-check.csv) checked within $10^{-11}$. [Multinomial records](mirror-test.csv) seed 3303001, 263 dark successes in 65,536 attempts reject under .001 total bias. Lost contrast and a phase offset each mimic a split. Independent copies and a calibrated purification are different resources. Next try the comparison without a purification.

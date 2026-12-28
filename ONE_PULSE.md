@@ -509,6 +509,12 @@ If B ticks 1.5 times as fast as A, five excited A clocks tick faster in total th
 
 The [thermal ordering argument](ActionScale/order.md) keeps the two scales aligned only if we require both orderings to agree for every group size. The small difference between 1.50 and 1.51 would need 128 clocks to give a strict reversal in this comparison. If the common bath is trusted, counting each type separately is far easier.
 
+## 58. Pair the doors
+
+Draw two low doors at energies 0 and .5. Draw two high doors at 1 and 1.5. Connect each low door to a high one. Straight connections cost one each. Crossed connections cost .5 and 1.5. Yet the same total traffic goes up and down in both cases at every bath temperature.
+
+One independent measurement of the mean upward transfer reveals the difference. Alternatively [compare two ways of changing a correlated pair](ActionScale/mirror.md). With the correct balance, waves from the straight routes cancel at one exit. The crossed routes leave a trace. This uses a thermal state construction from holography. Its two sides are copies of a system. Nothing about the calculation requires two physical times.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
