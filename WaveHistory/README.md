@@ -31,6 +31,7 @@ Imagine a wheel that advances as light arrives. One turn and a random starting a
 | [27Q · Can the branch weights themselves be inferred?](intersect.md) | Two preparations of the same difference force the coordinate rule under one-width calibration, angle contraction and a restricted mixture identity. | [Two mixtures](intersect-proof.md) |
 | [27R · How much of the calibration curve must we assume?](gain.md) | Exact gain and minimum noise on an open interval suffice with the angle bound. Finite probes and small excess noise leave distinct loopholes. | [Gain and noise](gain-proof.md) |
 | [27S · Where does the bound on statistical distance come from?](fringe.md) | It is equivalent to a conditional two-axis reference test at a specified contrast. Separate binary checks are weaker. | [One shared fringe table](fringe-proof.md) |
+| [27T · Can one reference supply both the contrast and the disk?](reference.md) | Two conditional label states force the weights by agreeing on two axes. The stronger controls imply the usual measurement rule. | [A calibrated reference](reference-proof.md) |
 
 **Evidence.** These are conditional mathematics and synthetic tests. The [current plan](../RESEARCH_PLAN.md) separates experimental requirements from the established results. No test above establishes a universal action unit, an extra direction of time or a deviation from quantum mechanics.
 
@@ -144,6 +145,10 @@ Exact mean and minimum variance on any open interval force the normal law given 
 
 A balanced label with a common marginal, conditional disk and unconditional contrast set by the input overlap is equivalent to the angle test for existence of a table for each pair. Prior coherence limits and one-bit detection results apply. Separate binary tests are weaker. Three cells can reject an artificially narrow normal law. Keep the 1% missing-sign failure. [Code](fringe.py) · [Plot code](fringe_plot.py) · [Model](fringe-model.csv) · [Checks](fringe-checks.csv) · [All counts](fringe-cells.csv) · [Simulations](fringe-trials.csv) · [Power](fringe-power.csv). Seed 271900, tolerance $10^{-9}$. Predicted score gap 0.03035 at 2% meter erasure, 126,507 launches per axis sufficient with 0.004 error per model. No evidence of a quantum anomaly.
 
+**27T · 28 December 2026 UTC.** [Reader](reference.md) · [Prior results from 473b54a](reference-protocol.md) · [Proof](reference-proof.md) · [Test](reference-test.md) · [Figure](reference.png) · [Frozen 7b74856](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/7b748560f61f4bcdd6903c24b8c7f1085056c0a3)
+
+An auxiliary sorting basis fixes the two reference marginals without knowing sorting frequencies. With a pure qubit calibration, coherent tags on every pair, conditional preparation in both directions and marginal independence this already gives the general measurement rule by the established parallelogram argument. Neither a choice of records nor an action scale follows. [Code](reference.py) · [Plot code](reference_plot.py) · [Bases and first numerical failure](reference-bases.csv) · [Free weights](reference-gaps.csv) · [Counts](reference-cells.csv) · [Tests](reference-trials.csv) · [Power](reference-power.csv). Seeds 272000–1, $10^{-9}$ tolerance. A fourth-power event rule with matched conditional states forces at least 10.5 percentage points of marginal change on one side for a 70/30 pair. With 2% independent erasure, 1,885 launches per setting suffice for the planned check. Either conditional mismatch can erase the conflict.
+
 **Clean replay · 28 December 2026 UTC.** At [a2d1c9c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a2d1c9c697f4aa28586a5c12092746f3b1794331) a disposable export reproduced all 47 tables and eight figures byte for byte, including sensitivity and negative controls. Local links passed. The earlier routing verifier checked 179,200 joint rows, 24 summaries, 36 canonical cases and the four baseline file digests.
 
 **Full replay through 27I · 28 December 2026 UTC.** The [nine-study source](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1a950ae07aecd54b043d1c25b217247668ca07fe) reproduced all 52 tables and nine figures byte for byte using the new [temporary-directory verifier](verify.py). No input tables or plots were copied into the replay.
@@ -206,9 +211,11 @@ python3 -B WaveHistory/gain.py
 python3 -B WaveHistory/gain_plot.py
 python3 -B WaveHistory/fringe.py
 python3 -B WaveHistory/fringe_plot.py
+python3 -B WaveHistory/reference.py
+python3 -B WaveHistory/reference_plot.py
 git diff --stat -- WaveHistory
 ~~~
 
 The scripts rewrite only this directory's generated tables and figures. Use the same numerical libraries for byte comparisons and leave assertions enabled.
 
-**Next step.** Screen whether a calibrated two-state reference and conditional preparations can jointly supply the contrast and the disk. Identify any probability rule being assumed on the reference.
+**Next step.** Return to the individual physical record and its action cost. Screen reversible amplification, record stability, reset and detector free energy. Audit the previous store and wheel bounds before adding a premise.
