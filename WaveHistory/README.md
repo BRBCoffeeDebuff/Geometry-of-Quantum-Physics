@@ -2,11 +2,24 @@
 
 [Project index](../README.md) · [Active plan](../RESEARCH_PLAN.md) · [Earlier tests of time and paths](../TemporalPaths/README.md) · [Receiver record](../Fields/README.md)
 
-**[27B · A guide cut at any point](cuts.md)** · [Figure](cuts.png) · [General proof](cuts-proof.md)
+## The shortest account we have
 
-**[27A · The missing wave](join.md)** · [Figure](join.png) · [Proof](join-proof.md) · [Experiment and checks](join-test.md)
+A wave can interfere with another wave because their phases enter the same sum. A minimum over an entire history can encode that motion. Within the regular, reversible models we checked, it still needs the motion as input. The clock on the detector and the phase angle of light play different roles.
 
-The minimum can see every intermediate phase of the retained field. Even with that freedom, keeping only one field misses a simple two-guide experiment. Keeping both guides works when their ordinary wave dynamics are put into the cost. The record below separates these claims.
+Imagine a wheel that advances as light arrives. One turn and a random starting angle give exactly the desired first-mark statistics. Two turns produce marks too evenly spaced. If another device can pay for two marks at once from its own store, this objection disappears. **The open question is what supplies the amount and the decision on each launch.**
+
+| Start with a question | Short result | Read the proof |
+|---|---|---|
+| [27A · Where did the other wave go?](join.md) | One retained amplitude fails a four-setting check. | [Section join](join-proof.md) |
+| [27B · Could a more general minimum work?](cuts.md) | Smooth free output and reversible composition force the chosen velocity law. | [All cuts](cuts-proof.md) |
+| [27C · Can a free arrival time select a signal?](arrival.md) | Two inputs that look identical on one clock can later separate. | [Arrival](arrival-proof.md) |
+| [27D · How much must the clock remember?](lag.md) | A restricted set of means needs fewer numbers than the full pulse. | [Slotted pulses](lag-proof.md) |
+| [27E · Can short delays recover long ones?](range.md) | Unique continuation can be too unstable to measure. | [Continuous pulses](range-proof.md) |
+| [27F · Does repetition select the probabilities?](halves.md) | Both halves can repeat a biased rule. One more comparison can force fairness. | [Probability](halves-proof.md) |
+| [27G · Can counting turns pay for marks?](wheel.md) | A record's minimum storage is the range of its action balance. | [Storage](wheel-proof.md) |
+| [27H · What if every pulse is different?](gaps.md) | A mean spectrum still limits how often a small store can pay twice quickly. | [Short gaps](gaps-proof.md) |
+
+**Evidence.** These are conditional mathematics and synthetic tests. The [current plan](../RESEARCH_PLAN.md) separates experimental requirements from the established results. No test above establishes a universal action unit, an extra direction of time or a deviation from quantum mechanics.
 
 ## Cumulative record
 
@@ -51,6 +64,8 @@ The minimum can see every intermediate phase of the retained field. Even with th
 * **Conditional obstruction.** The average spectrum limits the mean score from a pair of marks even with arbitrary random input and correlated detector state. A cap on the score handles finite timing and a bounded average of out-of-band action. Koivurova et al. Eqs. 10–11 define the spectrum, Lazar Eq. 4 bounds spacing in an integrate-and-fire model. The reservoir, continuous supply, unit payments and physical timing still need independent justification. A large programmed store escapes.
 * **Controls and numerics.** [Code](gaps.py) · [Full-gap density](gaps-density.csv) · [Quadrature](gaps-quad.csv) · [Adverse pulses](gaps-rare.csv) · [Counts](gaps-counts.csv) · [Scores](gaps-test.csv) · [Contributions](gaps-parts.csv) · [Power](gaps-design.csv) · [Sensitivity](gaps-sensitivity.csv) · [Plot](gaps_plot.py). Seed 270800, deterministic checks within $10^{-8}$. At 300,000 synthetic launches the quantum score 3.562 exceeds the 2.604 one-sided 1% threshold. A larger store gives 3.561 and the wheel 0.629. Slower clocks can remove the guarantee. No empirical evidence.
 
+**Clean replay · 28 December 2026 UTC.** At [a2d1c9c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a2d1c9c697f4aa28586a5c12092746f3b1794331) a disposable export reproduced all 47 tables and eight figures byte for byte, including sensitivity and negative controls. Local links passed. The earlier routing verifier checked 179,200 joint rows, 24 summaries, 36 canonical cases and the four baseline file digests.
+
 ## Reproduction
 
 Use a disposable checkout with Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 and Matplotlib 3.10.8. From the repository root run
@@ -77,8 +92,9 @@ python3 -B WaveHistory/wheel_plot.py
 python3 -B WaveHistory/gaps.py
 python3 -B WaveHistory/gaps_plot.py
 git diff --stat -- WaveHistory
+(cd PhaseRouting/FollowUp && python3 verify.py)
 ~~~
 
-The scripts rewrite only this directory's generated tables and figure. Use the same numerical libraries for byte comparisons and leave assertions enabled.
+The scripts rewrite only this directory's generated tables and figures. Use the same numerical libraries for byte comparisons and leave assertions enabled.
 
 **Next step.** Screen counts in short intervals and extreme spacings of many arrivals. Test whether one fixed store can cover all photon numbers given only a mean spectral budget, with a conservative treatment of loss and dead time.
