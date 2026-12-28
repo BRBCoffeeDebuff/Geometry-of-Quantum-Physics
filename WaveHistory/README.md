@@ -28,6 +28,7 @@ Imagine a wheel that advances as light arrives. One turn and a random starting a
 | [27P · How narrow must calibration pulses be?](narrow.md) | Distance and exact pulse calibration force Born probabilities only with arbitrarily small widths. A nearest-point rule fails mixture independence. | [Width criterion](narrow-proof.md) |
 | [27Q · Can the branch weights themselves be inferred?](intersect.md) | Two preparations of the same difference force the coordinate rule under one-width calibration, angle contraction and a restricted mixture identity. | [Two mixtures](intersect-proof.md) |
 | [27R · How much of the calibration curve must we assume?](gain.md) | Exact gain and minimum noise on an open interval suffice with the angle bound. Finite probes and small excess noise leave distinct loopholes. | [Gain and noise](gain-proof.md) |
+| [27S · Where does the bound on statistical distance come from?](fringe.md) | It is equivalent to a conditional two-axis reference test at a specified contrast. Separate binary checks are weaker. | [One shared fringe table](fringe-proof.md) |
 
 **Evidence.** These are conditional mathematics and synthetic tests. The [current plan](../RESEARCH_PLAN.md) separates experimental requirements from the established results. No test above establishes a universal action unit, an extra direction of time or a deviation from quantum mechanics.
 
@@ -137,6 +138,10 @@ Each launch measures **one** component. Only the analysis compares the alternati
 
 Exact mean and minimum variance on any open interval force the normal law given the angle bound, with regularity derived by finite differences. Combine with 27Q to extend to the mode. Classical efficiency is prior work. Covariance gives stability for the probes. Random rounding defeats a total variation extension at arbitrarily small extra variance. A reflection defeats finite calibration even with perfect histograms. Neither explains individual outcomes. [Code](gain.py) · [Plot](gain_plot.py) · [Secants](gain-slope.csv) · [Projection](gain-span.csv) · [Integration](gain-grid.csv) · [Simulations](gain-trials.csv). Seed 271800, tolerance $10^{-9}$ on squared norms. At 0.01 systematic error per expectation the specified cosine distinguishes the jittered grid and normal models with 32 independent launches at 1% size and 95% power. No new fundamental contrast.
 
+**27S · 28 December 2026 UTC.** [Reader](fringe.md) · [Screen from 99dd61e](fringe-protocol.md) · [Proof](fringe-proof.md) · [Test](fringe-test.md) · [Plot](fringe.png) · [Frozen d56afc3](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d56afc3da7c47344cbd97a809b112c27890de969)
+
+A balanced label with a common marginal, conditional disk and unconditional contrast set by the input overlap is equivalent to the angle test for existence of a table for each pair. Prior coherence limits and one-bit detection results apply. Separate binary tests are weaker. Three cells can reject an artificially narrow normal law. Keep the 1% missing-sign failure. [Code](fringe.py) · [Plot code](fringe_plot.py) · [Model](fringe-model.csv) · [Checks](fringe-checks.csv) · [All counts](fringe-cells.csv) · [Simulations](fringe-trials.csv) · [Power](fringe-power.csv). Seed 271900, tolerance $10^{-9}$. Predicted score gap 0.03035 at 2% meter erasure, 126,507 launches per axis sufficient with 0.004 error per model. No evidence of a quantum anomaly.
+
 **Clean replay · 28 December 2026 UTC.** At [a2d1c9c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a2d1c9c697f4aa28586a5c12092746f3b1794331) a disposable export reproduced all 47 tables and eight figures byte for byte, including sensitivity and negative controls. Local links passed. The earlier routing verifier checked 179,200 joint rows, 24 summaries, 36 canonical cases and the four baseline file digests.
 
 **Full replay through 27I · 28 December 2026 UTC.** The [nine-study source](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1a950ae07aecd54b043d1c25b217247668ca07fe) reproduced all 52 tables and nine figures byte for byte using the new [temporary-directory verifier](verify.py). No input tables or plots were copied into the replay.
@@ -195,9 +200,11 @@ python3 -B WaveHistory/intersect.py
 python3 -B WaveHistory/intersect_plot.py
 python3 -B WaveHistory/gain.py
 python3 -B WaveHistory/gain_plot.py
+python3 -B WaveHistory/fringe.py
+python3 -B WaveHistory/fringe_plot.py
 git diff --stat -- WaveHistory
 ~~~
 
 The scripts rewrite only this directory's generated tables and figures. Use the same numerical libraries for byte comparisons and leave assertions enabled.
 
-**Next step.** Ask whether the statistical angle postulate can be derived from a calibrated two-path reference and conditional interference. Check for probability rules hidden in that calibration first.
+**Next step.** Screen whether a calibrated two-state reference and conditional preparations can jointly supply the contrast and the disk. Identify any probability rule being assumed on the reference.

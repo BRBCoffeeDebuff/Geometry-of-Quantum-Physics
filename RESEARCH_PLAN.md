@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 27S.** Screen two-path visibility, probabilistic complementarity, conditioned fringes and no-signalling. Can an independent reference replace the statistical angle bound without assuming the output law? Audit the price in probability assumptions and check coarse bins and missed trials.
+**Current assignment — Note 27T.** Screen steering and qubit-assisted measurement reconstruction. Test whether a calibrated two-state reference and the same conditional preparation assumptions can supply both inputs to 27S. Try to remove a premise and find the narrowest counterexample.
 
 ## Progress
 
@@ -71,8 +71,9 @@
 | [27P](WaveHistory/narrow.md) | How narrow must calibration pulses be? | Distance and exact pulse calibration force Born probabilities only with arbitrarily small widths. A nearest-point rule fails mixture independence. |
 | [27Q](WaveHistory/intersect.md) | Can the branch weights themselves be inferred? | Two preparations of the same difference force the coordinate rule under one-width calibration, angle contraction and a restricted mixture identity. |
 | [27R](WaveHistory/gain.md) | How much of the calibration curve must we assume? | Exact gain and minimum noise on an open interval suffice with the angle bound. Finite probes and small excess noise leave distinct loopholes. |
-| [27S](#from-a-wave-to-a-detector-record) | Where does the bound on statistical distance come from? | Next |
-| [27T onward](#from-a-wave-to-a-detector-record) | What fixes one individual record and one amount of action? | Planned |
+| [27S](WaveHistory/fringe.md) | Where does the bound on statistical distance come from? | It is equivalent to a conditional two-axis reference test at a specified contrast. Separate binary checks are weaker. |
+| [27T](#from-a-wave-to-a-detector-record) | Can one reference supply both the contrast and the disk? | Next |
+| [27U onward](#from-a-wave-to-a-detector-record) | What physical process selects one record and fixes the amount of action? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -367,6 +368,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[27Q · Two mixtures](WaveHistory/intersect.md)** A second background removes the need to assume mixing frequencies or calibrate arbitrarily narrow states. The conclusion still uses a full Gaussian output law on the probes, input Hilbert geometry and a precise comparison of preparations. Check which calibration information is really necessary.
 
 **[27R · Gain and noise](WaveHistory/gain.md)** An exact open interval suffices. Reject finite calibration and approximate gain as proofs of a global law. Keep the extra assumptions on statistical distance and conditional preparations visible.
+
+**[27S · One shared fringe table](WaveHistory/fringe.md)** A conditional disk with specified reference contrast is an operational form of the angle premise. With 2% meter erasure the three-bin test works in simulation. Hiding another 1% of reference signs loses the conservative separation.
 
 ## Decide what survives
 
