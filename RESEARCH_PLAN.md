@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 30Q.** Screen the minimum ongoing energy transfer needed to pay one full unit on each launch when both lamps receive half. Build on 27G, allow finite storage and any history, and compare ordinary independent single-photon destinations with a balanced sequence. Count both directions of exchange, include uncertainty and test whether the resource can be inferred from actual records.
+**Current assignment — Note 30R.** Screen the geometry of allowed time histories under a gross flow budget. If the path chosen is a least-transfer path, how many choices remain, and how close can the ordering come to independent fair observations? Compare equal weighting, another rule on the same minima and conventional particle counting. Avoid attributing a probability law to the minimum itself.
 
 ## Progress
 
@@ -131,8 +131,9 @@
 | [30N](Absorption/locality.md) | Can local decisions on continuous waves reproduce exclusive counts? | Exactly on every split when the efficiencies sum to at most two. Tiny hidden delays can defeat the premise. |
 | [30O](Absorption/shuffle.md) | Can a local optical operation erase which-pair tags? | An ideal private mixer and attenuator can bound their use. A finite menu can leave perfectly distinguishable tags. |
 | [30P](Absorption/noise.md) | Can added noise hide tiny differences? | A conditional gap survives its extra clicks. A leaked copy defeats it. |
-| [30Q](#from-a-wave-to-a-detector-record) | What funds independent payments from equal half waves? | Next |
-| [30R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [30Q](Absorption/balance.md) | What funds independent full payments? | Given real half waves and one unit of storage each, one sixth must move per launch in the long run. |
+| [30R](#from-a-wave-to-a-detector-record) | Can least-transfer histories look independent? | Next |
+| [30S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -365,7 +366,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Seventy-third decision, 28 December 2026.** [Noise at the lamps](Absorption/noise.md) limits the use of small field shifts given independence and isolation. Histograms cannot certify those assumptions. Retire this hardware inference.
 
-**Next assignment, 30Q.** Screen the minimum ongoing energy transfer needed to pay one full unit on each launch when both lamps receive half. Build on 27G, allow finite storage and any history, and compare ordinary independent single-photon destinations with a balanced sequence. Count both directions of exchange, include uncertainty and test whether the resource can be inferred from actual records.
+**Seventy-fourth decision, 28 December 2026.** [Full payments from a divided wave](Absorption/balance.md) require continuing energy traffic for independent destinations even if the stores start with knowledge of the future. The observable minimum is a constraint on this funding model. We still supplied the full unit.
+
+**Next assignment, 30R.** Screen the geometry of allowed time histories under a gross flow budget. If the path chosen is a least-transfer path, how many choices remain, and how close can the ordering come to independent fair observations? Compare equal weighting, another rule on the same minima and conventional particle counting. Avoid attributing a probability law to the minimum itself.
 
 ## Define what light could minimize
 
@@ -712,6 +715,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[30O · Private optical mixing](Absorption/shuffle.md)** makes the distinction between wave direction and norm useful. Independent continuous controls give a conditional bound. A finite menu, an extra optical mode or a leaked control can defeat it. These failure cases limit the present experiment.
 
 **[30P · Noise at all four lamps](Absorption/noise.md)** charges a proposed source of blur for its own reports. The test requires a closed list of modes and conditional isolation of the noise.
+
+**[30Q · Paying the same lamp repeatedly](Absorption/balance.md)** bounds traffic even for a chosen initial fill and a controller with future knowledge. Average optical power alone cannot establish the input premise.
 
 ## Decide what survives
 

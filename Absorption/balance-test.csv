@@ -1,0 +1,2 @@
+gates,reject_above,max_errors,ideal_lower,bit_union,size_upper,power_lower
+4096,260,52,681.5,0.0048,4.061976589278e-07,0.9999995938023

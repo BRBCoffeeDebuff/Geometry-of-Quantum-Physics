@@ -151,3 +151,11 @@ Run shuffle.py then shuffle_plot.py. [Angular checks](shuffle-angular.csv) · [O
 **Conditional separation. Hardware inference withdrawn.** Combine Cohen et al. Lemma 4 with the thermal no-click rule of Mogilevtsev et al. Eq. (3), allowing for noise after loss. An independent displacement can hide small shifts while preserving a gap. A copy of the drive restores the tag without changing any noise histogram.
 
 Run noise.py then noise_plot.py. [All flags](noise-records.csv) · [Power](noise-cost.csv). Deterministic, no seed. Probability target $10^{-9}$, refinement $10^{-7}$. Score at least 2,620 over 4,096 challenges the stated field hypothesis at .02 adverse bias only given conditional input and isolation assumptions. Next measure the cost of regular payments from a shared wave.
+
+## 30Q · The gross energy needed to keep the lamps paid
+
+28 December 2026 UTC · [Source 3909cbc](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3909cbc3bef132c46d852a9574b7f843b2c954d8) · [Frozen comparison 27a3296](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/27a329664438376a2951018d9e26e4bb0a9a110d) · [Closest result and search log](balance-protocol.md) · [Finding, derivation and test](balance.md) · [Data](balance-data.csv) · [Solver](balance.py) · [Plot](balance_plot.py)
+
+**Conditional exact rate.** [Proof and test](balance-proof.md) specialize the Ghomrasni–Łochowski corridor minimum. Given one real half payment per side, one whole paid mark and one unit of storage per side, fair independent destinations require gross traffic of one sixth per launch asymptotically. A random alternating order has fair marginals without traffic. A separately powered marker evades the premise.
+
+Run balance.py then balance_plot.py. [All small optimizations](balance-checks.csv) · [Histories](balance-paths.csv) · [Readout](balance-flags.csv) · [Power](balance-test.csv). Seeds 3001701–3. Deterministic target $10^{-8}$ and 99% joint sampling coverage. Reject the stipulated .03 flow budget above 260 reconstructed units per 4,096 gates subject to the calibration limits. Next count how many histories can minimize traffic.
