@@ -2,6 +2,8 @@
 
 [Project index](../README.md) · [Living plan](../RESEARCH_PLAN.md) · [Previous research record](../TemporalPaths/README.md)
 
+**[What can four pixels guarantee?](pixels.md)** Even when almost a third of a Gaussian beam misses a camera, its image guarantees a wave-number spread of at least 0.46786 in inverse widths. With the same frame the best possible guarantee tends to 0.48395. [See the figure](window.png).
+
 **[Did the wave take the shortest route?](time.md)** A 75/25 input gives 43.75% return where a shortcut predicts 39.0625%. Even a very long route can hide between readings. [Three returns](time.md#4-a-three-return-converse) say more under ideal timing. The physical energy scale is still an input.
 
 **One dial can reach every pure balanced state of a complex two-path system.** The same claim fails for a real bit or a larger ball of states. Yet a larger space can give the exact same bright and dark fringe as the complex bit. Experiments restricted to the states that one dial reaches cannot exclude unused directions.
@@ -29,6 +31,12 @@
 * **Conditional proof and failure.** At irrationally related intervals with positive angles summing below a right angle, exact angle addition and matching speeds certify a shortest segment. Angle addition alone can hide many turns. At finite precision any fixed finite list can miss unbounded path length without spectral control. [What remains measurable](time.md#5-what-is-stable-under-finite-precision) is phase concentration. A common action constant across systems remains unproved.
 * **Checks.** [Examples](arcs.csv) · [480 seeded systems](orbit-tests.csv) · [Alias sequence](wrapping.csv) · [Follow-up rate test](rates.csv) · [Energy freedom](energy.csv) · [Figure](arcs.png). The [proposed experiment](time.md#worked-design-and-the-ordinary-calculation) uses one primary comparison with simultaneous uncertainty. All data in this study are artificial.
 
+**23D · From cells to momentum, 28 December 2026.** [Worked example and proofs](pixels.md) · [Prior art, source 70cea48 and designs](pixel-protocol.md) · [Last pre-run revision](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/tree/859e57368d22c51c2eb611a4f9563235056f6bd0)
+
+* **Prior work.** Bahr & Liegener, Eq. 84, for embeddings. Fröwis et al., Eq. 3, for the angle bound. Hall, Eqs. 12–13, for the full density. Sharp trace inequalities are classical. Search limits and exact links are in the protocol. No priority claim.
+* **Conditional proof.** A calibrated one-dimensional translation law and coherent subdivisions give a continuum realization under explicit completeness assumptions. The best shift overlap with only total missed light known has geometric tails. Finer aligned grids monotonically reach the sharp minimum spread permitted by the interior density and missing mass. The finite-pixel bound can be loose. Intensity leaves phase and any upper bound undetermined.
+* **Checks.** [224 grids](camera.csv) · [318 truncated optimizations](completion.csv) · [63 spectra](spectrum.csv) · [Prospective precision](precision.csv) · [Readout and rejection](pixels.md#what-a-physical-test-needs). Lost light, a failed optimizer and divergent slit variance are retained. The momentum scale remains external. These are simulations and a design, with no new experimental evidence.
+
 ## Reproduction
 
 From the root in a disposable checkout, use Python 3.12.14 and [the existing NumPy, SciPy and Matplotlib pins](../PhaseRouting/requirements.txt). The scripts regenerate only the corresponding data and graphics in this directory. Leave assertions enabled.
@@ -44,6 +52,8 @@ python3 -B StateGeometry/figure.py
 python3 -B StateGeometry/pairs.py
 python3 -B StateGeometry/orbits.py
 python3 -B StateGeometry/arcs.py
+python3 -B StateGeometry/pixels.py
+python3 -B StateGeometry/window.py
 git diff --stat -- StateGeometry
 ~~~
 
@@ -53,4 +63,6 @@ git diff --stat -- StateGeometry
 
 [Stationary evolution](orbits.py) uses seed 230025 and absolute tolerance $10^{-10}$ for the bounded comparisons and rank cut. [Rate check and plot](arcs.py) read the orbit outputs. Rebuild plots after data.
 
-**Next step.** Screen the passage from a finite detector to continuous translation symmetry before deriving any unbounded observable. Check position, momentum, boundary conditions and the physical action scale separately.
+[Camera and optimizer checks](pixels.py) use seed 230026 and absolute tolerance $10^{-9}$ on the model inequalities. The initial solver diagnostic may vary by platform. The independent tridiagonal method supplies the recorded solutions. [Plot](window.py) reads the camera and precision tables.
+
+**Next step.** Begin [composition](../RESEARCH_PLAN.md#24-compose-independent-systems) by screening reconstructions from local tomography, positivity of product outcomes and controllable interactions. Read the earlier [two-system comparison](../ProjectionGeometry/README.md) first.

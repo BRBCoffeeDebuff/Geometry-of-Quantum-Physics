@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 23D.** [Three return measurements](StateGeometry/time.md) can rule out shortest motion in the space of wave states. Exact agreement behaves very differently from finite precision. Screen the transition to continuous position and momentum, including translation symmetry, domains, boundary effects and the calibration of action.
+**Current assignment — Note 24.** [The single-system results](StateGeometry/README.md) are conditional on the state, mixer and translation assumptions. Check whether independently prepared systems and controllable interactions fix a common complex description. Screen prior work before deriving joint positivity or a singlet. Keep the earlier assumptions about the clock, action and recording separate.
 
 ## Progress
 
@@ -18,8 +18,9 @@
 | [23A](StateGeometry/README.md) | Can one periodic control reach all balanced states? | Sharp dimension bound and fourth-moment check. Completeness remains a premise. |
 | [23B](StateGeometry/pairs.md) | How do two-path descriptions fit together? | Conditional proof, calibration failures and consistency test. |
 | [23C](StateGeometry/time.md) | Is stationary evolution a shortest route? What fixes its energy? | Shortest-route claim refuted in invariant ray geometry. Three-return test and limits. Energy scale still free. |
-| [23D](#extend-the-same-rules-beyond-light) | What justifies continuous position and momentum? | Next |
-| [24–26](#extend-the-same-rules-beyond-light) | Can those same premises explain composite systems, matter and fields? | Planned |
+| [23D](StateGeometry/pixels.md) | What can a finite image say about momentum? | Conditional continuum construction, sharp limit with missing light and controls. |
+| [24](#24-compose-independent-systems) | What fixes the geometry of composite states and interactions? | Next |
+| [25–26](#extend-the-same-rules-beyond-light) | Can those same premises explain matter and fields? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -145,7 +146,9 @@ A fixed continuous finite-time map on connected inputs cannot produce varying ex
 
 **[Many-path checkpoint](StateGeometry/pairs.md).** Conditional on full pair information and a connected family of two-path controls that preserve outside intensities, a common complex description and all projective probabilities follow. A hidden variable visible only to a new measurement can break the argument. Reconstructing this representation leaves the actual generator and the post-measurement record open.
 
-**[Stationary motion checkpoint](StateGeometry/time.md).** A stationary reversible clock supplies an angular frequency generator. Energy proportional to it up to a reference requires an extra assignment law. A 75/25 wave already refutes universal minimization of an invariant local length on pure states. The [alias example](StateGeometry/arcs.png) explains why sampled endpoints can still suggest a shortcut. Investigate continuous observables next. Preserve the action and detector questions separately.
+**[Stationary motion checkpoint](StateGeometry/time.md).** A stationary reversible clock supplies an angular frequency generator. Energy proportional to it up to a reference requires an extra assignment law. A 75/25 wave already refutes universal minimization of an invariant local length on pure states. The [alias example](StateGeometry/arcs.png) explains why sampled endpoints can still suggest a shortcut. Preserve the action and detector questions separately.
+
+**[Continuous observables checkpoint](StateGeometry/pixels.md).** With a specified coherent refinement, completion and translations, finite paths embed into a scalar wave on a line. Sharp and blurred position measurements differ. A finite camera bounds the spatial spectrum, even with only the total missing fraction known. It does not establish a physical continuum, a fundamental action unit or a complete state.
 
 **First comparison after Note 22.** Check published alternatives first, especially real, complex and quaternionic two-level systems and generalized probabilistic theories with spherical state spaces. Specify a single preparation, all analyzer probabilities, phase transformations, mixture equivalences and costs in real coordinates. Remove one assumption at a time. If one-system data allow multiple geometries, use composition or reversible interactions only as a new, explicitly logged premise. Keep the detector questions open in parallel.
 
@@ -153,7 +156,9 @@ Derive the space of distinguishable preparations, equivalences under unobserved 
 
 Compare with geometric quantum mechanics and operational reconstructions. If a complex Hilbert space, the Born rule or unitary evolution is assumed, mark the corresponding result as conditional. A shorter derivation for one analyzer does not establish a simpler general theory. [9, 10]
 
-### 24   Compose independent systems
+### 24 Compose independent systems
+
+Begin with [the previous projection result](ProjectionGeometry/README.md) and the distinction between shared operations and synchronized phases. Test candidate composition rules first on two independently calibrated two-path systems. Record separately which states local measurements distinguish, which predictions require an interaction, and whether local probabilities force positivity for global measurements. Find a counterexample before adding extra structure if possible.
 
 Derive how independently prepared systems combine and how an interacting source prepares entanglement. Predict a singlet, biased entangled pairs and entanglement swapping without importing the target conditional states. Test contextuality and Bell correlations. For a global minimum, state exactly which Bell premises change. [11]
 

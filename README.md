@@ -18,6 +18,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Did the wave really take the short route?](StateGeometry/time.md)** Note 23C tests the time-space idea on evolving wave states. A 75/25 split gives 43.75% return where an invariant shortest route predicts 39.0625%. Even very long trajectories can pass a finite set of return tests.
 
+**[How much momentum spread can four pixels guarantee?](StateGeometry/pixels.md)** Note 23D bounds how narrow the angular spectrum can be when both tails of a beam miss the camera. [The picture](StateGeometry/window.png) shows where finer pixels stop helping.
+
 **Start with [What can a shortest path explain?](PhaseGeometry.pdf)** The 12-page research note develops one possible mechanism, tests it on entangled pairs and compares two ways a hidden distance might affect timing. [Related work](RELATED_WORK.md) maps the results to published papers and preprints, including a probability-theory proof of the main converse.
 
 **[Does the geometry simplify the physics?](COMPARISON.md)** This review compares the shortest calculations for the same observable, counts the state coordinates and separates a fixed transfer per cycle from a photon-number measurement.
