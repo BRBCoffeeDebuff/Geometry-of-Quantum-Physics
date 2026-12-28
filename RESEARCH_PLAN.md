@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 27X.** Screen exact holographic quantum codes, erasure correction and complementary recovery. Use a small example to compare recovering a timing label with reconstructing a coherent pair of alternatives. Test the role of a geometric cut, list the quantum assumptions and distinguish recovery from selection.
+**Current assignment — Note 27Y.** Screen continuous covariance and erasure correction, including the Eastin–Knill limits. Test whether independent rotations of boundary modes can generate a logical time translation with a nontrivial generator. Compare the cost of a joint control and the sensitivity of an approximate code.
 
 ## Progress
 
@@ -76,8 +76,9 @@
 | [27U](WaveHistory/hologram.md) | Can a recorded hologram tell us who supplied the action? | A balanced camera can recover the tilt with identical statistics for different signal debits. A calibrated imbalance resolves them. |
 | [27V](WaveHistory/window.md) | Does a holographic information bound fix a payment for one recorded bit? | It bounds an average and presupposes quantum normalization. A retimed message can cost more energy with the same accessible information. |
 | [27W](WaveHistory/comb.md) | Can a finite scan certify the first arrival? | A precise delay budget decides this for a candidate pure delay. Matching every field and slope can still conceal 12.5% of the energy early. |
-| [27X](#from-a-wave-to-a-detector-record) | Which interior records can a restricted boundary recover? | Next |
-| [27Y onward](#from-a-wave-to-a-detector-record) | Can the same boundary law explain probabilities and a fixed transfer? | Planned |
+| [27X](WaveHistory/edges.md) | Does the shape of a boundary tell us which times can interfere? | Even every cut spectrum in a reference experiment can miss which named pair is protected. Conditional data on the lost edge settle the question in this family. |
+| [27Y](#from-a-wave-to-a-detector-record) | Can the boundary implement the physical phase clock locally? | Next |
+| [27Z onward](#from-a-wave-to-a-detector-record) | Can the same law fix the unit and recipient of a transfer? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -95,7 +96,7 @@ This is the project's “time space” hypothesis. Its strongest form says the g
 |---|---|---|
 | **Optical holography** | A measured boundary interference pattern determines both the field and the energy removed from it. | [27U result](WaveHistory/hologram.md). Compare phase-sensitive reconstruction with cases where the individual beam powers are hidden, then change one splitter setting. Count the reference, retention and reset. |
 | **Temporal boundary data** | The phase on a surface over a finite interval distinguishes a minimum-time route from a coherent sum over arrivals. | [27W proof and instrument](WaveHistory/comb.md). A cap on the length of a delay line can change the answer even with all exits observed. Use the retarded wave equation with a specified incoming field as the baseline. Define aperture, bandwidth, dispersion and boundary conditions. Seek distinct delayed histories with identical accessible data. Include destructive interference, later arrivals and loss. Compare information lost by a minimum with [the two switches](TemporalPaths/minimum.md) and [the finite-delay result](WaveHistory/range.md). |
-| **Gravitational holography** | A boundary information or area constraint fixes an individual transfer of action or determines the probabilities. | [27V audit](WaveHistory/window-proof.md) of the units and hypotheses of [the quantum light-sheet result](https://arxiv.org/abs/1404.5635) and [the communication bound](https://arxiv.org/abs/1611.05821) first. Distinguish conditional bounds on averages from individual readings. For a model of spatial reconstruction, test which degrees of freedom a boundary region recovers in [a specified code](https://arxiv.org/abs/1503.06237), then compare with its conventional quantum description. |
+| **Gravitational holography** | A boundary information or area constraint fixes an individual transfer of action or determines the probabilities. | [27V audit](WaveHistory/window-proof.md) of the units and hypotheses of [the quantum light-sheet result](https://arxiv.org/abs/1404.5635) and [the communication bound](https://arxiv.org/abs/1611.05821) first. Distinguish conditional bounds on averages from individual readings. [27X](WaveHistory/edges.md) tests one small building block of [holographic codes](https://arxiv.org/abs/1503.06237) against ordinary quantum recovery. |
 | **Possible common explanation** | The same rule for composing adjacent regions predicts a phase, a causal response, a probability and a unit of action. | Write the map in both directions, identify what gets discarded, and exhibit a held-out test. Count all assumptions about the Hilbert space, probability, calibration, state, boundary clock, geometry and constants. Retire any claimed derivation that puts the answer into the encoding. |
 
 The first direction is laboratory wave optics. In gravitational dualities such as [AdS/CFT](https://arxiv.org/abs/hep-th/9711200), a boundary theory can describe a higher-dimensional gravitational system under particular assumptions. [Ryu and Takayanagi, Eq. (1.5)](https://arxiv.org/pdf/hep-th/0603001#page=1) relate a boundary region's entanglement entropy to a minimal bulk surface in a static holographic setting. That surface has a different role from a ray, an optical detector and a wave history. A laboratory hologram by itself does not establish this duality for our spacetime. The scientific reason to compare them is the common question of which interior facts can be recovered from which boundary data.
@@ -172,7 +173,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check.** A surface, a clock and a coherent reference can reveal more together than a single energy reading. The same examples show three distinct limitations. The phase pattern can leave the sender's contribution uncertain, the information can survive a change in the energy budget, and a finite scan can hide an earlier arrival. Standard waves already predict these effects. The useful geometric contribution is to identify what can be reconstructed and what extra data are needed. No new law of outcome or amount follows.
 
-**Next assignment, 27X.** Start from [the holographic code construction](https://arxiv.org/abs/1503.06237). Screen the smallest exact erasure codes, operator recovery and the role of cuts. Compare encodings on the same graph. Give the receiver either a classical timing label or a coherent superposition and ask what remains distinguishable after losing part of the boundary. Test whether the graph or the encoding rule is doing the work. Track where superposition, probabilities and the action scale enter. Keep causal travel times distinct from minimal surfaces.
+**Nineteenth decision, 28 December 2026.** [The restricted boundary calculation](WaveHistory/edges.md) holds the graph and a four-column array fixed. Any surviving pair reads the classical time. Identical entanglement spectra across all cuts of a single reference state fix the optimal full-state fidelity here, yet different pairs of physical time labels retain full phase. A conditional measurement of the omitted output on calibration runs settles the issue for this family. The difference is explained by relabeling once clock assignments are released. This is a small quantum code, with all the usual probability assumptions. The geometric gain is a two-vector formula for the fringe.
+
+**Next assignment, 27Y.** A calibrated register of times still needs a physical clock. Before extending the model, screen continuous covariance and the Eastin–Knill limits on exact and approximate erasure correction. Compare a sum of local phase generators with a joint boundary interaction. Specify units, spectral ranges, the generator of time shifts, erased outputs, code performance and any auxiliary reference. Ask which premise must change before exact reconstruction and a nonzero logical clock rate can coexist. Return to the amount and recipient of a transfer only after separating these issues.
 
 ## Define what light could minimize
 
@@ -409,6 +412,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[27V · A moving pulse](WaveHistory/window.md)** The geometry selects a least-energy representative of a reparametrization family. Signal energy times the viewing interval and mean occupation have different behavior. No action unit was derived.
 
 **[27W · Recovering the leading edge](WaveHistory/comb.md)** Timing an interfering sum by its phase slope can miss both when the energy first arrives and its mean time of arrival. The proof identifies the role of an independent duration cap.
+
+**[27X · A missing output](WaveHistory/edges.md)** A classical time label survives every single erasure. The relative phase of two labels may fail. The conditional record in the lost edge determines how much phase survives in this family.
 
 ## Decide what survives
 

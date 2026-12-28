@@ -2,7 +2,7 @@
 
 [Project index](../README.md) · [Active plan](../RESEARCH_PLAN.md) · [Earlier tests of time and paths](../TemporalPaths/README.md) · [Receiver record](../Fields/README.md)
 
-**[Holography and the energy of a mark](hologram.md)** · [A moving pulse](window.md) · [Detecting the first arrival](comb.md) · [The boundary research plan](../RESEARCH_PLAN.md#holography-as-a-core-geometric-question)
+**[Holography and the energy of a mark](hologram.md)** · [A moving pulse](window.md) · [Detecting the first arrival](comb.md) · [Losing one output](edges.md) · [The boundary research plan](../RESEARCH_PLAN.md#holography-as-a-core-geometric-question)
 
 **[Read the synthesis of 27O–T](rule.md)** · What geometry tells us about one measured field coordinate, which assumptions it consumes and where the argument fails.
 
@@ -37,6 +37,7 @@ Imagine a wheel that advances as light arrives. One turn and a random starting a
 | [27U · Can a recorded hologram tell us who supplied the action?](hologram.md) | A balanced camera can recover the tilt with identical statistics for different signal debits. A calibrated imbalance resolves them. | [Optical holography](hologram-proof.md) |
 | [27V · Does a holographic information bound fix a payment for one recorded bit?](window.md) | It bounds an average and presupposes quantum normalization. A retimed message can cost more energy with the same accessible information. | [A moving pulse](window-proof.md) |
 | [27W · Can a finite scan certify the first arrival?](comb.md) | A precise delay budget decides this for a candidate pure delay. Matching every field and slope can still conceal 12.5% of the energy early. | [Recovering the leading edge](comb-proof.md) |
+| [27X · Does the shape of a boundary tell us which times can interfere?](edges.md) | Even every cut spectrum in a reference experiment can miss which named pair is protected. Conditional data on the lost edge settle the question in this family. | [A missing output](edges-proof.md) |
 
 **Evidence.** These are conditional mathematics and synthetic tests. The [current plan](../RESEARCH_PLAN.md) separates experimental requirements from the established results. No test above establishes a universal action unit, an extra direction of time or a deviation from quantum mechanics.
 
@@ -166,6 +167,10 @@ The light-sheet and communication estimates presuppose the quantum normalization
 
 A finite scan measures a sum of delayed waves. A lossless network can agree on every complex field and first slope yet transmit 1/8 of the energy early. The joint degree and delay criterion is proved for equally spaced tones. The shorter guide has a quantitative stability bound. Bolotnikov's Theorem 1.3 explains the restriction from the nearer time endpoint. No priority claim. The field response is conventional. The hypothesis that this scan alone determines the earliest travel time fails in the longer guide. One additional phase-sensitive probe distinguishes the pair. The primary contrast, assumptions, scale, tolerances, controls and complete records are in the test note. No physical data.
 
+**27X · 28 December 2026 UTC.** [Reader](edges.md) · [Screen from 9701c93](edges-protocol.md) · [Proof](edges-proof.md) · [Tests](edges-test.md) · [Figure](edges.png) · [Frozen ecbd388](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ecbd3884e9eeec2a2749b2d8ba4115d8cbd60b68)
+
+Fixed four-column arrays allow no weight changes for three symbols and a simplex of changes for four. Identical graph, perfect classical reads and even every cut spectrum of one entangled reference experiment leave open which two fixed times can interfere perfectly. The distinguishing measurement on the omitted edge is its conditional law given the label. This uses Cleve, Gottesman and Lo's scheme, the Gregoratti–Werner optimum and the correctable algebra test. It assumes ordinary quantum dynamics and probabilities. The 702 fringe calculations, all loss choices, deliberate phase failure, single planned comparison, calibration and power are linked above. No gravity or laboratory data.
+
 **Clean replay · 28 December 2026 UTC.** At [a2d1c9c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a2d1c9c697f4aa28586a5c12092746f3b1794331) a disposable export reproduced all 47 tables and eight figures byte for byte, including sensitivity and negative controls. Local links passed. The earlier routing verifier checked 179,200 joint rows, 24 summaries, 36 canonical cases and the four baseline file digests.
 
 **Full replay through 27I · 28 December 2026 UTC.** The [nine-study source](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1a950ae07aecd54b043d1c25b217247668ca07fe) reproduced all 52 tables and nine figures byte for byte using the new [temporary-directory verifier](verify.py). No input tables or plots were copied into the replay.
@@ -244,9 +249,11 @@ python3 -B WaveHistory/window.py
 python3 -B WaveHistory/window_plot.py
 python3 -B WaveHistory/comb.py
 python3 -B WaveHistory/comb_plot.py
+python3 -B WaveHistory/edges.py
+python3 -B WaveHistory/edges_plot.py
 git diff --stat -- WaveHistory
 ~~~
 
 The scripts rewrite only this directory's generated tables and figures. Use the same numerical libraries for byte comparisons and leave assertions enabled.
 
-**Next step.** Read the holography plan. Screen a small quantum erasure code, then separate recovering a classical timing label from recovering a coherent pair of alternatives and check whether a boundary minimum really predicts either.
+**Next step.** Screen the compatibility of erasure recovery with a physical phase clock. Compare additive local generators, a joint boundary control and finite precision before interpreting the code as propagation.

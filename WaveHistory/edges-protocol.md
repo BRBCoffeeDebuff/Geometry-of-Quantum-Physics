@@ -85,7 +85,7 @@ m3659  "ququart" "Latin squares" mutually orthogonal "4" secret sharing imperfec
 
 Ask about every reduced spectrum of the four-leg pure state formed with a maximally entangled reference. Test two reorderings of $(.4,.4,.1,.1)$ at fixed physical labels. Compare the correctable pair of timing labels as well as the best full-space fidelity. Permuting a local coordinate is already a reason for such spectra to agree. This test concerns a **named** pair whose clock assignment is independently fixed. No claim of inequivalence under unconstrained relabeling, no change to the primary contrast and no new statistical test.
 
-[Bený, Kempf and Kribs, PRL (2007), Theorem 2, Eq. (5)](https://arxiv.org/pdf/quant-ph/0608071#page=2) give the commutant test for the recoverable algebra. Compare [Harlow, Theorems 3.1 and 5.1](https://arxiv.org/pdf/1607.03901#page=22) on operator reconstruction and entropy relations across code states. The spectra here are for *one* input with its reference. The full text of [this 2026 work on state-dependent geometries](https://doi.org/10.1007/JHEP11%282026%29102) was unavailable through the PDF reader. No priority inference from that search.
+[Bény, Kempf and Kribs, PRL (2007), Theorem 2, Eq. (5)](https://arxiv.org/pdf/quant-ph/0608071#page=2) give the commutant test for the recoverable algebra. Compare [Harlow, Theorems 3.1 and 5.1](https://arxiv.org/pdf/1607.03901#page=22) on operator reconstruction and entropy relations across code states. The spectra here are for *one* input with its reference. The full text of [this 2026 work on state-dependent geometries](https://doi.org/10.1007/JHEP11%282026%29102) was unavailable through the PDF reader. No priority inference from that search.
 
 Supplementary search, 28 December 2026 UTC.
 
