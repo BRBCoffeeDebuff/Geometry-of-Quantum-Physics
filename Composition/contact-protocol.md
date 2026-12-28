@@ -99,3 +99,9 @@ c32  site:arxiv.org Schrödinger dynamics reconstruction general composite quant
 c33  site:arxiv.org tensor product quantum theory composite systems dynamical independence local unitaries arbitrary dimension entangling maps Jordan orientation theorem structural physical approximations spectral energy conservation equal hbar interacting clocks
 c33  site:arxiv.org "Planck" "universal" quantum dynamics system dependent action scale interaction Hamiltonian measurement unequal Planck constants species quantum mechanics Sahoo commutator
 ~~~
+
+## Choice of laboratory contrast after the algebraic checks
+
+The first calculation gave opposite signed output probabilities on two ports for unequal phase gains. Neither a negative probability nor simply checking the sum of the two ports is a useful laboratory response. Before computing the independent bench table use the frozen gains and time, but run **two** product inputs. Prepare one side on the positive control eigenstate and the other on an equal superposition, then exchange roles. Measure the probability of the negative superposition result on the responding side. Contrast those probabilities at a single calibrated pulse area $\pi/4$, with opposite phase senses permitted. Check a longer pulse where a mismatch might be hidden. This is a proposed apparatus check selected after exploratory calculations, not a blinded statistical test.
+
+Check energy compatibility on a 2-by-3 system at local calibration slopes 1 and 1.25, with a change of orientation on the second system. Try both choices of the composite energy assignment and test an assignment that changes with context. This is a consistency check on the assumptions, not a measurement of Planck's constant.
