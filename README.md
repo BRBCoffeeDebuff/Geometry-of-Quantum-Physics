@@ -14,6 +14,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [28D · Does the time of transfer matter?](Recoil/when.md) | The same counts can conceal [different interference](Recoil/when.png). |
 | [28E · What three launches can hide](Recoil/train.md) | An ideal state has genuine three-party entanglement with [every pair separable](Recoil/train.png). |
 | [28F · When do independent preparations suffice?](Recoil/support.md) | A [weak-pulse approximation](Recoil/support.png) can conceal entanglement. |
+| [28G · Can a noisy measurement certify three-party entanglement?](Recoil/robust.md) | A joint analyzer with three scores rules out any mixture of cuts in the model. It needs calibrated coherent gates. |
 
 **[Holography is now a core research question](RESEARCH_PLAN.md#holography-as-a-core-geometric-question)** · [The first optical test](WaveHistory/hologram.md) shows how four phase steps reveal the direction of a wave while leaving the individual beam powers uncertain. [A pulse in a fixed time window](WaveHistory/window.md) tests the connection between geometry, energy and information. [A temporal scan](WaveHistory/comb.md) can conceal the first arrival of light. [A small quantum code](WaveHistory/edges.md) distinguishes remembering the time from preserving the phase.
 

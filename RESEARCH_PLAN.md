@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 28G.** Screen quantitative entanglement witnesses for approximate symmetry and mixtures of cuts. Start from the [three retained registers](Recoil/train.md). Can a small set of calibrated readings certify genuine three-party entanglement even with symmetry leakage, phase drift and missed events? Compare the result with the simpler two-launch test. Then return to the main question. Which, if any, of these records requires a temporal minimum, holographic reconstruction or a mechanism for an individual payment beyond the ordinary phase model?
+**Current assignment — Note 28H.** Return to temporal geometry and holography. Screen whether a boundary record of transfer counts and two-time interference determines the relative phases of different emission histories and the [new three-party score](Recoil/robust.md). Name every measured correlation, keep unresolved labels explicit, and compare with a conventional reconstruction and counterexamples. Test stability before interpreting a unique inverse as observable.
 
 ## Progress
 
@@ -85,8 +85,9 @@
 | [28D](Recoil/when.md) | What does keeping the transfer times coherent change? | An exact two-launch entanglement test survives unknown internal directions. Recording the time destroys that coherence. |
 | [28E](Recoil/train.md) | Can every pair be separable while the train is entangled? | Yes. One explicit three-pulse state is genuinely tripartite entangled. The stronger claim uses exact symmetry. |
 | [28F](Recoil/support.md) | When is the entire train fully separable? | For identical pulses with every history possible, the survival amplitudes must form a geometric progression of nonincreasing magnitude. This also suffices. |
-| [28G](#from-a-wave-to-a-detector-record) | Can realistic readings certify the stronger three-party result? | Next |
-| [28H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [28G](Recoil/robust.md) | Can a noisy measurement certify three-party entanglement? | A joint analyzer with three scores rules out any mixture of cuts in the model. It needs calibrated coherent gates. |
+| [28H](#from-a-wave-to-a-detector-record) | How much of a history is in boundary interference? | Next |
+| [28I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -203,7 +204,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 28F.** [The receiver series](Recoil/README.md#what-to-retain) gives exact shortcuts for sampling time records and deciding when source registers can be prepared separately. They eliminate a growing set of internal coordinates for those questions. They still assume the action spacing, coherent state evolution, a readout and squared-amplitude probabilities. No observed deviation has been established. Keep holography as a test of what a boundary can record. A recorded list of times already loses interference that the retained quantum registers can show. Any boundary or temporal-distance account has to specify which of these two records it reproduces.
 
-**Next assignment, 28G.** Screen quantitative entanglement witnesses for approximate symmetry and mixtures of cuts. Start from the [three retained registers](Recoil/train.md). Can a small set of calibrated readings certify genuine three-party entanglement even with symmetry leakage, phase drift and missed events? Compare the result with the simpler two-launch test. Then return to the main question. Which, if any, of these records requires a temporal minimum, holographic reconstruction or a mechanism for an individual payment beyond the ordinary phase model?
+**Twenty-eighth decision, 28 December 2026.** [A joint readout](Recoil/robust.md) can certify the stronger three-party claim without assuming exact input symmetry. Counting only the favorable sector fails. Even a two-register entangled pair can beat the old cut witness. The new operator uses ordinary quantum dynamics and trades a stronger statement for more passages and a more demanding readout.
+
+**Next assignment, 28H.** Return to temporal geometry and holography. Screen whether a boundary record of transfer counts and two-time interference determines the relative phases of different emission histories and the [new three-party score](Recoil/robust.md). Name every measured correlation, keep unresolved labels explicit, and compare with a conventional reconstruction and counterexamples. Test stability before interpreting a unique inverse as observable.
 
 ## Define what light could minimize
 
@@ -458,6 +461,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[What can three launches hide?](Recoil/train.md)** One ideal pulse sequence gives genuine three-party entanglement even though [every pair is separable](Recoil/train.png). The proposed readout tests a weaker claim.
 
 **[When do independent preparations suffice?](Recoil/support.md)** The [weak-pulse comparison](Recoil/support.png) shows how closely two transfer rates can agree even as the joint states differ.
+
+**[28G · Imperfect symmetry](Recoil/robust.md)** Three detector scores suffice to rule out biseparable mixtures with a trusted joint measurement. The [proof](Recoil/robust-proof.md) also explains why ignoring unfavorable outcomes can give a false positive.
 
 ## Decide what survives
 
