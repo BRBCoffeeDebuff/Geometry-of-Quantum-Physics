@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 31K.** Screen quantum electrodynamics in curved spacetime, conformal covariance of the free Maxwell field, trace anomalies and exterior measurements. Can a quantized light probe, entangled reference or photon counting recover the hidden change in 31J? Distinguish a fixed classical geometry from a coherent control of geometries, and the field-strength algebra from stress, backreaction and interactions with massive charges. Bind the claims to concrete input states, a detector model and unconditional records. Decide whether a quantum boundary explanation gains an independent observable or imports it.
+**Current assignment — Note 31L.** Screen optical and timelike lens rigidity, radial inverse scattering and Jacobi geometry. For a static transparent sphere, can null and massive paths launched at one known boundary speed recover the local length and time scale that free light misses? Give the shortest geometric construction, its coverage conditions and a failure example. Track any imported clock, energy or action standard. Compare direct geodesics and a finite precision inverse check. Keep stationary phase and literal path selection separate.
 
 ## Progress
 
@@ -151,8 +151,9 @@
 | [31H](Retention/plate.md) | Can a stationary boundary imitate a clock? | Every matched setting can agree on the tested lattice, even with zero added wait. Off-grid shifts can fail silently. |
 | [31I](Retention/shell.md) | Can exterior gravity identify the absorbing layer? | Every split can give the same exterior throughout a pulse. One extra interior clock resolves this two-layer case. |
 | [31J](Retention/light.md) | Can every optical wave miss an energy transfer? | Yes in a conformal pair of transparent interiors, even with two additional clock rates fixed. An accelerometer resolves the pair. |
-| [31K](#from-a-wave-to-a-detector-record) | Does quantum light recover the missing geometry? | Next |
-| [31L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [31K](Retention/quantum.md) | Does free quantum light see the hidden flow? | Every exterior record can agree, even with an entangled reference. A genuine one-arm phase shift is visible. |
+| [31L](#from-a-wave-to-a-detector-record) | Can massive paths restore the missing scale? | Next |
+| [31M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -431,7 +432,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Ninety-third decision, 28 December 2026.** [The optical record](Retention/light.md) misses a conformal degree of freedom. Einstein matter subject only to the dominant energy condition permits opposite internal fluxes with identical test-field responses. Pressure isotropy and matching constrain the static problem. No claim about all quantum boundary data follows.
 
-**Next assignment, 31K.** Screen quantum electrodynamics in curved spacetime, conformal covariance of the free Maxwell field, trace anomalies and exterior measurements. Can a quantized light probe, entangled reference or photon counting recover the hidden change in 31J? Distinguish a fixed classical geometry from a coherent control of geometries, and the field-strength algebra from stress, backreaction and interactions with massive charges. Bind the claims to concrete input states, a detector model and unconditional records. Decide whether a quantum boundary explanation gains an independent observable or imports it.
+**Ninety-fourth decision, 28 December 2026.** [Counting quantum light](Retention/quantum.md) adds no discrimination to a conformally invariant exterior experiment. An anomaly in local stress, an overall phase and a relative phase in one arm have distinct measurement implications. The characteristic geometry and its quantum pairing explain the null. The action normalization remains an input.
+
+**Next assignment, 31L.** Screen optical and timelike lens rigidity, radial inverse scattering and Jacobi geometry. For a static transparent sphere, can null and massive paths launched at one known boundary speed recover the local length and time scale that free light misses? Give the shortest geometric construction, its coverage conditions and a failure example. Track any imported clock, energy or action standard. Compare direct geodesics and a finite precision inverse check. Keep stationary phase and literal path selection separate.
 
 ## Define what light could minimize
 
@@ -818,6 +821,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[31I · Two layers with identical exterior gravity](Retention/shell.md)** A classical stress and flux calculation permits an arbitrary local share with unchanged exterior history. Redshift and binding prevent adding local readings directly. A central clock distinguishes the two known layers.
 
 **[31J · Active optical probes](Retention/light.md)** A conformal change in a material region can redistribute energy while preserving every exterior Maxwell test-field reading. The optical record and local time at two points are insufficient. A measurement of the support force at the marked surface supplies a missing spatial derivative.
+
+**[31K · Quantum light at the boundary](Retention/quantum.md)** Known conformal covariance extends the classical ambiguity to complete exterior experiments on the free quantum field. An overall field phase cannot act as a path reference. Branches of a controlled geometry require further physics.
 
 ## Decide what survives
 

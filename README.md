@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Identical optical records can hide an energy transfer](Retention/light.md). In a classical transparent body, all electromagnetic test waves and two internal clock rates can agree while energy moves in opposite directions. A local acceleration measurement distinguishes these examples. The matter stresses are prescribed. No universal quantum of action has been derived.
+**Current finding** · [Quantum light can miss the direction of an energy transfer](Retention/quantum.md). Even an entangled optical reference cannot separate the [transparent histories](Retention/light.md) with the stipulated free field. This assumes prescribed matter and neglects the gravity of the probe. The symmetry simplifies a comparison, while the quantum state and probability laws remain inputs.
 
 | Read the retention studies | What to look for |
 |---|---|
@@ -18,6 +18,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [31H · Can a stationary boundary imitate a clock?](Retention/plate.md) | Every matched setting can agree on the tested lattice, even with zero added wait. Off-grid shifts can fail silently. |
 | [31I · Can exterior gravity identify the absorbing layer?](Retention/shell.md) | Every split can give the same exterior throughout a pulse. One extra interior clock resolves this two-layer case. |
 | [31J · Can every optical wave miss an energy transfer?](Retention/light.md) | Yes in a conformal pair of transparent interiors, even with two additional clock rates fixed. An accelerometer resolves the pair. |
+| [31K · Does free quantum light see the hidden flow?](Retention/quantum.md) | Every exterior record can agree, even with an entangled reference. A genuine one-arm phase shift is visible. |
 
 | Read the absorption studies | What to look for |
 |---|---|

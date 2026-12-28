@@ -253,6 +253,12 @@ What changed in the body? The radial and sideways pressures are allowed to diffe
 
 **Simplicity check.** The cancellation of a common scale in distance divided by time is a useful picture. Maxwell's equations show why the picture also works for a full wave. Neither gives the detector's energy balance without additional physics. A quantum boundary description may involve measurements well beyond an optical hologram.
 
+## 22. Would the quantum version of the hologram reveal more?
+
+Let the source prepare photons entangled with a partner that stays outside the sphere. For [free electromagnetic probes](Retention/quantum.md), even this comparison cannot distinguish the two interiors. Every operation on the outside sees the same transformation of the field. The geometry explains in a few lines why we can skip a second wave calculation.
+
+A phase applied to just one path is visible at the counters. A phase multiplying the entire quantum state disappears. The difference is important when discussing a quantum correction to the stress inside the sphere. To measure a relative phase between two complete spacetimes we would need a physical way to superpose and recombine them. An ordinary reference beam supplies no such operation.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
