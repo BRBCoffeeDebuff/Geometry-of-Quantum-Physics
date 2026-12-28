@@ -1,6 +1,6 @@
 # One pulse, two possible times, one detector record
 
-[Research plan](RESEARCH_PLAN.md) · [All studies](README.md) · [Latest technical checkpoint](LoopPhase/votes.md)
+[Research plan](RESEARCH_PLAN.md) · [All studies](README.md) · [Technical record](LoopPhase/README.md)
 
 Imagine a pulse that can reach an apparatus early or late. A recording surface may keep a trace of its arrival. A controlled delay then brings the two alternatives together. One detector lights up when the waves reinforce each other, the other when their relative sign is reversed.
 
@@ -61,6 +61,14 @@ Double the classical wave amplitude and the deposited action quadruples. Every n
 
 In the conventional oscillator model an energy step at angular frequency $\omega$ is $\hbar\omega$. The action step is $\hbar$. A finite time pulse can contain a range of frequencies, so the single-mode energy formula alone does not specify its measured energy histogram. [Counting phase turns](TemporalPaths/action.md) leaves the conversion scale open. [One excitation stored across two receivers](Fields/choice.md) can still be coherently reversed. Counting a single occupied receiver at the end does not tell us when reversal became impossible.
 
+## 5. Can we catch the moment of choice?
+
+Imagine reversing every step of the marking process. If interference returns, the relevant phase information was still available. If it fails to return, a [missing piece of the recorder](LoopPhase/patch.md) could explain why. A random phase shift can produce exactly the same wave as an unread measurement.
+
+We tried a stronger idea. Perhaps the distance between two possible marks tells us how quickly one becomes permanent. [Three marks](LoopPhase/distance.md) expose a problem. Six independently coupled patches and a single joint mark can have the same total angle. Requiring the same continuous rule to describe both situations gives a negative output probability in a simple example. A model can keep the physical arrangement of the interactions, or allow a common disturbance across patches. Either way it must explain that choice of coupling.
+
+There is still a useful limit. Now let the pulse span eight possible times. In the [clock example](LoopPhase/when.md), one dim output gets 1.373% of launches. On trials carrying a perfect record, an equal wave would send one eighth there on average. So **at most 10.98% of launches can already carry an error-free time label**. The same interference permits zero labels. The dim port rules out some accounts of what has happened without specifying the actual history.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
@@ -71,4 +79,4 @@ In the conventional oscillator model an energy step at angular frequency $\omega
 | How much arrives? | A continuous transfer scales with the prepared wave. The quantum ladder gives discrete steps | A mechanism fixing the quantum scale and the coupling to the instrument |
 | When is the result permanent? | Attempt to erase the record and recover interference | Which systems are accessible and what physically prevents reversal |
 
-**Verdict.** Geometry simplifies the description of interference and the limits on recording. The shortest-route hypothesis has lost one local version. The calculations still use quantum or classical wave laws, and the detector model adds assumptions. There is no end-to-end derivation or measured departure from quantum physics here. The [next experiment to analyze](RESEARCH_PLAN.md) asks what a reversal can tell us about the time of a choice.
+**Verdict.** Geometry simplifies the description of interference and the limits on recording. The shortest-route hypothesis has lost one local version. The calculations still use quantum or classical wave laws, and the detector model adds assumptions. There is no end-to-end derivation or measured departure from quantum physics here. The [research plan](RESEARCH_PLAN.md) tracks which additional physical premises each proposed explanation needs.

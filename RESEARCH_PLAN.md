@@ -283,6 +283,8 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Fifty-first decision, 28 December 2026.** [The exact label problem](LoopPhase/when.md) has a sharp waiting law in a specified cyclic model. An ideal four-stage recorder reaches it for eight slots. Ordinary phases can leave the same wave and record nothing. Distinguish possible timing from an actual choice.
 
+**Simplicity check after 29T.** The [reader guide](ONE_PULSE.md) now distinguishes a reversible wave, a compatible record and a forced event. Counting one Fourier output gives a useful bound without reconstructing the recorder. The conventional wave calculation and a phase-noise model still account for that whole curve. The controlled stages add memory, timing and readout premises. Do not use them as a microscopic mechanism until their physical cost is known. The time-space path, universal action step and actual selection remain open.
+
 **Next assignment, 29U.** Screen finite-strength measurement, channel speed limits and coherent dilations of dephasing. The [29T recorder](LoopPhase/when.md) uses ideal instantaneous updates. What integrated interaction and peak generator are needed to follow its entire unread clock curve, and what can a single measurement of the returning signal certify? Test finite resources before using any duration as a physical prediction. Keep the action scale and event law explicit.
 
 ## Define what light could minimize
