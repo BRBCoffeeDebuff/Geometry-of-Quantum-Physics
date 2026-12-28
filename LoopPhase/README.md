@@ -164,3 +164,13 @@ Run <code>python3 -B LoopPhase/witness.py</code> and <code>python3 -B LoopPhase/
 Mori Eq. (42) gives the single-loop variance factor. With weights chosen in proportion to the observed neighboring affinities the matrix bound controls their root mean square, yielding the optimal two-reader curve even at uneven resolution. At eight slots and 1% error mean accuracy is at most 21.53% under conditional independence, compared with 25.69% for copies. The one-report design needs 49,119 trials with .0005 bias. It cannot distinguish the matched devices of 29N. A biased prior defeats the bound. Next test higher multiplicity.
 
 Run <code>python3 -B LoopPhase/independent.py</code> and <code>python3 -B LoopPhase/independent_plot.py</code>. Seeds 2912151–2912153 and 305, tolerance $10^{-8}$. Clean replay reproduced 91 tables and fifteen figures.
+
+## 29P · What can a crowd remember about one arrival?
+
+28 December 2026 UTC · [Source 83a7bbf](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/83a7bbf974d00851e0e8c81adee5619374b6f7bd) · [Frozen comparison 8dd07fc](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/8dd07fcc26394f389307abdf68972b48ce7b5663) · [Closest result and search log](many-protocol.md) · [Finding, derivation and test](many.md) · [Data](many-data.csv) · [Solver](many.py) · [Plot](many_plot.py)
+
+[Proof](many-proof.md) · [Three readers](many-counter.csv) · [First correction](many-sharp.csv) · [Graphs](many-graph.csv) · [Stress test](many-random.csv) · [Phase control](many-agreement.csv) · [Design](many-cost.csv) · [Batches](many-trials.csv)
+
+Hunter's tree comparison and the classical overlap bound in Fuchs and van de Graaf Eq. (43) give a finite upper bound and the sharp many-reader limit at a fixed graph of probes. Three readers already defeat the translated guess. On eight slots and average contrast 1/4, six distinguishable groups attain the limiting 75%. Compare uniform and concentrated interference with 480 independent same-edge pairs, rejecting the calibrated uniform device at 282 agreements. Shared drift spoils this test. Random phase masks can give the same pattern with no recorded time. Full conditional factorization was assumed. Next remove it.
+
+Run <code>python3 -B LoopPhase/many.py</code> and <code>python3 -B LoopPhase/many_plot.py</code>. Seeds 2912161–2912163, tolerance $10^{-8}$. Clean replay reproduced 99 tables and sixteen figures.

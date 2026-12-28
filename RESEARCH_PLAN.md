@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 29P.** Screen many independent environment fragments, redundant discrimination and coherence preserved on subspaces. On the finite [29O clock](LoopPhase/independent.md), test the identical translated solution at three and more observers. At fixed measured mean contrast and a growing number of records seek a sharp limit, finite-size bounds, and a measurement that would expose concentration on a few neighboring pairs. Distinguish conditional factorization from a shared noisy answer.
+**Current assignment — Note 29Q.** Screen pairwise versus full conditional independence, bounds from moments and repeated observation. Test whether [29P’s graph limit](LoopPhase/many.md) still follows when only pairs of readers have been calibrated. Seek a tight finite correction and test higher correlations with a direct interference comparison.
 
 ## Progress
 
@@ -104,8 +104,9 @@
 | [29M](LoopPhase/arrival.md) | How well could the recording surface reveal one arrival? | At 1% neighboring error, at most 19.96% of 32 uniform arrivals can be guessed from a separate record. The same error allows a blind guess. |
 | [29N](LoopPhase/witness.md) | Can two observers both reach the single-reader limit? | Yes if they share their mistakes. At intermediate errors conditional independence rules this out. Even the signal and either one report can hide the difference. |
 | [29O](LoopPhase/independent.md) | How close can independent records come? | At 1% error across eight slots independent readers reach 21.53% correct, against 25.69% with a common answer. Uneven errors cannot beat this. |
-| [29P](#from-a-wave-to-a-detector-record) | What happens when many observers read one recording surface? | Next |
-| [29Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [29P](LoopPhase/many.md) | How many times can a crowd distinguish? | At a quarter of the neighboring interference, independent reports can retain six groups on an eight-slot clock in the many-reader limit. |
+| [29Q](#from-a-wave-to-a-detector-record) | Do pairwise observations suffice for the grouping rule? | Next |
+| [29R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -266,7 +267,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Forty-sixth decision, 28 December 2026.** [Independent reports](LoopPhase/independent.md) have a sharp region via a weighted cyclic matrix. The single-report test avoids matching observers, but has little margin for systematics. Prefer the direct two-report test where the specific alternative is suitable.
 
-**Next assignment, 29P.** Screen many independent environment fragments, redundant discrimination and coherence preserved on subspaces. On the finite [29O clock](LoopPhase/independent.md), test the identical translated solution at three and more observers. At fixed measured mean contrast and a growing number of records seek a sharp limit, finite-size bounds, and a measurement that would expose concentration on a few neighboring pairs. Distinguish conditional factorization from a shared noisy answer.
+**Forty-seventh decision, 28 December 2026.** [Grouping times](LoopPhase/many.md) beats the equal-resolution design starting at three readers in an eight-slot example. The optimal limiting success is the largest allowed number of groups divided by the number of slots. This counts accessible distinctions and leaves the selection of an actual arrival open.
+
+**Next assignment, 29Q.** Screen pairwise versus full conditional independence, bounds from moments and repeated observation. Test whether [29P’s graph limit](LoopPhase/many.md) still follows when only pairs of readers have been calibrated. Seek a tight finite correction and test higher correlations with a direct interference comparison.
 
 ## Define what light could minimize
 
@@ -559,6 +562,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[29N · Two witnesses](LoopPhase/witness.md)** · Agreement, information about the true slot and loss of interference are different observables. Saturating the individual limit forces agreement at interior errors. A shared noisy answer suffices. The actual event rule remains open.
 
 **[29O · Independent timing limits](LoopPhase/independent.md)** · An exact upper bound survives asymmetric resolution. Conditional independence gives a measurable restriction distinct from the one imposed by the wave law alone. The reference instrument supplies the statistical assumptions.
+
+**[29P · Many observers](LoopPhase/many.md)** · When the time is given and all reports factor, the best limiting accuracy follows from a weighted graph of the actual interference comparisons. Two shots on the same comparison can test concentration of interference. A phase-only device also passes that test.
 
 ## Decide what survives
 

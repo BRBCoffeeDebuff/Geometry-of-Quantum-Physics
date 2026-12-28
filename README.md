@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Two observers can share the same mistake](LoopPhase/witness.md). In an eight-slot model both are correct 25.69% of the time. The returning light and either individual report stay unchanged while agreement rises from 15.26% to 100%.
+**Current finding** · [Six groups from eight times](LoopPhase/many.md) give 75% accuracy in the limit of many independent reports at a quarter of the neighboring interference. A uniformly blurred surface falls to 12.5%.
 
 | Read the phase and energy studies | What to look for |
 |---|---|
@@ -23,6 +23,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [29M · How well could the recording surface reveal one arrival?](LoopPhase/arrival.md) | At 1% neighboring error, at most 19.96% of 32 uniform arrivals can be guessed from a separate record. The same error allows a blind guess. |
 | [29N · Can two observers both reach the single-reader limit?](LoopPhase/witness.md) | Yes if they share their mistakes. At intermediate errors conditional independence rules this out. Even the signal and either one report can hide the difference. |
 | [29O · How close can independent records come?](LoopPhase/independent.md) | At 1% error across eight slots independent readers reach 21.53% correct, against 25.69% with a common answer. Uneven errors cannot beat this. |
+| [29P · How many times can a crowd distinguish?](LoopPhase/many.md) | At a quarter of the neighboring interference, independent reports can retain six groups on an eight-slot clock in the many-reader limit. |
 
 | Read the receiver studies | What to look for |
 |---|---|
