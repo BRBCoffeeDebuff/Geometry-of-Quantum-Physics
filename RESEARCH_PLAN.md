@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 32G.** Screen higher-dimensional symmetric hidden-state models and classical simulations of a quantum channel. With one incoming unit in three paths, choose any basis and move all energy to a port with maximum incident share. Can any ensemble reproduce every pure-state Born probability? Allow contextual comparisons, ties and singular measures. Separate older no-go results from any direct finite test of this particular winner rule.
+**Current assignment — Note 32H.** Screen the largest-component rule for nonisotropic mixed optical waves. Can arbitrary distributions of positive coherency matrices with no exactly isotropic pulse reproduce all three-port probabilities? Allow setting-dependent ties. Look for a short counterexample or a working construction and distinguish it from the isotropic controller.
 
 ## Progress
 
@@ -173,8 +173,9 @@
 | [32D](Receivers/budget.md) | How much could one arm deliver? | Exactly .44137 extra units per launch are needed to reproduce the specified full energy records with continuous waves. A transfer model attains it. |
 | [32E](Receivers/axes.md) | What if both settings can move energy? | The same two meters in three bases require 21.13% transfer for a localized unit under complete capture. Every set of three winner frequencies is equally cheap. |
 | [32F](Receivers/hemisphere.md) | Do all orientations force the probabilities? | The pure-state data select the known cosine law among minimum-cost ensembles. Minimization alone leaves the distribution free. |
-| [32G](#from-a-wave-to-a-detector-record) | Can the nearest occupied port work with three paths? | Next |
-| [32H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [32G](Receivers/third.md) | Can the brightest of three ports always win? | No pure hidden wave ensemble fits even 65 settings. Equal mixtures can program every tie. |
+| [32H](#from-a-wave-to-a-detector-record) | Can unresolved modes save the rule without an all-way tie? | Next |
+| [32I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -509,7 +510,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **One hundred and fifteenth decision, 28 December 2026.** [The hemisphere model](Receivers/hemisphere.md) already fits a qubit. Its physical interpretation would require mean pre-transfer polarization two thirds. A fully aligned classical wave costs a third of a unit per launch to reproduce the same rates.
 
-**Next assignment, 32G.** Screen higher-dimensional symmetric hidden-state models and classical simulations of a quantum channel. With one incoming unit in three paths, choose any basis and move all energy to a port with maximum incident share. Can any ensemble reproduce every pure-state Born probability? Allow contextual comparisons, ties and singular measures. Separate older no-go results from any direct finite test of this particular winner rule.
+**One hundred and sixteenth decision, 28 December 2026.** [A three-port comparison](Receivers/third.md) turns a forbidden win into an unconditional count test. The rule can see the whole setting. Retire this pure-wave extension of the hemisphere picture.
+
+**Simplicity check after 32G.** The cube and disk reduce a geometric optimization to a picture. Matching two-port probabilities still costs a distribution law. A third path breaks the coherent-wave rule. Quantum optics uses the same transfer matrix and a shorter probability calculation. Neither a temporal minimum nor a reconstructed boundary record has supplied a single indivisible payment. Check the unresolved-mode loophole before retiring this branch.
+
+**Next assignment, 32H.** Screen the largest-component rule for nonisotropic mixed optical waves. Can arbitrary distributions of positive coherency matrices with no exactly isotropic pulse reproduce all three-port probabilities? Allow setting-dependent ties. Look for a short counterexample or a working construction and distinguish it from the isotropic controller.
 
 ## Define what light could minimize
 
@@ -940,6 +945,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[32E · A minimum without probabilities](Receivers/axes.md)** A classical wave can point along any of eight equally good diagonals. Their signs can implement arbitrary biases on all three measured axes. The geometry of the Stokes ball gives an exact transfer cost, including for a pair of units, while leaving a choice of ensemble.
 
 **[32F · All angles](Receivers/hemisphere.md)** Uniform area in a projected disk gives the known qubit probabilities. A uniform curved surface or a fixed input gives different rates at the same minimum cost. A separate polarization test distinguishes these physical interpretations when its readings precede any transfer.
+
+**[32G · A forbidden brightest port](Receivers/third.md)** A weak photon port forces a dark-port response under a pure-wave minimum. The contradiction survives .001 uncertainty per energy share, subject to independent settings and detection controls.
 
 ## Decide what survives
 

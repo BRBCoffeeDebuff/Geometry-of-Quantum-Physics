@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [One unit and all angles](Receivers/hemisphere.md) The cheapest transfer can fit a qubit with the known hemisphere model. If its hidden direction is the physical wave, the predicted incident polarization is only two thirds. The minimizing principle alone leaves the angular probabilities free.
+**Current finding** · [The third port](Receivers/third.md) A weak signal in one setting would force a signal at a supposedly dark exit in at least one of 64 others if each coherent wave always paid the brightest port. A fully mixed field with programmed ties evades this test.
 
 | Read the receiver studies | What to look for |
 |---|---|
@@ -14,6 +14,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [32D · How much could one arm deliver?](Receivers/budget.md) | Exactly .44137 extra units per launch are needed to reproduce the specified full energy records with continuous waves. A transfer model attains it. |
 | [32E · What if both settings can move energy?](Receivers/axes.md) | The same two meters in three bases require 21.13% transfer for a localized unit under complete capture. Every set of three winner frequencies is equally cheap. |
 | [32F · Do all orientations force the probabilities?](Receivers/hemisphere.md) | The pure-state data select the known cosine law among minimum-cost ensembles. Minimization alone leaves the distribution free. |
+| [32G · Can the brightest of three ports always win?](Receivers/third.md) | No pure hidden wave ensemble fits even 65 settings. Equal mixtures can program every tie. |
 
 | Read the retention studies | What to look for |
 |---|---|

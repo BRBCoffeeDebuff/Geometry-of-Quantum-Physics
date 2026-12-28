@@ -371,6 +371,26 @@ In the photon example the larger direct pad reading averages .887 reference unit
 
 Standard quantum mechanics predicts both samples by applying the chosen optical transformation before measuring the energy. It does not require such a hidden transfer. Nothing in the wave argument chooses a universal action scale. A quiet exit is useful because it constrains the other account of energy flow, even when both accounts agree about interference.
 
+## 40. Pay the nearest receiver
+
+Suppose the apparatus must put one full unit of energy in a single pad. Why move it farther than necessary? Give it to the pad with more energy already there. Test the same two pads in [three mutually perpendicular orientations](Receivers/axes.md) on the polarization sphere.
+
+The most economical wave points along a body diagonal of a cube. Each measurement sees the same absolute projection, one divided by the square root of three. On average at least 21.13% must move. Any of the eight diagonals is equally cheap. Different mixtures change how often each side wins while keeping the price fixed. The minimum has left the frequencies free.
+
+## 41. A shadow on a sphere
+
+Now try [every orientation](Receivers/hemisphere.md). Every fully polarized pulse costs a quarter unit on average. If we also demand the observed qubit probability law, only one distribution of directions survives. Sprinkle points evenly on a flat disk facing the source, and lift them to the near half of the sphere. The fraction on the analyzer's side gives the correct rates. This is the known Kochen–Specker construction.
+
+The lifted points have mean height two thirds. If these directions really are the incoming light, a separate polarization test should see that reduction. A conventional fully aligned preparation has height one. A mathematical picture becomes a physical hypothesis when we say what the arrow measures.
+
+## 42. Add a third path
+
+Could a more carefully chosen collection of directions make the same idea work in [three paths](Receivers/third.md)? Make one setting where a marked output should receive one photon in a hundred. Make 64 other settings where it should never receive one. A wave strong enough to make the marked output win the first contest must win at least one of the others. This holds for every distribution of single coherent waves chosen before the switch.
+
+![A weak signal forces a forbidden winner](Receivers/third.png)
+
+Ordinary one-photon optics gives the two predictions by squaring one matrix entry. A field with three equally bright incoherent components can tie every time and let a controller pick the winner. Then the controller has to explain the probabilities. We still stipulated a single unit before starting the contest.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
