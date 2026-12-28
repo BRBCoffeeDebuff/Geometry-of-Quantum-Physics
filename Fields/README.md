@@ -40,6 +40,12 @@
 * **Checks.** [Profiles](fixed.py) · [Input table](fixed-inputs.csv) · [Refinement](fixed-smears.csv) · [Decision code](fixed_read.py) · [Rates](fixed-efficiency.csv) · [Level cutoffs](fixed-resolution.csv) · [Effect](fixed-effect.csv) · [Checks](fixed_checks.py) · [Two-mode test](fixed-two.csv) · [Failures](fixed-controls.csv) · [Gate counts](fixed-gates.csv) · [Figure code](fixed_plot.py). Deterministic. Input moment and primary probability targets $10^{-7}$, reduced states $10^{-9}$.
 * **Decision.** At $d=10^{-4}$ the chosen pair predicts 18.27 signal hits per 10,000 using phases and 15.27 using levels alone. The 20-million-gate design per preparation rejects the calibrated number-only model under the specified counts. A phase reversal and an eight-level ceiling are failure controls. No field detector built and no physical data.
 
+**26G · Frequency cost of vacuum purity, 28 December 2026.** [Explanation, test and limitations](quiet.md) · [Proof and validation](quiet-proof.md) · [Screen and protocol from ccb9f92](quiet-protocol.md) · [Figure](quiet.png).
+
+* **Conditional proof.** Braunstein and Wang Prop. 1 and the Tomita relation give the leading inequality. Kiukas et al. Eq. 6 use the Airy variational principle in an arrival-time problem. For the chiral mode count budget $\exp(-2\pi a)$ the least radius times mean creation frequency is $2a+2.94583074\ldots a^{1/3}+o(a^{1/3})$. A finite bound and matching asymptotic construction survive asymmetric tails and canonical balancing. The estimate is on field frequency content. Switching work, a useful photon overlap, irreversible records and priority remain open.
+* **Checks.** [Wave solver](quiet.py) · [Profiles](quiet-profiles.csv) · [Refinements](quiet-refinement.csv) · [Squeezes](quiet-polynomial.csv) · [Edge solver](quiet_edge.py) · [Eigenvalues](quiet-eigen.csv) · [Trials](quiet-edge.csv) · [Figure](quiet_plot.py). Deterministic. Targets $10^{-6}$ absolute on measured moments, $10^{-5}$ relative on primary noise and $10^{-4}$ on the eigenvalue.
+* **Calibration failure.** No pair meeting the [initial cap](quiet-gates.csv) found by the [finite search](quiet_gate.py). [Failed cases](quiet-feasibility.csv) and [reachable alternative](quiet-alternative.csv). The second gate count is a separate prospective design. No hardware or evidence of new physics.
+
 ## Reproduction
 
 From a clean checkout with Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 Matplotlib 3.10.8 and mpmath 1.3.0. Region checks are deterministic. The light mode check uses the seed recorded above. Keep assertions enabled. Absolute thresholds $10^{-9}$ on kernels and $10^{-11}$ on Fock and mode tests. Bitwise output can depend on the libraries.
@@ -69,7 +75,11 @@ python3 -B Fields/fixed.py
 python3 -B Fields/fixed_read.py
 python3 -B Fields/fixed_checks.py
 python3 -B Fields/fixed_plot.py
+python3 -B Fields/quiet.py
+python3 -B Fields/quiet_edge.py
+python3 -B Fields/quiet_gate.py
+python3 -B Fields/quiet_plot.py
 git diff --stat -- Fields
 ~~~
 
-**Next step.** Screen whether a finite physical frequency moment or switching budget can bound the purity of every canonical input pair inside a fixed interval. Start by ruling out counterexamples from asymmetric or strongly squeezed pairs.
+**Next step.** Check the physical mean frequency of the ideal 26E counter. Screen what it costs to preserve useful one-photon overlap as well as vacuum purity. Distinguish a limiting waveform from a sequence of implementable finite-energy profiles.

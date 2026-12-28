@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 26G.** Test whether a bound on the physical frequencies or switching cost of local wave couplings forces a noise floor. Separate smearing bandwidth, preparation energy, vacuum fluctuations, readout and external work.
+**Current assignment — Note 26H.** Can the 26E photon test keep its leading efficiency at finite physical frequency cost? Check the ideal profile, impose both overlap and noise, and compare the needed resources with 26G. Retain the separate question of actual work.
 
 ## Progress
 
@@ -34,8 +34,9 @@
 | [26D](Fields/photon.md) | How much of a single photon can be stored at one instant? | Fixed-mean bound, two-wave replay and a distinguishable homodyne statistic. |
 | [26E](Fields/local.md) | How much can a strictly local detector recognize? | Matching small-noise bounds for one photon in a chiral interval. Finite-rate gap remains. |
 | [26F](Fields/fixed.md) | Can fixed wave inputs keep up with retuning? | Sharp coefficient for finitely many fixed pairs. Necessary noise scaling even for growing families. |
-| [26G](#extend-the-same-rules-beyond-light) | What physical resource limits a quiet local mode? | Next |
-| [26H onward](#extend-the-same-rules-beyond-light) | What fixes interactions and the classical limit? | Planned |
+| [26G](Fields/quiet.md) | What physical resource limits a quiet local mode? | Two-term frequency requirement. First proposed calibration cap unverified. |
+| [26H](#extend-the-same-rules-beyond-light) | Can a quiet mode still detect the desired pulse? | Next |
+| [26I onward](#extend-the-same-rules-beyond-light) | What fixes interactions and the classical limit? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -220,6 +221,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[Local detector checkpoint, 28 December 2026](Fields/local.md).** For a one-way current with one specified photon, the angular fraction left out of the time window determines the exponent in a sharp asymptotic detection bound. The [proof](Fields/local-proof.md) assumes the quantum field and its probability rule. An ideal local effect is enough for the bound. Its physical realization and a single irreversible record remain open.
 
 **[Fixed-input checkpoint, 28 December 2026](Fields/fixed.md).** The best readout on fixed pairs loses asymptotically to a changing input profile. The longest radius of a projected ellipsoid gives the exact coefficient. [A separate bound](Fields/fixed-proof.md) constrains how quiet a useful family of normal modes must become. The physical cost of achieving this remains open.
+
+**[Physical frequency checkpoint, 28 December 2026](Fields/quiet.md).** Confining a mode to a short interval forces a frequency cost for suppressing vacuum counts. The [two-term proof](Fields/quiet-proof.md) turns the noise constraint into a half-line variational problem. The conditional result alone neither ensures useful photon sensitivity nor computes switching work.
 
 ## Decide what survives
 
