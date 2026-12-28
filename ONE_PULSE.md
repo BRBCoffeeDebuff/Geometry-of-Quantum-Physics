@@ -581,6 +581,10 @@ Keep 25 possible values for each reading, including the tails. Compare how often
 
 Send vacuum or a single coherent pulse. Imagine a third waveform with the same past as the pulse at the first deadline. Use that shared past to [test the pair of written readings](ActionScale/three.md). There are three distances between the waveforms and one phase around their triangle. Keeping the distances but removing that phase lets both readings coexist in an independent-channel model. The phase is doing physical work in the calculation.
 
+## 72. Ask the clock which way the triangle turns
+
+Distances can stay the same while a triangle's phase changes. Under a particular Gaussian law, changing that phase requires some clock component to run backward in energy. Its possible energies would reach arbitrarily far down. [A finite energy floor fixes the phase](ActionScale/rigid.md) for moving waves. A stroboscope sampling at fixed intervals can miss the difference.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

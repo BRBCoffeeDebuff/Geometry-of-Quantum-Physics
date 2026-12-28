@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 33Q.** Screen pure-state embeddings with Gaussian transition probabilities, phase rigidity, coherent kernels and positive-energy translations. Can the observed distances and the direction of a physical clock determine the triangular phase without assuming a beam splitter or an oscillator algebra? Distinguish assumptions on a finite set from a continuum.
+**Current assignment — Note 33R.** Screen stability under probabilistic division, stationary kernels and optical attenuation tests. Can invariance of transition probabilities under a common wave offset and a single empty-port probability identity force the Gaussian law without assuming product-ray dynamics, smoothness or finite moments? Check local versus global offsets, finite-precision failure and the remaining scale.
 
 ## Current assessment
 
@@ -220,8 +220,9 @@ The most useful minimum is over [histories compatible with what has already arri
 | [33N](ActionScale/onepeak.md) | Do we need two separate peaks? | One peak passes the source limits and separates two ideal record models at the planned accuracy. No quantum deviation. |
 | [33O](ActionScale/bins.md) | Does the record test require a linear detector? | No on the quantum side. Fixed bins retain the contrast, but a distribution-free sampling guarantee is expensive. |
 | [33P](ActionScale/three.md) | Can two physical input settings test the retained record? | Yes. A virtual prefix adds a phase constraint that distances alone miss. A conditional design needs 3.84 million launches. |
-| [33Q](#from-a-wave-to-a-detector-record) | Can the phase itself follow from distances and time evolution? | Next |
-| [33R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [33Q](ActionScale/rigid.md) | Can distances and time fix the phase? | An exact Gaussian transition law leaves a skew contraction. A lower-bounded advancing clock fixes the quarter turn on moving modes. |
+| [33R](#from-a-wave-to-a-detector-record) | Can two probability symmetries replace the Gaussian assumption? | Next |
+| [33S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -672,7 +673,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 33P.** Two settings suffice in place of nine because the first deadline supplies a virtual preparation. A constant three-by-three matrix test avoids detector derivatives. The coherent input law and compatibility of quantum effects remain premises. The two probability predictions concern different record models, with no discrepancy from quantum mechanics.
 
-**Next assignment, 33Q.** Screen pure-state embeddings with Gaussian transition probabilities, phase rigidity, coherent kernels and positive-energy translations. Can the observed distances and the direction of a physical clock determine the triangular phase without assuming a beam splitter or an oscillator algebra? Distinguish assumptions on a finite set from a continuum.
+**One hundred and fifty-second decision, 28 December 2026.** [Derive the phase with the clock](ActionScale/rigid.md). Hilbert rays with Gaussian transition probabilities admit only a bilinear phase. The lower bound removes an entire backward sector. A finite angular grid can hide it.
+
+**Simplicity check after 33Q.** This route removes the explicit splitter and the commutation law as starting assumptions for the prepared kernel. It keeps Hilbert rays, a whole Gaussian transition law, calibrated distances and a continuous advancing clock. It explains the orientation with fewer devices, while the cost in preparation assumptions is still high.
+
+**Next assignment, 33R.** Screen stability under probabilistic division, stationary kernels and optical attenuation tests. Can invariance of transition probabilities under a common wave offset and a single empty-port probability identity force the Gaussian law without assuming product-ray dynamics, smoothness or finite moments? Check local versus global offsets, finite-precision failure and the remaining scale.
 
 ## Define what light could minimize
 
@@ -1175,6 +1180,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[33O · Keep the distribution](ActionScale/bins.md)** gives a finite-record comparison robust to receiver nonlinearities. The sign control fails and the straightforward sampling bound is costly.
 
 **[33P · The third corner is a limit](ActionScale/three.md)** gives a finite-setting result about a retained record with no detector slope assumption. Its counterexample moves the problem to the origin of the triangular phase.
+
+**[33Q · Distances plus time](ActionScale/rigid.md)** identifies the orientation of phase as a consequence of lower-bounded continuous evolution under an exact probability geometry. It also identifies what finite clock calibration misses.
 
 ## Decide what survives
 
