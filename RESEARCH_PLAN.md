@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 28B.** Screen ordinary bosonic transition strengths, collective bright modes, stimulated emission and phase recovery. Analyze the deliberately failed control in [28A](Recoil/test.md). Can a simpler physical interaction keep the same count and phase predictions without engineering equal upward matrix elements?
+**Current assignment — Note 28C.** Screen repeated stimulated emission, Pólya urns and complementary cloning channels. Can the same receivers generate the uniform random shares used in the original proposal? Specify the actual record, change the analyzer basis and retain unsuccessful launches. Distinguish an inference representation from a pre-existing physical selector.
 
 ## Progress
 
@@ -80,8 +80,9 @@
 | [27Y](WaveHistory/ticker.md) | Can an encoded clock tick perfectly and still lose the phase? | Independent clocks face a sharp recovery bound in this array. One joint interaction removes it. The clock rate is supplied. |
 | [27Z](WaveHistory/winding.md) | How much of a wave has to leave its encoding between ticks? | Independent diagonal controls have different best paths for peak and average loss. The average has a sharp speed-dependent bound. |
 | [28A](Recoil/README.md) | What does a physical receiver gain? | In a supplied one-step ladder model, the old deposits are means. A sharp bound distinguishes final counts from a coherent reading of the same receiver. |
-| [28B](#from-a-wave-to-a-detector-record) | Can ordinary oscillator transitions give the same law? | Next |
-| [28C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [28B](Recoil/bright.md) | Can an ordinary oscillator reproduce the same transfer? | A fixed-number calibration restores the debit at a tie. The phase swing obeys a different sharp bound. |
+| [28C](#from-a-wave-to-a-detector-record) | Can the random shares arise from repeated transfers? | Next |
+| [28D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -186,7 +187,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check.** The common phase geometry supplies a short calculation and a way to choose between possible measurements. The discrete rotor model requires more assumptions than the standard three-mode calculation. With the same preparation and readout it makes no different prediction. Keep the sharp count bound, the two incompatible clock minima and the failed calibration control. Do not treat them as evidence for an extra time dimension or a universal payment.
 
-**Next assignment, 28B.** Start from the oscillator row in [the new table](Recoil/sweep.csv). Before calculating, screen multimode Jaynes–Cummings dynamics, bright and dark modes, bosonic stimulation, number phase references and erasure of port information. Compare the ordinary square-root transition with the ideal unit shift at a tie, keeping total stored action fixed. Identify which return statistics a single calibrated link strength can reproduce, and whether initial occupations can mimic a different routing preference. Hold out changing the stored action and the gate time.
+**Twenty-third decision, 28 December 2026.** [Stored excitation](Recoil/bright.md) can mimic a preference even at equal detuning. The conventional stimulated-emission calculation explains the failure of the equal-step calibration. Preserve the original control with the reference columns labeled. The change of matrix element affects both distinguishability and interference.
+
+**Next assignment, 28C.** Screen repeated stimulated emission, Pólya urns and complementary cloning channels. Can the same receivers generate the uniform random shares used in the original proposal? Specify the actual record, change the analyzer basis and retain unsuccessful launches. Distinguish an inference representation from a pre-existing physical selector.
 
 ## Define what light could minimize
 
@@ -431,6 +434,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[27Z · Geometry between checks](WaveHistory/winding.md)** The finite path and initial tangent ask different questions. In the uniform model, independent phase shifters can minimize the worst excursion or the pooled exposure but cannot minimize both at once. This winding constrains an interference record.
 
 **[28A · Receiver recoil](Recoil/README.md)** The receiver changes by exactly one level because the interaction was defined to do so. Its phase reference and its readout change the observations. An ordinary oscillator control produces different numbers even at the same tie.
+
+**[Why a full receiver attracts another step](Recoil/bright.md)** Matching the total transfer leaves a measurable difference in the [phase scan](Recoil/bright.png). This is a comparison of two conventional couplings.
 
 ## Decide what survives
 

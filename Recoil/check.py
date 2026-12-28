@@ -128,6 +128,8 @@ def physical(bare, length, bosonic=False):
 
 
 def reports(v, u):
+    # Reference only, including the deliberately changed oscillator case.
+    # See bright.py for its actual count and coherent distinguishabilities.
     # The two shifted receiver states in a common final total-number sector.
     a, b = np.r_[0., v], np.r_[v, 0.]
     diff = np.outer(a, a.conj())-np.outer(b, b.conj())

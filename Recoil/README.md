@@ -2,6 +2,8 @@
 
 [Project plan](../RESEARCH_PLAN.md) · [Why this comparison](protocol.md) · [Derivation](proof.md) · [Experiment and checks](test.md) · [Code](check.py)
 
+**Continue to [28B · Ordinary oscillators](bright.md).**
+
 A source has one step of action to give. Two receivers already share one other step. When the signal arrives, the receivers together can finish with two. Does counting the final steps tell us where the new one went?
 
 Sometimes it does. Two steps on the left and none on the right identify the left port. **One in each receiver is ambiguous.** Either the left started empty and gained the step, or the right did. The new observation is a final total. Calling it a change requires knowledge of the starting point.
@@ -47,3 +49,11 @@ Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 and Matplotlib 3.10.8. No random draws
 **Status.** Conditional theorem for a specified quantum comparison. Negative result for deriving the payment from the classical phase alone. Simulations and a proposed circuit test only. The next physical question is whether the same transfer statistics require carefully equalized transition strengths. Start by replacing the numerical control with an analytic calculation of its occupation-dependent bright state and checking the original reset.
 
 **Replay · 28 December 2026 UTC.** From [5c8076c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5c8076cdcde4352f904f8d006fcd7b399d76eeb0) the isolated verifier reproduced all eight tables and the figure byte for byte. The preceding [wave history replay](../WaveHistory/README.md) checked 157 tables, 26 figures and the original routing regressions. Local file links in the new notes and indexes were checked. No laboratory data were collected.
+
+## 28B · Ordinary oscillators
+
+28 December 2026 UTC · [Source 9cad5d9](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9cad5d9e00bc80eced0dce64275620f5fdb34cd6) · [Frozen screen 22e1538](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/22e1538) · [Closest result and search log](bright-protocol.md) · [Finding, derivation and test](bright.md) · [Data](bright-data.csv) · [Solver](bright.py) · [Plot](bright_plot.py)
+
+The transition norm and bright state are established cloning theory, Fan et al. (14)–(15). A single calibration at fixed total storage reproduces transfer at all durations. It cannot restore the phase swing for one stored step. The counterexample survives arbitrary common retuning. Ordinary occupation can bias an equal-link tie. First test the central return difference, with no postselection. Level spacing and probabilities are assumed. The proposed test distinguishes apparatus models only. Next screen a series of launches into the same receivers and ask whether the old random-share premise is needed for their measurable record.
+
+Run <code>python3 -B Recoil/bright.py</code> followed by <code>python3 -B Recoil/bright_plot.py</code> with the environment above. Deterministic. The $10^{-8}$ agreement target passed. The isolated replay reproduced nine tables and two figures byte for byte, including all 28A data.
