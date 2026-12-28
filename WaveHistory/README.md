@@ -173,6 +173,8 @@ The light-sheet and communication estimates presuppose the quantum normalization
 
 **Full replay through 27U · 28 December 2026 UTC.** [Source 3ababc9](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3ababc94dbc3ce24b55f1dfecefb329fd885e758) reproduced all 129 tables and 21 figures byte for byte. The earlier routing verifier passed all four baseline digests, 179,200 joint rows, 24 summaries, 36 canonical cases, enclosures, controls and links.
 
+**Full replay through 27V · 28 December 2026 UTC.** [Source 912bee4](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/912bee47d7ec9198e465d558b573c1a35b1b3c3b) reproduced 135 tables and 22 figures byte for byte in the temporary directory. Independent staged replay of the newest study passed. All four routing baseline digests, 179,200 joint rows, 24 summaries, 36 canonical cases, enclosures, controls and links also passed.
+
 ## Reproduction
 
 For a check without modifying any results, use Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 and Matplotlib 3.10.8. Run the [verifier](verify.py) from the repository root. It copies only Python sources to a temporary folder and compares SHA-256 digests of all generated CSV and PNG files. File hashes may vary on other systems, particularly with different fonts or numerical libraries.
