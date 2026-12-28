@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 30W.** Screen the known action scales compatible with a non-Gaussian state. Test whether bounded functions of joint quadrature readings can exclude entire ranges of scales with finite data. Track the input reference, loss and shared phase. Compare single-site and combined records without assuming purity.
+**Current assignment — Note 30X.** Screen discretization of angular scans and bounds from a positive Husimi distribution. Try to certify both ends of the action interval with finitely many equally spaced phases and no energy cutoff. Challenge uniformity with highly excited or strongly squeezed inputs. Count angular errors and common calibration.
 
 ## Progress
 
@@ -137,8 +137,9 @@
 | [30T](Absorption/bias.md) | Do random detector advantages restore independence? | A three-setting inequality survives arbitrary correlations at fixed law. |
 | [30U](Absorption/looptest.md) | Can a single history minimum allow one-way response? | A loop of controls excludes an ordinary memory when each dial rewards only its own displayed mark. |
 | [30V](Absorption/surface.md) | Do phase response and fluctuations fix the action scale? | Both Gaussian records fit a continuum of steps. A pure reference supplies extra information. |
-| [30W](#from-a-wave-to-a-detector-record) | Can a non-Gaussian pulse set both limits on the scale? | Next |
-| [30X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [30W](Absorption/bracket.md) | Can paired readings bound both ends of the action scale? | Two bounded statistics can exclude whole ranges with calibrated quadratures. Single arms lose the lower bound. |
+| [30X](#from-a-wave-to-a-detector-record) | Must the reference angle be continuously random? | Next |
+| [30Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -385,7 +386,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Seventy-ninth decision, 28 December 2026.** [A two-surface linear response](Absorption/surface.md) carries a turn forward. A doubled stationary calculation enforces the same causal equations. Its fluctuations still need a state. All quadrature records in the Gaussian example give only an upper limit on a candidate commutator.
 
-**Next assignment, 30W.** Screen the known action scales compatible with a non-Gaussian state. Test whether bounded functions of joint quadrature readings can exclude entire ranges of scales with finite data. Track the input reference, loss and shared phase. Compare single-site and combined records without assuming purity.
+**Eightieth decision, 28 December 2026.** [Combining two screen records](Absorption/bracket.md) makes a lower limit on the oscillator step accessible under a projection law. The exact compatible-scale theorem is prior work. A finite pair of tests avoids assuming a pure reference under the null.
+
+**Next assignment, 30X.** Screen discretization of angular scans and bounds from a positive Husimi distribution. Try to certify both ends of the action interval with finitely many equally spaced phases and no energy cutoff. Challenge uniformity with highly excited or strongly squeezed inputs. Count angular errors and common calibration.
 
 ## Define what light could minimize
 
@@ -744,6 +747,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[30U · One-way memory](Absorption/looptest.md)** uses an established convexity condition to test a single optimum. It directs attention back to how one boundary changes the state presented to the next.
 
 **[30V · Forward response and fluctuations](Absorption/surface.md)** gives the two recording surfaces a relative phase and a calibrated energy unit. A change of the unknown state can hide a smaller oscillator step.
+
+**[30W · Bounding an oscillator step](Absorption/bracket.md)** uses an overlap and a concentration statistic. The joint statistics can rule out arbitrarily small scales under the oscillator law. This is an inverse measurement problem, not an explanation of why action is quantized.
 
 ## Decide what survives
 

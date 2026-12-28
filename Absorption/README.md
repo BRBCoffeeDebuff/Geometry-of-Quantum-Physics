@@ -199,3 +199,11 @@ Run looptest.py then looptest_plot.py. [Complete settings](looptest-settings.csv
 **Known ambiguity applied to causal propagation.** [Proof](surface-proof.md) uses de Gosson §3 and the separation of retarded response from occupation noise. The spare port can be reconstructed, but common Gaussian response and quadrature records fit every positive action step up to a ceiling. A pure Gaussian reference would add information.
 
 Run surface.py then surface_plot.py. [Thermal sums](surface-fock.csv) · [Random trials](surface-sample.csv) · [Test](surface-test.csv). Seed 3002201, matrix target $10^{-8}$, refinement $10^{-6}$, simultaneous 99% sampling coverage. Mean square above .66 in 512 trials challenges only the .50 port model with .02 adverse variance error. Next check a non-Gaussian input and finite statistical witnesses.
+
+## 30W · A bounded comparison at each end of the action interval
+
+28 December 2026 UTC · [Source 512560d](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/512560d53077d18681d18f16d2e1ae1bda3cb58a) · [Frozen comparison 57d1fe9](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/57d1fe9e060f4c738d701865be626f02cc9801fb) · [Closest result and search log](bracket-protocol.md) · [Finding, derivation and test](bracket.md) · [Data](bracket-data.csv) · [Solver](bracket.py) · [Plot](bracket_plot.py)
+
+**Prior exact spectrum and finite test.** [Proof](bracket-proof.md) uses Bröcker and Werner §V and the homodyne vacuum pattern. The joint record of a divided .95 one-photon mixture fits [.9,1] exactly within the calibrated model. Single arms have no positive lower bound. Two bounded scores target (.70,1.25) without assuming a pure source under test. No individual payment follows.
+
+Run bracket.py and bracket_plot.py. [Hermite integration](bracket-basis.csv) · [Broken controls](bracket-controls.csv) · [Power](bracket-test.csv). Seed 3002301, exact target $10^{-8}$, refinement $10^{-6}$ and 99% simulation coverage. On 65,536 pairs, f below −.048 and g above .556 exclude the respective outer ranges under calibration. Next replace continuous random angles by a finite grid.
