@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Eight dark colors can hide a bright flash](Retention/colors.md). A passive loop has zero steady transmission at every sampled frequency yet passes 98.01% of a short flash immediately. In a separate comparison two full band averages of 81% and 9% bound the prompt fraction by 27%.
+**Current finding** · [Two short pulses](Retention/pairs.md) give 80% and 20% transmission when the second pulse changes sign. Those two total readings limit prompt transmission of a single flash to 22.991% in any empty, stationary, passive device in the slot model.
 
 | Read the retention studies | What to look for |
 |---|---|
@@ -26,6 +26,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [31P · Can a spectrum and a flash both miss a delay?](Retention/echo.md) | Yes. Two coherent flashes change a slot probability from 50% to 10% with the same earliest time and flash histogram. |
 | [31Q · Can one device win every timing comparison?](Retention/early.md) | For a fixed complete spectrum, yes. The earliest releases 36% in the first slot. An equally admissible device releases 18%. |
 | [31R · Can finitely many colors constrain prompt arrival?](Retention/colors.md) | Isolated points cannot without memory limits. Two full half-band averages of 81% and 9% cap prompt arrival at 27%. |
+| [31S · What do two short pulses reveal about the first instant?](Retention/pairs.md) | 80% and 20% pair transmissions bound the first part of a single flash by 22.991%. A finite passive device approaches 22.936%. |
 
 | Read the absorption studies | What to look for |
 |---|---|

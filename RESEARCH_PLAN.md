@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 31S.** Screen covariance extension, passive spectral caps and prediction error from finitely many time-lag correlations. Use a single flash and neighboring coherent pairs of known phases, recording total success for each. What is the sharp largest first-slot probability for a passive stationary device? Test the ordinary unconstrained optimum for physical feasibility. Account for the cost of collecting late events and the possibility of a genuinely finite readout.
+**Current assignment — Note 31T.** Screen causal contraction interpolation, shorted Toeplitz operators and finite pulse measurements. Given just the rejected light by a finite deadline for varied input pulses, ask for the sharp prompt limit, its attainability and a robust test using few launch settings. Test whether the same records select a unique timing law.
 
 ## Progress
 
@@ -159,8 +159,9 @@
 | [31P](Retention/echo.md) | Can a spectrum and a flash both miss a delay? | Yes. Two coherent flashes change a slot probability from 50% to 10% with the same earliest time and flash histogram. |
 | [31Q](Retention/early.md) | Can one device win every timing comparison? | For a fixed complete spectrum, yes. The earliest releases 36% in the first slot. An equally admissible device releases 18%. |
 | [31R](Retention/colors.md) | Can finitely many colors constrain prompt arrival? | Isolated points cannot without memory limits. Two full half-band averages of 81% and 9% cap prompt arrival at 27%. |
-| [31S](#from-a-wave-to-a-detector-record) | Can short flash pairs bound what leaves immediately? | Next |
-| [31T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [31S](Retention/pairs.md) | What do two short pulses reveal about the first instant? | 80% and 20% pair transmissions bound the first part of a single flash by 22.991%. A finite passive device approaches 22.936%. |
+| [31T](#from-a-wave-to-a-detector-record) | What can the rejected light alone establish by a deadline? | Next |
+| [31U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -457,7 +458,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **One hundred and first decision, 28 December 2026.** [Discrete colors and broad bands](Retention/colors.md) constrain different things. Exact complex point data permit arbitrarily different early windows. A logarithmic spectral bound from two finite bands is sharp, yet measuring those bands and collecting the entire tail require additional control.
 
-**Next assignment, 31S.** Screen covariance extension, passive spectral caps and prediction error from finitely many time-lag correlations. Use a single flash and neighboring coherent pairs of known phases, recording total success for each. What is the sharp largest first-slot probability for a passive stationary device? Test the ordinary unconstrained optimum for physical feasibility. Account for the cost of collecting late events and the possibility of a genuinely finite readout.
+**One hundred and second decision, 28 December 2026.** [Short pulse pairs](Retention/pairs.md) give a sharp supremum from two total readings and a conservative test when both readings are cut short. The ordinary prediction formula can demand active gain. A measured complementary exit can make the test work even with late light.
+
+**Next assignment, 31T.** Screen causal contraction interpolation, shorted Toeplitz operators and finite pulse measurements. Given just the rejected light by a finite deadline for varied input pulses, ask for the sharp prompt limit, its attainability and a robust test using few launch settings. Test whether the same records select a unique timing law.
 
 ## Define what light could minimize
 
@@ -860,6 +863,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[31Q · A meaningful minimum](Retention/early.md)** The least total response over mathematical continuations gives an attainable maximum by each deadline. Ordinary passive filters can fail to attain it. Causality by itself leaves the actual response open.
 
 **[31R · What finitely many colors imply](Retention/colors.md)** A finite set of exact complex scattering matrices permits prompt or delayed devices when memory is unrestricted. Two band averages give a real bound on immediate transmission, with no new physics.
+
+**[31S · Two short pulses](Retention/pairs.md)** The logarithmic prediction problem needs a power cap. Total pair readings alone can certify that over 27% of a flash has to arrive later. A separate rejected channel obstructs exact attainment and supplies a finite one-sided test.
 
 ## Decide what survives
 
