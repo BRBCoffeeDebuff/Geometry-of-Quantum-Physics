@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 26N.** Put one excitation into two competing receivers. Test which assumptions force an exclusive energy transfer, and whether coherent reversal can distinguish a completed irreversible choice from reversible storage. Include missed trials and inaccessible memories.
+**Current assignment — Note 26O.** Can a continuous geometric monitoring law account for one eventual record? Start from two receivers. Compare the probability of each record, the time to decide and the loss of coherence to the same reversible interaction with a measured or unread monitor. Identify where a probability measure first enters.
 
 ## Progress
 
@@ -41,8 +41,9 @@
 | [26K](Fields/probe.md) | Can a finite probe read out occupation? | Exact one-turn probability test under an ideal shift law. Occupied coherence needs correction. |
 | [26L](Fields/ladder.md) | Does light splitting require an integer ladder? | Three families force the coherent kernel and clock spectrum under stated premises. Finite angles can miss high windings. |
 | [26M](Fields/energy.md) | Can passive division and conversion tie the clock to measured energy? | Fluctuating distributions survive. One scale test and adequate links give a sharp conditional spacing. |
-| [26N](#extend-the-same-rules-beyond-light) | Can an energy transfer already have selected one record? | Next |
-| [26O onward](#extend-the-same-rules-beyond-light) | What fixes interactions and the classical limit? | Planned |
+| [26N](Fields/choice.md) | Can an energy transfer already have selected one record? | A sharp reversal limit for an early classical record. Storage can preserve phase. |
+| [26O](#extend-the-same-rules-beyond-light) | What assumption selects one monitoring history? | Next |
+| [26P onward](#extend-the-same-rules-beyond-light) | What fixes interactions and the classical limit? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -79,6 +80,10 @@ Notes 03–17 show how a quarter-cycle rotation represents phase and how a conti
 **Fourth decision, 28 December 2026.** [Wave collection](Fields/approx.md) is a useful place to keep the geometry. An arrow through two quadratures shows which waves a receiver can follow, and its swept area tells how much the receiver forgets. The ordinary oscillator equations give the same answer. The stretched time is a relabeling of a laboratory interval. No measured evidence identifies it as a space of shorter paths for light.
 
 For this example keep four inputs visible in both accounts. We choose the quantum field and its action scale, prepare the vacuum or a specified photon, prescribe an oscillator with two time-dependent controls, and assume a final number test with quantum probabilities. Geometry simplified the third step. It has yet to replace any of the four. Turning up the control speed further is a poor way to address the last step. Test an actual interaction that writes the proposed distinction into a second system. If the analysis still needs the same ideal test on that system, record exactly which part of the measurement problem moved there.
+
+**Fifth decision, 28 December 2026.** [The splitter](Fields/ladder.md) explains which clock levels occur on a prepared span assuming quantum rays, independent products and specified operating laws. [Calorimetry](Fields/energy.md) shows the extra assumption needed to assign a fixed energy to a level. [Reversal](Fields/choice.md) separates storing one step from choosing a classical label. Together these results clarify the chain of assumptions. The conventional oscillator and projection rules still give shorter predictions. There is no evidence from these calculations for propagation by shortest distance in time space.
+
+Keep one complex amplitude per prepared mode, one vacuum calibration per frequency, one common measured action scale where the conversion network suffices, and the actual receiver controls. The longer account trades the assumed oscillator spectrum for measured splitter, conversion and scale laws. It retains the independent probability and readout premises. A stochastic path explanation must identify the origin of its path probabilities and give the correct unconditional interference when the record is ignored.
 
 ## Define what light could minimize
 
@@ -245,6 +250,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[26L · The ladder](Fields/ladder.md)** The complete sequence of integer phase labels and their Poisson weights follow on the prepared span from a lower-bounded clock and three pure product laws for a splitter. Coherent preparation and Hilbert probabilities are still assumptions. The physical unit of energy and the single record are separate questions.
 
 **[26M · Energy per turn](Fields/energy.md)** A splitter constrains the distribution on each level. Shared frequency conversion leaves an arbitrary noise law even with perfect conservation. A further energy scaling comparison removes this freedom under the independence and network assumptions. One calibration of action remains. Revisit what a single outcome would mean in this system.
+
+**[26N · Storage and selection](Fields/choice.md)** A classical label produced by a quantum instrument constrains recoverable phase. The trine test permits arbitrary surviving information within a label. The assumption of a single recorded outcome is still external. The next step is to audit monitoring laws and the probability measure they use.
 
 ## Decide what survives
 

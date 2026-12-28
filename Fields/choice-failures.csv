@@ -1,0 +1,5 @@
+model,ceiling,contrast,apparent_excess
+permuted,1,0.792,-0.208
+preparation_bit_side_channel,0.352,0.792,0.44
+unread_label_copy,0.352,0.031168,-0.320832
+bypass_only,1,1,0

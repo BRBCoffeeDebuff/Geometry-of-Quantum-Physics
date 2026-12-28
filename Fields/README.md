@@ -81,6 +81,13 @@
 * **Conditional proof and counterexample.** Independent splitting forces a sum of single-step responses on the reconstructed span. All closed conversions still allow gamma fluctuations with the right mean. One scale comparison and conversion balance on a pulse constrain the scatter even with unknown higher conversions. A sufficient network propagates an exact calibration. The numerical unit, device assumptions and origin of one event remain open. Smirnov Eq. 5, Harper et al. Thm. 1 and Alsmeyer–Mallein Remark 1.3 cover core mathematical ingredients.
 * **Reproduction.** [Propagation and sampling](energy.py) · [Figure code](energy_plot.py) · [Sector probabilities](energy-sectors.csv) · [Refinement and controls](energy-data.csv) · [Quadrature](energy-integrals.csv) · [Link ranks](energy-network.csv) · [Pulse samples summarized](energy-sample.csv) · [Intervals](energy-tests.csv). Seed 261300, $2\times10^{-11}$ numerical tolerance, 200,000 launches per setting and simultaneous 99% intervals with assumed bias 0.001 per mean. The noisy meter passes conversion and fails scaling in simulation. No empirical departure. Common gain drift defeats the inference. The direct two-score estimate is simpler for scatter alone.
 
+**26N · Storage and a completed choice, 28 December 2026.** [Explanation](choice.md) · [Originality and protocol from 5fba432](choice-protocol.md) · [Proof and audit](choice-proof.md) · [Figure](choice.png).
+
+* **Conditional bound.** Joint measurement theory already constrains any ordinary classical label produced by a quantum instrument. A sharp contrast ceiling follows using the active fraction and a sum of opposite-direction calibration rates. It permits arbitrary quantum information inside each label and an unrestricted bypass. For three receivers it improves on the best single-pair affinity in Kiukas et al. Prop. 1. An extra copy of the preparation setting invalidates the test.
+* **Numerics and limits.** [Exchange code](choice.py) · [Plot](choice_plot.py) · [49 cases](choice-data.csv) · [Angular refinement](choice-axes.csv) · [Broken controls](choice-failures.csv) · [Rates](choice-rates.csv) · [Decisions](choice-decision.csv). Tolerance $10^{-11}$ after correcting a documented rank-one roundoff failure. Simultaneous 99% design, seed 261400 and 0.002 assumed bias per rate. Simulated lower contrast 0.7752 exceeds upper ceiling 0.4280. Ordinary unitary storage predicts the excess. No physical observation, empirical advantage or exclusion of an unreadable hidden variable.
+
+**Replay through 26N, 28 December 2026 UTC.** The 44 commands for field calculations and plots below ran on a fresh export of the Git index with one OpenBLAS thread. SHA-256 matched all 95 field tables and 14 figures. Local link checks and the [routing verifier](../PhaseRouting/FollowUp/verify.py) passed on 179,200 joint rows, 24 summaries and 36 canonical cases. This checks reproducibility in this environment. It supplies no independent experimental data.
+
 ## Reproduction
 
 From a clean checkout with Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 Matplotlib 3.10.8 and mpmath 1.3.0. Region checks are deterministic. The light mode check uses the seed recorded above. Keep assertions enabled. Absolute thresholds $10^{-9}$ on kernels and $10^{-11}$ on Fock and mode tests. Bitwise output can depend on the libraries.
@@ -132,7 +139,9 @@ python3 -B Fields/ladder.py
 python3 -B Fields/ladder_plot.py
 python3 -B Fields/energy.py
 python3 -B Fields/energy_plot.py
+python3 -B Fields/choice.py
+python3 -B Fields/choice_plot.py
 git diff --stat -- Fields
 ~~~
 
-**Next step.** Screen an energy-conserving detector exchange and a subsequent reversal test for the destruction of coherence by a single record. Keep all losses and inaccessible memories explicit.
+**Next step.** Screen whether reversible monitoring and conditioning can produce a single stochastic record without assuming its outcome probabilities. Audit which measure or boundary conditions fix eventual absorption and how an unread monitor changes interference.
