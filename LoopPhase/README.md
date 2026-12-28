@@ -254,3 +254,13 @@ Run <code>python3 -B LoopPhase/survival.py</code> and <code>python3 -B LoopPhase
 Wigner's example, Miyadera and Imai Theorem 2 and Hegerfeldt p. 240 supply the conservation and positive-energy precedents. With strict additive energy conservation, exactly returned translates of a lower-bounded signal cannot leave different marks, even at higher-order zeros of their overlap. For two frequencies the angle between joint histograms limits return fidelity. Aligned sectors attain the bound. At apparatus width two gaps, 1,976 or more scores in 2,280 mixed trials challenges the calibrated model. The ideal external controller violates energy conservation on the systems being counted. No physical click or energy unit was derived. Next optimize over the unknown energy distributions.
 
 Run <code>python3 -B LoopPhase/translate.py</code> and <code>python3 -B LoopPhase/translate_plot.py</code>. Seeds 2912601–2912602. Matrix tolerance $10^{-9}$. Clean replay reproduced 148 tables and 24 figures.
+
+## 29Y · How good could the best finite reference be?
+
+28 December 2026 UTC · [Source 47ac65b](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/47ac65b48b89528db00e8bf2832378f7140f6391) · [Frozen comparison 13d37c6](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/13d37c6d555234b94a87e4e4d40820109f62e337) · [Closest result and search log](ladder-protocol.md) · [Finding, derivation and test](ladder.md) · [Data](ladder-data.csv) · [Solver](ladder.py) · [Plot](ladder_plot.py)
+
+[Proof](ladder-proof.md) · [Designs](ladder-designs.csv) · [Controls](ladder-control.csv) · [Fractional widths](ladder-width.csv) · [Scaling](ladder-scaling.csv) · [Trial design](ladder-cost.csv) · [Optional cone optimization](ladder_cone.py) · [Cone results](ladder-cone.tsv)
+
+Karasawa and Ozawa Eqs. (26)–(27) give the complete NOT endpoint, and Navascués and Popescu Eqs. (32)–(34) give the POVM sine profile. With partial exchange, the optimal error follows from two alternating sequences and one angle. Widths four and five gaps give exactly the same 1.456% error at 40% frequency change. The revised two-gap design challenges the model at 945 scores in 1,097 launches. It replaces the looser width test. No label required. Next determine whether an optimal reference can actually leave usable information.
+
+Run <code>python3 -B LoopPhase/ladder.py</code> and <code>python3 -B LoopPhase/ladder_plot.py</code>. Seeds 2912701–2912702. Matrix tolerance $10^{-8}$, optional solver tolerance $10^{-6}$. Five solver warnings retained. Clean replay reproduced 154 tables and 25 figures.

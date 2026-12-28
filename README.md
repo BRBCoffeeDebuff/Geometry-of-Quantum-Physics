@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Can a surface mark a pulse's arrival and give it back intact?](LoopPhase/translate.md) · An exactly energy-conserving device cannot do both for genuine time shifts of one positive-energy pulse. The two-frequency example turns the obstruction into a measurable bound.
+**Current finding** · [How good could the best finite reference be?](LoopPhase/ladder.md) · At 40% frequency exchange, apparatus energy ranges of four and five gaps give exactly the same minimum timing error. Two alternating sequences explain the equality.
 
 | Read the phase and energy studies | What to look for |
 |---|---|
@@ -32,6 +32,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [29V · Can a label come for free?](LoopPhase/pointer.md) | A fixed blank pointer can give useful, fallible answers at no extra rotation. Perfect reports require extra motion. |
 | [29W · Can a report survive repeated checks at finite cost?](LoopPhase/survival.md) | Any finite schedule is possible for the compatible wave snapshots. Maintaining a smooth distribution of first reports costs unbounded total rotation as checks become arbitrarily frequent. |
 | [29X · Can a surface mark true arrival times and return both pulses intact?](LoopPhase/translate.md) | No under strict energy conservation, a common initial apparatus and a pulse spectrum bounded below. Two frequency inputs reveal a disturbance floor. |
+| [29Y · How well can finite energy support preserve the two times?](LoopPhase/ladder.md) | A single angle solves the best return at specified frequency exchange. Four and five energy gaps can give the same optimum. |
 
 | Read the receiver studies | What to look for |
 |---|---|

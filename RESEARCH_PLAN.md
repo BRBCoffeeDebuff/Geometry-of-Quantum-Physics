@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 29Y.** Screen optimal conservative channels and finite references at a specified partial frequency exchange. Use [the joint histogram bound](LoopPhase/translate-proof.md) to find the best possible time return given only an energy range, allowing arbitrary degeneracy. Compare costs to the variance bound and identify the apparatus states that would defeat a stronger claim.
+**Current assignment — Note 29Z.** Screen coherence modes, invariant time readout and finite-reference measurements. Do two energy ranges with the [same best wave](LoopPhase/ladder.md) give the same readable time information? Require any output pointer to commute with apparatus energy, include all phase references and seek a robust test of near-optimal devices.
 
 ## Progress
 
@@ -113,8 +113,9 @@
 | [29V](LoopPhase/pointer.md) | Can a label come for free? | A fixed blank pointer can give useful, fallible answers at no extra rotation. Perfect reports require extra motion. |
 | [29W](LoopPhase/survival.md) | Can a report survive repeated checks at finite cost? | Any finite schedule is possible for the compatible wave snapshots. Maintaining a smooth distribution of first reports costs unbounded total rotation as checks become arbitrarily frequent. |
 | [29X](LoopPhase/translate.md) | Can a surface mark true arrival times and return both pulses intact? | No under strict energy conservation, a common initial apparatus and a pulse spectrum bounded below. Two frequency inputs reveal a disturbance floor. |
-| [29Y](#from-a-wave-to-a-detector-record) | How well can a finite energy reference preserve the pulse at fixed frequency exchange? | Next |
-| [29Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [29Y](LoopPhase/ladder.md) | How well can finite energy support preserve the two times? | A single angle solves the best return at specified frequency exchange. Four and five energy gaps can give the same optimum. |
+| [29Z](#from-a-wave-to-a-detector-record) | Can a device with optimal time return leave a readable time label? | Next |
+| [29[ onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -299,7 +300,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Fifty-fifth decision, 28 December 2026.** [True pulse delays](LoopPhase/translate.md) invalidate the ideal controlled return if every source of energy is included. The result holds without a sharp pointer or an upper energy cutoff. A finite-width device must disturb some named pulses if it mixes frequencies.
 
-**Next assignment, 29Y.** Screen optimal conservative channels and finite references at a specified partial frequency exchange. Use [the joint histogram bound](LoopPhase/translate-proof.md) to find the best possible time return given only an energy range, allowing arbitrary degeneracy. Compare costs to the variance bound and identify the apparatus states that would defeat a stronger claim.
+**Fifty-sixth decision, 28 December 2026.** [Alternating energy levels](LoopPhase/ladder.md) give a sharp error bound for a closed surface. Extra energy range sometimes has no value for the return. The optimal constructions require coherence across two gaps. Test their value as timing records.
+
+**Next assignment, 29Z.** Screen coherence modes, invariant time readout and finite-reference measurements. Do two energy ranges with the [same best wave](LoopPhase/ladder.md) give the same readable time information? Require any output pointer to commute with apparatus energy, include all phase references and seek a robust test of near-optimal devices.
 
 ## Define what light could minimize
 
@@ -610,6 +613,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[29W · Timing an enduring report](LoopPhase/survival.md)** prices the ideal first-report distribution with scheduled blank inspections. The geometry separates a reusable pointer and a history of reports. Both descriptions still assume controllable arrival sectors.
 
 **[29X · Real delays and energy conservation](LoopPhase/translate.md)** separates independently addressable sockets from time translates. The earlier recorder needs disturbance or another resource in a closed physical account. A histogram test is sharp at fixed measured fluxes.
+
+**[29Y · A finite reference](LoopPhase/ladder.md)** characterizes the optimal timing error at fixed mean frequency change. A larger range can fail to help. The calculation leaves the reading of the memory open.
 
 ## Decide what survives
 

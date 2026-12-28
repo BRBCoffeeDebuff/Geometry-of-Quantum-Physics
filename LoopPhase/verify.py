@@ -37,7 +37,8 @@ def main():
                        "patch.py", "patch_plot.py", "distance.py", "distance_plot.py",
                        "when.py", "when_stage.py", "when_plot.py", "speed.py", "speed_plot.py",
                        "pointer.py","pointer_plot.py",
-                       "survival.py","survival_plot.py", "translate.py", "translate_plot.py"):
+                       "survival.py","survival_plot.py", "translate.py", "translate_plot.py",
+                       "ladder.py","ladder_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))
