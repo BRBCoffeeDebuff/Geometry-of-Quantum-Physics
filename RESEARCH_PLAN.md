@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 31M.** Screen the universality of the action constant, phase matching and relativistic recoil. Given a phase four-vector and an independently measured energy-momentum for an isolated traveling object, what does Lorentz geometry force? Can closed scattering between light and matter fix a common conversion without first assuming photon number, a quantum mode ladder or the Planck relation? Test the smallest nontrivial event and explicit ordinary wave countermodels. Separate a universal ratio from a universal amount per event and an absolute value. Compare existing recoil and Compton data before proposing any test.
+**Current assignment — Note 31N.** Review polarized Compton measurements and the spinless, classical and spin-half calculations. Can transverse geometry plus the measured recoil law predict the rate where a dipole would be dark? Use the same initial polarization and measured aperture. Check finite angular acceptance, contamination and the independent cost of normalizing rates. Identify which physical input a disagreement would isolate.
 
 ## Progress
 
@@ -153,8 +153,9 @@
 | [31J](Retention/light.md) | Can every optical wave miss an energy transfer? | Yes in a conformal pair of transparent interiors, even with two additional clock rates fixed. An accelerometer resolves the pair. |
 | [31K](Retention/quantum.md) | Does free quantum light see the hidden flow? | Every exterior record can agree, even with an entangled reference. A genuine one-arm phase shift is visible. |
 | [31L](Retention/lens.md) | Can a massive path reveal the missing scale? | Two angle scans recover a monotone static spherical geometry. They leave the probe mass and unit of action undetermined. |
-| [31M](#from-a-wave-to-a-detector-record) | Can light and matter share an action scale through recoil? | Next |
-| [31N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [31M](Retention/recoil.md) | Do light and matter share one action scale? | A closed phase match can fix ratios. Equal exchanges can still vary continuously. |
+| [31N](#from-a-wave-to-a-detector-record) | What scatters into a dipole’s dark direction? | Next |
+| [31O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -437,7 +438,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Ninety-fifth decision, 28 December 2026.** [Two angular scans](Retention/lens.md) separate spatial and temporal scales using a common depth coordinate. The construction assumes calibrated massive probes and uses standard geometry. More angular scans cannot supply the missing relation between mass and phase.
 
-**Next assignment, 31M.** Screen the universality of the action constant, phase matching and relativistic recoil. Given a phase four-vector and an independently measured energy-momentum for an isolated traveling object, what does Lorentz geometry force? Can closed scattering between light and matter fix a common conversion without first assuming photon number, a quantum mode ladder or the Planck relation? Test the smallest nontrivial event and explicit ordinary wave countermodels. Separate a universal ratio from a universal amount per event and an absolute value. Compare existing recoil and Compton data before proposing any test.
+**Ninety-sixth decision, 28 December 2026.** [Simultaneous closure](Retention/recoil.md) at a generic four-component reaction ties together the ratios under explicit alignment and matching hypotheses. An ordinary four-wave interaction conserves the same combinations while moving an arbitrary small action. The angle rule is standard recoil physics. It remains silent on the distribution of deflections.
+
+**Next assignment, 31N.** Review polarized Compton measurements and the spinless, classical and spin-half calculations. Can transverse geometry plus the measured recoil law predict the rate where a dipole would be dark? Use the same initial polarization and measured aperture. Check finite angular acceptance, contamination and the independent cost of normalizing rates. Identify which physical input a disagreement would isolate.
 
 ## Define what light could minimize
 
@@ -828,6 +831,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[31K · Quantum light at the boundary](Retention/quantum.md)** Known conformal covariance extends the classical ambiguity to complete exterior experiments on the free quantum field. An overall field phase cannot act as a path reference. Branches of a controlled geometry require further physics.
 
 **[31L · Drawing clock rates from paths](Retention/lens.md)** Assuming monotone turning radii, light and one massive launch speed reconstruct a static spherical spacetime. The mass normalization cancels. This does not select a path or fix an amount of energy.
+
+**[31M · Phase and recoil](Retention/recoil.md)** Noncollinear scattering can equate action ratios once a unit phase balance and a closed mechanical balance are given. This leaves the wave amplitudes, calibrated scale and probabilities open.
 
 ## Decide what survives
 

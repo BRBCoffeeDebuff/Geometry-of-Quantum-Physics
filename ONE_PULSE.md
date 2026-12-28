@@ -259,6 +259,20 @@ Let the source prepare photons entangled with a partner that stays outside the s
 
 A phase applied to just one path is visible at the counters. A phase multiplying the entire quantum state disappears. The difference is important when discussing a quantum correction to the stress inside the sphere. To measure a relative phase between two complete spacetimes we would need a physical way to superpose and recombine them. An ordinary reference beam supplies no such operation.
 
+## 23. What if we send something slower than light?
+
+A map from light alone can hide how fast an interior clock runs. Send particles through the same transparent sphere at a known entry speed. Record where they emerge as the launch angle changes. In [a static model](Retention/lens.md), each set of paths gives its own map of the inside. We can compare them at matching depths by counting inward steps in units of the local radius. The mismatch reveals the clock rate. A scan that only grazes the surface misses the change, even with perfect instruments.
+
+This makes the idea of learning a geometry from a surface record concrete. The conventional calculation uses one inversion of the angular data for each probe and two radial functions. It assumes one calibrated speed, complete angular scans, spherical symmetry and unambiguous turning points. Change the test mass while keeping that speed and the paths stay the same. This is why the reconstruction alone cannot tell us what phase belongs to a given mass.
+
+## 24. Can two directions tell us what the light carried?
+
+Let the light hit a free target at rest. The light turns through a right angle and the target leaves at 36.53° on the opposite side. At this particular deflection, take the cotangent of the recoil angle and subtract one. The answer, 0.35, is the incident energy in units of the target's rest energy. [Both angles together](Retention/recoil.md) give a similar rule for other noncollinear events.
+
+Imagine drawing the collision in phase arrows and again in energy and momentum arrows. If both drawings close with one copy of each arrow, and corresponding arrows are parallel, three independent directions force the drawings to have the same shape. One conversion factor works for light and matter. This explains what a matching assumption buys us. It does not explain why there should be one copy of each arrow, how big the factor is, or how often the light turns through a right angle.
+
+A direct conservation calculation needs no phase drawing to predict the relation between the two angles. Four ordinary interacting waves can share the same phase geometry and exchange continuously variable amounts. The drawing helps identify the missing assumption about how much travels in one packet.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

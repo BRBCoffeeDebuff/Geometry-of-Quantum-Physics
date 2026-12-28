@@ -1,0 +1,8 @@
+case,degrees,light_in,target_in,light_out,target_out,unit_mismatch,weighted_mismatch,missing_momentum,rest_frequency_ratio
+unit,90,1,1,1,1,0,0,0,1
+common_gain,90,1.18,1.18,1.18,1.18,1.110223024625e-16,1.110223024625e-16,0,1
+second_harmonic,90,2,1,1,1,0.2474873734153,0,0,1
+uncalibrated_light,90,1.05,1,1.05,1,0.02118642259473,0.02118642259473,0,1
+forward,0,1.7,1,1.7,1,0,0,0,1
+backscatter_variable_clocks,180,0.952380952381,1.036269430052,1.092896174863,1,2.22054947233e-16,2.22054947233e-16,0,1.036269430052
+outside_body,90,1.05,1,1.05,1,0,0,0.02224574372447,1

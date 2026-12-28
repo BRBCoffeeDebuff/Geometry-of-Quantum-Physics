@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Two sets of paths can recover a hidden clock rate](Retention/lens.md). Light alone misses the scale in these [transparent bodies](Retention/light.md). A second scan with freely falling massive probes supplies it for monotone static spheres. The test mass drops out, leaving the action unit unexplained.
+**Current finding** · [Two balancing diagrams](Retention/recoil.md) can explain why light and matter share a conversion between phase and momentum under a specified interaction. Classical waves satisfy the same balances while exchanging continuously variable action. The [two-speed reconstruction](Retention/lens.md) shows which part of a static geometry can be inferred from paths alone.
 
 | Read the retention studies | What to look for |
 |---|---|
@@ -20,6 +20,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [31J · Can every optical wave miss an energy transfer?](Retention/light.md) | Yes in a conformal pair of transparent interiors, even with two additional clock rates fixed. An accelerometer resolves the pair. |
 | [31K · Does free quantum light see the hidden flow?](Retention/quantum.md) | Every exterior record can agree, even with an entangled reference. A genuine one-arm phase shift is visible. |
 | [31L · Can a massive path reveal the missing scale?](Retention/lens.md) | Two angle scans recover a monotone static spherical geometry. They leave the probe mass and unit of action undetermined. |
+| [31M · Do light and matter share one action scale?](Retention/recoil.md) | A closed phase match can fix ratios. Equal exchanges can still vary continuously. |
 
 | Read the absorption studies | What to look for |
 |---|---|
