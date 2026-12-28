@@ -81,3 +81,24 @@ v24  site:arxiv.org generating lower bounds on quantum Fisher information observ
 v25  site:arxiv.org slit support wavefunction momentum spread lower bound pi Schurmann Hoffmann uncertainty slit variance bound Dirichlet photon single slit
 v25  site:arxiv.org quantum mechanical momentum self-adjoint boundary conditions interval circle momentum operator commutation domain Bonneau Faraut Valent
 ~~~
+
+## Additional question before the first run
+
+Can the finite-frame sequence converge to the **best** lower bound with a known density only inside the window? Search sharp interpolation, half-line boundary traces, exponential tails and censored location statistics. [Zelik & Ilyin, Eq. 1.1 and sources 10, 15 and 23, pp. 1–2, Theorem 3.1](https://arxiv.org/pdf/1303.0957#page=2) (public manuscript) give the sharp interpolation context. Apply the elementary first-derivative bound to two exterior half-lines with a shared unknown mass split. The trace inequality itself is established. The [censoring search](https://www.sciencedirect.com/science/article/pii/S0167715205000404) concerned parametric observation models, with only partial access. We require no assumed shape outside. Check analytical endpoint terms, zero endpoints and nonattainment. For a unit Gaussian on the primary frame compare through at least 1024 bins against the derived variational limit, with absolute error below 0.001 at the finest resolution. This criterion is about discretization, independent of planned detector uncertainty.
+
+~~~text
+v26  "Fisher information" lower bound "tails" fixed functional probability outside interval values density endpoints sharp exponential distribution truncation censored statistics
+v26  site:arxiv.org Fisher information truncated distribution boundary density values exponential tails inequality Cauchy Schwartz trace theorem optimal extension energy outside interval
+v27  site:arxiv.org sharp trace inequality half line H1 boundary value integral derivative L2 optimizer exponential sharp Sobolev trace Agmon two half lines quantum exterior mass
+v27  site:arxiv.org minimum kinetic energy known density on interval unknown outside variational bound exponential tails Fisher information truncated density quantum wavefunction
+v28  "Fisher information" "censored data" location family interval censoring type I lower bounds tails hazard functions missing information location distributions exponential tails Cramér Rao
+v28  "Fisher information" interval censoring location model Fisher information left right censored contributions squared density survival function asymptotic discrete measurement location grouped data
+v29  site:arxiv.org estimating location Fisher information censored tails exact formula censored observation optimal distribution exponential tail boundary density score shift limited detector interval
+v29  site:arxiv.org quantum Fisher information measurement restricted position aperture single photon imaging position incomplete data censored estimation sharp momentum variance distribution near-field finite interval
+v30  "Agmon" "half-line" sharp inequality constant L2 graph exponential edge sup norm sharp pointwise trace Sobolev inequality star graph square norm soliton
+v30  "Fisher information" censoring location parameter exact tails interval censoring calculation "score" information observed formula log density pdf left right type I location model Fisher information
+v31  site:arxiv.org "sharp" "Sobolev inequality" point evaluation exponential H1 interpolation inequality L2 derivative norm exponential sharp inequality R 1D Carlson Levin
+v31  site:arxiv.org Cauchy Schwarz uncertainty principle half line sharp point evaluation function boundary exponential Gagliardo Nirenberg trace L2 functions
+v32  site:arxiv.org Zelik Ilyin interpolation inequalities 1D Sobolev Agmon sharp "exponential" function on real line derivative extremal Green function Ilyin interpolation inequalities discrete
+v32  site:arxiv.org sharp multiplicative inequality H1(R) extremal real line Ilyin Green functions exponential pointwise inequality Agmon Taikov Carlson
+~~~
