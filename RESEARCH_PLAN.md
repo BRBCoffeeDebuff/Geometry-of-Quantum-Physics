@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 27Q.** Screen the no-signalling and mixture arguments. Try a minimal comparison of two ways to prepare ordinary pulses and their sum and difference. Identify where weights enter and whether finite precision suffices.
+**Current assignment — Note 27R.** Screen Fisher and estimation equality conditions. Can independently measured gain and noise replace a complete family of Gaussian output laws? Quantify failures at finite precision.
 
 ## Progress
 
@@ -69,8 +69,9 @@
 | [27N](WaveHistory/four.md) | Can four directions make the test practical? | An exact projection identity yields a measurable margin under stated errors. |
 | [27O](WaveHistory/paired.md) | How much can two ordinary pulses predict about one excitation? | Exact histogram region under quantum measurement assumptions. A classical wave matches the probes. |
 | [27P](WaveHistory/narrow.md) | How narrow must calibration pulses be? | Distance and exact pulse calibration force Born probabilities only with arbitrarily small widths. A nearest-point rule fails mixture independence. |
-| [27Q](#from-a-wave-to-a-detector-record) | Can a restricted mixing condition replace unlimited squeezing? | Next |
-| [27R onward](#from-a-wave-to-a-detector-record) | Which physical mechanism gives a single record? | Planned |
+| [27Q](WaveHistory/intersect.md) | Can the branch weights themselves be inferred? | Two preparations of the same difference force the coordinate rule under one-width calibration, angle contraction and a restricted mixture identity. |
+| [27R](#from-a-wave-to-a-detector-record) | How much of the calibration curve must we assume? | Next |
+| [27S onward](#from-a-wave-to-a-detector-record) | What forces the assumed metric bound and the production of an individual record? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -361,6 +362,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[27O · Two opposite pulses](WaveHistory/paired.md)** We can dispense with a target quadrature formula for this bound. The common positive quantum measurement and input overlaps still supply the crucial restriction. An identical probe response can hide different physics.
 
 **[27P · Width criterion](WaveHistory/narrow.md)** A sharp width condition replaces the unrestricted quantum measurement in this one problem, while importing unlimited resolution. An alternative geometric minimization passes ordinary calibrations but fails equal mixtures. This identifies a more useful assumption to examine.
+
+**[27Q · Two mixtures](WaveHistory/intersect.md)** A second background removes the need to assume mixing frequencies or calibrate arbitrarily narrow states. The conclusion still uses a full Gaussian output law on the probes, input Hilbert geometry and a precise comparison of preparations. Check which calibration information is really necessary.
 
 ## Decide what survives
 

@@ -26,6 +26,7 @@ Imagine a wheel that advances as light arrives. One turn and a random starting a
 | [27N · Can four directions make the test practical?](four.md) | An exact projection identity yields a measurable margin under stated errors. | [Four projections](four-proof.md) |
 | [27O · How much can two ordinary pulses predict about one excitation?](paired.md) | Exact histogram region under quantum measurement assumptions. A classical wave matches the probes. | [Two opposite pulses](paired-proof.md) |
 | [27P · How narrow must calibration pulses be?](narrow.md) | Distance and exact pulse calibration force Born probabilities only with arbitrarily small widths. A nearest-point rule fails mixture independence. | [Width criterion](narrow-proof.md) |
+| [27Q · Can the branch weights themselves be inferred?](intersect.md) | Two preparations of the same difference force the coordinate rule under one-width calibration, angle contraction and a restricted mixture identity. | [Two mixtures](intersect-proof.md) |
 
 **Evidence.** These are conditional mathematics and synthetic tests. The [current plan](../RESEARCH_PLAN.md) separates experimental requirements from the established results. No test above establishes a universal action unit, an extra direction of time or a deviation from quantum mechanics.
 
@@ -126,6 +127,11 @@ Each launch measures **one** component. Only the analysis compares the alternati
 * **Conditional theorem and rejected alternative.** Lax, Theorems 2–3, covers projective eigenspace calibration. With global statistical angle contraction and exact Gaussian calibrations at every center, a sequence of widths tending to zero forces the Born position law. Any positive width floor admits a covariant nearest-point counterexample. The counterexample fails mixture independence, changing unconditional central probability by 0.02028 for the indicated steering setting. Reject it under standard steering and no-signalling. The exact positive result assumes unlimited calibration resolution.
 * **Checks.** [Solver](narrow.py) · [Plot](narrow_plot.py) · [Central probabilities](narrow-model.csv) · [Curves](narrow-curves.csv) · [Independent fits](narrow-grid.csv) · [Metric checks](narrow-metric.csv) · [Widths](narrow-squeeze.csv) · [Simulated trials](narrow-test.csv). Integration tolerance $10^{-8}$, projection norm errors below 0.005 on the finest mesh. Seed 271600, 100,000 per example, one-sided 99% and 0.005 systematic allowance. Ordinary and alternative central predictions 3.09% and 32.56%. No evidence of anomalous physics.
 
+**27Q · 28 December 2026 UTC.** [Reader](intersect.md) · [Search from 7504b38](intersect-protocol.md) · [Exact result](intersect-proof.md) · [Finite certificate](intersect-test.md) · [Figure](intersect.png) · [Frozen 7812912](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/7812912bdeb07ea386987c330d76a00f4c132b20)
+
+* **Conditional reconstruction.** Compare Lax Theorems 2–3 and Cavendish Theorem 1 and SMQC. Under global angle contraction and calibration on translated Gaussian amplitudes of one width, require the output segments for a positive pair and its sum/difference to intersect. Two choices with a common difference determine its law and both unknown weights. Density and the 27P limit give the Born coordinate law. Conditional preparation matching and equality of totals do essential work. This result assumes a Hilbert geometry and refers to one coordinate measurement.
+* **Checks.** [Code](intersect.py) · [Plot](intersect_plot.py) · [Exact scores](intersect-certificate.csv) · [Linear bounds](intersect-limits.csv) · [Weights](intersect-weights.csv) · [Joint records](intersect-data.csv) · [Simulations](intersect-test.csv). At 0.001 mismatch a rational nine-bin certificate gives less than 9% in the central band on one excitation. A repeated setup leaves over 36% possible in the relaxed comparison. Numerical tolerance $10^{-8}$, seed 271700, 200,000 launches per setting, two 99% simultaneous tests with bias 0.001 per probability. The rejected 27P model changes the unconditional rates. Verifying the full agreement premise is much more demanding.
+
 **Clean replay · 28 December 2026 UTC.** At [a2d1c9c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a2d1c9c697f4aa28586a5c12092746f3b1794331) a disposable export reproduced all 47 tables and eight figures byte for byte, including sensitivity and negative controls. Local links passed. The earlier routing verifier checked 179,200 joint rows, 24 summaries, 36 canonical cases and the four baseline file digests.
 
 **Full replay through 27I · 28 December 2026 UTC.** The [nine-study source](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1a950ae07aecd54b043d1c25b217247668ca07fe) reproduced all 52 tables and nine figures byte for byte using the new [temporary-directory verifier](verify.py). No input tables or plots were copied into the replay.
@@ -180,9 +186,11 @@ python3 -B WaveHistory/paired.py
 python3 -B WaveHistory/paired_plot.py
 python3 -B WaveHistory/narrow.py
 python3 -B WaveHistory/narrow_plot.py
+python3 -B WaveHistory/intersect.py
+python3 -B WaveHistory/intersect_plot.py
 git diff --stat -- WaveHistory
 ~~~
 
 The scripts rewrite only this directory's generated tables and figures. Use the same numerical libraries for byte comparisons and leave assertions enabled.
 
-**Next step.** Screen what a restricted equivalence between two preparations can recover without taking Gaussian widths to zero. Audit every input probability in that equivalence.
+**Next step.** Check whether full Gaussian output calibration can be replaced by independent mean and noise measurements. Screen statistical equality conditions and retain finite-precision counterexamples.
