@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 27W.** Read earlier finite-delay and phase-switch results. Screen retarded wave reconstruction from partial boundary data, time reversal, inverse scattering, finite bandwidth and earliest-arrival estimates. Compare first support, group delay and coherent sums and retest the temporal minimum.
+**Current assignment — Note 27X.** Screen exact holographic quantum codes, erasure correction and complementary recovery. Use a small example to compare recovering a timing label with reconstructing a coherent pair of alternatives. Test the role of a geometric cut, list the quantum assumptions and distinguish recovery from selection.
 
 ## Progress
 
@@ -75,8 +75,9 @@
 | [27T](WaveHistory/reference.md) | Can one reference supply both the contrast and the disk? | Two conditional label states force the weights by agreeing on two axes. The stronger controls imply the usual measurement rule. |
 | [27U](WaveHistory/hologram.md) | Can a recorded hologram tell us who supplied the action? | A balanced camera can recover the tilt with identical statistics for different signal debits. A calibrated imbalance resolves them. |
 | [27V](WaveHistory/window.md) | Does a holographic information bound fix a payment for one recorded bit? | It bounds an average and presupposes quantum normalization. A retimed message can cost more energy with the same accessible information. |
-| [27W](#from-a-wave-to-a-detector-record) | Can a finite boundary record distinguish first arrival from interfering paths? | Next |
-| [27X onward](#from-a-wave-to-a-detector-record) | Which bulk properties are actually fixed by a restricted boundary? | Planned |
+| [27W](WaveHistory/comb.md) | Can a finite scan certify the first arrival? | A precise delay budget decides this for a candidate pure delay. Matching every field and slope can still conceal 12.5% of the energy early. |
+| [27X](#from-a-wave-to-a-detector-record) | Which interior records can a restricted boundary recover? | Next |
+| [27Y onward](#from-a-wave-to-a-detector-record) | Can the same boundary law explain probabilities and a fixed transfer? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -93,7 +94,7 @@ This is the project's “time space” hypothesis. Its strongest form says the g
 | Direction | First claim to try to break | Required comparison |
 |---|---|---|
 | **Optical holography** | A measured boundary interference pattern determines both the field and the energy removed from it. | [27U result](WaveHistory/hologram.md). Compare phase-sensitive reconstruction with cases where the individual beam powers are hidden, then change one splitter setting. Count the reference, retention and reset. |
-| **Temporal boundary data** | The phase on a surface over a finite interval distinguishes a minimum-time route from a coherent sum over arrivals. | Use the retarded wave equation with a specified incoming field as the baseline. Define aperture, bandwidth, dispersion and boundary conditions. Seek distinct delayed histories with identical accessible data. Include destructive interference, later arrivals and loss. Compare information lost by a minimum with [the two switches](TemporalPaths/minimum.md) and [the finite-delay result](WaveHistory/range.md). |
+| **Temporal boundary data** | The phase on a surface over a finite interval distinguishes a minimum-time route from a coherent sum over arrivals. | [27W proof and instrument](WaveHistory/comb.md). A cap on the length of a delay line can change the answer even with all exits observed. Use the retarded wave equation with a specified incoming field as the baseline. Define aperture, bandwidth, dispersion and boundary conditions. Seek distinct delayed histories with identical accessible data. Include destructive interference, later arrivals and loss. Compare information lost by a minimum with [the two switches](TemporalPaths/minimum.md) and [the finite-delay result](WaveHistory/range.md). |
 | **Gravitational holography** | A boundary information or area constraint fixes an individual transfer of action or determines the probabilities. | [27V audit](WaveHistory/window-proof.md) of the units and hypotheses of [the quantum light-sheet result](https://arxiv.org/abs/1404.5635) and [the communication bound](https://arxiv.org/abs/1611.05821) first. Distinguish conditional bounds on averages from individual readings. For a model of spatial reconstruction, test which degrees of freedom a boundary region recovers in [a specified code](https://arxiv.org/abs/1503.06237), then compare with its conventional quantum description. |
 | **Possible common explanation** | The same rule for composing adjacent regions predicts a phase, a causal response, a probability and a unit of action. | Write the map in both directions, identify what gets discarded, and exhibit a held-out test. Count all assumptions about the Hilbert space, probability, calibration, state, boundary clock, geometry and constants. Retire any claimed derivation that puts the answer into the encoding. |
 
@@ -167,7 +168,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Seventeenth decision, 28 December 2026.** [The fixed-window calculation](WaveHistory/window.md) separates an actual geometric minimum from a proposed selection law. Under a known conformal symmetry, the same bit can be read with the same probability when both the pulse and measurement are retimed. Ordinary energy is uniquely minimized when the energy centroid is at the middle of the interval. A fixed receiver can lose the signal entirely. Particle number stays fixed. This does not give the least energy of every signal, explain a spontaneous path choice, derive Planck's constant or determine individual detector payments. The gravitational entropy bounds presuppose quantum normalization.
 
-**Next assignment, 27W.** Test temporal reconstruction with a fixed apparatus. Read [the finite-delay record](WaveHistory/lag.md) and [finite-bandwidth limitations](WaveHistory/range.md). Screen passive path interferometers, coherent frequency measurements, time reversal, range ambiguity and inverse scattering. Ask when finite complex samples at a boundary can determine an earliest nonzero path versus a delay of the combined wave. Compare the information, calibration and resource costs of removing an ambiguity.
+**Eighteenth decision, 28 December 2026.** [Temporal reconstruction](WaveHistory/comb.md) has a sharp limit for a finite grid of delays and equally spaced probe frequencies. The maximum response duration and the proposed pure delay together decide whether the observations force that response. Even field slopes can miss an earlier arrival. A half-step phase probe distinguishes the two devices in the example. The [error bound](WaveHistory/comb-proof.md#what-survives-finite-precision) limits hidden energy under verified support and conservation assumptions. It cannot exclude an arbitrarily weak precursor. Interference explains the data without selecting one path.
+
+**Simplicity check.** A surface, a clock and a coherent reference can reveal more together than a single energy reading. The same examples show three distinct limitations. The phase pattern can leave the sender's contribution uncertain, the information can survive a change in the energy budget, and a finite scan can hide an earlier arrival. Standard waves already predict these effects. The useful geometric contribution is to identify what can be reconstructed and what extra data are needed. No new law of outcome or amount follows.
+
+**Next assignment, 27X.** Start from [the holographic code construction](https://arxiv.org/abs/1503.06237). Screen the smallest exact erasure codes, operator recovery and the role of cuts. Compare encodings on the same graph. Give the receiver either a classical timing label or a coherent superposition and ask what remains distinguishable after losing part of the boundary. Test whether the graph or the encoding rule is doing the work. Track where superposition, probabilities and the action scale enter. Keep causal travel times distinct from minimal surfaces.
 
 ## Define what light could minimize
 
@@ -402,6 +407,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[27U · Optical holography](WaveHistory/hologram.md)** Two setups can have identical measured histories and retention, with different mean field withdrawals. This failure concerns inference at one boundary. A known reference or a calibrated imbalance breaks it.
 
 **[27V · A moving pulse](WaveHistory/window.md)** The geometry selects a least-energy representative of a reparametrization family. Signal energy times the viewing interval and mean occupation have different behavior. No action unit was derived.
+
+**[27W · Recovering the leading edge](WaveHistory/comb.md)** Timing an interfering sum by its phase slope can miss both when the energy first arrives and its mean time of arrival. The proof identifies the role of an independent duration cap.
 
 ## Decide what survives
 

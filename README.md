@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Wave histories and new results](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**[Holography is now a core research question](RESEARCH_PLAN.md#holography-as-a-core-geometric-question)** · [The first optical test](WaveHistory/hologram.md) shows how four phase steps reveal the direction of a wave while leaving the individual beam powers uncertain. [A pulse in a fixed time window](WaveHistory/window.md) tests the connection between geometry, energy and information.
+**[Holography is now a core research question](RESEARCH_PLAN.md#holography-as-a-core-geometric-question)** · [The first optical test](WaveHistory/hologram.md) shows how four phase steps reveal the direction of a wave while leaving the individual beam powers uncertain. [A pulse in a fixed time window](WaveHistory/window.md) tests the connection between geometry, energy and information. [A temporal scan](WaveHistory/comb.md) can conceal the first arrival of light.
 
 **[From two overlapping waves to a probability law](WaveHistory/rule.md)** · Notes 27O–T give two conditional derivations for one field coordinate, [a three-bin test](WaveHistory/fringe.md) and [a shortcut using a calibrated reference](WaveHistory/reference.md). The choice of an individual record and the unit of action remain open.
 
@@ -135,6 +135,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 **[Can a recorded hologram tell us who supplied the action?](WaveHistory/hologram.md)** The same [hologram](WaveHistory/hologram.png) can record the same wave direction with ninefold different signal contributions. The reference light and memory reset have separate budgets.
 
 **[Does a holographic information bound fix a payment for one recorded bit?](WaveHistory/window.md)** The same [message](WaveHistory/window.png) can be read with the same precision at different energies in a fixed observation interval. The receiver has to follow the pulse.
+
+**[Can a finite scan certify the first arrival?](WaveHistory/comb.md)** Two passive devices agree in both fields and their frequency slopes. A short pulse sends an eighth of its energy out earlier in one of them. [See how one extra tone exposes it](WaveHistory/comb.png).
 
 **Start with [What can a shortest path explain?](PhaseGeometry.pdf)** The 12-page research note develops one possible mechanism, tests it on entangled pairs and compares two ways a hidden distance might affect timing. [Related work](RELATED_WORK.md) maps the results to published papers and preprints, including a probability-theory proof of the main converse.
 
