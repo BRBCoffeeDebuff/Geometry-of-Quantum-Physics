@@ -38,6 +38,7 @@ Imagine a wheel that advances as light arrives. One turn and a random starting a
 | [27V · Does a holographic information bound fix a payment for one recorded bit?](window.md) | It bounds an average and presupposes quantum normalization. A retimed message can cost more energy with the same accessible information. | [A moving pulse](window-proof.md) |
 | [27W · Can a finite scan certify the first arrival?](comb.md) | A precise delay budget decides this for a candidate pure delay. Matching every field and slope can still conceal 12.5% of the energy early. | [Recovering the leading edge](comb-proof.md) |
 | [27X · Does the shape of a boundary tell us which times can interfere?](edges.md) | Even every cut spectrum in a reference experiment can miss which named pair is protected. Conditional data on the lost edge settle the question in this family. | [A missing output](edges-proof.md) |
+| [27Y · Can an encoded clock tick perfectly and still lose the phase?](ticker.md) | Independent clocks face a sharp recovery bound in this array. One joint interaction removes it. The clock rate is supplied. | [A clock between ticks](ticker-proof.md) |
 
 **Evidence.** These are conditional mathematics and synthetic tests. The [current plan](../RESEARCH_PLAN.md) separates experimental requirements from the established results. No test above establishes a universal action unit, an extra direction of time or a deviation from quantum mechanics.
 
@@ -171,6 +172,10 @@ A finite scan measures a sum of delayed waves. A lossless network can agree on e
 
 Fixed four-column arrays allow no weight changes for three symbols and a simplex of changes for four. Identical graph, perfect classical reads and even every cut spectrum of one entangled reference experiment leave open which two fixed times can interfere perfectly. The distinguishing measurement on the omitted edge is its conditional law given the label. This uses Cleve, Gottesman and Lo's scheme, the Gregoratti–Werner optimum and the correctable algebra test. It assumes ordinary quantum dynamics and probabilities. The 702 fringe calculations, all loss choices, deliberate phase failure, single planned comparison, calibration and power are linked above. No gravity or laboratory data.
 
+**27Y · 28 December 2026 UTC.** [Reader](ticker.md) · [Screen from d864714](ticker-protocol.md) · [Derivation](ticker-proof.md) · [Device and checks](ticker-test.md) · [Plot](ticker.png) · [Frozen 238c7af](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/238c7af769ef08aa234056be7188a38a55d3f720)
+
+The Eastin–Knill result and Liu–Zhou bounds precede this optimization. For the 27X four-level family an exact continuous relative phase generated independently at the outputs permits at most 75% entanglement fidelity after one erasure. A harmonic mean gives the exact initial error, with a sharp recovery envelope. A joint interaction on two outputs removes the conflict. Continuous motion through the original timing slots fails even more directly. The proposed midpoint test checks a particular path. The methods, 84 full fits, 6,545 mesh points and failures are in the test note. The frequency, time standard, state, unit of action and quantum measurement rule remain inputs.
+
 **Clean replay · 28 December 2026 UTC.** At [a2d1c9c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a2d1c9c697f4aa28586a5c12092746f3b1794331) a disposable export reproduced all 47 tables and eight figures byte for byte, including sensitivity and negative controls. Local links passed. The earlier routing verifier checked 179,200 joint rows, 24 summaries, 36 canonical cases and the four baseline file digests.
 
 **Full replay through 27I · 28 December 2026 UTC.** The [nine-study source](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1a950ae07aecd54b043d1c25b217247668ca07fe) reproduced all 52 tables and nine figures byte for byte using the new [temporary-directory verifier](verify.py). No input tables or plots were copied into the replay.
@@ -253,9 +258,11 @@ python3 -B WaveHistory/comb.py
 python3 -B WaveHistory/comb_plot.py
 python3 -B WaveHistory/edges.py
 python3 -B WaveHistory/edges_plot.py
+python3 -B WaveHistory/ticker.py
+python3 -B WaveHistory/ticker_plot.py
 git diff --stat -- WaveHistory
 ~~~
 
 The scripts rewrite only this directory's generated tables and figures. Use the same numerical libraries for byte comparisons and leave assertions enabled.
 
-**Next step.** Screen the compatibility of erasure recovery with a physical phase clock. Compare additive local generators, a joint boundary control and finite precision before interpreting the code as propagation.
+**Next step.** Screen local cyclic phase paths at a fixed endpoint. Check how much of a wave has to leave the encoding in between exact ticks. Distinguish the initial-rate comparison, worst label and average.

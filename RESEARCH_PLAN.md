@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 27Y.** Screen continuous covariance and erasure correction, including the Eastin–Knill limits. Test whether independent rotations of boundary modes can generate a logical time translation with a nontrivial generator. Compare the cost of a joint control and the sensitivity of an approximate code.
+**Current assignment — Note 27Z.** Screen the full path between two exact ticks. Compare local diagonal controls, topological phase bounds and a joint interaction. Specify the retained state, phase equivalences and loss observer. Test the role of unequal weights and the difference between worst and average.
 
 ## Progress
 
@@ -77,8 +77,9 @@
 | [27V](WaveHistory/window.md) | Does a holographic information bound fix a payment for one recorded bit? | It bounds an average and presupposes quantum normalization. A retimed message can cost more energy with the same accessible information. |
 | [27W](WaveHistory/comb.md) | Can a finite scan certify the first arrival? | A precise delay budget decides this for a candidate pure delay. Matching every field and slope can still conceal 12.5% of the energy early. |
 | [27X](WaveHistory/edges.md) | Does the shape of a boundary tell us which times can interfere? | Even every cut spectrum in a reference experiment can miss which named pair is protected. Conditional data on the lost edge settle the question in this family. |
-| [27Y](#from-a-wave-to-a-detector-record) | Can the boundary implement the physical phase clock locally? | Next |
-| [27Z onward](#from-a-wave-to-a-detector-record) | Can the same law fix the unit and recipient of a transfer? | Planned |
+| [27Y](WaveHistory/ticker.md) | Can an encoded clock tick perfectly and still lose the phase? | Independent clocks face a sharp recovery bound in this array. One joint interaction removes it. The clock rate is supplied. |
+| [27Z](#from-a-wave-to-a-detector-record) | Can a different continuous phase path avoid leaving the encoding? | Next |
+| [28 onward](#from-a-wave-to-a-detector-record) | Can the same law explain the recipient and fixed amount of an individual transfer? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -175,7 +176,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Nineteenth decision, 28 December 2026.** [The restricted boundary calculation](WaveHistory/edges.md) holds the graph and a four-column array fixed. Any surviving pair reads the classical time. Identical entanglement spectra across all cuts of a single reference state fix the optimal full-state fidelity here, yet different pairs of physical time labels retain full phase. A conditional measurement of the omitted output on calibration runs settles the issue for this family. The difference is explained by relabeling once clock assignments are released. This is a small quantum code, with all the usual probability assumptions. The geometric gain is a two-vector formula for the fringe.
 
-**Next assignment, 27Y.** A calibrated register of times still needs a physical clock. Before extending the model, screen continuous covariance and the Eastin–Knill limits on exact and approximate erasure correction. Compare a sum of local phase generators with a joint boundary interaction. Specify units, spectral ranges, the generator of time shifts, erased outputs, code performance and any auxiliary reference. Ask which premise must change before exact reconstruction and a nonzero logical clock rate can coexist. Return to the amount and recipient of a transfer only after separating these issues.
+**Twentieth decision, 28 December 2026.** [A running phase](WaveHistory/ticker.md) and a correct sequence of snapshots impose different conditions. With a specific reference-state error measure, the four-level family admits an exact calculation of the least error over independent generators. At perfect one-erasure recovery those generators cannot continuously turn a protected relative phase. A coherent interaction acting on two outputs suffices. These results assume the usual charge, clock, wave and readout rules. Adding an energy unit by convention would not derive it.
+
+**Next assignment, 27Z.** Can an alternative continuous local control avoid the midpoint failure while producing exactly the same tick? Start with phase shifters diagonal in the fixed labels. Search geometric phase bounds, optimal control, transversal gate structure and leakage. Distinguish an error in the relative phase from population outside the whole encoded subspace. Compare different paths, worst labels, averaging, sparse sampling, joint control and unequal weights. Then reassess whether these boundary ideas can address the amount of action delivered on a single event.
 
 ## Define what light could minimize
 
@@ -414,6 +417,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[27W · Recovering the leading edge](WaveHistory/comb.md)** Timing an interfering sum by its phase slope can miss both when the energy first arrives and its mean time of arrival. The proof identifies the role of an independent duration cap.
 
 **[27X · A missing output](WaveHistory/edges.md)** A classical time label survives every single erasure. The relative phase of two labels may fail. The conditional record in the lost edge determines how much phase survives in this family.
+
+**[27Y · A clock between ticks](WaveHistory/ticker.md)** At a fixed one-erasure fidelity, a sharp curve bounds the best initial phase tracking error in the four-level family. Exact independent continuous tracking requires sacrificing part of the erasure protection. A joint field can keep both.
 
 ## Decide what survives
 
