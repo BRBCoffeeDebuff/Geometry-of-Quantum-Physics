@@ -9,6 +9,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | Read the action scale studies | What to look for |
 |---|---|
 | [33A · Does a turn fix an action?](ActionScale/edge.md) | Matched charge, speed and waveform permit different energies. Quantum compactness fixes a dimensionless coefficient once quantization is supplied. |
+| [33B · Can ordering thermal clocks force one action scale?](ActionScale/order.md) | Only with an additional frequency ordering for all group sizes. The first mismatch can be too rare to see. |
 
 | Read the receiver studies | What to look for |
 |---|---|
@@ -126,11 +127,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [29Y · How well can finite energy support preserve the two times?](LoopPhase/ladder.md) | A single angle solves the best return at specified frequency exchange. Four and five energy gaps can give the same optimum. |
 | [29Z · Can the same returned wave hide different records?](LoopPhase/reader.md) | Yes. At the best return score, the reader can have 50% or 81.06% success on exactly the same signal channel. The better memory still has no perfect answers. |
 
-| Read the action scale studies | What to look for |
-|---|---|
-| [33A · Does a turn fix an action?](ActionScale/edge.md) | Matched charge, speed and waveform permit different energies. Quantum compactness fixes a dimensionless coefficient once quantization is supplied. |
-
-| Read the receiver studies | What to look for |
+| Read the recoil studies | What to look for |
 |---|---|
 | [28A · What did the detector receive?](Recoil/README.md) | [A final count](Recoil/recoil.png) need not identify what changed. |
 | [28B · Why a full receiver attracts another step](Recoil/bright.md) | Matching total transfer leaves a [different phase swing](Recoil/bright.png). |
