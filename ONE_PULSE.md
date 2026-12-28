@@ -545,6 +545,12 @@ At the very end of the first pulse, is the entire action of that pulse safe to c
 
 There is a useful causal rule. Weight every past value of the signed field by the inverse square root of its age. Square the resulting memory and integrate it with the stated normalization. At the end of this pulse the answer is 92.15% of the isolated amount. No permitted future can force it lower. As silence continues the memory fades and the cumulative amount approaches the full total. The instrument has gained information about what can no longer happen. It has not received extra power during silence.
 
+## 64. Turn the whole waveform
+
+A recorder says zero at noon for a light pulse scheduled to begin just afterward. Shift every frequency of the pulse by a quarter cycle and play the new wave. It has a long leading tail. The same recorder can already have credited **5.42%** at noon. Nobody has sent information backward in time.
+
+The [one-wire result](ActionScale/blind.md) is stronger. Under the stated continuity and bandwidth assumptions, a recorder that always ignores this turn also has to ignore the signal. Providing two independent components that rotate into each other at each instant gives a way out. Finite experimental precision gives another.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [What can be paid before the future is known?](ActionScale/credit.md) A causal memory of the signed field gives an exact guarantee. When the example light pulse ends, 92.15% of its isolated action is safe against every allowed continuation. This is a classical wave calculation.
+**Current finding** · [Can a deadline report ignore phase?](ActionScale/blind.md) On one real broadband history, exact insensitivity to a common quarter turn forces a continuous causal report to be constant. A finite experimental tolerance leaves a substantial loophole.
 
 | Read the action scale studies | What to look for |
 |---|---|
@@ -16,6 +16,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [33F · Can a sharply fixed energy change launch a signal?](ActionScale/arrival.md) | No for every branch of a local channel under the same fixed generator. An arbitrarily weak link still works given enough time. |
 | [33G · Can the action of a light pulse be a minimum?](ActionScale/boundary.md) | Yes. Extend its integrated field from a time boundary. The minimum gives the action and the conjugate gives the quarter turn. A local interval sum fails. |
 | [33H · How much can be assigned by a deadline?](ActionScale/credit.md) | The past half integral gives the sharp guarantee. Only 92.15% is safe when the sample pulse ends. The minimizing continuation can require infinite energy. |
+| [33I · Can a deadline report ignore a broadband phase turn?](ActionScale/blind.md) | Only a constant continuous report can do this on all real histories. Finite precision changes the conclusion. |
 
 | Read the receiver studies | What to look for |
 |---|---|

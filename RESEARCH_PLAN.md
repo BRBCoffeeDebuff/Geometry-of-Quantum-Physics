@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 33I.** Screen causal phase-invariant records, uniqueness from positive frequencies, relativistic localization and analytic signals. Does a finite-time functional of a real field history survive invariance under the full broadband quarter turn? Specify its domain and continuity. Check finite accuracy, energy constraints and the difference between a full trace rotation and a local rotation of two accessible channels.
+**Current assignment — Note 33J.** Screen quantitative causal phase symmetry, optimal recovery on a ball and the geometry of two subspaces. Fix a past waveform first. What is the largest causal action credit consistent with a uniform quarter-turn error and a limited input? Seek an attainable bound and identify which comparisons one can make in an experiment.
 
 ## Progress
 
@@ -201,8 +201,9 @@
 | [33F](ActionScale/arrival.md) | Can a sharply fixed energy change launch a signal? | No for every branch of a local channel under the same fixed generator. An arbitrarily weak link still works given enough time. |
 | [33G](ActionScale/boundary.md) | Can the action of a light pulse be a minimum? | Yes. Extend its integrated field from a time boundary. The minimum gives the action and the conjugate gives the quarter turn. A local interval sum fails. |
 | [33H](ActionScale/credit.md) | How much can be assigned by a deadline? | The past half integral gives the sharp guarantee. Only 92.15% is safe when the sample pulse ends. The minimizing continuation can require infinite energy. |
-| [33I](#from-a-wave-to-a-detector-record) | Can an exactly causal record ignore broadband phase? | Next |
-| [33J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [33I](ActionScale/blind.md) | Can a deadline report ignore a broadband phase turn? | Only a constant continuous report can do this on all real histories. Finite precision changes the conclusion. |
+| [33J](#from-a-wave-to-a-detector-record) | How much nearly phase-independent credit can a prescribed pulse receive? | Next |
+| [33K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -621,7 +622,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 33H.** The causal calculation and the minimum surface have the same eventual total. Keeping one past integral replaces knowledge of future data for an optimal conservative estimate. The resulting real filter is phase sensitive. A rule for integer detector outcomes is still missing.
 
-**Next assignment, 33I.** Screen causal phase-invariant records, uniqueness from positive frequencies, relativistic localization and analytic signals. Does a finite-time functional of a real field history survive invariance under the full broadband quarter turn? Specify its domain and continuity. Check finite accuracy, energy constraints and the difference between a full trace rotation and a local rotation of two accessible channels.
+**One hundred and forty-fourth decision, 28 December 2026.** [Keep the distinction between two kinds of phase](ActionScale/blind.md). A real waveform and its Hilbert transform have different pasts. Exact invariance kills any continuous causal statistic. Even a strict action budget does not remove the obstruction. Approximate invariance on a budget can hide full response on a changing target.
+
+**Simplicity check after 33I.** One real function plus its known transform adds no independent coordinates. Exact phase blindness and a finite deadline cost all nonconstant continuous predictions on the unrestricted histories. Two pointwise channels or a narrow range of allowed pulses changes the data model. The ordinary Hilbert transform already explains the effect.
+
+**Next assignment, 33J.** Screen quantitative causal phase symmetry, optimal recovery on a ball and the geometry of two subspaces. Fix a past waveform first. What is the largest causal action credit consistent with a uniform quarter-turn error and a limited input? Seek an attainable bound and identify which comparisons one can make in an experiment.
 
 ## Define what light could minimize
 
@@ -1108,6 +1113,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[33G · A boundary in time](ActionScale/boundary.md)** · A minimum and phase quadrature describe the action of a complete history. The sign of a later pulse matters. The depth variable is a mathematical scale.
 
 **[33H · Safe action by a deadline](ActionScale/credit.md)** · A causal half integral settles the minimum-continuation question. The limit depends on which futures are allowed. This is a continuous accounting result.
+
+**[33I · The phase at noon](ActionScale/blind.md)** fixes the input convention for any causal detector claim. A change of time origin, a pointwise pair rotation and a common broadband phase shift have different operational meanings.
 
 ## Decide what survives
 
