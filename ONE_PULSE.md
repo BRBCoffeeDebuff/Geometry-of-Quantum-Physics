@@ -1,6 +1,6 @@
 # One pulse, two possible times, one detector record
 
-[Research plan](RESEARCH_PLAN.md) · [All studies](README.md) · [Phase and energy](LoopPhase/README.md) · [Absorption](Absorption/README.md) · [What the pad kept](Retention/README.md)
+[Research plan](RESEARCH_PLAN.md) · [All studies](README.md) · [Phase and energy](LoopPhase/README.md) · [Absorption](Absorption/README.md) · [What the pad kept](Retention/README.md) · [Receiver tests](Receivers/README.md)
 
 Imagine a pulse that can reach an apparatus early or late. A recording surface may keep a trace of its arrival. A controlled delay then brings the two alternatives together. One detector lights up when the waves reinforce each other, the other when their relative sign is reversed.
 
@@ -344,6 +344,20 @@ Close a shutter at random for 80% of time slots. In a separate experiment reduce
 If a classical field gives independent chances to trigger a counter, silence falls exponentially with exposure. Every possible classical brightness pattern gives two quiet rates. Mixing patterns draws straight lines between those points. This [shaded region](Retention/region.md) puts an 85.23% lower limit on shutter silence given 84% silence after uniform dimming in four slots. A single photon predicts 84% for both.
 
 Now change the detector. Let a full pulse reach a uniformly random firing threshold, and a fifth of a pulse reach it one time in five. Send a full pulse on 80% of launches. We have both 84% rates again. Resolving this ambiguity means testing what the detector does, including how different pieces of a recording surface work together.
+
+## 36. Ask two stations out of four
+
+Split the pulse. Send the halves to two stations chosen at random. Imagine each station has an answer ready for the same half pulse, whichever other station was chosen. Even with shared noise there can be no more than four disagreeing pairs among six. A [drawing of all possible records](Receivers/pair.md) goes further. In one example a model relying on a mark of the arm would have to let 55.82% of the potential answers change when the same station receives the other arm. Every station's observed rate can still look perfectly ordinary.
+
+## 37. What can one half of the wave reveal?
+
+Each arm now goes through its own independently randomized filter. If two possible brightness ranges overlap over four fifths of their width on a logarithmic scale, any local yes-or-no test has limited power to identify the arm. Provided there is no other clue, the [maximum remains four out of six](Receivers/blur.md). Sharing the random setting breaks the argument. A detector can divide the scale into alternating stripes so the two flashes always land on opposite colors.
+
+## 38. Put the double reports back into the calculation
+
+What if the two receivers get a small clue about **which other station** was chosen? Imagine two stations inclined to flash and two to stay quiet. Opposite types already disagree. Pairs of the same type get slightly dimmer light, giving each a one-in-five chance to switch its answer. [This classical strategy](Receivers/partner.md) gives a single report on 77.33% of launches. The photon source in our example predicts 73.78%. A high rate alone misleads us.
+
+Now count a point for one report and subtract one for a double. The best ordinary wave strategy in this model scores .660, against .735 predicted for the photon source. The reason is visible in the failures. The classical strategy makes two stations light together on 11.33% of launches, the specified photon mixture on only .29%. The conditional gap tests a model of the light and receivers. The amount of energy left in either station needs a separate measurement.
 
 ## What the geometry has earned
 

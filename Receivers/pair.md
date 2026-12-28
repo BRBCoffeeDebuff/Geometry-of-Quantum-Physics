@@ -42,3 +42,5 @@ This removes the need for a Poisson response, identical counters or independent 
 ## Earlier project result located during the cross-check
 
 [30N, “When doubles are possible”](../Absorption/locality-proof.md#when-doubles-are-possible), already gives the random-pair construction and both the disagreement and penalized ceilings. That earlier study also contains the stronger all-split efficiency result. The part isolated here is the minimum cost of changing a response **between the two arm roles** from the separate frequencies of misses and doubles. It excludes a message about the other address. The original literature checkpoint missed this internal overlap, found on a later comparison with [30O](../Absorption/shuffle.md).
+
+**Follow-up.** [32B](blur.md) quantifies a private optical change and [32C](partner.md) shows why a partner clue must be addressed separately.

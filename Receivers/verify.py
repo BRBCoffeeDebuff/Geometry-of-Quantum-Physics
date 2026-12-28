@@ -25,7 +25,8 @@ def main():
         for src in ROOT.glob("*.py"):
             shutil.copyfile(src, dest/src.name)
         for script in ("pair.py", "pair_plot.py",
-                       "blur.py", "blur_plot.py"):
+                       "blur.py", "blur_plot.py",
+                       "partner.py", "partner_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

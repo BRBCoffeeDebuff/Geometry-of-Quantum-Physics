@@ -46,3 +46,5 @@ A visible switch, a polarization mark or even a fine finite list of loss setting
 ## Important restriction from the earlier receiver work
 
 [30O, “First bound from overlap”](../Absorption/shuffle-proof.md#first-bound-from-overlap), already gives this random optical operation in multiple modes. [30P](../Absorption/noise.md) checks additive noise. The internal overlap was located during the later comparison with 32A. The interval construction, mode assumptions, loss moments and failure of finite controls are prior within this project. The distinct step here is the **arm-only ceiling**. Each station has two possible local laws across all choices of partner. The [earlier apparatus](../Absorption/shuffle.md) also allows the law at a station to vary with **which other station** received light. Do not use the plateau for that larger model.
+
+**Follow-up.** [32C](partner.md) breaks the single-report cutoff for that larger model. Its direct classical example reaches 77.33%. Counting doubles against the score restores a conditional separation.

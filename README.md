@@ -4,12 +4,13 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Blurred arm information](Receivers/blur.md) With independent private optical controls the four-station ceiling can tolerate a difference between two arms. A clue to the partner station requires a separate check against [30O](Absorption/shuffle.md).
+**Current finding** · [Keep the double reports](Receivers/partner.md) A clue about the partner station breaks the singles test. Subtracting doubles gives a conditional classical ceiling of .660 versus .735 predicted for the photon mixture. These results are calculations and simulations.
 
 | Read the receiver studies | What to look for |
 |---|---|
 | [32A · Can two random receivers check a common wave?](Receivers/pair.md) | The reference misses and doubles force at least 55.82% role-dependent answers in a classical table. Equal marginals can hide them. |
 | [32B · Can random loss hide an arm difference?](Receivers/blur.md) | For four stations the ceiling stays at two thirds through 50% input distinguishability with independent private controls. Partner clues are excluded. |
+| [32C · Does a clue about the partner matter?](Receivers/partner.md) | It breaks the singles cutoff. Subtracting doubles restores a conditional .660 classical ceiling versus .735 predicted for the photon mixture. |
 
 | Read the retention studies | What to look for |
 |---|---|
