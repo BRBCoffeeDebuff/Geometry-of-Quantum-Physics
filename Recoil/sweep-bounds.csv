@@ -1,0 +1,13 @@
+quantity,bound,units_in_1e-9
+tail0,upper,12210020737
+tail1,upper,13418785710
+tail2,upper,14293823844
+error0,upper,170680
+error1,upper,990092
+error2,upper,5468750
+B_start,lower,2750000000
+B_end,upper,4062500000
+B_phase_margin,lower,295735376
+C_start,lower,8562500000
+C_end,upper,12984375000
+C_phase_margin,lower,151365458

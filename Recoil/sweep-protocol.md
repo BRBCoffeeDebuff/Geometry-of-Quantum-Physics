@@ -48,3 +48,18 @@ m4195  adiabatic passage micromaser atoms sequential cavity memory chirped "two-
 m4196  geometric bounds transition probability nonadiabatic quantum search adiabatic algorithm fixed point two level bound error integrated derivative coupling angle schedule Dalzell Yoder
 m4197  real Cayley Klein parameter even coupling odd detuning proof Vitanov time reversal 2026 symmetric composite pulses
 ~~~
+
+## Quantitative follow-up after the exact exclusion
+
+The first enclosure narrowed the last duration to [8.5625,12.984375] and the exact-cancellation second duration to [2.75,4.0625]. Signs in those cells forbid cancellation with a positive score. This motivated asking for a robust bound in terms of the larger of the two measured pair trace distances to the dephased output. The proposed strengthening is exploratory and uses no observed data.
+
+[Peng et al.](https://doi.org/10.1103/PhysRevA.77.052107), PRA 2008, [Eqs. (2)–(4)](https://arxiv.org/abs/0811.2907), study complementarity in pure three-qubit systems. [Liu et al.](https://doi.org/10.1103/PhysRevA.111.062215), PRA 2025, [Proposition 1](https://arxiv.org/abs/2404.14323), compare classical information and coherence through discrimination. The proposed inequality instead bounds a particular mixed three-register witness by phase sensitivity of two marginals, restricted to the driven family. The resonant counterexample prohibits such a bound on all states. The expanded second-pulse interval was probed using the first run's saved data, after this further search. Retain both exact and quantitative checks. For the practical comparison test one score and four Cartesian pair readings simultaneously, allow independent calibration bias on all five, and specify a minimum resolvable gap.
+
+
+~~~text
+m4198  robust bound genuine tripartite entanglement witness by pair coherence trace distance approximate marginal compatibility sequential quantum emission pulses cavity higher order correlations
+m4199  quantitative tradeoff three-qubit coherence visibility two-qubit fringe concurrence tripartite superselection W anti-W dephasing energy conserving amplitudes
+m4200  Jaynes Cummings chirped coupling two-body coherence visibility upper bounds multipartite entanglement micromaser density matrices three atom number dependent
+m4201  positive witness trace norm marginal lower bound pair distinguishability collective coherence linear bound biseparable two body phase energy conserving three qubits fixed chirp
+m4202  quantum resource theory coherence correlated coherence pairwise trade-off genuine tripartite coherence marginal trace distance interferometry path distinguishability dephasing
+~~~
