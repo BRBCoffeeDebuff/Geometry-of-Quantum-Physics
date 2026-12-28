@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 29F.** Screen coherent subtraction, multi-arm interferometry, holographic mode projections and linear combinations of unitary operations. Can a direct measurement of the residual replace the expensive reconstruction in [29E](LoopPhase/reach.md)? Count the reference, branch phases, losses and alignment. Compare to improved separate overlap estimates for the same confidence target, then reassess what these tests explain about one deposit.
+**Current assignment — Note 29G.** Screen equilibrium reweighting, coarse thermometry and energy calibration. Can two thermal preparations and a mean energy fix individual payments on the [29A clock](LoopPhase/loop.md)? Test the distinction between the energy governing preparation and the number later reported, with hidden apparatus energy and finite errors.
 
 ## Progress
 
@@ -94,8 +94,9 @@
 | [29C](LoopPhase/coherent.md) | How much does keeping the phase change the answer? | Sharp error bounds depend on the number of labels. A third report changes even the two-level case. |
 | [29D](LoopPhase/order.md) | Can the area law be inferred from one wave? | Yes for continuous additive unitary controls with perfect contrast everywhere. Integer steps can completely miss a ripple. |
 | [29E](LoopPhase/reach.md) | What does the closest combination of earlier waves predict? | Its squared mismatch is the sharp upper limit on the next dark fraction after perfect finite calibration. Every smaller value is possible. |
-| [29F](#from-a-wave-to-a-detector-record) | Can a boundary measurement test the distance directly? | Next |
-| [29G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [29F](LoopPhase/null.md) | Can the distance be measured by subtraction? | Two power readings bound it with full collection. A single holographic mode can miss the entire residual. |
+| [29G](#from-a-wave-to-a-detector-record) | Can equilibrium rule out fluctuating payments? | Next |
+| [29H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -232,7 +233,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 29E.** One area slope replaces a model of every pulse when the group and visibility assumptions are given. A finite distance calculation compresses an unknown apparatus to a few overlaps. Neither explanation improves on ordinary wave mechanics for a specified device. The energy calibration still needs a separate balance, a trusted clock and a rule for the readings. The next useful boundary experiment has to reduce the actual cost of learning something. After this comparison return to the origin of one transfer.
 
-**Next assignment, 29F.** Screen coherent subtraction, multi-arm interferometry, holographic mode projections and linear combinations of unitary operations. Can a direct measurement of the residual replace the expensive reconstruction in [29E](LoopPhase/reach.md)? Count the reference, branch phases, losses and alignment. Compare to improved separate overlap estimates for the same confidence target, then reassess what these tests explain about one deposit.
+**Thirty-seventh decision, 28 December 2026.** [Direct optical check](LoopPhase/null.md) saves trials at high precision. One blocked-arm reading takes the place of phase reconstruction. Unknown scalar phases are acceptable. Hidden spatial transformations break the inference. Return to individual energy readings.
+
+**Next assignment, 29G.** Screen equilibrium reweighting, coarse thermometry and energy calibration. Can two thermal preparations and a mean energy fix individual payments on the [29A clock](LoopPhase/loop.md)? Test the distinction between the energy governing preparation and the number later reported, with hidden apparatus energy and finite errors.
 
 ## Define what light could minimize
 
@@ -505,6 +508,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[29D · One prepared wave](LoopPhase/order.md)** · A loop returning two overlapping waves cannot give them different phases. This forces a single area slope from perfect order contrast with additive axes. An integer grid alone lets a periodic distortion pass.
 
 **[29E · A distance with an operational meaning](LoopPhase/reach.md)** · The smallest squared error in combining earlier shifted waves is exactly the greatest possible next dark probability. Perfect local fringes extend globally with analytic return amplitudes, while arbitrarily close local agreement need not extrapolate uniformly.
+
+**[29F · Direct optical subtraction](LoopPhase/null.md)** · The last path alone normalizes the residual. A camera seeing only one mode can report perfect cancellation even though a later order test fails completely.
 
 ## Decide what survives
 

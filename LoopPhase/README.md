@@ -64,3 +64,13 @@ Run <code>python3 -B LoopPhase/order.py</code> and <code>python3 -B LoopPhase/or
 Neeb Theorem 5.2 supplies exact analytic continuation of the two return orbits. Almost perfect scans can fail at distant shifts. For a finite grid with exact order agreement, the ordinary linear prediction variance (Bingham, Durbin–Levinson recursion) is the sharp largest possible next dark fraction. Two explicit continuous pulse groups attain every intermediate value. Three half steps with Gaussian overlaps allow 0 to 4.5923%. The conservative noisy comparison with 30% needs 292 million heralds including calibration. No inference of one outcome or fixed action. Next test whether measuring the difference field directly can reduce this cost.
 
 Run <code>python3 -B LoopPhase/reach.py</code>, <code>python3 -B LoopPhase/reach_precision.py</code> and <code>python3 -B LoopPhase/reach_plot.py</code>. Seeds 291205 and 291206, tolerance $10^{-9}$. Absolute error below $4.3\times10^{-14}$ in the independent Gaussian check resolved 16 ill-conditioned cases. Retain the original failures. Isolated replay of the series reproduced 22 tables and five plots.
+
+## 29F · Subtract before counting
+
+28 December 2026 UTC · [Source c8c61d4](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c8c61d461b2ce861db47e46a19474beea622a406) · [Frozen comparison 3a721c2](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3a721c2b040b2854905c434211526f88fe68390e) · [Closest result and search log](null-protocol.md) · [Finding, derivation and test](null.md) · [Data](null-data.csv) · [Solver](null.py) · [Plot](null_plot.py)
+
+[Proof](null-proof.md) · [Counterexamples](null-fail.csv) · [Random tests](null-random.csv) · [Count design](null_cost.py) · [Gates](null-cost.csv) · [Systematics](null-summary.csv)
+
+Guyon et al. Eq. (2) and the linear combination method of Childs and Wiebe supply the optics. The power relative to the last path alone bounds the squared residual, even with unknown scalar weights. Full collection is essential. At .00005 absolute hit-rate bias the planned direct test needs 1.44 million heralds versus 11.75 million for the best of eight separate-overlap designs. At .00015 the ranking reverses. Excludes prior detector characterization. Nothing fixes the energy of an individual event. Next examine an independent equilibrium constraint.
+
+Run <code>python3 -B LoopPhase/null_cost.py</code>, <code>python3 -B LoopPhase/null.py</code> and <code>python3 -B LoopPhase/null_plot.py</code>. Seed 2912061, tolerance $10^{-9}$. Isolated replay reproduced 27 tables and six plots.

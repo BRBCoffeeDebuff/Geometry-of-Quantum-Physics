@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A distance that predicts a limit](LoopPhase/reach.md). After a finite set of perfect checks, the closest combination of earlier waves gives the largest possible dark fraction at the next step. In one example that is 4.59%. Every smaller reading is compatible with the same data. The [amount of action](LoopPhase/loop.md) remains a separate question.
+**Current finding** · [Optical subtraction](LoopPhase/null.md) can measure a bound on the next interference signal with two power readings. The savings depend on alignment and detector bias. A single dark pixel can miss the entire difference. The [amount of action](LoopPhase/loop.md) remains a separate question.
 
 | Read the phase and energy studies | What to look for |
 |---|---|
@@ -13,6 +13,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [29C · How much does keeping the phase change the answer?](LoopPhase/coherent.md) | Sharp error bounds depend on the number of labels. A third report changes even the two-level case. |
 | [29D · Can the area law be inferred from one wave?](LoopPhase/order.md) | Yes for continuous additive unitary controls with perfect contrast everywhere. Integer steps can completely miss a ripple. |
 | [29E · What does the closest combination of earlier waves predict?](LoopPhase/reach.md) | Its squared mismatch is the sharp upper limit on the next dark fraction after perfect finite calibration. Every smaller value is possible. |
+| [29F · Can the distance be measured by subtraction?](LoopPhase/null.md) | Two power readings bound it with full collection. A single holographic mode can miss the entire residual. |
 
 | Read the receiver studies | What to look for |
 |---|---|
