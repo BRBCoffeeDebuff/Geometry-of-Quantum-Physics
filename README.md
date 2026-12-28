@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Three marks expose a missing assumption](LoopPhase/distance.md) · The total angle between two records cannot in general tell us how many independent patches made them. A continuous loss of interference that depends only on that angle cannot also multiply over every independent patch.
+**Current finding** · [How soon could a surface know the exact arrival time?](LoopPhase/when.md) · In an eight-time model the dimmest output receives 1.373% of the wave, so at most 10.98% of launches can already have a perfect time label. Random phase shifts give the same wave with no label.
 
 | Read the phase and energy studies | What to look for |
 |---|---|
@@ -27,6 +27,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [29Q · Can every pair look independent?](LoopPhase/votes.md) | Yes. At eight readers the same pair probabilities allow 53.125% and 66.667% bright returns. Pairwise independence still guarantees the group limit. |
 | [29R · Can a failed reversal date an outcome?](LoopPhase/patch.md) | With one patch missing, even identical raw waves and pairwise recovery limits permit 71.875% or 78.738% bright. A random phase can imitate an early choice. |
 | [29S · Can total mark distance set a continuous choice rate?](LoopPhase/distance.md) | If the same law must multiply on independent patches, three marks force trivial attenuation. Random phase noise realizes the surviving common laws. |
+| [29T · How soon can a clock report an exact time?](LoopPhase/when.md) | A dim Fourier output bounds the exact record fraction. Keeping unresolved amplitudes can reach the bound at every scheduled inspection. The same wave permits no report. |
 
 | Read the receiver studies | What to look for |
 |---|---|
