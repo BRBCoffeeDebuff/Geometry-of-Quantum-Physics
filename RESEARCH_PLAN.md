@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 29M.** Screen multipath complementarity, minimum-error discrimination, cyclic phase uncertainty and wave-particle duality. Keep [29L](LoopPhase/overlap.md) population preservation. How accurately could a separate observer identify a uniformly chosen arrival from the auxiliary system alone, given just the measured mean error on neighboring pairs? Find the sharp curve without assuming symmetric records. Separate actual which-time storage from phase drift and test one way the inference fails.
+**Current assignment — Note 29N.** Screen quantum Darwinism, spectrum broadcast structure, redundant records and information disturbance. In [29M](LoopPhase/arrival.md) can two separated fragments each attain the one-observer limit? Compare copying a common noisy label with conditionally independent physical registrations. Allow nonuniform errors, use a common channel, count lost trials and identify a joint test that could separate these cases without assuming when the record was selected.
 
 ## Progress
 
@@ -101,8 +101,9 @@
 | [29J](LoopPhase/memory.md) | Can a blank detector check its own reversal? | Two devices can agree on every flag and mean while one hides every transfer. A random reverse bit separates them. |
 | [29K](LoopPhase/reverse.md) | How much of a wave must be reversed? | The largest disjoint coherent group sets a sharp one-use cost. A joint final reading can bypass reversal for the payment test. |
 | [29L](LoopPhase/overlap.md) | Can a boundary preserve nearby phases and reverse distant ones? | Yes. For 32 arrival times, .961% neighboring error allows a complete fringe reversal half a turn away. |
-| [29M](#from-a-wave-to-a-detector-record) | How well could the recording surface reveal one arrival time? | Next |
-| [29N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [29M](LoopPhase/arrival.md) | How well could the recording surface reveal one arrival? | At 1% neighboring error, at most 19.96% of 32 uniform arrivals can be guessed from a separate record. The same error allows a blind guess. |
+| [29N](#from-a-wave-to-a-detector-record) | Do two independent witnesses cost more phase coherence? | Next |
+| [29O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -257,7 +258,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 29L.** A circle of directions gives a short, useful picture of phase loss on a recording surface. A single measured contradiction can simplify the conditional detector test. Neither uses a shortest route for light. The reversal circuit adds an entangled probe and a joint readout. A single recorded outcome, its probability law and an action scale are still assumed. Return to the information that an actual record of an arrival would require.
 
-**Next assignment, 29M.** Screen multipath complementarity, minimum-error discrimination, cyclic phase uncertainty and wave-particle duality. Keep [29L](LoopPhase/overlap.md) population preservation. How accurately could a separate observer identify a uniformly chosen arrival from the auxiliary system alone, given just the measured mean error on neighboring pairs? Find the sharp curve without assuming symmetric records. Separate actual which-time storage from phase drift and test one way the inference fails.
+**Forty-fourth decision, 28 December 2026.** [A time record](LoopPhase/arrival.md) has a sharp guessing limit that survives loss when every launch counts. The optimal mark adds both circular directions. The one-exponential minimum-distance form fails in four or more bins. Neither shape fixes the actual detector history.
+
+**Next assignment, 29N.** Screen quantum Darwinism, spectrum broadcast structure, redundant records and information disturbance. In [29M](LoopPhase/arrival.md) can two separated fragments each attain the one-observer limit? Compare copying a common noisy label with conditionally independent physical registrations. Allow nonuniform errors, use a common channel, count lost trials and identify a joint test that could separate these cases without assuming when the record was selected.
 
 ## Define what light could minimize
 
@@ -544,6 +547,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[29K · Wave or average?](LoopPhase/reverse.md)** · A single call to an unknown forward device can simulate a scaled reverse wave or check a thermal mean. The two costs differ. The restricted detector example can often be settled from a single forbidden output category.
 
 **[29L · Local fringes and a whole clock](LoopPhase/overlap.md)** · A hidden ramp can reverse a distant fringe. The sharp circle bound concerns phases. The cost of simulating reversal depends on whether the pair is known. Neither result establishes a hidden route or a unique event.
+
+**[29M · A separate timestamp](LoopPhase/arrival.md)** · The best guessing rate from the rest of the apparatus is bounded by squared distances between neighboring wave records. A one-parameter two-direction shape attains the bound. The test assumes the quantum rule for reading a marker and cannot tell whether any particular observer actually read one.
 
 ## Decide what survives
 

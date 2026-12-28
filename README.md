@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Nearby fringes can hide a complete reversal](LoopPhase/overlap.md). A recording surface with 32 arrival times can give just 0.961% wrong-port signal between neighbors and 100% halfway around the clock. A simple phase ramp explains the effect within ordinary wave mechanics.
+**Current finding** · [How well could the surface remember an arrival?](LoopPhase/arrival.md) With 32 equally likely slots and 1% mean neighboring error, a separate record permits at most 19.96% correct guesses. An ordinary phase change gives the same error with no useful record. The test includes missed arrivals.
 
 | Read the phase and energy studies | What to look for |
 |---|---|
@@ -20,6 +20,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [29J · Can a blank detector check its own reversal?](LoopPhase/memory.md) | Two devices can agree on every flag and mean while one hides every transfer. A random reverse bit separates them. |
 | [29K · How much of a wave must be reversed?](LoopPhase/reverse.md) | The largest disjoint coherent group sets a sharp one-use cost. A joint final reading can bypass reversal for the payment test. |
 | [29L · Can a boundary preserve nearby phases and reverse distant ones?](LoopPhase/overlap.md) | Yes. For 32 arrival times, .961% neighboring error allows a complete fringe reversal half a turn away. |
+| [29M · How well could the recording surface reveal one arrival?](LoopPhase/arrival.md) | At 1% neighboring error, at most 19.96% of 32 uniform arrivals can be guessed from a separate record. The same error allows a blind guess. |
 
 | Read the receiver studies | What to look for |
 |---|---|
