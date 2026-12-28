@@ -285,7 +285,35 @@ Stay with a single deflected ray. A surface observer can prepare a straight-line
 
 To see the limit, build a box with four unobserved paths whose responses have the prescribed weights. A photon going through this network can produce every recorded polarization probability of the electron calculation, even when a partner stays outside. Recoil and missing energy are different measurements. This is one sense in which measurements on a surface can characterize a process yet leave its physical realization unsettled.
 
-We have been comparing individual frequencies. A pulse offers another way to look inside. Comparing its frequencies against one another can make a relative delay observable. The [next assignment](RESEARCH_PLAN.md) asks whether those extra data could separate travel time from time spent in storage.
+We have been comparing individual frequencies. A pulse offers another way to look inside. Comparing its frequencies against one another can make a relative delay observable. This still leaves the question of whether a measured delay was spent in travel or in storage.
+
+## 27. Can two clocks disagree about the fastest box?
+
+Two boxes have the same transmission and polarization response at every separate color. Give them one short flash. In both, 20% emerges at 5 nanoseconds, 40% at 6, 20% at 7 and 20% never registers. Now send **two** flashes one nanosecond apart, sharing the same energy. At 6 nanoseconds the first box gives 50% and the second gives 10%. Reverse the second flash and they exchange places.
+
+The single flash reveals the lengths of the arrows emerging at each time. It leaves out how well the arrow from one time lines up with the arrow from the next. A [coherent pair](Retention/echo.md) brings them together. The conventional calculation adds two amplitudes at each time. One shortest-route label loses the information needed for that sum.
+
+## 28. What could light minimize?
+
+Suppose a surface measures transmission at every frequency. Now allow the single-flash histogram to vary. For a pulse with a given beginning, imagine changing all its later parts on paper. The energy already outside cannot be taken back. Even the smallest total you can achieve bounds what could already have emerged.
+
+This is a distance in the space of waveforms. [One device can reach the limit](Retention/early.md) in our model. A second device can keep the whole spectrum and release only half as much immediately. Knowing [eight separate colors](Retention/colors.md), even perfectly, can be much less informative. At eight frequencies a loop can cancel a steady wave completely, yet 98% of a short flash comes through before anything in the loop can cancel it.
+
+## 29. What can we learn before the experiment ends?
+
+In one device, changing the relative sign of two equal pulses changes total transmission from 80% to 20%. This forces [over 27% of a single flash](Retention/pairs.md) to come through later. It takes some mathematics and a bound on gain at every frequency to get that number.
+
+Here is an easier test in another device. Put 80% of the energy in the first pulse and 20% in the second. By the end of the second tick, the rejected exit has already returned 80% of the total. At most 20% of the total could have passed straight through. Since only the first pulse could have contributed immediately, its prompt share is at most 20 divided by 80, or a quarter.
+
+[Three boxes](Retention/reject.md) agree on **every** early measurement at that rejected exit and pass 25%, 9% and zero respectively in the first tick. A boundary can tell us something exact about a limit while leaving the actual timing open.
+
+## 30. Can we explain why one third of a packet gives one third of the reports?
+
+An energy fraction and a probability describe different measurements. Imagine a detector with one report somewhere in a packet. Assume that changing the later wave cannot change an earlier record, exchanging two whole blocks preserves each block's chance, and after silence through half the weight the remaining packet behaves like a scaled-up fresh one.
+
+Send three pulses with weights one third, one half and one sixth. The last is a smaller copy of the first. Call the unknown chance of the first pulse $p$. Move that pulse to the end by exchanging it with the other two together. Its chance is still $p$. Now the half pulse comes first. It gets half the chance because two identical halves would be interchangeable. If it goes by quietly, the smaller copy is first in the remaining wave. Scaled up, it is identical to the original first pulse, so it has chance $p$ among the remaining half of trials.
+
+The total is $1/2+p/2+p=1$. Thus $p=1/3$. The [full proof and two failed substitutes](Retention/silent.md) show why the assumptions matter. The standard projection rule gives the same result in one step. This explanation makes some of its physical requirements visible. It still needs an instrument that makes one record.
 
 ## What the geometry has earned
 
@@ -295,6 +323,8 @@ We have been comparing individual frequencies. A pulse offers another way to loo
 | What could the surface distinguish? | Measure overlaps. For many readers, [count groups](LoopPhase/many.md) | A fixed recording interaction, readout and conditions on correlations |
 | How many arrivals can it read without mistakes? | Add phase arrows at [each matched total](Absorption/span.md) | An initial clock, pulse spectrum, accessible residual energies and a stationary reader |
 | What can a surface reconstruct? | Compare [two families of paths](Retention/lens.md) or [count polarization responses](Retention/surface.md) | A matter model and allowed probes. Even a complete optical transformation can have several implementations |
+| How soon can the wave emerge? | [Divide the unspent energy by the early input share](Retention/reject.md) | Passivity, causality and disjoint exits. A limit leaves different responses possible |
+| When does a report occur? | [Restart after a silent half](Retention/silent.md) | One report, causal preparation, block exchange and a fresh-start law |
 | How often does a port win? | Compare one uniform share with p | The origin of p and a physical source of the distribution |
 | Can both lamps report? | Given one excitation and silent local vacuum, [both cannot](Absorption/lamps.md) | Input number, local response and the quantum probability law |
 | What can paired field samples reveal? | [Undo the splitter](Absorption/unit.md) and check the shapes of both distributions | A calibrated projection law and the oscillator model for number inference |
