@@ -1,0 +1,11 @@
+case,preparation,score,pass_threshold
+straight,independent,-6.938893903907e-18,True
+straight,hot_copy,-0.01761984930697,True
+straight,same_label,0.25,False
+straight,thermal_double,0.25,False
+straight,shared_10pct,0.025,False
+cross,independent,0.008888888888889,False
+cross,hot_copy,-0.009994388184574,True
+cross,same_label,0.25,False
+cross,thermal_double,0.25,False
+cross,shared_10pct,0.033,False

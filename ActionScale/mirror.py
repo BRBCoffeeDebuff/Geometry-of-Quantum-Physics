@@ -23,8 +23,8 @@ def pair(energy,T,beta,d=1.,path_phase=0.,visibility=1.,wrong=False):
     rho/=np.trace(rho)
     psi=np.sqrt(rho).ravel()
     b=exp(-beta*d/2)
-    l=np.kron(T,np.eye(4))@psi
-    r=np.kron(np.eye(4),T.conj().T if wrong else T.T)@psi
+    l=np.kron(T,np.eye(len(T)))@psi
+    r=np.kron(np.eye(len(T)),T.conj().T if wrong else T.T)@psi
     a=np.vdot(l,l).real
     e=np.vdot(r,r).real
     dark=bright=0.

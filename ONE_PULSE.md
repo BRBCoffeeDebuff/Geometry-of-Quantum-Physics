@@ -515,6 +515,12 @@ Draw two low doors at energies 0 and .5. Draw two high doors at 1 and 1.5. Conne
 
 One independent measurement of the mean upward transfer reveals the difference. Alternatively [compare two ways of changing a correlated pair](ActionScale/mirror.md). With the correct balance, waves from the straight routes cancel at one exit. The crossed routes leave a trace. This uses a thermal state construction from holography. Its two sides are copies of a system. Nothing about the calculation requires two physical times.
 
+## 59. Trade copies
+
+Make two independent thermal samples. Exchange them before a trial change and compare with exchanging them afterwards. The [three signed averages](ActionScale/swap.md) tell whether a low state is paired with an upper state of the expected thermal weight.
+
+This removes the need to keep a fixed phase between the two preparations. But include a completely unrelated label, equally likely to be any of four colors, in the exchange and the signal shrinks by four. How much of the device must really be included?
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

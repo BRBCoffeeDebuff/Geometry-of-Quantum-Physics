@@ -40,3 +40,11 @@ Run order.py and order_plot.py. [Microscopic strings](order-check.csv) through t
 [Proof and counterexample](mirror-proof.md). The energy match used before the Kennard–Stepanov Eq. (3) cannot be recovered from two rates alone. A crossed four-state map changes every gap while leaving both curves invariant. A reciprocal mean check uses Jensen. Cottrell et al. Eqs. (2.1)–(2.5) motivate a two-copy interference null for the same gap.
 
 Run mirror.py and mirror_plot.py. [Matrices and transition sums](mirror-check.csv) checked within $10^{-11}$. [Multinomial records](mirror-test.csv) seed 3303001, 263 dark successes in 65,536 attempts reject under .001 total bias. Lost contrast and a phase offset each mimic a split. Independent copies and a calibrated purification are different resources. Next try the comparison without a purification.
+
+## 33D · Two independent thermal samples
+
+28 December 2026 UTC · [Source 3e90029](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3e90029f48d04feaead251aa809c00d3cb5ccd0b) · [Frozen comparison 4b6d732](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4b6d732fcb547d727c6c05f96029f030c90a85fb) · [Closest result and search log](swap-protocol.md) · [Finding, derivation and test](swap.md) · [Data](swap-data.csv) · [Solver](swap.py) · [Plot](swap_plot.py)
+
+[Proof](swap-proof.md). Ekert et al. Eq. (2) and Huggins et al. Eq. (2) supply the trace techniques. A three-term gap test works without a purification. All [single-sample words](swap-words.csv) in the restricted algebra remain blind. Piani's spectator factor and [correlated controls](swap-controls.csv) expose the limitations.
+
+Run swap.py and swap_plot.py. [Projector outcomes](swap-events.csv) agree with the norm and purified calculations at $10^{-11}$. [Signed estimates](swap-test.csv) seed 3304001. Reject above .004 on the primary design with three batches of $2^{22}$ independent pairs and .0005 total bias. A four-state spectator defeats the decision. Next determine what can safely be excluded from the exchange.

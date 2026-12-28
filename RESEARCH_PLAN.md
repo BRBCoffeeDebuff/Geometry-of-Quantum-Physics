@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 33D.** Screen two independent thermal samples, swap measurements and randomized overlaps as a replacement for the coherent thermal double. Ask whether an exact null can certify every active mechanical gap for a general transition operator. Determine whether a one-copy probe can already do the job, and quantify the cost of mixed spectator states.
+**Current assignment — Note 33E.** Screen local thermal constraints and Hamiltonian learning. Does the same exact gap test work on a small region containing the transition and its direct interactions, even with a correlated exterior? Test omitted neighbors, quantum interactions and finite tolerance without assuming an isolated reduced Gibbs law.
 
 ## Progress
 
@@ -196,8 +196,9 @@
 | [33A](ActionScale/edge.md) | Does a turn fix an action? | Matched charge, speed and waveform permit different energies. Quantum compactness fixes a dimensionless coefficient once quantization is supplied. |
 | [33B](ActionScale/order.md) | Can ordering thermal clocks force one action scale? | Only with an additional frequency ordering for all group sizes. The first mismatch can be too rare to see. |
 | [33C](ActionScale/mirror.md) | Do two thermal curves fix the transfer? | Crossing two pairs changes every gap invisibly. A mean transfer or a calibrated two-copy null detects it. |
-| [33D](#from-a-wave-to-a-detector-record) | Can independent thermal samples replace the coherent pair? | Next |
-| [33E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [33D](ActionScale/swap.md) | Can independent samples check the gap? | A signed swap comparison suffices. Shared labels or unobserved spectators can spoil the inference. |
+| [33E](#from-a-wave-to-a-detector-record) | How much of a thermal system must we exchange? | Next |
+| [33F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -596,7 +597,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 33C.** The paired state shows geometrically which information is missing from the rates. A single energy balance is less demanding when possible. Neither result supplies an absolute scale or removes the assumptions of equilibrium and reciprocal coupling.
 
-**Next assignment, 33D.** Screen two independent thermal samples, swap measurements and randomized overlaps as a replacement for the coherent thermal double. Ask whether an exact null can certify every active mechanical gap for a general transition operator. Determine whether a one-copy probe can already do the job, and quantify the cost of mixed spectator states.
+**One hundred and thirty-ninth decision, 28 December 2026.** [Use independent thermal copies](ActionScale/swap.md). Three swap averages give a squared distance. Restricting controls to the original line makes all single-copy sequences blind in the example. Mixed spectators dilute the result.
+
+**Simplicity check after 33D.** The squared-distance picture gives a direct comparison without a coherent double. The measurement uses three batches and millions of pairs. Ignoring independent spectators is justified, but control over an interacting exterior is still an open cost.
+
+**Next assignment, 33E.** Screen local thermal constraints and Hamiltonian learning. Does the same exact gap test work on a small region containing the transition and its direct interactions, even with a correlated exterior? Test omitted neighbors, quantum interactions and finite tolerance without assuming an isolated reduced Gibbs law.
 
 ## Define what light could minimize
 
@@ -1073,6 +1078,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[33B · Thermal order](ActionScale/order.md)** · Complete passivity for a clock generator forces a common slope under the joint Gibbs hypothesis. Ordinary mechanical passivity alone leaves the slope undetermined.
 
 **[33C · A hidden pairing](ActionScale/mirror.md)** · Matching the totals does not pair the endpoints. The thermal double gives a squared-distance test. A reciprocal mean measurement gives a shorter proof.
+
+**[33D · Swap before or after](ActionScale/swap.md)** · Replacing a coherent pair with independent thermal copies is possible. The proposed decision is sensitive to uncontrolled correlations and loss of purity.
 
 ## Decide what survives
 
