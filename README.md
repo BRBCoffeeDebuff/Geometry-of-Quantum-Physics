@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A graded receiver still allows an interference test](Receivers/ramp.md). In a specified electron model, a single-report rate of at least 82% requires at least 9.685% opposite-output coincidences per attempted pair under the stated calibration. A larger response uncertainty can erase the bound.
+**Current finding** · [A finite set of harmonics can test an unbounded input model](Receivers/finiteband.md). A single rate of at least 82% still requires at least 9.685% opposite-output coincidences per attempted pair with the specified ring, number check and readout. This is a prediction of standard quantum theory.
 
 | Read the receiver studies | What to look for |
 |---|---|
@@ -33,6 +33,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [32W · When does one resolved quantum have a definite shape?](Receivers/purity.md) | A geometric tail is necessary for a pure single. Its best large-ring yield is 52.76%, compared with 82.85% for unrestricted counting. |
 | [32X · How pure can a nearly rate-optimal wave be?](Receivers/ratepurity.md) | At a floor of harmonic 64, singles at or above 82% imply purity below 59.13% even for mixed orbital preparations. |
 | [32Y · Can a smooth response evade the two-rate test?](Receivers/ramp.md) | An eight-step ramp with .001 weighted error still gives a 9.685% coincidence floor at 82% singles. The method fails at .010. |
+| [32Z · Can finite calibration control unseen high grades?](Receivers/finiteband.md) | Yes for this source. Count calibrated harmonics to bound all higher grades without a mean energy premise. |
 
 | Read the retention studies | What to look for |
 |---|---|

@@ -489,6 +489,14 @@ There is a [test with room for measurement error](Receivers/ratepurity.md). Miss
 
 **What changed?** A surface that retains all relevant amplitudes can give a much richer account of a wave than a single phase or a minimum distance. Which details survive the measurement changes what the next instrument can predict. We can calculate that loss of information given quantum laws. We still need those laws to assign probabilities, fix an energy unit and explain what is recorded.
 
+## 55. Listen to part of the ring
+
+How could you test a source that might occasionally send a pulse well above the range you calibrated? A pulse of high energy can make several slower waves together. Once you have already counted two slower waves, no number of additional fast waves can make the total exactly one.
+
+For [this particular electron source](Receivers/finiteband.md) the first 384 harmonics carry enough information to keep the interference bound. An example with 385 energy steps shows the danger. The instrument would register something on over 99% of launches but exactly one on only 36%. A lamp that lights once for any arrival loses the distinction.
+
+The ring argument began with electrons occupying levels and waves arriving in whole steps. Where did those steps come from?
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

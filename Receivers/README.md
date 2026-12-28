@@ -216,3 +216,11 @@ Run ratepurity.py and ratepurity_plot.py. Seed 3224000. [Rational calculation](r
 [Proof](ramp-proof.md). Degiovanni et al. Eqs. (12)–(13) and Meyer-Scott et al. Eqs. (22)–(23) give the vacuum coupling and partial trace context. The separated energy array survives independent losses, including a lost and a collected quantum of the same frequency. A weighted transmission error of .001 still allows a bound. At .010 this method gives none.
 
 Run ramp.py and ramp_plot.py. [Rational bound](ramp-certificate.csv), [binomial checks](ramp-check.csv) to $10^{-9}$, [packet tests](ramp-state.csv), [synthetic records](ramp-test.csv) seed 3225000. Reject when singles exceed .824 and coincidences fall below .09285 with .001 additional rate bias and 524,288 independent trials per estimate. This requires a tail calibration, energy cutoff or a further argument.
+
+## 32Z · Calibrate a finite band
+
+28 December 2026 UTC · [Source 7afb4f5](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/7afb4f5cb4c34ec498ffe1d197d84b8a71ccb52c) · [Frozen comparison 072d4a3](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/072d4a33388afbba19ef375f33b3c85ff5bb9cfe) · [Closest result and search log](finiteband-protocol.md) · [Finding, derivation and test](finiteband.md) · [Data](finiteband-data.csv) · [Solver](finiteband.py) · [Plot](finiteband_plot.py)
+
+[Proof](finiteband-proof.md). Ford Theorem 1.3 and Cantelli Theorem 2.1 as cited in the protocol bound high-grade counts after independent marking. The finite-band ceiling lies below the last term in the coherent purity estimate. No source energy bound is required. [A finite sample cannot bound the unrestricted mean](finiteband-outlier.csv).
+
+Run finiteband.py and finiteband_plot.py. [Certificate](finiteband-certificate.csv), [recurrence and independent cycles](finiteband-stress.csv), [calibration](finiteband-calibration.csv), [partial channels](finiteband-partial.csv). Seed 3226000, moment tolerance $10^{-9}$. Same rejection as 32Y with an additional .001 simultaneous calibration risk, assuming number resolution and uniform post-herald efficiency. Next check where the quantum action scale enters the ring itself.

@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 32Z.** Screen finite-energy continuity and source calibration. Eliminate the infinite-frequency calibration premise if possible. Given a finite measured response band, bound the unseen grade contribution to singles and coincidences. Check whether a measured mean alone can be certified from finite data without a source assumption. Then return to the physical origin of the ladder and action scale.
+**Current assignment — Note 33A.** Screen bulk and boundary accounts of a compact chiral current. Can a winding, a measured charge and timed wave propagation fix an action scale and an oscillator ladder? Compare a classical edge, a compact quantum edge and the filled sea in 32P. Vary the response coefficient and the charge normalization separately. Identify what an electrical or heat measurement would add.
 
 ## Progress
 
@@ -192,8 +192,9 @@
 | [32W](Receivers/purity.md) | When does one resolved quantum have a definite shape? | A geometric tail is necessary for a pure single. Its best large-ring yield is 52.76%, compared with 82.85% for unrestricted counting. |
 | [32X](Receivers/ratepurity.md) | How pure can a nearly rate-optimal wave be? | At a floor of harmonic 64, singles at or above 82% imply purity below 59.13% even for mixed orbital preparations. |
 | [32Y](Receivers/ramp.md) | Can a smooth response evade the two-rate test? | An eight-step ramp with .001 weighted error still gives a 9.685% coincidence floor at 82% singles. The method fails at .010. |
-| [32Z](#from-a-wave-to-a-detector-record) | Which finite calibration would make the interference test decisive? | Next |
-| [33A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [32Z](Receivers/finiteband.md) | Can finite calibration control unseen high grades? | Yes for this source. Count calibrated harmonics to bound all higher grades without a mean energy premise. |
+| [33A](#from-a-wave-to-a-detector-record) | Which part of the action unit is fixed by the boundary? | Next |
+| [33B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -576,7 +577,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **One hundred and thirty-fourth decision, 28 December 2026.** [A gradual receiver](Receivers/ramp.md) allows independent losses and the same energy argument. The all-harmonic error budget needs a physical tail guarantee. Constant unknown loss over an infinite ladder defeats this estimate.
 
-**Next assignment, 32Z.** Screen finite-energy continuity and source calibration. Eliminate the infinite-frequency calibration premise if possible. Given a finite measured response band, bound the unseen grade contribution to singles and coincidences. Check whether a measured mean alone can be certified from finite data without a source assumption. Then return to the physical origin of the ladder and action scale.
+**One hundred and thirty-fifth decision, 28 December 2026.** [Calibrate 384 harmonics](Receivers/finiteband.md). A count variance bound excludes higher grades from the maximization that limits purity. The .09685 pair floor survives. Number resolution remains essential. Sampling alone cannot certify an unrestricted mean.
+
+**Simplicity check after 32Z.** A one-sided variance estimate replaces a hypothesis about infinitely many receiver settings. The saved hypothesis concerns calibration. The apparatus still needs number resolution and nearly 158 million probes in the conservative design. Go back to the scale of a step.
+
+**Next assignment, 33A.** Screen bulk and boundary accounts of a compact chiral current. Can a winding, a measured charge and timed wave propagation fix an action scale and an oscillator ladder? Compare a classical edge, a compact quantum edge and the filled sea in 32P. Vary the response coefficient and the charge normalization separately. Identify what an electrical or heat measurement would add.
 
 ## Define what light could minimize
 
@@ -1045,6 +1050,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[32X · Measurable purity bound](Receivers/ratepurity.md)** · At a sharp floor of 64 the model predicts a coincidence floor given the single rate, even when the input orbital varies. The estimate is conservative. Shared randomness between copies can break the inference.
 
 **[32Y · Graded collection](Receivers/ramp.md)** · The visible and residual waves can share a frequency. Their joint-state table is still organized by the leftover energy. An error bound on the full response can be hard to establish.
+
+**[32Z · Finite calibration](Receivers/finiteband.md)** · A finite collection guarantee suffices for the restricted source. The model still uses the quantum ladder at every populated energy.
 
 ## Decide what survives
 
