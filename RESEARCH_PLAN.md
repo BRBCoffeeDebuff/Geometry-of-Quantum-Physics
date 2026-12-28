@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 31A.** Screen calorimetry, loss certification and energy-resolved instruments. Determine what boundary measurements can force a lower bound on energy retained by one designated pad before reset. Permit hidden outputs and continuous divisions, compare switched field and receiver trials and keep the flag separate. Attempt to fake the bound by moving energy through a hidden channel.
+**Current assignment — Note 31B.** Screen wave observability, trapped modes, passive network monitoring and finite-time energy bounds. Can a recording surface check a hidden output by waiting for every geometrical route to reach it? Start with the smallest pair of paths, include relative phase and the unrecorded port, and compare the shortest arrival with the time needed for a worst-case guarantee.
 
 ## Progress
 
@@ -141,8 +141,9 @@
 | [30X](Absorption/grid.md) | Must the reference angle be continuously random? | A finite common menu gives a uniform bound on two scores, even for unbounded energy. |
 | [30Y](Absorption/mismatch.md) | Can a tiny relative angle error fake the lower score? | Yes. Large raw readings expose this failure under a calibrated alarm law. |
 | [30Z](Absorption/unit.md) | Can the field certify one available excitation? | Over 62.6% in the target sector if four tests pass. Identical marks allow zero capture. |
-| [31A](#from-a-wave-to-a-detector-record) | What can certify payment at a detector? | Next |
-| [31B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [31A](Retention/pad.md) | How much is retained by the marked pad? | A conditional 41.7% joint guarantee. Identical readings can hide a battery or a second chamber. |
+| [31B](#from-a-wave-to-a-detector-record) | How long must a surface watch to bound hidden energy? | Next |
+| [31C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -399,7 +400,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 30Z.** [Two screens and one lamp](ONE_PULSE.md#14-what-can-two-screens-tell-us) use four real field coordinates, two measured projections per gate and one shared random angle. They require a splitter ratio, a relative phase, two gains in an independent absolute standard, a pairing clock and error budgets. The state under test is unrestricted. The forecast fixes a vacuum spare and one mixture parameter. The oscillator algebra, probability rule, passive propagation and measurement law are supplied. The geometric change of coordinates is exactly the ordinary quantum optics calculation. It exposes the information lost by ignoring a partner and removes a purity premise in the bound. A hidden output with just one capture parameter already destroys identification of the deposited energy. The boundary picture neither selects one action scale nor predicts a new observable beyond standard theory. A shortest temporal path has supplied none of these missing inputs.
 
-**Next assignment, 31A.** Screen calorimetry, loss certification and energy-resolved instruments. Determine what boundary measurements can force a lower bound on energy retained by one designated pad before reset. Permit hidden outputs and continuous divisions, compare switched field and receiver trials and keep the flag separate. Attempt to fake the bound by moving energy through a hidden channel.
+**Eighty-fourth decision, 28 December 2026.** [Checking the marked pad](Retention/pad.md) with a scalar or phase-sensitive reader can establish a joint energy probability under a calibrated low-energy response and a closed energy boundary. A perfectly reconstructed external record can fail to identify internal payments.
+
+**Next assignment, 31B.** Screen wave observability, trapped modes, passive network monitoring and finite-time energy bounds. Can a recording surface check a hidden output by waiting for every geometrical route to reach it? Start with the smallest pair of paths, include relative phase and the unrecorded port, and compare the shortest arrival with the time needed for a worst-case guarantee.
 
 ## Define what light could minimize
 
@@ -766,6 +769,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[30Y · Relative phase mismatch](Absorption/mismatch.md)** includes a counterexample and a test that retains every reading. The claimed control needs a trustworthy alarm.
 
 **[30Z · Exactly one available excitation](Absorption/unit.md)** bounds a joint occupation probability using four scores. Three receivers with identical marks retain different energies. A record of the wave alone leaves the detector coupling open.
+
+**[31A · Retained energy at the marked site](Retention/pad.md)** gives an angle bound for a meter that responds to superpositions and a simpler bound for a scalar response law. The strongest failed control produces exactly the same readings with a completely empty pad.
 
 ## Decide what survives
 

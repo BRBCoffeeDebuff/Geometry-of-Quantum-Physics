@@ -1,0 +1,26 @@
+# 31 · What remains inside a detector?
+
+[Research plan](../RESEARCH_PLAN.md) · [Project index](../README.md) · [One pulse](../ONE_PULSE.md) · [Absorption and oscillator tests](../Absorption/README.md)
+
+A recording surface may tell us which site responded and how much action was available. Certifying what the marked pad kept requires a boundary, a clock and a physical test. All data here are mathematical or simulated. No apparatus was tested.
+
+## Replay
+
+Use Python 3.12.14 with the [same pinned versions](../Absorption/requirements.txt) as the absorption studies, NumPy 2.3.5, SciPy 1.17.0 and Matplotlib 3.10.8. From the repository root in a disposable environment run
+
+~~~sh
+python3 -m venv /tmp/retention-env
+. /tmp/retention-env/bin/activate
+python3 -m pip install -r Absorption/requirements.txt
+python3 -B Retention/verify.py
+~~~
+
+The [verifier](verify.py) reproduces the studies here in a temporary directory and compares every CSV and PNG byte. Graphics can differ with fonts or rendering libraries. Direct script runs replace only their study's own tables and plot. Run the [earlier verifier](../Absorption/verify.py) separately for the input calculation.
+
+## 31A · A clocked measurement of the marked pad
+
+28 December 2026 UTC · [Source 533a9ee](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/533a9ee73a8c2ca73f6cf1bf5b81b28b30921a91) · [Frozen comparison 002d6d3](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/002d6d32b50662006f6c170bbda6191d378877b5) · [Prior art and search](pad-protocol.md) · [Finding](pad.md) · [Proof](pad-proof.md) · [Records](pad-data.csv) · [Code](pad.py) · [Plot](pad_plot.py)
+
+**Conditional proof and countermodels.** Apply Bosyk et al., Theorem 1 and Appendix A, plus conservation of total energy and the switched [30Z input test](../Absorption/unit.md). A verified lower bound on the simultaneous occurrence of one unit overall and at least .90 reference units on the marked pad would exceed 41.7% under the stipulated setup. The angle bound permits coherent readout. A hidden chamber or a battery defeats the inference if the boundary is wrong.
+
+Run pad.py and pad_plot.py. [Probability bounds](pad-bounds.csv) · [Optimization](pad-geometry.csv) · [Matrices](pad-matrices.csv) · [Gates](pad-sample.csv) · [Identical laws](pad-impostors.csv) · [Power](pad-test.csv). Seeds 3101001 and 3101002. Identities $10^{-9}$, optimization $10^{-6}$, sampling coverage 99%. Require at least 7,373 of 8,192 receiver launches passing the marked-pad threshold plus all field tests. Calibration needs a uniform bound on the full low-energy subspace. No conclusion about which individual gate or exact payment. Next examine whether a finite record of waves leaving the receiver can bound the unseen energy.

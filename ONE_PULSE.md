@@ -191,6 +191,12 @@ Suppose the reconstructed pulse usually contains one excitation. How sure can we
 
 Now switch to two lamps on fresh launches. A switch can remember where the excitation arrived while directing the energy into a sensitive pad, into another mode or towards both. Across all three choices the same lamp lights just as often. For the simulated source the average energy landing in the two pads together can range from zero to .95 of a unit per launch. To find out what the lamp kept, we must draw its physical boundary and account for what crosses it.
 
+## 16. Put a thermometer on the marked pad
+
+Imagine three sealed boxes. One thermometer reads the pad. A second also senses a chamber where all the light actually ends up. In the third box a battery heats the pad while the light escapes. [All the readings can agree](Retention/pad.md). Two small changes in the experiment matter. Heat the other chamber with the pad cold. Independently check the energy supplied by all the controls.
+
+If the boundary and meter really are as assumed, a passing pair of experiments can bound the chance of one excitation overall **and** substantial energy on the marked pad. The guarantee in the worked example is over 41.7%. It allows energy to go elsewhere too. Ordinary probability gives a stronger guarantee when the thermometer responds only to energy. A geometric argument with two wave directions handles readers sensitive to phase.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

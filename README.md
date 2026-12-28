@@ -2,9 +2,13 @@
 
 Can a shortest-distance rule explain why quantum outcome frequencies scale with squared amplitudes? This project tests that idea with mathematical models, simulations, and independent quantum calculations.
 
-**[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
+**[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Two paired field readings](Absorption/unit.md) can constrain how often one excitation is available. Even a perfect record of which lamp lit can hide where all the energy went. The bound assumes quantum oscillators and calibrated readouts. All results are analytical or simulated.
+**Current finding** · [Three receivers give the same readings](Retention/pad.md) even though one pad is empty and another is heated by a battery. An independently checked boundary and energy measurement can support a lower bound on retention. The results are conditional proofs and simulations.
+
+| Read the retention studies | What to look for |
+|---|---|
+| [31A · How much is retained by the marked pad?](Retention/pad.md) | A conditional 41.7% joint guarantee. Identical readings can hide a battery or a second chamber. |
 
 | Read the absorption studies | What to look for |
 |---|---|
