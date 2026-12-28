@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 30C.** Screen finite batteries, bounded walks and constrained binary coding. Fix the same meter gain on every immediate absorption. Allow any finite reference spectrum inside a fixed energy span. Determine whether long strings select a gain, test short strings, and distinguish deliberate optimization from a physical law.
+**Current assignment — Note 30D.** Screen continuous-spectrum absorption, conserving instruments and time-of-arrival measurements. Replace each ideal line by a finite band and use two genuine time translates of one normalized pulse. Require the same sharp gain and empty signal. Compare finite clock levels with a continuous energy store. Establish which spectral components can contribute to a report, then bound the accuracy of the time label. Test narrowing the bands versus setting their width exactly to zero, and specify what a finite-resolution meter changes.
 
 ## Progress
 
@@ -117,8 +117,9 @@
 | [29Z](LoopPhase/reader.md) | Can the same returned wave hide different records? | Yes. At the best return score, the reader can have 50% or 81.06% success on exactly the same signal channel. The better memory still has no perfect answers. |
 | [30A](Absorption/deposit.md) | Does the arrival label fix the amount absorbed? | Identical error-free statistics allow gains of 5 or 6. The clock pays the difference. |
 | [30B](Absorption/sequence.md) | How many arrivals can one clock read? | A perfect record costs one usable level per pulse. With mistakes allowed, order matters. |
-| [30C](#from-a-wave-to-a-detector-record) | Does sustained use select a fixed energy gain? | Next |
-| [30D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [30C](Absorption/fixed.md) | Does sustained use select a fixed energy gain? | The midpoint wins on integer spans. A clock spanning four-thirds of a gap breaks the rule. |
+| [30D](#from-a-wave-to-a-detector-record) | Can a finite-band arrival leave a sharp deposit? | Next |
+| [30E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -313,7 +314,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Fifty-ninth decision, 28 December 2026.** [A single finite clock](Absorption/sequence.md) reads fewer complete strings when payments become final too soon. Error-free reading consumes a level of usable support per successful step on the optimal uniform preparation. Deferring all payments helps when errors are allowed.
 
-**Next assignment, 30C.** Screen finite batteries, bounded walks and constrained binary coding. Fix the same meter gain on every immediate absorption. Allow any finite reference spectrum inside a fixed energy span. Determine whether long strings select a gain, test short strings, and distinguish deliberate optimization from a physical law.
+**Sixtieth decision, 28 December 2026.** [The preferred gain](Absorption/fixed.md) depends on the available levels and the score being optimized. On an integer span the midpoint uniquely maximizes the asymptotic factor for completely correct strings. A third-gap shift beats it on a slightly wider clock. This criterion cannot explain a universal action step.
+
+**Simplicity check after 30C.** [One clock balance](ONE_PULSE.md#8-let-the-receiver-keep-the-energy) makes three calculations easier. Pair the alternatives at one total energy, cross off paths that cannot pay on time and add the remaining amplitudes. For d nondegenerate clock levels the aligned pure reference uses d real amplitudes with one normalization. The one-pulse model also specifies two occupied colors, their sign probabilities, allowed output energies, inter-level coherences and a stationary pointer. The repeated model needs a deadline and a rule for what counts as a complete correct record. No shape parameters were fitted. The geometry simplifies the counting of possible amplitudes. It assumes the same probability rule, Hilbert space and energy conversion as quantum mechanics and adds apparatus constraints. The interference calculation alone selects neither an actual recipient nor a universal amount of action.
+
+**Next assignment, 30D.** Screen continuous-spectrum absorption, conserving instruments and time-of-arrival measurements. Replace each ideal line by a finite band and use two genuine time translates of one normalized pulse. Require the same sharp gain and empty signal. Compare finite clock levels with a continuous energy store. Establish which spectral components can contribute to a report, then bound the accuracy of the time label. Test narrowing the bands versus setting their width exactly to zero, and specify what a finite-resolution meter changes.
 
 ## Define what light could minimize
 
@@ -632,6 +637,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[30A · Absorption](Absorption/deposit.md)** supplies an exact probability region for an exclusive receiver. The clock, the output levels and the conversion from frequency to energy are physical inputs. A timing label alone does not determine the gain.
 
 **[30B · Several arrivals](Absorption/sequence.md)** reduces complete records to paths of the clock's energy. The paths index amplitudes. They do not demonstrate a shortest spacetime route. Requiring irreversible commitments here means forbidding later access to an earlier payment.
+
+**[30C · Repeated fixed payments](Absorption/fixed.md)** separates a long-run optimum, a best short experiment and a universal law. Conditional recovery of the clock on correct reports fails as evidence of a reusable reference unless correctness itself can be certified.
 
 ## Decide what survives
 

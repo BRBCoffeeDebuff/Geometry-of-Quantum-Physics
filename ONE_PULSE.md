@@ -1,6 +1,6 @@
 # One pulse, two possible times, one detector record
 
-[Research plan](RESEARCH_PLAN.md) · [All studies](README.md) · [Technical record](LoopPhase/README.md)
+[Research plan](RESEARCH_PLAN.md) · [All studies](README.md) · [Phase and energy](LoopPhase/README.md) · [Absorption](Absorption/README.md)
 
 Imagine a pulse that can reach an apparatus early or late. A recording surface may keep a trace of its arrival. A controlled delay then brings the two alternatives together. One detector lights up when the waves reinforce each other, the other when their relative sign is reversed.
 
@@ -87,6 +87,22 @@ Allow a small change of the returned pulse. Now two frequencies give a simple ex
 
 That difference has a consequence for holography. Two surfaces can give [exactly the same returned wave for every input](LoopPhase/reader.md), yet a reader without another clock can guess the time on 50% of trials with one surface and 81.06% with the other. Even a perfect reconstruction of the returning field cannot reveal which memory was available. These are predictions for a controlled two-frequency model. It still assumes the energy gap and quantum measurement probabilities.
 
+## 8. Let the receiver keep the energy
+
+Suppose the two colors carry energies 5 and 6. At a total of 7 the alternatives are simple.
+
+~~~text
+color 5 + clock 2 ──╮                    ╭── detector gets 5, clock keeps 2
+                     ├── compare signs ──┤
+color 6 + clock 1 ──╯                    ╰── detector gets 6, clock keeps 1
+~~~
+
+On the left the two amplitudes interfere. On the right are **two different designs**. Either design can read the same time label. With equal clock amplitudes on levels 0 to 3, [both identify three quarters of the pulses without mistakes](Absorption/deposit.md). The clock covers the difference. A good record of phase leaves the size of the payment undecided.
+
+Now send another pulse. The clock can fill up or run down. [The order of the payments](Absorption/sequence.md) matters if the apparatus must settle each pulse before the next arrives. With only one spare unit, two low payments followed by two high ones give at most 13.27% fully correct records. Alternating low and high gives 18.35%. Both cost 22 on a completed run.
+
+Could there be one preferred payment for a long run? [Paying 5.5 each time](Absorption/fixed.md) works best when the clock can hold one unit and we can add a level halfway up. Give it room for four-thirds of a unit and a payment of 5 plus one-third does better. The quantity being maximized is the chance of a whole string of correct labels in the long run. These are possible paths through the **energy levels of the receiver**. They tell us nothing directly about a path through spacetime. We are still supplying the colors, the allowed energy changes and the law for turning amplitudes into probabilities.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
@@ -94,7 +110,7 @@ That difference has a consequence for holography. Two surfaces can give [exactly
 | Which way does interference change? | Add the two phase arrows | Propagation, boundary conditions and a calibrated relative phase |
 | What could the surface distinguish? | Measure overlaps. For many readers, [count groups](LoopPhase/many.md) | A fixed recording interaction, readout and conditions on correlations |
 | How often does a port win? | Compare one uniform share with p | The origin of p and a physical source of the distribution |
-| How much arrives? | A continuous transfer scales with the prepared wave. The quantum ladder gives discrete steps | A mechanism fixing the quantum scale and the coupling to the instrument |
+| How much arrives? | A continuous transfer scales with the wave. The same phase record permits [different sharp payments](Absorption/deposit.md) | A mechanism fixing the quantum scale and the coupling to the instrument |
 | When is the result permanent? | Attempt to erase the record and recover interference | Which systems are accessible and what physically prevents reversal |
 
 **Verdict.** Geometry simplifies the description of interference and the limits on recording. The shortest-route hypothesis has lost one local version. The calculations still use quantum or classical wave laws, and the detector model adds assumptions. There is no end-to-end derivation or measured departure from quantum physics here. The [research plan](RESEARCH_PLAN.md) tracks which additional physical premises each proposed explanation needs.

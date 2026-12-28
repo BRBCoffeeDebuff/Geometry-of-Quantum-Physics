@@ -25,7 +25,8 @@ def main():
         # Start without generated files. A stale table cannot silently pass.
         for src in ROOT.glob("*.py"):
             shutil.copyfile(src, dest/src.name)
-        for script in ("deposit.py","deposit_plot.py", "sequence.py", "sequence_plot.py"):
+        for script in ("deposit.py","deposit_plot.py", "sequence.py", "sequence_plot.py",
+                       "fixed.py", "fixed_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))
