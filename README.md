@@ -2,9 +2,13 @@
 
 Can a shortest-distance rule explain why quantum outcome frequencies scale with squared amplitudes? This project tests that idea with mathematical models, simulations, and independent quantum calculations.
 
-**[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
+**[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [The same returning wave can hide different answers](LoopPhase/reader.md) · A reader without a separate clock can do no better than guessing in one device and reach 81.06% in another. All experiments on the returned signal agree.
+**Current finding** · [Two detector gains give identical timing records](Absorption/deposit.md) · Either 5 or 6 energy units can accompany the same error-free phase reports. The clock takes up the difference.
+
+| Read the absorption studies | What to look for |
+|---|---|
+| [30A · Does the arrival label fix the amount absorbed?](Absorption/deposit.md) | Identical error-free statistics allow gains of 5 or 6. The clock pays the difference. |
 
 | Read the phase and energy studies | What to look for |
 |---|---|

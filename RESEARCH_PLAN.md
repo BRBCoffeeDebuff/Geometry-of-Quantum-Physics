@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 30A.** Screen energy-conserving absorption, phase discrimination and work storage. Let a two-frequency pulse disappear into one of two distinguishable detectors. Require a common, sharp increase of the receiving detector energy on each conclusive launch. Allow a finite reference and an inconclusive branch. Which pairs of label accuracy and deposit can be obtained? Vary the carrier, the reference spectrum and the reset requirement. Account separately for the energy spent by a clock and the assumed relation between frequency and energy.
+**Current assignment — Note 30B.** Screen repeated reference use and block discrimination. Require a prescribed deposit on every accepted pulse. Compare perfect reports with blanks against correct whole strings allowing errors. Give the same finite clock to a sequential receiver and a collective one. Test whether the order of deposits can matter.
 
 ## Progress
 
@@ -115,8 +115,9 @@
 | [29X](LoopPhase/translate.md) | Can a surface mark true arrival times and return both pulses intact? | No under strict energy conservation, a common initial apparatus and a pulse spectrum bounded below. Two frequency inputs reveal a disturbance floor. |
 | [29Y](LoopPhase/ladder.md) | How well can finite energy support preserve the two times? | A single angle solves the best return at specified frequency exchange. Four and five energy gaps can give the same optimum. |
 | [29Z](LoopPhase/reader.md) | Can the same returned wave hide different records? | Yes. At the best return score, the reader can have 50% or 81.06% success on exactly the same signal channel. The better memory still has no perfect answers. |
-| [30A](#from-a-wave-to-a-detector-record) | Can absorption settle both the recipient and the amount of a transfer? | Next |
-| [30B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [30A](Absorption/deposit.md) | Does the arrival label fix the amount absorbed? | Identical error-free statistics allow gains of 5 or 6. The clock pays the difference. |
+| [30B](#from-a-wave-to-a-detector-record) | How many consecutive arrivals can one clock identify? | Next |
+| [30C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -307,7 +308,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 29Z.** [Time shifts and the energy budget](ONE_PULSE.md#7-give-the-apparatus-an-energy-budget) explain the failure of the undisturbed recorder with a single overlap identity. In the two-frequency example a comparison of amplitudes one or two energy gaps apart predicts how good the returned wave and a guess can be. The wave optimum depends on the range in gap units and a specified exchange probability. Reading the record additionally requires the reference coherences and a rule for which measurements are available. No parameters were fitted to data. These are conditional improvements in calculation and explanation. Standard quantum theory provides all the dynamics, probabilities and the energy scale. The two-gap construction has no way to identify a unique recipient from its returned field alone.
 
-**Next assignment, 30A.** Screen energy-conserving absorption, phase discrimination and work storage. Let a two-frequency pulse disappear into one of two distinguishable detectors. Require a common, sharp increase of the receiving detector energy on each conclusive launch. Allow a finite reference and an inconclusive branch. Which pairs of label accuracy and deposit can be obtained? Vary the carrier, the reference spectrum and the reset requirement. Account separately for the energy spent by a clock and the assumed relation between frequency and energy.
+**Fifty-eighth decision, 28 December 2026.** [The clock as an energy store](Absorption/deposit.md) lets two gains share the same sign statistics. Exact restoration on every accepted event removes the phase advantage. The assumed spectrum still selects which gains are possible.
+
+**Next assignment, 30B.** Screen repeated reference use and block discrimination. Require a prescribed deposit on every accepted pulse. Compare perfect reports with blanks against correct whole strings allowing errors. Give the same finite clock to a sequential receiver and a collective one. Test whether the order of deposits can matter.
 
 ## Define what light could minimize
 
@@ -622,6 +625,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[29Y · A finite reference](LoopPhase/ladder.md)** characterizes the optimal timing error at fixed mean frequency change. A larger range can fail to help. The calculation leaves the reading of the memory open.
 
 **[29Z · Identical waves with different memories](LoopPhase/reader.md)** distinguishes the best time guess from an unambiguous report. The matched channel gives no record count by itself. The next study permits absorption.
+
+**[30A · Absorption](Absorption/deposit.md)** supplies an exact probability region for an exclusive receiver. The clock, the output levels and the conversion from frequency to energy are physical inputs. A timing label alone does not determine the gain.
 
 ## Decide what survives
 
