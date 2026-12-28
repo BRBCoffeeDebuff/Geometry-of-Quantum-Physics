@@ -18,6 +18,7 @@ Imagine a wheel that advances as light arrives. One turn and a random starting a
 | [27F · Does repetition select the probabilities?](halves.md) | Both halves can repeat a biased rule. One more comparison can force fairness. | [Probability](halves-proof.md) |
 | [27G · Can counting turns pay for marks?](wheel.md) | A record's minimum storage is the range of its action balance. | [Storage](wheel-proof.md) |
 | [27H · What if every pulse is different?](gaps.md) | A mean spectrum still limits how often a small store can pay twice quickly. | [Short gaps](gaps-proof.md) |
+| [27I · Can a bigger store always catch up?](clusters.md) | A long enough pulse tests each fixed capacity under explicit timing and spectral assumptions. | [Many marks](clusters-proof.md) |
 
 **Evidence.** These are conditional mathematics and synthetic tests. The [current plan](../RESEARCH_PLAN.md) separates experimental requirements from the established results. No test above establishes a universal action unit, an extra direction of time or a deviation from quantum mechanics.
 
@@ -64,6 +65,11 @@ Imagine a wheel that advances as light arrives. One turn and a random starting a
 * **Conditional obstruction.** The average spectrum limits the mean score from a pair of marks even with arbitrary random input and correlated detector state. A cap on the score handles finite timing and a bounded average of out-of-band action. Koivurova et al. Eqs. 10–11 define the spectrum, Lazar Eq. 4 bounds spacing in an integrate-and-fire model. The reservoir, continuous supply, unit payments and physical timing still need independent justification. A large programmed store escapes.
 * **Controls and numerics.** [Code](gaps.py) · [Full-gap density](gaps-density.csv) · [Quadrature](gaps-quad.csv) · [Adverse pulses](gaps-rare.csv) · [Counts](gaps-counts.csv) · [Scores](gaps-test.csv) · [Contributions](gaps-parts.csv) · [Power](gaps-design.csv) · [Sensitivity](gaps-sensitivity.csv) · [Plot](gaps_plot.py). Seed 270800, deterministic checks within $10^{-8}$. At 300,000 synthetic launches the quantum score 3.562 exceeds the 2.604 one-sided 1% threshold. A larger store gives 3.561 and the wheel 0.629. Slower clocks can remove the guarantee. No empirical evidence.
 
+**27I · 28 December 2026 UTC.** [Source 7237753 and literature](clusters-protocol.md) · [Frozen comparison](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/af078a2299b5b7cda87dd752dc8cec28a97fff4d) · [Explanation](clusters.md) · [Proof and instrument](clusters-proof.md) · [Figure](clusters.png)
+
+* **Conditional impossibility.** Arbitrary fixed storage fails across an ideal family of long weak pulses even if the waveform changes per launch. Uniform spectral control and genuine unit payments are needed. A fixed efficiency and nonparalyzable recovery can be admitted. RFC 3290 §5.1.3 gives a related rate limit, Uzunova and Semenov Eq. 6 the ordinary coherent Poisson law. The latter agrees with standard semiclassical counting. Neither requires a per-shot continuous classical supply to pay the marks.
+* **Reproduction.** [Code](clusters.py) · [Design](clusters-design.csv) · [Duration](clusters-duration.csv) · [Scaling cost](clusters-scale.csv) · [All 640 gates](clusters-gates.csv) · [Summary](clusters-summary.csv) · [Plot](clusters_plot.py). Seed 270900. Deterministic tolerance $10^{-10}$. At two units, 82 of 128 successful launches reject the stated model at 1%. Simulated coherent and externally powered counters each give 128, wheel and slow control zero. Laboratory timing and actual storage bounds unverified.
+
 **Clean replay · 28 December 2026 UTC.** At [a2d1c9c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a2d1c9c697f4aa28586a5c12092746f3b1794331) a disposable export reproduced all 47 tables and eight figures byte for byte, including sensitivity and negative controls. Local links passed. The earlier routing verifier checked 179,200 joint rows, 24 summaries, 36 canonical cases and the four baseline file digests.
 
 ## Reproduction
@@ -91,10 +97,12 @@ python3 -B WaveHistory/wheel.py
 python3 -B WaveHistory/wheel_plot.py
 python3 -B WaveHistory/gaps.py
 python3 -B WaveHistory/gaps_plot.py
+python3 -B WaveHistory/clusters.py
+python3 -B WaveHistory/clusters_plot.py
 git diff --stat -- WaveHistory
 (cd PhaseRouting/FollowUp && python3 verify.py)
 ~~~
 
 The scripts rewrite only this directory's generated tables and figures. Use the same numerical libraries for byte comparisons and leave assertions enabled.
 
-**Next step.** Screen counts in short intervals and extreme spacings of many arrivals. Test whether one fixed store can cover all photon numbers given only a mean spectral budget, with a conservative treatment of loss and dead time.
+**Next step.** Return to the origin of the unit. Read Notes 21, 26L–M and 27G–I, screen geometric action and resonance arguments for a localized absorber, then compare a continuous action oscillator against an assumed level ladder at fixed measured frequency. Keep the timing of the optical exchange separate from electronic amplification.

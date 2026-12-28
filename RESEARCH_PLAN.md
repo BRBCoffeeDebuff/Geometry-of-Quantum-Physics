@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 27I.** Can a single finite store supply all pulse occupations when only mean spectra are calibrated? Screen scan statistics, minimal spacings and resource bounds first. Compare fixed burst resolution with a physically scalable clock and test for a larger-store escape.
+**Current assignment — Note 27J.** Set aside the wheel. Can a localized resonant absorber select an action increment without assuming a ladder, fixed input occupation or a preset event size? Read 21 and 26L–M, then screen prior work and compare a classical continuous action oscillator at identical measured resonance.
 
 ## Progress
 
@@ -61,8 +61,9 @@
 | [27F](WaveHistory/halves.md) | Can chronological ordering determine probabilities? | Biased counterexample. Conditional proof from two half relations and one more check. |
 | [27G](WaveHistory/wheel.md) | Can an action-driven wheel set count and timing? | One turn works with an assumed scale and random start. Nearby marks require storage. |
 | [27H](WaveHistory/gaps.md) | Can arbitrary pulse fluctuations invalidate that cost? | A mean spectral budget still limits reciprocal gaps for a small store. No per-shot total needed. |
-| [27I](#from-a-wave-to-a-detector-record) | Can one fixed store survive increasing occupation? | Next |
-| [27J onward](#from-a-wave-to-a-detector-record) | What supplies the detector state and action scale? | Planned |
+| [27I](WaveHistory/clusters.md) | Can one fixed store survive increasing occupation? | Conditional impossibility for long narrowband pulses. Ordinary semiclassical counting also succeeds. |
+| [27J](#from-a-wave-to-a-detector-record) | Can resonant matter supply an action increment from the geometry already given? | Next |
+| [27K onward](#from-a-wave-to-a-detector-record) | How is an actual exchange selected and independently measured? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -327,6 +328,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[27G · Paying per mark](WaveHistory/wheel.md)** The first turn matches the desired law. Subsequent turns expose a storage cost even for a receiver with arbitrary timing logic. A sufficiently large programmed store can duplicate the quantum record. A bound on action actually delivered in each short interval is the fragile premise.
 
 **[27H · Uncertain input](WaveHistory/gaps.md)** An independently calibrated mean spectrum is enough to test a store smaller than two payments without fixing individual pulse shapes or energies. Finite timing and false marks require a capped score. A larger store reproduces the two-photon times, and real electronics need not register the instant of payment.
+
+**[27I · A long weak pulse](WaveHistory/clusters.md)** For any fixed store one can design an ideal counting comparison under controlled spectral supply. Coherent input removes the need to prepare a large photon number exactly. Conventional counting and the powered counter pass. Abandon the fixed-store mechanism as a general explanation of immediate payments. Revisit the dynamics of the absorbing matter itself.
 
 ## Decide what survives
 
