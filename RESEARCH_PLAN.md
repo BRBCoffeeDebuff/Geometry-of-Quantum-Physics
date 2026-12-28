@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 33F.** Screen fixed energy shifts, dynamical symmetries, operator spreading, and thermal speed limits. Can a locally certified sharp energy change produce a later signal under the same autonomous Hamiltonian? Separate a heralded update from unconditional signaling. Seek a finite-time bound from the measured mismatch, and a control where the energy used for certification differs from the subsequent generator.
+**Current assignment — Note 33G.** Return to real light in time. Screen whether one boundary geometry gives the quarter-cycle turn, the classical action of a pulse and a genuine minimization over a half-space. Test locality and additivity with disjoint pulses. Separate the auxiliary extension from physical flight time. Seek a causal way of accounting for action and a bound on what can already have been paid by a deadline.
 
 ## Progress
 
@@ -198,8 +198,9 @@
 | [33C](ActionScale/mirror.md) | Do two thermal curves fix the transfer? | Crossing two pairs changes every gap invisibly. A mean transfer or a calibrated two-copy null detects it. |
 | [33D](ActionScale/swap.md) | Can independent samples check the gap? | A signed swap comparison suffices. Shared labels or unobserved spectators can spoil the inference. |
 | [33E](ActionScale/local.md) | How much of a thermal system must be exchanged? | The transition and the support of its energy commutator suffice, even with a correlated exterior. A missing neighbor can hide every error. |
-| [33F](#from-a-wave-to-a-detector-record) | Can an exact energy step propagate a fresh signal? | Next |
-| [33G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [33F](ActionScale/arrival.md) | Can a sharply fixed energy change launch a signal? | No for every branch of a local channel under the same fixed generator. An arbitrarily weak link still works given enough time. |
+| [33G](#from-a-wave-to-a-detector-record) | Can a time boundary explain wave action as a minimum? | Next |
+| [33H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -606,7 +607,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 33E.** One local inner product replaces reconstructing the exterior. The global thermal state is still an assumption. A stationary counterexample and the missing-neighbor control show what cannot be inferred from the two-spin picture.
 
-**Next assignment, 33F.** Screen fixed energy shifts, dynamical symmetries, operator spreading, and thermal speed limits. Can a locally certified sharp energy change produce a later signal under the same autonomous Hamiltonian? Separate a heralded update from unconditional signaling. Seek a finite-time bound from the measured mismatch, and a control where the energy used for certification differs from the subsequent generator.
+**One hundred and forty-first decision, 28 December 2026.** [A definite launch cost has a timing consequence](ActionScale/arrival.md). The exact obstruction follows from covariance. An explicit local thermal estimate holds at finite time. The moving example rules out a uniform approximate obstruction. Total energy change and final wave action must be kept separate.
+
+**Simplicity check after 33F.** Moving the source to the end is the shortest explanation of the exact obstruction. Estimating the finite-time correction needs more assumptions and is often loose. The received action of a pulse with several frequencies is a different physical question.
+
+**Next assignment, 33G.** Return to real light in time. Screen whether one boundary geometry gives the quarter-cycle turn, the classical action of a pulse and a genuine minimization over a half-space. Test locality and additivity with disjoint pulses. Separate the auxiliary extension from physical flight time. Seek a causal way of accounting for action and a bound on what can already have been paid by a deadline.
 
 ## Define what light could minimize
 
@@ -1087,6 +1092,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[33D · Swap before or after](ActionScale/swap.md)** · Replacing a coherent pair with independent thermal copies is possible. The proposed decision is sensitive to uncontrolled correlations and loss of purity.
 
 **[33E · Local thermal test](ActionScale/local.md)** · A small region can certify an energy change on the whole finite Gibbs system. The inferred property concerns a given operation. It does not explain when or why the operation occurs.
+
+**[33F · A deadline for launch](ActionScale/arrival.md)** · One-shift operations commute as channels with the clock. That blocks delayed influence if all local branches qualify. With small but finite spread, late transfer survives.
 
 ## Decide what survives
 

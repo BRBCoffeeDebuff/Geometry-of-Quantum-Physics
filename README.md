@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A two-spin check can certify a global energy step](ActionScale/local.md). Under a global thermal preparation, include the sites directly affected by the operation. The test remains exact with a correlated exterior. A stationary state alone is insufficient.
+**Current finding** · [A sharp change and a traveling signal](ActionScale/arrival.md). If every branch changes total energy by a definite amount, the complete local source has no delayed influence under that same generator. A small but finite spread can still give a large late signal.
 
 | Read the action scale studies | What to look for |
 |---|---|
@@ -13,6 +13,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [33C · Do two thermal curves fix the transfer?](ActionScale/mirror.md) | Crossing two pairs changes every gap invisibly. A mean transfer or a calibrated two-copy null detects it. |
 | [33D · Can independent samples check the gap?](ActionScale/swap.md) | A signed swap comparison suffices. Shared labels or unobserved spectators can spoil the inference. |
 | [33E · How much of a thermal system must be exchanged?](ActionScale/local.md) | The transition and the support of its energy commutator suffice, even with a correlated exterior. A missing neighbor can hide every error. |
+| [33F · Can a sharply fixed energy change launch a signal?](ActionScale/arrival.md) | No for every branch of a local channel under the same fixed generator. An arbitrarily weak link still works given enough time. |
 
 | Read the receiver studies | What to look for |
 |---|---|

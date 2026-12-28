@@ -527,6 +527,12 @@ A spin at the end of a row can cost more or less to flip depending on the next s
 
 Why does it work? An unexpectedly expensive change always has too little thermal weight at its destination. A cheaper one has too much. Multiply each weight error by the corresponding energy error with signs reversed. The contributions cannot cancel. The energy change involves only the two spins, so the sum can be checked there.
 
+## 61. Wait for the change to travel
+
+Suppose every outcome of a local source changes the total energy by one exact amount for that outcome. Under the same fixed Hamiltonian it makes no statistical difference whether the source acts before or after free evolution. Move it to the end in your calculation. How could an action on the first spin at the last instant affect an unconditional reading of the last spin? It cannot.
+
+Now let the first spin exchange energy with its neighbor. A local flip can affect the link energy, too. The [three-spin experiment](ActionScale/arrival.md) makes the spread smaller and smaller. A large signal still reaches the far end if you wait long enough. Energy is conserved during the trip. The initial change of the whole system was not perfectly sharp. This leaves open a separate question about how much action the receiver stores.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

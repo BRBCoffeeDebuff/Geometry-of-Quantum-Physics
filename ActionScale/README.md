@@ -56,3 +56,11 @@ Run swap.py and swap_plot.py. [Projector outcomes](swap-events.csv) agree with t
 [Conditional proof](local-proof.md). Compare the local support of Bairey et al. Eq. (3) and energy–entropy balance Eq. (33b). Pair the reduced mismatch with the local energy commutator. All spectral terms have one sign. No exterior independence or approximation of a marginal Gibbs state is needed. A missing neighbor or a [stationary preparation](local-broken.csv) defeats the inference.
 
 Run local.py and local_plot.py. Spectral and matrix tolerance $10^{-10}$, seed 3305001, [signed records](local-test.csv). At known range a two-spin exchange rejects above .004 with .0005 absolute bias under the stated independent sampling. Weak coupling .05 is missed. Next test whether a precisely fixed change can produce later motion.
+
+## 33F · Can a sharp change send a signal?
+
+28 December 2026 UTC · [Source 1f66697](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1f66697b9a94f0fce491c6d8ebebca5d6901d49a) · [Frozen comparison 02bc4ee](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/02bc4ee49f6c033d42599db7cfa30d67e3435d38) · [Closest result and search log](arrival-protocol.md) · [Finding, derivation and test](arrival.md) · [Data](arrival-data.csv) · [Solver](arrival.py) · [Plot](arrival_plot.py)
+
+[Proof](arrival-proof.md). Time-translation symmetry as in Lostaglio et al. Eq. (6) forbids unconditional influence for a complete local channel of definite shifts under the same generator. A thermal estimate bounds finite-time changes. [Waiting longer](arrival-times.csv) breaks a uniform approximate claim. A different generator and an [unchecked complementary branch](arrival-broken.csv) transfer signals.
+
+Run arrival.py and arrival_plot.py. [Branch comparisons](arrival-check.csv) to $10^{-10}$, [finite calibration](arrival-budget.csv), [source and receiver counts](arrival-test.csv) seed 3306001. Positive control over .20 with .02 per-arm bias in 4,096 trials per arm. This concerns total interacting energy. Next return to the action of a broadband light wave and whether it admits a causal geometry.
