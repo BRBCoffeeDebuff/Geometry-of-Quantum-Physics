@@ -187,6 +187,8 @@ Fixed four-column arrays allow no weight changes for three symbols and a simplex
 
 **Full replay through 27W · 28 December 2026 UTC.** [Source 4226cbc](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4226cbce2e921013cdd50565c9a702c1461747f3) reproduced 141 tables and 23 figures byte for byte in a disposable directory. Independent staged replay of the newest study passed. The four original routing digests, 179,200 joint rows, 24 summaries, 36 canonical cases, enclosures, controls and links passed.
 
+**Full replay through 27X · 28 December 2026 UTC.** [Source 9b10bf8](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9b10bf8af77cebef91fe859e739720f68f53f754) reproduced 146 tables and 24 figures byte for byte in a disposable directory. Independent staged replay of the newest study passed. The four original routing digests, 179,200 joint rows, 24 summaries, 36 canonical cases, enclosures, controls and links passed.
+
 ## Reproduction
 
 For a check without modifying any results, use Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 and Matplotlib 3.10.8. Run the [verifier](verify.py) from the repository root. It copies only Python sources to a temporary folder and compares SHA-256 digests of all generated CSV and PNG files. File hashes may vary on other systems, particularly with different fonts or numerical libraries.
