@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A sharp change and a traveling signal](ActionScale/arrival.md). If every branch changes total energy by a definite amount, the complete local source has no delayed influence under that same generator. A small but finite spread can still give a large late signal.
+**Current finding** · [A time boundary for light](ActionScale/boundary.md). The least squared slope of a surface extending a pulse history gives its wave action. A quarter turn of the slopes gives the companion wave. Flipping a second pulse changes the action even across a silent gap.
 
 | Read the action scale studies | What to look for |
 |---|---|
@@ -14,6 +14,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [33D · Can independent samples check the gap?](ActionScale/swap.md) | A signed swap comparison suffices. Shared labels or unobserved spectators can spoil the inference. |
 | [33E · How much of a thermal system must be exchanged?](ActionScale/local.md) | The transition and the support of its energy commutator suffice, even with a correlated exterior. A missing neighbor can hide every error. |
 | [33F · Can a sharply fixed energy change launch a signal?](ActionScale/arrival.md) | No for every branch of a local channel under the same fixed generator. An arbitrarily weak link still works given enough time. |
+| [33G · Can the action of a light pulse be a minimum?](ActionScale/boundary.md) | Yes. Extend its integrated field from a time boundary. The minimum gives the action and the conjugate gives the quarter turn. A local interval sum fails. |
 
 | Read the receiver studies | What to look for |
 |---|---|

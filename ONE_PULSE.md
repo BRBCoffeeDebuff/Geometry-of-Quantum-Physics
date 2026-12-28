@@ -533,6 +533,12 @@ Suppose every outcome of a local source changes the total energy by one exact am
 
 Now let the first spin exchange energy with its neighbor. A local flip can affect the link energy, too. The [three-spin experiment](ActionScale/arrival.md) makes the spread smaller and smaller. A large signal still reaches the far end if you wait long enough. Energy is conserved during the trip. The initial change of the whole system was not perfectly sharp. This leaves open a separate question about how much action the receiver stores.
 
+## 62. Stretch a sheet from the measured history
+
+Measure the signed field of a traveling light pulse. Draw its running integral along one edge of a sheet. Choose the continuation across the sheet with the smallest total squared slope. [This minimum equals the action of the pulse](ActionScale/boundary.md). Turning the slopes by a right angle gives a second surface whose edge is the quarter-cycle partner. Each frequency turns by a quarter of its own period.
+
+Flip the second of two separated pulses. The power history is identical, but the two surfaces fit together differently. At a delay of three units the action changes from 1.685 to 1.845. In ordinary wave language the sign redistributes energy among colors and low frequencies carry more action per joule. The time-boundary construction gives that fact a geometry. Its depth is smoothing scale, and light still travels according to the specified wave equation.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

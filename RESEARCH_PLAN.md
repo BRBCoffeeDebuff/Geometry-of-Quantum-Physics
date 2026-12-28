@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 33G.** Return to real light in time. Screen whether one boundary geometry gives the quarter-cycle turn, the classical action of a pulse and a genuine minimization over a half-space. Test locality and additivity with disjoint pulses. Separate the auxiliary extension from physical flight time. Seek a causal way of accounting for action and a bound on what can already have been paid by a deadline.
+**Current assignment — Note 33H.** Screen causal spectral factors, half integrals, and minimum continuation energy. Given a real pulse up to a deadline, determine the largest irreversible credit safe against every future continuation. Specify the class of futures, test attainability and distinguish a causal accounting device from instantaneous photon flux.
 
 ## Progress
 
@@ -199,8 +199,9 @@
 | [33D](ActionScale/swap.md) | Can independent samples check the gap? | A signed swap comparison suffices. Shared labels or unobserved spectators can spoil the inference. |
 | [33E](ActionScale/local.md) | How much of a thermal system must be exchanged? | The transition and the support of its energy commutator suffice, even with a correlated exterior. A missing neighbor can hide every error. |
 | [33F](ActionScale/arrival.md) | Can a sharply fixed energy change launch a signal? | No for every branch of a local channel under the same fixed generator. An arbitrarily weak link still works given enough time. |
-| [33G](#from-a-wave-to-a-detector-record) | Can a time boundary explain wave action as a minimum? | Next |
-| [33H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [33G](ActionScale/boundary.md) | Can the action of a light pulse be a minimum? | Yes. Extend its integrated field from a time boundary. The minimum gives the action and the conjugate gives the quarter turn. A local interval sum fails. |
+| [33H](#from-a-wave-to-a-detector-record) | What can have been paid safely by a deadline? | Next |
+| [33I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -611,7 +612,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 33F.** Moving the source to the end is the shortest explanation of the exact obstruction. Estimating the finite-time correction needs more assumptions and is often loose. The received action of a pulse with several frequencies is a different physical question.
 
-**Next assignment, 33G.** Return to real light in time. Screen whether one boundary geometry gives the quarter-cycle turn, the classical action of a pulse and a genuine minimization over a half-space. Test locality and additivity with disjoint pulses. Separate the auxiliary extension from physical flight time. Seek a causal way of accounting for action and a bound on what can already have been paid by a deadline.
+**One hundred and forty-second decision, 28 December 2026.** [A true minimum for the pulse history](ActionScale/boundary.md). This known harmonic geometry unifies several calculations. It neither gives a path for light through another time nor fixes individual counts. Even separated pulses can have different total action at identical power.
+
+**Simplicity check after 33G.** The surface unifies three formulas for a continuous wave. A spectrum is faster for numerical prediction. The geometry still presupposes wave propagation, real field calibration and, for count predictions, the quantum action and probability law.
+
+**Next assignment, 33H.** Screen causal spectral factors, half integrals, and minimum continuation energy. Given a real pulse up to a deadline, determine the largest irreversible credit safe against every future continuation. Specify the class of futures, test attainability and distinguish a causal accounting device from instantaneous photon flux.
 
 ## Define what light could minimize
 
@@ -1094,6 +1099,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[33E · Local thermal test](ActionScale/local.md)** · A small region can certify an energy change on the whole finite Gibbs system. The inferred property concerns a given operation. It does not explain when or why the operation occurs.
 
 **[33F · A deadline for launch](ActionScale/arrival.md)** · One-shift operations commute as channels with the clock. That blocks delayed influence if all local branches qualify. With small but finite spread, late transfer survives.
+
+**[33G · A boundary in time](ActionScale/boundary.md)** · A minimum and phase quadrature describe the action of a complete history. The sign of a later pulse matters. The depth variable is a mathematical scale.
 
 ## Decide what survives
 

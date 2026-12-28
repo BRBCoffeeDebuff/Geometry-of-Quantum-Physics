@@ -64,3 +64,11 @@ Run local.py and local_plot.py. Spectral and matrix tolerance $10^{-10}$, seed 3
 [Proof](arrival-proof.md). Time-translation symmetry as in Lostaglio et al. Eq. (6) forbids unconditional influence for a complete local channel of definite shifts under the same generator. A thermal estimate bounds finite-time changes. [Waiting longer](arrival-times.csv) breaks a uniform approximate claim. A different generator and an [unchecked complementary branch](arrival-broken.csv) transfer signals.
 
 Run arrival.py and arrival_plot.py. [Branch comparisons](arrival-check.csv) to $10^{-10}$, [finite calibration](arrival-budget.csv), [source and receiver counts](arrival-test.csv) seed 3306001. Positive control over .20 with .02 per-arm bias in 4,096 trials per arm. This concerns total interacting energy. Next return to the action of a broadband light wave and whether it admits a causal geometry.
+
+## 33G · One time boundary gives a minimum and a phase turn
+
+28 December 2026 UTC · [Source 9149a28](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9149a2887fe39c3836ed31c3e6aeadf028fb45f7) · [Frozen comparison 491d1b7](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/491d1b736265387065a2065869e852fd6aedb415) · [Closest result and search log](boundary-protocol.md) · [Finding, derivation and test](boundary.md) · [Data](boundary-data.csv) · [Solver](boundary.py) · [Plot](boundary_plot.py)
+
+[Proof](boundary-proof.md). Gross §3.1, Caffarelli and Silvestre Eq. (3.7) and the temporal quadratures in PRA 100, 023833 Eqs. (13)–(16) supply the geometry. With the primitive of a traveling waveform as boundary, the minimum squared slope equals wave action. The harmonic conjugate gives the quarter turn. Disjoint histories are not additive. Physical propagation, the power calibration and the quantum unit remain inputs.
+
+Run boundary.py and boundary_plot.py. [Frequency and time](boundary-check.csv) agree to $10^{-6}$, [minimum](boundary-grid.csv) within .046%, [phase](boundary-phase.csv), [scaling](boundary-scaling.csv), [low-frequency failure](boundary-infrared.csv). [Counting example](boundary-test.csv) seed 3307001, reversed minus same above .05 for 65,536 trials per arm under the stated detector and mean bounds. Next find the causal lower bound from the past alone.
