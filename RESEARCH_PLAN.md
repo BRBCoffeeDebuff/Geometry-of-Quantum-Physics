@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 29X.** Screen the Wigner–Araki–Yanase measurement limit, time-reference resources and time translation symmetry. Replace freely addressed arrival labels by true time translates of one positive-energy pulse. Can a strictly energy-conserving surface keep the named waves intact and acquire the [required marks](LoopPhase/survival.md)? Bound the disturbance if ideal preservation fails. Count any external clock, power source and conversion from angle to deposited action.
+**Current assignment — Note 29Y.** Screen optimal conservative channels and finite references at a specified partial frequency exchange. Use [the joint histogram bound](LoopPhase/translate-proof.md) to find the best possible time return given only an energy range, allowing arbitrary degeneracy. Compare costs to the variance bound and identify the apparatus states that would defeat a stronger claim.
 
 ## Progress
 
@@ -112,8 +112,9 @@
 | [29U](LoopPhase/speed.md) | How fast can the returning wave change? | One measured fraction certifies a sharp worst error for bounded joint motion. A later correction can remove the error entirely. |
 | [29V](LoopPhase/pointer.md) | Can a label come for free? | A fixed blank pointer can give useful, fallible answers at no extra rotation. Perfect reports require extra motion. |
 | [29W](LoopPhase/survival.md) | Can a report survive repeated checks at finite cost? | Any finite schedule is possible for the compatible wave snapshots. Maintaining a smooth distribution of first reports costs unbounded total rotation as checks become arbitrarily frequent. |
-| [29X](#from-a-wave-to-a-detector-record) | Can an energy-conserving surface mark true arrival times without changing the named pulses? | Next |
-| [29Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [29X](LoopPhase/translate.md) | Can a surface mark true arrival times and return both pulses intact? | No under strict energy conservation, a common initial apparatus and a pulse spectrum bounded below. Two frequency inputs reveal a disturbance floor. |
+| [29Y](#from-a-wave-to-a-detector-record) | How well can a finite energy reference preserve the pulse at fixed frequency exchange? | Next |
+| [29Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -296,7 +297,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 29W.** [One drawing of the output fractions](ONE_PULSE.md#6-test-the-same-surface-three-ways) now serves the wave, a pointer and a dated record. For n modes, the unread calculation needs n probabilities with one normalization. The terminal price needs one additional coincidence fraction. The timing calculation needs the report rate and interval at each check. With the channel and clock supplied there are no fitted parameters. Quantum mechanics gives the same answers and supplies the amplitude and probability laws. The controlled construction adds a blank memory, a readout convention and new storage for dated answers. Keep the geometric bounds as tests of devices. Retire the inference that the least turn selects an event or prices its deposited action.
 
-**Next assignment, 29X.** Screen the Wigner–Araki–Yanase measurement limit, time-reference resources and time translation symmetry. Replace freely addressed arrival labels by true time translates of one positive-energy pulse. Can a strictly energy-conserving surface keep the named waves intact and acquire the [required marks](LoopPhase/survival.md)? Bound the disturbance if ideal preservation fails. Count any external clock, power source and conversion from angle to deposited action.
+**Fifty-fifth decision, 28 December 2026.** [True pulse delays](LoopPhase/translate.md) invalidate the ideal controlled return if every source of energy is included. The result holds without a sharp pointer or an upper energy cutoff. A finite-width device must disturb some named pulses if it mixes frequencies.
+
+**Next assignment, 29Y.** Screen optimal conservative channels and finite references at a specified partial frequency exchange. Use [the joint histogram bound](LoopPhase/translate-proof.md) to find the best possible time return given only an energy range, allowing arbitrary degeneracy. Compare costs to the variance bound and identify the apparatus states that would defeat a stronger claim.
 
 ## Define what light could minimize
 
@@ -605,6 +608,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[29V · A readable label](LoopPhase/pointer.md)** adds a fixed, initially blank pointer. One extra matched-output fraction determines the sharp terminal price. Error-free labels require extra motion. A second read changes the statistics in a binary example.
 
 **[29W · Timing an enduring report](LoopPhase/survival.md)** prices the ideal first-report distribution with scheduled blank inspections. The geometry separates a reusable pointer and a history of reports. Both descriptions still assume controllable arrival sectors.
+
+**[29X · Real delays and energy conservation](LoopPhase/translate.md)** separates independently addressable sockets from time translates. The earlier recorder needs disturbance or another resource in a closed physical account. A histogram test is sharp at fixed measured fluxes.
 
 ## Decide what survives
 

@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [An answer at the deadline or a history of answers?](LoopPhase/survival.md) · Two devices can return the same wave and reach the same final reporting rate. Preserving the full timing history at ever finer resolution requires unbounded rotation in this model.
+**Current finding** · [Can a surface mark a pulse's arrival and give it back intact?](LoopPhase/translate.md) · An exactly energy-conserving device cannot do both for genuine time shifts of one positive-energy pulse. The two-frequency example turns the obstruction into a measurable bound.
 
 | Read the phase and energy studies | What to look for |
 |---|---|
@@ -31,6 +31,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [29U · How fast can the returning wave change?](LoopPhase/speed.md) | One measured fraction certifies a sharp worst error for bounded joint motion. A later correction can remove the error entirely. |
 | [29V · Can a label come for free?](LoopPhase/pointer.md) | A fixed blank pointer can give useful, fallible answers at no extra rotation. Perfect reports require extra motion. |
 | [29W · Can a report survive repeated checks at finite cost?](LoopPhase/survival.md) | Any finite schedule is possible for the compatible wave snapshots. Maintaining a smooth distribution of first reports costs unbounded total rotation as checks become arbitrarily frequent. |
+| [29X · Can a surface mark true arrival times and return both pulses intact?](LoopPhase/translate.md) | No under strict energy conservation, a common initial apparatus and a pulse spectrum bounded below. Two frequency inputs reveal a disturbance floor. |
 
 | Read the receiver studies | What to look for |
 |---|---|

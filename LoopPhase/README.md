@@ -244,3 +244,13 @@ Run <code>python3 -B LoopPhase/pointer.py</code> and <code>python3 -B LoopPhase/
 Facchi and Pascazio Eq. (2.7) give repeated survival and Ciccarello et al. §5.8 describe diverging coupling in collision models. For fixed blank checks, prescribed residual waves and error-free lasting labels, the angular price per interval is sharp. A smooth history costs order square root of the number of equal inspections. Delaying all reports until the last check keeps the total finite but demands a growing peak. In a binary run at peak two, at least 12 reporting launches in 25 over 16 checks challenge the budget and inspection assumptions. No individual occurrence has been derived. Next replace freely controlled labels with physical time translates under energy conservation.
 
 Run <code>python3 -B LoopPhase/survival.py</code> and <code>python3 -B LoopPhase/survival_plot.py</code>. Seeds 2912501–2912502, matrix tolerance $10^{-9}$. Clean replay reproduced 143 tables and 23 figures. Prior reports copied into fresh storage work, while simply re-reading one coherent flag fails.
+
+## 29X · Can a surface tell when a pulse arrived and give it back intact?
+
+28 December 2026 UTC · [Source 60b8f21](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/60b8f21d9fedb69b9237084d7036a32a96a65747) · [Frozen comparison ac8c315](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ac8c3152decd62fdb61a15da55655590b383bec5) · [Closest result and search log](translate-protocol.md) · [Finding, derivation and test](translate.md) · [Data](translate-data.csv) · [Solver](translate.py) · [Plot](translate_plot.py)
+
+[Proof](translate-proof.md) · [Time overlaps](translate-overlap.csv) · [Fluxes](translate-flux.csv) · [Unitary checks](translate-check.csv) · [Trial design](translate-cost.csv)
+
+Wigner's example, Miyadera and Imai Theorem 2 and Hegerfeldt p. 240 supply the conservation and positive-energy precedents. With strict additive energy conservation, exactly returned translates of a lower-bounded signal cannot leave different marks, even at higher-order zeros of their overlap. For two frequencies the angle between joint histograms limits return fidelity. Aligned sectors attain the bound. At apparatus width two gaps, 1,976 or more scores in 2,280 mixed trials challenges the calibrated model. The ideal external controller violates energy conservation on the systems being counted. No physical click or energy unit was derived. Next optimize over the unknown energy distributions.
+
+Run <code>python3 -B LoopPhase/translate.py</code> and <code>python3 -B LoopPhase/translate_plot.py</code>. Seeds 2912601–2912602. Matrix tolerance $10^{-9}$. Clean replay reproduced 148 tables and 24 figures.
