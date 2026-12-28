@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 25E.** [The spin study](Matter/spin.md) separates the rotation sign from statistics. Screen the two-photon interference dip, exclusion, hidden internal degrees of freedom, timing and actual click records. Test whether exchange can be inferred from the observed dip alone.
+**Current assignment — Note 25F.** [The exchange proof](Matter/exchange.md) assumes a specified particle number, full access to internal labels and ideal split probabilities. Screen the timestamp and click comparison for a pulsed two-photon experiment. Audit what loss, timing and source errors might hide. Carry the missing connection between spin and statistics to relativistic fields.
 
 ## Progress
 
@@ -26,7 +26,8 @@
 | [25B](Matter/orbit.md) | Can one orbit identify a full oscillator ladder? | Conditional converse, sharp error comparison and randomized spectral intervals. Loss and timing failures. |
 | [25C](Matter/barrier.md) | Can a positive forbidden distance determine transmission? | Quantitative bound for one hill. Resonance counterexample and delay comparison for two. |
 | [25D](Matter/spin.md) | How can two rotations reveal a minus sign? | Exact calibration bounds and a counterexample to identifying exchange by rotations alone. |
-| [25E onward](#extend-the-same-rules-beyond-light) | Which geometric premises suffice for the remaining matter and exchange tests? | Next |
+| [25E](Matter/exchange.md) | How many mode settings can reveal exchange? | Minimum count with complete internal control. An extra hidden singlet reverses the result. |
+| [25F onward](#extend-the-same-rules-beyond-light) | Which geometric premises suffice for the remaining matter and exchange tests? | Next |
 | [26](#extend-the-same-rules-beyond-light) | What fixes relativistic fields and the classical limit? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
@@ -188,6 +189,8 @@ Apply the geometry to a massive particle interferometer, free spreading, a bound
 **[Barrier checkpoint](Matter/barrier.md).** A profile penalty sharpens the single-region ceiling. A free gap defeats the rule based on forbidden distance alone. Keeping complex wave amplitudes yields the interference and phase responses. The phase slope is an operational response, with no private propagation time established.
 
 **[Rotation checkpoint](Matter/spin.md).** Comparing the order of orthogonal half-turns cancels arbitrary common device phases. There are sharp predictions from noisy single-device scores. The spatial spin response still has to be calibrated. Exchange remains a separate premise in the nonrelativistic model.
+
+**[Exchange checkpoint](Matter/exchange.md).** One unknown preparation can reveal exchange under complete mode control with $2d-1$ settings. Full averaging with $d^2$ settings is often more useful. An uncontrolled internal degree of freedom can conceal the sign. Carry actual photon timing and readout separately.
 
 ### 26   Relativistic fields and the classical limit
 

@@ -32,6 +32,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Two turns can leave a sign](Matter/spin.md)** Note 25D shows how changing the order of two rotations reveals the spinor sign. [Calibration tests](Matter/spin.png) bound the result under noise. The same rotation geometry permits either exchange sign.
 
+**[How many settings reveal particle exchange?](Matter/exchange.md)** Note 25E gives the minimum for a known set of internal modes, even with an unknown entangled preparation. [The comparison](Matter/exchange.png) also shows the price of using so few settings.
+
 **Start with [What can a shortest path explain?](PhaseGeometry.pdf)** The 12-page research note develops one possible mechanism, tests it on entangled pairs and compares two ways a hidden distance might affect timing. [Related work](RELATED_WORK.md) maps the results to published papers and preprints, including a probability-theory proof of the main converse.
 
 **[Does the geometry simplify the physics?](COMPARISON.md)** This review compares the shortest calculations for the same observable, counts the state coordinates and separates a fixed transfer per cycle from a photon-number measurement.

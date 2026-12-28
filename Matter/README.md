@@ -33,14 +33,20 @@
 * **Limit.** Shared drift breaks the full independent interval. A path-specific phase can reverse the sign. Nonrelativistic rotations preserve either exchange sector, as anticipated by Harrison and Robbins. Exclusion follows only in the antisymmetric sector.
 * **Checks.** [Code](spin.py) · [Rotations](spin-turns.csv) · [Angle](spin-axis.csv) · [Random maps](spin-random.csv) · [Extremal rotations](spin-floor.csv) · [Mixtures](spin-drift.csv) · [Identical readings](spin-ambiguous.csv) · [Memory](spin-memory.csv) · [Plot](spin_plot.py). Seed 250004, absolute tolerance $10^{-10}$. Simulations only.
 
+**25E · Exchange with unknown inputs, 28 December 2026.** [Explanation, proof and precision](exchange.md) · [Searches and comparison from 2324054](exchange-protocol.md)
+
+* **Conditional proof for review.** The number of fixed one-arm unitary choices required to tell the exchange signs apart for every common unknown input from ideal split probabilities is $2d-1$. Davidson et al. Theorem 1.2 supplies the necessary dimension. Li, Wang and Duan Theorem 5 treats positive partial transpose at that dimension with less constrained summands. Here the upper construction uses actual unitaries with equal probabilities. Priority open.
+* **Failure and utility.** Fewer settings can cost enormous statistical precision. Shchesnovich Table I anticipates the hidden-mode reversal. Appending an unobserved antisymmetric pair and reversing statistics leaves every visible path count unchanged. [Figure](exchange.png) · [Code](exchange.py) · [Plot](exchange_plot.py).
+* **Checks.** [Designs](exchange-designs.csv) · [Block limits](exchange-limit.csv) · [Precision](exchange-margins.csv) · [Particle counts](exchange-outputs.csv) · [Hidden label](exchange-hidden.csv). Seed 250005, absolute tolerance $10^{-10}$. At $d=8$ tiny gaps required 65-digit rechecks. The 400-trial design assumes known internal dimension, one particle per input and absolute bias at most 1%.
+
 ## Reproduction
 
-Use a disposable copy. Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 and Matplotlib 3.10.8. Free flight uses no random numbers. Seeds for the other checks are given above. Keep assertions enabled. The absolute target on final moments and coherence is $10^{-8}$. Last digits and plot rendering can vary by library.
+Use a disposable copy. Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 and Matplotlib 3.10.8. The exchange checks use mpmath 1.3.0. Free flight uses no random numbers. Seeds for the other checks are given above. Keep assertions enabled. The absolute target on final moments and coherence is $10^{-8}$. Last digits and plot rendering can vary by library.
 
 ~~~sh
 python3 -m venv .venv
 . .venv/bin/activate
-python3 -m pip install -r PhaseRouting/requirements.txt
+python3 -m pip install -r Matter/requirements.txt
 export OPENBLAS_NUM_THREADS=1
 python3 -B Matter/free.py
 python3 -B Matter/focus.py
@@ -51,7 +57,9 @@ python3 -B Matter/barrier.py
 python3 -B Matter/barrier_plot.py
 python3 -B Matter/spin.py
 python3 -B Matter/spin_plot.py
+python3 -B Matter/exchange.py
+python3 -B Matter/exchange_plot.py
 git diff --stat -- Matter
 ~~~
 
-**Next step.** Screen what the two-photon coincidence dip can identify about statistics, internal overlap and timing when neither the preparation nor a fixed internal label can be taken for granted.
+**Next step.** Screen the time-resolved two-photon test, finite efficiency, missed events, background and input contamination. Determine how much of an apparent exchange reversal these readout effects alone can mimic.
