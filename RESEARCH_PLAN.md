@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 31I.** Screen the boundary Hamiltonian in gravity, quasilocal energy, spherical shell matching and gravitational dressing. Ask what a complete exterior gravitational history can actually certify about a single interior deposit. Start with a spherical receiver and the same incoming pulse. Can a marked layer and an unobserved layer share energy differently behind an identical exterior, even if all external clocks and the total mass are read? Include stresses, binding, redshift, causality, energy flux and the limits of the spherical argument. Compare a simple local measurement and a genuine holographic claim. Decide which extra datum could fix the recipient and whether a quantum of action entered independently.
+**Current assignment — Note 31J.** Screen conformal geometry, inverse boundary problems for light and Einstein matter. If an outside observer can send probes across a transparent interior and collect every electromagnetic response, can different distributions of energy still agree on every optical boundary record? Give an explicit regular construction or prove an obstruction under stated energy conditions. Test internal clock data, known local physics, ray arrival times and the full wave response separately. Identify what additional physical datum breaks the ambiguity and whether this teaches anything about action.
 
 ## Progress
 
@@ -149,8 +149,9 @@
 | [31F](Retention/menu.md) | Can a finite set of clock times suffice? | Yes for the one-unit part. A half-period clock needs a latest setting at tick 99 for the ideal 1% check. |
 | [31G](Retention/proper.md) | Can proper time supply the local phase test? | Fixed carriers cancel. A work supply evolving with the pair can erase the entire signal. |
 | [31H](Retention/plate.md) | Can a stationary boundary imitate a clock? | Every matched setting can agree on the tested lattice, even with zero added wait. Off-grid shifts can fail silently. |
-| [31I](#from-a-wave-to-a-detector-record) | Can the gravitational boundary determine a local payment? | Next |
-| [31J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [31I](Retention/shell.md) | Can exterior gravity identify the absorbing layer? | Every split can give the same exterior throughout a pulse. One extra interior clock resolves this two-layer case. |
+| [31J](#from-a-wave-to-a-detector-record) | Can all optical probes together locate the energy? | Next |
+| [31K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -425,7 +426,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Ninety-first decision, 28 December 2026.** [A stationary phase reader](Retention/plate.md) can reveal a relative phase at fixed total energy without measuring a global wait. The work ladder and calibrated phase scale enter by hand. Preserve this as an explanation of an ambiguous time record. Set aside further clock menus and ask whether a gravitational boundary supplies an independent energy measurement.
 
-**Next assignment, 31I.** Screen the boundary Hamiltonian in gravity, quasilocal energy, spherical shell matching and gravitational dressing. Ask what a complete exterior gravitational history can actually certify about a single interior deposit. Start with a spherical receiver and the same incoming pulse. Can a marked layer and an unobserved layer share energy differently behind an identical exterior, even if all external clocks and the total mass are read? Include stresses, binding, redshift, causality, energy flux and the limits of the spherical argument. Compare a simple local measurement and a genuine holographic claim. Decide which extra datum could fix the recipient and whether a quantum of action entered independently.
+**Ninety-second decision, 28 December 2026.** [Weighing a receiver from outside](Retention/shell.md) cannot locate its energy even with a full record of the exterior gravitational field. A signal from inside is a different measurement. This classical example leaves the stronger quantum holographic claims open.
+
+**Next assignment, 31J.** Screen conformal geometry, inverse boundary problems for light and Einstein matter. If an outside observer can send probes across a transparent interior and collect every electromagnetic response, can different distributions of energy still agree on every optical boundary record? Give an explicit regular construction or prove an obstruction under stated energy conditions. Test internal clock data, known local physics, ray arrival times and the full wave response separately. Identify what additional physical datum breaks the ambiguity and whether this teaches anything about action.
 
 ## Define what light could minimize
 
@@ -808,6 +811,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[31G · Two clocks and a hidden third one](Retention/proper.md)** A supported material receiver can gain differential proper time. Stationary carriers cancel, but the work supply can cancel the internal phase too. A literal inverse in the energy-conserving model fails for every wait.
 
 **[31H · A clock reading without a wait](Retention/plate.md)** A stationary boundary can report a correlation between energy and phase. The full matched scan cannot certify a lapse of time. Changing the physical hold separately breaks the ambiguity in this example.
+
+**[31I · Two layers with identical exterior gravity](Retention/shell.md)** A classical stress and flux calculation permits an arbitrary local share with unchanged exterior history. Redshift and binding prevent adding local readings directly. A central clock distinguishes the two known layers.
 
 ## Decide what survives
 
