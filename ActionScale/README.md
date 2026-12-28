@@ -4,6 +4,16 @@
 
 A crest can circle a boundary once per second. To count energy in the passing wave we need a way to turn cycles per second into joules. These studies distinguish the coefficient in the wave equations, differences between allowed energies, the readout of a single trial and the physical origin of a shared scale. All results here are mathematical or simulated.
 
+## What the time geometry explains
+
+**What is being minimized?** Fix the parts of two waves already seen at one position. Change the unobserved continuations to make the two complete waves as close as possible. The least difference in wave action equals the cost accumulated by one [causal memory](credit.md). In the [surface picture](boundary.md), the same calculation lets a sheet relax with part of its boundary held fixed. Its extra coordinate controls smoothing. Physical propagation is supplied by the wave equation.
+
+**What would an instrument see?** For known coherent light, a [weighted field measurement](overlap.md) turns that distance into the smallest possible overlap of its two reading distributions. Keeping the best reading now can cost information later. [One projection](retain.md) gives the exact price when the early reading is optimal. The [single peak](onepeak.md) avoids an unnecessary demand on the source. [Fixed bins](bins.md) avoid assuming a linear detector, at a large statistical cost.
+
+**Where does it fail?** A single photon and vacuum can have the same mean field. A pointwise pair rotation and a common broadband phase shift have [different causal properties](blind.md). [Winding](edge.md) and [thermal ordering](order.md) require additional physical input to fix the action scale. None of the calculations supplies an irreversible selection of a detector.
+
+**How does this compare with ordinary quantum mechanics?** The boundary construction identifies the relevant real field direction. Once that direction is known, the conventional coherent-state calculation is shorter. Quantum compatibility supplies the restriction on two retained readings. The classical comparison that fails grants simultaneous access to all the noisy components. No observation has separated this geometric description from quantum theory.
+
 ## Replay
 
 Use Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 and Matplotlib 3.10.8. In a clean copy from the repository root run
@@ -128,3 +138,11 @@ Run tent.py and tent_plot.py, deterministic. Compare [grids](tent-grid.csv) and 
 [Proof](onepeak-proof.md). The Hilbert overlap and Lu–Wang tradeoff from 33L apply without forcing the input to vanish at the first deadline. The [narrowing dip](onepeak-notch.csv) retains a full unit-template energy even as its action goes to zero. Compare the transmission-line scaling in Eqs. (37)–(40) of the cited PNAS article. A single continuous peak meets both template bounds. The ideal early meter has infinite mean frequency.
 
 Run onepeak.py and onepeak_plot.py, deterministic. Energy and overlap checks at $10^{-5}$. [Finite meters](onepeak-meter.csv), [weights](onepeak-weights.csv), [waveform](onepeak-wave.csv), [joint check](onepeak-joint.csv). At 315,178 Gaussian launches per sign, .007 simultaneous accuracy separates the .98602 upper and .98881 lower limits for the weaker normalized response. Only the classical jointly accessible model is distinguished from standard quantum physics. Next remove the transfer-linearity and Gaussian noise assumptions if possible.
+
+## 33O · Finite histograms without a detector slope assumption
+
+28 December 2026 UTC · [Source b96320b](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b96320bb1d71bb4ba7310590f99df7b784c8fd34) · [Frozen comparison 32d4f58](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/32d4f58731886ae8ef8bf004920119971ee4e270) · [Closest result and search log](bins-protocol.md) · [Finding, derivation and test](bins.md) · [Data](bins-data.csv) · [Solver](bins.py) · [Plot](bins_plot.py)
+
+[Proof](bins-proof.md). Coherent-probe derivatives after Eq. (10) of Rahimi-Keshari et al. and Lu–Wang Eqs. (5)–(6) are precedents. Two bounded scores with a finite central interpolation give a quantum upper bound of 1.917120 versus 1.974513 for the specified simultaneous classical outputs. No linear Gaussian detector premise is needed on the quantum side. Source calibration and causality remain. The sign and lowest-order designs fail.
+
+Run bins.py and bins_plot.py, deterministic. [Matrix and truncation checks](bins-grid.csv) within $10^{-6}$. [Predicted histograms](bins-distributions.csv). [Prospective allocation](bins-test.csv) of 281,564,133 launches, .005 systematic allowance and 1% risk per model for the primary comparison at the midpoint 1.9458165. This is a sufficient bound with high sampling cost. Next check whether a direct finite-preparation compatibility test is cheaper.

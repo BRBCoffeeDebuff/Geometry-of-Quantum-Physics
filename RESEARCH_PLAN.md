@@ -2,7 +2,18 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 33O.** Screen finite-separation information tradeoffs, joint measurement fidelity and non-Gaussian tests. Can one bound two responses from complete finite-setting histograms without assuming linear mean response, Gaussian noise or differentiable scores? Keep the single peak and causal one-copy restrictions. Begin with the classical overlap of two binary coarse grainings, then test whether coarse graining alone destroys the gap.
+**Current assignment — Note 33P.** Screen finite-probe compatibility, prepare-and-measure Gram bounds, confidence sequences and optimal experimental design. Try a direct finite joint-record bound for the 33N pulse without estimating a derivative. Use the existing 33O predicted data as a design calculation only. Price probe calibration, bounded statistics and actual launches. Abandon this branch if it adds no explanatory or practical value, then return to the origin of the quantum input rule.
+
+## Current assessment
+
+The most useful minimum is over [histories compatible with what has already arrived](ActionScale/README.md#what-the-time-geometry-explains). It gives a measurable overlap for coherent light at one deadline. It requires no physical shortcut through time. The [boundary and holography program](#holography-as-a-core-geometric-question) asks what can be reconstructed at a surface, what the surface paid and which information can be kept as a record.
+
+| Criterion | Assessment after 33O |
+|---|---|
+| Proof | Conditional equality for coherent-state overlap, a sharp compatibility limit after a perfect early reading and a bound for nine preparations |
+| Simplicity | One temporal memory and one real projection explain these selected calculations. A [single peak](ActionScale/onepeak.md) eliminates a costly forced zero. The full model still requires quantum inputs. |
+| Measurable distinction | The jointly accessible classical record is more permissive than standard quantum measurement. The proposed geometry agrees with quantum mechanics on the calibrated comparisons. No experiments have been performed. |
+| End-to-end explanation | Open. Derive the physical input ensemble, the universal action scale, how one irreversible outcome occurs and how the same rules compose across separated systems. A change of coordinates alone cannot settle these questions. |
 
 ## Progress
 
@@ -207,8 +218,9 @@
 | [33L](ActionScale/retain.md) | Can one record attain both time limits? | For equal lobes, keeping all early information leaves at most 95.10% of the separate late optimum. The proposed symmetric test lacks precision. |
 | [33M](ActionScale/tent.md) | Can a narrower dip make the readings incompatible enough? | All seven designs fail either the planned response margin or the source peak limit. |
 | [33N](ActionScale/onepeak.md) | Do we need two separate peaks? | One peak passes the source limits and separates two ideal record models at the planned accuracy. No quantum deviation. |
-| [33O](#from-a-wave-to-a-detector-record) | Can a finite set of raw records test the conflict without the linear Gaussian calibration? | Next |
-| [33P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [33O](ActionScale/bins.md) | Does the record test require a linear detector? | No on the quantum side. Fixed bins retain the contrast, but a distribution-free sampling guarantee is expensive. |
+| [33P](#from-a-wave-to-a-detector-record) | Can direct comparisons replace a costly derivative estimate? | Next |
+| [33Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -651,7 +663,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 33N.** The single peak removes a shape parameter and a forced zero. Its action distance has a direct operational meaning for coherent signals. The joint prediction uses the quantum commutator and the measured response model. Nothing in this argument selects a unique outcome or derives the absolute value of the quantum of action.
 
-**Next assignment, 33O.** Screen finite-separation information tradeoffs, joint measurement fidelity and non-Gaussian tests. Can one bound two responses from complete finite-setting histograms without assuming linear mean response, Gaussian noise or differentiable scores? Keep the single peak and causal one-copy restrictions. Begin with the classical overlap of two binary coarse grainings, then test whether coarse graining alone destroys the gap.
+**One hundred and fiftieth decision, 28 December 2026.** [Keep all outcome bins](ActionScale/bins.md). A finite-probe quantum ceiling dispenses with linear readout, Gaussian detector noise and score regularity. The worst-case launch guarantee is high. The two-response sign test fails.
+
+**Simplicity check after 33O.** Fewer assumptions about the output increase the number of source settings from two to nine and the conservative trial count by more than two orders of magnitude. The single-peak explanation remains shorter with one projection. Use the finite-bin test only when untrusted detector linearity warrants its cost.
+
+**Next assignment, 33P.** Screen finite-probe compatibility, prepare-and-measure Gram bounds, confidence sequences and optimal experimental design. Try a direct finite joint-record bound for the 33N pulse without estimating a derivative. Use the existing 33O predicted data as a design calculation only. Price probe calibration, bounded statistics and actual launches. Abandon this branch if it adds no explanatory or practical value, then return to the origin of the quantum input rule.
 
 ## Define what light could minimize
 
@@ -1150,6 +1166,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[33M · Source limits](ActionScale/tent.md)** preserves a near miss. The clock divides the waveform into two histories even when the field never turns off at the deadline.
 
 **[33N · The clock divides one pulse](ActionScale/onepeak.md)** removes the assumption that two successive readings require two peaks. It also exposes a control cost that action alone misses.
+
+**[33O · Keep the distribution](ActionScale/bins.md)** gives a finite-record comparison robust to receiver nonlinearities. The sign control fails and the straightforward sampling bound is costly.
 
 ## Decide what survives
 

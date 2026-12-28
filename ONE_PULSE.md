@@ -573,6 +573,10 @@ Two triangular peaks separated by a narrow dip can make the two readings harder 
 
 One triangular peak will do. Ask for the first reading at the top and the next one at the end. The [single-peak design](ActionScale/onepeak.md) requires a gentler field and separates two calibrated predictions about what can be written down together. A dip that looks vanishingly small can still carry a full pulse's worth of energy. The same geometry that predicts the best reading at each time also tells us why a single classical list of those readings is an extra assumption.
 
+## 70. Round the two answers
+
+Keep 25 possible values for each reading, including the tails. Compare how often they occur on a fixed set of signed pulses and on vacuum. The [finite-bin calculation](ActionScale/bins.md) works even if the instrument saturates. A sign alone loses the contrast. The conservative sampling bill rises to about 282 million launches. The mathematical comparison survives, while the recipe for a practical experiment still needs work.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
