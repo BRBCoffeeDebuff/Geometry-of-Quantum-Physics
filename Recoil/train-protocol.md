@@ -58,3 +58,40 @@ m4005  "emitted light" "separability" sequential quantum emitter photon entangle
 m4006  "PPT" low rank "3 qubits" separable rank 4 state UPB qubit qudit 2xN Kraus criterion
 m4007  symmetric projection of multiple qubits diagonal Dicke coefficient condition log convex moment sequence following Nengkun Yu theorem 1 2026
 ~~~
+
+## Follow-up screen after the design search
+
+28 December 2026 UTC. The variable-pulse example had three negative partial transposes, which **alone** cannot exclude mixtures of states separable across different cuts. Before a stronger proof, screened support, biseparability and symmetry arguments, as well as zeros in the proposed longer-train criterion. These are follow-up analyses. Keep the original measurement and its narrower null unchanged. No further empirical hypotheses tested.
+
+* [Augusiak et al.](https://doi.org/10.1103/PhysRevA.98.012321), PRA 2018, [Lemma 1 and Fact 1](https://arxiv.org/abs/1803.00279), already restricts permissible biseparable cuts under symmetry of subsystems. Closest support argument. An invertible local change of weights preserves separability questions. Verify the required symmetry on the full states including the internal directions. Seek a certified sign using independent arithmetic for the primary example. Check at least one control for which the reasoning would fail.
+* For missing temporal amplitudes, compare [Tura et al.](https://doi.org/10.22331/q-2018-01-12-45), Quantum 2018, [Theorem 3.1](https://arxiv.org/abs/1706.09423) on completely positive matrices of bipartite diagonal symmetric states, and the above qubit Hankel results, especially the endpoint restrictions of Quesada et al. For singular positive completion see [Zalar](https://doi.org/10.1007/s00020-021-02628-6), [Theorem 2.2](https://arxiv.org/abs/2007.11846) citing Albert. A missing number sector and an isolated zero inside a sector are different. Test a broken factorization, touching supports and a singular endpoint separately. Do not use an arbitrary tolerance to turn a small positive amplitude into an exact zero.
+* The follow-up considered the 2026 search index and open sources only. Prior work on these mathematical ingredients deserves credit even if the exact apparatus comparison is absent.
+
+
+~~~text
+m4008  "separability" "Dicke" states arbitrary subset single rank-one excitation sectors support with zero amplitudes diagonal locally filtered symmetric states
+m4009  qubits decomposing Dicke-diagonal states rank-one excitation sectors arbitrary computational support interval Boolean cube product vectors separability Hankel moment cone
+m4010  full separability sparse multipartite qubit states with holes in support product vector range criterion face hypercube orthogonal decomposition
+m4011  "separability" mixtures zero patterns multipartite product vectors support rectangle rank one slices symmetric excitation preserving states invariant U(1)
+m4012  separability qubit mixed states "Dicke" local diagonal filter arbitrary support subcube pure blocks excitation number phases range criterion
+m4013  "separability" "product vectors" support graph zero patterns bipartite multipartite states Boolean lattice PSD moment criterion separability face of separable states
+m4014  criterion rank one block diagonal with respect to Hamming weight quantum state decomposition coherent state product diagonal symmetry spin orbit filter zero amplitude
+m4015  "diagonal symmetric" states sparseness full rank separability trivial zeros only moment cones decomposition across faces n qubits 2026
+m4016  quantum information product state support local symmetry number preserving states tensor completely positive rank-1 reductions invariant cone power sums Dicke states 2026
+m4017  "multipartite" "Hankel" separability criterion symmetric diagonal states N-qubits 2026 sequential excitation weighted mixtures time pulse product rank one matrices
+m4018  Hankel positive semidefinite completion shared endpoint diagonal moment problem Schur complement minimal extension truncated moment sequence pseudoinverse
+m4019  separability Dicke qubits "Hankel" PSD Schur complement truncated moment problem boundary extension generalized moment cone pseudoinverse flat matrix
+m4020  "separability" rank one U(1) invariant block zeros product separable weights entanglement moment sequence intervals Schur complement constrained subspace qubits
+m4021  "orthogonal" "product vectors" separability multiqubit excitation-number diagonal arbitrary holes support patterns faces fixed products zero support
+m4022  Dicke diagonal "positive" "Schur complement" entanglement criterion Hankel shifted matrix moments separability arbitrary initial weights
+m4023  "genuine multipartite" "range criterion" low rank three qubits biseparable product vectors rank 4 witness subspace
+m4024  "genuine multipartite entanglement" "rank" 3 qubits range biseparability only one bipartite cut support states product vectors
+m4025  "biseparability" "rank" mixture W anti-W GHZ three qubits vacuum full mixture range criterion partial transpose fully inseparable
+m4026  "genuine" "tripartite" entanglement "support" exclusion pure biseparable states range criterion Dicke W and anti-W states rank four 3 qubits
+m4027  rank-four three qubit states genuine multipartite entanglement with product vectors across only one bipartition criterion support NPT semidefinite PPT mixtures
+m4028  "NPT" across every bipartition symmetric subspace biseparable implies fully separable GME Dicke W mixtures white noise GHZ range criterion
+m4029  micromaser "genuine tripartite entanglement" "successive" three qubits Jaynes Cummings sequential emission memory cavity state W Fock 2026
+m4030  "symmetric subspace" biseparable "fully separable" multipartite entanglement genuine proof product vectors extension local isometries subsystem states
+m4031  subspace criterion for genuine multipartite entanglement rank-4 state mixtures pairwise separable robustness edge states witnesses “range criterion” 2026
+m4032  "genuinely entangled subspaces" biseparable "product vectors" rank 4 3 qubit genuine entanglement negative partial transpose entanglement criterion projector witness
+~~~
