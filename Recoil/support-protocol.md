@@ -50,3 +50,19 @@ m4042  "q-binomial" "moment sequence" infinite product geometric random variable
 m4043  "generalized Stieltjes-Wigert" "moment sequence" Berg Christiansen generalized Stieltjes Wigert polynomials q p q sequence Hankel
 m4044  generalized Stieltjes-Wigert polynomials moment sequence Christiansen Berg kernel polynomials q^(n+1)^2 p moments inversion
 ~~~
+
+## Weak resonant pulse follow-up
+
+Screened the elementary small-pulse application of the equal-ratio rule before computing it. [Daryanoosh et al.](https://doi.org/10.1103/PhysRevA.98.062104), PRA 2018, [abstract and Sec. II](https://arxiv.org/abs/1807.02169), derives reduced-system dynamics from repeated quantum interactions with qubit environments. The output retained here is the complementary train. [The single-mode exact trigonometric amplitudes](when-protocol.md) already occur in Ghosh et al. (10)–(12). Test the full three-register criterion on the weak resonant branch, comparing a geometric survival amplitude matching the leading transfer rate. Verify the leading power of the determinant with independent high-precision evaluation of the actual strings and compare to the two-register criterion. This checks one mathematical consequence of the earlier proof, without claims about a continuous monitoring limit or priority.
+
+~~~text
+m4045  quantum micromaser "weak coupling" sequential atoms superradiance weak pulse entangled output atoms absence entanglement expansion Markovian limit three pulses
+m4046  "micromaser" "tripartite entanglement" atomic beam short interaction time entangled output consecutive three qubits weak excitation
+m4047  "weak interaction" repeated interaction cavity bosonic mode output qubits entanglement separable superradiance quantum trajectories exponential no jump temporal mode
+m4048  "no-jump" conditional survival amplitude log concavity cos sqrt geometric progression entanglement weak Jaynes Cummings repeated collision model time
+m4049  "ln cos" sqrt x log concavity cosine tan sqrt x inequality power series monotonicity concave function
+m4050  "sequential" "weak" identical pulses micromaser Jaynes-Cummings entanglement without pair correlations weak continuous limit three atoms
+m4051  repeated interactions amplifier pure birth linear process emitted photons output temporal modes separable thermal stimulated excitation quantum-limited amplifier vacuum idler
+m4052  "weak" "micromaser" atoms entanglement three cavity passing Fock state short time behavior single excitation photon-number statistics
+m4053  separability output pure birth Lindblad bosonic stimulation vacuum random phase mode quantum limited amplifier superradiance temporal entanglement wavepacket 2026
+~~~

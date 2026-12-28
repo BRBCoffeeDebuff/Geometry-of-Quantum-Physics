@@ -1,0 +1,26 @@
+name,length,strings,separable,reason,min_PT,f0,ratio,geometric
+flat,2,4,1,passes,2.081668171e-17,1/2,1,1
+smaller,2,4,1,passes,0.03765927445,1/2,2/3,1
+rotating,2,4,1,passes,0.03030441755,1/2,3*I/4,1
+larger,2,4,0,insufficient endpoint,-0.001876021055,1/4,6/5,1
+phase_flip,2,4,1,passes,0.03765927445,1/2,2/3,1
+flat,3,8,1,passes,-7.434271695e-17,1/2,1,1
+smaller,3,8,1,passes,-3.140566079e-17,1/2,2/3,1
+rotating,3,8,1,passes,-8.482782701e-17,1/2,3*I/4,1
+larger,3,8,0,negative pivot,-0.006340542293,1/4,6/5,1
+phase_flip,3,8,0,ratio mismatch,-0.02415008323,1/2,2/3,0
+flat,4,16,1,passes,-6.298039949e-17,1/2,1,1
+smaller,4,16,1,passes,-7.909325831e-17,1/2,2/3,1
+rotating,4,16,1,passes,-4.948897328e-17,1/2,3*I/4,1
+larger,4,16,0,negative pivot,-0.01629287099,1/4,6/5,1
+phase_flip,4,16,0,ratio mismatch,-0.03474115482,1/2,2/3,0
+flat,5,32,1,passes,-8.778588397e-17,1/2,1,1
+smaller,5,32,1,passes,-1.03959962e-16,1/2,2/3,1
+rotating,5,32,1,passes,-1.674592417e-16,1/2,3*I/4,1
+larger,5,32,0,negative pivot,-0.03458131853,1/4,6/5,1
+phase_flip,5,32,0,ratio mismatch,-0.03585076706,1/2,2/3,0
+flat,6,64,1,passes,-1.394058576e-16,1/2,1,1
+smaller,6,64,1,passes,-3.389885139e-16,1/2,2/3,1
+rotating,6,64,1,passes,-4.081431542e-16,1/2,3*I/4,1
+larger,6,64,0,negative pivot,-0.05872990027,1/4,6/5,1
+phase_flip,6,64,0,ratio mismatch,-0.03606250723,1/2,2/3,0
