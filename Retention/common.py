@@ -1,4 +1,4 @@
-"""Shared table and plotting conventions for the absorption studies."""
+"""Shared table and plotting conventions for the retention studies."""
 import csv
 from pathlib import Path
 

@@ -32,3 +32,11 @@ Run pad.py and pad_plot.py. [Probability bounds](pad-bounds.csv) · [Optimizatio
 **Conditional sharp bound.** [Proof](gate-proof.md) applies Kaarnioja Theorem 3.1 and the Fejér bound to time chains with a partially observed last echo. With one finite pulse the watched exit has two nonzero guarantees, 4.95% and 14.64% for a three-delay window. A second independently occupied input can make it completely dark. This is ordinary wave optics.
 
 Run gate.py and gate_plot.py. [Slots](gate-slots.csv) · [Grid failure](gate-edge.csv) · [Controls](gate-controls.csv) · [Sample](gate-sample.csv) · [Power](gate-test.csv). Seeds 3102001–2. Identity target $10^{-9}$, spectrum $10^{-7}$, 99% simultaneous sample bands. For the specified three-slot experiment a normalized mean below .15 in 512 trials challenges incoherent independent routing with .010 adverse systematic bias. Next remove the assumption of a hard pulse window.
+
+## 31C · A delayed difference with uncertain pulse edges
+
+28 December 2026 UTC · [Source 72ca1c5](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/72ca1c58adaa99ccb2aaa2834ff1731ec57dd721) · [Frozen comparison b88a32b](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b88a32b229bd7b2be737f733db76b9883139f00f) · [Closest result and search log](tails-protocol.md) · [Finding, derivation and test](tails.md) · [Data](tails-data.csv) · [Solver](tails.py) · [Plot](tails_plot.py)
+
+**Conditional sharp bound.** [Proof](tails-proof.md) uses graph localization and quadratic elimination. With N central samples per longest chain and L exterior samples at each end, zero is possible if and only if the allowed guard-to-center ratio reaches $2L/N$. No hard support assumed. One missing guard or an extra independent input defeats the stated test.
+
+Run tails.py and tails_plot.py. [Matrix checks](tails-dual.csv) · [Controls](tails-controls.csv) · [Samples](tails-sample.csv) · [Power](tails-test.csv). Seeds 3103001 and 3103002, identity $10^{-8}$, optimization $10^{-6}$, 99% sampling bands. At N = 3 with L = 1, score below .045 in 65,536 launches challenges mean central energy at least .60 with .003 adverse score bias. Next test a simpler change of reference when the goal is to bound escape from the paid pad.

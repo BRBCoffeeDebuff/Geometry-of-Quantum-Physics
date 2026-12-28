@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 31C.** Screen concentration inequalities, discrete boundary penalties and pulse-tail models. For one monitored difference port with a full nominal gate, replace a strict input window by an upper bound on the energy outside. Find the least tail fraction that can fake zero, the sharp lower guarantee below it and a check using both outer time intervals.
+**Current assignment — Note 31D.** Screen randomized phase measurements and local conservation tests. Can a bounded reading on one escape port, combined with all flags and 30Z, certify near-unit retention without measuring the pad? Allow occupations outside the single sector to be arbitrary, try continuous divisions and a missed output, and test whether any exact amount follows.
 
 ## Progress
 
@@ -143,8 +143,9 @@
 | [30Z](Absorption/unit.md) | Can the field certify one available excitation? | Over 62.6% in the target sector if four tests pass. Identical marks allow zero capture. |
 | [31A](Retention/pad.md) | How much is retained by the marked pad? | A conditional 41.7% joint guarantee. Identical readings can hide a battery or a second chamber. |
 | [31B](Retention/gate.md) | Can every route arrive and still leave a dark port? | Yes for independent paths. One bounded pulse gives a sharp floor that changes at the last echo. |
-| [31C](#from-a-wave-to-a-detector-record) | How much light outside the input gate can hide the rest? | Next |
-| [31D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [31C](Retention/tails.md) | Can pulses outside the window hide what is inside? | Two extra equal flashes suffice for three central ones. A weighted test survives if both ends are checked. |
+| [31D](#from-a-wave-to-a-detector-record) | Can monitoring escaped energy replace a pad measurement? | Next |
+| [31E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -405,7 +406,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Eighty-fifth decision, 28 December 2026.** [A finite two-path pulse](Retention/gate.md) leaves a minimum at one observed port because the first and last copies lack partners. Hard temporal support and a vacant spare do the work. The same geometry admits perfect darkness with an extra input.
 
-**Next assignment, 31C.** Screen concentration inequalities, discrete boundary penalties and pulse-tail models. For one monitored difference port with a full nominal gate, replace a strict input window by an upper bound on the energy outside. Find the least tail fraction that can fake zero, the sharp lower guarantee below it and a check using both outer time intervals.
+**Eighty-sixth decision, 28 December 2026.** [Checking the neighboring times](Retention/tails.md) removes strict temporal support in the ideal delay circuit. A finite difference and two exterior energies can bound a central mean. This still leaves the receiver energy budget and the cost of collecting every relevant mode.
+
+**Next assignment, 31D.** Screen randomized phase measurements and local conservation tests. Can a bounded reading on one escape port, combined with all flags and 30Z, certify near-unit retention without measuring the pad? Allow occupations outside the single sector to be arbitrary, try continuous divisions and a missed output, and test whether any exact amount follows.
 
 ## Define what light could minimize
 
@@ -776,6 +779,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[31A · Retained energy at the marked site](Retention/pad.md)** gives an angle bound for a meter that responds to superpositions and a simpler bound for a scalar response law. The strongest failed control produces exactly the same readings with a completely empty pad.
 
 **[31B · Arrival and cancellation](Retention/gate.md)** uses the same two travel times for each pulse. The measured field combination fixes what the screen can see. The continuous extremum exposes a failed finite grid.
+
+**[31C · Pulse edges](Retention/tails.md)** gives a sharp trade between outside energy and visible differences. The model needs a single incident field, two calibrated delays and access to neighboring times.
 
 ## Decide what survives
 
