@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [What keeps two lamps from firing together?](Absorption/lamps.md) · Local silence on vacuum forbids a double report from one excitation. The result supplies a reason for exclusion, while still assuming the excitation count.
+**Current finding** · [When two photons look like one](Absorption/triple.md) · Any two analyzer settings can miss an extra photon. Three perpendicular settings test the input number with two threshold detectors, under a calibrated loss model.
 
 | Read the absorption studies | What to look for |
 |---|---|
@@ -20,6 +20,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [30J · How many hidden states must two lamps retain?](Absorption/room.md) | A fixed timing advantage costs increasing numbers of accepted states even with an arbitrary clock in the same energy span. |
 | [30K · Can a narrow spread in payment hide the missing states?](Absorption/width.md) | Yes. With a relative time gate there is a cost in the product of energy width and time window. |
 | [30L · Can local responses explain exclusive reports without assuming them?](Absorption/lamps.md) | Yes, given one excitation, silence on vacuum and perfect response. Shared preparation can double the independent coincidence ceiling with imperfect responses. |
+| [30M · Can a few changes of basis test the single-excitation premise?](Absorption/triple.md) | Three perpendicular analyzer axes suffice under calibrated threshold counting. Any two can miss a pair. |
 
 | Read the phase and energy studies | What to look for |
 |---|---|
