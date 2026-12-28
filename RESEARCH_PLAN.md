@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 29G.** Screen equilibrium reweighting, coarse thermometry and energy calibration. Can two thermal preparations and a mean energy fix individual payments on the [29A clock](LoopPhase/loop.md)? Test the distinction between the energy governing preparation and the number later reported, with hidden apparatus energy and finite errors.
+**Current assignment — Note 29H.** Screen detector tomography, state-dependent measurement errors and statistical estimation of likelihood ratios. Can two phase-randomized pulses of different brightness certify an arbitrary late report against a clock label using only two bounded averages? Compare to [29B](LoopPhase/clock.md), retain misses and test preparation leakage.
 
 ## Progress
 
@@ -95,8 +95,9 @@
 | [29D](LoopPhase/order.md) | Can the area law be inferred from one wave? | Yes for continuous additive unitary controls with perfect contrast everywhere. Integer steps can completely miss a ripple. |
 | [29E](LoopPhase/reach.md) | What does the closest combination of earlier waves predict? | Its squared mismatch is the sharp upper limit on the next dark fraction after perfect finite calibration. Every smaller value is possible. |
 | [29F](LoopPhase/null.md) | Can the distance be measured by subtraction? | Two power readings bound it with full collection. A single holographic mode can miss the entire residual. |
-| [29G](#from-a-wave-to-a-detector-record) | Can equilibrium rule out fluctuating payments? | Next |
-| [29H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [29G](LoopPhase/thermal.md) | Can equilibrium exclude fluctuating payments? | Thermal energy is fixed by equality with a true empty state and a calibrated mean. A late meter can still be wrong on every occupied trial. |
+| [29H](#from-a-wave-to-a-detector-record) | Can two ordinary pulses test an individual report? | Next |
+| [29I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -235,7 +236,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Thirty-seventh decision, 28 December 2026.** [Direct optical check](LoopPhase/null.md) saves trials at high precision. One blocked-arm reading takes the place of phase reconstruction. Unknown scalar phases are acceptable. Hidden spatial transformations break the inference. Return to individual energy readings.
 
-**Next assignment, 29G.** Screen equilibrium reweighting, coarse thermometry and energy calibration. Can two thermal preparations and a mean energy fix individual payments on the [29A clock](LoopPhase/loop.md)? Test the distinction between the energy governing preparation and the number later reported, with hidden apparatus energy and finite errors.
+**Thirty-eighth decision, 28 December 2026.** [Two thermal preparations](LoopPhase/thermal.md) and one calibrated mean test equilibrium energy sharpness. A hidden reference or error added after preparation defeats the inference about detector payment.
+
+**Next assignment, 29H.** Screen detector tomography, state-dependent measurement errors and statistical estimation of likelihood ratios. Can two phase-randomized pulses of different brightness certify an arbitrary late report against a clock label using only two bounded averages? Compare to [29B](LoopPhase/clock.md), retain misses and test preparation leakage.
 
 ## Define what light could minimize
 
@@ -510,6 +513,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[29E · A distance with an operational meaning](LoopPhase/reach.md)** · The smallest squared error in combining earlier shifted waves is exactly the greatest possible next dark probability. Perfect local fringes extend globally with analytic return amplitudes, while arbitrarily close local agreement need not extrapolate uniformly.
 
 **[29F · Direct optical subtraction](LoopPhase/null.md)** · The last path alone normalizes the residual. A camera seeing only one mode can report perfect cancellation even though a later order test fails completely.
+
+**[29G · Thermal energy and later readings](LoopPhase/thermal.md)** · The warm empty fraction can constrain energy fluctuations through a sharp two-sided inequality. A noisy later meter can evade it completely.
 
 ## Decide what survives
 

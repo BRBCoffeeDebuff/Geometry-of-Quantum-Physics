@@ -74,3 +74,13 @@ Run <code>python3 -B LoopPhase/reach.py</code>, <code>python3 -B LoopPhase/reach
 Guyon et al. Eq. (2) and the linear combination method of Childs and Wiebe supply the optics. The power relative to the last path alone bounds the squared residual, even with unknown scalar weights. Full collection is essential. At .00005 absolute hit-rate bias the planned direct test needs 1.44 million heralds versus 11.75 million for the best of eight separate-overlap designs. At .00015 the ranking reverses. Excludes prior detector characterization. Nothing fixes the energy of an individual event. Next examine an independent equilibrium constraint.
 
 Run <code>python3 -B LoopPhase/null_cost.py</code>, <code>python3 -B LoopPhase/null.py</code> and <code>python3 -B LoopPhase/null_plot.py</code>. Seed 2912061, tolerance $10^{-9}$. Isolated replay reproduced 27 tables and six plots.
+
+## 29G · Two temperatures and one mean
+
+28 December 2026 UTC · [Source a6ace2a](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a6ace2a233ad137ec222e55dd4f760052fcfede0) · [Frozen comparison 8a759b9](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/8a759b96d38ae067974b8bd22af84ed34ab44079) · [Closest result and search log](thermal-protocol.md) · [Finding, derivation and test](thermal.md) · [Data](thermal-data.csv) · [Solver](thermal.py) · [Plot](thermal_plot.py)
+
+[Proof and experimental gates](thermal-proof.md) · [Sampled trials](thermal-trials.csv) · [Continuous energies](thermal-continuous.csv) · [Moment programs](thermal-moment.csv) · [Pair counts](thermal-cost.csv) · [Energy calibration](thermal-mean.csv)
+
+Shirts Eqs. (4)–(6) give the thermal tilt and Pinelis Theorem 2.1 covers separate tails. A single score and a cold mean force the equilibrium step with a true zero anchor. The sharp two-sided bound gives a finite error test. The binary warm empty fraction is .20 for a fixed step versus 1/6 in the split example. The 17,352-pair comparison needs .002 control of the directional probability. A drifting clock copies this gap. A hidden empty-state energy and an unrelated late report defeat wider claims. Next use two deliberately prepared mixtures to examine a late report directly.
+
+Run <code>python3 -B LoopPhase/thermal.py</code> and <code>python3 -B LoopPhase/thermal_plot.py</code>. Seed 291207, $10^{-9}$ analytical tolerance. Four mesh spacings, final optimization gap below $1.17\times10^{-6}$. Isolated replay reproduced 33 tables and seven figures.
