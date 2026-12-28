@@ -359,6 +359,18 @@ What if the two receivers get a small clue about **which other station** was cho
 
 Now count a point for one report and subtract one for a double. The best ordinary wave strategy in this model scores .660, against .735 predicted for the photon source. The reason is visible in the failures. The classical strategy makes two stations light together on 11.33% of launches, the specified photon mixture on only .29%. The conditional gap tests a model of the light and receivers. The amount of energy left in either station needs a separate measurement.
 
+## 39. Find out who paid
+
+A signal can trip a battery-powered switch. Put a meter on the part of each receiver that actually keeps the energy. Sometimes let the two waves arrive separately. On other launches bring them together at a balanced splitter and read both output energies. Make the choice at random after preparing the pulse.
+
+If one recombined output is perfectly dark, two classical waves had to be equal. Each brought only half the energy. More generally, take the square roots of the two output energies, add them, square the answer and divide by two. [That is the most either arm could have carried](Receivers/budget.md). It applies even if the device that picks a winner knows the entire history.
+
+![One-arm energy and a test with two samples](Receivers/budget.png)
+
+In the photon example the larger direct pad reading averages .887 reference units. The most one arm could have carried in a continuous-wave account averages .446. A model can reproduce every energy reading by moving .441 units per launch on average between the two pads. No continuous-wave explanation respecting these boundary measurements can do it more cheaply.
+
+Standard quantum mechanics predicts both samples by applying the chosen optical transformation before measuring the energy. It does not require such a hidden transfer. Nothing in the wave argument chooses a universal action scale. A quiet exit is useful because it constrains the other account of energy flow, even when both accounts agree about interference.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
@@ -372,7 +384,7 @@ Now count a point for one report and subtract one for a double. The best ordinar
 | How often does a port win? | Compare one uniform share with p | The origin of p and a physical source of the distribution |
 | Can both lamps report? | Given one excitation and silent local vacuum, [both cannot](Absorption/lamps.md) | Input number, local response and the quantum probability law |
 | What can paired field samples reveal? | [Undo the splitter](Absorption/unit.md) and check the shapes of both distributions | A calibrated projection law and the oscillator model for number inference |
-| How much arrives? | A continuous transfer scales with the wave. The same phase record permits [different sharp payments](Absorption/deposit.md) | A mechanism fixing the quantum scale and the coupling to the instrument |
+| How much arrives? | [Add two square roots](Receivers/budget.md) to bound the available wave energy. A continuous transfer scales with the wave. The same phase record permits [different sharp payments](Absorption/deposit.md) | A mechanism fixing the quantum scale and the coupling to the instrument |
 | Can a later choice change a mark already read? | [Test the earlier marginal](Absorption/routes.md) with a later independent switch | A clock, a genuinely closed record and a causal response law |
 | When is the result permanent? | Attempt to erase the record and recover interference | Which systems are accessible and what physically prevents reversal |
 

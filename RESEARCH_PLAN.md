@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 32D.** Review the repository and literature on wave visibility, path energy imbalance and calorimetric localization. Can mean input energy and a dark recombination port on a random sample bound the energy actually retained at a single marked pad on other launches? Allow arbitrary brightness fluctuations. Test hidden supplies, storage, incomplete collection and incompatible quantum readouts. Keep the continuous-field comparator free of any assumed photon ladder.
+**Current assignment — Note 32E.** Read 30M, 31A, 32D and prior work on classical versus quantum Stokes measurements and energy localization before computing. Replace the two different readouts by the same isolated pair of calorimeters in several random bases chosen after preparation. Ask for the minimum average transfer across all settings, even when both pads may secretly exchange energy. Include unobserved modes and losses. Check whether this removes a measurement premise or merely changes the apparatus.
 
 ## Progress
 
@@ -170,8 +170,9 @@
 | [32A](Receivers/pair.md) | Can two random receivers check a common wave? | The reference misses and doubles force at least 55.82% role-dependent answers in a classical table. Equal marginals can hide them. |
 | [32B](Receivers/blur.md) | Can random loss hide an arm difference? | For four stations the ceiling stays at two thirds through 50% input distinguishability with independent private controls. Partner clues are excluded. |
 | [32C](Receivers/partner.md) | Does a clue about the partner matter? | It breaks the singles cutoff. Subtracting doubles restores a conditional .660 classical ceiling versus .735 predicted for the photon mixture. |
-| [32D](#from-a-wave-to-a-detector-record) | Can a dark port bound what one marked pad keeps? | Next |
-| [32E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [32D](Receivers/budget.md) | How much could one arm deliver? | Exactly .44137 extra units per launch are needed to reproduce the specified full energy records with continuous waves. A transfer model attains it. |
+| [32E](#from-a-wave-to-a-detector-record) | Can changing the basis remove the special role of a dark-port meter? | Next |
+| [32F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -498,7 +499,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 32C.** The polygon makes the price of a path label visible. The earlier double penalty is more useful than a new optical mechanism here. The conventional calculation uses one number distribution and two silence probabilities. The geometry has supplied inequalities for a class of wave models. The assumption that light is prepared and paid out in discrete units is still external. A hologram or a minimum travel time has not reduced that cost.
 
-**Next assignment, 32D.** Review the repository and literature on wave visibility, path energy imbalance and calorimetric localization. Can mean input energy and a dark recombination port on a random sample bound the energy actually retained at a single marked pad on other launches? Allow arbitrary brightness fluctuations. Test hidden supplies, storage, incomplete collection and incompatible quantum readouts. Keep the continuous-field comparator free of any assumed photon ladder.
+**One hundred and thirteenth decision, 28 December 2026.** [The energy budget](Receivers/budget.md) allows arbitrary brightness and global choices of winner. Matching the complete benchmark costs .44137 units per launch in the classical field model. Even a coherent state with quantized absorption exceeds the raw budget. This concerns individual energy delivery. It is no nonclassicality certificate for the source.
+
+**Simplicity check after 32D.** The triangle inequality is now enough to rule out a local continuous energy payment for a specified record, however the winner was selected. The extra measurements are much harder than detecting a click. Light in a definite number state and calibrated quantum energy readout already supply the conventional prediction. A common geometry of time and action has not yet replaced those inputs. The next comparison should use the same meters in every setting.
+
+**Next assignment, 32E.** Read 30M, 31A, 32D and prior work on classical versus quantum Stokes measurements and energy localization before computing. Replace the two different readouts by the same isolated pair of calorimeters in several random bases chosen after preparation. Ask for the minimum average transfer across all settings, even when both pads may secretly exchange energy. Include unobserved modes and losses. Check whether this removes a measurement premise or merely changes the apparatus.
 
 ## Define what light could minimize
 
@@ -923,6 +928,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[32B · A path label in the light](Receivers/blur.md)** The shield against a small difference between two arms comes from conditional independence of the local optical changes and the geometry of the allowed response probabilities. The operation itself appears in 30O. Shared losses, a copied setting or an extra mode invalidate the inference.
 
 **[32C · Keep the doubles](Receivers/partner.md)** A partner-dependent optical field can imitate the high single-report fraction at a conditional diameter of .2. It pays with double reports. Reusing the earlier penalty restores a gap of .07486 in mean score, conditional on the full information budget. Neither score says how much energy a pad receives.
+
+**[32D · Use the energy readings](Receivers/budget.md)** A classical wave bound follows by adding the square roots of the two measured output energies. For one flag, the ordered coupling gives the least extra energy a model must supply. Including double-pad gains tightens the example. Both number calibration and loss accounting belong to the instrument comparison. Neither winding nor a temporal minimum fixes the size of a payment.
 
 ## Decide what survives
 
