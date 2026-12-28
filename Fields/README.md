@@ -88,6 +88,11 @@
 
 **Replay through 26N, 28 December 2026 UTC.** The 44 commands for field calculations and plots below ran on a fresh export of the Git index with one OpenBLAS thread. SHA-256 matched all 95 field tables and 14 figures. Local link checks and the [routing verifier](../PhaseRouting/FollowUp/verify.py) passed on 179,200 joint rows, 24 summaries and 36 canonical cases. This checks reproducibility in this environment. It supplies no independent experimental data.
 
+**26O · Monitoring and time, 28 December 2026.** [Reader account](watch.md) · [Search and frozen comparisons from d1cef5b](watch-protocol.md) · [Derivation and rejection design](watch-proof.md) · [Figure](watch.png).
+
+* **Conditional result.** Given diagonal quantum probes, a continuous inferred path probability and a coherence guarantee after every history, a Brownian likelihood clock bounds all first exits and all binary decisions on the record. Compare Wiseman and Ralph Eq. 16, Clerk et al. Eq. 12 and Shepp et al. Eq. 2. Finite confidence shifts the reported statistics. Quantum probabilities for entire strings are assumed. A single probe or a projective jump defeats the continuity premise. A fair walk in the amplitude angle gives the wrong answer.
+* **Checks.** [Probe and stopping code](watch.py) · [Plot](watch_plot.py) · [Branch trees](watch-tree.csv) · [Refinement](watch-chain.csv) · [Integration](watch-quadrature.csv) · [Counts](watch-sample.csv) · [Variants](watch-control.csv). Seed 261500, plot seed 261501. Aligned finest-grid errors below 0.001, normalization below $10^{-10}$. Nonaligned thresholds retained with a separate overshoot check. A conditional upper budget of half a decay time limits a two-rate contrast to 68.27 points. No hardware test or difference from ordinary quantum mechanics.
+
 ## Reproduction
 
 From a clean checkout with Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 Matplotlib 3.10.8 and mpmath 1.3.0. Region checks are deterministic. The light mode check uses the seed recorded above. Keep assertions enabled. Absolute thresholds $10^{-9}$ on kernels and $10^{-11}$ on Fock and mode tests. Bitwise output can depend on the libraries.
@@ -141,7 +146,9 @@ python3 -B Fields/energy.py
 python3 -B Fields/energy_plot.py
 python3 -B Fields/choice.py
 python3 -B Fields/choice_plot.py
+python3 -B Fields/watch.py
+python3 -B Fields/watch_plot.py
 git diff --stat -- Fields
 ~~~
 
-**Next step.** Screen whether reversible monitoring and conditioning can produce a single stochastic record without assuming its outcome probabilities. Audit which measure or boundary conditions fix eventual absorption and how an unread monitor changes interference.
+**Next step.** Test whether a continuous nondemolition monitor with a randomly scheduled deadline can give exponential loss of interference on every unbroken experiment. Try to distinguish it by re-preparing the system, then ask which finite physical resource fails.

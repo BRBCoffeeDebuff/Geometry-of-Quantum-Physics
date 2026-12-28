@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 26O.** Can a continuous geometric monitoring law account for one eventual record? Start from two receivers. Compare the probability of each record, the time to decide and the loss of coherence to the same reversible interaction with a measured or unread monitor. Identify where a probability measure first enters.
+**Current assignment — Note 26P.** Can exponential dephasing from launch conceal finite-time certainty on continuous records? Investigate random measurement schedules, restart tests, the resource cost and what can be realized at bounded strength.
 
 ## Progress
 
@@ -42,8 +42,9 @@
 | [26L](Fields/ladder.md) | Does light splitting require an integer ladder? | Three families force the coherent kernel and clock spectrum under stated premises. Finite angles can miss high windings. |
 | [26M](Fields/energy.md) | Can passive division and conversion tie the clock to measured energy? | Fluctuating distributions survive. One scale test and adequate links give a sharp conditional spacing. |
 | [26N](Fields/choice.md) | Can an energy transfer already have selected one record? | A sharp reversal limit for an early classical record. Storage can preserve phase. |
-| [26O](#extend-the-same-rules-beyond-light) | What assumption selects one monitoring history? | Next |
-| [26P onward](#extend-the-same-rules-beyond-light) | What fixes interactions and the classical limit? | Planned |
+| [26O](Fields/watch.md) | What assumption selects one monitoring history? | The evidence geometry gives sharp conditional speed limits. Record probabilities were supplied. |
+| [26P](#extend-the-same-rules-beyond-light) | Does the average interference curve certify the speed limit? | Next |
+| [26Q onward](#extend-the-same-rules-beyond-light) | What fixes interactions and the classical limit? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -252,6 +253,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[26M · Energy per turn](Fields/energy.md)** A splitter constrains the distribution on each level. Shared frequency conversion leaves an arbitrary noise law even with perfect conservation. A further energy scaling comparison removes this freedom under the independence and network assumptions. One calibration of action remains. Revisit what a single outcome would mean in this system.
 
 **[26N · Storage and selection](Fields/choice.md)** A classical label produced by a quantum instrument constrains recoverable phase. The trine test permits arbitrary surviving information within a label. The assumption of a single recorded outcome is still external. The next step is to audit monitoring laws and the probability measure they use.
+
+**[26O · Continuous records](Fields/watch.md)** A finite rate of information under every history stretches a short arc of amplitudes into an infinite evidence interval. The bound applies to observed yes frequencies. The measurement probabilities enter when assigning weights to whole probe records. Simply specifying a metric gives neither those weights nor a completed choice.
 
 ## Decide what survives
 

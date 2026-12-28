@@ -64,6 +64,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Does storing one excitation settle the outcome?](Fields/choice.md)** Reversing the transfer can test for a classical record left behind. [Three receivers](Fields/choice.png) give a sharp bound even when some storage attempts fail. Conventional quantum storage predicts the simulated signal.
 
+**[When has a receiver really decided?](Fields/watch.md)** A 90% confidence threshold shifts the favored fraction from 75% to 81.25% in an ideal monitor. [Three probe readings](Fields/watch.png) separate the loss of interference from the evidence retained.
+
 **Start with [What can a shortest path explain?](PhaseGeometry.pdf)** The 12-page research note develops one possible mechanism, tests it on entangled pairs and compares two ways a hidden distance might affect timing. [Related work](RELATED_WORK.md) maps the results to published papers and preprints, including a probability-theory proof of the main converse.
 
 **[Does the geometry simplify the physics?](COMPARISON.md)** This review compares the shortest calculations for the same observable, counts the state coordinates and separates a fixed transfer per cycle from a photon-number measurement.
