@@ -4,13 +4,14 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Does repeated use pick one amount of energy?](Absorption/fixed.md) · A clock spanning one color gap favors a payment halfway between the two colors. At four-thirds of a gap, a different payment wins. The score and the allowed spectrum both matter.
+**Current finding** · [Where does the pulse bandwidth go?](Absorption/bands.md) · Two receivers can give exactly the same arrival statistics. One deposits a sharp amount and leaves the energy spread in the clock. The other leaves that spread in the meter.
 
 | Read the absorption studies | What to look for |
 |---|---|
 | [30A · Does the arrival label fix the amount absorbed?](Absorption/deposit.md) | Identical error-free statistics allow gains of 5 or 6. The clock pays the difference. |
 | [30B · How many arrivals can one clock read?](Absorption/sequence.md) | A perfect record costs one usable level per pulse. With mistakes allowed, order matters. |
 | [30C · Does sustained use select a fixed energy gain?](Absorption/fixed.md) | The midpoint wins on integer spans. A clock spanning four-thirds of a gap breaks the rule. |
+| [30D · Where does the pulse bandwidth go?](Absorption/bands.md) | The same arrival statistics can hide a sharp or a spread-out payment. A continuous input needs a matching output. |
 
 | Read the phase and energy studies | What to look for |
 |---|---|

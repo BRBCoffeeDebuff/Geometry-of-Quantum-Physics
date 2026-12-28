@@ -1,0 +1,3 @@
+test,case,bias,adverse,launches,cutoff,size,power,replications,rejected
+bandwidth,bound,0.005,0.4925,171,100,0.009615225152153,0.9565572836762,50000,0.00978
+bandwidth,design,0.005,0.645,171,100,0.009615225152153,0.9565572836762,50000,0.95504
