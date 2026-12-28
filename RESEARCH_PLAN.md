@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 25C.** [One orbit](Matter/orbit.md) determines relative spacings only under strong wave assumptions. Screen tunneling and barrier traversal. Compare minimum distance in a forbidden region with exact transmission, including the roles of phase, reflections and time. Keep spin and exchange next.
+**Current assignment — Note 25D.** [The tunneling study](Matter/barrier.md) retains a geometric bound but refutes transmission based on forbidden distance alone. Screen spatial rotations, interferometric spinor signs and identical-particle exchange. Check what fixes the choice of representation and statistics. Include two-photon interference and exclusion.
 
 ## Progress
 
@@ -24,7 +24,8 @@
 | [24C](Composition/remote.md) | Can one four-port router serve two distant detectors? | Proposed local action fails with four strictly positive gains. Analytical proof and numerical error budget. |
 | [25A](Matter/free.md) | Do packet spreading and recoil select the free kinetic law? | Counterexample, conditional boost proof and refocusing test. |
 | [25B](Matter/orbit.md) | Can one orbit identify a full oscillator ladder? | Conditional converse, sharp error comparison and randomized spectral intervals. Loss and timing failures. |
-| [25C onward](#extend-the-same-rules-beyond-light) | Which geometric premises suffice for the remaining matter and exchange tests? | Next |
+| [25C](Matter/barrier.md) | Can a positive forbidden distance determine transmission? | Quantitative bound for one hill. Resonance counterexample and delay comparison for two. |
+| [25D onward](#extend-the-same-rules-beyond-light) | Which geometric premises suffice for the remaining matter and exchange tests? | Next |
 | [26](#extend-the-same-rules-beyond-light) | What fixes relativistic fields and the classical limit? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
@@ -182,6 +183,8 @@ Apply the geometry to a massive particle interferometer, free spreading, a bound
 **[Free motion checkpoint](Matter/README.md).** Full boosts fix dispersion up to calibration and frame. One kick size plus widths does not. A known input phase or two additional mode preparations give stronger tests. Check the kinetic term separately before attributing a bound-state result to the potential.
 
 **[Trap checkpoint](Matter/orbit.md).** One displaced minimum-uncertainty packet can diagnose all relative spacings under closed autonomous dynamics. Finite observations give weaker weighted guarantees. A common energy offset, the action unit and actual transition rules remain unspecified.
+
+**[Barrier checkpoint](Matter/barrier.md).** A profile penalty sharpens the single-region ceiling. A free gap defeats the rule based on forbidden distance alone. Keeping complex wave amplitudes yields the interference and phase responses. The phase slope is an operational response, with no private propagation time established.
 
 ### 26   Relativistic fields and the classical limit
 

@@ -21,9 +21,15 @@
 * **Failures.** Sixteen equally spaced readings can miss a level shift that causes 39.48% failures under the randomized schedule. Pure loss invalidates the unitary bound. Scalar offsets drop out. The action scale, individual transition and detector record are still separate.
 * **Checks.** [Code](orbit.py) · [Sharpness](orbit-sharp.csv) · [Haar checks](orbit-random.csv) · [Angular refinement](orbit-grid.csv) · [Loss](orbit-loss.csv) · [Time comparison](orbit-time.csv) · [Numerical checks](orbit-accuracy.csv) · [Motion](orbit-path.csv) · [Conditional confidence calculation](orbit-bands.csv) · [Plot](orbit_plot.py). Seed 250002 for 216 Haar matrices. Tolerance $10^{-9}$ for final absolute probability checks and $10^{-4}$ relative for sharpness. One 95% upper limit on a hypothetical binary failure rate supplies all spectral guarantees. No physical data.
 
+**25C · A hill and a gap, 28 December 2026.** [Explanation, proof and test](barrier.md) · [Literature and frozen design from 365fd87](barrier-protocol.md)
+
+* **Prior work and conditional advance.** Mierczyński Prop. 1.1 gives the basic growth inequality. Visser Eq. 46 bounds transmission from below. Boonserm and Visser Eqs. 75–77 give the transfer geometry. Keeping the first term in a positive ordered integral gives a quantitative penalty for an unmatched profile. It bounds the difference in resonant phase slopes of mirrored slabs with the same source and detector positions. Priority open.
+* **Failure.** The same forbidden thickness gives 7.07% or 100% transmission as a gap opens. Two gaps give the same carrier amplitude and differ in phase slope by 8.68 scaled time units. A finite packet can miss the narrow resonance. This is ordinary coherent wave physics. No physical timing or counting data.
+* **Checks.** [Code](barrier.py) · [Single barriers](slabs.csv) · [Gap scan](resonance.csv) · [Delay and density checks](phase-delay.csv) · [Refinement](barrier-checks.csv) · [Bandwidth](bandwidth.csv) · [Figure](barrier.png) · [Plot code](barrier_plot.py). Seed 250003, 256 random stacks. Targets $10^{-8}$ amplitude, $10^{-9}$ bound checks and $10^{-6}$ delay. [Instrument, bias budget and one primary rejection rule](barrier.md#calculations-and-prospective-test).
+
 ## Reproduction
 
-Use a disposable copy. Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 and Matplotlib 3.10.8. Free flight uses no random numbers. The oscillator checks use the seed above. Keep assertions enabled. The absolute target on final moments and coherence is $10^{-8}$. Last digits and plot rendering can vary by library.
+Use a disposable copy. Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 and Matplotlib 3.10.8. Free flight uses no random numbers. Seeds for the oscillator and barrier checks are above. Keep assertions enabled. The absolute target on final moments and coherence is $10^{-8}$. Last digits and plot rendering can vary by library.
 
 ~~~sh
 python3 -m venv .venv
@@ -35,7 +41,9 @@ python3 -B Matter/focus.py
 python3 -B Matter/plot.py
 python3 -B Matter/orbit.py
 python3 -B Matter/orbit_plot.py
+python3 -B Matter/barrier.py
+python3 -B Matter/barrier_plot.py
 git diff --stat -- Matter
 ~~~
 
-**Next step.** Screen tunneling through a barrier. Contrast minimizing a positive distance in the forbidden region with exact transmission including reflections. Test which change of apparatus leaves a proposed distance invariant but changes a measurable outcome.
+**Next step.** Screen the origin of spinor rotations, interferometric signs and exchange. Separate the choice of representation in the state space from what a pair of identical particles must do. Keep the photon dip and fermion exclusion as checks.
