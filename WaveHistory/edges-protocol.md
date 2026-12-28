@@ -80,3 +80,21 @@ m3657  "1712" holographic codes "minimum cut" weighted perfect tensors deformati
 m3658  "approximate quantum error correction" transition between perfect tensor GHZ tensor restoring coherence visibility recovery quantitative deformation maximal single legs discrete holography
 m3659  "ququart" "Latin squares" mutually orthogonal "4" secret sharing imperfect four-party one uniform equal phase marginals weighted tensor coefficients
 ~~~
+
+## Additional diagnostic fixed before simulation
+
+Ask about every reduced spectrum of the four-leg pure state formed with a maximally entangled reference. Test two reorderings of $(.4,.4,.1,.1)$ at fixed physical labels. Compare the correctable pair of timing labels as well as the best full-space fidelity. Permuting a local coordinate is already a reason for such spectra to agree. This test concerns a **named** pair whose clock assignment is independently fixed. No claim of inequivalence under unconstrained relabeling, no change to the primary contrast and no new statistical test.
+
+[Bený, Kempf and Kribs, PRL (2007), Theorem 2, Eq. (5)](https://arxiv.org/pdf/quant-ph/0608071#page=2) give the commutant test for the recoverable algebra. Compare [Harlow, Theorems 3.1 and 5.1](https://arxiv.org/pdf/1607.03901#page=22) on operator reconstruction and entropy relations across code states. The spectra here are for *one* input with its reference. The full text of [this 2026 work on state-dependent geometries](https://doi.org/10.1007/JHEP11%282026%29102) was unavailable through the PDF reader. No priority inference from that search.
+
+Supplementary search, 28 December 2026 UTC.
+
+~~~text
+m3660  "entropy vector" holographic codes "same" entropies "recoverable" subalgebra operator reconstruction which model classical observables distinguish erasure identical cut spectra
+m3661  "entanglement spectra" "same" holographic codes erasure protection logical operators distinguished fixed algebra isospectral subregions
+m3662  "entropy vector" quantum code "same" subsystem entropies entanglement spectra inequivalent stabilizer code distinguish operators basis marginal recovery
+m3663  "same entanglement spectra" "all" quantum multipartite subsystems does not determine state locally unitary equivalent marginal problem qutrit
+m3664  "entanglement spectra" reconstruction holographic codes same local transformations logical operators entropies fixed basis recovery algebra state dependent
+m3665  "orthogonal arrays" "entanglement spectra" full reductions same all states pair phase recovery distinguish exact quantum error classical information mixed input
+m3666  "operator algebra" correctable code commutant complementary fixed point recovery diagonal distinguishable classical logical observables Koashi Imoto erasure Theorem Bény Kempf Kribs
+~~~
