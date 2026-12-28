@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 31P.** Screen causal scattering theory, delay operators, spectral factorization and two-frequency polarization measurements. In a passive stationary optical device, can two interiors yield identical polarization operations at every individual frequency and differ on the timing of one pulse? Remove a common clock shift. Test whether the missing cross-frequency information fixes a least delay, identifies propagation versus storage, or still allows inequivalent implementations. Start with two coherent frequencies and a controlled internal path. Include an absolute time reference, causality and an explicit loss channel. Compare conventional pulse propagation and the proposed temporal distance rule on the same all-launch record.
+**Current assignment — Note 31Q.** Screen matrix minimum-phase energy theorems for polarization operations measured at every frequency. With only that spectrum fixed, is one passive causal realization earliest by every deadline for every input, polarization analyzer and retained reference? Treat rectangular factors, unknown paths, fixed baseline, losses and degeneracies explicitly. Test whether any physical principle selects the fastest realization.
 
 ## Progress
 
@@ -156,8 +156,9 @@
 | [31M](Retention/recoil.md) | Do light and matter share one action scale? | A closed phase match can fix ratios. Equal exchanges can still vary continuously. |
 | [31N](Retention/cone.md) | What leaves a dipole’s dark direction? | Two models agree at every angle. Their joint polarization rates are 0.49% and 2.22%. Mixing restores agreement. |
 | [31O](Retention/surface.md) | How many independent polarization responses does a surface see? | Two with linear settings, four with complete polarimetry on an interior ray. Hidden paths can reproduce the full operation. |
-| [31P](#from-a-wave-to-a-detector-record) | Can a pulse reveal hidden delay after complete single-frequency measurements? | Next |
-| [31Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [31P](Retention/echo.md) | Can a spectrum and a flash both miss a delay? | Yes. Two coherent flashes change a slot probability from 50% to 10% with the same earliest time and flash histogram. |
+| [31Q](#from-a-wave-to-a-detector-record) | Does a complete polarization spectrum give an attainable earliest bound? | Next |
+| [31R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -448,7 +449,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 31O.** [The reader's guide](ONE_PULSE.md#23-what-if-we-send-something-slower-than-light) compares what an observer can infer in three cases. Two angular scans reconstruct two static radial functions with one calibrated speed and a complete set of return angles. The geometric argument explains a missing scale and uses the standard geodesic equations. Two outgoing directions give an energy ratio for a free target with known mass. Adding four phase vectors, parallelism and a one-for-one match exposes a possible common action scale, without improving the recoil prediction. Finally a two-component polarization with 16 independent real response coefficients at one ray can be inferred from 16 unconditional transmission probabilities. The four hidden-path amplitudes are one factorization. With a specified charge, mass, energy, initial spin distribution and coupling, conventional quantum electrodynamics fixes the coefficients across rays. The fitted network borrows those coefficients. No new fundamental constant, rule for individual outcomes or experimentally distinct prediction has emerged. Keep the geometric reconstructions and failures. Return to pulse timing before attributing a physical distance to an inferred phase.
 
-**Next assignment, 31P.** Screen causal scattering theory, delay operators, spectral factorization and two-frequency polarization measurements. In a passive stationary optical device, can two interiors yield identical polarization operations at every individual frequency and differ on the timing of one pulse? Remove a common clock shift. Test whether the missing cross-frequency information fixes a least delay, identifies propagation versus storage, or still allows inequivalent implementations. Start with two coherent frequencies and a controlled internal path. Include an absolute time reference, causality and an explicit loss channel. Compare conventional pulse propagation and the proposed temporal distance rule on the same all-launch record.
+**Ninety-ninth decision, 28 December 2026.** [Two coherent flashes](Retention/echo.md) expose a hidden phase in a device that agrees on every single-frequency polarization map and on the impulse histogram. The fastest permitted arrival remains fixed. No universally earlier member exists if the measured histogram admits genuinely different pulse responses.
+
+**Next assignment, 31Q.** Screen matrix minimum-phase energy theorems for polarization operations measured at every frequency. With only that spectrum fixed, is one passive causal realization earliest by every deadline for every input, polarization analyzer and retained reference? Treat rectangular factors, unknown paths, fixed baseline, losses and degeneracies explicitly. Test whether any physical principle selects the fastest realization.
 
 ## Define what light could minimize
 
@@ -845,6 +848,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[31N · A nominally dark direction](Retention/cone.md)** The polarized electron formula and a fitted axis-preserving rule agree in intensity for every direction and separate in a joint polarization record. Incoherent mixing can produce both linear readings. Absolute rates and individual-event statistics need extra assumptions.
 
 **[31O · Complete polarization at a surface](Retention/surface.md)** Two complex responses suffice for linear measurements and four are necessary with complete polarization on a noncollinear electron ray. A unitary with hidden paths gives identical polarization and reference data. This is a conditional count of amplitudes, with no claim of a unique interior or a fixed action unit.
+
+**[31P · A clock and two flashes](Retention/echo.md)** A common impulse histogram forces any ordering valid for every input and deadline to be equality. Three delay taps give a minimal counterexample to predicting arrivals from that histogram and every single-frequency response.
 
 ## Decide what survives
 
