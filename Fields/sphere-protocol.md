@@ -81,3 +81,25 @@ m2279  "entangled" "icosahedron" optimal measurement verification qubit singlet 
 m2280  verification untrusted dimension steering singlet robust extractability average singlet fidelity linear witness three Pauli settings state extraction trusted side
 m2281  "Heaviside" distribution polynomial approximation one-sided moment matching Gauss quadrature polynomial degree duality interpolating orthogonal polynomials
 ~~~
+
+## Calibration extension and numerical plan
+
+After finding the order-16 polynomial, check common axis drift separately from a mismatch between the reference and the analyzer. [Rosset et al., Phys. Rev. A 86, 062325 (2012), Definition 1](https://arxiv.org/pdf/1203.0911#page=2) set out the imprecise-axis problem for qubit measurements. Use the classical derivative inequality in [Totik, *Bernstein-type inequalities*, Eq. 1.1](https://publicatio.bibl.u-szeged.hu/3240/1/2150364.pdf#page=1) on the lower polynomial, since the actual majority operator can vary rapidly. Verify a common drift of up to 0.1° in fixed known directions numerically and derive a separate uniform bound. Check local marginals on a separate crossed pair of axes including both choices at both ends. Keep the primary family of two error counts unchanged. Keep this diagnostic distinct from a loophole-free causality test.
+
+The rational certificate and the finite grid were chosen after numerical exploration of interpolation orders and a shift by half a spin spacing. Use 9 Gauss heights and 18 equally spaced azimuths, identifying antipodal axes. The finite proof will be a direct inequality certified for all spins. No statistical comparison for selecting polynomial nodes.
+
+~~~text
+m2282  "quantum verification" "imperfect measurements" quantum state verification noisy rotation angle measurement error robustness optimal two-qubit state certification
+m2283  "approximate spherical designs" quantum systems moment operator errors approximate design norm spherical harmonics polynomial quadrature perturbation bound
+m2284  Bernstein inequality trigonometric polynomials degree n derivative sup norm n times sup proof classical theorem
+m2285  "parameter-shift" trigonometric polynomials Bernstein angular measurements errors quantum state verification rotation bounded frequency directional derivative
+m2286  measurement misalignment robust measurements entanglement witnesses angular errors qubit axes Rosset strength independent calibration
+m2287  "quantum state verification" calibration "AKLT" practical verification experimental measurement errors angles robustness spin
+m2288  "gate verification" reference frame-independent experimental angular imperfections sign measurement fidelity independent calibration
+m2289  self-testing extracted qubit diamond norm Choi trace distance gate error dimension qubit worst case entanglement fidelity inequality
+m2290  "Robustness" "singlet" self-testing measurement misalignment verification gate trace distance Fuchs van de Graaf channel average fidelity all input states bound 2
+m2291  spherical designs Gauss Legendre product rule equally spaced azimuth spherical harmonic exact quadrature sphere t-design weighted Gauss nodes
+m2292  spherical t designs icosahedron symmetry finite quadrature Delsarte Goethals Seidel platonic solids spherical 5-design bound
+m2293  "verification" "spherical" icosahedron sign operator unknown dimension dichotomic spin tests AKLT higher spin
+m2294  "degree" "spherical designs" verification robustness spin t averaging finite twirling tests unknown dimension singlet steering
+~~~
