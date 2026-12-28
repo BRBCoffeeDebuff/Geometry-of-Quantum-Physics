@@ -59,3 +59,20 @@ m2213  "spin" probabilities sign operator "phase covariant" arbitrary collective
 m2214  "covariant" approximate coding no-go finite discrete symmetry angular momentum charge conservation quantum reference frames
 m2215  SU(2) Wigner d matrix transform Krawtchouk polynomials spin-j probabilities formula rotation elements discrete orthogonal polynomials
 ~~~
+
+## Size control before numerical work
+
+Can an input-independent polarized ensemble defeat a size-independent approximate claim? Check the matched error and compare opposite analyzer directions that have the same cosine with a selected tag. This control exploits coarse collective spin readout as in [Kofler and Brukner, PRL 101, 090403 (2008), p. 2, coherent states and grouped eigenvalues](https://arxiv.org/pdf/0706.0668#page=2). Use [Hoeffding (1963), Theorem 2](https://doi.org/10.1080/01621459.1963.10500830) as a conservative comparator to exact binomial tails. Check odd sizes 1 to 201, reveal the raw vote frequencies and keep the cost in spins visible. The concentration mechanism is standard. The question concerns its consequences for the four-tag calibration. This is an analytic and numerical negative control without an additional sampled detection claim.
+
+~~~text
+m2216  spin coherent majority probability binomial tail halfspace angular momentum hemisphere spin sign large j classical probability upper bound
+m2217  classical limit sign of spin coherent state coarse grained measurements Kofler Brukner majority spin positive probability binomial
+m2218  "spin coherent" "majority vote" qubit measurements law of large numbers sign of collective magnetization binomial transition sharp threshold rotation
+m2219  verification with coarse-graining collective spin measurement large spin state discrimination same hemisphere no information angular momentum
+m2220  "spin coherent state" binomial distribution sign spin probability hemisphere angular rotations binomial tail formula
+m2221  "qubit" "sign" coarse graining spin Wigner function classical limit binomial spin coherent state probability measurements
+m2222  Hoeffding 1963 Theorem 2 sums of bounded random variables pdf bound binomial tails Chernoff
+m2223  quantum state transfer channel certification output constant high success all tests robust self testing dimension dependent coarse measurements spin majority
+m2224  coherent spin states sign of spin threshold classical limit Tsirelson precession score polarization sign expectation tail
+m2225  "polarization" "collective spins" "binomial" pointer measurement directions qubit large N sharp threshold
+~~~
