@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 24.** [The single-system results](StateGeometry/README.md) are conditional on the state, mixer and translation assumptions. Check whether independently prepared systems and controllable interactions fix a common complex description. Screen prior work before deriving joint positivity or a singlet. Keep the earlier assumptions about the clock, action and recording separate.
+**Current assignment — Note 24B.** [One contact](Composition/contact.md) fixes the finite joint state space under explicit assumptions. Determine what a specified physical interaction actually prepares, including biased pairs and a singlet. Derive the analyzer response for swapping from independent sources. Audit unconditioned local statistics, timing and loss separately. Screen prior work first.
 
 ## Progress
 
@@ -19,7 +19,8 @@
 | [23B](StateGeometry/pairs.md) | How do two-path descriptions fit together? | Conditional proof, calibration failures and consistency test. |
 | [23C](StateGeometry/time.md) | Is stationary evolution a shortest route? What fixes its energy? | Shortest-route claim refuted in invariant ray geometry. Three-return test and limits. Energy scale still free. |
 | [23D](StateGeometry/pixels.md) | What can a finite image say about momentum? | Conditional continuum construction, sharp limit with missing light and controls. |
-| [24](#24-compose-independent-systems) | What fixes the geometry of composite states and interactions? | Next |
+| [24A](Composition/contact.md) | Can one reversible contact determine the joint geometry? | Conditional proof for unequal finite sizes, orientation and energy calibration. |
+| [24B onward](#24-compose-independent-systems) | What produces entanglement and which records can be seen locally? | Next |
 | [25–26](#extend-the-same-rules-beyond-light) | Can those same premises explain matter and fields? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
@@ -157,6 +158,8 @@ Derive the space of distinguishable preparations, equivalences under unobserved 
 Compare with geometric quantum mechanics and operational reconstructions. If a complex Hilbert space, the Born rule or unitary evolution is assumed, mark the corresponding result as conditional. A shorter derivation for one analyzer does not establish a simpler general theory. [9, 10]
 
 ### 24 Compose independent systems
+
+**[Contact checkpoint](Composition/README.md).** A fixed reversible correlating pulse plus full local control and complete local statistics forces global positivity up to phase sense in the finite model. Local tests without a contact do not suffice. Preserving energy gaps on restriction is a separate premise. Work through the actual preparation and readout next.
 
 Begin with [the previous projection result](ProjectionGeometry/README.md) and the distinction between shared operations and synchronized phases. Test candidate composition rules first on two independently calibrated two-path systems. Record separately which states local measurements distinguish, which predictions require an interaction, and whether local probabilities force positivity for global measurements. Find a counterexample before adding extra structure if possible.
 

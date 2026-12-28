@@ -65,4 +65,4 @@ git diff --stat -- StateGeometry
 
 [Camera and optimizer checks](pixels.py) use seed 230026 and absolute tolerance $10^{-9}$ on the model inequalities. The initial solver diagnostic may vary by platform. The independent tridiagonal method supplies the recorded solutions. [Plot](window.py) reads the camera and precision tables.
 
-**Next step.** Begin [composition](../RESEARCH_PLAN.md#24-compose-independent-systems) by screening reconstructions from local tomography, positivity of product outcomes and controllable interactions. Read the earlier [two-system comparison](../ProjectionGeometry/README.md) first.
+**Continuation.** [Note 24A](../Composition/README.md) takes up the composition question using the [earlier two-system comparison](../ProjectionGeometry/README.md).

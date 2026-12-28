@@ -20,6 +20,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[How much momentum spread can four pixels guarantee?](StateGeometry/pixels.md)** Note 23D bounds how narrow the angular spectrum can be when both tails of a beam miss the camera. [The picture](StateGeometry/window.png) shows where finer pixels stop helping.
 
+**[What joins two quantum systems?](Composition/README.md)** Note 24A asks what one reversible interaction can force when the devices have different numbers of paths. A loop of three contacts exposes incompatible phase conventions.
+
 **Start with [What can a shortest path explain?](PhaseGeometry.pdf)** The 12-page research note develops one possible mechanism, tests it on entangled pairs and compares two ways a hidden distance might affect timing. [Related work](RELATED_WORK.md) maps the results to published papers and preprints, including a probability-theory proof of the main converse.
 
 **[Does the geometry simplify the physics?](COMPARISON.md)** This review compares the shortest calculations for the same observable, counts the state coordinates and separates a fixed transfer per cycle from a photon-number measurement.
