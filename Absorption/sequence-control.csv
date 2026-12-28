@@ -1,0 +1,5 @@
+test,N,order,score,comparison
+equal_signs,1,p01,0.5,unambiguous
+independent,1,p01,0,unambiguous
+dephased,1,p0011,0.09955188036812,correct
+renewed,1,p0011,0.1835106006396,correct

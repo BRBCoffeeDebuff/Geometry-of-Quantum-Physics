@@ -4,11 +4,12 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Two detector gains give identical timing records](Absorption/deposit.md) · Either 5 or 6 energy units can accompany the same error-free phase reports. The clock takes up the difference.
+**Current finding** · [A clock can fill up before the next pulse arrives](Absorption/sequence.md) · With four pulses, simply reordering the same payments changes the best complete record from 13.27% to 18.35%.
 
 | Read the absorption studies | What to look for |
 |---|---|
 | [30A · Does the arrival label fix the amount absorbed?](Absorption/deposit.md) | Identical error-free statistics allow gains of 5 or 6. The clock pays the difference. |
+| [30B · How many arrivals can one clock read?](Absorption/sequence.md) | A perfect record costs one usable level per pulse. With mistakes allowed, order matters. |
 
 | Read the phase and energy studies | What to look for |
 |---|---|

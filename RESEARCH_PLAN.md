@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 30B.** Screen repeated reference use and block discrimination. Require a prescribed deposit on every accepted pulse. Compare perfect reports with blanks against correct whole strings allowing errors. Give the same finite clock to a sequential receiver and a collective one. Test whether the order of deposits can matter.
+**Current assignment — Note 30C.** Screen finite batteries, bounded walks and constrained binary coding. Fix the same meter gain on every immediate absorption. Allow any finite reference spectrum inside a fixed energy span. Determine whether long strings select a gain, test short strings, and distinguish deliberate optimization from a physical law.
 
 ## Progress
 
@@ -116,8 +116,9 @@
 | [29Y](LoopPhase/ladder.md) | How well can finite energy support preserve the two times? | A single angle solves the best return at specified frequency exchange. Four and five energy gaps can give the same optimum. |
 | [29Z](LoopPhase/reader.md) | Can the same returned wave hide different records? | Yes. At the best return score, the reader can have 50% or 81.06% success on exactly the same signal channel. The better memory still has no perfect answers. |
 | [30A](Absorption/deposit.md) | Does the arrival label fix the amount absorbed? | Identical error-free statistics allow gains of 5 or 6. The clock pays the difference. |
-| [30B](#from-a-wave-to-a-detector-record) | How many consecutive arrivals can one clock identify? | Next |
-| [30C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [30B](Absorption/sequence.md) | How many arrivals can one clock read? | A perfect record costs one usable level per pulse. With mistakes allowed, order matters. |
+| [30C](#from-a-wave-to-a-detector-record) | Does sustained use select a fixed energy gain? | Next |
+| [30D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -310,7 +311,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Fifty-eighth decision, 28 December 2026.** [The clock as an energy store](Absorption/deposit.md) lets two gains share the same sign statistics. Exact restoration on every accepted event removes the phase advantage. The assumed spectrum still selects which gains are possible.
 
-**Next assignment, 30B.** Screen repeated reference use and block discrimination. Require a prescribed deposit on every accepted pulse. Compare perfect reports with blanks against correct whole strings allowing errors. Give the same finite clock to a sequential receiver and a collective one. Test whether the order of deposits can matter.
+**Fifty-ninth decision, 28 December 2026.** [A single finite clock](Absorption/sequence.md) reads fewer complete strings when payments become final too soon. Error-free reading consumes a level of usable support per successful step on the optimal uniform preparation. Deferring all payments helps when errors are allowed.
+
+**Next assignment, 30C.** Screen finite batteries, bounded walks and constrained binary coding. Fix the same meter gain on every immediate absorption. Allow any finite reference spectrum inside a fixed energy span. Determine whether long strings select a gain, test short strings, and distinguish deliberate optimization from a physical law.
 
 ## Define what light could minimize
 
@@ -627,6 +630,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[29Z · Identical waves with different memories](LoopPhase/reader.md)** distinguishes the best time guess from an unambiguous report. The matched channel gives no record count by itself. The next study permits absorption.
 
 **[30A · Absorption](Absorption/deposit.md)** supplies an exact probability region for an exclusive receiver. The clock, the output levels and the conversion from frequency to energy are physical inputs. A timing label alone does not determine the gain.
+
+**[30B · Several arrivals](Absorption/sequence.md)** reduces complete records to paths of the clock's energy. The paths index amplitudes. They do not demonstrate a shortest spacetime route. Requiring irreversible commitments here means forbidding later access to an earlier payment.
 
 ## Decide what survives
 
