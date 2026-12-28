@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Unresolved modes](Receivers/mixed.md) Four partially coherent pulse types can mimic all 65 photon distributions with strict winners. A rotating mixer exposes this imitation. Unequal backgrounds break the rotation bound.
+**Current finding** · [A weak exit and two rivals](Receivers/rivals.md) In a specified class of partially coherent fields, matching a 1% binary rate leaves at most .12% for a weak exit. A photon gives .16%. An explicit boundary case limits the result.
 
 | Read the receiver studies | What to look for |
 |---|---|
@@ -16,6 +16,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [32F · Do all orientations force the probabilities?](Receivers/hemisphere.md) | The pure-state data select the known cosine law among minimum-cost ensembles. Minimization alone leaves the distribution free. |
 | [32G · Can the brightest of three ports always win?](Receivers/third.md) | No pure hidden wave ensemble fits even 65 settings. Equal mixtures can program every tie. |
 | [32H · Can unresolved modes save the rule?](Receivers/mixed.md) | Four rank-two pulses fit all 65 settings with strict wins. An angular test excludes their equal-background family. |
+| [32I · What does an almost dark exit require?](Receivers/rivals.md) | A uniform positive background deficit fails at sufficiently low amplitude. A finite ensemble cannot reproduce all settings without fully isotropic ties. |
 
 | Read the retention studies | What to look for |
 |---|---|

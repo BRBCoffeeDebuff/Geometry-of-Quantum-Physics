@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 32I.** Screen near-forbidden outcomes in arbitrary mixed three-mode models. Allow unequal deficits in the two unused directions. Test whether randomly varying the competitors rules out a common positive lower bound on both deficits relative to the input advantage. Keep the case of a vanishing deficit separate.
+**Current assignment — Note 32J.** Screen physical subdivision of a port into extra outputs with independently empty inputs. Can a finite set of analyzers exclude every common coherency matrix for the brightest-output rule? Distinguish splitting the wave before payment from dividing a label after the event. Show what a nonempty auxiliary input changes.
 
 ## Progress
 
@@ -175,8 +175,9 @@
 | [32F](Receivers/hemisphere.md) | Do all orientations force the probabilities? | The pure-state data select the known cosine law among minimum-cost ensembles. Minimization alone leaves the distribution free. |
 | [32G](Receivers/third.md) | Can the brightest of three ports always win? | No pure hidden wave ensemble fits even 65 settings. Equal mixtures can program every tie. |
 | [32H](Receivers/mixed.md) | Can unresolved modes save the rule? | Four rank-two pulses fit all 65 settings with strict wins. An angular test excludes their equal-background family. |
-| [32I](#from-a-wave-to-a-detector-record) | What does an almost dark exit require of both rivals? | Next |
-| [32J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [32I](Receivers/rivals.md) | What does an almost dark exit require? | A uniform positive background deficit fails at sufficiently low amplitude. A finite ensemble cannot reproduce all settings without fully isotropic ties. |
+| [32J](#from-a-wave-to-a-detector-record) | Can empty auxiliary paths remove the contrast assumption? | Next |
+| [32K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -517,7 +518,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **One hundred and seventeenth decision, 28 December 2026.** [The mixed-field counterexample](Receivers/mixed.md) survives in exact arithmetic at arbitrarily low contrast. A wheel of rotations detects the equal-background assumption. A second example passes every dark constraint and breaks the wheel bound.
 
-**Next assignment, 32I.** Screen near-forbidden outcomes in arbitrary mixed three-mode models. Allow unequal deficits in the two unused directions. Test whether randomly varying the competitors rules out a common positive lower bound on both deficits relative to the input advantage. Keep the case of a vanishing deficit separate.
+**One hundred and eighteenth decision, 28 December 2026.** [Two random rivals](Receivers/rivals.md) exclude a class with unequal backgrounds. Unbounded ratios and vanishing deficits remain. Stop tightening low-contrast calibration for now.
+
+**Next assignment, 32J.** Screen physical subdivision of a port into extra outputs with independently empty inputs. Can a finite set of analyzers exclude every common coherency matrix for the brightest-output rule? Distinguish splitting the wave before payment from dividing a label after the event. Show what a nonempty auxiliary input changes.
 
 ## Define what light could minimize
 
@@ -952,6 +955,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[32G · A forbidden brightest port](Receivers/third.md)** A weak photon port forces a dark-port response under a pure-wave minimum. The contradiction survives .001 uncertainty per energy share, subject to independent settings and detection controls.
 
 **[32H · Hidden optical modes](Receivers/mixed.md)** A rank-two field can defeat the previous inequality. A second angular comparison works with equal background energy on the unused plane. Unequal backgrounds remain open.
+
+**[32I · Weak signals with two rivals](Receivers/rivals.md)** Matching all settings without a programmed uniform field requires arbitrarily low relative deficits and unbounded contrast ratios. A proof at a positive deficit cannot be continued directly to zero.
 
 ## Decide what survives
 
