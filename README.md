@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Changing the winner](Receivers/returngap.md) A wave that makes a blue pad brightest must leave at least 15.85% outside the specified return. An energy-sensitive meter could see it. A second brightest-pad decision could hide every such loss.
+**Current finding** · [One wave, two ways to count](Receivers/fan.md) A final decision that pays the brightest pad can succeed at most 50% of the time in the calibrated comparison. A photon gives 54% before loss. The proof allows arbitrary earlier wave histories. Uncontrolled auxiliary light can break it.
 
 | Read the receiver studies | What to look for |
 |---|---|
@@ -20,6 +20,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [32J · What does a physical division of one exit reveal?](Receivers/divide.md) | At most 50% for a brightest final pad versus 62.5% for a photon. Two settings suffice with an independently controlled empty input. |
 | [32K · When does an earlier choice cost a later phase?](Receivers/deadline.md) | Early phase loss or a brightest final pad gives a sharp combined ceiling of 1.5. Coherent labels can evade it. |
 | [32L · How much light must miss the return?](Receivers/returngap.md) | A known distance bound gives 15.85% per blue winner in the selected test. A return meter reporting just the brightest exit can hide it all. |
+| [32M · Can counts test the same final rule on both settings?](Receivers/fan.md) | Yes. Divide the matched return and rotate the other two exits. A photon has 54% ideal success versus a 50% ceiling. |
 
 | Read the retention studies | What to look for |
 |---|---|

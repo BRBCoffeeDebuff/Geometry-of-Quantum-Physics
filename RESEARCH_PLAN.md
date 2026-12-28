@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 32M.** Screen dilution of a matched return into several pads as a way to expose unmatched light even under the same final brightest-pad rule. Optimize the smallest two-setting apparatus, count independently empty inputs, quantify loss and distinguish hidden pre-switch redistribution from post-switch decisions.
+**Current assignment — Note 32N.** Return to holography and the action unit. Screen electromagnetic memory, compact phase, soft radiation and large gauge transformations before extending the model. For a specified finite aperture and clock, determine whether the same boundary phase change can accompany different radiated energies or actions. Separate a measured memory, charge or winding from a quantum normalization. Identify precisely the role of sources, zero modes, detector bandwidth and any infrared cutoff. Compare the shortest Maxwell and quantum accounts before adding a temporal metric.
 
 ## Progress
 
@@ -179,8 +179,9 @@
 | [32J](Receivers/divide.md) | What does a physical division of one exit reveal? | At most 50% for a brightest final pad versus 62.5% for a photon. Two settings suffice with an independently controlled empty input. |
 | [32K](Receivers/deadline.md) | When does an earlier choice cost a later phase? | Early phase loss or a brightest final pad gives a sharp combined ceiling of 1.5. Coherent labels can evade it. |
 | [32L](Receivers/returngap.md) | How much light must miss the return? | A known distance bound gives 15.85% per blue winner in the selected test. A return meter reporting just the brightest exit can hide it all. |
-| [32M](#from-a-wave-to-a-detector-record) | Can the same winner rule on both settings still be tested? | Next |
-| [32N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [32M](Receivers/fan.md) | Can counts test the same final rule on both settings? | Yes. Divide the matched return and rotate the other two exits. A photon has 54% ideal success versus a 50% ceiling. |
+| [32N](#from-a-wave-to-a-detector-record) | Can a permanent electromagnetic phase change fix one action unit? | Next |
+| [32O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -531,7 +532,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **One hundred and twenty-first decision, 28 December 2026.** [The calibrated inverse](Receivers/returngap.md) replaces assumptions about a decision time by an energy measurement. Changing the meter to another brightest-pad selector destroys the test.
 
-**Next assignment, 32M.** Screen dilution of a matched return into several pads as a way to expose unmatched light even under the same final brightest-pad rule. Optimize the smallest two-setting apparatus, count independently empty inputs, quantify loss and distinguish hidden pre-switch redistribution from post-switch decisions.
+**One hundred and twenty-second decision, 28 December 2026.** [Two optimized residual exits](Receivers/fan.md) give a count-only test of the final energy minimum for an arbitrary common field. A different timing law or an uncontrolled auxiliary can evade it. Retire this winner rule. Turn to the amount of action.
+
+**Simplicity check after 32M.** A perpendicular to a plane gives a reusable answer about what a surface can distinguish. Turning two exits exposes energy that winner counts would hide. These are geometric simplifications of the comparison. For the actual photon prediction the conventional calculation is still shorter. The timing question cannot be settled from an invisible label, the payment was assumed, and the boundary tests show no new physics of spacetime. Set aside final energy minimization. Check whether a lasting electromagnetic change visible at a surface carries enough information to fix the action.
+
+**Next assignment, 32N.** Return to holography and the action unit. Screen electromagnetic memory, compact phase, soft radiation and large gauge transformations before extending the model. For a specified finite aperture and clock, determine whether the same boundary phase change can accompany different radiated energies or actions. Separate a measured memory, charge or winding from a quantum normalization. Identify precisely the role of sources, zero modes, detector bandwidth and any infrared cutoff. Compare the shortest Maxwell and quantum accounts before adding a temporal metric.
 
 ## Define what light could minimize
 
@@ -974,6 +979,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[32K · A late phase change](Receivers/deadline.md)** The two timing rules obey a common bound even with targeted early decisions. An invisible label with a coherent wave passes. Restore an energy comparison before adding assumptions about the decision time.
 
 **[32L · Energy missing at a return](Receivers/returngap.md)** The shortest movement that changes a winning label gives a sharp wrong-exit energy. Ordinary winner counts lose that information. A calibrated inverse or a different apparatus is needed.
+
+**[32M · Two ways of counting](Receivers/fan.md)** With arbitrary hidden energy distributions at a common three-path surface the optimized comparison still excludes the brightest-pad rule under controlled auxiliary inputs. Stop varying that rule. Investigate the origin of the amount transferred.
 
 ## Decide what survives
 

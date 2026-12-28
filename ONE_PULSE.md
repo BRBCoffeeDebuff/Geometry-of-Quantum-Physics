@@ -409,6 +409,30 @@ To make either blue pad brightest, at least two thirds of the wave must reach th
 
 The location of the decision matters. Picking a branch before the final splitter can fit these numbers. A little coherent light entering the supposedly empty port can also do it. Both would be additional physics to account for. The next question is whether a choice made earlier in the wave's history has left a readable mark.
 
+## 45. Let the wave decide when
+
+Could the apparatus [choose early just on trials where the brightness rule would lose](Receivers/deadline.md)? Delay the choice of how to look. Sometimes read the pads directly. Sometimes put the beams back together, flip one phase at random and look for a change in the output.
+
+To raise the blue rate from 50% to 62.5%, at least one launch in eight must have used the early route. If those launches can no longer feel the later phase, even perfect switching on all the others gives a change of at most 87.5 percentage points. A photon gives 96.8. A hidden label that lets both waves keep interfering slips through. An actual copy of the branch left beyond the reach of the reversal does not.
+
+## 46. Measure the wave that missed
+
+Now allow anything to happen before the wave reaches the last common surface. Make a fresh choice there. Test the original pads or reverse the apparatus that would have made a particular reference wave. How much of the pulse has to miss the correct return path to make blue brightest?
+
+![A shift of the two closest amplitudes](Receivers/returngap.png)
+
+[The nearest blue winner](Receivers/returngap.md) is simple to draw. Start at the tip of the amplitude vector and draw a perpendicular to the plane where blue and orange are equal. Bring that point back to the sphere. This is a useful minimum in the space of waves. With a carefully chosen reference it puts at least 15.85% of every blue winner's energy outside the matched return. A detector that gives everything to the brightest exit can hide that light again.
+
+## 47. Make a wrong exit easier to see
+
+[Divide the matched return](Receivers/fan.md) into four equal parts. The correct wave still sends everything to that group. Each part now has half the amplitude, so a stray signal can win the competition on its own.
+
+![The effect of changing the unmatched outputs](Receivers/fan.png)
+
+For one choice of optics, making a blue pad brightest needs at least one unmatched wave with more than half the amplitude of the matched wave. A launch cannot succeed both ways. A fair switch limits this rule to 50%. A photon in the reference wave gives 8% on a direct trial and 100% on a return trial, or 54% on average. This is a different splitter from the five-eighths example. The result needs three well-controlled empty inputs. Even a little added coherent light can undo it.
+
+**What changed?** We learned how to arrange two measurements that disagree with paying a brightest final pad, even when the incoming field has any history. We gained a test of a proposed law. The quantum prediction remains shorter. The same geometry has not told us why one amount of action arrives or one event becomes permanent.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
@@ -420,10 +444,11 @@ The location of the decision matters. Picking a branch before the final splitter
 | How soon can the wave emerge? | [Divide the unspent energy by the early input share](Retention/reject.md) | Passivity, causality and disjoint exits. A limit leaves different responses possible |
 | When does a report occur? | [Restart after a silent half](Retention/silent.md) | One report, causal preparation, block exchange and a fresh-start law |
 | How often does a port win? | Compare one uniform share with p | The origin of p and a physical source of the distribution |
+| Can the minimum of redistributed energy select the pad? | [Flip one sign](Receivers/divide.md), or [divide the return](Receivers/fan.md) to test the same rule after arbitrary prior histories | Empty auxiliary inputs, a late independent choice and the final ordering rule |
 | Can both lamps report? | Given one excitation and silent local vacuum, [both cannot](Absorption/lamps.md) | Input number, local response and the quantum probability law |
 | What can paired field samples reveal? | [Undo the splitter](Absorption/unit.md) and check the shapes of both distributions | A calibrated projection law and the oscillator model for number inference |
 | How much arrives? | [Add two square roots](Receivers/budget.md) to bound the available wave energy. A continuous transfer scales with the wave. The same phase record permits [different sharp payments](Absorption/deposit.md) | A mechanism fixing the quantum scale and the coupling to the instrument |
 | Can a later choice change a mark already read? | [Test the earlier marginal](Absorption/routes.md) with a later independent switch | A clock, a genuinely closed record and a causal response law |
 | When is the result permanent? | Attempt to erase the record and recover interference | Which systems are accessible and what physically prevents reversal |
 
-**Verdict.** Geometry simplifies the description of interference and the limits on recording. The shortest-route hypothesis has lost one local version. The calculations still use quantum or classical wave laws, and the detector model adds assumptions. There is no end-to-end derivation or measured departure from quantum physics here. The [research plan](RESEARCH_PLAN.md) tracks which additional physical premises each proposed explanation needs.
+**Verdict.** Geometry simplifies the description of interference and the limits on recording. The [local race](TemporalPaths/minimum.md) and [brightest final pad](Receivers/fan.md) each fail a specified comparison. The calculations still use quantum or classical wave laws, and the detector model adds assumptions. There is no end-to-end derivation or measured departure from quantum physics here. The [research plan](RESEARCH_PLAN.md) tracks which additional physical premises each proposed explanation needs.
