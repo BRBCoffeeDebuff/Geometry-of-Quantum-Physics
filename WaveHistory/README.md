@@ -72,14 +72,23 @@ Imagine a wheel that advances as light arrives. One turn and a random starting a
 
 **Clean replay · 28 December 2026 UTC.** At [a2d1c9c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a2d1c9c697f4aa28586a5c12092746f3b1794331) a disposable export reproduced all 47 tables and eight figures byte for byte, including sensitivity and negative controls. Local links passed. The earlier routing verifier checked 179,200 joint rows, 24 summaries, 36 canonical cases and the four baseline file digests.
 
+**Full replay through 27I · 28 December 2026 UTC.** The [nine-study source](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1a950ae07aecd54b043d1c25b217247668ca07fe) reproduced all 52 tables and nine figures byte for byte using the new [temporary-directory verifier](verify.py). No input tables or plots were copied into the replay.
+
 ## Reproduction
 
-Use a disposable checkout with Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 and Matplotlib 3.10.8. From the repository root run
+For a check without modifying any results, use Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 and Matplotlib 3.10.8. Run the [verifier](verify.py) from the repository root. It copies only Python sources to a temporary folder and compares SHA-256 digests of all generated CSV and PNG files. File hashes may vary on other systems, particularly with different fonts or numerical libraries.
 
 ~~~sh
 python3 -m venv .venv
 . .venv/bin/activate
 python3 -m pip install -r PhaseRouting/requirements.txt
+python3 -B WaveHistory/verify.py
+(cd PhaseRouting/FollowUp && python3 verify.py)
+~~~
+
+To regenerate all results individually in a disposable checkout, use the same environment and run
+
+~~~sh
 export OPENBLAS_NUM_THREADS=1
 python3 -B WaveHistory/join.py
 python3 -B WaveHistory/join_plot.py
@@ -100,7 +109,6 @@ python3 -B WaveHistory/gaps_plot.py
 python3 -B WaveHistory/clusters.py
 python3 -B WaveHistory/clusters_plot.py
 git diff --stat -- WaveHistory
-(cd PhaseRouting/FollowUp && python3 verify.py)
 ~~~
 
 The scripts rewrite only this directory's generated tables and figures. Use the same numerical libraries for byte comparisons and leave assertions enabled.
