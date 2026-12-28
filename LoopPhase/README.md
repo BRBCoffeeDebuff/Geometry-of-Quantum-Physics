@@ -174,3 +174,13 @@ Run <code>python3 -B LoopPhase/independent.py</code> and <code>python3 -B LoopPh
 Hunter's tree comparison and the classical overlap bound in Fuchs and van de Graaf Eq. (43) give a finite upper bound and the sharp many-reader limit at a fixed graph of probes. Three readers already defeat the translated guess. On eight slots and average contrast 1/4, six distinguishable groups attain the limiting 75%. Compare uniform and concentrated interference with 480 independent same-edge pairs, rejecting the calibrated uniform device at 282 agreements. Shared drift spoils this test. Random phase masks can give the same pattern with no recorded time. Full conditional factorization was assumed. Next remove it.
 
 Run <code>python3 -B LoopPhase/many.py</code> and <code>python3 -B LoopPhase/many_plot.py</code>. Seeds 2912161–2912163, tolerance $10^{-8}$. Clean replay reproduced 99 tables and sixteen figures.
+
+## 29Q · Eight readers who fool every pair check
+
+28 December 2026 UTC · [Source b5828ec](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b5828ec1ac9c3b9c85da15dd42b0802cd048a9db) · [Frozen comparison 6babbd2](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/6babbd24a95580870e99eb17c6096eb35cb8af8a) · [Closest result and search log](votes-protocol.md) · [Finding, derivation and test](votes.md) · [Data](votes-data.csv) · [Solver](votes.py) · [Plot](votes_plot.py)
+
+[Proof](votes-proof.md) · [Optimization](votes-checks.csv) · [Pair marginals](votes-pairs.csv) · [Stress tests](votes-stress.csv) · [Asymptotic check](votes-asymptotic.csv) · [Two clock links](votes-clock.csv) · [Costs](votes-cost.csv) · [Batches](votes-trials.csv)
+
+Feller et al. Eqs. (3)–(4) already separate pairwise from mutual independence. Applying Fleming's bound (Grübl and Ostermann Eq. (26)) to summed signs preserves the group limit. At fixed binary agreement and contrast the sharp finite bound uses just two adjacent absolute vote margins. All pairs of eight reports can have matching probability tables while the bright fraction changes from 53.125% to 66.667%. Require at least 2,441 successes in 2,911 named launches and 263 bright results in 424 probes to reject a product, conditional on the fixed channel and .002 bias budgets. Shared noisy copies can also pass. The time of a physical choice remains open.
+
+Run <code>python3 -B LoopPhase/votes.py</code> and <code>python3 -B LoopPhase/votes_plot.py</code>. Seeds 2912171–2912172. Identity tolerance $10^{-10}$, optimization tolerance $10^{-7}$. Clean replay reproduced 107 tables and seventeen figures.

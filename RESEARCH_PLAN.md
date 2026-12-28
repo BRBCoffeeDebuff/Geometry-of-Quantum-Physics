@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 29Q.** Screen pairwise versus full conditional independence, bounds from moments and repeated observation. Test whether [29P’s graph limit](LoopPhase/many.md) still follows when only pairs of readers have been calibrated. Seek a tight finite correction and test higher correlations with a direct interference comparison.
+**Current assignment — Note 29R.** Return to selection of one detector event. Screen quantum erasure, redundant records and reversible versus irreversible branches against [26N](Fields/choice.md) and [27X](WaveHistory/edges.md). Compare a physical choice made at a recording surface with coherent registration of the same reports. Specify which registers the reversal can reach. Seek a sharp distinction that survives missing patches and noise. If a mere hidden label has no observable consequence, record the equivalence and move on to a physical law of selection.
 
 ## Progress
 
@@ -105,8 +105,9 @@
 | [29N](LoopPhase/witness.md) | Can two observers both reach the single-reader limit? | Yes if they share their mistakes. At intermediate errors conditional independence rules this out. Even the signal and either one report can hide the difference. |
 | [29O](LoopPhase/independent.md) | How close can independent records come? | At 1% error across eight slots independent readers reach 21.53% correct, against 25.69% with a common answer. Uneven errors cannot beat this. |
 | [29P](LoopPhase/many.md) | How many times can a crowd distinguish? | At a quarter of the neighboring interference, independent reports can retain six groups on an eight-slot clock in the many-reader limit. |
-| [29Q](#from-a-wave-to-a-detector-record) | Do pairwise observations suffice for the grouping rule? | Next |
-| [29R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [29Q](LoopPhase/votes.md) | Can every pair look independent? | Yes. At eight readers the same pair probabilities allow 53.125% and 66.667% bright returns. Pairwise independence still guarantees the group limit. |
+| [29R](#from-a-wave-to-a-detector-record) | Could reversal date an actual choice? | Next |
+| [29S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -269,7 +270,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Forty-seventh decision, 28 December 2026.** [Grouping times](LoopPhase/many.md) beats the equal-resolution design starting at three readers in an eight-slot example. The optimal limiting success is the largest allowed number of groups divided by the number of slots. This counts accessible distinctions and leaves the selection of an actual arrival open.
 
-**Next assignment, 29Q.** Screen pairwise versus full conditional independence, bounds from moments and repeated observation. Test whether [29P’s graph limit](LoopPhase/many.md) still follows when only pairs of readers have been calibrated. Seek a tight finite correction and test higher correlations with a direct interference comparison.
+**Forty-eighth decision, 28 December 2026.** [Measured pairs](LoopPhase/votes.md) bound an entire recorder's performance. Conditional pairwise independence preserves the many-reader group count, but the product fringe law fails even with every two-reader probability checked. The two measured fractions can test that failure.
+
+**Next assignment, 29R.** Return to selection of one detector event. Screen quantum erasure, redundant records and reversible versus irreversible branches against [26N](Fields/choice.md) and [27X](WaveHistory/edges.md). Compare a physical choice made at a recording surface with coherent registration of the same reports. Specify which registers the reversal can reach. Seek a sharp distinction that survives missing patches and noise. If a mere hidden label has no observable consequence, record the equivalence and move on to a physical law of selection.
 
 ## Define what light could minimize
 
@@ -564,6 +567,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[29O · Independent timing limits](LoopPhase/independent.md)** · An exact upper bound survives asymmetric resolution. Conditional independence gives a measurable restriction distinct from the one imposed by the wave law alone. The reference instrument supplies the statistical assumptions.
 
 **[29P · Many observers](LoopPhase/many.md)** · When the time is given and all reports factor, the best limiting accuracy follows from a weighted graph of the actual interference comparisons. Two shots on the same comparison can test concentration of interference. A phase-only device also passes that test.
+
+**[29Q · Checking pairs](LoopPhase/votes.md)** · The vote distribution can hide correlations from every pair. A separately measured fringe can expose a failure of full independence. In the limit even small average conditional covariances suffice for the upper bound on the number of readable groups.
 
 ## Decide what survives
 
