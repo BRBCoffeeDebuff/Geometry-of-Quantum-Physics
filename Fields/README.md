@@ -130,6 +130,11 @@
 * **Conditional result.** Keep one source and two tag bases. Endpoints, marginal independence and individual axial laws force common tagged record weights at the selected height. No equality with directly prepared waves is needed. Caves et al. Eqs. 4.9–4.11 give the rotation method for one function. [Six-axis check per pair](axes-settings.csv) · [Rational bounds](axes-certificate.csv) · [Angular modes](axes-gram.csv).
 * **Counterexamples and checks.** Nonlinear angle laws pass at squared heights 1/7 and 1/3 under the stated assumptions. A non-axial control preserves both marginals and matched endpoints. [Code](axes.py) · [Joint comparisons](axes-comparison.csv) · [Counts](axes-counts.csv) · [Test](axes-test.csv) · [Plot](axes_plot.py). The primary joint contrast rejects equal-angle response for that toy control. An actual realization and direct preparation equivalence do not follow.
 
+**26W · One channel and an odd majority, 28 December 2026.** [Reader](majority.md) · [Screen from 978ebd0](majority-protocol.md) · [Proof](majority-proof.md) · [Figure](majority.png).
+
+* **Conditional quantum theorem.** At a nonzero interior height, four perfect tests force any fixed deterministic qubit channel followed by collective odd-spin majority to act as one spin for that readout. D'Ariano and Macchiavello Eqs. 23–25 use the related weight shift for continuous phase covariance. Here discrete support and normalization suffice. [Sector test](majority-sectors.csv) · [Full tensor test](majority-full.csv) · [Code](majority.py) · [Plot](majority_plot.py).
+* **Failures.** Five spins at height zero give a [30.13-point conditional gap](majority-five.csv). [All launches](majority-counts.csv) · [Primary interval](majority-test.csv). With an unbounded number of spins even [ignoring the input](majority-size.csv) can pass to arbitrary precision at the original height. At three spins the [certified gap](majority-gap.csv) gives a square-root bound, with the [power necessary](majority-small.csv). All of this uses standard quantum theory.
+
 ## Reproduction
 
 From a clean checkout with Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0, Matplotlib 3.10.8 and mpmath 1.3.0. Region checks are deterministic. The light mode check uses the seed recorded above. Keep assertions enabled. Absolute thresholds $10^{-9}$ on kernels and $10^{-11}$ on Fock and mode tests. Bitwise output can depend on the libraries.
@@ -200,7 +205,9 @@ python3 -B Fields/verify.py
 python3 -B Fields/verify_plot.py
 python3 -B Fields/axes.py
 python3 -B Fields/axes_plot.py
+python3 -B Fields/majority.py
+python3 -B Fields/majority_plot.py
 git diff --stat -- Fields
 ~~~
 
-**Next step.** Screen physical realizations of hidden azimuth under exact collective rotations. Test whether one fixed encoded pair source with a three-spin majority readout can retain the tag geometry and verification and still defeat the axial assumption.
+**Next step.** Screen size-independent tests of an unknown collective majority receiver. Compare isotropic calibration with finite direction sets and state exactly what new source operations are needed.
