@@ -214,3 +214,13 @@ Run <code>python3 -B LoopPhase/distance.py</code> and <code>python3 -B LoopPhase
 Chefles and Barnett Eq. (3.15) and Fill Lemma 5.2 and Theorem 5.3 supply the one-time optimum and classical spectral construction. The coherent residual instrument reaches all scheduled checks. A separate staged device with controlled access to the wave realizes the entire law from launch. For eight times, after four inverse-rate units only 10.98% can be perfect reports. At most 18 opposite outcomes in 829 launches challenges 40% correct with at most .1% wrong under the calibrated assumptions. Phase noise alone gives the same unread wave. The construction imports ideal instantaneous gates and a final measurement. Next bound the cost of the gates.
 
 Run <code>python3 -B LoopPhase/when.py</code>, <code>python3 -B LoopPhase/when_stage.py</code> and <code>python3 -B LoopPhase/when_plot.py</code>. Seeds 2912201–2912203. Probability tolerance $10^{-9}$. The ordinary precision stage failure at 64 slots remains in the table. Clean replay reproduced 130 tables and twenty figures.
+
+## 29U · How fast can the returning wave change?
+
+28 December 2026 UTC · [Source 0efb691](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/0efb691f5d3bd97c19d754b5c7169b07944e0a23) · [Frozen comparison cd7a971](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/cd7a971cc28cdc741e4f40db8e18c99f2a5a52fb) · [Closest result and search log](speed-protocol.md) · [Finding, derivation and test](speed.md) · [Data](speed-data.csv) · [Solver](speed.py) · [Plot](speed_plot.py)
+
+[Proof](speed-proof.md) · [Angles and propagation](speed-length.csv) · [Control](speed-clip.csv) · [Trial design](speed-cost.csv)
+
+Dive et al. Eq. (16) and Fig. 2 already show why the initial peak diverges. Fung and Chau Eq. (52) give the endpoint cost. For a bounded joint generator the entire cyclic dephasing curve has a sharp worst error, attained by one schedule and witnessed on one input, for every peak at least the rate. At unit peak and eight times, at least 49 departures in 539 launches at s = .25 challenges the calibration and cap. Phase noise incurs no unique time label. Next charge the writing of a fixed blank pointer separately.
+
+Run <code>python3 -B LoopPhase/speed.py</code> and <code>python3 -B LoopPhase/speed_plot.py</code>. Seed 2912301. Probability tolerance $10^{-10}$, schedule tolerance $10^{-9}$ and column tolerance $10^{-8}$. The coarse integration misses the target. Clean replay reproduced 134 tables and 21 figures.

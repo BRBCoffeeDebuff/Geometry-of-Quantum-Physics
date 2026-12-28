@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 29U.** Screen finite-strength measurement, channel speed limits and coherent dilations of dephasing. The [29T recorder](LoopPhase/when.md) uses ideal instantaneous updates. What integrated interaction and peak generator are needed to follow its entire unread clock curve, and what can a single measurement of the returning signal certify? Test finite resources before using any duration as a physical prediction. Keep the action scale and event law explicit.
+**Current assignment — Note 29V.** Screen fixed blank pointers, unambiguous measurement and time costs. Keep the [same returned wave](LoopPhase/speed.md). How much extra rotation is required to leave an already readable arrival label, including an explicit failure state? Compare a readout at one chosen stop to a lasting record.
 
 ## Progress
 
@@ -109,8 +109,9 @@
 | [29R](LoopPhase/patch.md) | Can a failed reversal date an outcome? | With one patch missing, even identical raw waves and pairwise recovery limits permit 71.875% or 78.738% bright. A random phase can imitate an early choice. |
 | [29S](LoopPhase/distance.md) | Can total mark distance set a continuous choice rate? | If the same law must multiply on independent patches, three marks force trivial attenuation. Random phase noise realizes the surviving common laws. |
 | [29T](LoopPhase/when.md) | How soon can a clock report an exact time? | A dim Fourier output bounds the exact record fraction. Keeping unresolved amplitudes can reach the bound at every scheduled inspection. The same wave permits no report. |
-| [29U](#from-a-wave-to-a-detector-record) | What does a finite-strength recorder have to pay? | Next |
-| [29V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [29U](LoopPhase/speed.md) | How fast can the returning wave change? | One measured fraction certifies a sharp worst error for bounded joint motion. A later correction can remove the error entirely. |
+| [29V](#from-a-wave-to-a-detector-record) | Does writing a readable label require a longer turn? | Next |
+| [29W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -285,7 +286,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 29T.** The [reader guide](ONE_PULSE.md) now distinguishes a reversible wave, a compatible record and a forced event. Counting one Fourier output gives a useful bound without reconstructing the recorder. The conventional wave calculation and a phase-noise model still account for that whole curve. The controlled stages add memory, timing and readout premises. Do not use them as a microscopic mechanism until their physical cost is known. The time-space path, universal action step and actual selection remain open.
 
-**Next assignment, 29U.** Screen finite-strength measurement, channel speed limits and coherent dilations of dephasing. The [29T recorder](LoopPhase/when.md) uses ideal instantaneous updates. What integrated interaction and peak generator are needed to follow its entire unread clock curve, and what can a single measurement of the returning signal certify? Test finite resources before using any duration as a physical prediction. Keep the action scale and event law explicit.
+**Fifty-second decision, 28 December 2026.** [A finite interaction](LoopPhase/speed.md) has a sharp uniform error for the cyclic return curve when the allowed peak is at least the rate. The shortest angle reaches a snapshot. Following a whole curve can cost more. Neither one forces a record.
+
+**Next assignment, 29V.** Screen fixed blank pointers, unambiguous measurement and time costs. Keep the [same returned wave](LoopPhase/speed.md). How much extra rotation is required to leave an already readable arrival label, including an explicit failure state? Compare a readout at one chosen stop to a lasting record.
 
 ## Define what light could minimize
 
@@ -588,6 +591,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[29S · The missing physical partition](LoopPhase/distance.md)** · Six local recorders and one global mark can have the same total angle. Treating their damping as universally identical conflicts with positivity. Continuous laws depending solely on that angle admit a realization by ordinary random phases.
 
 **[29T · The earliest exact record](LoopPhase/when.md)** · The dimmest Fourier mode bounds the fraction of launches with an exact time report. A coherent reader retains unresolved evidence and reaches the bound on scheduled inspections. Four random waits give one ideal continuous realization at eight slots. The wave alone permits no actual report.
+
+**[29U · The cost of changing the wave](LoopPhase/speed.md)** gives a sharp uniform error, an explicit device and a single-output test. This uses a joint speed budget and an external clock. There is still no reason for a physical event or an action spacing.
 
 ## Decide what survives
 
