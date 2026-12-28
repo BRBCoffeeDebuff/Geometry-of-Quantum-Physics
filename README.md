@@ -86,6 +86,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[How a small turn hides in the average](Fields/event.md)** A mean error of 0.107% can hide a four-point shift on a particular measurement. [When the rotation is worst](Fields/event.png) for the calibrated receiver.
 
+**[Can light minimize a cost over its whole history?](WaveHistory/join.md)** In a two-guide experiment each pair of sections can be explained by a one-wave minimum. A [fourth combination](WaveHistory/join.png) exposes a missing phase. Keeping both waves restores ordinary propagation with the motion supplied.
+
 **Start with [What can a shortest path explain?](PhaseGeometry.pdf)** The 12-page research note develops one possible mechanism, tests it on entangled pairs and compares two ways a hidden distance might affect timing. [Related work](RELATED_WORK.md) maps the results to published papers and preprints, including a probability-theory proof of the main converse.
 
 **[Does the geometry simplify the physics?](COMPARISON.md)** This review compares the shortest calculations for the same observable, counts the state coordinates and separates a fixed transfer per cycle from a photon-number measurement.

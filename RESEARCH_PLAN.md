@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 27A.** Can minimizing a positive local cost of a whole wave history explain propagation through successive sections? Screen finite-horizon control and geometric transport before testing what the output alone can show.
+**Current assignment — Note 27B.** Does the lossless conclusion depend on a quadratic cost? Test whether composition of measured endpoints forces consistent interior histories and examine the role of a hidden phase.
 
 ## Progress
 
@@ -53,8 +53,9 @@
 | [26W](Fields/majority.md) | Can real collective rotations hide an extra direction? | Exact channel restriction at interior heights. Five-spin equatorial failure. No uniform bound in size. |
 | [26X](Fields/sphere.md) | Which calibrations control arbitrary receiver sizes? | 81 weighted axes attain the best possible bound on outside weight. |
 | [26Y](Fields/event.md) | What can one probability still hide? | A sharp low-error rotation bound. Counterexamples at large error. |
-| [27A](#define-what-light-could-minimize) | Does a minimum over whole histories imply wave transport? | Next |
-| [27B onward](#define-what-light-could-minimize) | Which dynamical premises would still need to be supplied? | Planned |
+| [27A](WaveHistory/join.md) | Does a minimum over whole histories imply wave transport? | Exact feasibility criterion. One-amplitude failure. Complete lossless transfer leaves the motion as an input. |
+| [27B](#define-what-light-could-minimize) | Do general smooth costs escape this conclusion? | Next |
+| [27C onward](#define-what-light-could-minimize) | Which dynamical premises would still need to be supplied? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -102,7 +103,9 @@ The geometry now gives a simpler way to specify and try to falsify the mixture p
 
 **Seventh decision, 28 December 2026.** [One correct tag test](Fields/verify.md) cannot identify the entire preparation. [Four angular responses](Fields/axes.md) recover the quantum weights under symmetry and no signalling. Collective receivers can hide a second direction. [Testing both poles](Fields/sphere.md) controls that failure within ordinary quantum mechanics, and [one small turn](Fields/event.md) gives the largest probability shift at low error. This is a useful calibration result. It does not explain how a wave yields one record.
 
-Keep the two angles of a pure qubit, the shared preparation and a binary outcome in view. The operational argument uses fewer preparation equivalences but still requires symmetry about each mark, reliable outcomes and ordinary probability. The quantitative receiver bound reintroduces the quantum state and channel rules. There is no empirical gain over the short quantum calculation. Leave the instrument optimization here and return to the user's time-space idea. The next test lets the minimum see both phases and the whole intervening history. A useful geometry should constrain the transport law without writing the desired wave equation into the cost.
+Keep the two angles of a pure qubit, the shared preparation and a binary outcome in view. The operational argument uses fewer preparation equivalences but still requires symmetry about each mark, reliable outcomes and ordinary probability. The quantitative receiver bound reintroduces the quantum state and channel rules. There is no empirical gain over the short quantum calculation. Leave the instrument optimization here and return to the time-space hypothesis. The next test lets the minimum see both phases and the whole intervening history. A useful geometry should constrain the transport law without writing the desired wave equation into the cost.
+
+**Eighth decision, 28 December 2026.** [The two-guide test](WaveHistory/join.md) lets the complete wave history adjust to the apparatus. A one-amplitude description fails even when each pair admits its own cost. If all physical amplitudes are included and transmission is lossless, the regular quadratic minimum merely enforces the drift supplied in advance. Keep the ordinary two-wave calculation as the simplest predictor. Check how much of the failure follows from quadratic structure and how much follows from the use of a free output.
 
 ## Define what light could minimize
 
@@ -293,6 +296,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[26X · Cover the sphere](Fields/sphere.md)** One finite set of matched directions reaches the sharp isotropic bound on the weight outside ideal transmission. The argument uses the ordinary quantum channel formalism and a trusted two-pole preparation. The 25-axis candidate falls short.
 
 **[26Y · The largest individual shift](Fields/event.md)** The unitary bound remains sharp at low error in the full calibrated family. Use this for an instrument check. It presupposes the quantum probability rule.
+
+**[27A · Free wave histories](WaveHistory/join.md)** A whole-history minimum can depend on both sections. The inverse test rules out a single retained amplitude for four coupled-guide settings. On the complete lossless modes the tested quadratic principle leaves precisely the chosen drift. [Record and reproduction](WaveHistory/README.md).
 
 ## Decide what survives
 
