@@ -78,3 +78,24 @@ m2131  probability linearity conditional no signalling directional covariance "M
 m2132  "partial tomography" single qubit orientation axioms Born rule no signaling Werner steering envariance rotations Gleason finite tomography
 m2133  Wilce sharp models maximally informative unique state QPL 2016 pure outcome title sharp state uncertainty
 ~~~
+
+## Additional comparison before simulation
+
+How far apart could *any* two perfect passers of the three-qubit test be when the apparatus turns, with and without invariance of the preparation around its axis? This is a subspace angle problem. [Björck and Golub, Math. Comp. 27 (1973), Theorem 1](https://rainbow.ldeo.columbia.edu/~alexeyk/BjoerckGolub1973.pdf#page=2) already identify the relevant singular values. Related rotation experiments include [*Certifying the quantumness of a nuclear spin qudit through its uniform precession*, Newton (2025)](https://doi.org/10.1016/j.newton.2025.100017). I could verify its abstract, not the full text. Our objective is the diameter of pass probabilities for one new orientation, with a promise of certainty in the old orientation. No priority claim. Compare any formula to a direct eight-dimensional compression and remove cross-weight coherences independently. Use the same tolerance and report extreme orientations separately from the primary count test.
+
+~~~text
+m2134  principal angles between positive spin subspaces rotated half-integer Wigner d matrix spectrum spin projection sign projectors
+m2135  "spin 3/2" sign spin observable majority qubit rotation probabilities Wigner small d coarse grained dichotomic spin measurements
+m2136  "spin-3/2" "Wigner" spin angular distribution projections probability positive spin measurement coarse graining
+m2137  "spin" "principal angles" prolate spin projectors Slepian spin systems angular momentum position polar cap Wigner rotation
+m2138  dichotomic observables high spin Bell correlations sign spin operator nonlinear spin 3/2 identification classical limits
+m2139  "subspace verification" quantum leakage angular momentum sign qubit transition Wigner d first two eigenvalues
+m2140  "majority vote" in quantum mechanics three spin-1/2 qubits collective measurement angular rotation dependence positive magnetization rotation
+m2141  "principal angles" between eigenspaces of angular momentum positive negative spin operators angle between two subspaces Wigner sign j
+m2142  "Wigner" sign spin sequential SG measurement positive spin 3/2 dichotomic projection non-Luders degeneracy measurement
+m2143  spin systems Bell sign measurements hemisphere projection quantization spin half integer edge spectra Wigner d functions
+m2144  joint numerical range projection product two Hermitian principal angles possible measurement probabilities theorem
+m2145  quantum effects sharp two projectors principal angles rotated projection matrix spectral gap degeneracy quantum verification diagnostic
+m2146  "spin 3/2" "sign" "noncommutativity" angular momentum projectors overlaps highest weight collective rotations symmetric powers
+m2147  "principal angles" theorem 1 Golub Bjorck 1973 singular values cos theta DOI subspace
+~~~
