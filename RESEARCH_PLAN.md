@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 33K.** Screen fidelity on local field algebras, causal homodyne and coherent Gaussian displacements. Is the minimum action difference over all continuations equal to an operational distinguishability of the two pasts? Identify the metric, accessible observable and preparation. Test its failure for one-trial errors, loss and noncoherent light.
+**Current assignment — Note 33L.** Screen simultaneous Fisher information, joint measurements, time-indexed records and measurement disturbance. Can one retained classical record attain the separate sensitivity limits for a single amplitude parameter at two deadlines? Look for a quantitative obstruction, a commuting control and a measurable test.
 
 ## Progress
 
@@ -203,8 +203,9 @@
 | [33H](ActionScale/credit.md) | How much can be assigned by a deadline? | The past half integral gives the sharp guarantee. Only 92.15% is safe when the sample pulse ends. The minimizing continuation can require infinite energy. |
 | [33I](ActionScale/blind.md) | Can a deadline report ignore a broadband phase turn? | Only a constant continuous report can do this on all real histories. Finite precision changes the conclusion. |
 | [33J](ActionScale/ceiling.md) | What does finite phase tolerance allow? | With half a unit in the past, .05 tolerance permits .13293 on one pulse and .5 on another. |
-| [33K](#from-a-wave-to-a-detector-record) | Can a minimum over possible futures measure what is knowable now? | Next |
-| [33L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [33K](ActionScale/overlap.md) | What can a distance between two pasts tell us? | For coherent light it fixes the smallest overlap of the record distributions. One permitted field measurement attains it. |
+| [33L](#from-a-wave-to-a-detector-record) | Can one running record realize both deadline optima? | Next |
+| [33M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -631,7 +632,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 33J.** The sharp rule combines a standard minimum over paths with one measured tolerance and an action cap. It explains why extra paired traces can help, but is more complicated than the running square and has no demonstrated advantage for quantum predictions. Keep it as a test of a proposed instrument.
 
-**Next assignment, 33K.** Screen fidelity on local field algebras, causal homodyne and coherent Gaussian displacements. Is the minimum action difference over all continuations equal to an operational distinguishability of the two pasts? Identify the metric, accessible observable and preparation. Test its failure for one-trial errors, loss and noncoherent light.
+**One hundred and forty-sixth decision, 28 December 2026.** [A meaning for the minimum](ActionScale/overlap.md). On coherent inputs the smallest possible action difference between completions fixes the best squared measurement overlap by the deadline. This is an operational use of the temporal geometry within ordinary quantum physics. The interpretation fails for arbitrary states.
+
+**Simplicity check after 33K.** Two known mean histories, one phase reference and one calibrated action scale suffice for the coherent pair with vacuum fluctuations. The temporal minimum identifies the accessible real projection. Conventional coherent overlap is shorter once that projection is known. No new probability rule, single-outcome mechanism or spacetime dimension follows.
+
+**Next assignment, 33L.** Screen simultaneous Fisher information, joint measurements, time-indexed records and measurement disturbance. Can one retained classical record attain the separate sensitivity limits for a single amplitude parameter at two deadlines? Look for a quantitative obstruction, a commuting control and a measurable test.
 
 ## Define what light could minimize
 
@@ -1122,6 +1127,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[33I · The phase at noon](ActionScale/blind.md)** fixes the input convention for any causal detector claim. A change of time origin, a pointwise pair rotation and a common broadband phase shift have different operational meanings.
 
 **[33J · Accuracy matters](ActionScale/ceiling.md)** gives a bounded-source test on fixed waveforms and a counterexample to inferring near-zero credit from near symmetry.
+
+**[33K · Three ways to compute one overlap](ActionScale/overlap.md)** joins harmonic extension, a causal memory and optimal coherent-state measurement. The result depends on a known probe family and a choice of deadline.
 
 ## Decide what survives
 

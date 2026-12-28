@@ -555,6 +555,12 @@ The [one-wire result](ActionScale/blind.md) is stronger. Under the stated contin
 
 Give the recorder five points of leeway each time you turn a wave. Keep what it has already seen, choose a different future, then turn again. If the new past carries very little action, the original reading cannot have been large. Two such comparisons [limit one reading to 13.29% of the budget](ActionScale/ceiling.md), even though half the budget has already accumulated in the running memory. Another waveform escapes the limit completely.
 
+## 66. Ask what we can learn before the rest arrives
+
+Compare two possible coherent light pulses. Keep the parts already seen and complete them so their distance is as small as possible. Every present-day measurement must live with those closest possibilities. One well-chosen field measurement actually reaches the limit.
+
+The [stretched sheet, the running memory and the overlap of two bell curves](ActionScale/overlap.md) give the same number after a simple conversion. This gives the time geometry a physical use without making the wave choose a future path. A vacuum and a single photon can have the same mean field. Their example shows where this particular explanation stops.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
