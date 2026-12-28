@@ -152,3 +152,11 @@ Run ripples.py and ripples_plot.py. [Amplitudes by grade](ripples-level.csv), [t
 [Proof](orbital-proof.md). Schneider et al. Eq. (3) and Bradley et al. Eqs. (C1)–(C4) already contain the basis change. A single extra electron without original vacancies gives one wave quantum surely only one rung above the charged ground state. For eight equal harmonics the best exact yield is 2/9. A passive converter and a separately selected orbital are inputs.
 
 Run orbital.py and orbital_plot.py. Seed 3217000, tolerance $10^{-8}$. [Hops and cycles](orbital-cycles.csv), [counts](orbital-grades.csv), [independent optima](orbital-target.csv), [synthetic test](orbital-test.csv). With .02 absolute bias and 256 independent grade-two launches, more than .15 two-or-more fundamental counts rejects a guaranteed single. Next allow every spectral shape for a fixed time gate.
+
+## 32R · How much of a single quantum fits in a time gate?
+
+28 December 2026 UTC · [Source 0b321e7](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/0b321e7cd1491ca57582191ea768d0460719e22f) · [Frozen comparison bad801d](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/bad801d9d95e0af51b2c0f6be23e88dcc8c871c8) · [Closest result and search log](arc-protocol.md) · [Finding, derivation and test](arc.md) · [Data](arc-data.csv) · [Solver](arc.py) · [Plot](arc_plot.py)
+
+[Proof](arc-proof.md). Schneider et al. Eq. (3), Arcozzi et al. §2.3, Grebenkov (3.15)–(3.17) and Busch et al. (1)–(4). The exact positive-frequency restriction operator bounds all covariant clocks with faithful number selection. A three-term expansion isolates the imaginary contribution. At 1/16 numerics give 17.74%, with an analytic ceiling below 19.4% per launch under the no-hole source assumption.
+
+Run arc.py and arc_plot.py. Seed 3218000. [Harmonics](arc-spectrum.csv), [cells](arc-time.csv), [narrow gates](arc-asymptotic.csv), [Gram controls](arc-readout.csv), tolerance $2\times10^{-5}$. [Synthetic test](arc-test.csv) rejects above .254 with .02 bias and 2,048 launches. Next impose a uniform bound on the mean input energy.
