@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Identical boundary motion can carry different energies](ActionScale/edge.md). Even with charge and lap time known, doubling conductance and capacitance halves energy without changing the current. A quantum action step remains an additional assumption.
+**Current finding** · [Compare five clocks with three](ActionScale/order.md). A known ordering argument gives a common action scale only under a second physical premise. With a finite number of clocks there is an exact range of surviving slopes. An apparent reversal can cost mechanical work.
 
 | Read the action scale studies | What to look for |
 |---|---|

@@ -24,3 +24,11 @@ The [verifier](verify.py) replays each study in a temporary directory and compar
 [Proof and counterexample](edge-proof.md). Hashisaka et al. Eqs. (1)–(2), Tong §6.1.3 and Kane and Fisher Eq. (2.8) already give the velocity, spectrum and charge calibration. At fixed speed and charge a rescaling of conductance and capacitance varies energy. The compact quantum theory sets a dimensionless level. The common quantum action entered the commutator.
 
 Run edge.py and edge_plot.py, no random inputs. Compare [time evolution](edge-propagate.csv), [voltages](edge-trace.csv), [quantum states](edge-state.csv) and [means](edge-scan.csv) at $10^{-10}$ for integration and resolved matrix checks. [Design](edge-test.csv) rejects equal bounded mean records for a difference above .25 with 1,024 trials per setting and .02 bias per arm. Next compare energy slopes by ordering composite clock transitions.
+
+## 33B · How many clocks reveal a reversed population?
+
+28 December 2026 UTC · [Source aea2dc5](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/aea2dc51d195a17b8b6fb67356cb64191f9f39f7) · [Frozen comparison 5f798cc](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5f798ccbe0965ce43c18c0b04b7fb918a418c962) · [Closest result and search log](order-protocol.md) · [Finding, derivation and test](order.md) · [Data](order-data.csv) · [Solver](order.py) · [Plot](order_plot.py)
+
+[Proof](order-proof.md). Skrzypczyk et al. Eqs. (8)–(9) already give the activation interval. With independent Gibbs clocks only an extra passivity rule for angular generators forces a common action. A reversal need not produce mechanical work. Exact finite bounds use neighboring fractions. [Costs](order-cost.csv) make large-group comparisons unattractive. Use local odds under the trusted bath model.
+
+Run order.py and order_plot.py. [Microscopic strings](order-check.csv) through ten clocks at tolerance $10^{-11}$. [One test](order-test.csv) with seed 3302001 and one million groups rejects a clock-order reversal null by a .001 upper tail at .505, given 1% relative calibration per rare pattern. Different temperatures defeat the scale inference. Next check whether unresolved absorption and emission can conceal variable energy transfers.

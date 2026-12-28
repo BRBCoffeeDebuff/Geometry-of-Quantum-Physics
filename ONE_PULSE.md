@@ -503,6 +503,12 @@ Repeat the same moving pattern of charge on a second ring. Double the charge it 
 
 Measure the electrical response as well and you can attach energy to the pattern. Whether a single readout comes in steps is another question. The quantum theory of a Hall boundary relates an integer from the interior to a ratio of two action scales. It uses a quantum scale in making the calculation.
 
+## 57. Compare two piles of clocks
+
+If B ticks 1.5 times as fast as A, five excited A clocks tick faster in total than three excited B clocks. Suppose B costs 1.8 times as much energy to excite. The three B clocks then cost more. A common bath favors the cheaper five A pattern. Exchanging the two patterns would reduce the average ticking rate while costing energy.
+
+The [thermal ordering argument](ActionScale/order.md) keeps the two scales aligned only if we require both orderings to agree for every group size. The small difference between 1.50 and 1.51 would need 128 clocks to give a strict reversal in this comparison. If the common bath is trusted, counting each type separately is far easier.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
