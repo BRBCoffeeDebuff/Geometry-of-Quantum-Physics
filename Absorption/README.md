@@ -207,3 +207,11 @@ Run surface.py then surface_plot.py. [Thermal sums](surface-fock.csv) · [Random
 **Prior exact spectrum and finite test.** [Proof](bracket-proof.md) uses Bröcker and Werner §V and the homodyne vacuum pattern. The joint record of a divided .95 one-photon mixture fits [.9,1] exactly within the calibrated model. Single arms have no positive lower bound. Two bounded scores target (.70,1.25) without assuming a pure source under test. No individual payment follows.
 
 Run bracket.py and bracket_plot.py. [Hermite integration](bracket-basis.csv) · [Broken controls](bracket-controls.csv) · [Power](bracket-test.csv). Seed 3002301, exact target $10^{-8}$, refinement $10^{-6}$ and 99% simulation coverage. On 65,536 pairs, f below −.048 and g above .556 exclude the respective outer ranges under calibration. Next replace continuous random angles by a finite grid.
+
+## 30X · Bounding the effect of a finite phase menu
+
+28 December 2026 UTC · [Source f4c8622](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f4c8622d16beed7181c4fe23f0d289bcf54a1dad) · [Frozen comparison af47e6c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/af47e6c2cc5c850ad62c83011f53823862bfd3a7) · [Closest result and search log](grid-protocol.md) · [Finding, derivation and test](grid.md) · [Data](grid-data.csv) · [Solver](grid.py) · [Plot](grid_plot.py)
+
+**Conditional uniform bound.** [Proof](grid-proof.md) combines positive Husimi smoothing with a variation bound around each angular orbit. Modified scores retain both endpoint tests at 8,192 common angles without an energy cutoff. If the source learns the reference setting it can imitate the wrong conclusion. Variable relative error remains outside the proof.
+
+Run grid.py then grid_plot.py. [Gaussian identities](grid-smear.csv) · [Stress tests](grid-stress.csv) · [Samples](grid-sample.csv) · [Design](grid-test.csv). Seed 3002401. Exact $10^{-8}$, refinement $10^{-6}$, joint sampling 99%. Lower mean below −.035 and upper above .800 in 131,072 independent pairs test the outer scales with .005 mean uncertainty. Next assess independent angle errors at the two screens.

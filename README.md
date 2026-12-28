@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Paired readings can bound an oscillator step from below and above](Absorption/bracket.md) even when neither screen has a positive lower bound alone. This requires calibrated field projections. It leaves the mechanism of a single payment open.
+**Current finding** · [A finite choice of reference angles](Absorption/grid.md) suffices for two statistical bounds on the oscillator scale if the two screens track each other. The proof requires no maximum input energy. It leaves actual energy payment open.
 
 | Read the absorption studies | What to look for |
 |---|---|
@@ -31,6 +31,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [30U · Can a single history minimum allow one-way response?](Absorption/looptest.md) | A loop of controls excludes an ordinary memory when each dial rewards only its own displayed mark. |
 | [30V · Do phase response and fluctuations fix the action scale?](Absorption/surface.md) | Both Gaussian records fit a continuum of steps. A pure reference supplies extra information. |
 | [30W · Can paired readings bound both ends of the action scale?](Absorption/bracket.md) | Two bounded statistics can exclude whole ranges with calibrated quadratures. Single arms lose the lower bound. |
+| [30X · Must the reference angle be continuously random?](Absorption/grid.md) | A finite common menu gives a uniform bound on two scores, even for unbounded energy. |
 
 | Read the phase and energy studies | What to look for |
 |---|---|
