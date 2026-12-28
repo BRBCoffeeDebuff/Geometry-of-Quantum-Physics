@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Reversing a wave](LoopPhase/reverse.md) costs more when more arrival bins can interfere. A joint final energy and report can test the specific quarter-diversion model with 115 forward launches. The general reversal result assumes disjoint groups and ordinary quantum operations.
+**Current finding** · [Nearby fringes can hide a complete reversal](LoopPhase/overlap.md). A recording surface with 32 arrival times can give just 0.961% wrong-port signal between neighbors and 100% halfway around the clock. A simple phase ramp explains the effect within ordinary wave mechanics.
 
 | Read the phase and energy studies | What to look for |
 |---|---|
@@ -19,6 +19,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [29I · Can reversal check which receiver was paid?](LoopPhase/exchange.md) | Three temperature settings suffice for an exact conditional test. Two equal-temperature receivers can conceal a quarter diversion. |
 | [29J · Can a blank detector check its own reversal?](LoopPhase/memory.md) | Two devices can agree on every flag and mean while one hides every transfer. A random reverse bit separates them. |
 | [29K · How much of a wave must be reversed?](LoopPhase/reverse.md) | The largest disjoint coherent group sets a sharp one-use cost. A joint final reading can bypass reversal for the payment test. |
+| [29L · Can a boundary preserve nearby phases and reverse distant ones?](LoopPhase/overlap.md) | Yes. For 32 arrival times, .961% neighboring error allows a complete fringe reversal half a turn away. |
 
 | Read the receiver studies | What to look for |
 |---|---|

@@ -124,3 +124,13 @@ Run <code>python3 -B LoopPhase/memory.py</code> and <code>python3 -B LoopPhase/m
 Zhu et al. §III A give the channel transpose by projection, Quintino et al. Theorem 2 the unitary optimum, and Song et al. Eq. (14) the thermal use of a mixed input. For one use of an arbitrary instrument, exact transposition within disjoint groups costs a normalization equal to dimension times largest group times maximum flag weight. Replacing the input proves necessity. Forward joint scores reproduce both earlier thermal gaps. One contradiction gives a 115-launch design under .001 calibration for the quarter model only. No individual selection or universal step follows. Next check overlapping arrival windows.
 
 Run <code>python3 -B LoopPhase/reverse.py</code> and <code>python3 -B LoopPhase/reverse_plot.py</code>. Seeds 2912111 and 2912112, tolerance $10^{-9}$. Isolated replay reproduced 58 tables and eleven figures.
+
+## 29L · A ring of overlapping arrivals
+
+28 December 2026 UTC · [Source 319a28e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/319a28e8764362ec6f2c464b718d5566ae059ab4) · [Frozen comparison f3eaa8a](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f3eaa8aa19d48947d7bd3f3177bd04bb0c85c2a8) · [Closest result and search log](overlap-protocol.md) · [Finding, derivation and test](overlap.md) · [Data](overlap-data.csv) · [Solver](overlap.py) · [Plot](overlap_plot.py)
+
+[Proof](overlap-proof.md) · [Distant error](overlap-distant.csv) · [Cut links](overlap-links.csv) · [Sign and phase controls](overlap-sign.csv) · [Joint gates](overlap-gates.csv) · [Design](overlap-cost.csv) · [Synthetic batches](overlap-trials.csv) · [Follow-up screen](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/36439b33a57641b9c268e6a932d00ea6056bc2fc)
+
+Tiranov et al. Eq. (6) uses positivity for unobserved fringes. The cycle spectral gap gives the opposite-pair bound. In 32 bins a .961% neighboring error permits complete reversal half a turn away. At exact agreement connected components fix the universal scaling. A Fourier allocation gives the optimal one-use normalization at finite tolerance for the replacement comparison. For eight bins the ordinary Holevo–Helstrom sign test gives 65.089% unmarked versus 75% marked, with 377 trials at .002 bias. Restricting phases to two invalidates this test. Half-filling failed for odd clocks. Next ask what a separate observer could learn about the arrival.
+
+Run <code>python3 -B LoopPhase/overlap.py</code> and <code>python3 -B LoopPhase/overlap_plot.py</code>. Seeds 2912121 and 2912122, tolerance $10^{-9}$. Isolated replay reproduced 65 tables and twelve figures.

@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 29L.** Screen positive matrix completion, phase synchronization, quantum memory and channel transposition. If a boundary wave may occupy any adjacent pair of arrival bins without revealing the pair, is the [29K](LoopPhase/reverse.md) cost set by two bins or by the full train? Find a sharp error tradeoff for a periodic clock. Test a broken phase link and the case of a known pair.
+**Current assignment — Note 29M.** Screen multipath complementarity, minimum-error discrimination, cyclic phase uncertainty and wave-particle duality. Keep [29L](LoopPhase/overlap.md) population preservation. How accurately could a separate observer identify a uniformly chosen arrival from the auxiliary system alone, given just the measured mean error on neighboring pairs? Find the sharp curve without assuming symmetric records. Separate actual which-time storage from phase drift and test one way the inference fails.
 
 ## Progress
 
@@ -100,8 +100,9 @@
 | [29I](LoopPhase/exchange.md) | Can reversal check which receiver was paid? | Three temperature settings suffice for an exact conditional test. Two equal-temperature receivers can conceal a quarter diversion. |
 | [29J](LoopPhase/memory.md) | Can a blank detector check its own reversal? | Two devices can agree on every flag and mean while one hides every transfer. A random reverse bit separates them. |
 | [29K](LoopPhase/reverse.md) | How much of a wave must be reversed? | The largest disjoint coherent group sets a sharp one-use cost. A joint final reading can bypass reversal for the payment test. |
-| [29L](#from-a-wave-to-a-detector-record) | Do overlapping short waves require a long coherent memory? | Next |
-| [29M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [29L](LoopPhase/overlap.md) | Can a boundary preserve nearby phases and reverse distant ones? | Yes. For 32 arrival times, .961% neighboring error allows a complete fringe reversal half a turn away. |
+| [29M](#from-a-wave-to-a-detector-record) | How well could the recording surface reveal one arrival time? | Next |
+| [29N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -252,7 +253,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Forty-second decision, 28 December 2026.** [Reversing a wave](LoopPhase/reverse.md) and estimating one thermal average require different resources. Keep the wave calculation as a geometric result. Prefer a joint support check to distinguish the two quarter-diversion devices.
 
-**Next assignment, 29L.** Screen positive matrix completion, phase synchronization, quantum memory and channel transposition. If a boundary wave may occupy any adjacent pair of arrival bins without revealing the pair, is the [29K](LoopPhase/reverse.md) cost set by two bins or by the full train? Find a sharp error tradeoff for a periodic clock. Test a broken phase link and the case of a known pair.
+**Forty-third decision, 28 December 2026.** [Overlapping arrival times](LoopPhase/overlap.md) force consistent exact responses across a connected clock. Finite precision changes the inference. The squared chord explains the error and a conventional random phase ramp realizes it.
+
+**Simplicity check after 29L.** A circle of directions gives a short, useful picture of phase loss on a recording surface. A single measured contradiction can simplify the conditional detector test. Neither uses a shortest route for light. The reversal circuit adds an entangled probe and a joint readout. A single recorded outcome, its probability law and an action scale are still assumed. Return to the information that an actual record of an arrival would require.
+
+**Next assignment, 29M.** Screen multipath complementarity, minimum-error discrimination, cyclic phase uncertainty and wave-particle duality. Keep [29L](LoopPhase/overlap.md) population preservation. How accurately could a separate observer identify a uniformly chosen arrival from the auxiliary system alone, given just the measured mean error on neighboring pairs? Find the sharp curve without assuming symmetric records. Separate actual which-time storage from phase drift and test one way the inference fails.
 
 ## Define what light could minimize
 
@@ -537,6 +542,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[29J · The bit to reverse](LoopPhase/memory.md)** · A randomized initial memory and unconditioned returns repair the exchange comparison. Matching fresh-blank records can give a false pass at every temperature. Erasing a record and choosing a record remain separate questions.
 
 **[29K · Wave or average?](LoopPhase/reverse.md)** · A single call to an unknown forward device can simulate a scaled reverse wave or check a thermal mean. The two costs differ. The restricted detector example can often be settled from a single forbidden output category.
+
+**[29L · Local fringes and a whole clock](LoopPhase/overlap.md)** · A hidden ramp can reverse a distant fringe. The sharp circle bound concerns phases. The cost of simulating reversal depends on whether the pair is known. Neither result establishes a hidden route or a unique event.
 
 ## Decide what survives
 
