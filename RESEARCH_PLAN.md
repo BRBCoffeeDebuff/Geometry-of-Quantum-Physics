@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 25D.** [The tunneling study](Matter/barrier.md) retains a geometric bound but refutes transmission based on forbidden distance alone. Screen spatial rotations, interferometric spinor signs and identical-particle exchange. Check what fixes the choice of representation and statistics. Include two-photon interference and exclusion.
+**Current assignment — Note 25E.** [The spin study](Matter/spin.md) separates the rotation sign from statistics. Screen the two-photon interference dip, exclusion, hidden internal degrees of freedom, timing and actual click records. Test whether exchange can be inferred from the observed dip alone.
 
 ## Progress
 
@@ -25,7 +25,8 @@
 | [25A](Matter/free.md) | Do packet spreading and recoil select the free kinetic law? | Counterexample, conditional boost proof and refocusing test. |
 | [25B](Matter/orbit.md) | Can one orbit identify a full oscillator ladder? | Conditional converse, sharp error comparison and randomized spectral intervals. Loss and timing failures. |
 | [25C](Matter/barrier.md) | Can a positive forbidden distance determine transmission? | Quantitative bound for one hill. Resonance counterexample and delay comparison for two. |
-| [25D onward](#extend-the-same-rules-beyond-light) | Which geometric premises suffice for the remaining matter and exchange tests? | Next |
+| [25D](Matter/spin.md) | How can two rotations reveal a minus sign? | Exact calibration bounds and a counterexample to identifying exchange by rotations alone. |
+| [25E onward](#extend-the-same-rules-beyond-light) | Which geometric premises suffice for the remaining matter and exchange tests? | Next |
 | [26](#extend-the-same-rules-beyond-light) | What fixes relativistic fields and the classical limit? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
@@ -185,6 +186,8 @@ Apply the geometry to a massive particle interferometer, free spreading, a bound
 **[Trap checkpoint](Matter/orbit.md).** One displaced minimum-uncertainty packet can diagnose all relative spacings under closed autonomous dynamics. Finite observations give weaker weighted guarantees. A common energy offset, the action unit and actual transition rules remain unspecified.
 
 **[Barrier checkpoint](Matter/barrier.md).** A profile penalty sharpens the single-region ceiling. A free gap defeats the rule based on forbidden distance alone. Keeping complex wave amplitudes yields the interference and phase responses. The phase slope is an operational response, with no private propagation time established.
+
+**[Rotation checkpoint](Matter/spin.md).** Comparing the order of orthogonal half-turns cancels arbitrary common device phases. There are sharp predictions from noisy single-device scores. The spatial spin response still has to be calibrated. Exchange remains a separate premise in the nonrelativistic model.
 
 ### 26   Relativistic fields and the classical limit
 

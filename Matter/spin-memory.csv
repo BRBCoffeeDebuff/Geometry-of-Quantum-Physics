@@ -1,0 +1,4 @@
+case,f,g,independent_value,actual
+independent,0.5,0.5,0.25,0.25
+common,0.5,0.5,0.25,0.5
+opposite,0.5,0.5,0.25,1.057399481907e-33

@@ -27,9 +27,15 @@
 * **Failure.** The same forbidden thickness gives 7.07% or 100% transmission as a gap opens. Two gaps give the same carrier amplitude and differ in phase slope by 8.68 scaled time units. A finite packet can miss the narrow resonance. This is ordinary coherent wave physics. No physical timing or counting data.
 * **Checks.** [Code](barrier.py) · [Single barriers](slabs.csv) · [Gap scan](resonance.csv) · [Delay and density checks](phase-delay.csv) · [Refinement](barrier-checks.csv) · [Bandwidth](bandwidth.csv) · [Figure](barrier.png) · [Plot code](barrier_plot.py). Seed 250003, 256 random stacks. Targets $10^{-8}$ amplitude, $10^{-9}$ bound checks and $10^{-6}$ delay. [Instrument, bias budget and one primary rejection rule](barrier.md#calculations-and-prospective-test).
 
+**25D · Spin and order, 28 December 2026.** [Guide, proofs and counterexamples](spin.md) · [Prior work and frozen design from 38d0e95](spin-protocol.md)
+
+* **Prior and conditional.** Pollmann and Turner Eq. 9 on the projective sign, Procopio et al. Eq. 1 and Gao et al. Eqs. 6–9 on order interference. Under the switch implementation with a maximally mixed target, the six axis survival rates bound the difference port sharply. Two Bell target probabilities give a weaker sharp bound even under shared classical drift. 99% on each implies at least 96.04% before uncertainty. [Picture](spin.png) · [Precision and rejection rule](spin.md#reproduction-and-proposed-measurement).
+* **Limit.** Shared drift breaks the full independent interval. A path-specific phase can reverse the sign. Nonrelativistic rotations preserve either exchange sector, as anticipated by Harrison and Robbins. Exclusion follows only in the antisymmetric sector.
+* **Checks.** [Code](spin.py) · [Rotations](spin-turns.csv) · [Angle](spin-axis.csv) · [Random maps](spin-random.csv) · [Extremal rotations](spin-floor.csv) · [Mixtures](spin-drift.csv) · [Identical readings](spin-ambiguous.csv) · [Memory](spin-memory.csv) · [Plot](spin_plot.py). Seed 250004, absolute tolerance $10^{-10}$. Simulations only.
+
 ## Reproduction
 
-Use a disposable copy. Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 and Matplotlib 3.10.8. Free flight uses no random numbers. Seeds for the oscillator and barrier checks are above. Keep assertions enabled. The absolute target on final moments and coherence is $10^{-8}$. Last digits and plot rendering can vary by library.
+Use a disposable copy. Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 and Matplotlib 3.10.8. Free flight uses no random numbers. Seeds for the other checks are given above. Keep assertions enabled. The absolute target on final moments and coherence is $10^{-8}$. Last digits and plot rendering can vary by library.
 
 ~~~sh
 python3 -m venv .venv
@@ -43,7 +49,9 @@ python3 -B Matter/orbit.py
 python3 -B Matter/orbit_plot.py
 python3 -B Matter/barrier.py
 python3 -B Matter/barrier_plot.py
+python3 -B Matter/spin.py
+python3 -B Matter/spin_plot.py
 git diff --stat -- Matter
 ~~~
 
-**Next step.** Screen the origin of spinor rotations, interferometric signs and exchange. Separate the choice of representation in the state space from what a pair of identical particles must do. Keep the photon dip and fermion exclusion as checks.
+**Next step.** Screen what the two-photon coincidence dip can identify about statistics, internal overlap and timing when neither the preparation nor a fixed internal label can be taken for granted.
