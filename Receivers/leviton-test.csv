@@ -1,0 +1,2 @@
+n,prob_A,prob_B,expected_difference,events_A,events_B,synthetic_difference,threshold,bias,null_bound,miss_bound
+2048,0.001,0.1174904874795,0.1164904874795,2,239,0.11572265625,0.06,0.01,0.005976022895006,0.01195654570763

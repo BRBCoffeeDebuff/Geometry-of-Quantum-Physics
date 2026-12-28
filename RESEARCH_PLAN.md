@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 32O.** Screen voltage pulses on an ideal single electronic channel, minimal excitations and phase winding. Test when one turn guarantees a net charge, exactly one excitation or a definite wave action. Locate the filling, readout and units. Keep empty states and finite lower edges as controls. Compare two pulses with the same winding.
+**Current assignment — Note 32P.** Screen bosonization and coherent levitons. Resolve the same charged pulses into neutral density waves. Test whether equal powers or a clean extra electron fix one wave quantum. Locate the charge zero mode and any additional conversion to light.
 
 ## Progress
 
@@ -181,8 +181,9 @@
 | [32L](Receivers/returngap.md) | How much light must miss the return? | A known distance bound gives 15.85% per blue winner in the selected test. A return meter reporting just the brightest exit can hide it all. |
 | [32M](Receivers/fan.md) | Can counts test the same final rule on both settings? | Yes. Divide the matched return and rotate the other two exits. A photon has 54% ideal success versus a 50% ceiling. |
 | [32N](Receivers/memory.md) | Can a boundary kick fix the radiated action? | Even with matched clock moments and angular energy, two charge histories give different spectra and full actions after braking. |
-| [32O](#from-a-wave-to-a-detector-record) | When can one phase turn carry exactly one electron? | Next |
-| [32P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [32O](Receivers/leviton.md) | What can one phase turn count? | A filled edge gives one net electron. Equal voltage powers permit 0 or 12.96% extra pairs. |
+| [32P](#from-a-wave-to-a-detector-record) | Does one clean electron supply one wave quantum? | Next |
+| [32Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -539,7 +540,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **One hundred and twenty-third decision, 28 December 2026.** [Memory and color](Receivers/memory.md) agree on the boundary kick but separate action from energy. The ordinary electric loop already needs a phase calibration. Preserve the [all-angle sign check](Receivers/memory-sky.md) and move to a material realization of a phase winding.
 
-**Next assignment, 32O.** Screen voltage pulses on an ideal single electronic channel, minimal excitations and phase winding. Test when one turn guarantees a net charge, exactly one excitation or a definite wave action. Locate the filling, readout and units. Keep empty states and finite lower edges as controls. Compare two pulses with the same winding.
+**One hundred and twenty-fourth decision, 28 December 2026.** [A filled edge](Receivers/leviton.md) supplies a genuine integer given fermions and the charge unit. A harmonic disk classifies the clean pulses. A finite filled strip exposes the compensating hole.
+
+**Next assignment, 32P.** Screen bosonization and coherent levitons. Resolve the same charged pulses into neutral density waves. Test whether equal powers or a clean extra electron fix one wave quantum. Locate the charge zero mode and any additional conversion to light.
 
 ## Define what light could minimize
 
@@ -986,6 +989,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[32M · Two ways of counting](Receivers/fan.md)** With arbitrary hidden energy distributions at a common three-path surface the optimized comparison still excludes the brightest-pad rule under controlled auxiliary inputs. Stop varying that rule. Investigate the origin of the amount transferred.
 
 **[32N · Memory and a finite photon action](Receivers/memory.md)** Four accelerations and a common brake show that a permanent kick, first time moment, endpoints and angular energy do not determine the radiative action. The full time-resolved wave contains more information.
+
+**[32O · Counting a turn](Receivers/leviton.md)** · A signed area and a stretching cost separate net charge from mean excitation count. Supplying an occupied sea makes the integer possible.
 
 ## Decide what survives
 
