@@ -56,6 +56,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Can a receiver catch enough of the wave?](Fields/approx.md)** Note 26J proves a limit on how closely one oscillator can follow a rapidly turning wave. [Clipped pulses](Fields/approx.png) can come close, at the cost of fast calibration and large temporary energy.
 
+**[Can a finite probe tell whether the receiver is empty?](Fields/probe.md)** Note 26K finds a one-turn time limit and a [shaped drive](Fields/probe.png) that reaches it for an ideal linear frequency law. A correct binary label can still disturb the wave.
+
 **Start with [What can a shortest path explain?](PhaseGeometry.pdf)** The 12-page research note develops one possible mechanism, tests it on entangled pairs and compares two ways a hidden distance might affect timing. [Related work](RELATED_WORK.md) maps the results to published papers and preprints, including a probability-theory proof of the main converse.
 
 **[Does the geometry simplify the physics?](COMPARISON.md)** This review compares the shortest calculations for the same observable, counts the state coordinates and separates a fixed transfer per cycle from a photon-number measurement.

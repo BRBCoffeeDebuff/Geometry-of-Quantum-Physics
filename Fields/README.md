@@ -64,6 +64,12 @@
 * **Checks.** [Independent rates and ODE](approx.py) · [All rates](approx-rates.csv) · [ODE errors](approx-ode.csv) · [Calibration code](approx_control.py) · [Signs](approx-certificates.csv) · [Control accuracy](approx-synthesis.csv) · [Schedules](approx-switches.csv) · [Energy estimates](approx_work.py) · [Bounds](approx-work.csv) · [Plot](approx_plot.py). Deterministic. Rate agreement target $10^{-5}$, actual maximum discrepancy below $7\times10^{-10}$. Fixed the full Gaussian norm and added assertions.
 * **Decision.** At taper start 4 the mixed profile misses the vacuum budget. Omitting the final transform in single4 raises the predicted vacuum rate to 84.64%. The 1,400-launch comparison per setting tests calibration only. The assumed number projection remains unexplained.
 
+**26K · Finite vacuum probe, 28 December 2026.** [Reader note and proposed check](probe.md) · [Proof](probe-proof.md) · [Search and commitments from 4efca14](probe-protocol.md) · [Figure](probe.png).
+
+* **Conditional theorem.** Oi et al. Eq. 3 and Fong and Lau Eq. 60 already address vacuum and modular measurements with different operations. For one continuously driven probe with exact number-linear detuning, one full period is necessary and sufficient on the whole ladder. A positive real pulse attains it. A single regular pulse changes occupied phases. A copied label and coherent reversal restore them. No derivation of quantized deposits, irreversible outcomes or priority.
+* **Checks.** [Design](probe.py) · [Pulse values](probe-pulses.csv) · [Filter checks](probe-design.csv) · [Scan](probe-errors.csv) · [Samples](probe-samples.csv) · [Independent propagation](probe_check.py) · [ODE](probe-ode.csv) · [Fluence](probe-energy.csv) · [Echo](probe-echo.csv) · [Broken controls](probe-controls.csv) · [Detector statistics](probe_rates.py) · [Sector weights](probe-number.csv) · [Rates](probe-rates.csv) · [Plot](probe_plot.py). Deterministic. The ODE check beats the $10^{-7}$ target. The limiting fluence is about 0.406055. Finite rotations alone have high-occupation aliases.
+* **Decision.** A parity readout misses all two-excitation cases while nearly reproducing the previous one-photon rate. Proposed six-rate check with 1,713 launches per setting. The action stays in the oscillator. The probe draws energy from the controls. Next examine why an integer ladder was available at all.
+
 ## Reproduction
 
 From a clean checkout with Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 Matplotlib 3.10.8 and mpmath 1.3.0. Region checks are deterministic. The light mode check uses the seed recorded above. Keep assertions enabled. Absolute thresholds $10^{-9}$ on kernels and $10^{-11}$ on Fock and mode tests. Bitwise output can depend on the libraries.
@@ -107,7 +113,11 @@ python3 -B Fields/approx.py
 python3 -B Fields/approx_control.py
 python3 -B Fields/approx_work.py
 python3 -B Fields/approx_plot.py
+python3 -B Fields/probe.py
+python3 -B Fields/probe_check.py
+python3 -B Fields/probe_rates.py
+python3 -B Fields/probe_plot.py
 git diff --stat -- Fields
 ~~~
 
-**Next step.** Screen the physical readout of empty versus occupied oscillator into a finite probe. Test excitation numbers that alias the vacuum. Separate reversible correlation, quantized action and one irreversible record.
+**Next step.** Screen the origin of an oscillator ladder from independent splitting, phase rotation, energy positivity and weak-field measurements. Remove the starting number operator and distinguish an energy scale from a dimensionless spacing.

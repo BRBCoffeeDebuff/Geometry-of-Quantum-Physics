@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 26K.** Replace the assumed empty-versus-occupied projection with an explicit interaction between the collected oscillator and a finite probe. Screen prior work on dispersive phase readout and vacuum tests. Test false vacuum results, action balance and record formation separately. Reassess which quantum assumptions the geometry still imports.
+**Current assignment — Note 26L.** Screen whether coherent light splitting and phase rotations can force a ladder of mode weights without assuming an oscillator number operator or a canonical commutator. Compare one calibrated weak splitter with a full mixing law. Separate frequency spacing, action conversion and selection of a record.
 
 ## Progress
 
@@ -38,8 +38,9 @@
 | [26H](Fields/sensitivity.md) | Can a quiet mode still detect the desired pulse? | Sharp limiting rate at fixed frequency cost. The 26E example itself has infinite mean frequency. |
 | [26I](Fields/receiver.md) | Can one timed oscillator extract the chosen wave mode? | Exact 26H match fails. A polynomial example transfers with residual noise and a quantified switching cost. |
 | [26J](Fields/approx.md) | How costly is approximate capture? | Sharp leading error versus peak frequency for two pulses. Net work and temporary control demands differ. |
-| [26K](#extend-the-same-rules-beyond-light) | Can a finite probe read out occupation? | Next |
-| [26L onward](#extend-the-same-rules-beyond-light) | What fixes interactions and the classical limit? | Planned |
+| [26K](Fields/probe.md) | Can a finite probe read out occupation? | Exact one-turn probability test under an ideal shift law. Occupied coherence needs correction. |
+| [26L](#extend-the-same-rules-beyond-light) | Does light splitting require an integer ladder? | Next |
+| [26M onward](#extend-the-same-rules-beyond-light) | What fixes interactions and the classical limit? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -236,6 +237,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[26I · A physical receiver](Fields/receiver.md)** The signed area of two time responses measures replacement of a receiver's initial state. Exact control needs more than an incident mode with cheap frequency content. A switch can radiate even when the line starts in vacuum.
 
 **[26J · Approximate capture](Fields/approx.md)** Bounded peak frequency limits matching of both wave components. A matched sequence can approach either 26H profile at fixed attenuation, assuming ideal spring jumps and unlimited transient energy. The terminal number projection remains a separate postulate.
+
+**[26K · Vacuum readout](Fields/probe.md)** A probe can answer a number question in finite time without absorbing the oscillator's action. The needed equally spaced detunings and the readout of the probe are inputs. Test the origin of the ladder before adding another detector stage.
 
 ## Decide what survives
 
