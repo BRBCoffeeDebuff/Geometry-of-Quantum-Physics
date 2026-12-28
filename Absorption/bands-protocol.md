@@ -1,0 +1,57 @@
+# 30D · Finite bandwidth and a sharp payment
+
+28 December 2026 UTC · [Source ed0c060](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ed0c0604c2cd6d496bc637f0e60daad9714fe8c4) · [Original sharp meter](deposit-proof.md) · [True time translates](../LoopPhase/translate-proof.md)
+
+## Smallest question and screen
+
+Compare two genuine time translates of a single excitation with continuous energy density. Require exact additive energy conservation from incoming to outgoing free systems. Count a correct time label, an empty signal and the specified energy in a single detector. The reference starts independently in the same state for either message. Which part of the incident spectrum can contribute to this joint score? Compare an exactly sharp gain, a physical interval of accepted gains, and simply making a display less precise. No locality or finite interaction-time constraint is assumed.
+
+* [Janzing, JMP 2005](https://doi.org/10.1063/1.2142839), [Lemma 2 and the paragraph immediately before it, Theorem 4](https://arxiv.org/abs/quant-ph/0407144), handles partial shifts of measures and explicitly excludes turning a continuous part into a discrete part by a sharp shift. The no-absorption case under a spectral mismatch is an application of established mathematics. Here apply conservation directly to the joint energy, including clock and deposits, allowing degeneracy.
+* [Calajó et al., PRL 2019](https://doi.org/10.1103/PhysRevLett.122.073601), [p. 1, paragraph on orthogonality to the bound state](https://arxiv.org/abs/1811.02582), give a concrete one-photon obstruction. [Stobińska, Alber and Leuchs, EPL 2009](https://doi.org/10.1209/0295-5075/86/14007), [Eqs. (4)–(5)](https://arxiv.org/abs/0808.1666), describe transient perfect excitation. An excited population at one instant during an interaction is different from a stationary outgoing energy record.
+* [Propp and van Enk, PRA 2019](https://doi.org/10.1103/PhysRevA.100.033836), [abstract and Eqs. (1)–(3)](https://arxiv.org/abs/1901.09974), put a continuum on the output side of the detection network. [Van Enk, PRA 2017](https://doi.org/10.1103/PhysRevA.96.033834), [Eqs. (12)–(15)](https://arxiv.org/abs/1705.09033), gives filter effects. Neither numerical rounding nor a filter width specifies a physical meter's final energy spectrum.
+* [Loveridge and Miyadera, Found. Phys. 2019](https://doi.org/10.1007/s10701-019-00268-w), [Definition 1](https://arxiv.org/abs/1905.08078), treat relative times. [Kuramochi and Tajima, PRL 2023](https://doi.org/10.1103/PhysRevLett.131.210201), [Theorem 1](https://arxiv.org/abs/2208.13494), constrain sharp measurement with invariant readout. [Petrongonas and Andersson, 2024 manuscript](https://arxiv.org/abs/2410.11632), §II and the argument following Eq. (21), analyze pure-state discrimination within photon-number blocks. [Ahmadi et al. §III](https://arxiv.org/abs/1209.0921) already use energy-matched subspaces. Binary minimum error and unambiguous discrimination are standard. Apply these results to continuous total energies with a specified outgoing channel.
+
+Searched the earlier foundations, citation neighbors and later papers through the indexed 2026 results, including no-capture results, partial shifts, arrival observables, bandwidth and invariant readers. Abstract and snippet access only for some results, earlier manuscripts for several published papers. No claim to priority. The useful comparison left is the joint score under two physically different destinations for a continuous energy remainder and a controlled zero-bandwidth limit.
+
+## Frozen comparisons
+
+1. Two equal, flat, disjoint bands around energies 5 and 6 in gap units, full width b below one. Translate by half a beat, then by other delays. Clock energies 1 through N+1, initialized coherently and uniformly. Pay 5 at exactly one output, leave vacuum and keep all launches. Test finite levels only, a physical residual continuum of full width w around each clock energy, and a meter with physical gain width w and discrete clock. Vary display resolution separately. Compare the line model at b = 0. Also test an initially continuous clock and one rectangular signal band. Assume a stationary reader with no external drive.
+2. Standard quantum mechanics gives a sector-by-sector discrimination test. A driven analyzer can freely separate orthogonal arrivals. Classical linear mixing gives the same amplitudes with no exclusive count rule. Evaluate maximum unconditional correct probability with errors allowed and with only unambiguous conclusive answers. Compare analytic integrals, direct unitary propagation, spectral diagonalization and quadrature. Test clock coherence removal, a mistimed phase, a discretization that introduces artificial lines and an inaccessible final spectrum. No parameters fitted. Train on N = 1,2,3 and b = .10,.40. Hold out N = 0,5 and b = .23,.71. Separate grid error from the $10^{-9}$ operator tolerance. Test direct quadrature refinements against an independent integral to $10^{-5}$.
+3. One prospective rejection with N = 3, b = .40 and half-beat separation. A narrow residual width at most .24 and exact gain 5 versus a residual continuum of width .32 with the same gain. Keep the joint event per launch. Require calibration of spectral coverage, possible meter width, phase coherence and loss with total adverse score allowance .005. Use one upper binomial test, size .01, power .95. All variations are diagnostic only. Check if replacing exact lines with an actual meter tolerance invalidates this ceiling.
+
+## Search ledger
+
+~~~text
+m5267  absolutely continuous photon wave packet discrete levels exact energy conservation no absorption fixed energy continuum trapped pulse stationary scattering spectral types bound state capture
+m5268  Wigner Araki Yanase theorem continuous spectrum energy conservation bounded apparatus time measurement clock arrival pointer reference frame sharp measurement
+m5269  continuous energy spectrum quantum asymmetry time translation covariant processes pure point absolutely continuous spectral measure no transitions eigenvalues unitary commutation
+m5270  continuous energy conserving operations quantum coherence measure modes time translation continuous spectrum total energy decomposable direct integral relative time measurement reference frame
+m5271  energy preserving unitary pure state transformation continuous spectrum photon absorption shift spectral measures intertwiners continuous Hilbert space probability quantum work extraction
+m5272  single photon absorption detector continuous energy spectrum time of arrival covariant measurement bandwidth pulse time localization exact energy quantum reference detector model
+m5273  perfect absorption single photon by two level atom time reversed wavepacket excitation finite time asymptotic energy scattering states bound continua no time independent Hamiltonian
+m5274  Helstrom discrimination two time shifted single photon pulses with clock bounded energy quantum reference frame time translation superselection unambiguous relative phase continuous spectrum
+m5275  time-energy tradeoff photon detection detector bandwidth absorber sharp energy time discrimination quantum receiver projector continuous modes
+m5276  direct integral decomposition of unitaries commuting with self adjoint operator spectral theorem decomposable operators intertwiners absolute continuity pure point measure lecture notes
+m5277  spectral type absolutely continuous spectrum scattering bound capture energy conservation continuum no transitions invariant subspaces scattering quantum measurement detection
+m5278  single photon absorption waveguide QED capture bound state in continuum one photon excitation energy conservation time modulation spontaneous emission dark fluorescence
+m5279  relative time observables quantum reference frames continuous clock covariant POVM continuous phase translation quantum measurement Loveridge energy conservation time localizability
+m5280  unambiguous discrimination symmetric quantum states measurement superselection rules reference frames continuous spectrum unknown arrival time finite clock covariant tests energy conservation
+m5281  coherent single photon detection stationary efficiency time frequency resolution tradeoff Propp van Enk model bandwidth frequency filtering photodetection time energy
+m5282  'continuous spectrum' 'Wigner-Araki-Yanase' detection quantum measurement continuous conservation spectral properties restrictions 2025 2026
+m5283  quantum covariant time observable state discrimination Helstrom two delays quantum clocks absolute time with finite quantum clock relational discrimination signal temporal modes
+m5284  quantum mechanics energy resolution arrival time measurement time operator Busch Brunetti Fredenhagen energy transfer detector time observable continuous spectrum PVM
+m5285  Janzing 'Decomposition of time-covariant operations' continuous Hamiltonian absolutely continuous measures common energy shift later generalization 2025
+m5286  Janzing energy transfer Kraus time covariant operators continuous time spectral measure instrument bound energy shifts spectral weights wavepacket 2026
+m5287  energy preserving transformations unbounded Hamiltonian continuous spectrum probability pure state alignment quantum time translation reference continuous thermodynamics direct integral decomposition operator
+m5288  'single photon' scattering trapping 'bound state in the continuum' cannot be excited single photon orthogonal scattering states mirror atom time independent Hamiltonian Calajo
+m5289  absorption single photon stationary absorber exact energy eigenstate infinitely narrow bandwidth cannot absorb detector reservoir Schrödinger linewidth atom capture metastable input output unitarity
+m5290  Propp van Enk coherent single photon absorber spectral temporal projection detector bandwidth efficiency 2025 2026 time-dependent energy absorption
+m5291  Wigner Araki Yanase 'discrimination' continuous time translation distinguishability restrictions energy stationary quantum reference frames relative phase phase averaged states Helstrom distinguish two unitaries quantum clock coherence
+m5292  conditional helstrom discrimination of arrival times quantum metrology finite bandwidth reference frame superselection convex group average two time stamps energy-matched spectral overlap
+m5293  'unambiguous' quantum state discrimination relative phase multilevel coherent state phase averaged binary block photon number invariant optimal discrimination phase reference
+m5294  time detection photon model spectral function bandwidth absorption detector resolution Anastopoulos Savvidou quantum time of arrival photodetection temporal probabilities
+m5295  'probability operators' resolving the time and frequency of a single photon Propp van Enk finite bandwidth detector pulse 2026
+m5296  'state discrimination' Wigner-Araki-Yanase 'Helstrom' measurement reference superselection energy eigenstates clock detector phase block optimization
+m5297  spectral theorem commutation operator and spectral projections strong commutation spectral measure self adjoint functional calculus lecture notes theorem intertwining
+m5298  Janzing time information quantum clocks relative phase distinguishability time translation invariant energy-preserving observables clocks measurement precision finite bandwidth discrimination
+~~~
