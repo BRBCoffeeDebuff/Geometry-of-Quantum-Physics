@@ -577,6 +577,10 @@ One triangular peak will do. Ask for the first reading at the top and the next o
 
 Keep 25 possible values for each reading, including the tails. Compare how often they occur on a fixed set of signed pulses and on vacuum. The [finite-bin calculation](ActionScale/bins.md) works even if the instrument saturates. A sign alone loses the contrast. The conservative sampling bill rises to about 282 million launches. The mathematical comparison survives, while the recipe for a practical experiment still needs work.
 
+## 71. Walk around a triangle
+
+Send vacuum or a single coherent pulse. Imagine a third waveform with the same past as the pulse at the first deadline. Use that shared past to [test the pair of written readings](ActionScale/three.md). There are three distances between the waveforms and one phase around their triangle. Keeping the distances but removing that phase lets both readings coexist in an independent-channel model. The phase is doing physical work in the calculation.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

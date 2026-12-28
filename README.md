@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [What can one pulse tell us twice?](ActionScale/README.md#what-the-time-geometry-explains) The least action difference between two possible continuations gives the overlap of coherent measurement records. Keeping two readings can impose an extra constraint. A [finite-bin test](ActionScale/bins.md) removes a detector assumption at a high sampling cost. The results remain within conventional quantum mechanics.
+**Current finding** · [Two real preparations and a third wave in the proof](ActionScale/three.md). A phase around a triangle of wave histories limits the readings that can be retained together. The same three distances without that phase allow a classical joint record. This is a conditional prediction of standard quantum mechanics.
 
 | Read the action scale studies | What to look for |
 |---|---|
@@ -23,6 +23,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [33M · Can a narrower dip make the readings incompatible enough?](ActionScale/tent.md) | All seven designs fail either the planned response margin or the source peak limit. |
 | [33N · Do we need two separate peaks?](ActionScale/onepeak.md) | One peak passes the source limits and separates two ideal record models at the planned accuracy. No quantum deviation. |
 | [33O · Does the record test require a linear detector?](ActionScale/bins.md) | No on the quantum side. Fixed bins retain the contrast, but a distribution-free sampling guarantee is expensive. |
+| [33P · Can two physical input settings test the retained record?](ActionScale/three.md) | Yes. A virtual prefix adds a phase constraint that distances alone miss. A conditional design needs 3.84 million launches. |
 
 | Read the receiver studies | What to look for |
 |---|---|

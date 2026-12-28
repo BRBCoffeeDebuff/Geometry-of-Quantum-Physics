@@ -146,3 +146,11 @@ Run onepeak.py and onepeak_plot.py, deterministic. Energy and overlap checks at 
 [Proof](bins-proof.md). Coherent-probe derivatives after Eq. (10) of Rahimi-Keshari et al. and Lu–Wang Eqs. (5)–(6) are precedents. Two bounded scores with a finite central interpolation give a quantum upper bound of 1.917120 versus 1.974513 for the specified simultaneous classical outputs. No linear Gaussian detector premise is needed on the quantum side. Source calibration and causality remain. The sign and lowest-order designs fail.
 
 Run bins.py and bins_plot.py, deterministic. [Matrix and truncation checks](bins-grid.csv) within $10^{-6}$. [Predicted histograms](bins-distributions.csv). [Prospective allocation](bins-test.csv) of 281,564,133 launches, .005 systematic allowance and 1% risk per model for the primary comparison at the midpoint 1.9458165. This is a sufficient bound with high sampling cost. Next check whether a direct finite-preparation compatibility test is cheaper.
+
+## 33P · Two actual inputs and a virtual prefix
+
+28 December 2026 UTC · [Source 84cd312](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/84cd3126fbe05c1ff50cb09ed0bf8868610cf2d0) · [Frozen comparison c66b0d1](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c66b0d14863275c1dada5ff4ba49b59535629990) · [Closest result and search log](three-protocol.md) · [Finding, derivation and test](three.md) · [Data](three-data.csv) · [Solver](three.py) · [Plot](three_plot.py)
+
+[Proof](three-proof.md). Chefles et al. Theorem 3 gives the finite Gram decomposition. Causality supplies a third early marginal. Its complex loop phase permits a direct lower bound of 3.660370 versus 3.654552 for the specified classical recorder. A commuting realization with the same distances exists at zero phase. The early sharp cut is a limit. No physical copy of it is sent.
+
+Run three.py and three_plot.py. [Cells](three-cells.csv), [integration](three-grid.csv), [controls](three-controls.csv), [Gram checks](three-random.csv) with seed 3316001, tolerance $10^{-6}$ for joint tables and $10^{-9}$ for positivity. The [decision design](three-test.csv) uses a fixed 3.84 million launches at 1% risk per model under a $4.08\times10^{-5}$ distributional allowance. Next ask what fixes the phase of the kernel.

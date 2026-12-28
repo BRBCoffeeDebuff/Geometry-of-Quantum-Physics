@@ -2,15 +2,15 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 33P.** Screen finite-probe compatibility, prepare-and-measure Gram bounds, confidence sequences and optimal experimental design. Try a direct finite joint-record bound for the 33N pulse without estimating a derivative. Use the existing 33O predicted data as a design calculation only. Price probe calibration, bounded statistics and actual launches. Abandon this branch if it adds no explanatory or practical value, then return to the origin of the quantum input rule.
+**Current assignment — Note 33Q.** Screen pure-state embeddings with Gaussian transition probabilities, phase rigidity, coherent kernels and positive-energy translations. Can the observed distances and the direction of a physical clock determine the triangular phase without assuming a beam splitter or an oscillator algebra? Distinguish assumptions on a finite set from a continuum.
 
 ## Current assessment
 
 The most useful minimum is over [histories compatible with what has already arrived](ActionScale/README.md#what-the-time-geometry-explains). It gives a measurable overlap for coherent light at one deadline. It requires no physical shortcut through time. The [boundary and holography program](#holography-as-a-core-geometric-question) asks what can be reconstructed at a surface, what the surface paid and which information can be kept as a record.
 
-| Criterion | Assessment after 33O |
+| Criterion | Assessment after 33P |
 |---|---|
-| Proof | Conditional equality for coherent-state overlap, a sharp compatibility limit after a perfect early reading and a bound for nine preparations |
+| Proof | Conditional equality for coherent-state overlap, a sharp compatibility limit after a perfect early reading and a [direct two-preparation comparison](ActionScale/three.md) |
 | Simplicity | One temporal memory and one real projection explain these selected calculations. A [single peak](ActionScale/onepeak.md) eliminates a costly forced zero. The full model still requires quantum inputs. |
 | Measurable distinction | The jointly accessible classical record is more permissive than standard quantum measurement. The proposed geometry agrees with quantum mechanics on the calibrated comparisons. No experiments have been performed. |
 | End-to-end explanation | Open. Derive the physical input ensemble, the universal action scale, how one irreversible outcome occurs and how the same rules compose across separated systems. A change of coordinates alone cannot settle these questions. |
@@ -219,8 +219,9 @@ The most useful minimum is over [histories compatible with what has already arri
 | [33M](ActionScale/tent.md) | Can a narrower dip make the readings incompatible enough? | All seven designs fail either the planned response margin or the source peak limit. |
 | [33N](ActionScale/onepeak.md) | Do we need two separate peaks? | One peak passes the source limits and separates two ideal record models at the planned accuracy. No quantum deviation. |
 | [33O](ActionScale/bins.md) | Does the record test require a linear detector? | No on the quantum side. Fixed bins retain the contrast, but a distribution-free sampling guarantee is expensive. |
-| [33P](#from-a-wave-to-a-detector-record) | Can direct comparisons replace a costly derivative estimate? | Next |
-| [33Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [33P](ActionScale/three.md) | Can two physical input settings test the retained record? | Yes. A virtual prefix adds a phase constraint that distances alone miss. A conditional design needs 3.84 million launches. |
+| [33Q](#from-a-wave-to-a-detector-record) | Can the phase itself follow from distances and time evolution? | Next |
+| [33R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -667,7 +668,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 33O.** Fewer assumptions about the output increase the number of source settings from two to nine and the conservative trial count by more than two orders of magnitude. The single-peak explanation remains shorter with one projection. Use the finite-bin test only when untrusted detector linearity warrants its cost.
 
-**Next assignment, 33P.** Screen finite-probe compatibility, prepare-and-measure Gram bounds, confidence sequences and optimal experimental design. Try a direct finite joint-record bound for the 33N pulse without estimating a derivative. Use the existing 33O predicted data as a design calculation only. Price probe calibration, bounded statistics and actual launches. Abandon this branch if it adds no explanatory or practical value, then return to the origin of the quantum input rule.
+**One hundred and fifty-first decision, 28 December 2026.** [Use the phase of a triangle](ActionScale/three.md). A two-input comparison with a virtual prefix replaces the derivative estimate. Setting the phase to zero allows the simultaneous model with all pairwise distances unchanged. The stronger calibration still requires testing.
+
+**Simplicity check after 33P.** Two settings suffice in place of nine because the first deadline supplies a virtual preparation. A constant three-by-three matrix test avoids detector derivatives. The coherent input law and compatibility of quantum effects remain premises. The two probability predictions concern different record models, with no discrepancy from quantum mechanics.
+
+**Next assignment, 33Q.** Screen pure-state embeddings with Gaussian transition probabilities, phase rigidity, coherent kernels and positive-energy translations. Can the observed distances and the direction of a physical clock determine the triangular phase without assuming a beam splitter or an oscillator algebra? Distinguish assumptions on a finite set from a continuum.
 
 ## Define what light could minimize
 
@@ -1168,6 +1173,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[33N · The clock divides one pulse](ActionScale/onepeak.md)** removes the assumption that two successive readings require two peaks. It also exposes a control cost that action alone misses.
 
 **[33O · Keep the distribution](ActionScale/bins.md)** gives a finite-record comparison robust to receiver nonlinearities. The sign control fails and the straightforward sampling bound is costly.
+
+**[33P · The third corner is a limit](ActionScale/three.md)** gives a finite-setting result about a retained record with no detector slope assumption. Its counterexample moves the problem to the origin of the triangular phase.
 
 ## Decide what survives
 
