@@ -22,6 +22,7 @@ Imagine a wheel that advances as light arrives. One turn and a random starting a
 | [27J · Can resonance fix one energy step?](resonance.md) | Three pushes bound continuous readout. Rounding defeats the inference. | [Energy increments](resonance-proof.md) |
 | [27K · Can an untrusted meter repeat an energy label?](repeat.md) | An arbitrary plane response faces a calibration test. A remote radius can store a tag. | [Repeated labels](repeat-proof.md) |
 | [27L · Can one random projection test an entire plane?](shadow.md) | Exact distance 0.1080 at 95% survival and zero through half survival. | [Closest classical projection](shadow-proof.md) |
+| [27M · How many rulers does it take to expose an ordinary arrow?](three.md) | Three in the ideal case. Our simple triangle test fails the planned precision. | [Three rulers](three-proof.md) |
 
 **Evidence.** These are conditional mathematics and synthetic tests. The [current plan](../RESEARCH_PLAN.md) separates experimental requirements from the established results. No test above establishes a universal action unit, an extra direction of time or a deviation from quantum mechanics.
 
@@ -88,6 +89,11 @@ Imagine a wheel that advances as light arrives. One turn and a random starting a
 * **Conditional theorem.** With a fresh uniform angle, a linear quadrature and arbitrary positive planar states, one surviving excitation mixed with vacuum has an exact best classical approximation. Its [total variation distance](shadow-effect.csv) is 0.1080133 at survival 0.95 and vanishes through 0.5. Semenov and Klimov Eqs. 15–16 give the general score inequality. Here a bounded score and an exterior radial distribution saturate both bounds. Two axes, an early angle leak or a nonlinear contextual readout block the inference. Ordinary quantum theory supplies the state, scale and loss law.
 * **Verification.** [Code](shadow.py) · [Plot](shadow_plot.py) · [Circular averages](shadow-angle.csv) · [Densities](shadow-curves.csv) · [Linear optimization](shadow-linear.csv) · [Trials](shadow-test.csv) · [Histograms](shadow-data.csv) · [Precision](shadow-precision.csv) · [Radius check](shadow-reset.csv). Deterministic tolerance $10^{-8}$. Seed 271200. One 99% criterion with 0.01 readout error and 0.0015 unconditional exceptions. Synthetic mean 0.03833 exceeds 0.00427 at 300,000 launches. This comparison removes the previous reset bound and meter calibrations at the cost of a calibrated linear readout.
 
+**27M · 28 December 2026 UTC.** [Reader](three.md) · [Search and frozen protocol from e8b751d](three-protocol.md) · [Proof](three-proof.md) · [Test](three-test.md) · [Figure](three.png) · [Frozen 977e851](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/977e85193d9d1fee4d045a42ecd64d32ff240305)
+
+* **Conditional minimum and instrument failure.** Semenov and Klimov §5.3 give the two-axis obstruction. Three 120-degree directions suffice for the ideal one-excitation model at 95% survival. A triangle score has a sharp $2/3$ cap, including a sharp extension to phase and reading errors. The tiny ideal excess 0.00002096147 disappears inside the assumed tolerances. The repeating triangle fails for any positive phase uncertainty without a radius limit.
+* **Checks.** [Code](three.py) · [Plot](three_plot.py) · [Means](three-effect.csv) · [Grids](three-grid.csv) · [Errors](three-angle.csv) · [Adversarial aliases](three-alias.csv) · [Power](three-precision.csv) · [Simulated tests](three-test.csv) · [Counts](three-data.csv). Exact fractions certify the sign. Independent quadrature tolerance $10^{-8}$. Seed 271300, 300,000 launches, one 99% test. With errors 0.01 and 0.001 rad and 0.0015 exceptional probability the primary simulation fails to reject. An early choice fakes a rejection.
+
 **Clean replay · 28 December 2026 UTC.** At [a2d1c9c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a2d1c9c697f4aa28586a5c12092746f3b1794331) a disposable export reproduced all 47 tables and eight figures byte for byte, including sensitivity and negative controls. Local links passed. The earlier routing verifier checked 179,200 joint rows, 24 summaries, 36 canonical cases and the four baseline file digests.
 
 **Full replay through 27I · 28 December 2026 UTC.** The [nine-study source](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1a950ae07aecd54b043d1c25b217247668ca07fe) reproduced all 52 tables and nine figures byte for byte using the new [temporary-directory verifier](verify.py). No input tables or plots were copied into the replay.
@@ -132,9 +138,11 @@ python3 -B WaveHistory/repeat.py
 python3 -B WaveHistory/repeat_plot.py
 python3 -B WaveHistory/shadow.py
 python3 -B WaveHistory/shadow_plot.py
+python3 -B WaveHistory/three.py
+python3 -B WaveHistory/three_plot.py
 git diff --stat -- WaveHistory
 ~~~
 
 The scripts rewrite only this directory's generated tables and figures. Use the same numerical libraries for byte comparisons and leave assertions enabled.
 
-**Next step.** Screen finite phase tests. Determine whether a small set of axes survives arbitrary hidden orientations and instrumental errors.
+**Next step.** Check small finite sets of settings for a comparably simple inequality with a measurable margin. Then revisit the measurement rule itself.
