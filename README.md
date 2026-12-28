@@ -2,7 +2,7 @@
 
 Can a shortest-distance rule explain why quantum outcome frequencies scale with squared amplitudes? This project tests that idea with mathematical models, simulations, and independent quantum calculations.
 
-**[Research plan and current assignment](RESEARCH_PLAN.md)** · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
+**[Research plan and current assignment](RESEARCH_PLAN.md)** · [Wave histories and new results](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
 **[Does light take the shortest route in time?](TemporalPaths/README.md)** Notes 18–19 give a limit on what a detector can learn from the winning route alone. For two independent phase switches it can report whether they match at most 75% of the time. Combining both waves can give 100%. [The timing example](TemporalPaths/waves.md) hides a perfect pattern from the two port totals.
 
@@ -87,6 +87,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 **[How a small turn hides in the average](Fields/event.md)** A mean error of 0.107% can hide a four-point shift on a particular measurement. [When the rotation is worst](Fields/event.png) for the calibrated receiver.
 
 **[Can light minimize a cost over its whole history?](WaveHistory/join.md)** In a two-guide experiment each pair of sections can be explained by a one-wave minimum. A [fourth combination](WaveHistory/join.png) exposes a missing phase. Keeping both waves restores ordinary propagation with the motion supplied.
+
+**[If I cut the guide here, where will the wave be?](WaveHistory/cuts.md)** Exact agreement at every cut forces a smooth free-output minimum to follow its locally preferred motion. [Four apparently perfect phases](WaveHistory/cuts.png) can miss a failure between them.
 
 **Start with [What can a shortest path explain?](PhaseGeometry.pdf)** The 12-page research note develops one possible mechanism, tests it on entangled pairs and compares two ways a hidden distance might affect timing. [Related work](RELATED_WORK.md) maps the results to published papers and preprints, including a probability-theory proof of the main converse.
 

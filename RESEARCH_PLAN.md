@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 27B.** Does the lossless conclusion depend on a quadratic cost? Test whether composition of measured endpoints forces consistent interior histories and examine the role of a hidden phase.
+**Current assignment — Note 27C.** What changes when a detector fixes a destination but the arrival time is free? Screen reparametrization and free-terminal-time results. Separate wave-state and apparatus coordinates, then demand a calibrated timing prediction.
 
 ## Progress
 
@@ -54,8 +54,9 @@
 | [26X](Fields/sphere.md) | Which calibrations control arbitrary receiver sizes? | 81 weighted axes attain the best possible bound on outside weight. |
 | [26Y](Fields/event.md) | What can one probability still hide? | A sharp low-error rotation bound. Counterexamples at large error. |
 | [27A](WaveHistory/join.md) | Does a minimum over whole histories imply wave transport? | Exact feasibility criterion. One-amplitude failure. Complete lossless transfer leaves the motion as an input. |
-| [27B](#define-what-light-could-minimize) | Do general smooth costs escape this conclusion? | Next |
-| [27C onward](#define-what-light-could-minimize) | Which dynamical premises would still need to be supplied? | Planned |
+| [27B](WaveHistory/cuts.md) | Do general smooth costs escape this conclusion? | Exact reversible composition forces a local drift. A hidden phase or a finite sample can defeat inference. |
+| [27C](#define-what-light-could-minimize) | What if the arrival time is free? | Next |
+| [27D onward](#define-what-light-could-minimize) | What selects the motion, event and action? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -106,6 +107,8 @@ The geometry now gives a simpler way to specify and try to falsify the mixture p
 Keep the two angles of a pure qubit, the shared preparation and a binary outcome in view. The operational argument uses fewer preparation equivalences but still requires symmetry about each mark, reliable outcomes and ordinary probability. The quantitative receiver bound reintroduces the quantum state and channel rules. There is no empirical gain over the short quantum calculation. Leave the instrument optimization here and return to the time-space hypothesis. The next test lets the minimum see both phases and the whole intervening history. A useful geometry should constrain the transport law without writing the desired wave equation into the cost.
 
 **Eighth decision, 28 December 2026.** [The two-guide test](WaveHistory/join.md) lets the complete wave history adjust to the apparatus. A one-amplitude description fails even when each pair admits its own cost. If all physical amplitudes are included and transmission is lossless, the regular quadratic minimum merely enforces the drift supplied in advance. Keep the ordinary two-wave calculation as the simplest predictor. Check how much of the failure follows from quadratic structure and how much follows from the use of a free output.
+
+**Ninth decision, 28 December 2026.** [The smooth-cost theorem](WaveHistory/cuts-proof.md) removes quadratic structure. The remaining hypotheses concern the accessible state, a fixed interval, free final state and reliable composition at every cut. Testing more arbitrary local penalties will not explain the motion within that class. Go back to a specified detector position and an arrival time allowed to vary. Identify what selects an observed event, how the clock is read and whether the result differs from ordinary wave propagation. Do not equate the phase of the wave with a second position of the detector.
 
 ## Define what light could minimize
 
@@ -298,6 +301,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[26Y · The largest individual shift](Fields/event.md)** The unitary bound remains sharp at low error in the full calibrated family. Use this for an instrument check. It presupposes the quantum probability rule.
 
 **[27A · Free wave histories](WaveHistory/join.md)** A whole-history minimum can depend on both sections. The inverse test rules out a single retained amplitude for four coupled-guide settings. On the complete lossless modes the tested quadratic principle leaves precisely the chosen drift. [Record and reproduction](WaveHistory/README.md).
+
+**[27B · Every cut](WaveHistory/cuts.md)** Smooth free-output costs with strict velocity convexity add no choice of trajectory beyond their local velocity if reversible output maps compose on complete states. Four phase settings cannot ensure this. Keep actual phase symmetry distinct from an unread coordinate.
 
 ## Decide what survives
 
