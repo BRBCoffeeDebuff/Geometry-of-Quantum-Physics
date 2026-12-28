@@ -70,6 +70,12 @@
 * **Checks.** [Design](probe.py) · [Pulse values](probe-pulses.csv) · [Filter checks](probe-design.csv) · [Scan](probe-errors.csv) · [Samples](probe-samples.csv) · [Independent propagation](probe_check.py) · [ODE](probe-ode.csv) · [Fluence](probe-energy.csv) · [Echo](probe-echo.csv) · [Broken controls](probe-controls.csv) · [Detector statistics](probe_rates.py) · [Sector weights](probe-number.csv) · [Rates](probe-rates.csv) · [Plot](probe_plot.py). Deterministic. The ODE check beats the $10^{-7}$ target. The limiting fluence is about 0.406055. Finite rotations alone have high-occupation aliases.
 * **Decision.** A parity readout misses all two-excitation cases while nearly reproducing the previous one-photon rate. Proposed six-rate check with 1,713 launches per setting. The action stays in the oscillator. The probe draws energy from the controls. Next examine why an integer ladder was available at all.
 
+**26L · Reconstructing an oscillator ladder, 28 December 2026.** [Reader note and diagnostic](ladder.md) · [Proof](ladder-proof.md) · [Screen and fixed tests from c9ccccc](ladder-protocol.md) · [Figure](ladder.png).
+
+* **Conditional reconstruction.** Chefles et al. properties 1–3 and Marwah and Lütkenhaus Thm. 1 cover Gram methods. Cuesta Thm. 7 assumes bosonic modes. Two vacuum families and one fixed active ratio on a lossless splitter plus a lower-bounded phase clock force the coherent overlap kernel on the prepared span. One weak splitter suffices with a true vacuum tangent. Assumes Hilbert rays, product preparations and the quantum probability rule. Numerical action scale and individual event selection remain open.
+* **Failures and checks.** Four clock samples can miss winding five. Winding nine passes a quarter-turn splitter comparison too. No uniform finite-setting stability for unbounded windings. [Propagation and spectra](ladder.py) · [Splitter tests](ladder-split.csv) · [Grid failure](ladder-grid.csv) · [Clock weights](ladder-weights.csv) · [Aliases](ladder-alias.csv) · [Plot](ladder_plot.py). Deterministic, $10^{-8}$ comparison target. The omitted-port ray law is independent. Whether the two remaining families force the kernel without a tangent is open.
+* **Proposal.** Use 9,738 vacuum and 38,952 signed trials with calibrated phase control and resolution to test the first weight. No empirical evidence or priority claim. Next separate the clock spectrum from measured energy.
+
 ## Reproduction
 
 From a clean checkout with Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 Matplotlib 3.10.8 and mpmath 1.3.0. Region checks are deterministic. The light mode check uses the seed recorded above. Keep assertions enabled. Absolute thresholds $10^{-9}$ on kernels and $10^{-11}$ on Fock and mode tests. Bitwise output can depend on the libraries.
@@ -117,7 +123,9 @@ python3 -B Fields/probe.py
 python3 -B Fields/probe_check.py
 python3 -B Fields/probe_rates.py
 python3 -B Fields/probe_plot.py
+python3 -B Fields/ladder.py
+python3 -B Fields/ladder_plot.py
 git diff --stat -- Fields
 ~~~
 
-**Next step.** Screen the origin of an oscillator ladder from independent splitting, phase rotation, energy positivity and weak-field measurements. Remove the starting number operator and distinguish an energy scale from a dimensionless spacing.
+**Next step.** Screen stationary additive energy measurements and resonant conversion. Begin with the energy calibration of just one frequency under passive splitting. Distinguish conditional scale universality from its numerical value.
