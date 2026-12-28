@@ -224,3 +224,13 @@ Run <code>python3 -B LoopPhase/when.py</code>, <code>python3 -B LoopPhase/when_s
 Dive et al. Eq. (16) and Fig. 2 already show why the initial peak diverges. Fung and Chau Eq. (52) give the endpoint cost. For a bounded joint generator the entire cyclic dephasing curve has a sharp worst error, attained by one schedule and witnessed on one input, for every peak at least the rate. At unit peak and eight times, at least 49 departures in 539 launches at s = .25 challenges the calibration and cap. Phase noise incurs no unique time label. Next charge the writing of a fixed blank pointer separately.
 
 Run <code>python3 -B LoopPhase/speed.py</code> and <code>python3 -B LoopPhase/speed_plot.py</code>. Seed 2912301. Probability tolerance $10^{-10}$, schedule tolerance $10^{-9}$ and column tolerance $10^{-8}$. The coarse integration misses the target. Clean replay reproduced 134 tables and 21 figures.
+
+## 29V · Can a label come for free?
+
+28 December 2026 UTC · [Source df32e3d](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/df32e3d5942c78c339beb37f460ac632050ade53) · [Frozen comparison ba1aa36](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ba1aa36d639e0b01df735036d2d1db75f7540d0c) · [Closest result and search log](pointer-protocol.md) · [Finding, derivation and test](pointer.md) · [Data](pointer-data.csv) · [Solver](pointer.py) · [Plot](pointer_plot.py)
+
+[Proof](pointer-proof.md) · [Path checks](pointer-check.csv) · [Propagation](pointer-ode.csv) · [Controls](pointer-controls.csv) · [Trial design](pointer-cost.csv) · [Optional matrix optimization](pointer_sdp.py) · [Optima](pointer-sdp.tsv)
+
+Uzdin and Gat Eqs. (8)–(10) price a lossy embedding. Nakahira et al. solve the unconstrained symmetric discrimination problem. With a fixed blank pointer, one extra constraint on the matched output gives both the minimum endpoint cost and the price of tracking a whole curve. Some wrong answers allow useful labels for no extra motion. At four slots and four units of exposure, six matched reports in 69 launches challenge a .01 radian overhead and its calibration. Reading a label once leaves its persistence unproved. Next examine repeated inspections.
+
+Run <code>python3 -B LoopPhase/pointer.py</code> and <code>python3 -B LoopPhase/pointer_plot.py</code>. Seed 2912401. Pointer tolerance $10^{-9}$ and length tolerance $10^{-4}$. The coarse mesh and coarse propagation can miss. Clean replay reproduced 139 tables and 22 figures. The independent 24-case optimization uses the optional environment in the proof.

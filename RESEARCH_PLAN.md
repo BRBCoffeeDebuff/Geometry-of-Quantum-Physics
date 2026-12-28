@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 29V.** Screen fixed blank pointers, unambiguous measurement and time costs. Keep the [same returned wave](LoopPhase/speed.md). How much extra rotation is required to leave an already readable arrival label, including an explicit failure state? Compare a readout at one chosen stop to a lasting record.
+**Current assignment — Note 29W.** Screen repeated interrogation, finite interaction, durable flags and continuous monitoring. Can a [terminal pointer](LoopPhase/pointer.md) become a persistent, independently checkable record with bounded joint motion? Seek a quantitative tradeoff for finite observation resolution. Separate an uninspected memory from a sequence of actual reads.
 
 ## Progress
 
@@ -110,8 +110,9 @@
 | [29S](LoopPhase/distance.md) | Can total mark distance set a continuous choice rate? | If the same law must multiply on independent patches, three marks force trivial attenuation. Random phase noise realizes the surviving common laws. |
 | [29T](LoopPhase/when.md) | How soon can a clock report an exact time? | A dim Fourier output bounds the exact record fraction. Keeping unresolved amplitudes can reach the bound at every scheduled inspection. The same wave permits no report. |
 | [29U](LoopPhase/speed.md) | How fast can the returning wave change? | One measured fraction certifies a sharp worst error for bounded joint motion. A later correction can remove the error entirely. |
-| [29V](#from-a-wave-to-a-detector-record) | Does writing a readable label require a longer turn? | Next |
-| [29W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [29V](LoopPhase/pointer.md) | Can a label come for free? | A fixed blank pointer can give useful, fallible answers at no extra rotation. Perfect reports require extra motion. |
+| [29W](#from-a-wave-to-a-detector-record) | Can a report survive repeated checks at finite cost? | Next |
+| [29X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -288,7 +289,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Fifty-second decision, 28 December 2026.** [A finite interaction](LoopPhase/speed.md) has a sharp uniform error for the cyclic return curve when the allowed peak is at least the rate. The shortest angle reaches a snapshot. Following a whole curve can cost more. Neither one forces a record.
 
-**Next assignment, 29V.** Screen fixed blank pointers, unambiguous measurement and time costs. Keep the [same returned wave](LoopPhase/speed.md). How much extra rotation is required to leave an already readable arrival label, including an explicit failure state? Compare a readout at one chosen stop to a lasting record.
+**Fifty-third decision, 28 December 2026.** [One terminal reading](LoopPhase/pointer.md) has a sharp price at any required accuracy and reporting rate. The same pulse pattern permits a blank screen or informative reports. An accurate report can disappear on a later check.
+
+**Next assignment, 29W.** Screen repeated interrogation, finite interaction, durable flags and continuous monitoring. Can a [terminal pointer](LoopPhase/pointer.md) become a persistent, independently checkable record with bounded joint motion? Seek a quantitative tradeoff for finite observation resolution. Separate an uninspected memory from a sequence of actual reads.
 
 ## Define what light could minimize
 
@@ -593,6 +596,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[29T · The earliest exact record](LoopPhase/when.md)** · The dimmest Fourier mode bounds the fraction of launches with an exact time report. A coherent reader retains unresolved evidence and reaches the bound on scheduled inspections. Four random waits give one ideal continuous realization at eight slots. The wave alone permits no actual report.
 
 **[29U · The cost of changing the wave](LoopPhase/speed.md)** gives a sharp uniform error, an explicit device and a single-output test. This uses a joint speed budget and an external clock. There is still no reason for a physical event or an action spacing.
+
+**[29V · A readable label](LoopPhase/pointer.md)** adds a fixed, initially blank pointer. One extra matched-output fraction determines the sharp terminal price. Error-free labels require extra motion. A second read changes the statistics in a binary example.
 
 ## Decide what survives
 
