@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 27N.** Screen simple finite projections and look for a larger margin with a small number of settings at the original tolerances. Preserve the loss of power if that fails.
+**Current assignment — Note 27O.** Screen geometric derivations of the oscillator state space from physical displacements and independent composition. Identify the minimum input carrying the action scale and test it against a classical countermodel.
 
 ## Progress
 
@@ -66,8 +66,9 @@
 | [27K](WaveHistory/repeat.md) | Can an untrusted meter repeat an energy label? | An arbitrary plane response faces a calibration test. A remote radius can store a tag. |
 | [27L](WaveHistory/shadow.md) | Can one random projection test an entire plane? | Exact distance 0.1080 at 95% survival and zero through half survival. |
 | [27M](WaveHistory/three.md) | How many rulers does it take to expose an ordinary arrow? | Three in the ideal case. Our simple triangle test fails the planned precision. |
-| [27N](#from-a-wave-to-a-detector-record) | Can a short finite test keep a measurable margin? | Next |
-| [27O onward](#from-a-wave-to-a-detector-record) | What state or detector geometry can supply the missing measurement law? | Planned |
+| [27N](WaveHistory/four.md) | Can four directions make the test practical? | An exact projection identity yields a measurable margin under stated errors. |
+| [27O](#from-a-wave-to-a-detector-record) | Can a physical displacement law supply the missing state geometry? | Next |
+| [27P onward](#from-a-wave-to-a-detector-record) | How does this geometry constrain an individual measurement record? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -346,6 +347,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[27L · Closest classical projection](WaveHistory/shadow.md)** A fresh random phase and a linear readout replace the second meter and its calibrations. This excludes positive planar projections for the target distribution above half survival. It uses the quantum source law and leaves general detector models open.
 
 **[27M · Three rulers](WaveHistory/three.md)** The drawing is shorter than the continuous-angle construction. The ideal bound is sharp. Its precision requirement at 95% survival is prohibitive and repeating the score makes it fragile to misalignment.
+
+**[27N · Four projections](WaveHistory/four.md)** The two slopes balance all ideal classical orientations. The margin survives explicit errors in simulation. This rules out a simple representation of the readout if the quantum distribution is observed. It still takes the single-excitation state as input. Retire the search for more scores.
 
 ## Decide what survives
 

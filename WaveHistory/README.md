@@ -23,6 +23,7 @@ Imagine a wheel that advances as light arrives. One turn and a random starting a
 | [27K · Can an untrusted meter repeat an energy label?](repeat.md) | An arbitrary plane response faces a calibration test. A remote radius can store a tag. | [Repeated labels](repeat-proof.md) |
 | [27L · Can one random projection test an entire plane?](shadow.md) | Exact distance 0.1080 at 95% survival and zero through half survival. | [Closest classical projection](shadow-proof.md) |
 | [27M · How many rulers does it take to expose an ordinary arrow?](three.md) | Three in the ideal case. Our simple triangle test fails the planned precision. | [Three rulers](three-proof.md) |
+| [27N · Can four directions make the test practical?](four.md) | An exact projection identity yields a measurable margin under stated errors. | [Four projections](four-proof.md) |
 
 **Evidence.** These are conditional mathematics and synthetic tests. The [current plan](../RESEARCH_PLAN.md) separates experimental requirements from the established results. No test above establishes a universal action unit, an extra direction of time or a deviation from quantum mechanics.
 
@@ -94,6 +95,11 @@ Imagine a wheel that advances as light arrives. One turn and a random starting a
 * **Conditional minimum and instrument failure.** Semenov and Klimov §5.3 give the two-axis obstruction. Three 120-degree directions suffice for the ideal one-excitation model at 95% survival. A triangle score has a sharp $2/3$ cap, including a sharp extension to phase and reading errors. The tiny ideal excess 0.00002096147 disappears inside the assumed tolerances. The repeating triangle fails for any positive phase uncertainty without a radius limit.
 * **Checks.** [Code](three.py) · [Plot](three_plot.py) · [Means](three-effect.csv) · [Grids](three-grid.csv) · [Errors](three-angle.csv) · [Adversarial aliases](three-alias.csv) · [Power](three-precision.csv) · [Simulated tests](three-test.csv) · [Counts](three-data.csv). Exact fractions certify the sign. Independent quadrature tolerance $10^{-8}$. Seed 271300, 300,000 launches, one 99% test. With errors 0.01 and 0.001 rad and 0.0015 exceptional probability the primary simulation fails to reject. An early choice fakes a rejection.
 
+**27N · 28 December 2026 UTC.** [Reader](four.md) · [Search from 875b430](four-protocol.md) · [Design decision](four-choice.md) · [Proof](four-proof.md) · [Trial](four-test.md) · [Figure](four.png) · [Frozen 037d97e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/037d97edce1e9e9822c5857b130780b31b19a08d)
+
+* **Conditional proof and synthetic comparison.** Four projections give a constant ratio of sums. A short score built from that ratio has a sharp ideal cap $1/\sqrt2$ and explicit conservative tolerances including unbounded hidden amplitudes. Semenov and Klimov §5.3 give the general score method. At survival 0.95 quantum theory gives 0.749979. With readout error 0.01, phase error 0.001 rad and exceptional probability 0.0015, 202,931 launches suffice under the stated assumptions. An angle leak and clipping both fake a signal. No claim of a new observation or a derivation of the state.
+* **Verification.** [Design](four_design.py) · [Candidates](four-search.csv) · [Knots](four-knots.csv) · [Code](four.py) · [Plot](four_plot.py) · [Meshes](four-grid.csv) · [Systematics](four-precision.csv) · [Simulations](four-test.csv) · [Raw category totals](four-data.csv). Deterministic tolerance $10^{-8}$, seed 271400, 300,000 launches, one primary 99% comparison, 0.011268 above the 0.004270 threshold. Retire the design search and return to the input state and detector.
+
 **Clean replay · 28 December 2026 UTC.** At [a2d1c9c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a2d1c9c697f4aa28586a5c12092746f3b1794331) a disposable export reproduced all 47 tables and eight figures byte for byte, including sensitivity and negative controls. Local links passed. The earlier routing verifier checked 179,200 joint rows, 24 summaries, 36 canonical cases and the four baseline file digests.
 
 **Full replay through 27I · 28 December 2026 UTC.** The [nine-study source](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1a950ae07aecd54b043d1c25b217247668ca07fe) reproduced all 52 tables and nine figures byte for byte using the new [temporary-directory verifier](verify.py). No input tables or plots were copied into the replay.
@@ -140,9 +146,11 @@ python3 -B WaveHistory/shadow.py
 python3 -B WaveHistory/shadow_plot.py
 python3 -B WaveHistory/three.py
 python3 -B WaveHistory/three_plot.py
+python3 -B WaveHistory/four.py
+python3 -B WaveHistory/four_plot.py
 git diff --stat -- WaveHistory
 ~~~
 
 The scripts rewrite only this directory's generated tables and figures. Use the same numerical libraries for byte comparisons and leave assertions enabled.
 
-**Next step.** Check small finite sets of settings for a comparably simple inequality with a measurable margin. Then revisit the measurement rule itself.
+**Next step.** Read the decision in the [plan](../RESEARCH_PLAN.md). Screen what covariance of physical displacements and composition of independent pulses already force, including any use of a quantum action as input.
