@@ -1,0 +1,47 @@
+# 30E · How much clock is needed to read a pulse without guessing?
+
+28 December 2026 UTC · [Source ae35e82](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ae35e829c8fffb2b864d6f775a9c8e27a94f66ce) · [Finite bands](bands-proof.md)
+
+## Originality check
+
+Remove the last output obstruction. Allow a stationary absorbing instrument to report either time label at every incoming total, with the energy spread carried away inside the receiver. Compare a flat, continuous energy band and its first orthogonal time translate. Given only an interval for the **initial** reference energies, what is the maximum unambiguous correct probability over arbitrary spectra and preparations? Compare the two endpoints with distributed support. Test the limit of perfect reports also for less special pulses.
+
+* [Janzing, Lemma 2](https://arxiv.org/abs/quant-ph/0407144) and the [30D literature](bands-protocol.md) already handle the spectral matching issue and the reduction to pure-state discrimination at each total. [Marvian and Spekkens, Lemma 1](https://arxiv.org/abs/1212.3378) relate invariant processing to programming a family of measurements. [Hokkyo and Tajima, July 2026 manuscript](https://arxiv.org/abs/2607.09075), Theorem 1, Eq. (7), bound apparatus fidelity for implementation of a target PVM. Compare the success of a pair of named inputs with blanks allowed here. The cross amplitude argument in [29X](../LoopPhase/translate-proof.md) already uses the positive-energy uniqueness fact.
+* [Hiai, Mosonyi and Hayashi, JMP 2009](https://doi.org/10.1063/1.3234186), [Theorem 4.4 and §V](https://arxiv.org/abs/0904.0704), study asymptotic hypothesis testing under group symmetry. [White, Vaccaro and Wiseman, PRA 2009](https://doi.org/10.1103/PhysRevA.79.032109), [§II](https://arxiv.org/abs/0807.0064), optimize finite references for accessible entanglement under a number constraint. Neither objective is the one-shot probability of a correct identification with no wrong reports at a fixed clock span.
+* [Ahmadi, Jennings and Rudolph, NJP 2013, §III](https://arxiv.org/abs/1209.0921), and [Petrongonas and Andersson, manuscript, after Eq. (21)](https://arxiv.org/abs/2410.11632) are discrete comparisons. The first uses the same binary relative phase on every matched pair. A continuous translated band gives a moving window of phases. [Optical time, 2026 preprint, Propositions 1–2](https://arxiv.org/abs/2606.28586), discusses definability and Fisher information. The finite decision and energy-resolved measurement here require the reference to be included.
+
+Searches covered conservation and time observables, asymmetry and quantum clocks, translated pulse discrimination, endpoint superpositions, probability measures, and the total variation of a modulated convolution. Followed earlier results and later work including 2026 where indexed. Index and journal coverage incomplete. Some works were found only by snippets or preprints. The residual target is an exact optimization over initial energy distributions for this accessible binary decision. No claim of priority.
+
+## Before derivation and computation
+
+1. Incident energy uniform on $[5,6]$ in bandwidth units, equiprobable arrival at time zero or $2\pi$ in reciprocal bandwidth units with $\hbar=1$. A sharp payment of 5 empties the signal. Include all required residual levels and a stationary label for each total. The clock initially has energy in $[0,W]$. Separate the span of this preparation from the energies available on output. Search for an optimum through half a bandwidth, then try to break it beyond. Test W = 0, .10, .25, .50 with .17, .39 held out. Compare pure endpoint pairs, interior levels, density and dephasing controls. Keep classical field amplitudes, externally driven discrimination and the closed quantum boundary separate.
+2. Solve the invariant discrimination problem by matched vector rotations and an independent convex optimization over probabilities. Check probability errors below $10^{-9}$ and conic objectives to $10^{-6}$ where available. Use continuous certificates rather than treating a finite grid as an upper bound. Refine clock levels independently of quadrature. Preserve any failed stronger rule. Compare the unambiguous optimum with an error-tolerant observable. Do not infer a zero error probability from a finite record.
+3. One proposed test of an initial span at most .25 against a calibrated .50 reference. Use the per-launch score +1 for a valid correct label, −4 for a valid wrong label and zero for an inconclusive or invalid outcome. Account for both signs equally, with all launches retained. Include an adverse allowance of .005 in **mean score** on each side. Predeclare an upper tail of size .01 and design power .95 using bounded independent observations, with no fitted parameters. Cancel if a positive margin does not survive allowing errors. No other variant is confirmatory.
+
+## Search ledger
+
+~~~text
+m5299  quantum discrimination two orthogonal time translates energy conserving reference state continuous spectra exact unambiguous optimal error Wigner Araki Yanase bounded energy width Helstrom bound clock bandwidth
+m5300  reading a signal with a finite quantum clock optimally distinguish delay time labels conservation law imperfect measurement characteristic function total energy amplitude fidelity lower bound
+m5301  'Wigner-Araki-Yanase' 'distinguish' two pure states characteristic function measurement error finite energy reference wave packets Wigner optimal Yanase Miyadera Tajima
+m5302  optimal timing information finite quantum clock resource discrimination time translates statistical distance Fourier overlap apparatus width distinguishability energy preserving unitary
+m5303  quantum coherence resource exact discrimination unitary energy-conserving 'distinguishability' measurements state dependent WAY superselection reference frames approximate quantitative discrimination noncommuting observables
+m5304  optimal quantum reference frame bounded width phase classical message distinguishability two frequencies energy conserving coherent choice arbitrary pulse shape minimax Helstrom fidelity
+m5305  quantum clock finite spectrum time translation measurement success exact arrival discrete labels optimal finite reference superselection no program orthogonal clock states group reference frame
+m5306  time energy uncertainty measurement of relative time quantum clocks Wigner Araki Yanase no perfect locking timing information lower bounds discrimination orthogonal Gaussian wave packet
+m5307  'Wigner-Araki-Yanase' trade off bound characteristic function gate measurement unbounded conservation 2025 2026 Hokkyo apparatus fidelity
+m5308  Cauchy schwarz angular bound compact support characteristic function probability measure cos(T) orthogonalization time quantum speed limit spectral range Mandelstam
+m5309  coherence cost measurements quantum finite apparatus approximate sharp observable distinguish two pure states 2026 optimal reference relative time covariant discrimination
+m5310  binary hypothesis testing under symmetry restricted measurements quantum reference frame sample complexity group invariant states finite coherence U1 composite discrimination
+m5311  superselection rule time translation phase distinguishability wavepacket discrimination convolution Helstrom fidelity Bhattacharyya half-line support perfect phase reference quantum theory
+m5312  optimal clock energy support two endpoints superposition relative time distinguishability optimal unambiguous state discrimination clock bandwidth spectral range uniform frequency spectrum wave packet covariant
+m5313  optimal discrimination rectangular frequency band orthogonal time-bin pulses delay relative to finite clock energy preserving Unambiguous discrimination sign pulses bandwidth quantum reference frame wavefunctions clock optimization
+m5314  extremal probability measures minimizing L1 convolution Fourier transform shift rectangular window probability distribution modulation complex signed total variation convex geometry bounded interval cosine
+m5315  sharp total variation of convolution with modulated measure unit interval Fourier shift minimize phase variation support phasors extremal measure window integral sine cosine inequality
+m5316  optimal finite phase reference endpoints symmetric superposition particle number superselection rule unambiguous discrimination arbitrary system state optimal unbiased phase states energy uniform
+m5317  optimal clock states finite energy interval endpoints relative time discrimination phase translation bound metrology max variance optimal phase kicks pair discrimination short times
+m5318  quantum clock reference U1 time superselection phase reference optimal unambiguous discrimination time shifts Fourier limited wave packet relational metrology distinguishability clock resources 2025 2026
+m5319  optimal quantum reference state clock duration distinguishing time translates finite width spectrum binary uniform rectangular pulse delay Fourier amplitude Helstrom relative phase cost clock frame reference measurement
+m5320  bandlimited pulse orthogonal time shifts finitely supported phase reference clock energy time uncertainty detection unambiguous probability optimum finite energy width relative time
+m5321  'optimal' 'unambiguous' 'phase reference' bounded superselection states finite phase reference time covariant pure state discrimination clock coexistence Wigner Araki Yanase minimum error resource state unambiguous
+~~~
