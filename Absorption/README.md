@@ -191,3 +191,11 @@ Run bias.py and bias_plot.py. [Atoms](bias-atoms.csv) · [All flags](bias-flags.
 **Established mathematics and conditional exclusion.** [Proof](looptest-proof.md) applies cyclic monotonicity to any hidden cost for every history, provided each knob changes only the reward for its own visible mark. Causal one-way copying passes all two-setting versions but exceeds the twenty-setting ceiling by .125 per trial. A controller that writes a new output after choosing a history is outside the model.
 
 Run looptest.py then looptest_plot.py. [Complete settings](looptest-settings.csv) · [Sampling](looptest-sample.csv) · [Power](looptest-test.csv). Seed 3002101. Exact target $10^{-9}$ plus 99% joint sampling coverage. A sum of 512 in 8,192 challenges the single minimum with .015 adverse bias. Identifying real controls with costs requires an independent physical law. Next test causal propagation between two recording surfaces.
+
+## 30V · Two recording surfaces and an unknown action scale
+
+28 December 2026 UTC · [Source edf1ebf](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/edf1ebf539feab8e19cab7dbed5fe106ca850023) · [Frozen comparison 40a1059](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/40a10598cb8d643cae2564f3d56b83a11d067f5d) · [Closest result and search log](surface-protocol.md) · [Finding, derivation and test](surface.md) · [Data](surface-data.csv) · [Solver](surface.py) · [Plot](surface_plot.py)
+
+**Known ambiguity applied to causal propagation.** [Proof](surface-proof.md) uses de Gosson §3 and the separation of retarded response from occupation noise. The spare port can be reconstructed, but common Gaussian response and quadrature records fit every positive action step up to a ceiling. A pure Gaussian reference would add information.
+
+Run surface.py then surface_plot.py. [Thermal sums](surface-fock.csv) · [Random trials](surface-sample.csv) · [Test](surface-test.csv). Seed 3002201, matrix target $10^{-8}$, refinement $10^{-6}$, simultaneous 99% sampling coverage. Mean square above .66 in 512 trials challenges only the .50 port model with .02 adverse variance error. Next check a non-Gaussian input and finite statistical witnesses.

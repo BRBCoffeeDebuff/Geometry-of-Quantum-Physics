@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A simple memory passes every two-setting check but violates a loop test](Absorption/looptest.md) for a single history minimum with local rewards. [A separate two-pulse test](Absorption/routes.md) shows how one proposed distance would let a later setting change an earlier visible mark. Both are mathematical results.
+**Current finding** · [The two surfaces recover a phase and the noise in a spare input](Absorption/surface.md), yet all their Gaussian readings can agree at different assumed oscillator steps. The next test changes the shape of the wave statistics.
 
 | Read the absorption studies | What to look for |
 |---|---|
@@ -29,6 +29,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [30S · Can the shortest transport select the marks?](Absorption/routes.md) | A later setting can reverse an earlier observable. Forward-only transport picks the stronger arm. |
 | [30T · Do random detector advantages restore independence?](Absorption/bias.md) | A three-setting inequality survives arbitrary correlations at fixed law. |
 | [30U · Can a single history minimum allow one-way response?](Absorption/looptest.md) | A loop of controls excludes an ordinary memory when each dial rewards only its own displayed mark. |
+| [30V · Do phase response and fluctuations fix the action scale?](Absorption/surface.md) | Both Gaussian records fit a continuum of steps. A pure reference supplies extra information. |
 
 | Read the phase and energy studies | What to look for |
 |---|---|

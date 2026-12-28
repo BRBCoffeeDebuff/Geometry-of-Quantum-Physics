@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 30V.** Screen causal boundary response and doubled variational descriptions before deriving a new law. For a light pulse incident on two recording surfaces, specify the physical inputs and readouts. Compare a retarded linear wave model, a quantum receiver and an extremum over paired histories. Can controlled forward response and measured fluctuations fix both the phase geometry and an absolute action scale? Try changing the noise state while keeping response fixed. Count the reference, unobserved channels and any imported commutator.
+**Current assignment — Note 30W.** Screen the known action scales compatible with a non-Gaussian state. Test whether bounded functions of joint quadrature readings can exclude entire ranges of scales with finite data. Track the input reference, loss and shared phase. Compare single-site and combined records without assuming purity.
 
 ## Progress
 
@@ -136,8 +136,9 @@
 | [30S](Absorption/routes.md) | Can the shortest transport select the marks? | A later setting can reverse an earlier observable. Forward-only transport picks the stronger arm. |
 | [30T](Absorption/bias.md) | Do random detector advantages restore independence? | A three-setting inequality survives arbitrary correlations at fixed law. |
 | [30U](Absorption/looptest.md) | Can a single history minimum allow one-way response? | A loop of controls excludes an ordinary memory when each dial rewards only its own displayed mark. |
-| [30V](#from-a-wave-to-a-detector-record) | What can one surface pass on to the next? | Next |
-| [30W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [30V](Absorption/surface.md) | Do phase response and fluctuations fix the action scale? | Both Gaussian records fit a continuum of steps. A pure reference supplies extra information. |
+| [30W](#from-a-wave-to-a-detector-record) | Can a non-Gaussian pulse set both limits on the scale? | Next |
+| [30X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -382,7 +383,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 30U.** [Who pays for a run of wins?](ONE_PULSE.md#13-who-pays-for-a-run-of-wins) connects the energy budget to the temporal and holographic pictures. At one frequency the reserve model adds one real state coordinate and one capacity, plus assumptions of physical half deliveries and an indivisible payment. Two detector histories add one relative length scale and two imposed unit demands. A random repair needs a joint law for two advantages. Even the more general loop check requires that two calibrated rewards enter only through the displayed marks. No outcome fits. Observables are the two raw flags and times per gate, gross energy movement if accessible and the loop score. The shortest conventional forecasts use a supplied single-particle preparation, splitter probabilities and calibrated response, or two independent thresholds and one copy probability for the memory. The geometric reasoning makes the resource and the failure of a temporal minimum easier to see. It has neither reduced the physical assumptions nor derived the quantum of action. Retire these particular minimum rules. A later reconstruction on a surface and a readable earlier mark are distinct physical tasks.
 
-**Next assignment, 30V.** Screen causal boundary response and doubled variational descriptions before deriving a new law. For a light pulse incident on two recording surfaces, specify the physical inputs and readouts. Compare a retarded linear wave model, a quantum receiver and an extremum over paired histories. Can controlled forward response and measured fluctuations fix both the phase geometry and an absolute action scale? Try changing the noise state while keeping response fixed. Count the reference, unobserved channels and any imported commutator.
+**Seventy-ninth decision, 28 December 2026.** [A two-surface linear response](Absorption/surface.md) carries a turn forward. A doubled stationary calculation enforces the same causal equations. Its fluctuations still need a state. All quadrature records in the Gaussian example give only an upper limit on a candidate commutator.
+
+**Next assignment, 30W.** Screen the known action scales compatible with a non-Gaussian state. Test whether bounded functions of joint quadrature readings can exclude entire ranges of scales with finite data. Track the input reference, loss and shared phase. Compare single-site and combined records without assuming purity.
 
 ## Define what light could minimize
 
@@ -739,6 +742,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[30T · Local random advantages](Absorption/bias.md)** constrain repeated outcomes by a three-setting comparison. The assumption that hidden cost distributions stay fixed matters.
 
 **[30U · One-way memory](Absorption/looptest.md)** uses an established convexity condition to test a single optimum. It directs attention back to how one boundary changes the state presented to the next.
+
+**[30V · Forward response and fluctuations](Absorption/surface.md)** gives the two recording surfaces a relative phase and a calibrated energy unit. A change of the unknown state can hide a smaller oscillator step.
 
 ## Decide what survives
 
