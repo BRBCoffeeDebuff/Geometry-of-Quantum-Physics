@@ -1,0 +1,26 @@
+# 33 · What can set an action scale?
+
+[Project index](../README.md) · [Current plan](../RESEARCH_PLAN.md) · [One pulse](../ONE_PULSE.md) · [Previous receiver studies](../Receivers/README.md)
+
+A crest can circle a boundary once per second. To count energy in the passing wave we need a way to turn cycles per second into joules. These studies distinguish the coefficient in the wave equations, differences between allowed energies, the readout of a single trial and the physical origin of a shared scale. All results here are mathematical or simulated.
+
+## Replay
+
+Use Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 and Matplotlib 3.10.8. In a clean copy from the repository root run
+
+~~~sh
+python3 -m venv /tmp/action-env
+. /tmp/action-env/bin/activate
+python3 -m pip install -r Absorption/requirements.txt
+python3 -B ActionScale/verify.py
+~~~
+
+The [verifier](verify.py) replays each study in a temporary directory and compares all its CSV and PNG files byte for byte. Fonts and package versions can affect rendering. Running a script directly overwrites its own generated files. [Common table and plotting conventions](common.py).
+
+## 33A · Which part of the action unit is fixed by a turn?
+
+28 December 2026 UTC · [Source cfc1ead](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/cfc1ead85cceb80dc157fedc96d519467e96679c) · [Frozen comparison eab7897](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/eab78973b3983907d57bcc3f7ba58341e316682b) · [Closest result and search log](edge-protocol.md) · [Finding, derivation and test](edge.md) · [Data](edge-data.csv) · [Solver](edge.py) · [Plot](edge_plot.py)
+
+[Proof and counterexample](edge-proof.md). Hashisaka et al. Eqs. (1)–(2), Tong §6.1.3 and Kane and Fisher Eq. (2.8) already give the velocity, spectrum and charge calibration. At fixed speed and charge a rescaling of conductance and capacitance varies energy. The compact quantum theory sets a dimensionless level. The common quantum action entered the commutator.
+
+Run edge.py and edge_plot.py, no random inputs. Compare [time evolution](edge-propagate.csv), [voltages](edge-trace.csv), [quantum states](edge-state.csv) and [means](edge-scan.csv) at $10^{-10}$ for integration and resolved matrix checks. [Design](edge-test.csv) rejects equal bounded mean records for a difference above .25 with 1,024 trials per setting and .02 bias per arm. Next compare energy slopes by ordering composite clock transitions.

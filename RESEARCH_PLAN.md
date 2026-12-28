@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 33A.** Screen bulk and boundary accounts of a compact chiral current. Can a winding, a measured charge and timed wave propagation fix an action scale and an oscillator ladder? Compare a classical edge, a compact quantum edge and the filled sea in 32P. Vary the response coefficient and the charge normalization separately. Identify what an electrical or heat measurement would add.
+**Current assignment — Note 33B.** Screen complete passivity, virtual temperatures and finite-copy bounds. Can the ordering of joint clock transitions force a common action across modes without assuming a network of exact frequency conversions? Test finite resources, rational and irrational frequency ratios, and population errors. State what the required ordering assumes about the relation between a clock and mechanical work.
 
 ## Progress
 
@@ -193,8 +193,9 @@
 | [32X](Receivers/ratepurity.md) | How pure can a nearly rate-optimal wave be? | At a floor of harmonic 64, singles at or above 82% imply purity below 59.13% even for mixed orbital preparations. |
 | [32Y](Receivers/ramp.md) | Can a smooth response evade the two-rate test? | An eight-step ramp with .001 weighted error still gives a 9.685% coincidence floor at 82% singles. The method fails at .010. |
 | [32Z](Receivers/finiteband.md) | Can finite calibration control unseen high grades? | Yes for this source. Count calibrated harmonics to bound all higher grades without a mean energy premise. |
-| [33A](#from-a-wave-to-a-detector-record) | Which part of the action unit is fixed by the boundary? | Next |
-| [33B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [33A](ActionScale/edge.md) | Does a turn fix an action? | Matched charge, speed and waveform permit different energies. Quantum compactness fixes a dimensionless coefficient once quantization is supplied. |
+| [33B](#from-a-wave-to-a-detector-record) | Can a shared transition order force a common action? | Next |
+| [33C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -581,7 +582,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 32Z.** A one-sided variance estimate replaces a hypothesis about infinitely many receiver settings. The saved hypothesis concerns calibration. The apparatus still needs number resolution and nearly 158 million probes in the conservative design. Go back to the scale of a step.
 
-**Next assignment, 33A.** Screen bulk and boundary accounts of a compact chiral current. Can a winding, a measured charge and timed wave propagation fix an action scale and an oscillator ladder? Compare a classical edge, a compact quantum edge and the filled sea in 32P. Vary the response coefficient and the charge normalization separately. Identify what an electrical or heat measurement would add.
+**One hundred and thirty-sixth decision, 28 December 2026.** [The same movie can cost half the energy](ActionScale/edge.md). The boundary geometry fixes winding. A measured electrical response sets an action. A further quantum rule produces the neutral steps.
+
+**Simplicity check after 33A.** Ordinary circuit theory gives the nonuniqueness in two equations. The interior and its boundary offer a useful account of the integer, with more physical inputs. No explanation of a universal action or a unique result was gained.
+
+**Next assignment, 33B.** Screen complete passivity, virtual temperatures and finite-copy bounds. Can the ordering of joint clock transitions force a common action across modes without assuming a network of exact frequency conversions? Test finite resources, rational and irrational frequency ratios, and population errors. State what the required ordering assumes about the relation between a clock and mechanical work.
 
 ## Define what light could minimize
 
@@ -1052,6 +1057,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[32Y · Graded collection](Receivers/ramp.md)** · The visible and residual waves can share a frequency. Their joint-state table is still organized by the leftover energy. An error bound on the full response can be hard to establish.
 
 **[32Z · Finite calibration](Receivers/finiteband.md)** · A finite collection guarantee suffices for the restricted source. The model still uses the quantum ladder at every populated energy.
+
+**[33A · Boundary charge and energy](ActionScale/edge.md)** · Compactness leaves continuous neutral waves. Distinguish a dimensionless relation between response and quantum action from a derivation of a physical action unit.
 
 ## Decide what survives
 

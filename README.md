@@ -2,9 +2,13 @@
 
 Can a shortest-distance rule explain why quantum outcome frequencies scale with squared amplitudes? This project tests that idea with mathematical models, simulations, and independent quantum calculations.
 
-**[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
+**[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A finite set of harmonics can test an unbounded input model](Receivers/finiteband.md). A single rate of at least 82% still requires at least 9.685% opposite-output coincidences per attempted pair with the specified ring, number check and readout. This is a prediction of standard quantum theory.
+**Current finding** · [Identical boundary motion can carry different energies](ActionScale/edge.md). Even with charge and lap time known, doubling conductance and capacitance halves energy without changing the current. A quantum action step remains an additional assumption.
+
+| Read the action scale studies | What to look for |
+|---|---|
+| [33A · Does a turn fix an action?](ActionScale/edge.md) | Matched charge, speed and waveform permit different energies. Quantum compactness fixes a dimensionless coefficient once quantization is supplied. |
 
 | Read the receiver studies | What to look for |
 |---|---|
@@ -121,6 +125,10 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [29X · Can a surface mark true arrival times and return both pulses intact?](LoopPhase/translate.md) | No under strict energy conservation, a common initial apparatus and a pulse spectrum bounded below. Two frequency inputs reveal a disturbance floor. |
 | [29Y · How well can finite energy support preserve the two times?](LoopPhase/ladder.md) | A single angle solves the best return at specified frequency exchange. Four and five energy gaps can give the same optimum. |
 | [29Z · Can the same returned wave hide different records?](LoopPhase/reader.md) | Yes. At the best return score, the reader can have 50% or 81.06% success on exactly the same signal channel. The better memory still has no perfect answers. |
+
+| Read the action scale studies | What to look for |
+|---|---|
+| [33A · Does a turn fix an action?](ActionScale/edge.md) | Matched charge, speed and waveform permit different energies. Quantum compactness fixes a dimensionless coefficient once quantization is supplied. |
 
 | Read the receiver studies | What to look for |
 |---|---|

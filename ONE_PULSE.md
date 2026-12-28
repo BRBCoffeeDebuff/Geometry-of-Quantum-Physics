@@ -497,6 +497,12 @@ For [this particular electron source](Receivers/finiteband.md) the first 384 har
 
 The ring argument began with electrons occupying levels and waves arriving in whole steps. Where did those steps come from?
 
+## 56. Watch the same movie on two rings
+
+Repeat the same moving pattern of charge on a second ring. Double the charge it can hold per volt and double the current it carries per volt. All the charges and currents travel exactly as before. But the voltage is half as large and so is the stored energy. Even a perfect movie of [one turn around the ring](ActionScale/edge.md) would miss the difference.
+
+Measure the electrical response as well and you can attach energy to the pattern. Whether a single readout comes in steps is another question. The quantum theory of a Hall boundary relates an integer from the interior to a ratio of two action scales. It uses a quantum scale in making the calculation.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
