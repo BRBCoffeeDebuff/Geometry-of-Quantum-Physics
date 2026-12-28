@@ -194,3 +194,13 @@ Run <code>python3 -B LoopPhase/votes.py</code> and <code>python3 -B LoopPhase/vo
 Miatto et al. Eq. (4) gives pair recovery, Nuradha et al. Eq. (5.27) the complete-graph optimization. For the stated two-sector cycle one binary state comparison gives the sharp common reversal. Identical raw signals and all the pair optima allow 71.875% or 78.738% ideal bright fraction with one patch inaccessible. In the calibrated upper device at least 749 bright in 1,036 trials challenges a perfect irreversible time record made independently on at least a quarter of launches. A corresponding phase kick duplicates every accessible prediction. No date for a choice follows. Next specify how a geometric selection rate could change recovery.
 
 Run <code>python3 -B LoopPhase/patch.py</code> and <code>python3 -B LoopPhase/patch_plot.py</code>. Seeds 2912181–2912183. Identity tolerance $10^{-9}$ except the $10^{-8}$ rank-one endpoint check. Optional CVXPY/SCS cross-check 18 cases within $10^{-6}$. Clean replay reproduced 111 tables and eighteen figures.
+
+## 29S · Does distance alone set a reduction rate?
+
+28 December 2026 UTC · [Source ddf046b](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ddf046bee7577cbbf31382d71a56c347ef009079) · [Frozen comparison 19a4fb2](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/19a4fb27cec01830a54e06877d81c64ed8964c28) · [Closest result and search log](distance-protocol.md) · [Finding, derivation and test](distance.md) · [Data](distance-data.csv) · [Solver](distance.py) · [Plot](distance_plot.py)
+
+[Proof](distance-proof.md) · [Copies](distance-copies.csv) · [Powers](distance-powers.csv) · [Rotations](distance-random.csv) · [Steps](distance-step.csv) · [Sampling](distance-sampling.csv) · [Test](distance-cost.csv) · [Calibration](distance-calibration.csv) · [Controls](distance-trials.csv)
+
+Three nonorthogonal qubit marks exclude a nontrivial continuous distance-only attenuation that also multiplies over independent patches. Schirmer and Solomon Eq. (26) gives the Markov rate precursor. Schoenberg's theorem and discrete infinite divisibility classify the surviving pure-mark semigroups. Random phases realize every one. A conditional 1,370-block design challenges multiplication at 733 positives, but independent bias calibration is expensive. A physical partition or a common interaction is additional input. Next bound the fraction of perfectly readable outcomes a given kernel permits.
+
+Run <code>python3 -B LoopPhase/distance.py</code> and <code>python3 -B LoopPhase/distance_plot.py</code>. Seeds 2912191–2912194. Direct tolerance $10^{-9}$. Clean replay reproduced 120 tables and nineteen figures.
