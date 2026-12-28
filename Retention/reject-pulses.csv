@@ -1,0 +1,5 @@
+probe,first_weight,reject0,reject1,accepted0,accepted1,unresolved,prompt_bound
+flash,1,0.5,0.125,0.25,0.0625,0.0625,0.375
+pair,0.8,0.4,0.4,0.2,1.54074395551e-33,1.54074395551e-33,0.25
+reverse,0.8,0.4,3.08148791102e-33,0.2,0.2,0.2,0.75
+quadrature,0.8,0.4,0.2,0.2,0.1,0.1,0.5

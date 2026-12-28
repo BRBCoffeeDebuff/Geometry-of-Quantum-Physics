@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Two short pulses](Retention/pairs.md) give 80% and 20% transmission when the second pulse changes sign. Those two total readings limit prompt transmission of a single flash to 22.991% in any empty, stationary, passive device in the slot model.
+**Current finding** · [Two ticks of rejected light](Retention/reject.md) can rule out more than 25% immediate transmission. Three passive devices give identical early rejection records and let 25%, 9% or none through immediately. The minimum gives a limit. It leaves the actual timing open.
 
 | Read the retention studies | What to look for |
 |---|---|
@@ -27,6 +27,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [31Q · Can one device win every timing comparison?](Retention/early.md) | For a fixed complete spectrum, yes. The earliest releases 36% in the first slot. An equally admissible device releases 18%. |
 | [31R · Can finitely many colors constrain prompt arrival?](Retention/colors.md) | Isolated points cannot without memory limits. Two full half-band averages of 81% and 9% cap prompt arrival at 27%. |
 | [31S · What do two short pulses reveal about the first instant?](Retention/pairs.md) | 80% and 20% pair transmissions bound the first part of a single flash by 22.991%. A finite passive device approaches 22.936%. |
+| [31T · What can rejected light alone establish by a deadline?](Retention/reject.md) | The same first two ticks permit 25%, 9% or zero prompt transmission. One two-pulse setting certifies the upper limit. |
 
 | Read the absorption studies | What to look for |
 |---|---|

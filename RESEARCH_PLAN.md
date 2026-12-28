@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 31T.** Screen causal contraction interpolation, shorted Toeplitz operators and finite pulse measurements. Given just the rejected light by a finite deadline for varied input pulses, ask for the sharp prompt limit, its attainability and a robust test using few launch settings. Test whether the same records select a unique timing law.
+**Current assignment — Note 31U.** Return to the probability law. Screen temporal arrival distributions, survival after a silent prefix, regrouping and detector memory. For one normalized incident packet, can causality and one record fix the click-time distribution without assigning squared amplitudes as probabilities? Test the weakest additional consistency rule that works, and try to realize a rival with one hidden threshold. Count what must already be supplied about the packet and the detector.
 
 ## Progress
 
@@ -160,8 +160,9 @@
 | [31Q](Retention/early.md) | Can one device win every timing comparison? | For a fixed complete spectrum, yes. The earliest releases 36% in the first slot. An equally admissible device releases 18%. |
 | [31R](Retention/colors.md) | Can finitely many colors constrain prompt arrival? | Isolated points cannot without memory limits. Two full half-band averages of 81% and 9% cap prompt arrival at 27%. |
 | [31S](Retention/pairs.md) | What do two short pulses reveal about the first instant? | 80% and 20% pair transmissions bound the first part of a single flash by 22.991%. A finite passive device approaches 22.936%. |
-| [31T](#from-a-wave-to-a-detector-record) | What can the rejected light alone establish by a deadline? | Next |
-| [31U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [31T](Retention/reject.md) | What can rejected light alone establish by a deadline? | The same first two ticks permit 25%, 9% or zero prompt transmission. One two-pulse setting certifies the upper limit. |
+| [31U](#from-a-wave-to-a-detector-record) | Does a silent early interval determine when a photon will be recorded? | Next |
+| [31V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -460,7 +461,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **One hundred and second decision, 28 December 2026.** [Short pulse pairs](Retention/pairs.md) give a sharp supremum from two total readings and a conservative test when both readings are cut short. The ordinary prediction formula can demand active gain. A measured complementary exit can make the test work even with late light.
 
-**Next assignment, 31T.** Screen causal contraction interpolation, shorted Toeplitz operators and finite pulse measurements. Given just the rejected light by a finite deadline for varied input pulses, ask for the sharp prompt limit, its attainability and a robust test using few launch settings. Test whether the same records select a unique timing law.
+**One hundred and third decision, 28 December 2026.** [The rejected port](Retention/reject.md) gives an attainable squared-distance limit with only finite observations. Another mixer preserves those measurements and lowers prompt throughput. Stop developing the fastest compatible response as an explanation of how a photon chooses.
+
+**Next assignment, 31U.** Return to the probability law. Screen temporal arrival distributions, survival after a silent prefix, regrouping and detector memory. For one normalized incident packet, can causality and one record fix the click-time distribution without assigning squared amplitudes as probabilities? Test the weakest additional consistency rule that works, and try to realize a rival with one hidden threshold. Count what must already be supplied about the packet and the detector.
 
 ## Define what light could minimize
 
@@ -865,6 +868,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[31R · What finitely many colors imply](Retention/colors.md)** A finite set of exact complex scattering matrices permits prompt or delayed devices when memory is unrestricted. Two band averages give a real bound on immediate transmission, with no new physics.
 
 **[31S · Two short pulses](Retention/pairs.md)** The logarithmic prediction problem needs a power cap. Total pair readings alone can certify that over 27% of a flash has to arrive later. A separate rejected channel obstructs exact attainment and supplies a finite one-sided test.
+
+**[31T · What was rejected](Retention/reject.md)** A finite record of rejected light gives a sharp upper limit, attained by one passive device among many. The shortest useful experiment needs two settings and energy accounting. A universal fastest law fails even in a very small network.
 
 ## Decide what survives
 
