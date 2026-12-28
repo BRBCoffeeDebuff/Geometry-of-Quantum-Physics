@@ -93,6 +93,11 @@
 * **Conditional result.** Given diagonal quantum probes, a continuous inferred path probability and a coherence guarantee after every history, a Brownian likelihood clock bounds all first exits and all binary decisions on the record. Compare Wiseman and Ralph Eq. 16, Clerk et al. Eq. 12 and Shepp et al. Eq. 2. Finite confidence shifts the reported statistics. Quantum probabilities for entire strings are assumed. A single probe or a projective jump defeats the continuity premise. A fair walk in the amplitude angle gives the wrong answer.
 * **Checks.** [Probe and stopping code](watch.py) · [Plot](watch_plot.py) · [Branch trees](watch-tree.csv) · [Refinement](watch-chain.csv) · [Integration](watch-quadrature.csv) · [Counts](watch-sample.csv) · [Variants](watch-control.csv). Seed 261500, plot seed 261501. Aligned finest-grid errors below 0.001, normalization below $10^{-10}$. Nonaligned thresholds retained with a separate overshoot check. A conditional upper budget of half a decay time limits a two-rate contrast to 68.27 points. No hardware test or difference from ordinary quantum mechanics.
 
+**26P · Hidden deadlines, 28 December 2026.** [Explanation](deadline.md) · [Literature and frozen comparison from 61fac2c](deadline-protocol.md) · [Proof and numerical audit](deadline-proof.md) · [Figure](deadline.png).
+
+* **Counterexample and identification.** Brody and Hughston Eq. 2 and McNeil and Nešlehová Example 3.2 supply the core mechanisms. Independent schedules can produce exact exponential dephasing with finite certainty through a singularity. Any predetermined finite grid of system interventions can be fooled. Exact agreement on all dyadic restart cells forces a deterministic rate in this schedule class. A strength cap gives a finite-error version. No hardware realization of an infinite strength.
+* **Data.** [Simulation](deadline.py) · [Plot](deadline_plot.py) · [Held-out ages, powers and caps](deadline-controls.csv) · [Timetables](deadline-grid.csv) · [Calibration errors](deadline-calibration.csv) · [Counts](deadline-rates.csv) · [Decision](deadline-test.csv). Checks below $10^{-9}$, seed 261600. The simulation found an aged-minus-fresh difference of 0.04185 with simultaneous 99% radius 0.01495. A strength cap removes exact certainty while retaining the signal. A restart difference alone identifies no collapse mechanism.
+
 ## Reproduction
 
 From a clean checkout with Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 Matplotlib 3.10.8 and mpmath 1.3.0. Region checks are deterministic. The light mode check uses the seed recorded above. Keep assertions enabled. Absolute thresholds $10^{-9}$ on kernels and $10^{-11}$ on Fock and mode tests. Bitwise output can depend on the libraries.
@@ -148,7 +153,9 @@ python3 -B Fields/choice.py
 python3 -B Fields/choice_plot.py
 python3 -B Fields/watch.py
 python3 -B Fields/watch_plot.py
+python3 -B Fields/deadline.py
+python3 -B Fields/deadline_plot.py
 git diff --stat -- Fields
 ~~~
 
-**Next step.** Test whether a continuous nondemolition monitor with a randomly scheduled deadline can give exponential loss of interference on every unbroken experiment. Try to distinguish it by re-preparing the system, then ask which finite physical resource fails.
+**Next step.** Screen adaptive strength schedules with a bounded target confidence. Can a continuous record simulate the strongest one-step binary decision at a fixed time without changing the entire unread interference curve? Track peak versus total cost.
