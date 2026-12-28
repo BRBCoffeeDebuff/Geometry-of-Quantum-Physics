@@ -27,6 +27,20 @@ Imagine a wheel that advances as light arrives. One turn and a random starting a
 
 **Evidence.** These are conditional mathematics and synthetic tests. The [current plan](../RESEARCH_PLAN.md) separates experimental requirements from the established results. No test above establishes a universal action unit, an extra direction of time or a deviation from quantum mechanics.
 
+## Where the argument now stops
+
+One wave can be represented by a rotating arrow. If the instrument merely reads that arrow along a late, independently chosen axis, then the path that produced the arrow can be as complicated as we please. **Four directions still constrain the readings.** The argument needs no distribution of hidden phases and no energy limit. A nonlinear detector can evade it. [See the drawing](four.md).
+
+All three designs use a single excitation with 95% survival. Readings are in units of the vacuum RMS. The score is between zero and one. Each row uses its own score, so only the first row gives an exact distance between probability laws.
+
+| At 95% survival | Ideal classical maximum | Quantum mean | What survives instrumental errors? |
+|---|---:|---:|---|
+| [Uniform continuous direction](shadow.md) | 0.706751 | 0.814764 | Largest possible bounded gap for this comparison. Needs continuous randomization or a separate proof for a discrete phase generator. |
+| [Three directions](three.md) | 0.666667 | 0.666688 | The excess is real but too small at the specified precision. |
+| [Four directions](four.md) | 0.707107 | 0.749979 | Mean of at most 0.718617 for valid classical readings with the stated phase and current errors. [All-launch simulation](four-test.md) separates the models. |
+
+Each launch measures **one** component. Only the analysis compares the alternatives. The conventional prediction assumes that the first excited state already exists, with a known rule for quadrature measurements. That is the input we should examine next. The results supply no evidence that light physically travels along a second time direction.
+
 ## Cumulative record
 
 **27A · 28 December 2026 UTC.** [Source 04077fd and search](join-protocol.md) · [Frozen comparison b8cc147](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b8cc1476bef85a5a6756708a4fadf8f4c7a22ae0)
@@ -104,6 +118,8 @@ Imagine a wheel that advances as light arrives. One turn and a random starting a
 
 **Full replay through 27I · 28 December 2026 UTC.** The [nine-study source](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1a950ae07aecd54b043d1c25b217247668ca07fe) reproduced all 52 tables and nine figures byte for byte using the new [temporary-directory verifier](verify.py). No input tables or plots were copied into the replay.
 
+**Full replay through 27N · 28 December 2026 UTC.** [Source 92a77fa](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/92a77fa6bda9e0fa620f0756c1bf5bb2492445dc) reproduced 87 tables and 14 figures byte for byte in a fresh directory. The follow-up verifier also passed 179,200 joint rows, 24 summaries, 36 canonical cases, baseline file digests and controls.
+
 ## Reproduction
 
 For a check without modifying any results, use Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 and Matplotlib 3.10.8. Run the [verifier](verify.py) from the repository root. It copies only Python sources to a temporary folder and compares SHA-256 digests of all generated CSV and PNG files. File hashes may vary on other systems, particularly with different fonts or numerical libraries.
@@ -153,4 +169,4 @@ git diff --stat -- WaveHistory
 
 The scripts rewrite only this directory's generated tables and figures. Use the same numerical libraries for byte comparisons and leave assertions enabled.
 
-**Next step.** Read the decision in the [plan](../RESEARCH_PLAN.md). Screen what covariance of physical displacements and composition of independent pulses already force, including any use of a quantum action as input.
+**Next step.** Read the thirteenth decision in the [plan](../RESEARCH_PLAN.md). Screen detector calibration with ordinary displaced pulses before testing identifiability of the one-excitation measurement law. Start from the [splitter premises](../Fields/ladder-proof.md#1-premises-and-claim).

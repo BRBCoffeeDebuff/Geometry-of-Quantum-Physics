@@ -4,6 +4,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Wave histories and new results](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
+**[What four directions can tell us about light](WaveHistory/four.md)** · [Compare three designs and their limits](WaveHistory/README.md#where-the-argument-now-stops). A linear reading of a classical wave faces a sharp geometric restriction, regardless of its earlier route. The quantum test case still assumes a single excitation.
+
 **[Does light take the shortest route in time?](TemporalPaths/README.md)** Notes 18–19 give a limit on what a detector can learn from the winning route alone. For two independent phase switches it can report whether they match at most 75% of the time. Combining both waves can give 100%. [The timing example](TemporalPaths/waves.md) hides a perfect pattern from the two port totals.
 
 **[What could an untouched detector tell us?](TemporalPaths/weights.md)** Note 20 tests which hidden readings would remain unchanged when the other arms are adjusted. [A pair of triangles](TemporalPaths/tags.png) shows why an unchanged count rate can hide a change in which trials win.

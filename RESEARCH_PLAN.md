@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 27O.** Screen geometric derivations of the oscillator state space from physical displacements and independent composition. Identify the minimum input carrying the action scale and test it against a classical countermodel.
+**Current assignment — Note 27O.** Screen the reconstruction of a single excitation’s measured distribution from ordinary displaced pulses. Check which state, action and measurement assumptions remain.
 
 ## Progress
 
@@ -67,7 +67,7 @@
 | [27L](WaveHistory/shadow.md) | Can one random projection test an entire plane? | Exact distance 0.1080 at 95% survival and zero through half survival. |
 | [27M](WaveHistory/three.md) | How many rulers does it take to expose an ordinary arrow? | Three in the ideal case. Our simple triangle test fails the planned precision. |
 | [27N](WaveHistory/four.md) | Can four directions make the test practical? | An exact projection identity yields a measurable margin under stated errors. |
-| [27O](#from-a-wave-to-a-detector-record) | Can a physical displacement law supply the missing state geometry? | Next |
+| [27O](#from-a-wave-to-a-detector-record) | What can ordinary displacements tell us about one excitation? | Next |
 | [27P onward](#from-a-wave-to-a-detector-record) | How does this geometry constrain an individual measurement record? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
@@ -130,7 +130,13 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Twelfth decision, 28 December 2026.** [Coherent illumination](WaveHistory/clusters.md) tests each fixed capacity under explicit conditions. It also makes the comparison simpler. A given optical amplitude and the standard Poisson count law predict the same observable as quantum optics here. The competing explanation adds a continuous incoming action stream, a storage capacity and a fixed instantaneous payment rule, then fails under the stated spectral and timing limits. Stop enlarging that store as a way to derive the action unit.
 
-**Next experiment on paper.** [Resonance and action](TemporalPaths/action.md), [the ladder](Fields/ladder.md) and [calorimetry](Fields/energy.md) delimit the starting assumptions. First screen the literature for whether resonance plus a closed classical phase orbit constrains single energy exchanges. Fix an independently measured absorber frequency and vary the incident amplitude and duration separately. Ask for the distribution of net action transferred to an initially calibrated absorber before amplification. Identify which quantities have to be measured on different launches. A derivation importing a discrete absorber spectrum must account for that input explicitly.
+**Thirteenth decision, 28 December 2026.** [Three pushes](WaveHistory/resonance.md) show what a continuous energy meter could reveal. Rounding alone fakes the ladder. An [untrusted second meter](WaveHistory/repeat.md) can hide a previous label in one very large wave. To remove that escape, keep a single calibrated linear measurement and let the arrow have any length. [A random projection](WaveHistory/shadow.md) gives the exact distance from the observed quantum distribution to the nearest positive planar model. [Three directions](WaveHistory/three.md) give the shortest proof for a lossless single excitation. [Four](WaveHistory/four.md) retain a useful margin for the stated finite errors. These are conditional comparisons with simulations.
+
+**What changed for the time-space hypothesis?** Even a global minimum over histories that depend on the source and apparatus cannot help if, *before a fresh independent phase choice*, the wave supplies only a pair of real numbers and the apparatus reveals linear combinations. Four shadows are enough to constrain that entire class. A history that also uses the later choice, or a measurement that creates its response through another interaction, requires a different comparison. Neither is established by these inequalities. Require such an extension to predict the same controls, missed events and unconditional records.
+
+**Simplicity check.** Given a number-one state, the ordinary quantum prediction takes one quadrature rule and one measured survival. The geometric picture uses one planar vector per launch with a free probability law, four specified directions and a linear meter. The equalities between projections explain a restriction in a few lines. They do not produce the quantum law. Both descriptions require source, phase and gain calibration. A route through additional temporal coordinates has yet to reduce those inputs or supply a new confirmed observation.
+
+**Next assignment, 27O.** Start with [the splitter theorem and its assumptions](Fields/ladder-proof.md#1-premises-and-claim) and [the energy comparison](Fields/energy.md). It would duplicate work to assume the same quantum rays, independent products and clock, then derive the same levels again. Instead ask which parts of the *observed quadrature law for one excitation* are fixed by calibration on ordinary displaced pulses. Screen displacement covariance, optical detector tomography, phase-randomized coherent probes and single-photon yield bounds before deriving a formula. Identify the scale used when labeling a push. Compare a classical model on the same calibrations. Test what remains identifiable at finitely many settings and finite precision. Any dependence on positivity of a quantum measurement, a Hilbert space, a phase average, independent preparation or the squared-amplitude rule belongs on the premise list. A successful reconstruction would still leave the choice of an individual record to explain.
 
 ## Define what light could minimize
 
