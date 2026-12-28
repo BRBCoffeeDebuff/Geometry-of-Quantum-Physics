@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 27J.** Set aside the wheel. Can a localized resonant absorber select an action increment without assuming a ladder, fixed input occupation or a preset event size? Read 21 and 26L–M, then screen prior work and compare a classical continuous action oscillator at identical measured resonance.
+**Current assignment — Note 27K.** Test arbitrary stationary readouts with repeated measurements and independent force translations. Screen the known single-photon bound and allow a noisy reference preparation.
 
 ## Progress
 
@@ -62,8 +62,9 @@
 | [27G](WaveHistory/wheel.md) | Can an action-driven wheel set count and timing? | One turn works with an assumed scale and random start. Nearby marks require storage. |
 | [27H](WaveHistory/gaps.md) | Can arbitrary pulse fluctuations invalidate that cost? | A mean spectral budget still limits reciprocal gaps for a small store. No per-shot total needed. |
 | [27I](WaveHistory/clusters.md) | Can one fixed store survive increasing occupation? | Conditional impossibility for long narrowband pulses. Ordinary semiclassical counting also succeeds. |
-| [27J](#from-a-wave-to-a-detector-record) | Can resonant matter supply an action increment from the geometry already given? | Next |
-| [27K onward](#from-a-wave-to-a-detector-record) | How is an actual exchange selected and independently measured? | Planned |
+| [27J](WaveHistory/resonance.md) | Can resonance fix one energy step? | Three pushes bound continuous readout. Rounding defeats the inference. |
+| [27K](#from-a-wave-to-a-detector-record) | Can a repeated reading replace the analog meter premise? | Next |
+| [27L onward](#from-a-wave-to-a-detector-record) | Which state and memory must the detector carry? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -334,6 +335,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[27H · Uncertain input](WaveHistory/gaps.md)** An independently calibrated mean spectrum is enough to test a store smaller than two payments without fixing individual pulse shapes or energies. Finite timing and false marks require a capped score. A larger store reproduces the two-photon times, and real electronics need not register the instant of payment.
 
 **[27I · A long weak pulse](WaveHistory/clusters.md)** For any fixed store one can design an ideal counting comparison under controlled spectral supply. Coherent input removes the need to prepare a large photon number exactly. Conventional counting and the powered counter pass. Abandon the fixed-store mechanism as a general explanation of immediate payments. Revisit the dynamics of the absorbing matter itself.
+
+**[27J · Energy increments](WaveHistory/resonance.md)** A classical harmonic mode absorbs continuously even at exact resonance. The quarter-step comparison uses a calibrated candidate unit and analog readout. A rounded meter or information about the push defeats the inference.
 
 ## Decide what survives
 

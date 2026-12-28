@@ -19,6 +19,7 @@ Imagine a wheel that advances as light arrives. One turn and a random starting a
 | [27G · Can counting turns pay for marks?](wheel.md) | A record's minimum storage is the range of its action balance. | [Storage](wheel-proof.md) |
 | [27H · What if every pulse is different?](gaps.md) | A mean spectrum still limits how often a small store can pay twice quickly. | [Short gaps](gaps-proof.md) |
 | [27I · Can a bigger store always catch up?](clusters.md) | A long enough pulse tests each fixed capacity under explicit timing and spectral assumptions. | [Many marks](clusters-proof.md) |
+| [27J · Can resonance fix one energy step?](resonance.md) | Three pushes bound continuous readout. Rounding defeats the inference. | [Energy increments](resonance-proof.md) |
 
 **Evidence.** These are conditional mathematics and synthetic tests. The [current plan](../RESEARCH_PLAN.md) separates experimental requirements from the established results. No test above establishes a universal action unit, an extra direction of time or a deviation from quantum mechanics.
 
@@ -70,6 +71,11 @@ Imagine a wheel that advances as light arrives. One turn and a random starting a
 * **Conditional impossibility.** Arbitrary fixed storage fails across an ideal family of long weak pulses even if the waveform changes per launch. Uniform spectral control and genuine unit payments are needed. A fixed efficiency and nonparalyzable recovery can be admitted. RFC 3290 §5.1.3 gives a related rate limit, Uzunova and Semenov Eq. 6 the ordinary coherent Poisson law. The latter agrees with standard semiclassical counting. Neither requires a per-shot continuous classical supply to pay the marks.
 * **Reproduction.** [Code](clusters.py) · [Design](clusters-design.csv) · [Duration](clusters-duration.csv) · [Scaling cost](clusters-scale.csv) · [All 640 gates](clusters-gates.csv) · [Summary](clusters-summary.csv) · [Plot](clusters_plot.py). Seed 270900. Deterministic tolerance $10^{-10}$. At two units, 82 of 128 successful launches reject the stated model at 1%. Simulated coherent and externally powered counters each give 128, wheel and slow control zero. Laboratory timing and actual storage bounds unverified.
 
+**27J · 28 December 2026 UTC.** [Source 7c1786e and literature](resonance-protocol.md) · [Frozen settings](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/2468739727686d1dd6827b0693fae163d2cb57a4) · [Explanation](resonance.md) · [Proof](resonance-proof.md) · [Figure](resonance.png)
+
+* **Counterexample and conditional bound.** A driven classical harmonic oscillator takes continuous endpoint energies at fixed resonance. For three force choices tuned to a quarter step the circular length cannot exceed $1/\sqrt2$ in the ideal continuous model, regardless of the initial vibration. A quantum ladder gives one. Talkner et al. Eq. 21 is prior work on the associated work distributions. The assumed candidate unit, force law and faithful meter matter.
+* **Tests.** [Code](resonance.py) · [Force scan](resonance-force.csv) · [Refinement](resonance-refine.csv) · [Transition probabilities](resonance-energy.csv) · [Histograms](resonance-readings.csv) · [Sums](resonance-angles.csv) · [Scores](resonance-test.csv) · [Power](resonance-design.csv) · [Plot](resonance_plot.py). Seed 271000, final errors within $10^{-8}$. At 12,000 simulated trials the 1% threshold of 0.8252 separated calibrated continuous cases from the ladder. Rounding and knowledge of the setting defeated the inference. No empirical result.
+
 **Clean replay · 28 December 2026 UTC.** At [a2d1c9c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a2d1c9c697f4aa28586a5c12092746f3b1794331) a disposable export reproduced all 47 tables and eight figures byte for byte, including sensitivity and negative controls. Local links passed. The earlier routing verifier checked 179,200 joint rows, 24 summaries, 36 canonical cases and the four baseline file digests.
 
 **Full replay through 27I · 28 December 2026 UTC.** The [nine-study source](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1a950ae07aecd54b043d1c25b217247668ca07fe) reproduced all 52 tables and nine figures byte for byte using the new [temporary-directory verifier](verify.py). No input tables or plots were copied into the replay.
@@ -108,9 +114,11 @@ python3 -B WaveHistory/gaps.py
 python3 -B WaveHistory/gaps_plot.py
 python3 -B WaveHistory/clusters.py
 python3 -B WaveHistory/clusters_plot.py
+python3 -B WaveHistory/resonance.py
+python3 -B WaveHistory/resonance_plot.py
 git diff --stat -- WaveHistory
 ~~~
 
 The scripts rewrite only this directory's generated tables and figures. Use the same numerical libraries for byte comparisons and leave assertions enabled.
 
-**Next step.** Return to the origin of the unit. Read Notes 21, 26L–M and 27G–I, screen geometric action and resonance arguments for a localized absorber, then compare a continuous action oscillator against an assumed level ladder at fixed measured frequency. Keep the timing of the optical exchange separate from electronic amplification.
+**Next step.** Drop faithful continuous calorimetry. Test whether repeatability after randomized displacements can bound a common arbitrary response to the oscillator coordinates. Check unknown reference preparation and finite calibration before declaring a distinction.

@@ -104,6 +104,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[What happens if the light stays on longer?](WaveHistory/clusters.md)** [Rare clusters of marks](WaveHistory/clusters.png) challenge any fixed store under specified spectral and payment assumptions. Ordinary semiclassical and quantum counting agree here.
 
+**[Can resonance fix one energy step?](WaveHistory/resonance.md)** [A dial of final energies](WaveHistory/resonance.png) separates the ideal harmonic models. An untrusted meter can fake the result.
+
 **Start with [What can a shortest path explain?](PhaseGeometry.pdf)** The 12-page research note develops one possible mechanism, tests it on entangled pairs and compares two ways a hidden distance might affect timing. [Related work](RELATED_WORK.md) maps the results to published papers and preprints, including a probability-theory proof of the main converse.
 
 **[Does the geometry simplify the physics?](COMPARISON.md)** This review compares the shortest calculations for the same observable, counts the state coordinates and separates a fixed transfer per cycle from a photon-number measurement.
