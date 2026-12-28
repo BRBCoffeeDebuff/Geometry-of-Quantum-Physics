@@ -4,15 +4,16 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**[Why a full receiver attracts another step](Recoil/bright.md)** Matching the total transfer leaves a measurable difference in the [phase scan](Recoil/bright.png). This is a comparison of two conventional couplings.
+**Current finding** · [What the receiver remembers](Recoil/README.md#what-to-retain). One random direction predicts a run of recorded transfers. Keeping different possible times coherent reveals correlations that recording those times can destroy. This simplifies a calculation in standard quantum mechanics. It still assumes a unit of action and a probability rule.
 
-**[Can the receiver generate the random shares?](Recoil/urn.md)** A single direction predicts [a sequence of readings](Recoil/urn.png). Even a long finite record leaves more than one possible minimizing port.
-
-**[Can the time of transfer matter?](Recoil/when.md)** Two launch histories have the same counts and different [interference](Recoil/when.png). A comparison of two calibrated pulses identifies when the registers are entangled.
-
-**[What can three launches hide?](Recoil/train.md)** One ideal pulse sequence gives genuine three-party entanglement even though [every pair is separable](Recoil/train.png). The proposed readout tests a weaker claim.
-
-**[What did the detector actually receive?](Recoil/README.md)** A quantum ladder converts the earlier continuous deposits into average counts under a particular coupling. [Reading the final numbers](Recoil/recoil.png) can leave room for interference. The action unit still enters as an assumption.
+| Read the receiver studies | What to look for |
+|---|---|
+| [28A · What did the detector receive?](Recoil/README.md) | [A final count](Recoil/recoil.png) need not identify what changed. |
+| [28B · Why a full receiver attracts another step](Recoil/bright.md) | Matching total transfer leaves a [different phase swing](Recoil/bright.png). |
+| [28C · Where the random shares come from](Recoil/urn.md) | One direction summarizes [a sequence of observations](Recoil/urn.png). |
+| [28D · Does the time of transfer matter?](Recoil/when.md) | The same counts can conceal [different interference](Recoil/when.png). |
+| [28E · What three launches can hide](Recoil/train.md) | An ideal state has genuine three-party entanglement with [every pair separable](Recoil/train.png). |
+| [28F · When do independent preparations suffice?](Recoil/support.md) | A [weak-pulse approximation](Recoil/support.png) can conceal entanglement. |
 
 **[Holography is now a core research question](RESEARCH_PLAN.md#holography-as-a-core-geometric-question)** · [The first optical test](WaveHistory/hologram.md) shows how four phase steps reveal the direction of a wave while leaving the individual beam powers uncertain. [A pulse in a fixed time window](WaveHistory/window.md) tests the connection between geometry, energy and information. [A temporal scan](WaveHistory/comb.md) can conceal the first arrival of light. [A small quantum code](WaveHistory/edges.md) distinguishes remembering the time from preserving the phase.
 

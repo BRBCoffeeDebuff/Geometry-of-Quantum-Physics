@@ -2,7 +2,7 @@
 
 [Project plan](../RESEARCH_PLAN.md) · [Why this comparison](protocol.md) · [Derivation](proof.md) · [Experiment and checks](test.md) · [Code](check.py)
 
-**Continue to [28B · Ordinary oscillators](bright.md) · [28C · A growing record](urn.md) · [28D · Coherent times](when.md) · [28E · Three launches](train.md).**
+**[Summary and next step](#what-to-retain)** · **Continue to [28B · Ordinary oscillators](bright.md) · [28C · A growing record](urn.md) · [28D · Coherent times](when.md) · [28E · Three launches](train.md) · [28F · Whole pulse trains](support.md).**
 
 A source has one step of action to give. Two receivers already share one other step. When the signal arrives, the receivers together can finish with two. Does counting the final steps tell us where the new one went?
 
@@ -52,7 +52,7 @@ Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 and Matplotlib 3.10.8. No random draws
 
 ## 28B · Ordinary oscillators
 
-28 December 2026 UTC · [Source 9cad5d9](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9cad5d9e00bc80eced0dce64275620f5fdb34cd6) · [Frozen screen 22e1538](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/22e1538) · [Closest result and search log](bright-protocol.md) · [Finding, derivation and test](bright.md) · [Data](bright-data.csv) · [Solver](bright.py) · [Plot](bright_plot.py)
+28 December 2026 UTC · [Source 9cad5d9](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9cad5d9e00bc80eced0dce64275620f5fdb34cd6) · [Frozen screen 22e1538](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/22e15380a1d8352e916894b4504e4a66b87d73f3) · [Closest result and search log](bright-protocol.md) · [Finding, derivation and test](bright.md) · [Data](bright-data.csv) · [Solver](bright.py) · [Plot](bright_plot.py)
 
 The transition norm and bright state are established cloning theory, Fan et al. (14)–(15). A single calibration at fixed total storage reproduces transfer at all durations. It cannot restore the phase swing for one stored step. The counterexample survives arbitrary common retuning. Ordinary occupation can bias an equal-link tie. First test the central return difference, with no postselection. Level spacing and probabilities are assumed. The proposed test distinguishes apparatus models only. Next screen a series of launches into the same receivers and ask whether the old random-share premise is needed for their measurable record.
 
@@ -81,3 +81,19 @@ Run <code>python3 -B Recoil/when.py</code> and <code>python3 -B Recoil/when_plot
 Pair separability with joint entanglement is known, including Miklin et al. (5). The [follow-up analysis](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/133841cac637fc9ad5bdf35a50c44646cb615058) uses the symmetric support argument of Augusiak et al. to prove genuine tripartite entanglement for one ideal sequence with separable pairs. The fixed witness tests one cut only. Loss of coherence and measurement mismatch can hide the effect. This is still standard quantum dynamics. Next classify longer records and missing amplitudes.
 
 Run <code>python3 -B Recoil/train.py</code>, <code>python3 -B Recoil/train_bounds.py</code> and <code>python3 -B Recoil/train_plot.py</code> with the same environment. No draws, $10^{-8}$ tolerance plus [integer bounds](train-bounds.csv). [Design scan](train-scan.csv) · [Analyzer](train-analyzer.csv) · [Fixed controls](train-fixed.csv) · [Scalar matrix](train-state.csv). All 19 tables and five figures replayed byte for byte.
+
+## 28F · Whole pulse trains
+
+28 December 2026 UTC · [Source 303a297](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/303a297a375c12e3733122d5bc0d85e28f4f4465) · [Frozen comparison af938bc](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/af938bc0327634d55131ba70334f6108e81f97a4) · [Closest result and search log](support-protocol.md) · [Finding, derivation and test](support.md) · [Data](support-data.csv) · [Solver](support.py) · [Plot](support_plot.py)
+
+[Arbitrary supports](support-proof.md) · [Exact test implementation](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ceaa70278262834da9a094ea954f5a258c9823f2) · [All three-bit patterns](support-three.csv) · [Repeated-pulse code](identical.py) · [Pulse cases](support-pulse.csv) · [Small-area code](weak.py) · [High-precision table](support-weak.csv).
+
+Yu Theorem 1 and Berg and Christiansen (11)–(12) supply the symmetric moment criterion and the needed positive measure. Under a common direction the full separability problem reduces exactly to the temporal one. With identical pulses and all histories possible, the survival amplitudes must be geometric with nonincreasing magnitude. This is also sufficient. Weak pulses can violate the rule while a leading-order approximation passes it. The difference is arbitrarily fragile. A timing record or a mixed sector changes the problem. Use the [fixed 28E test](train.md) for a practical comparison, with the weaker one-cut null.
+
+Run <code>python3 -B Recoil/support.py</code>, <code>python3 -B Recoil/identical.py</code>, <code>python3 -B Recoil/weak.py</code> and <code>python3 -B Recoil/support_plot.py</code> in the same environment plus SymPy 1.14.0 and mpmath 1.3.0. No random draws. Exact symbolic tests, independent partial transpose threshold $10^{-8}$ and 100 versus 150 digit calculations. Isolated replay reproduced all 23 tables and six figures.
+
+## What to retain
+
+For measured launches, one random direction and an occupation counter replace a growing state. If the times remain coherent, an additional quantum state of the possible times is essential to the calculation. Both statements follow from the ordinary stimulated interaction. Different detector matrix elements give different predictions. Repeated trials on persistent receivers are not the same preparation as fresh single-photon trials. None of these calculations supplies the initial unit of action, a reason for one irreversible record, or the original minimum-distance choice.
+
+The most informative failure was the single retuning in [28B](bright.md). The shortest positive comparison is the [two-launch interference test](when.md). The strongest conditional result is the [genuine three-party example](train.md), where laboratory certification is weaker than ideal-state classification. Before extending the apparatus, test whether a bound on departure from symmetry and a small number of interference readings can exclude biseparable mixtures directly. Start with the saved three-pulse analyzer, count all launches and keep calibration independent.

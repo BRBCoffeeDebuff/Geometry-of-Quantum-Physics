@@ -1,7 +1,6 @@
 """28F. Exact decision for scalar histories with at most one vector per weight."""
 from itertools import product, combinations
 from functools import reduce
-from math import sqrt
 from pathlib import Path
 import csv
 import sympy as sp

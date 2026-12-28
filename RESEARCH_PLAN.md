@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 28F.** Use the [support and moment screen](Recoil/train-protocol.md). Determine when the direction can be removed from the full separability question for arbitrarily many launches. Establish an exact amplitude test including zeros, and identify where a small perturbation makes that test inappropriate.
+**Current assignment — Note 28G.** Screen quantitative entanglement witnesses for approximate symmetry and mixtures of cuts. Start from the [three retained registers](Recoil/train.md). Can a small set of calibrated readings certify genuine three-party entanglement even with symmetry leakage, phase drift and missed events? Compare the result with the simpler two-launch test. Then return to the main question. Which, if any, of these records requires a temporal minimum, holographic reconstruction or a mechanism for an individual payment beyond the ordinary phase model?
 
 ## Progress
 
@@ -84,8 +84,9 @@
 | [28C](Recoil/urn.md) | Does repeated stimulation produce uniform shares? | One common random direction predicts every recorded launch from vacuum. A finite record cannot identify the old minimizing winner. |
 | [28D](Recoil/when.md) | What does keeping the transfer times coherent change? | An exact two-launch entanglement test survives unknown internal directions. Recording the time destroys that coherence. |
 | [28E](Recoil/train.md) | Can every pair be separable while the train is entangled? | Yes. One explicit three-pulse state is genuinely tripartite entangled. The stronger claim uses exact symmetry. |
-| [28F](#from-a-wave-to-a-detector-record) | Can an entire pulse train be a mixture of independent launches? | Next |
-| [28G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [28F](Recoil/support.md) | When is the entire train fully separable? | For identical pulses with every history possible, the survival amplitudes must form a geometric progression of nonincreasing magnitude. This also suffices. |
+| [28G](#from-a-wave-to-a-detector-record) | Can realistic readings certify the stronger three-party result? | Next |
+| [28H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -198,7 +199,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Twenty-sixth decision, 28 December 2026.** [Three retained launches](Recoil/train.md) have a small exact test. The ideal model predicts genuine tripartite entanglement with every pair separable at one setting. The calibrated single measurement only certifies one cut. Pair readings alone should not be treated as a complete test of a time-based account.
 
-**Next assignment, 28F.** Use the [support and moment screen](Recoil/train-protocol.md). Determine when the direction can be removed from the full separability question for arbitrarily many launches. Establish an exact amplitude test including zeros, and identify where a small perturbation makes that test inappropriate.
+**Twenty-seventh decision, 28 December 2026.** [A whole sequence](Recoil/support.md) can be simpler than its individual amplitudes suggest. A shared direction can be removed from the question of full separability. The remaining scalar amplitudes obey an exact test including forbidden histories. Exponential survival and resonant pulses agree to leading order but fall on different sides for three weak pulses. The exact distinction becomes arbitrarily difficult to observe. Prefer a robust interference witness to a claim based on exact equality.
+
+**Simplicity check after 28F.** [The receiver series](Recoil/README.md#what-to-retain) gives exact shortcuts for sampling time records and deciding when source registers can be prepared separately. They eliminate a growing set of internal coordinates for those questions. They still assume the action spacing, coherent state evolution, a readout and squared-amplitude probabilities. No observed deviation has been established. Keep holography as a test of what a boundary can record. A recorded list of times already loses interference that the retained quantum registers can show. Any boundary or temporal-distance account has to specify which of these two records it reproduces.
+
+**Next assignment, 28G.** Screen quantitative entanglement witnesses for approximate symmetry and mixtures of cuts. Start from the [three retained registers](Recoil/train.md). Can a small set of calibrated readings certify genuine three-party entanglement even with symmetry leakage, phase drift and missed events? Compare the result with the simpler two-launch test. Then return to the main question. Which, if any, of these records requires a temporal minimum, holographic reconstruction or a mechanism for an individual payment beyond the ordinary phase model?
 
 ## Define what light could minimize
 
@@ -451,6 +456,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[Can the time of transfer matter?](Recoil/when.md)** Two launch histories have the same counts and different [interference](Recoil/when.png). A comparison of two calibrated pulses identifies when the registers are entangled.
 
 **[What can three launches hide?](Recoil/train.md)** One ideal pulse sequence gives genuine three-party entanglement even though [every pair is separable](Recoil/train.png). The proposed readout tests a weaker claim.
+
+**[When do independent preparations suffice?](Recoil/support.md)** The [weak-pulse comparison](Recoil/support.png) shows how closely two transfer rates can agree even as the joint states differ.
 
 ## Decide what survives
 
