@@ -90,6 +90,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[If I cut the guide here, where will the wave be?](WaveHistory/cuts.md)** Exact agreement at every cut forces a smooth free-output minimum to follow its locally preferred motion. [Four apparently perfect phases](WaveHistory/cuts.png) can miss a failure between them.
 
+**[Let the detector clock run](WaveHistory/arrival.md)** Two pulses agree on every instantaneous polarization reading. The [same two delays](WaveHistory/arrival.png) move their average arrivals 7.63 ps apart in the worked example.
+
 **Start with [What can a shortest path explain?](PhaseGeometry.pdf)** The 12-page research note develops one possible mechanism, tests it on entangled pairs and compares two ways a hidden distance might affect timing. [Related work](RELATED_WORK.md) maps the results to published papers and preprints, including a probability-theory proof of the main converse.
 
 **[Does the geometry simplify the physics?](COMPARISON.md)** This review compares the shortest calculations for the same observable, counts the state coordinates and separates a fixed transfer per cycle from a photon-number measurement.

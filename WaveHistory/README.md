@@ -21,6 +21,11 @@ The minimum can see every intermediate phase of the retained field. Even with th
 * **Conditional proof.** Reversible maps that compose at every cut on complete states force the smooth strictly velocity-convex minimum to follow its locally preferred motion. This uses standard free-end transversality and subdivision. The converse includes Mañé's squared residual. At one join, a measured uniform error and an independent cost curvature bound limit how much the downstream value can vary. A hidden common phase is harmless for the quotient argument under actual phase symmetry. Failing to measure the phase alone gives no such guarantee.
 * **Counterexample and checks.** A periodic penalty passes all four quarter turns. A reserved phase gives 47.565% where two unchanged paths give 50%. [Code](cuts.py) · [Grids](cuts-grid.csv) · [Phase table](cuts-phase.csv) · [Synthetic counts](cuts-test.csv) · [Plot script](cuts_plot.py). Two methods agree within $10^{-7}$ rad. Seed 270100, 20,000 readings, one 99% interval with 0.001 bias allowance. This is a simulated alternative with an effective boundary cost, not an observed wave anomaly.
 
+**27C · Clock and destination, 28 December 2026 UTC.** [Explanation](arrival.md) · [Prior results and protocol from a35b192](arrival-protocol.md) · [Proof](arrival-proof.md) · [Test](arrival-test.md) · [Figure](arrival.png).
+
+* **Conditional limit.** With strictly forward propagation, a free clock and complete internal state at fixed guide position, a regular positive length with attained interior optima reduces to 27B under reversible composition. A hard speed constraint and a prescribed internal endpoint change that premise. Perlick Theorem 4.2 addresses lightlike rays. Gordon and Kogelnik §5 gives the ordinary mean-delay formalism.
+* **Matched-input failure.** Identical time-resolved polarization, fixed polarization spectra and carrier polarization still permit a 0.76306 RMS-width mean shift. The input chirps are detectable by additional spectral polarization measurements. [Matched inputs](arrival-input.csv) · [Controls](arrival-cases.csv) · [Refinement](arrival-refine.csv) · [Profiles](arrival-profiles.csv) · [Counts](arrival-counts.csv) · [Intervals](arrival-test.csv) · [Code](arrival.py) · [Plot](arrival_plot.py). Tolerance $10^{-9}$, seed 270300, 20,000 launches per sign, assumed bias 0.01 width per mean. Disjoint simultaneous 99% intervals in simulation. Classical and quantum envelopes agree.
+
 ## Reproduction
 
 Use a disposable checkout with Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 and Matplotlib 3.10.8. From the repository root run
@@ -34,9 +39,11 @@ python3 -B WaveHistory/join.py
 python3 -B WaveHistory/join_plot.py
 python3 -B WaveHistory/cuts.py
 python3 -B WaveHistory/cuts_plot.py
+python3 -B WaveHistory/arrival.py
+python3 -B WaveHistory/arrival_plot.py
 git diff --stat -- WaveHistory
 ~~~
 
 The scripts rewrite only this directory's generated tables and figure. Use the same numerical libraries for byte comparisons and leave assertions enabled.
 
-**Next step.** Screen a free arrival time at a specified detector surface, distinguishing the state of the wave from the position of the apparatus. Identify which geometric costs simply reduce by a monotone lab clock to 27B and what can still be tested when endpoints are constrained.
+**Next step.** Which information at the cut is exactly sufficient for the mean under every lossless time-invariant guide? Screen polarization tomography, delay operators and the converse before trying to reconstruct it with clock measurements.

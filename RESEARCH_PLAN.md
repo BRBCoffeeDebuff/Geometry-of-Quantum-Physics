@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 27C.** What changes when a detector fixes a destination but the arrival time is free? Screen reparametrization and free-terminal-time results. Separate wave-state and apparatus coordinates, then demand a calibrated timing prediction.
+**Current assignment — Note 27D.** Identify the smallest state information sufficient to predict every mean arrival in a lossless stationary guide. Screen pulse tomography and delay operators, then test whether clocks alone can recover it.
 
 ## Progress
 
@@ -55,8 +55,9 @@
 | [26Y](Fields/event.md) | What can one probability still hide? | A sharp low-error rotation bound. Counterexamples at large error. |
 | [27A](WaveHistory/join.md) | Does a minimum over whole histories imply wave transport? | Exact feasibility criterion. One-amplitude failure. Complete lossless transfer leaves the motion as an input. |
 | [27B](WaveHistory/cuts.md) | Do general smooth costs escape this conclusion? | Exact reversible composition forces a local drift. A hidden phase or a finite sample can defeat inference. |
-| [27C](#define-what-light-could-minimize) | What if the arrival time is free? | Next |
-| [27D onward](#define-what-light-could-minimize) | What selects the motion, event and action? | Planned |
+| [27C](WaveHistory/arrival.md) | What if the arrival time is free? | Regular guided lengths reduce to 27B. Matched input clocks can separate after the same optics. |
+| [27D](#define-what-light-could-minimize) | What information suffices for all mean arrivals? | Next |
+| [27E onward](#define-what-light-could-minimize) | What selects the motion, event and action? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -303,6 +304,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[27A · Free wave histories](WaveHistory/join.md)** A whole-history minimum can depend on both sections. The inverse test rules out a single retained amplitude for four coupled-guide settings. On the complete lossless modes the tested quadratic principle leaves precisely the chosen drift. [Record and reproduction](WaveHistory/README.md).
 
 **[27B · Every cut](WaveHistory/cuts.md)** Smooth free-output costs with strict velocity convexity add no choice of trajectory beyond their local velocity if reversible output maps compose on complete states. Four phase settings cannot ensure this. Keep actual phase symmetry distinct from an unread coordinate.
+
+**[27C · Free arrival](WaveHistory/arrival.md)** A regular guide can include an arrival clock in its free state and still needs a velocity law. Constraining speed instead can select an earliest arrival. The measured pulse mean requires more phase information than the instantaneous polarization at every time.
 
 ## Decide what survives
 
