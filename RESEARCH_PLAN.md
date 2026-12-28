@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 26Q.** Allow a monitor to use its earlier evidence to vary measurement strength. Test the maximum observable path contrast at fixed time under the same exponential launch curve. Bound the peak and total cost and compare to an independent schedule.
+**Current assignment — Note 26R.** Set aside controller optimization. Can operational equivalence and calibrated path responses fix which probability measure to use for a whole receiver history? Screen the binary case, test the necessary preparation assumptions and look for an independently checkable consequence.
 
 ## Progress
 
@@ -44,8 +44,9 @@
 | [26N](Fields/choice.md) | Can an energy transfer already have selected one record? | A sharp reversal limit for an early classical record. Storage can preserve phase. |
 | [26O](Fields/watch.md) | What assumption selects one monitoring history? | The evidence geometry gives sharp conditional speed limits. Record probabilities were supplied. |
 | [26P](Fields/deadline.md) | Does the average interference curve certify the speed limit? | A hidden deadline refutes the inference. All-scale restart tests identify the rate for independent schedules. |
-| [26Q](#extend-the-same-rules-beyond-light) | Can adaptive strength change the decision limit? | Next |
-| [26R onward](#extend-the-same-rules-beyond-light) | What fixes the record law, interactions and classical limit? | Planned |
+| [26Q](Fields/adaptive.md) | Can adaptive strength change the decision limit? | A sharp inverse-cap scaling and an infinite mean peak at saturation. Conventional feedback. |
+| [26R](#extend-the-same-rules-beyond-light) | What forces the distribution of an entire record? | Next |
+| [26S onward](#extend-the-same-rules-beyond-light) | What fixes interactions and the classical limit? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -258,6 +259,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[26O · Continuous records](Fields/watch.md)** A finite rate of information under every history stretches a short arc of amplitudes into an infinite evidence interval. The bound applies to observed yes frequencies. The measurement probabilities enter when assigning weights to whole probe records. Simply specifying a metric gives neither those weights nor a completed choice.
 
 **[26P · Hidden deadlines](Fields/deadline.md)** A common exponential launch curve permits very different evidence clocks. Bounded strength removes exact finite certainty. A finite restart signal survives ordinary capping. Treat this as an apparatus test. Independent schedules and adaptive monitoring require separate proofs.
+
+**[26Q · Adaptive monitoring](Fields/adaptive.md)** Reallocating strength to undecided records improves some comparisons without altering the unobserved wave channel. The regularity assumption matters even at a fixed finite target confidence. These designs retain the path measure. Return to the physical premise that selects it before optimizing another apparatus.
 
 ## Decide what survives
 

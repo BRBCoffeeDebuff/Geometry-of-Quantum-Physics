@@ -98,6 +98,11 @@
 * **Counterexample and identification.** Brody and Hughston Eq. 2 and McNeil and Nešlehová Example 3.2 supply the core mechanisms. Independent schedules can produce exact exponential dephasing with finite certainty through a singularity. Any predetermined finite grid of system interventions can be fooled. Exact agreement on all dyadic restart cells forces a deterministic rate in this schedule class. A strength cap gives a finite-error version. No hardware realization of an infinite strength.
 * **Data.** [Simulation](deadline.py) · [Plot](deadline_plot.py) · [Held-out ages, powers and caps](deadline-controls.csv) · [Timetables](deadline-grid.csv) · [Calibration errors](deadline-calibration.csv) · [Counts](deadline-rates.csv) · [Decision](deadline-test.csv). Checks below $10^{-9}$, seed 261600. The simulation found an aged-minus-fresh difference of 0.04185 with simultaneous 99% radius 0.01495. A strength cap removes exact certainty while retaining the signal. A restart difference alone identifies no collapse mechanism.
 
+**26Q · Adaptive evidence, 28 December 2026.** [Reader account](adaptive.md) · [Originality and frozen tests from 07fe2a5](adaptive-protocol.md) · [Proof and comparison](adaptive-proof.md) · [Figure](adaptive.png).
+
+* **Conditional bounds.** The stopped random walk is known from Oreshkov and Brun, p. 2. Keeping the entire launch dephasing curve, adaptive measurement attains the abrupt binary contrast with finite mean integrated rate but necessarily infinite mean peak. A finite cap forces an inverse-cap gap up to constants. No derivation of the path probability measure. A cap of two makes the proposed controller worse than constant monitoring.
+* **Reproduction.** [Simulation](adaptive.py) · [Plot](adaptive_plot.py) · [Rate and peak limits](adaptive-cost.csv) · [Discrete checks](adaptive-steps.csv) · [Sample](adaptive-rates.csv) · [Decision](adaptive-decision.csv). Seed 261700. Killed heat kernel by two methods within $10^{-9}$. At fourfold cap the predicted contrast 0.71792 beats the 0.68269 independent Gaussian limit. Simulated lower limit 0.70078 at 99% including a provisional 0.002 bias per rate. Ordinary quantum feedback explains the effect.
+
 ## Reproduction
 
 From a clean checkout with Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 Matplotlib 3.10.8 and mpmath 1.3.0. Region checks are deterministic. The light mode check uses the seed recorded above. Keep assertions enabled. Absolute thresholds $10^{-9}$ on kernels and $10^{-11}$ on Fock and mode tests. Bitwise output can depend on the libraries.
@@ -155,7 +160,9 @@ python3 -B Fields/watch.py
 python3 -B Fields/watch_plot.py
 python3 -B Fields/deadline.py
 python3 -B Fields/deadline_plot.py
+python3 -B Fields/adaptive.py
+python3 -B Fields/adaptive_plot.py
 git diff --stat -- Fields
 ~~~
 
-**Next step.** Screen adaptive strength schedules with a bounded target confidence. Can a continuous record simulate the strongest one-step binary decision at a fixed time without changing the entire unread interference curve? Track peak versus total cost.
+**Next step.** Revisit the record probabilities themselves. Screen whether operationally indistinguishable preparations and calibrated definite-path responses fix the law of all monitoring histories. Check if local ensemble consistency can be justified without smuggling in the Born rule.

@@ -68,6 +68,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Can a smooth curve hide a deadline?](Fields/deadline.md)** Independent schedules can hide finite-time certainty at infinite cost. [Restarting a wave](Fields/deadline.png) can detect ordinary monitor memory even after a finite cap removes that certainty.
 
+**[Why spend more effort on difficult trials?](Fields/adaptive.md)** Matching the strongest single-probe decision with continuous monitoring costs a divergent average peak, even when total effort is finite. [Rate comparison](Fields/adaptive.png).
+
 **Start with [What can a shortest path explain?](PhaseGeometry.pdf)** The 12-page research note develops one possible mechanism, tests it on entangled pairs and compares two ways a hidden distance might affect timing. [Related work](RELATED_WORK.md) maps the results to published papers and preprints, including a probability-theory proof of the main converse.
 
 **[Does the geometry simplify the physics?](COMPARISON.md)** This review compares the shortest calculations for the same observable, counts the state coordinates and separates a fixed transfer per cycle from a photon-number measurement.
