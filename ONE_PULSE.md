@@ -229,6 +229,12 @@ All percentages below are conservative limits **if the stated tests pass**. They
 
 The numbers answer different questions. A lamp can pass the continuous clock test while drawing all its energy from a battery. The common unresolved question is why we can turn the phase of a small part of the receiver by a known amount. A genuine elapsed-time difference would have to belong to the receiver or a clock with mass. A vacuum light ray has zero proper time along its path.
 
+## 19. Can two floors of a building check what the receiver kept?
+
+Put the marked storage device upstairs and a known energy downstairs. Compare leaving both alone with exchanging their contents, waiting, and exchanging back. Each casing stays on its own floor. The upstairs clock runs slightly faster, so in principle the difference reveals which energy was upstairs.
+
+There is a catch. Where did the work to lift the greater energy come from? If a store pays for that difference, runs freely alongside both clocks and participates in the exact reversal, its phase cancels the signal. In [the worked example](Retention/proper.md), a 1.5% shortage gives nearly certain warning with externally phased pulses and no warning with the closed reversible exchange. Both calculations use the same height and wait. That makes the choice of control a physical part of the explanation.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

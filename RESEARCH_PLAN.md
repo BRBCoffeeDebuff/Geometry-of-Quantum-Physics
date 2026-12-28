@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 31G.** Screen proper-time interferometry, quantum clocks and local energy measurement. Can a real difference in elapsed proper time for a massive receiver implement the selective pad advance in 31E–F? Quantify the carrier, clock, mass, path, support and control phases, including what can be canceled by a matched reference. Compare an entire receiver with one physically isolated part. Check whether ordinary time dilation adds any explanation of the unit, and give an order-of-magnitude feasibility or impossibility test. Keep the vacuum light ray separate from the receiver worldlines.
+**Current assignment — Note 31H.** Screen relational clock measurements, energy conservation and distributed phase references. Specify a boundary readout of two registers with an explicit source of relative phase. Can an energy-conserving preparation and a different energy-conserving readout evade 31G with no external time standard? Separate a time-dependent choice of readout from a stationary device, derive what sets the observable frequency and quantify reference coherence, visibility and the cost of reuse. Test whether a reference with the same total energy but no accessible relative phase gives identical boundary data. Reassess the shortest route to a fixed action scale before extending the apparatus.
 
 ## Progress
 
@@ -147,8 +147,9 @@
 | [31D](Retention/escape.md) | Can one escape alarm check the marked pad? | An independent random choice can bound substantial retention under local conservation. A small loss remains invisible. |
 | [31E](Retention/advance.md) | How long should a clock advance the marked pad? | A 50-cycle upper limit is sharp for a uniform 1% check in one interrogation. A common clock can miss every loss. |
 | [31F](Retention/menu.md) | Can a finite set of clock times suffice? | Yes for the one-unit part. A half-period clock needs a latest setting at tick 99 for the ideal 1% check. |
-| [31G](#from-a-wave-to-a-detector-record) | Can physical proper time supply the local phase test? | Next |
-| [31H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [31G](Retention/proper.md) | Can proper time supply the local phase test? | Fixed carriers cancel. A work supply evolving with the pair can erase the entire signal. |
+| [31H](#from-a-wave-to-a-detector-record) | Which relative phase could a closed receiver read? | Next |
+| [31I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -419,7 +420,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 31F.** [The path and clock comparisons](ONE_PULSE.md#17-can-all-the-paths-arrive-while-the-meter-stays-dark) keep three things separate. For a known pulse, two delayed complex amplitudes, a relative phase and a detector gate predict the powers. Recording both exits gives an immediate sum rule. Monitoring only one adds a window or guard hypothesis. A fair selection between two complete escape channels is simpler than reconstructing a phase, but needs independent sites, no work source, a dark-response calibration and verified coverage. For the local clock the conventional calculation needs one two-state reference, a specified relative time generator, control of the reference frequency and phases, and two flag bits plus an alarm. The semicircle removes an arbitrary timing distribution. It does not remove the quantum postulates, the independent field measurement for joint claims, or the requirement of a local control. No physical parameter was fitted. Neither the number of controls nor the predictive reach improves on quantum optics. Keep the geometry as a guide to measurement design. The next step must address where the physical generator comes from.
 
-**Next assignment, 31G.** Screen proper-time interferometry, quantum clocks and local energy measurement. Can a real difference in elapsed proper time for a massive receiver implement the selective pad advance in 31E–F? Quantify the carrier, clock, mass, path, support and control phases, including what can be canceled by a matched reference. Compare an entire receiver with one physically isolated part. Check whether ordinary time dilation adds any explanation of the unit, and give an order-of-magnitude feasibility or impossibility test. Keep the vacuum light ray separate from the receiver worldlines.
+**Ninetieth decision, 28 December 2026.** [Comparing elapsed times](Retention/proper.md) can probe an internal energy difference with an external phase standard. In a closed exchange that commutes with the hold, an exact joint inverse removes the signal. Ordinary clock geometry explains the subtraction. The work source and the energy-to-phase law remain physical inputs.
+
+**Next assignment, 31H.** Screen relational clock measurements, energy conservation and distributed phase references. Specify a boundary readout of two registers with an explicit source of relative phase. Can an energy-conserving preparation and a different energy-conserving readout evade 31G with no external time standard? Separate a time-dependent choice of readout from a stationary device, derive what sets the observable frequency and quantify reference coherence, visibility and the cost of reuse. Test whether a reference with the same total energy but no accessible relative phase gives identical boundary data. Reassess the shortest route to a fixed action scale before extending the apparatus.
 
 ## Define what light could minimize
 
@@ -798,6 +801,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[31E · Local time](Retention/advance.md)** applies a known sign extremum to the smallest detectable energy error. It requires control of one local generator. Advancing the whole system has a different physical meaning.
 
 **[31F · A finite clock menu](Retention/menu.md)** uses the known single-energy sector to make a finite set of probes sufficient for a joint claim. No finite menu alone certifies the full distribution of an unconstrained spectrum.
+
+**[31G · Two clocks and a hidden third one](Retention/proper.md)** A supported material receiver can gain differential proper time. Stationary carriers cancel, but the work supply can cancel the internal phase too. A literal inverse in the energy-conserving model fails for every wait.
 
 ## Decide what survives
 
