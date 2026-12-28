@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 29E.** Screen local Weyl relations, analytic vectors and uniqueness of characteristic functions. Can an independently measured property of a reference wave extend perfect local order fringes to the full control plane? Test the cost of small errors and whether the extra premise is circular.
+**Current assignment — Note 29F.** Screen coherent subtraction, multi-arm interferometry, holographic mode projections and linear combinations of unitary operations. Can a direct measurement of the residual replace the expensive reconstruction in [29E](LoopPhase/reach.md)? Count the reference, branch phases, losses and alignment. Compare to improved separate overlap estimates for the same confidence target, then reassess what these tests explain about one deposit.
 
 ## Progress
 
@@ -93,8 +93,9 @@
 | [29B](LoopPhase/clock.md) | Can a clock check an energy reading on the same trial? | A binary alarm measures the wrong-label rate on phase-randomized inputs. Coherence breaks the identity. |
 | [29C](LoopPhase/coherent.md) | How much does keeping the phase change the answer? | Sharp error bounds depend on the number of labels. A third report changes even the two-level case. |
 | [29D](LoopPhase/order.md) | Can the area law be inferred from one wave? | Yes for continuous additive unitary controls with perfect contrast everywhere. Integer steps can completely miss a ripple. |
-| [29E](#from-a-wave-to-a-detector-record) | Can a bounded scan suffice for a specified reference? | Next |
-| [29F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [29E](LoopPhase/reach.md) | What does the closest combination of earlier waves predict? | Its squared mismatch is the sharp upper limit on the next dark fraction after perfect finite calibration. Every smaller value is possible. |
+| [29F](#from-a-wave-to-a-detector-record) | Can a boundary measurement test the distance directly? | Next |
+| [29G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -227,7 +228,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Thirty-fifth decision, 28 December 2026.** [One-input phase test](LoopPhase/order.md) recovers the displacement law on the generated space. A bounded continuous scan still admits exact counterexamples. Keep the finite path error bound.
 
-**Next assignment, 29E.** Screen local Weyl relations, analytic vectors and uniqueness of characteristic functions. Can an independently measured property of a reference wave extend perfect local order fringes to the full control plane? Test the cost of small errors and whether the extra premise is circular.
+**Thirty-sixth decision, 28 December 2026.** [Finite distance bound](LoopPhase/reach.md) returns to minimization. Three half steps with Gaussian overlaps allow 0 to 4.5923% dark at the fourth. Calibration of separate overlaps dominated the conservative trial cost. Keep the exact finite result and reject uniform extrapolation from noisy local scans.
+
+**Simplicity check after 29E.** One area slope replaces a model of every pulse when the group and visibility assumptions are given. A finite distance calculation compresses an unknown apparatus to a few overlaps. Neither explanation improves on ordinary wave mechanics for a specified device. The energy calibration still needs a separate balance, a trusted clock and a rule for the readings. The next useful boundary experiment has to reduce the actual cost of learning something. After this comparison return to the origin of one transfer.
+
+**Next assignment, 29F.** Screen coherent subtraction, multi-arm interferometry, holographic mode projections and linear combinations of unitary operations. Can a direct measurement of the residual replace the expensive reconstruction in [29E](LoopPhase/reach.md)? Count the reference, branch phases, losses and alignment. Compare to improved separate overlap estimates for the same confidence target, then reassess what these tests explain about one deposit.
 
 ## Define what light could minimize
 
@@ -498,6 +503,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[29C · Coherent check](LoopPhase/coherent.md)** The [two-vector proof](LoopPhase/coherent-proof.md) gives sharp ranges for a meter with or without extra labels. It also shows when a coherent probe requires too much precision.
 
 **[29D · One prepared wave](LoopPhase/order.md)** · A loop returning two overlapping waves cannot give them different phases. This forces a single area slope from perfect order contrast with additive axes. An integer grid alone lets a periodic distortion pass.
+
+**[29E · A distance with an operational meaning](LoopPhase/reach.md)** · The smallest squared error in combining earlier shifted waves is exactly the greatest possible next dark probability. Perfect local fringes extend globally with analytic return amplitudes, while arbitrarily close local agreement need not extrapolate uniformly.
 
 ## Decide what survives
 
