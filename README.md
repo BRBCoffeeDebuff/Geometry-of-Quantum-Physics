@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [How fine must the clock be?](Absorption/comb.md) · Comparing nearly mirrored colors can survive an unknown phase. The number of occupied clock energies needed for a fixed advantage grows in proportion to the phase uncertainty. Most pulses still go unanswered.
+**Current finding** · [Two lamps can hide many states](Absorption/room.md) · Uncertainty in the glass can force a receiver to retain more internal alternatives behind the same two labels. Even an unrestricted initial clock in the energy budget cannot remove that cost.
 
 | Read the absorption studies | What to look for |
 |---|---|
@@ -17,6 +17,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [30G · Do rounded spectral edges still require a continuous clock component?](Absorption/roll.md) | No. At fixed orthogonal delay a full raised cosine needs exactly three energies in the tested range. |
 | [30H · Can the surface read arrival time without knowing the dispersion?](Absorption/chirp.md) | Mirrored frequency offsets can reject an even phase. A purely discrete clock cannot guarantee zero mistakes over an interval and still answer. |
 | [30I · Can a finite clock cope with unknown dispersion?](Absorption/comb.md) | Yes, with some errors. A fixed advantage costs linearly many occupied energies as uncertainty grows. |
+| [30J · How many hidden states must two lamps retain?](Absorption/room.md) | A fixed timing advantage costs increasing numbers of accepted states even with an arbitrary clock in the same energy span. |
 
 | Read the phase and energy studies | What to look for |
 |---|---|

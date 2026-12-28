@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 30J.** Screen output multiplicity, time and bandwidth concentration, dispersion and stationary absorption. Can a detector with only two nondegenerate accepted outputs at each total keep a fixed time advantage as the unknown phase range grows? Count the required unresolved directions independently of the incident clock. Handle the stationary point at the carrier and distinguish a rank constraint from a finite response time.
+**Current assignment — Note 30K.** Screen time and bandwidth concentration, energy partition and detector resolution. Relax the exact payment to a narrow energy interval with only one residual state per split. Can that interval replace all extra storage? Test how the answer changes with a bound on the relative time spread conjugate to the energy split. Keep that spread separate from the observed arrival delay.
 
 ## Progress
 
@@ -124,8 +124,9 @@
 | [30G](Absorption/roll.md) | Do rounded spectral edges still require a continuous clock component? | No. At fixed orthogonal delay a full raised cosine needs exactly three energies in the tested range. |
 | [30H](Absorption/chirp.md) | Can the surface read arrival time without knowing the dispersion? | Mirrored frequency offsets can reject an even phase. A purely discrete clock cannot guarantee zero mistakes over an interval and still answer. |
 | [30I](Absorption/comb.md) | Can a finite clock cope with unknown dispersion? | Yes, with some errors. A fixed advantage costs linearly many occupied energies as uncertainty grows. |
-| [30J](#from-a-wave-to-a-detector-record) | How many hidden states must two lamps retain? | Next |
-| [30K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [30J](Absorption/room.md) | How many hidden states must two lamps retain? | A fixed timing advantage costs increasing numbers of accepted states even with an arbitrary clock in the same energy span. |
+| [30K](#from-a-wave-to-a-detector-record) | Can a narrow spread in payment hide all the missing states? | Next |
+| [30L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -340,7 +341,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 30I.** [Mirrored colors](ONE_PULSE.md#10-compare-the-colors-the-glass-treats-alike) reduce the dispersion calculation to a difference of two squares. Two complex amplitudes and a relative phase suffice within each comparison. The flat and rounded pulses cost different bandwidths. The finite design fixes all n amplitudes and n minus one relative phases, with one specified span and no free parameters fitted to outcomes. Its three recorded frequencies have two independent probabilities. Predicting them requires a supplied spectrum, delay, phase law, clock, conserving interaction, meter readout and probability rule. Ordinary quantum mechanics uses those same inputs. Geometry helps choose a comparison. It still does not produce an energy scale or decide which lamp actually lights.
 
-**Next assignment, 30J.** Screen output multiplicity, time and bandwidth concentration, dispersion and stationary absorption. Can a detector with only two nondegenerate accepted outputs at each total keep a fixed time advantage as the unknown phase range grows? Count the required unresolved directions independently of the incident clock. Handle the stationary point at the carrier and distinguish a rank constraint from a finite response time.
+**Sixty-seventh decision, 28 December 2026.** [Two lamps](Absorption/room.md) fix a public label count. The rank of the accepted output space is a separate resource. A bound uniform over input clocks forces this rank to grow with dispersion uncertainty, even when no effort is made to reconstruct the incoming pulse.
+
+**Next assignment, 30K.** Screen time and bandwidth concentration, energy partition and detector resolution. Relax the exact payment to a narrow energy interval with only one residual state per split. Can that interval replace all extra storage? Test how the answer changes with a bound on the relative time spread conjugate to the energy split. Keep that spread separate from the observed arrival delay.
 
 ## Define what light could minimize
 
@@ -673,6 +676,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[30H · An unknown path](Absorption/chirp.md)** distinguishes a reference with real energy density from a countable spectrum under an ideal zero-error guarantee. The finite experiment can only test specific reference restrictions. Ordinary coherent interference accounts for the even-phase cancellation.
 
 **[30I · A finite clock](Absorption/comb.md)** separates the number of initially occupied energies from their span. A wider uncertainty in spectral phase costs finer energy spacing when a fixed advantage is required. The construction also uses hidden output states.
+
+**[30J · Unobserved states](Absorption/room.md)** counts the directions behind a label at the same total energy, including environmental states. A rank limit and a restriction to a few initial clock energies lead to independent tests. Neither singles out a quantum of action.
 
 ## Decide what survives
 
