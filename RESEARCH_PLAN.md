@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 31Y.** Screen controlled thinning, photon counting and correlations measured with random time masks. Can the difference between blocking whole bins and spreading the same loss uniformly isolate multiple excitations sharing one recorded time? Seek the sharpest unconditional bound or show what a classical pulse can imitate. Include detector saturation, common losses, arbitrary input states and tests with no upper photon-number cutoff.
+**Current assignment — Note 31Z.** Screen nonclassicality tests using attenuation and random shutter patterns. Find the full pair of quiet rates possible for mixtures of coherent pulses with arbitrary brightness and shape. Test whether a different response law for a continuous wave survives the same comparison.
 
 ## Progress
 
@@ -165,8 +165,9 @@
 | [31V](Retention/tail.md) | Does silence preserve the rest of the wave? | Timing alone cannot tell. With eight perfect slots, one coherent return of 99% certifies at least 96.03% for every late packet. |
 | [31W](Retention/loss.md) | Can the phase check survive unequal losses? | Yes. The worst case concentrates phase error in the two weakest slots. Wrong-slot returns require a separate allowance. |
 | [31X](Retention/void.md) | Can silent intervals force a single mark? | A gap in possible silence rates forces one distinct time under a restart hypothesis. A bundle or a saturated counter can look identical. |
-| [31Y](#from-a-wave-to-a-detector-record) | Can a time mask expose two excitations at one recorded time? | Next |
-| [31Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [31Y](Retention/mask.md) | Can one counter expose a shared slot? | Two ways of dimming give sharp bounds under calibrated loss. A laser also gives an excess. |
+| [31Z](#from-a-wave-to-a-detector-record) | Can classical light match both rates? | Next |
+| [32A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -479,7 +480,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **One hundred and seventh decision, 28 December 2026.** [Quiet intervals](Retention/void.md) make the number of distinct times a consequence of a void law under moving cuts. A single fixed origin fails, and even the complete time law leaves unresolved multiplicity. Keep the circle as a way to compare records.
 
-**Next assignment, 31Y.** Screen controlled thinning, photon counting and correlations measured with random time masks. Can the difference between blocking whole bins and spreading the same loss uniformly isolate multiple excitations sharing one recorded time? Seek the sharpest unconditional bound or show what a classical pulse can imitate. Include detector saturation, common losses, arbitrary input states and tests with no upper photon-number cutoff.
+**One hundred and eighth decision, 28 December 2026.** [The shutter comparison](Retention/mask.md) separates sharing a slot from occupying two distinct slots under ordinary photodetection. Correlated masks can turn separation into an apparent pair.
+
+**Next assignment, 31Z.** Screen nonclassicality tests using attenuation and random shutter patterns. Find the full pair of quiet rates possible for mixtures of coherent pulses with arbitrary brightness and shape. Test whether a different response law for a continuous wave survives the same comparison.
 
 ## Define what light could minimize
 
@@ -894,6 +897,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[31W · Unequal losses](Retention/loss.md)** Two unequal arrows yield the sharp all-input guarantee, including arbitrary unobserved tags. Losing light entirely and returning it in the wrong time slot have different implications. This is a conditional channel calculation. The existence of a single incident excitation is still a premise.
 
 **[31X · Distinct times](Retention/void.md)** One report need not be assumed for the timing calculation when a strong quiet-interval restart holds at every cut. This identifies an occupied location. It leaves the number and size of its payments open. A finite window can certify only clustering without a spacing premise.
+
+**[31Y · Hidden pairs](Retention/mask.md)** A common slot switch makes two photons succeed or fail together at the shutter. Exact extrema include very bright pulses and need no upper number cutoff. In four slots with 80% efficiency, a slot containing a pair guarantees about 6.16 percentage points of expected contrast at the optimal shutter probability. Photodetection remains an assumption.
 
 ## Decide what survives
 
