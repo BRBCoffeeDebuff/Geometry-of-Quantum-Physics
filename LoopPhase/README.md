@@ -34,3 +34,13 @@ Run <code>python3 -B LoopPhase/loop.py</code> and <code>python3 -B LoopPhase/loo
 Hofmann (4)–(7) and Guerlin et al. (1) supply the feedback and the conditional cosine. At random angles, twice the alarm probability equals the dephased integer disagreement even for a destructive device. The exact half-turn average needs continuous times or a bounded range with a finite quadrature. Four choices cover errors of 1 to 7. With bias at most .005 use 290 trials and reject at eight alarms for the stated 1% null. A coherent three-level example gives an impossible error estimate above 100%. Next find the sharp conclusion that survives without dephasing.
 
 Run <code>python3 -B LoopPhase/clock.py</code> and <code>python3 -B LoopPhase/clock_plot.py</code>. Simulation seed 2912026. Quadrature order 16 and 96 against joint-state evolution with absolute tolerance $10^{-9}$. Isolated replay reproduced eight tables and two figures.
+
+## 29C · The coherent range
+
+28 December 2026 UTC · [Source 143d360](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/143d3608ebebc22d899611b3c8b48f04f96a4017) · [Frozen comparison 36d821c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/36d821c72333b91bf6ff139c2462ee6f9954ca23) · [Closest result and search log](coherent-protocol.md) · [Finding, derivation and test](coherent.md) · [Data](coherent-data.csv) · [Solver](coherent.py) · [Plot](coherent_plot.py)
+
+[Sharp proof](coherent-proof.md) · [Attained boundaries](coherent-range.csv) · [Trial costs](coherent-cost.csv) · [Optional independent optimization](coherent_sdp.py)
+
+Ozawa Theorem 7.3 covers perfect state-dependent correlation. The ordered overlap is known. For one rotating probe branch the exact range of sequential error now includes arbitrary effects, degenerate clock levels and extra labels. Three input and output levels with 25% alarms allow 33⅓% to 75% wrong on the sequential test. At bias .005 the proposed 1% versus 10% test needs 4,000 trials with the specified thresholds, compared to 290 for the chosen randomized design. Retain the coherent test for phase sensitivity. Next inspect whether the underlying translation algebra had to be assumed.
+
+Run <code>python3 -B LoopPhase/coherent.py</code> and <code>python3 -B LoopPhase/coherent_plot.py</code>. Seed 291203. Direct tolerance $10^{-9}$ and isolated replay of 11 tables and three figures. For the optional verification add CVXPY 1.7.5, Clarabel 0.11.1 and SCS 3.4.0 in a separate environment. Run <code>python3 -B LoopPhase/coherent_sdp.py</code> and repeat with <code>--solver SCS</code>. The solver tolerance against analytical endpoints is $10^{-6}$.

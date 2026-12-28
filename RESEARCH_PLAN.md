@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 29C.** Use the [feedback screen](LoopPhase/clock-protocol.md) and check for sharp bounds relating an ordered overlap to sequential agreement. With coherent input and a full random turn, characterize the possible ordinary dephased error rates for one observed alarm probability. Try arbitrary finite dimension, degenerate levels, labels outside the input support and a sharpness example. Compare direct joint evolution and a positive measurement optimization.
+**Current assignment — Note 29D.** Screen state-dependent Weyl relations, cyclic representations, commutator loops and robust inference. Suppose two real families of pushes each add exactly along their own axis. Only one reference state is available. Can fringes of all rectangular loops force the full displacement law on the accessible span? Quantify finite-word error, identify what a finite grid misses and state what is still assumed before using the [29A area ruler](LoopPhase/loop.md).
 
 ## Progress
 
@@ -91,8 +91,9 @@
 | [28J](Recoil/sweep.md) | Can the sweep hide a phase and certify it with this analyzer? | No. The score stays below −.010 even without requiring pair invisibility. |
 | [29A](LoopPhase/loop.md) | Does a closed loop fix one energy step? | Only with a calibrated mean law and a sharp meter on the accessible clock states. |
 | [29B](LoopPhase/clock.md) | Can a clock check an energy reading on the same trial? | A binary alarm measures the wrong-label rate on phase-randomized inputs. Coherence breaks the identity. |
-| [29C](#from-a-wave-to-a-detector-record) | What can the clock certify without dephasing the input? | Next |
-| [29D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [29C](LoopPhase/coherent.md) | How much does keeping the phase change the answer? | Sharp error bounds depend on the number of labels. A third report changes even the two-level case. |
+| [29D](#from-a-wave-to-a-detector-record) | Does testing loops on one reference determine the full wave algebra? | Next |
+| [29E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -221,7 +222,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Thirty-third decision, 28 December 2026.** [A random rotation and feedback](LoopPhase/clock.md) catch a meter that reproduces the entire required histogram on unrelated trials. The test assumes a trusted clock. The phase-randomized ensemble has an exact disagreement rate. Keeping the phase can invalidate that interpretation.
 
-**Next assignment, 29C.** Use the [feedback screen](LoopPhase/clock-protocol.md) and check for sharp bounds relating an ordered overlap to sequential agreement. With coherent input and a full random turn, characterize the possible ordinary dephased error rates for one observed alarm probability. Try arbitrary finite dimension, degenerate levels, labels outside the input support and a sharpness example. Compare direct joint evolution and a positive measurement optimization.
+**Thirty-fourth decision, 28 December 2026.** [Coherent meter tests](LoopPhase/coherent.md) give a projection where a sequential experiment measures a squared length. The exact possible errors explain why phase randomization is preferable for testing label assignments. A common clock and a probability rule are still needed.
+
+**Next assignment, 29D.** Screen state-dependent Weyl relations, cyclic representations, commutator loops and robust inference. Suppose two real families of pushes each add exactly along their own axis. Only one reference state is available. Can fringes of all rectangular loops force the full displacement law on the accessible span? Quantify finite-word error, identify what a finite grid misses and state what is still assumed before using the [29A area ruler](LoopPhase/loop.md).
 
 ## Define what light could minimize
 
@@ -488,6 +491,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[29A · Energy and area](LoopPhase/loop.md)** A geometric calibration survives unequal controls and fails as a derivation of individual readings. The [proof](LoopPhase/loop-proof.md) distinguishes the prepared subspace from the full apparatus.
 
 **[29B · Checking the record](LoopPhase/clock.md)** A binary check of the current trial can expose wrong assignments even when every histogram agrees. It retains the assumption of a faithful reference rotation and says nothing by itself about a permanent energy deposit.
+
+**[29C · Coherent check](LoopPhase/coherent.md)** The [two-vector proof](LoopPhase/coherent-proof.md) gives sharp ranges for a meter with or without extra labels. It also shows when a coherent probe requires too much precision.
 
 ## Decide what survives
 
