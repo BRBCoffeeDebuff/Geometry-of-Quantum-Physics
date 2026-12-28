@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A shutter and a counter](Retention/mask.md) Two ways of dimming a pulse can bound the fraction with two photons sharing a slot, given calibrated photodetection. A laser also gives a positive signal.
+**Current finding** · [Two quiet rates](Retention/region.md) In a four-slot test a single photon lies 1.23 percentage points outside the classical region for Poisson photodetection. A continuous field with a random threshold fits both rates. This is a prediction, with no laboratory data.
 
 | Read the retention studies | What to look for |
 |---|---|
@@ -33,6 +33,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [31W · Can the phase check survive unequal losses?](Retention/loss.md) | Yes. The worst case concentrates phase error in the two weakest slots. Wrong-slot returns require a separate allowance. |
 | [31X · Can silent intervals force a single mark?](Retention/void.md) | A gap in possible silence rates forces one distinct time under a restart hypothesis. A bundle or a saturated counter can look identical. |
 | [31Y · Can one counter expose a shared slot?](Retention/mask.md) | Two ways of dimming give sharp bounds under calibrated loss. A laser also gives an excess. |
+| [31Z · Do classical waves fit both quiet rates?](Retention/region.md) | The exact region excludes the single-photon example under Poisson detection. A threshold counter restores agreement. |
 
 | Read the absorption studies | What to look for |
 |---|---|

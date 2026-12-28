@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 31Z.** Screen nonclassicality tests using attenuation and random shutter patterns. Find the full pair of quiet rates possible for mixtures of coherent pulses with arbitrary brightness and shape. Test whether a different response law for a continuous wave survives the same comparison.
+**Current assignment — Note 32A.** Screen divisibility of receiver response, classical photodetection, anticorrelation and coincidence tests. Does a geometry unchanged by subdividing a recording surface force an exponential quiet probability? Test independent parts, a shared threshold and a fixed-action source under the same division. Derive a finite, observable bound or show what remains invisible.
 
 ## Progress
 
@@ -166,8 +166,9 @@
 | [31W](Retention/loss.md) | Can the phase check survive unequal losses? | Yes. The worst case concentrates phase error in the two weakest slots. Wrong-slot returns require a separate allowance. |
 | [31X](Retention/void.md) | Can silent intervals force a single mark? | A gap in possible silence rates forces one distinct time under a restart hypothesis. A bundle or a saturated counter can look identical. |
 | [31Y](Retention/mask.md) | Can one counter expose a shared slot? | Two ways of dimming give sharp bounds under calibrated loss. A laser also gives an excess. |
-| [31Z](#from-a-wave-to-a-detector-record) | Can classical light match both rates? | Next |
-| [32A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [31Z](Retention/region.md) | Do classical waves fit both quiet rates? | The exact region excludes the single-photon example under Poisson detection. A threshold counter restores agreement. |
+| [32A](#from-a-wave-to-a-detector-record) | What does subdividing the receiver force? | Next |
+| [32B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -482,7 +483,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **One hundred and eighth decision, 28 December 2026.** [The shutter comparison](Retention/mask.md) separates sharing a slot from occupying two distinct slots under ordinary photodetection. Correlated masks can turn separation into an apparent pair.
 
-**Next assignment, 31Z.** Screen nonclassicality tests using attenuation and random shutter patterns. Find the full pair of quiet rates possible for mixtures of coherent pulses with arbitrary brightness and shape. Test whether a different response law for a continuous wave survives the same comparison.
+**One hundred and ninth decision, 28 December 2026.** [The two quiet rates](Retention/region.md) separate a single-photon example from every fluctuating classical field with the same Poisson detector. A random threshold reproduces both by changing the readout. Move from fitting a detector to testing composition of adjacent recording regions.
+
+**Simplicity check after 31Z.** The drawings of unequal arrows, gaps on a circle and possible pairs of rates all remove nuisance variables. One single count of distinct times followed from a restart rule, while one unit of action did not. The conventional generating function and the standard convex hull method remain the shortest calculations. An extra time coordinate has supplied no predictive gain. Test the composition of the receiver before adding any geometry.
+
+**Next assignment, 32A.** Screen divisibility of receiver response, classical photodetection, anticorrelation and coincidence tests. Does a geometry unchanged by subdividing a recording surface force an exponential quiet probability? Test independent parts, a shared threshold and a fixed-action source under the same division. Derive a finite, observable bound or show what remains invisible.
 
 ## Define what light could minimize
 
@@ -899,6 +904,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[31X · Distinct times](Retention/void.md)** One report need not be assumed for the timing calculation when a strong quiet-interval restart holds at every cut. This identifies an occupied location. It leaves the number and size of its payments open. A finite window can certify only clustering without a spacing premise.
 
 **[31Y · Hidden pairs](Retention/mask.md)** A common slot switch makes two photons succeed or fail together at the shutter. Exact extrema include very bright pulses and need no upper number cutoff. In four slots with 80% efficiency, a slot containing a pair guarantees about 6.16 percentage points of expected contrast at the optimal shutter probability. Photodetection remains an assumption.
+
+**[31Z · The classical region](Retention/region.md)** Keep both quiet probabilities. Averaging classical sources fills a convex region whose lower edge sometimes requires a straight segment. The test assumes the response law and survives arbitrary classical brightness fluctuations. A continuous pulse with a random threshold fits the same two readings.
 
 ## Decide what survives
 

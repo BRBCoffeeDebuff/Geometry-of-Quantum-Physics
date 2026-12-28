@@ -323,6 +323,28 @@ A [single coherent test](Retention/tail.md) helps. Check each late slot separate
 
 This geometry answers a specific question within ordinary quantum mechanics. If the apparatus can lose photons, missing signals complicate the test. In our trial design a loss of just one in ten thousand already prevents a conclusion.
 
+## 32. What if the arrows have different lengths?
+
+A photon may never come back. Suppose returns to four separate time slots occur on 36%, 49%, 64% and 81% of launches. A pulse spread evenly over all slots passes its matched test on 45% of launches. If no light ever comes back at the wrong time, [every pulse](Retention/loss.md) passes its own test at least 23.59% of the time. This includes every missing launch.
+
+The arrows now have lengths .6, .7, .8 and .9. The two shortest can almost cancel one another. The longer ones can help preserve the average. Replacing all four lengths by one average can give a false guarantee. Placing even a little light in the wrong slot changes the interference and must be checked separately.
+
+## 33. Count times by looking at empty space
+
+Lay all the marks from a single run around a circle, measuring the distance along it by the pulse's accumulated weight. Pick a random starting point. A long empty arc can fit inside a large gap between marks. Counting the ways it can fit gives [a surprising restriction](Retention/void.md).
+
+Suppose that after finding the first half empty, silence through any fraction of what remains has the same probability as for that fraction of a fresh circle. If the first half is empty more than a quarter of the time but less than always, it must be empty exactly half the time. Each run has one distinct recorded position. This is a strong assumption about restart. Two simultaneous arrivals still leave one position.
+
+## 34. Give two arrivals separate chances
+
+Close a shutter at random for 80% of time slots. In a separate experiment reduce the power by 80% throughout. A photon pair in one slot is blocked together by the shutter. A partly transmitting mirror can separate the two. For two photons in separate slots, each gets its own shutter decision. Under calibrated photodetection [the difference in quiet rates](Retention/mask.md) bounds how often some slot contains a pair, even when the counter falls silent after its first report.
+
+## 35. Change one assumption about the counter
+
+If a classical field gives independent chances to trigger a counter, silence falls exponentially with exposure. Every possible classical brightness pattern gives two quiet rates. Mixing patterns draws straight lines between those points. This [shaded region](Retention/region.md) puts an 85.23% lower limit on shutter silence given 84% silence after uniform dimming in four slots. A single photon predicts 84% for both.
+
+Now change the detector. Let a full pulse reach a uniformly random firing threshold, and a fifth of a pulse reach it one time in five. Send a full pulse on 80% of launches. We have both 84% rates again. Resolving this ambiguity means testing what the detector does, including how different pieces of a recording surface work together.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
