@@ -201,6 +201,8 @@ For the 27X array and fixed output phases at a logical sign gate, all independen
 
 **Full replay through 27Y · 28 December 2026 UTC.** [Source bf306b8](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/bf306b8c6519dbd52823a4a21f85196e5d182c84) reproduced 151 tables and 25 figures byte for byte in a disposable directory. Independent staged replay of the newest study passed. The four original routing digests, 179,200 joint rows, 24 summaries, 36 canonical cases, enclosures, controls and links passed.
 
+**Full replay through 27Z · 28 December 2026 UTC.** [Source 989373f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/989373fceb1d99e2d3d4fe221b54646bc1a2fc48) reproduced 157 tables and 26 figures byte for byte in a disposable directory. Independent staged replay of the newest study passed. The four original routing digests, 179,200 joint rows, 24 summaries, 36 canonical cases, enclosures, controls and links passed.
+
 ## Reproduction
 
 For a check without modifying any results, use Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 and Matplotlib 3.10.8. Run the [verifier](verify.py) from the repository root. It copies only Python sources to a temporary folder and compares SHA-256 digests of all generated CSV and PNG files. File hashes may vary on other systems, particularly with different fonts or numerical libraries.
