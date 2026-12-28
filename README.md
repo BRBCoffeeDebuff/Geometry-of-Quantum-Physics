@@ -9,6 +9,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | Read the phase and energy studies | What to look for |
 |---|---|
 | [29A · Does a closed loop fix one energy step?](LoopPhase/loop.md) | Only with a calibrated mean law and a sharp meter on the accessible clock states. |
+| [29B · Can a clock check an energy reading on the same trial?](LoopPhase/clock.md) | A binary alarm measures the wrong-label rate on phase-randomized inputs. Coherence breaks the identity. |
 
 | Read the receiver studies | What to look for |
 |---|---|

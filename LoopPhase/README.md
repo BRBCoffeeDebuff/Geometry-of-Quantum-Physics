@@ -24,3 +24,13 @@ python3 -B LoopPhase/verify.py
 The regular representation theorem (Dereziński, Theorem 4) and the one-plane Williamson reduction are prior work. A measured area and the determinant of a mean energy ellipse give a coordinate-independent candidate energy. Sharp readings confined to the prepared clock space and a full quadratic mean law force exactly this spacing. A classical phase connection, a hidden two-state meter and a sharp nonlinear calibration reproduce different subsets of the data. They defeat stronger claims. Neither the action scale nor one physical record was derived. A separate cosine reading would distinguish the three named models in 49 independent trials under the stated tight calibration. Next screen a joint clock and energy measurement that can bound mismatches with no sharpness premise.
 
 Run <code>python3 -B LoopPhase/loop.py</code> and <code>python3 -B LoopPhase/loop_plot.py</code>. No random sampling. Nominal tolerance $10^{-9}$. Isolated replay reproduced four tables and one figure.
+
+## 29B · Check the answer on the same trial
+
+28 December 2026 UTC · [Source 42b386f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/42b386f955d6c0db9f470715d4176d39fa254271) · [Frozen comparison 7dfeeeb](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/7dfeeeb70138f8b5d6cd167fcbbd4e9aefcba4c0) · [Closest result and search log](clock-protocol.md) · [Finding, derivation and test](clock.md) · [Data](clock-data.csv) · [Solver](clock.py) · [Plot](clock_plot.py)
+
+[Continuous score and trial data](clock-data.csv) · [Sampling](clock-sample.csv) · [Timing grid](clock-grid.csv) · [Rate error](clock-rate.csv)
+
+Hofmann (4)–(7) and Guerlin et al. (1) supply the feedback and the conditional cosine. At random angles, twice the alarm probability equals the dephased integer disagreement even for a destructive device. The exact half-turn average needs continuous times or a bounded range with a finite quadrature. Four choices cover errors of 1 to 7. With bias at most .005 use 290 trials and reject at eight alarms for the stated 1% null. A coherent three-level example gives an impossible error estimate above 100%. Next find the sharp conclusion that survives without dephasing.
+
+Run <code>python3 -B LoopPhase/clock.py</code> and <code>python3 -B LoopPhase/clock_plot.py</code>. Simulation seed 2912026. Quadrature order 16 and 96 against joint-state evolution with absolute tolerance $10^{-9}$. Isolated replay reproduced eight tables and two figures.

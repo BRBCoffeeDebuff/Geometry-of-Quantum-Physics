@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 29B.** Screen energy characteristic functions, Ramsey interferometry, quantum nondemolition measurements, covariant clocks and verification of energy meters. Can a random clock rotation checked against the energy actually recorded on the same trial bound the fraction of wrong step assignments? Keep arbitrary noise and hidden levels within a stated domain. Avoid a second calibrated energy ruler or a sharpness premise. Look for aliases, back action and a finite-resolution bound.
+**Current assignment — Note 29C.** Use the [feedback screen](LoopPhase/clock-protocol.md) and check for sharp bounds relating an ordered overlap to sequential agreement. With coherent input and a full random turn, characterize the possible ordinary dephased error rates for one observed alarm probability. Try arbitrary finite dimension, degenerate levels, labels outside the input support and a sharpness example. Compare direct joint evolution and a positive measurement optimization.
 
 ## Progress
 
@@ -90,8 +90,9 @@
 | [28I](Recoil/hidden.md) | Can the actual pulses hide a phase from every pair? | Yes for resonant oscillators. One extra bit recovers a fringe invisible to every pair. |
 | [28J](Recoil/sweep.md) | Can the sweep hide a phase and certify it with this analyzer? | No. The score stays below −.010 even without requiring pair invisibility. |
 | [29A](LoopPhase/loop.md) | Does a closed loop fix one energy step? | Only with a calibrated mean law and a sharp meter on the accessible clock states. |
-| [29B](#from-a-wave-to-a-detector-record) | Can a clock check an energy reading on the same trial? | Next |
-| [29C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [29B](LoopPhase/clock.md) | Can a clock check an energy reading on the same trial? | A binary alarm measures the wrong-label rate on phase-randomized inputs. Coherence breaks the identity. |
+| [29C](#from-a-wave-to-a-detector-record) | What can the clock certify without dephasing the input? | Next |
+| [29D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -218,7 +219,9 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Thirty-second decision, 28 December 2026.** [An area and an energy ellipse](LoopPhase/loop.md) yield a coordinate-independent candidate spacing. A clock ground state and regular quantum displacements supply the familiar ladder. Even a repeating meter can give only even readings and match all the means. The missing assumption is whether an individual reading is the clock energy.
 
-**Next assignment, 29B.** Screen energy characteristic functions, Ramsey interferometry, quantum nondemolition measurements, covariant clocks and verification of energy meters. Can a random clock rotation checked against the energy actually recorded on the same trial bound the fraction of wrong step assignments? Keep arbitrary noise and hidden levels within a stated domain. Avoid a second calibrated energy ruler or a sharpness premise. Look for aliases, back action and a finite-resolution bound.
+**Thirty-third decision, 28 December 2026.** [A random rotation and feedback](LoopPhase/clock.md) catch a meter that reproduces the entire required histogram on unrelated trials. The test assumes a trusted clock. The phase-randomized ensemble has an exact disagreement rate. Keeping the phase can invalidate that interpretation.
+
+**Next assignment, 29C.** Use the [feedback screen](LoopPhase/clock-protocol.md) and check for sharp bounds relating an ordered overlap to sequential agreement. With coherent input and a full random turn, characterize the possible ordinary dephased error rates for one observed alarm probability. Try arbitrary finite dimension, degenerate levels, labels outside the input support and a sharpness example. Compare direct joint evolution and a positive measurement optimization.
 
 ## Define what light could minimize
 
@@ -483,6 +486,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[28J · The sweep defeats this analyzer](Recoil/sweep.md)** First the [pair comparison](Recoil/sweep-pairs.md) excluded exact cancellation with a positive score. A [stronger calculation](Recoil/sweep-proof.md) excludes a positive score on this sweep altogether. The pulse shape and the detector both matter.
 
 **[29A · Energy and area](LoopPhase/loop.md)** A geometric calibration survives unequal controls and fails as a derivation of individual readings. The [proof](LoopPhase/loop-proof.md) distinguishes the prepared subspace from the full apparatus.
+
+**[29B · Checking the record](LoopPhase/clock.md)** A binary check of the current trial can expose wrong assignments even when every histogram agrees. It retains the assumption of a faithful reference rotation and says nothing by itself about a permanent energy deposit.
 
 ## Decide what survives
 
