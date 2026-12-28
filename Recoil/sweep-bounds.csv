@@ -11,3 +11,6 @@ B_phase_margin,lower,295735376
 C_start,lower,8562500000
 C_end,upper,12984375000
 C_phase_margin,lower,151365458
+W_start,lower,1718750000
+W_end,upper,16390625000
+W_phase_margin,lower,86306758

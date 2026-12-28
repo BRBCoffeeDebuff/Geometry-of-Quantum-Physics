@@ -63,3 +63,18 @@ m4200  Jaynes Cummings chirped coupling two-body coherence visibility upper boun
 m4201  positive witness trace norm marginal lower bound pair distinguishability collective coherence linear bound biseparable two body phase energy conserving three qubits fixed chirp
 m4202  quantum resource theory coherence correlated coherence pairwise trade-off genuine tripartite coherence marginal trace distance interferometry path distinguishability dephasing
 ~~~
+
+## Challenge to the premise
+
+After the pair bound, an exploratory grid of $160^3$ triples in steps of .25 up to 40 found **no positive score even without imposing pair invisibility**. The largest grid value was about −.0811, optimizing the last phase. If this obstruction is absolute the previous inequality has no discriminating power for positive readings from this sweep. Check that simpler possibility before recommending any pair experiment. Relax the first launch and the local readout phases if the proof allows. A positive example would instead retain the pair comparison.
+
+[Schön et al.](https://doi.org/10.1103/PhysRevLett.95.110503), PRL 2005, [sequential isometries on pp. 1–2](https://arxiv.org/abs/quant-ph/0501096), describe the general reachable matrix-product family with controlled ancilla. [Naceur and Balada Gaggioli](https://arxiv.org/abs/2606.24645), preprint, Proposition 1, give finite-horizon reachability certificates. [Zhang et al.](https://doi.org/10.1103/PhysRevLett.127.110506), PRL 2021, abstract and examples, give conservation-law bounds in quantum control. The narrower test here restricts the last two waveforms and the 28G operator and asks for an all-duration certificate. Additional screen, still no priority claim.
+
+
+~~~text
+m4203  no genuine entanglement witness positivity sequential cavity atoms excited incoherent chirped sweeps positive semidefinite qubit witness nonresonant repeated interactions
+m4204  dynamics entanglement 3 atoms in cavity field entanglement witness maximum tripartite coherences Jaynes-Cummings transition products rank 2 adiabatic quantum control restrictions
+m4205  certified maximum witness value reachable states quantum control analytical bounds fixed Hamiltonian Jaynes-Cummings 3 qubit repeated interaction pulse area global optimization control quantum entanglement
+m4206  upper bounds on entanglement detection witness accessible states sequential qubit channels repeated quantum interactions coherent quantum state generation matrix product states cavity 3 atoms
+m4207  quantum control non-reachability witness convex optimization global upper bounds quantum optimal control unitary pulse durations 2026
+~~~
