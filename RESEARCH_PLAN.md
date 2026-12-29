@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 38G.** Screen the sharp binary approximation question left by 38F. Give both a noiseless processor and one genuine quantum effect only a finite interval of the raw field. At fixed bounded incident action how closely can each approximate the same prescribed blank law uniformly? Test pairs with identical nonzero observed fields and opposite unseen corrections. Distinguish operational probabilities, a classical estimator and inferences from calibrated pulses. Then reassess which physical assumptions still create the record.
+**Current assignment — Note 38H.** Screen what changes if the fresh detector must reproduce the original blank rate on vacuum. Keep the same action ball and raw field interval. Compare exact noiseless recovery to all fixed quantum effects and to ordinary postprocessing of one quadrature. Test symmetric displacements near invisible drives. Quantify any gap under small calibration errors.
 
 ## Current assessment
 
 **A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 38F |
+| Criterion | Assessment after 38G |
 |---|---|
 | Proof | A [minimum over continuations](OpticalStates/earliest.md) bounds a causal wave reading. Its [universal blank law](OpticalStates/blank-proof.md) fails. For a restricted [two-shape rule](OpticalStates/filters.md), [pulse energy](OpticalStates/budget-proof.md) constrains quiet operation. [A boundary calculation](OpticalStates/memory-proof.md) quantifies what a finite raw recording misses. |
 | Simplicity | A pulse can finish before a gate and still leave a trace in the integrated history. Two ordinary field preparations demonstrate the distinction. One overlap and a noisy oscillator explain a restricted detector bound. A [single-event rule](OpticalStates/quarter.md) still requires additional assumptions. |
 | Measurable distinction | The [earlier pulse](OpticalStates/memory-check.md) separates two receiver designs by 12.79 percentage points under ordinary physics. A [four-phase test](OpticalStates/blank-check.md) excludes a proposed geometric rule within the quantum model. All figures are calculations. There are no laboratory results or demonstrated departures from quantum mechanics. |
 | End-to-end explanation | Open. Ideal weak preparation requires ever more launches. It still presupposes a flag, a shared probability geometry and actual records. The universal action scale, irreversible selection, interactions of matter and physical spacetime dynamics remain unexplained. |
 
-**Current limit.** A boundary history fixes a mathematical interior and the error in a signed wave comparison. This form of holography does not establish a spacetime shortcut or a physical bulk. The best binary measurement with only a finite history is still open.
+**Current limit.** A boundary history fixes a mathematical interior and the error in a signed wave comparison. [One angle](OpticalStates/binary.md) gives an exact minimax probability error for one template. The detector is allowed to change its blank probability on vacuum. Next test whether that freedom matters.
 
 ## Progress
 
@@ -342,8 +342,9 @@
 | [38D](OpticalStates/filters.md) | What does vacuum noise cost for a detector comparing a few pulse shapes? | For two shapes and unit sensitivity, the smallest vacuum response is half the missing quarter-turn overlap. A fixed duration alone imposes no positive floor. |
 | [38E](OpticalStates/budget.md) | Can an energy budget restore a limit that duration alone misses? | Yes for a unit first template in the prescribed two-shape model. Duration times mean angular frequency sets a floor. Oscillations near the middle approach the sharp exponential rate. |
 | [38F](OpticalStates/memory.md) | How much earlier field history does a two-template receiver actually need? | No finite starting time works exactly for all inputs. For a balanced template the leading worst-case squared error in the signed match can fall as inverse length cubed. |
-| [38G](#from-a-wave-to-a-detector-record) | Can a fresh quantum receiver approximate the history-dependent binary response as well as a processor given the mean field? | Next |
-| [38H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [38G](OpticalStates/binary.md) | Can a fresh quantum receiver approximate the history-dependent binary response as well as a processor given the mean field? | Yes for one real shape with permission to retune its vacuum rate. One angle gives the exact best error. Finite lists agree to leading order as the recording grows. |
+| [38H](#from-a-wave-to-a-detector-record) | Does keeping the vacuum calibration break the equality with a noiseless processor? | Next |
+| [38I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1275,7 +1276,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 38F.** The same minimum over a surface gives the best signed comparison and the cost of forgetting. The simple early-pulse control can expose memory without a new physical law. These results separate wave history from a finite gate and leave the generation of a binary outcome open.
 
-**Next assignment, 38G.** Screen the sharp binary approximation question left by 38F. Give both a noiseless processor and one genuine quantum effect only a finite interval of the raw field. At fixed bounded incident action how closely can each approximate the same prescribed blank law uniformly? Test pairs with identical nonzero observed fields and opposite unseen corrections. Distinguish operational probabilities, a classical estimator and inferences from calibrated pulses. Then reassess which physical assumptions still create the record.
+**Two hundred and seventy-second decision, 29 December 2026.** [38G](OpticalStates/binary.md) turns the squared error of a signed wave match into a sharp probability penalty. For one shape, a noisy quantum measurement can attain the noiseless processor's best uniform error, after changing its vacuum response. A finite signed-pulse control gives an 11.23 percentage point contrast.
+
+**Simplicity check after 38G.** One angle and two scalar settings replace a search over receivers in the one-shape case. The quantum calculation explains how to realize the curve. Neither the Gaussian vacuum, acceptance decision, definite record nor the physical action unit follows from the angle.
+
+**Next assignment, 38H.** Screen what changes if the fresh detector must reproduce the original blank rate on vacuum. Keep the same action ball and raw field interval. Compare exact noiseless recovery to all fixed quantum effects and to ordinary postprocessing of one quadrature. Test symmetric displacements near invisible drives. Quantify any gap under small calibration errors.
 
 ## Define what light could minimize
 
@@ -2022,6 +2027,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[38E · What a quiet receiver costs in pulse energy](OpticalStates/budget.md)** A finite clock window and the energy of one incoming template bound the vacuum response for the specified two-shape detector. A sharp logarithmic law emerges at low noise. The bound concerns the wave used for calibration and leaves the work of the detector open.
 
 **[38F · What the detector remembers](OpticalStates/memory.md)** A light pulse that ends before the recording gate changes the predicted blank rate of a receiver with memory by 12.79 percentage points in this design. A fresh receiver with only the gated field predicts no difference. This is a proposed test of memory.
+
+**[38G · How much information does a blank probability need?](OpticalStates/binary.md)** For one pulse shape the right quantum receiver can match the best worst-case probability error of a perfect field recorder with the same limited history. Both can change their vacuum rate. This is a statement about probabilities over repeated trials.
 
 ## Decide what survives
 

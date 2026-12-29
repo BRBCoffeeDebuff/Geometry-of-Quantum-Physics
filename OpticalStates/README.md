@@ -2,7 +2,7 @@
 
 **[The current argument and its limits](chain.md)** · [Phase areas](pairing.md) · [Calibration](calibrate.md) · [Energy and destination](ports.md) · [What exits](outgoing.md) · [What is stored](local.md) · [The energy counterexample](forms.md) · [The distance picture](route.md) · [The clock sequence](isolate.md) · [The two-pass experiment](multi.md) · [Six-port experiment](rays.md) · [How the reference detector acquires numbers](../OutcomeGeometry/passive.md) · [Research plan](../RESEARCH_PLAN.md) · [Project index](../README.md)
 
-**[A gate and a memory](memory.md)** · [The energy limit](budget.md) · [The cost of two templates](filters.md) · [The blank probability fails](blank.md) · [A finite-energy test pair](partner.md) · [The sharp early limit](earliest.md) · [Two visible readings](spiral.md) · [Limits of finite memory](poles.md)
+**[The optimum binary response](binary.md)** · [A gate and a memory](memory.md) · [The energy limit](budget.md) · [The cost of two templates](filters.md) · [The blank probability fails](blank.md) · [A finite-energy test pair](partner.md) · [The sharp early limit](earliest.md) · [Two visible readings](spiral.md) · [Limits of finite memory](poles.md)
 
 **[Four sides of a square](gated.md)** · [The timing price of a full phase](deadline.md) · [Turning simultaneous memories](mixer.md) · [A moving cut](cut.md) · [Recovering phase from separated pulses](turning.md) · [Joining two parts of the sheet](seam.md)
 
@@ -488,3 +488,11 @@ Run budget.py and budget_plot.py as in [Replay](#replay). Deterministic order-on
 [Proof](memory-proof.md), [instrument](memory-check.md), [pulse control](memory-pulse.csv), [projection series](memory-series.csv), [raw and corrected grids](memory-grid.csv), [sample size](memory-test.csv). Next separate the signed comparison error from the best possible binary measurement.
 
 Run memory.py and memory_plot.py as in [Replay](#replay). Deterministic absolute squared-error checks to $10^{-7}$. Replay matched 327 tables and 58 figures byte for byte.
+
+## 38G · Can a fresh quantum receiver approximate the history-dependent binary response as well as a processor given the mean field?
+
+29 December 2026 UTC · [Source e7e53e8](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e7e53e896b59597923ff8ba7115328f72c6c1263) · [Frozen comparison 9375974](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/937597418f68294cf88d8662dd3917714bbbaeda) · [Closest result and search log](binary-protocol.md) · [Finding, derivation and test](binary.md) · [Data](binary-data.csv) · [Solver](binary.py) · [Plot](binary_plot.py)
+
+[Proof](binary-proof.md), [experiment](binary-check.md), [parameter sweep](binary-sweep.csv), [grids](binary-grid.csv), [noise integration](binary-noise.csv), [local skew](binary-skew.csv), [broken calibration](binary-broken.csv), [sample size](binary-test.csv). Next hold the vacuum calibration fixed.
+
+Run binary.py and binary_plot.py as in [Replay](#replay). Deterministic resolved identities to $10^{-8}$ with separate numerical estimates of the pair geometry. Replay matched 334 tables and 59 figures byte for byte.

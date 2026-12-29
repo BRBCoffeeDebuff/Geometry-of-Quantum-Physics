@@ -1061,6 +1061,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Finish the pulse before the detector opens](OpticalStates/memory.md). A fresh receiver cannot see the earlier coherent displacement in this model. A receiver reading the integrated history can. A template with equal positive and negative area cancels much of the error from forgetting the past.
 
+## 192. How much information does a blank probability need?
+
+[Compare a noisy receiver with an ideal recorder](OpticalStates/binary.md). With one pulse template and an adjustable response to vacuum, one field quadrature and a bounded rule for accepting blanks reach the best possible probability error. The most ambiguous inputs contain a signal in the recorded window.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

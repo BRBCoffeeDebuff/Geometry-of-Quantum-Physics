@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What the clock explains and what the detector adds](OpticalStates/chain.md)** · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [What the detector remembers](OpticalStates/memory.md) A light pulse that ends before the recording gate changes the predicted blank rate of a receiver with memory by 12.79 percentage points in this design. A fresh receiver with only the gated field predicts no difference. This is a proposed test of memory.
+**Current finding** · [How much information does a blank probability need?](OpticalStates/binary.md) For one pulse shape the right quantum receiver can match the best worst-case probability error of a perfect field recorder with the same limited history. Both can change their vacuum rate. This is a statement about probabilities over repeated trials.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -92,6 +92,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [38D · What does vacuum noise cost for a detector comparing a few pulse shapes?](OpticalStates/filters.md) | For two shapes and unit sensitivity, the smallest vacuum response is half the missing quarter-turn overlap. A fixed duration alone imposes no positive floor. |
 | [38E · Can an energy budget restore a limit that duration alone misses?](OpticalStates/budget.md) | Yes for a unit first template in the prescribed two-shape model. Duration times mean angular frequency sets a floor. Oscillations near the middle approach the sharp exponential rate. |
 | [38F · How much earlier field history does a two-template receiver actually need?](OpticalStates/memory.md) | No finite starting time works exactly for all inputs. For a balanced template the leading worst-case squared error in the signed match can fall as inverse length cubed. |
+| [38G · Can a fresh quantum receiver approximate the history-dependent binary response as well as a processor given the mean field?](OpticalStates/binary.md) | Yes for one real shape with permission to retune its vacuum rate. One angle gives the exact best error. Finite lists agree to leading order as the recording grows. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
