@@ -64,3 +64,11 @@ Run weak.py and weak_plot.py with silence.py available as in [Replay](#replay). 
 [Proof](slice-proof.md) specializes Miatto et al. Eqs. 4–6 and resolves the accessible number sectors. Returning 1/64 of the retained beam raises the best plus score from 80.21% to 95.90% at 64 incident photons and one mean diverted. Any inaccessible fraction forbids exact silent recovery with only definitive path reports at finite size. The observable penalty can be extremely small. [Test](slice-test.csv) uses 983 attempts per setting, .01 total bias and .01 directional risk. Next ask whether a single dark-output calibration suffices for the unread evolution.
 
 Run slice.py and slice_plot.py with silence.py available as in [Replay](#replay). [Three-mode states](slice-direct.csv) and [full access](slice-full.csv) to $10^{-9}$. [Asymptotic results](slice-asymptotic.csv) · [Plot samples](slice-curve.csv). Deterministic.
+
+## 35G · Can a single quiet fraction certify the limiting path geometry?
+
+29 December 2026 UTC · [Source 20d7e25](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/20d7e2573431c918db453c5c14856cfe1e174c15) · [Frozen comparison 4b7a2c2](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4b7a2c244b584d0218db665dd2732079ef7bdbf3) · [Closest result and search log](floor-protocol.md) · [Finding, derivation and test](floor.md) · [Data](floor-data.csv) · [Solver](floor.py) · [Plot](floor_plot.py)
+
+[Proof](floor-proof.md) starts with the fixed-mean convexity argument in Nair Eqs. 49–52. A complex extension gives a sharp pair coefficient. The [preselected comparison](floor-test.csv) uses 20,970 calibration shots, .001 bias and .01 risk. The exploratory optimal threshold .72179375417845 for the six-pair score at mean 64 has an [integer certificate](floor_certificate.py) with [endpoints](floor-certificate.csv). Next remove the mean.
+
+Run floor.py, floor_certificate.py and floor_plot.py as in [Replay](#replay). [Linear programs](floor-lp.csv) · [Number propagation](floor-propagate.csv) to $10^{-9}$ · [Two-count mixtures](floor-pairs.csv) · [Scaling](floor-asymptotic.csv). Deterministic.

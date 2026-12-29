@@ -749,6 +749,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Give the reader one part in 64](OutcomeGeometry/slice.md) of the retained beam along with the light in the tap. On a balanced path pair this raises the best plus rate from 80.21% to 95.90% in a 64-photon example. The missing beam can carry almost no evidence and yet forbid perfect correction. Sometimes every photon is missing. The likelihood of that event depends on the path. A phase adjustment cannot restore unequal proportions.
 
+## 114. Check a complex pattern with a quiet port
+
+[Count the blank trials](OutcomeGeometry/floor.md) in an independent calibration. In a particular passive device known to receive 64 photons on average, fewer than 72.179% blank trials force a separate interference score above 75%. Change the mean and the identical blank rate can allow a score below 75%. The calculation checks a consequence of the photon model. It assumes the very unit we still need to explain.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

@@ -29,7 +29,8 @@ def main():
                        "span.py", "span_plot.py",
                        "scan.py", "scan_plot.py",
                        "weak.py", "weak_plot.py",
-                       "slice.py", "slice_plot.py"):
+                       "slice.py", "slice_plot.py",
+                       "floor.py", "floor_certificate.py", "floor_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))
