@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 37V.** Screen the best possible phase from mixing the exponential memories at the same instant. Allow any fixed real norm-contractive skew operator, including scale-dependent choices. Compare the best result for one tone with the best uniform guarantee across all frequencies. Check whether changing the memories changes the answer.
+**Current assignment — Note 37W.** Screen a timing price for a near-perfect phase. For a general real causal isometry, does nearly attaining the full orientation by instantaneous contractive mixing force the score at each finite deadline toward zero? Compare 33I–J. Look for a quantitative bound, a constructive family and a timing counterexample on a restricted signal class.
 
 ## Current assessment
 
@@ -331,8 +331,9 @@
 | [37S](OpticalStates/seam.md) | Can joining two minimum-action fillings supply the missing probability geometry? | One sign fails positivity. The other gives a real geometry whose distance decays as a pulse moves away from the cut. The optical distance stays fixed. |
 | [37T](OpticalStates/turning.md) | Can the dependence across a cut recover the missing phase and the original distance? | Yes conditionally by a known positive-frequency continuation. In physical signal time, real cross terms across gaps leave local terms undetermined. Phase locality plus a fixed spectral orientation removes that ambiguity. |
 | [37U](OpticalStates/cut.md) | Can the collection of all cuts give the optical action directly in real time? | Yes. Odd, centered even and past-only readings each recover the action. Pairing even and odd directly yields only $2/\pi$ of the oriented term. Two causal meters with the same total differ at the deadline. |
-| [37V](#from-a-wave-to-a-detector-record) | Is the phase deficit unavoidable in an instantaneous mixture of causal exponential memories? | Next |
-| [37W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [37V](OpticalStates/mixer.md) | Is the phase deficit unavoidable in an instantaneous mixture of causal exponential memories? | Yes for a fixed real skew contraction. One-stage memories achieve at best $2/\pi$ uniformly, rising to .79097 with two stages. A mixer tuned to one frequency can do better at that frequency. |
+| [37W](#from-a-wave-to-a-detector-record) | Can causal meters approach a full phase without indefinitely postponing the record? | Next |
+| [37X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1220,7 +1221,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 37U.** A Fourier integral remains shorter. The memory representation explains causality but requires a continuum of response times for exactness. A unique detector clock does not follow.
 
-**Next assignment, 37V.** Screen the best possible phase from mixing the exponential memories at the same instant. Allow any fixed real norm-contractive skew operator, including scale-dependent choices. Compare the best result for one tone with the best uniform guarantee across all frequencies. Check whether changing the memories changes the answer.
+**Two hundred and sixty-first decision, 29 December 2026.** [37V](OpticalStates/mixer.md) proves the exact best uniform fraction for a simultaneous rotation of exponential memories, including designs that privilege particular rates. A second stage beats the one-stage limit with the same action and causal access.
+
+**Simplicity check after 37V.** The ellipse and frequency scaling explain the deficit in these devices. Offline complex wave analysis is simpler for calculating the full phase. Additional stages are extra device assumptions.
+
+**Next assignment, 37W.** Screen a timing price for a near-perfect phase. For a general real causal isometry, does nearly attaining the full orientation by instantaneous contractive mixing force the score at each finite deadline toward zero? Compare 33I–J. Look for a quantitative bound, a constructive family and a timing counterexample on a restricted signal class.
 
 ## Define what light could minimize
 
@@ -1945,6 +1950,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[37T · Recovering a wave phase from a real boundary cost](OpticalStates/turning.md)** A known analytic continuation recovers the optical pairing under a choice of positive frequency. Real cross terms on separated pulses alone cannot reveal a local energy cost. Testing the phase or an isolated pulse can expose it.
 
 **[37U · Two causal meters for one optical distance](OpticalStates/cut.md)** A real computation of the minimum needs only the past. It gives a different time profile from another exact causal method. The natural pairing of even and odd cuts misses part of the phase.
+
+**[37V · The best phase from simultaneous memories](OpticalStates/mixer.md)** A rotation among fading memories guarantees at most 63.66% of the signed area across all frequencies. A second stage raises the guarantee to 79.10% while keeping exactly the same distance.
 
 ## Decide what survives
 

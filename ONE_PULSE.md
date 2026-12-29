@@ -1017,6 +1017,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Slide the cut along the pulse](OpticalStates/cut.md). Comparing the two sides and then eliminating the future gives a meter built of simple fading memories. Combining amplitudes before squaring gives a different meter. They have identical totals but different timing, and a straightforward even and odd pair gives only about 64% of the reference phase.
 
+## 181. The best phase from simultaneous memories
+
+[Try to turn the memories by a quarter cycle](OpticalStates/mixer.md). Their simultaneous readings trace an ellipse. For a given size, a thin ellipse encloses less area than a circle. Doubling the filter stages changes that area while preserving total action. How much can be recovered depends on the memory design.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

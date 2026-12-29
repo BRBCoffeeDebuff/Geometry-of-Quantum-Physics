@@ -1,0 +1,22 @@
+# 37V · How to look for a better rotation
+
+[Reader account](mixer.md) · [Proof](mixer-proof.md) · [Frozen controls](mixer-protocol.md) · [Replay versions](README.md#replay)
+
+~~~sh
+python3 -B OpticalStates/mixer.py
+python3 -B OpticalStates/mixer_plot.py
+~~~
+
+## Three calculations
+
+1. [Response and controls](mixer-data.csv). Integrate the two predicted densities separately on positive and negative frequencies conjugate to log rate, truncating at 35 where exponential tails are negligible. Evaluate Catalan's constant independently as $\int_0^1(\arctan z)/z\,dz$. Compare with the signed score of a direct rotation of sampled rate outputs. The zero mixer gives zero, reversing the rotation reverses the score, and the temporal analytic signal gives unity. The two-dimensional rotation tuned to one performs poorly at the held-out tones. E.g. two stages retain only .08268 at 16 or 1/16 with this particular tuning.
+2. [Resolution and extent](mixer-grid.csv). Generate the complex steady response by cascading the actual filter factors on a log grid. Include quadrature weights in the coordinates. Rotate using the infinite discrete Hilbert kernel $2/(\pi j)$ at odd offsets $j$, zero at even offsets, with the unmeasured exterior set to zero. This is a compression of a rotation by its Fourier series. Use linear convolution with no periodic wrap. No Mellin density or target factor enters that calculation. With one stage at the reference tone, widening the log interval from $[-4,4]$ to $[-8,8]$ reduces the absolute error from .06855 to .00580. At half-width 64, reducing mesh spacing from 1 to .25 brings it from .000132 to roundoff. Final spacing .125, both orders, all three tones and both analytic constants agree within $10^{-9}$. The wide grid is a mathematical convergence check.
+3. [Finite-tone challenge](mixer-prior.csv). Let $u_j,v_j$ be the real and imaginary response vectors for $m$ tones. Maximize the average over arbitrary real skew contractions. Its exact matrix optimum on the sample is the nuclear norm of $\sum_j(v_j u_j^\top-u_j v_j^\top)/m$ by trace duality, attained by its polar factor on the support (skew by the real two-plane decomposition). QR reduction on the span keeps the calculation small. This is an upper bound on the worst score on this grid. With 257 log-spaced tones the best average is .639006 for one stage and .792587 for two. No finite grid proves an infinite-frequency theorem. There is no sampling uncertainty, randomness or fitted parameter here.
+
+## Measurement
+
+Feed a phase-referenced cosine and its negative sine into identical parallel classical banks after settling. Take the time average of the first bank's dot product with the mixed second bank, using both polarities as a sign check. Divide by the reference average squared norm of the first drive in a full ideal bank, calibrated separately. At a positive frequency $J$ takes negative sine to cosine, so the full reference gives one. A known tone also allows a calibrated phase shifter. For arbitrary broadband signals the conventional complex waveform can be computed offline. These are ordinary signal-processing predictions.
+
+For the [fixed primary](mixer-test.csv), the single-stage simultaneous rotation predicts .63662 at unit frequency. A randomized indicator with probability $(1+c)/2$ gives .81831 against 1. At 313 independent trials use a .909155 midpoint. Above favors the full turn, below favors the specified mixer. Leave equality undecided. The one-sided Hoeffding error under either fixed prediction is at most .01 after allowing .005 absolute probability bias each. A calibrated analog score is more direct. Repeating randomization does not reduce analog bias. Check both absolute fits and report failure of both if indicated.
+
+Measure each gain, phase, rate cutoff, and clock alignment independently. The ideal grid includes arbitrarily long settling. For a finite interval measure the residual transient after many slowest decay times and propagate truncation, lag, finite sampling, crosstalk, clipping and calibration through the actual finite transfer matrix. Require the combined bias budget, else report the finite apparatus prediction separately. Retain missing records with worst-case bounds. Other tones and filters are diagnostics. A violation of the bound at one preselected tone tests the fixed design only unless it also exceeds the larger one-tone bound. No detector quantization or quantum departure follows.

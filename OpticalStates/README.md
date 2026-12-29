@@ -396,3 +396,11 @@ Run turning.py and turning_plot.py as in [Replay](#replay). Deterministic identi
 [Proof](cut-proof.md), [checks](cut-check.md), [real space](cut-real.csv), [rate range](cut-band.csv), [time refinement](cut-grid.csv). [Design](cut-test.csv) uses 23,012 independent launches for two engineered deadline laws. Next optimize the attainable phase.
 
 Run cut.py and cut_plot.py as in [Replay](#replay). Deterministic identities to $10^{-9}$. Replay matched 268 tables and 47 figures byte for byte.
+
+## 37V · Is the phase deficit unavoidable in an instantaneous mixture of causal exponential memories?
+
+29 December 2026 UTC · [Source fb29eb1](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/fb29eb173e26792614238dc95d00d529ab3ebf27) · [Frozen comparison 8a2fb92](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/8a2fb9203bc7b5ced759f50490462150cfd41870) · [Closest result and search log](mixer-protocol.md) · [Finding, derivation and test](mixer.md) · [Data](mixer-data.csv) · [Solver](mixer.py) · [Plot](mixer_plot.py)
+
+[Proof](mixer-proof.md), [controls](mixer-check.md), [rate grid](mixer-grid.csv), [finite-tone optimum](mixer-prior.csv). [Design](mixer-test.csv) gives 313 randomized trials for one specified mixer versus full rotation. Next test the timing price.
+
+Run mixer.py and mixer_plot.py as in [Replay](#replay). Deterministic identities to $10^{-9}$. Replay matched 272 tables and 48 figures byte for byte.
