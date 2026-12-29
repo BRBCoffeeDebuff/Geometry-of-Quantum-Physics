@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 40R in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 40S in brief.
 
 ## The shortest route through the latest results
 
@@ -221,6 +221,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## Two versions of one light pulse
 
 [See the calculation](chirplimit.md). Changing the phase leaves every color equally strong. It can demand indefinitely many correlated patterns in two output waves. A grid can hide them.
+
+## How early is too early?
+
+[See the calculation](earlyshare.md). The energy that has left a box by noon may be limited by what entered by noon. Imposing that rule on every possible pulse can prohibit pair conversion. We need to justify the rule from a physical model.
 
 ## Take stock
 

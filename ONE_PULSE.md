@@ -1317,6 +1317,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Two versions of one light pulse](OpticalStates/chirplimit.md) · Changing the phase leaves every color equally strong. It can demand indefinitely many correlated patterns in two output waves. A grid can hide them.
 
+## 256. How early is too early?
+
+[How early is too early?](OpticalStates/earlyshare.md) · The energy that has left a box by noon may be limited by what entered by noon. Imposing that rule on every possible pulse can prohibit pair conversion. We need to justify the rule from a physical model.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
