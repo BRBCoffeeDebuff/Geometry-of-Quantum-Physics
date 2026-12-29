@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 37Y.** Screen whether a finite number of linear causal memory variables can supply stable additive area readings for every duration. Allow an arbitrarily long past, rational time-invariant responses including integrators and an instantaneous bilinear output. Test low-frequency poles, cancellations, direct feedthrough and a finite-band approximation. Compare 37V–X before adding components.
+**Current assignment — Note 37Z.** Screen a two-output distributed memory with weights turning through a fixed angle per doubling of age. Test action, signed area, timing, uniqueness under scaling, behavior under truncation, and a comparison with the 37W cascade at matched oriented score. Distinguish two visible readings from two internal state variables.
 
 ## Current assessment
 
@@ -334,8 +334,9 @@
 | [37V](OpticalStates/mixer.md) | Is the phase deficit unavoidable in an instantaneous mixture of causal exponential memories? | Yes for a fixed real skew contraction. One-stage memories achieve at best $2/\pi$ uniformly, rising to .79097 with two stages. A mixer tuned to one frequency can do better at that frequency. |
 | [37W](OpticalStates/deadline.md) | Can causal meters approach a full phase without indefinitely postponing the record? | No for a causal isometry with a simultaneous contraction and all real waveforms. A two-input test bounds the early action by one minus the squared score. A family of causal designs approaches unity while postponing the action. |
 | [37X](OpticalStates/gated.md) | Can an independent causal signed-area meter avoid the timing price and still be stable at finite deadlines? | With gain and unbounded memory, yes. A simpler origin-based meter is exact on a whole pulse but unstable in a gate. Continuous readings of bounded temporal span cannot add up correctly on arbitrary pulses. |
-| [37Y](#from-a-wave-to-a-detector-record) | Does stable accumulation of the optical area need infinitely many linear memory variables? | Next |
-| [37Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [37Y](OpticalStates/poles.md) | Does stable accumulation of the optical area need infinitely many linear memory variables? | Yes for constant-coefficient linear dynamics with instantaneous bilinear output and all durations. After removing invisible poles, gate stability forces slow inputs to give vanishing area. |
+| [37Z](#from-a-wave-to-a-detector-record) | Can just two real readings encode both the optical distance and a calibrated signed area? | Next |
+| [38A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1235,7 +1236,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 37X.** One running position per signal and an area accumulator suffice for complete pulses. The instability of short readings is real under the action norm. Keeping the positive action meter separate avoids an unnecessary demand on the geometry. The cost of finite-dimensional stable realization remains open.
 
-**Next assignment, 37Y.** Screen whether a finite number of linear causal memory variables can supply stable additive area readings for every duration. Allow an arbitrarily long past, rational time-invariant responses including integrators and an instantaneous bilinear output. Test low-frequency poles, cancellations, direct feedthrough and a finite-band approximation. Compare 37V–X before adding components.
+**Two hundred and sixty-fourth decision, 29 December 2026.** [37Y](OpticalStates/poles.md) shows why finite linear states with a fixed bilinear output cannot capture the whole area and remain stable on every smooth gate. An accurate finite frequency range can conceal loss on slower pulses.
+
+**Simplicity check after 37Y.** The slow-motion limit is a simpler diagnostic than counting poles individually. Neither a number of display channels nor a successful finite-band calibration establishes the size of the memory needed for exactness.
+
+**Next assignment, 37Z.** Screen a two-output distributed memory with weights turning through a fixed angle per doubling of age. Test action, signed area, timing, uniqueness under scaling, behavior under truncation, and a comparison with the 37W cascade at matched oriented score. Distinguish two visible readings from two internal state variables.
 
 ## Define what light could minimize
 
@@ -1966,6 +1971,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[37W · A timing cost for representing phase](OpticalStates/deadline.md)** A causal action-preserving receiver that approaches perfect simultaneous phase rotation on all real inputs must postpone its action beyond every fixed deadline. One pair of waveforms already gives a quantitative test.
 
 **[37X · The phase that four local readings miss](OpticalStates/gated.md)** The four sides of a square enclose one unit of area, yet each side measured from a fresh origin gives zero. The same obstruction holds for arbitrary continuous additive readings of bounded temporal span. A stable solution uses long memory and gain.
+
+**[37Y · A slow square tests finite memory](OpticalStates/poles.md)** Even memories that persist forever cannot fix the instability with a finite number of linear states and an instantaneous bilinear readout. A simple leaky receiver loses most of the square when the drawing slows down.
 
 ## Decide what survives
 

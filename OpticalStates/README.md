@@ -422,3 +422,11 @@ Run deadline.py and deadline_plot.py as in [Replay](#replay). Deterministic iden
 [Proof and alternative](gated-proof.md), [instrument](gated-check.md), [integration](gated-grid.csv), [reference](gated-origin.csv), [rectangle](gated-rectangle.csv). [Design](gated-test.csv) gives 1,627 optional randomized readings for two meter rules. Next distinguish finite temporal reach from a finite number of variables.
 
 Run gated.py and gated_plot.py as in [Replay](#replay). Deterministic identities to $10^{-9}$. Replay matched 282 tables and 50 figures byte for byte.
+
+## 37Y · Does stable accumulation of the optical area need infinitely many linear memory variables?
+
+29 December 2026 UTC · [Source 394b0c1](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/394b0c1b0622929362f759852f66a230d5dc4c38) · [Frozen comparison 0c687ad](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/0c687ad0be25d3782b7e24a4f3420174debebede) · [Closest result and search log](poles-protocol.md) · [Finding, derivation and test](poles.md) · [Data](poles-data.csv) · [Solver](poles.py) · [Plot](poles_plot.py)
+
+[Proof](poles-proof.md), [measurement](poles-check.md), [frequency test](poles-band.csv), [integration](poles-grid.csv), [pole controls](poles-tail.csv). [Design](poles-test.csv) gives 64 optional binary readings for the two fixed rules. Next test whether two outputs of a distributed filter suffice.
+
+Run poles.py and poles_plot.py as in [Replay](#replay). Deterministic checks to $10^{-9}$. Replay matched 287 tables and 51 figures byte for byte.

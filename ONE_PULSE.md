@@ -1029,6 +1029,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Draw a square in four separated movements](OpticalStates/gated.md). Starting each side at a fresh origin gives no area. The enclosed unit requires information linking the sides. A separate signed meter can sum the right area as the signal arrives, but the simplest one can produce arbitrarily large partial readings at fixed action budget.
 
+## 184. A slow square tests finite memory
+
+[Slow down the square](OpticalStates/poles.md). A leak that barely shows up on fast oscillations can lose most of the signed area. Within a broad family of finite linear meters the problem persists at sufficiently low frequency even if hidden growing terms are arranged to cancel.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
