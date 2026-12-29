@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 37T.** Screen whether the positive response across the cut determines the full complex wave pairing by continuation. Distinguish rotating the separation variable, rotating the two boundary arguments and translating actual signal time. Check the spectral condition, orientation, contact terms, stability and a finite observable. Compare the chiral current and free-field reconstruction literature with 33G, 36H, 37P and 37S.
+**Current assignment — Note 37U.** Screen a direct real reconstruction without analytic continuation. At each time cut form an odd difference between the two half-histories. Can the response to opening the cut, integrated over its location, recover the original action? Compare an even difference, a past-only filter and the oriented pairing. Check dimensions, normalization, scale cutoffs, whether any new information is gained, and causal resource cost. Compare 33G–K and the existing wavelet construction.
 
 ## Current assessment
 
@@ -329,8 +329,9 @@
 | [37Q](OpticalStates/herald.md) | Can a physical flag prepare the reference without assuming a single excitation? | Four phase comparisons and a blank bound the flagged output in the common probability geometry. In the ideal weak limit it approaches the reference with diverging launch cost. |
 | [37R](OpticalStates/orthogonal.md) | What physical check could justify the common geometry of ordinary and flagged pulses? | The earlier two-copy histogram condition suffices for wave responses with calibration. One more probe shape exposes a mode-insensitive effect that passes every scan along the original shape. |
 | [37S](OpticalStates/seam.md) | Can joining two minimum-action fillings supply the missing probability geometry? | One sign fails positivity. The other gives a real geometry whose distance decays as a pulse moves away from the cut. The optical distance stays fixed. |
-| [37T](#from-a-wave-to-a-detector-record) | Can the dependence across a cut recover the missing phase and the original distance? | Next |
-| [37U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [37T](OpticalStates/turning.md) | Can the dependence across a cut recover the missing phase and the original distance? | Yes conditionally by a known positive-frequency continuation. In physical signal time, real cross terms across gaps leave local terms undetermined. Phase locality plus a fixed spectral orientation removes that ambiguity. |
+| [37U](#from-a-wave-to-a-detector-record) | Can the collection of all cuts give the optical action directly in real time? | Next |
+| [37V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1210,7 +1211,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 37S.** Local gluing gives an elegant real inner product and a clear counterexample to identifying it directly with the optical kernel. The conventional spectral explanation of the two pulses is shorter once the detector is specified.
 
-**Next assignment, 37T.** Screen whether the positive response across the cut determines the full complex wave pairing by continuation. Distinguish rotating the separation variable, rotating the two boundary arguments and translating actual signal time. Check the spectral condition, orientation, contact terms, stability and a finite observable. Compare the chiral current and free-field reconstruction literature with 33G, 36H, 37P and 37S.
+**Two hundred and fifty-ninth decision, 29 December 2026.** [37T](OpticalStates/turning.md) distinguishes a Euclidean continuation of the point kernel from a physical time shift. Under one-sided spectral support and local phase the separated real response fixes the standard current pairing. Adding an energy cost preserves the separated real part but breaks the other conditions.
+
+**Simplicity check after 37T.** A complete sheet calculation and the known chiral current already contain the pairing. The identification through exact continuation is unstable without bandwidth or regularity information. A single calibrated blank is simpler for the specified extra cost.
+
+**Next assignment, 37U.** Screen a direct real reconstruction without analytic continuation. At each time cut form an odd difference between the two half-histories. Can the response to opening the cut, integrated over its location, recover the original action? Compare an even difference, a past-only filter and the oriented pairing. Check dimensions, normalization, scale cutoffs, whether any new information is gained, and causal resource cost. Compare 33G–K and the existing wavelet construction.
 
 ## Define what light could minimize
 
@@ -1931,6 +1936,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[37R · One more wave shape can expose a false match](OpticalStates/orthogonal.md)** A meter that ignores the mode can pass every test along one wave shape. A second shape can make those responses impossible to fit in the proposed geometry. This is a test of what the apparatus measures.
 
 **[37S · Join a pulse to its mirror image](OpticalStates/seam.md)** An upright reflection gives a valid comparison on a cut sheet. Moving a pulse away from the cut sends this comparison toward silence even though its optical distance stays fixed. Inverting the trace breaks positivity.
+
+**[37T · Recovering a wave phase from a real boundary cost](OpticalStates/turning.md)** A known analytic continuation recovers the optical pairing under a choice of positive frequency. Real cross terms on separated pulses alone cannot reveal a local energy cost. Testing the phase or an isolated pulse can expose it.
 
 ## Decide what survives
 

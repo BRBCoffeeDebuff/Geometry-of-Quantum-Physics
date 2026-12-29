@@ -41,3 +41,7 @@ n9364  site:arxiv.org theorem distribution supported at a single point sum of de
 n9365  site:arxiv.org coherent states displacement loop geometric phase ancilla Ramsey commutator Weyl optical controlled displacement measurement phase space area
 n9366  site:arxiv.org 2025 2026 chiral current vacuum 2-point function Kac-Moody positive energy conformal field theory spectrum derivative two point delta
 ~~~
+
+## Internal cross-check after the proof
+
+[33Q §§1–2](../ActionScale/rigid-proof.md) already classifies the phase freedom of a full Gaussian pure-ray family and fixes its orientation on moving labels with a lower-bounded unitary clock. [33R](../ActionScale/divide-proof.md) extends a local wave law. 37T instead tests what follows from separated cross terms, before assuming any rays. The one-sided spectrum is a hypothesis here. The earlier clock argument is an alternative with stronger state assumptions.

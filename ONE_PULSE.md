@@ -1009,6 +1009,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Join a pulse to its mirror image](OpticalStates/seam.md). For one sign the normalized overlap exceeds one. The other sign measures how much information reaches the cut. The original optical comparison measures a different distance. The difference survives any constant change of units.
 
+## 179. Recovering a wave phase from a real boundary cost
+
+[Try adding a cost for energy](OpticalStates/turning.md). Measurements of the real interaction across a gap cannot see it. The oriented phase can. Fixing a direction for frequency and requiring that disjoint pulses add no order-dependent phase removes the ambiguity in this model.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

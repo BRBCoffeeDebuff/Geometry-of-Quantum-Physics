@@ -380,3 +380,11 @@ Run orthogonal.py and orthogonal_plot.py as in [Replay](#replay). Deterministic 
 [Proof](seam-proof.md), [experiment](seam-check.md), [bandwidth](seam-band.csv), [strip](seam-strip.csv), [direct lattice](seam-edges.csv), [refinement](seam-mesh.csv), [circle](seam-period.csv). [Design](seam-test.csv) requires 224,810 launches per sign. Next investigate continuation and phase.
 
 Run seam.py and seam_plot.py as in [Replay](#replay). Deterministic checks to $10^{-9}$ on finite identities. Mesh errors are separate. Replay matched 257 tables and 45 figures byte for byte.
+
+## 37T · Can the dependence across a cut recover the missing phase and the original distance?
+
+29 December 2026 UTC · [Source 5c44cae](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5c44caeee3979cedd698fe2d082d9ce99f39f878) · [Frozen comparison 1c92b8e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1c92b8e349a7c4fdc51051d0bdab25fabd47e43f) · [Closest result and search log](turning-protocol.md) · [Finding, derivation and test](turning.md) · [Data](turning-data.csv) · [Solver](turning.py) · [Plot](turning_plot.py)
+
+[Proof](turning-proof.md), [comparison](turning-check.md), [regulator](turning-limit.csv), [frequency cutoff](turning-band.csv), [stability](turning-stability.csv), [shift](turning-shift.csv). [Design](turning-test.csv) takes 9,764 launches for two loop laws. Next look for a real reconstruction using all cuts.
+
+Run turning.py and turning_plot.py as in [Replay](#replay). Deterministic identities to $10^{-9}$. Replay matched 263 tables and 46 figures byte for byte.
