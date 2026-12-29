@@ -40,4 +40,6 @@ Ordinary quantum optics gives all these numbers. If the source is already known 
 
 [An empty memory with matched links](exchange.md) can collect the prepared state at a single frequency. Let the two links run at different speeds and two sources with identical equilibrium preparations and identical single-excitation behavior can give completely different stored amounts. Energy returning to the source can reach an additional internal state. This helps identify which coupling a detector model must specify. The memory can still be reversed.
 
+**The sheet also tells us how to collect several colors.** When the slow wave has half its amplitude left, a wave of triple frequency should have one eighth left. [Programming that rule](collect.md) cancels the unknown return paths through the whole exchange. It needs matching storage oscillators and access to the different frequencies. In the specified extended model this gives complete transfer, compared with 78.57% probability of storing the pair using equal constant rotation rates. For ordinary linear modes either schedule works.
+
 [Current assignment](../RESEARCH_PLAN.md) · [Reproducible research record](README.md)

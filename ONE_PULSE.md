@@ -693,6 +693,10 @@ Two photons can have two units each or one and three. A time shift changes these
 
 Couple a wave to an empty memory. An excitation that returns can take a path the original steady force never revealed. In [a two-mode example](RayGeometry/exchange.md) every prepared wave and every one-excitation check agrees, yet a pair can transfer with certainty in one model and only 0.62% probability in another. When both links run at the same rate the extra paths cancel exactly. The state geometry constrains a real exchange here, given an oscillator memory and a specified interaction.
 
+## 100. Turn the sheet into a control
+
+On a relaxed sheet, a ripple at triple frequency keeps the cube of the slower ripple's remaining amplitude. Make the source follow that same rule as it transfers the wave to empty storage. [The common depth](RayGeometry/collect.md) makes the unseen return paths cancel throughout the exchange, even for several colors. In a model with one extra state the shape of the control matters despite identical final rotation angles. The price is independent access to frequencies, known storage oscillators and longer collection time for lower frequencies. A reversible transfer still leaves the question of a final record.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
