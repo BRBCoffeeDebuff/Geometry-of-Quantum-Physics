@@ -673,6 +673,10 @@ Tap the wave and measure the energy that passes through. If the tap is quiet, la
 
 Send equal amplitudes along two paths. On path 1 tap half the power. A [path record and a tap record](RayGeometry/order.md) should have the same joint frequencies in either order for this compatible apparatus. Half times half gives a quarter through on path 1. All of the second half passes on path 2. Among the through trials, path 1 now has a third. This explains an unequal probability using symmetry and an order comparison, conditional on how the tap changes the surviving state.
 
+## 95. Pay for a phase reference
+
+A test that always recognizes the original pulse should reject a shifted one as often as possible. [A finite reference](RayGeometry/reference.md) makes that harder. With an ordinary coherent reference averaging four excitations, the best allowed reader still accepts the shifted pulse about 40.5% of the time. An ideal projection would accept it about 35.3%. This comparison pays for phase but lets the reader select and mix the different colors.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
