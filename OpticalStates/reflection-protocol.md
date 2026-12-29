@@ -51,3 +51,13 @@
 15 site:arxiv.org scale mixture Gaussian random field Osterwalder Schrader convex combinations Schwinger functionals cluster property Gielerak
 15 site:arxiv.org 2025 2026 positive reflection Gaussian action half-laplacian boundary fractional Gaussian fields GFF characterization holography half plane
 ~~~
+## Additional normalization check before computation
+
+For a unidirectional voltage divided by the square root of impedance, compare [Clerk et al., Rev. Mod. Phys. 82 (2010), Eqs. (D7), (D11)](https://arxiv.org/pdf/0810.4729#page=67) and [the pulse paper, Eqs. (34)–(37)](https://arxiv.org/pdf/2307.14756#page=5). Both use conventional canonical quantization. These provide independent checks on the two-sided symmetric voltage spectrum and coherent photon number respectively. Fix the threshold statistic for the comparison above to the mean cosine of twice the measured single balanced quadrature in units of blank standard deviation. Standardize from independent samples and use all triggers. Use the midpoint of the model means.
+
+~~~text
+16 site:arxiv.org quantum transmission line voltage spectral density zero point noise travelling right moving power normalization hbar frequency over 4 Yurke Devoret field operator
+16 site:arxiv.org input output theory right moving line power wave normalization vacuum voltage hbar omega 4 impedance quantum noise incoming voltage
+17 site:arxiv.org quantum thermal noise transmission lines anticommutator spectral density voltage hbar omega resistance 1/4 power flux zero point fluctuations quadratures microwave line
+17 site:arxiv.org chiral current normalization voltage coherent state energy photons voltage pulse vacuum spectra directed transmission line quantum fluctuations
+~~~
