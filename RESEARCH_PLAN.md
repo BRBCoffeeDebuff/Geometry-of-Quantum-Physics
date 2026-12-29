@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 35W.** Screen whether geometry of the transition probabilities alone can replace assumed equivalence of phase-scrambled ensembles. Use single-input tests with arbitrary reversible mode changes. Check positive Gram matrices or negative type for the squared distances between preparations. Try to bound the missing joint law without assuming tomography or quantum states, and find a finite failure test.
+**Current assignment — Note 35X.** Screen whether the Gaussian similarities of time histories can supply the fixed-number probability geometry. Phase average a calibrated family of pulses, compare its mean similarities with the probabilities of an otherwise unspecified complete list of distinct records, and test whether any equality between the two forces a Poisson ladder. Separate geometric labels from energy measurements.
 
 ## Current assessment
 
@@ -280,8 +280,9 @@
 | [35T](OutcomeGeometry/compare.md) | Do the time drawing and energy steps agree? | The initial probability slope at the difference port checks a common action with calibrated losses. Matching every delay still permits 50% versus 100% at full strength. |
 | [35U](OutcomeGeometry/reverse.md) | Can the same splitting rule predict what happens when both inputs carry light? | With reciprocal transitions and random removal consistency it fixes every binary distribution. Joint correlations escape at three ports. |
 | [35V](OutcomeGeometry/scramble.md) | Can scrambling phases explain the joint probabilities missing at three ports? | Yes given equivalence to a mixture of sharp occupations. One additional unequal split suffices for the missing three-port direction. The full family gives ordinary boson counting. |
-| [35W](#from-a-wave-to-a-detector-record) | Can a distance condition supply the missing connection between phase and joint outcomes? | Next |
-| [35X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [35W](OutcomeGeometry/gram.md) | Can a distance condition supply the missing link between phase and joint outcomes? | A common Euclidean map of matched probabilities forces the phase equivalence with calibrated one-input trials. Every triangle can pass while the map fails. |
+| [35X](#from-a-wave-to-a-detector-record) | Can the wave-history distance generate the geometry of individual records? | Next |
+| [35Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -964,7 +965,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 35V.** For two units the mean wave calculation is short and explanatory. For many, the phase mixture derivation requires a separate assumption about indistinguishable preparations. Quantum mechanics already gives that equivalence and the complex amplitudes for other measurements.
 
-**Next assignment, 35W.** Screen whether geometry of the transition probabilities alone can replace assumed equivalence of phase-scrambled ensembles. Use single-input tests with arbitrary reversible mode changes. Check positive Gram matrices or negative type for the squared distances between preparations. Try to bound the missing joint law without assuming tomography or quantum states, and find a finite failure test.
+**Two hundred and tenth decision, 29 December 2026.** [35W](OutcomeGeometry/gram.md) replaces phase mixture equivalence by a common distance test on preparations. The mean-square identity makes the two ensembles coincide on the map. An explicit 24-label rival has no triangle violation but gives a negative squared length.
+
+**Simplicity check after 35W.** The centroid argument is shorter than occupation tomography for the equality step. A common Euclidean fit already constrains joint probabilities. No physical law tying this map to the minimum on wave histories has yet been established.
+
+**Next assignment, 35X.** Screen whether the Gaussian similarities of time histories can supply the fixed-number probability geometry. Phase average a calibrated family of pulses, compare its mean similarities with the probabilities of an otherwise unspecified complete list of distinct records, and test whether any equality between the two forces a Poisson ladder. Separate geometric labels from energy measurements.
 
 ## Define what light could minimize
 
@@ -1583,6 +1588,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[35U · Reverse the preparation](OutcomeGeometry/reverse.md)** With two outputs the reversed experiment and deleting one unit fix the joint distribution. Add a third output and even complete single-detector histograms can miss a change.
 
 **[35V · Scramble a phase](OutcomeGeometry/scramble.md)** Comparing a divided pulse with a mixture of definite inputs can fix the joint statistics. An unequal 78.87/21.13 division best exposes the three-port failure.
+
+**[35W · Balance two ensembles](OutcomeGeometry/gram.md)** A common Euclidean map of matched tests recovers many-input counting under single-source assumptions. Every triangle can fit even when the whole map fails.
 
 ## Decide what survives
 

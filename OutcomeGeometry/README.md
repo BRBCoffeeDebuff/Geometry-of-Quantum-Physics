@@ -192,3 +192,11 @@ Run reverse.py and reverse_plot.py as in [Replay](#replay). Number-state propaga
 [Proof](scramble-proof.md) uses the established mixture equations and phase quadrature. [Rank](scramble-rank.csv), [phase](scramble-phases.csv), [power-grid](scramble-grid.csv) and [hidden-label](scramble-label.csv) controls. [Design](scramble-check.md) requires [60,960 launches in each group](scramble-test.csv), .002 bias in each and .01 directional risk. Next test a geometric alternative to assuming preparation equivalence.
 
 Run scramble.py and scramble_plot.py with reverse.py available as in [Replay](#replay). Independent wave and number calculations agree within $10^{-9}$.
+
+## 35W · Can a distance condition supply the missing link between phase and joint outcomes?
+
+29 December 2026 UTC · [Source 1943c56](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1943c56142826203382fc2d0a0abf0739d54b99e) · [Frozen comparison cdff046](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/cdff046eabd2b66d722c2457f811bdc7e9567978) · [Closest result and search log](gram-protocol.md) · [Finding, derivation and test](gram.md) · [Data](gram-data.csv) · [Solver](gram.py) · [Plot](gram_plot.py)
+
+[Proof](gram-proof.md) combines the classical Euclidean criterion, Gretton et al. Lemma 6 and calibrated wave comparisons. [Checks](gram-check.md), [24 labels](gram-pairs.csv), [weights](gram-weights.csv) and [quadratic comparison](gram-line.csv). [Test](gram-test.csv) needs over 10 billion launches at .01 directional risk under severe bias control. Prefer the narrower joint observation for that particular rival. Next relate this distance to the time sheet.
+
+Run gram.py and gram_plot.py with reverse.py and scramble.py available as in [Replay](#replay). Independent creation amplitudes and eigenvalue checks, $10^{-9}$ tolerance.

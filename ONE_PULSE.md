@@ -813,6 +813,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Scramble a relative phase](OutcomeGeometry/scramble.md). Three definite input occupations mixed in known proportions can reproduce averaging a divided pulse over phases. With this extra equivalence, ordinary two-photon coalescence follows from one quarter minus one quarter. The full version recovers the usual many-particle counting law.
 
+## 130. Balance two ensembles
+
+[Compare two balance points](OutcomeGeometry/gram.md). Draw each preparation as a point with distance given by the square root of one minus a matched probability. The sharp and phase-scrambled ensembles have equal balance points if one map works for all the preparations. Every separate triangle can fit even though the full map is impossible.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
