@@ -32,6 +32,14 @@ The first changes seen at these two phases give perpendicular vectors. Their ave
 
 The shortest quantum calculation begins with one normalized excitation, transforms its amplitudes and squares them. This geometric argument asks when we are entitled to substitute that excitation for an actual preparation. It still assumes we have a source of the matched reference. A successful wave test alone cannot tell if a separate source emits a blank.
 
+## Can we prepare that reference?
+
+Start with a dim pulse. Randomize its common phase and keep the relative phase between the paths. Ask a device to [flag a nonempty pulse before the final measurement](herald.md). Check the outgoing light by comparing it with four phases of the original wave shape and with silence. It matters that the flag comes first. Even a device that swallows the entire pulse can give the expected flag rate.
+
+Suppose the outgoing preparations also fit in the same probability geometry, with length at most one. The five readings then bound the distance to the desired reference. In one simulated setting the probability of a flag is 9.52%. The measurements give an overlap of at least 89.10% on success. Knowing the exact quantum device model would give 95.08%. In the ideal weak limit the overlap tends to one while the expected number of attempts diverges.
+
+This is a conditional route from a drawing of a wave to an optical preparation and a routing law. The geometric filling of a boundary, an inner product between tests, and a device that removes vacuum are three distinct ingredients. A [fixed-phase input cannot survive a perfect vacuum check unchanged in every comparison](herald-proof.md#4-a-stronger-disturbance-claim-fails). Randomizing the common phase changes that conclusion.
+
 ## What happens if the pulse is stretched and then restored?
 
 Resolve one tone into cosine and sine. Double the first and halve the second. A quarter turn swaps their roles. Repeat the same stretch. The original wave is restored apart from the turn. Now try with an empty input. Did the machine make light along the way?
@@ -102,4 +110,4 @@ There is also a [split-meter argument](split.md) for sharp and noisy receivers i
 2. The [classical routing model](../PhaseRouting/README.md) still permits rescaling and partial transfers at finite duration. The optical reconstruction uses additional statistical and composition assumptions. The pad test also needs a calibrated relation between phase shifts and energy.
 3. The account assumes there are definite records to compare. It leaves open how one stable record forms, how matter interacts and how propagation in spacetime arises.
 
-The [next investigation](../RESEARCH_PLAN.md) asks what a real source would have to do to supply the one-payment reference without first assuming a single excitation.
+The [next investigation](../RESEARCH_PLAN.md) asks whether the common probability geometry can itself be justified or falsified for a flagged preparation.

@@ -2,7 +2,7 @@
 
 **[The current argument and its limits](chain.md)** · [Phase areas](pairing.md) · [Calibration](calibrate.md) · [Energy and destination](ports.md) · [What exits](outgoing.md) · [What is stored](local.md) · [The energy counterexample](forms.md) · [The distance picture](route.md) · [The clock sequence](isolate.md) · [The two-pass experiment](multi.md) · [Six-port experiment](rays.md) · [How the reference detector acquires numbers](../OutcomeGeometry/passive.md) · [Research plan](../RESEARCH_PLAN.md) · [Project index](../README.md)
 
-**[Ordinary pulses and matched sources](quarter.md)** · [Shared payments](joint.md) · [One exact amount](symbol.md) · [Several colors](harmonics.md) · [A fresh meter](again.md) · [Independent splitting](split.md)
+**[What comes out after a flag](herald.md)** · [Ordinary pulses and matched sources](quarter.md) · [Shared payments](joint.md) · [One exact amount](symbol.md) · [Several colors](harmonics.md) · [A fresh meter](again.md) · [Independent splitting](split.md)
 
 **[From threshold measurements to an optical state](silent.md)** · [Why the area matters](attenuate.md) · [A weaker source](missing.md) · [Limits of ordinary waves](factors.md) · [Why repetition matters](copies.md) · [Check a clock pulse](ruler.md) · [Local test and proof](screen.md) · [Why the signed-average route needs care](parity.md)
 
@@ -356,3 +356,11 @@ Run joint.py and joint_plot.py as in [Replay](#replay). Deterministic tolerance 
 [Proof](quarter-proof.md), [measurement](quarter-check.md), [phase errors](quarter-angle.csv), [faint probes](quarter-weak.csv), [counterexamples](quarter-controls.csv), [refinement](quarter-grid.csv). [Primary](quarter-test.csv) needs 70 second-phase launches for a specific blind alternative. Next study physical preparation.
 
 Run quarter.py and quarter_plot.py as in [Replay](#replay). Deterministic checks to $10^{-9}$. Replay matched 239 tables and 42 figures byte for byte.
+
+## 37Q · Can a physical flag prepare the reference without assuming a single excitation?
+
+29 December 2026 UTC · [Source 34f25fe](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/34f25fec71694060da1e4e7b2d97fe7c1c8c643c) · [Frozen comparison 6f0a525](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/6f0a52588e50d805d907300e5ecc4e2dd4673130) · [Closest result and search log](herald-protocol.md) · [Finding, derivation and test](herald.md) · [Data](herald-data.csv) · [Solver](herald.py) · [Plot](herald_plot.py)
+
+[Proof](herald-proof.md), [instrument](herald-check.md), [additional screen](herald-protocol.md#additional-screen-before-evaluating-the-random-wave-control), [loss](herald-loss.csv), [disturbance](herald-ignored.csv), [random waves](herald-wave.csv), [refinement](herald-grid.csv). [Primary](herald-test.csv) needs 59,274 launches for two specified laws. Next audit the common probability geometry.
+
+Run herald.py and herald_plot.py as in [Replay](#replay). Deterministic tolerance $10^{-9}$. Replay matched 245 tables and 43 figures byte for byte.

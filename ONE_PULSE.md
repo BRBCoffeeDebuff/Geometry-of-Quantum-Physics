@@ -997,6 +997,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Turn a faint wave a quarter cycle](OpticalStates/quarter.md). The first changes in two perpendicular directions determine a unit reference in the specified geometry. Comparing two such references gives the squared overlap of their wave shapes. A detector can follow an entire intensity scan on one phase while ignoring the other phase.
 
+## 176. Did the flag leave the right pulse behind?
+
+[Check the pulse after an early flag](OpticalStates/herald.md). The flag could be right while the pulse has been absorbed. Compare the output with four phases of an ordinary wave and with silence. Under the geometric assumptions the readings bound the quality of the flagged preparation. A false flag on one in a thousand empty launches can overwhelm the weakest pulses.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

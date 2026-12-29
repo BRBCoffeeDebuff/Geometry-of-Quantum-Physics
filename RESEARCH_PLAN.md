@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 37Q.** Screen whether a physical flag on an ordinary wave can supply the missing reference. Try phase averaging, requiring a verified blank branch and weak disturbance when the flag is ignored. Compare a continuous phase average, a finite list of phases and a phase-stable launch. Track the scaling needed for errors, flag rate, usable copies and preservation of interference. Challenge the geometry with hidden records and an ordinary nondestructive quantum counter. Compare 33X, 35X and 37P.
+**Current assignment — Note 37R.** Screen the common probability geometry itself. Can consistency of a real flag on a boundary waveform constrain its outgoing comparisons without assuming a joint inner product of norm at most one? Try a finite test by interpolating wave probes, repeat comparison and passive recombination. Separate a falsification of the geometry from a bound on mixtures of ordinary waves. Try an explicit response outside the geometry that passes the five comparisons and the reported silences. Compare 35W, 36V and 37P–Q before extending.
 
 ## Current assessment
 
 **A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 37P |
+| Criterion | Assessment after 37Q |
 |---|---|
-| Proof | The [minimum over a time boundary](OpticalStates/clock.md) weights each band's difference energy by inverse angular frequency. [Additive silence rates](OpticalStates/joint.md) and an independent subdivision law separate sharing from coincidence. [One exact amount](OpticalStates/symbol.md) can fix an ordinary-wave step under a visibility assumption. [Two quadratures](OpticalStates/quarter.md) identify an already available matched reference and give squared transition amplitudes under the probability geometry. |
-| Simplicity | The two perpendicular directions explain the squared overlap rule without reconstructing every optical state. Counting silence explains how to diagnose shared payments. The geometry of matched preparations, the blank calibration and the actual meter are substantial premises. Conventional optics remains shorter for predictions. |
-| Measurable distinction | In the [70/30 example](OpticalStates/joint-check.md) two laws give identical means and totals but differ in port silence by 7.05 percentage points. The [phase test](OpticalStates/quarter-check.md) catches a one-quadrature impostor. These compare devices. No new experimental data or departure from ordinary quantum mechanics. |
-| End-to-end explanation | Open. Only 36.79% of ordinary unit-strength launches give one payment under the ideal law. [Identifying a matched preparation](OpticalStates/quarter-proof.md) does not produce it. The scale in joules, stable records, dynamics of matter and spacetime propagation still need physical input. |
+| Proof | The [minimum over a time boundary](OpticalStates/clock.md) weights difference energy by inverse angular frequency. [Silence rates](OpticalStates/joint.md) separate shared payments from coincidences under subdivision. [Two quadratures](OpticalStates/quarter.md) identify the single-event reference in a common probability geometry. [Four angles and a blank](OpticalStates/herald-proof.md) can bound how near a real flagged preparation comes to that reference, provided its comparison vector has norm at most one. |
+| Simplicity | Two perpendicular directions explain the squared overlap rule without reconstructing the whole optical state space. The output test needs less information than a full device model. Ordinary quantum optics gives the same predictions for a specified device more directly. |
+| Measurable distinction | In the [70/30 example](OpticalStates/joint-check.md) two laws give identical means and totals but differ in port silence by 7.05 percentage points. The [herald test](OpticalStates/herald-check.md) distinguishes two path-coherence models. A complete absorber can fool the primary alone. No experimental data or departure from ordinary quantum mechanics. |
+| End-to-end explanation | Open. Ideal weak preparation requires ever more launches. It still presupposes a flag, a shared probability geometry and actual records. The universal action scale, irreversible selection, interactions of matter and physical spacetime dynamics remain unexplained. |
 
-**Current limit.** A detector bin can hide continuous amounts. Disjoint single-payment events require more than local yes rates. Neither the wave comparison nor a correct display determines which reservoir actually paid the receiver.
+**Current limit.** The mathematical filling is determined by its time boundary. This has not established a physical interior, extra direction of time or gravitational duality. The transition probability geometry is an additional hypothesis. The next study asks how to test it directly.
 
 ## Progress
 
@@ -326,8 +326,9 @@
 | [37N](OpticalStates/symbol.md) | Can one visible nonblank symbol turn the distance law into fixed payments without the full optical reconstruction? | Yes for ordinary waves with independent equal subdivision and a phase-insensitive, fully visible unit reference. An interval can imitate the entire one-step curve. |
 | [37O](OpticalStates/joint.md) | Can one time profile test both the step and its destination on ordinary waves? | Additive silence rates rule out shared increments under joint subdivision. A bounded score checks their size. A time scan covers other waveforms only with extra response assumptions. |
 | [37P](OpticalStates/quarter.md) | Can two tested phases identify a one-payment preparation and its destination law? | Under the common probability geometry, saturating two weak responses identifies a supplied reference. The match between references is squared wave overlap. A single angle fails. |
-| [37Q](#from-a-wave-to-a-detector-record) | Can a physical flag prepare the reference without assuming a single excitation? | Next |
-| [37R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [37Q](OpticalStates/herald.md) | Can a physical flag prepare the reference without assuming a single excitation? | Four phase comparisons and a blank bound the flagged output in the common probability geometry. In the ideal weak limit it approaches the reference with diverging launch cost. |
+| [37R](#from-a-wave-to-a-detector-record) | What physical check could justify the common geometry of ordinary and flagged pulses? | Next |
+| [37S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1195,7 +1196,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 37P.** The two-arrow calculation is shorter than reconstructing an entire optical state space to identify one reference. Ordinary quantum mechanics gives the same probabilities from a supplied state and analyzer more directly. The joint probability geometry and physical existence of a matching source carry the main burden.
 
-**Next assignment, 37Q.** Screen whether a physical flag on an ordinary wave can supply the missing reference. Try phase averaging, requiring a verified blank branch and weak disturbance when the flag is ignored. Compare a continuous phase average, a finite list of phases and a phase-stable launch. Track the scaling needed for errors, flag rate, usable copies and preservation of interference. Challenge the geometry with hidden records and an ordinary nondestructive quantum counter. Compare 33X, 35X and 37P.
+**Two hundred and fifty-sixth decision, 29 December 2026.** [37Q](OpticalStates/herald.md) checks the outgoing pulse from an actual prior flag. In the common probability geometry four phases and silence can certify approach to the one-event direction. Exact undisturbed operation fails for fixed input phase. A small false-flag floor defeats the weak limit. The flag and norm premise are physical inputs.
+
+**Simplicity check after 37Q.** This avoids a complete quantum device model when interpreting a small set of comparisons, at the cost of the joint norm bound. Ordinary quantum optics still gives the shorter explanation of the proposed instrument. There is no new effect outside standard quantum predictions.
+
+**Next assignment, 37R.** Screen the common probability geometry itself. Can consistency of a real flag on a boundary waveform constrain its outgoing comparisons without assuming a joint inner product of norm at most one? Try a finite test by interpolating wave probes, repeat comparison and passive recombination. Separate a falsification of the geometry from a bound on mixtures of ordinary waves. Try an explicit response outside the geometry that passes the five comparisons and the reported silences. Compare 35W, 36V and 37P–Q before extending.
 
 ## Define what light could minimize
 
@@ -1910,6 +1915,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[37O · Did the whole payment go to one receiver?](OpticalStates/joint.md)** A shared payment counts twice in the individual activity rates and once in the total. Under independent subdivision, comparing silence rates detects this. A separate score tests the amount. Most launches of an ordinary pulse still fail to give exactly one payment.
 
 **[37P · What a quarter turn can establish](OpticalStates/quarter.md)** Two perpendicular responses can identify a supplied reference in the wave geometry. The probability of matching another such reference is the squared overlap of their wave shapes. The source of these references remains open.
+
+**[37Q · Did the flag leave the right pulse behind?](OpticalStates/herald.md)** With the proposed comparison geometry, four phase settings and a blank bound how closely a flagged pulse approaches the desired reference. A device that absorbs every pulse can fool a simpler comparison. False flags defeat the weak-input limit.
 
 ## Decide what survives
 
