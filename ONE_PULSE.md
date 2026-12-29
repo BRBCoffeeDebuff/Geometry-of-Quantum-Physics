@@ -1281,6 +1281,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [When two steps join](OpticalStates/tower.md) · Two transitions can have the same interval without joining. Passing a phase around four copies checks the join. If the device has its own clock, it can fake the interval.
 
+## 247. Waiting after the drive
+
+[Waiting after the drive](OpticalStates/wait.md) · Give four copies separate waits after removing the drive. Only intervals close to the reference keep their alignment reliably. A fine band of frequencies can look like a line.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

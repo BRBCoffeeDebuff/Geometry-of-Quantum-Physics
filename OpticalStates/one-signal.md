@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 40I in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 40J in brief.
 
 ## Draw one picture
 
@@ -177,6 +177,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## When two steps join
 
 [See the calculation](tower.md). Two transitions can have the same interval without joining. Passing a phase around four copies checks the join. If the device has its own clock, it can fake the interval.
+
+## Waiting after the drive
+
+[See the calculation](wait.md). Give four copies separate waits after removing the drive. Only intervals close to the reference keep their alignment reliably. A fine band of frequencies can look like a line.
 
 ## Take stock
 

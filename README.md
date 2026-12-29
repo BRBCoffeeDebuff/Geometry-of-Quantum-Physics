@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [When two steps join](OpticalStates/tower.md) A single extra clock can imitate two joined steps. The test works if we can exclude that clock independently.
+**Current finding** · [Waiting after the drive](OpticalStates/wait.md) A hidden clock can be excluded from the free evolution by design. Separate waits reveal two nearby intervals. A continuum can still imitate sharp lines.
 
 ### What the geometry explains so far
 
@@ -157,6 +157,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [40G · Does a random push erase the cost of preserving phase?](OpticalStates/anglecost.md) | After averaging the push angle, matching interference still costs more than matching counts. Exact initial stock has a jump at zero push that disappears at fixed tolerance. |
 | [40H · How much precision makes the supply visible?](OpticalStates/accuracy.md) | When the tolerated error falls as the square of the average push, a single dark-port comparison gives the sharp limiting cost. Fixed tolerance removes the jump. |
 | [40I · Can the transferred phase force a ladder?](OpticalStates/tower.md) | When the apparatus has no independent clock, an interference measurement on four uses can require three equally spaced levels. A coherent controller can imitate that signal. |
+| [40J · Can we remove the hidden clock?](OpticalStates/wait.md) | Independent free waits after the drive reveal two successive frequency gaps within a chosen tolerance. A continuous spectrum can reproduce the measured probability exactly. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
