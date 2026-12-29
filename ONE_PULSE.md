@@ -1125,6 +1125,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Mix what survives with a reference](OpticalStates/fringe.md) at two incident brightnesses. A common delay turns the resulting arrows together. The area they enclose survives the turn. The ring predicts a nonzero area. Even a noiseless brightness scan can overlook hidden matter that preserves neighboring coherences and changes others.
 
+## 208. One step on each ring can still mean two steps
+
+[Put two rings in the same light](OpticalStates/rings.md). Two incident excitations can pay the first step on each ring. Add an energy cost for moving together and the second step becomes harder. Keep only the total momentum in that cost and the rings can turn opposite ways for free. The light alone does not select among these receiver laws.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

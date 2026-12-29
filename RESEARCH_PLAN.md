@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 38W.** Reconnect amount to destination. Screen several identical absorbers coupled to one common optical wave with calibrated port amplitudes. Can the resonance that singles out one step also single out one receiver, including on two occupied inputs? Compare independent rings, an atomic bright state and a shared energy cost. Track what supplies exclusivity, the probabilities and the record. Test the role of temporal distance before introducing any new coupling.
+**Current assignment — Note 38X.** Screen a general positive quadratic kinetic energy for multiple receivers. Can its resonant deposits be characterized by a minimum-distance construction? Test whether certifying every pair guarantees one step for the whole array. Seek a sharp energy gap and tolerance to calibration errors. Separate energy matching from dynamic accessibility.
 
 ## Current assessment
 
 **A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 38V](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 38V |
+| Criterion | Assessment after 38W |
 |---|---|
-| Proof | [Resonant exchange](OpticalStates/debit-proof.md) can select a step on a single ring. [Optical holography](OpticalStates/fringe-proof.md) detects a phase effect in that model and gives an exact criterion for which successful operations a noiseless mean-field scan identifies. |
-| Simplicity | Two optical arrows and their signed area remove a common clock offset. That geometry simplifies the comparison. Spectra, the coupling, the readout and probability rule are still supplied. |
-| Measurable distinction | [Two brightnesses](OpticalStates/fringe-check.md) give a predicted 10.85° phase difference. A brightness-dependent timing error can imitate it. No laboratory data or deviation from conventional quantum mechanics. |
+| Proof | [Two receivers](OpticalStates/rings-proof.md) can each take a step from the same mode. A shared energy cost isolates the bright state in a weak coupling limit. A cost based only on total momentum admits counter-rotation. |
+| Simplicity | A table of energy costs explains three outcomes at fixed wave geometry. The ordinary collective atomic calculation is shorter for the first two. Both require a coupling law and quantized states. |
+| Measurable distinction | [Predicted double marks](OpticalStates/rings-check.md) change from 81.28% to 0.015% at matched input and pulse. Both models are conventional quantum mechanics. No measurements yet. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The energy comparison works for one enabled receiver. Next test whether it can also explain where the mark appears when several receivers share one wave.
+**Current limit.** The receiver energy is still an independent premise. Next test its interpretation as a minimum distance and whether two-site checks suffice to fix the whole array.
 
 ## Progress
 
@@ -358,8 +358,9 @@
 | [38T](OpticalStates/onehit.md) | Can one rotor register exactly one step for any nonempty input in a controlled limit? | Yes on each fixed preparation. Three pushes cover inputs one through three but almost miss four. A growing sequence has bounded mean work at finite mean number and diverging duration. |
 | [38U](OpticalStates/debit.md) | Can the light itself pay for the step? | Yes in a resonant exchange model. The control work vanishes in a long-duration limit. A residual phase survives that cannot be removed by changing the time origin. |
 | [38V](OpticalStates/fringe.md) | Can a hologram of the outgoing wave expose the phase cost of a step? | Two coherent brightnesses reveal a 10.85° difference immune to common delay. Hidden memory can fool even a complete scan of first moments. |
-| [38W](#from-a-wave-to-a-detector-record) | Can energy matching select both the receiver and one step? | Next |
-| [38X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [38W](OpticalStates/rings.md) | Can energy matching select both the receiver and one step? | Independent rings allow two simultaneous steps. A shared cross term suppresses the second, while a total-only cost lets opposite motions go free. Calibrated couplings still set the location law. |
+| [38X](#from-a-wave-to-a-detector-record) | Can a shortest-distance rule identify the possible deposits and can testing every pair certify the whole receiver? | Next |
+| [38Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1355,7 +1356,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 38V.** Two arrows and their signed area remove one timing nuisance. Preparing ordinary waves is simpler than preparing selected number superpositions. The conservative sample budget is larger. The same effect follows from standard optical moments. This is an instrument comparison within quantum mechanics.
 
-**Next assignment, 38W.** Reconnect amount to destination. Screen several identical absorbers coupled to one common optical wave with calibrated port amplitudes. Can the resonance that singles out one step also single out one receiver, including on two occupied inputs? Compare independent rings, an atomic bright state and a shared energy cost. Track what supplies exclusivity, the probabilities and the record. Test the role of temporal distance before introducing any new coupling.
+**Two hundred and eighty-eighth decision, 29 December 2026.** [38W](OpticalStates/rings.md) separates a local first step from a unique step across the apparatus. The full rotor yields independent spin absorption, a bright state or a degenerate set of counter-rotating marks depending only on the kinetic cross term. All three share the incident wave geometry. Keeping single-mark trials alone can make a 70/30 setup look like 99.53/0.47.
+
+**Simplicity check after 38W.** The bright-state calculation already explains the single incident excitation. The ring geometry shows when a shared charge suppresses two marks, at the price of an added interaction. The full model remains more elaborate than the usual atomic approximation.
+
+**Next assignment, 38X.** Screen a general positive quadratic kinetic energy for multiple receivers. Can its resonant deposits be characterized by a minimum-distance construction? Test whether certifying every pair guarantees one step for the whole array. Seek a sharp energy gap and tolerance to calibration errors. Separate energy matching from dynamic accessibility.
 
 ## Define what light could minimize
 
@@ -2134,6 +2139,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[38U · The light can pay for the step](OpticalStates/debit.md)** A rotor can absorb one light excitation with vanishing switch work in a limit of increasing duration. Two interference tests reveal a phase left in the light that no choice of time origin removes. Both ladders and their matching were assumed.
 
 **[38V · What two holograms reveal](OpticalStates/fringe.md)** In the exchange model the surviving light changes phase by 10.85° between two brightnesses. A common clock error cancels. Two holograms can test the phase effect but cannot generally reconstruct the absorber.
+
+**[38W · One step on each ring can still mean two steps](OpticalStates/rings.md)** Two independent rings both advance on 81.28% of two-excitation launches in the calculation. Sharing half the energy cost nearly eliminates double steps. The light history is the same. A total-only energy lets opposite motions cancel.
 
 ## Decide what survives
 

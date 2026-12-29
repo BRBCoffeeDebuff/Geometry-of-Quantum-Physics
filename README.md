@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [What two holograms reveal](OpticalStates/fringe.md) In the exchange model the surviving light changes phase by 10.85° between two brightnesses. A common clock error cancels. Two holograms can test the phase effect but cannot generally reconstruct the absorber.
+**Current finding** · [One step on each ring can still mean two steps](OpticalStates/rings.md) Two independent rings both advance on 81.28% of two-excitation launches in the calculation. Sharing half the energy cost nearly eliminates double steps. The light history is the same. A total-only energy lets opposite motions cancel.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -108,6 +108,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [38T · Can one rotor register exactly one step for any nonempty input in a controlled limit?](OpticalStates/onehit.md) | Yes on each fixed preparation. Three pushes cover inputs one through three but almost miss four. A growing sequence has bounded mean work at finite mean number and diverging duration. |
 | [38U · Can the light itself pay for the step?](OpticalStates/debit.md) | Yes in a resonant exchange model. The control work vanishes in a long-duration limit. A residual phase survives that cannot be removed by changing the time origin. |
 | [38V · Can a hologram of the outgoing wave expose the phase cost of a step?](OpticalStates/fringe.md) | Two coherent brightnesses reveal a 10.85° difference immune to common delay. Hidden memory can fool even a complete scan of first moments. |
+| [38W · Can energy matching select both the receiver and one step?](OpticalStates/rings.md) | Independent rings allow two simultaneous steps. A shared cross term suppresses the second, while a total-only cost lets opposite motions go free. Calibrated couplings still set the location law. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
