@@ -2,6 +2,8 @@
 
 **[Short guide to the argument and its limits](route.md)** · [Six-port experiment](rays.md) · [How the reference detector acquires numbers](../OutcomeGeometry/passive.md) · [Research plan](../RESEARCH_PLAN.md) · [Project index](../README.md)
 
+**[Shortest present route from measurements to an optical state](silent.md)** · [Local test and proof](screen.md) · [Why the signed-average route needs care](parity.md)
+
 A wave is a useful probe. There can be other preparations that look very different from waves. Which probability rules can they have if they work in the same optical circuits?
 
 ## Replay

@@ -6,16 +6,16 @@
 
 ## Current assessment
 
-**The geometric program has two conditional successes and an open gap between them.** [A clock, a wave and a detector](OpticalStates/route.md) is the short route through the results. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling of a time boundary, a physical record and a gravitational duality.
+**Two on/off detectors can help reconstruct a quantum state of light.** [A clock, a wave and a detector](OpticalStates/route.md) traces the argument from the temporal boundary to optical records. [What silence measures](OpticalStates/silent.md) gives the simplest current detector assumptions. The [holography program](#holography-as-a-core-geometric-question) keeps the mathematical filling, physical memory and gravitational claims separate.
 
-| Criterion | Assessment after 36K |
+| Criterion | Assessment after 36M |
 |---|---|
-| Proof | [Mixing and one disk symmetry](OpticalStates/clock.md) fix the Gaussian of the minimum action up to calibration. [Two histograms](OpticalStates/parity.md) give a common geometry for signed comparisons. If calibrated pass probabilities have the requisite shared map, [a dark reference](OutcomeGeometry/passive.md) and [optical circuits](OpticalStates/rays.md) recover count directions and the squared-projection rule for accessible sharp states. |
-| Simplicity | The boundary explains the weighting of frequencies and diagnoses a [vacuum noise cost](OpticalStates/emission.md). The full reconstruction still uses more assumptions than a conventional optical calculation. |
-| Measurable distinction | [An even–odd interference comparison](OpticalStates/parity-check.md) gives a 22.48 percentage point contrast at 95% efficiency. This is a conventional quantum prediction. No experiment or measured deviation is claimed. |
-| End-to-end explanation | Open. The calibrated count is an input in the histogram argument. A common law for physical propagation, energy scales, interacting matter and the formation of a single permanent record remains missing. |
+| Proof | [Mixing and a disk symmetry](OpticalStates/clock.md) select the Gaussian of the minimum action up to calibration. Given a Gaussian reference, independent products, passive mixing and a rule for ignoring ports, [threshold events](OpticalStates/silent-proof.md) force the [positive state representation](OpticalStates/screen-proof.md) for the measured optical system. The multimode construction uses copies of one source with a quiet-probability zero. |
+| Simplicity | The on/off route drops a photon-count postulate, a common probability map and analytic regularity. It still assumes continuously adjustable displacements, a calibrated integral and consistency in arbitrarily large finite circuits. The forward quantum calculation remains shorter. |
+| Measurable distinction | The [four-detector test](OpticalStates/silent-check.md) predicts about .0008% versus 2.82% success for identical versus distinguishable inputs at the specified loss and background. Conventional quantum mechanics gives the same contrast. No experiments or measured deviations are claimed. |
+| End-to-end explanation | Open. The wave comparison must be physically realized as the quiet response. The procedure assumes actual detector records and leaves their occurrence, the value of the universal action scale, physical propagation and interacting matter unresolved. |
 
-**Current limit.** The histograms alone permit a signed comparison of [minus one thirtieth](OpticalStates/parity-proof.md#two-failure-cases). Establishing positive state probabilities requires more. Also, [calibration on empty input](OpticalStates/minimum.md) can leave a device completely wrong on two photons.
+**Current limit.** [One false distribution](OpticalStates/screen-check.md) passes every displaced local test. A joint test breaks it but [two percent loss](OpticalStates/silent-check.md) can conceal the failure. The next target is the integral calibration for ignoring a port.
 
 ## Progress
 
@@ -1141,6 +1141,8 @@ A fixed continuous finite-time map on connected inputs cannot produce varying ex
 **Notes 23–26.** A successful optical construction is the first part of a theory. Preserve the same physical primitives as the tests become harder. State every additional assumption when it first enters.
 
 ### 23   Reconstruct the quantum state and dynamics
+
+**[Threshold reconstruction, 29 December 2026](OpticalStates/silent.md).** The [local curvature test](OpticalStates/screen.md) is recovered as a limit of actual joint on/off events. The unique state describes the calibrated quiet map. It does not logically identify every other detector or hidden label. Check the discard calibration next.
 
 **[Optical reconstruction, 29 December 2026](OpticalStates/route.md).** A calibrated [sharp optical comparison](OpticalStates/rays.md) and the [local replacement rule](OpticalStates/device.md) recover state and process structure on the specified domain. [Two histograms](OpticalStates/parity.md) test a premise of that reconstruction. The [finite-energy counterexample](OpticalStates/minimum.md) requires monitoring the energy a device can supply as well as the energy in its inputs.
 

@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Proof and simulation index](README.md) · [One pulse through the project](../ONE_PULSE.md) · [Earlier route from a wave to a mark](../OutcomeGeometry/route.md)
 
-**How far can geometry take us?** We have a way to derive an optical distance and a separate way to reconstruct the probability rule for optical experiments. We can identify where each argument needs information about a real apparatus. We still lack an end-to-end geometric explanation of quantum physics.
+**How far can geometry take us?** A boundary minimum can select the distance between waves. A separate argument starting from which detectors stay quiet can recover the quantum state describing the measured light. We can identify where each argument needs information about a real apparatus. We still lack an end-to-end geometric explanation of quantum physics.
 
 ## 1. What does light minimize?
 
@@ -28,7 +28,19 @@ One special change of the clock, together with freedom to shift the time origin,
 
 At one setting the wave energy more than doubles while the predicted match stays fixed. A [different smooth clock change](clock.md) fails that symmetry. Ordinary coherent photon counting gives the same pass probability by asking for zero counts in a displaced field. The geometric argument explains why a specific symmetry would select this weighting. It has yet to explain why nature requires that symmetry or the value of $a$.
 
-## 3. What connects a wave comparison to other preparations?
+## 3. Can a detector with two answers suffice?
+
+**Start with silence.** Move a reference wave around in amplitude and phase. Measure how often every detector stays quiet. The resulting map has one height at every point. For ordinary waves take the Gaussian comparison from the previous step. Identifying a mathematical pass with this particular detector response is a physical assumption.
+
+Now split off a small fraction of the light. Require the main detector to stay quiet while the tap clicks. This difference between two quiet frequencies measures how the map bends near that point. The crucial calibration says that **ignoring one port is equivalent to integrating the probability of silence over the two reference coordinates on that port**, with the area scale set by the blank wave.
+
+[One candidate map](screen.md) passes every local check but predicts a negative chance for two simultaneous events after equal splitting. Requiring valid joint patterns in all the available circuits is powerful. With independent inputs, calibrated displacements and passive optical mixing it [forces a unique positive quantum state](silent-proof.md) for the observed map. In one mode ordinary wave references suffice. For several modes the proof also uses a repeatable source that makes silence impossible at some setting.
+
+![The weak test and the resource cost of extracting a one-unit reference](silent.png)
+
+The argument has no photon-number assumption. It already assumes that each launch gives recorded answers. It leaves the physical amount deposited on such a launch open. And it uses all finite circuits, with arbitrarily small probabilities allowed. [A realistic loss example](silent-check.md) shows why even a two-percent loss matters.
+
+### Why we changed the argument
 
 A light meter can distinguish two preparations that respond almost identically to ordinary waves. Does that mean that it has access to a completely hidden direction? [Two experiments](parity.md) address this. First measure the distance between two independent wave-reference readings. Then mix the inputs and count marks in the difference output. If the two histograms agree under the specified calibration, the average sign of that count, even positive and odd negative, is a dot product. Every vector on this map is accessible in principle to wave probes.
 
@@ -36,7 +48,7 @@ There is a catch. A dot product can be negative. [A fully specified pair of tabl
 
 A second argument **starts** with a common map for pass probabilities. Add a sharp reference meter, the ability to prepare its symbols, independent circuits and a response that stays dark on empty input. Require consistency with wave comparisons and nonnegative probabilities in all the circuits. Then [a dark port can isolate the first number](../OutcomeGeometry/passive.md). With calibrated references, [a network of six ports](rays.md) can test interference between vacuum and pairs. More generally the sharp accessible signals have the usual squared-projection probabilities.
 
-These are two conditional arguments. It would be circular to use counted marks to certify the map and then announce that the map explained why there are counted marks. The numerical value of the action deposited in a physical detector requires still more information.
+These earlier arguments explain why we looked for a route through silence. It would be circular to use counted marks to certify the map and then announce that the map explained why there are counted marks. The numerical value of the action deposited in a physical detector requires still more information.
 
 ## 4. What makes a device predictable?
 
@@ -56,10 +68,11 @@ A real test of simplification counts assumptions, including the instruments need
 | Task | Input being spent | What is earned |
 |---|---|---|
 | Compare two real periodic histories | One real trace per channel, zero constant carrier, fixed period, mixer law, clock symmetries and one action calibration | A unique relative weight for every harmonic and one binary match probability for each pair |
+| Infer the state from silence | One bit per detector, a complex reference setting per mode, passive optics, independence and integration over ignored outputs. In several modes also a source with a zero | A unique positive quantum state for the map and the calibrated threshold probabilities |
 | Infer a common map from two histograms | Two real coordinates per optical mode per reference reading, integer count, a radial calibration for every pair | Signed comparison geometry and full wave access. A match interpretation still needs support |
 | Recover sharp optical probabilities from the map | Accessible sharp labels, independent products, passive mixing with known complex coefficients, exhaustiveness and consistency of finite circuits | A count basis and probabilities for all accessible sharp optical superpositions within the hypotheses |
 | Predict one squeezed output | One specified mode, two complex gain coefficients, mean vacuum occupation, bosonic channel rules | A bound on every event and a complete count law at equality |
 
 Conventional quantum mechanics gives the predictions more directly once states, dynamics and measurements are specified. The geometric approach has been most useful for identifying a minimum, finding where information is lost and exposing hidden assumptions. So far no calibrated experiment in this record separates it from conventional quantum mechanics. A universal action scale, the origin of one lasting outcome, the dynamics of interacting matter and a geometric account of the full range of quantum phenomena remain open.
 
-**A useful next challenge** is to obtain the missing positivity from the behavior of physical circuits while assuming as little as possible about the labels on the meter. The [current assignment](../RESEARCH_PLAN.md) tracks the live question and the [index](README.md) links proofs, prior work, counterexamples and replay commands.
+**The next question** is why ignoring a port should equal integrating its reference settings. That identity is immediate in the conventional theory and remains an assumption in the geometric account. The [current assignment](../RESEARCH_PLAN.md) tracks the live question and the [index](README.md) links proofs, prior work, counterexamples and replay commands.

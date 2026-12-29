@@ -886,6 +886,7 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 | Question | Shortest useful account so far | Physical input still needed |
 |---|---|---|
 | Which distance compares two waves? | [Mix two comparisons and change the clock](OpticalStates/clock.md) | A symmetry of the full waveform and an action calibration |
+| How much can a detector with two answers tell us? | [Compare joint quiet frequencies at a weak tap](OpticalStates/silent.md) | A calibrated integral for ignored outputs, passive circuits and an extra source in several modes |
 | Does every comparison fit on one map? | [Compare two ordinary histograms](OpticalStates/parity.md) | A calibrated signed count and the separate interpretation as a probability |
 | How much light comes from empty input? | [Inspect both senses of phase rotation](OpticalStates/emission.md) | A driven quantum channel and calibrated mean fields. A [minimum](OpticalStates/minimum.md) can fix a state |
 | What can be distinguished by one deadline? | [Minimize the action difference between completions](ActionScale/overlap.md) | Coherent inputs, vacuum fluctuations, phase reference and action scale |
