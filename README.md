@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Which wave can be made exactly?](OpticalStates/whichwave.md) With unrestricted free orbital control, an exact single neutral wave and quiet background force the same pulse family as the earlier geometric minimum. Width, time, stream and the action unit remain free.
+**Current finding** · [How much the shape can change](OpticalStates/nearshape.md) A 99% global single-wave fidelity forces at least 97% agreement with a member of the pulse family. Two orthogonal pulses can look almost identical after selecting a narrow band.
 
 ### What the geometry explains so far
 
@@ -185,6 +185,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [41I · How long a delay can create one neutral wave?](OpticalStates/halftime.md) | Half a period is necessary and sufficient for the ideal adjacent pair. At a quarter period a specified stream reaches at most 72.86%. |
 | [41J · Does the half-period result survive continuous frequencies?](OpticalStates/linewait.md) | No finite span suffices on the line. For the Lorentzian pair, the smallest achievable error has order pulse width divided by delay span. |
 | [41K · Can one exact neutral wave select its own shape?](OpticalStates/whichwave.md) | Free one-body preparation selects a single-stream exponential orbital family. Several partial rotations can beat one replacement only at fidelity at or below half. |
+| [41L · Does near-perfect preparation still select a pulse family?](OpticalStates/nearshape.md) | At 99% global fidelity the target matches some pulse by at least 97%. The loss factor three is sharp. A narrow conditional frequency window can be arbitrarily misleading. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

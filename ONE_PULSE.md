@@ -1393,6 +1393,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Which wave can be made exactly?](OpticalStates/whichwave.md) · The same pulse family follows by a second route. An exact density wave must weight every division of energy equally, while a free single pair has independent orbital amplitudes. Both requirements force exponential orbitals.
 
+## 275. How much the shape can change
+
+[How much the shape can change](OpticalStates/nearshape.md) · At 99% whole-state fidelity the wave itself must match some member of the family by at least 97%. Selecting a small band of frequencies can hide an entirely wrong shape.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

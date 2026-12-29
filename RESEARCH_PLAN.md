@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 41L.** Screen the stability of shape selection under imperfect global fidelity. Begin with the top singular vector of the symmetric current kernel, test its geometric-sequence concentration in a freely chosen clock, then compare a finite bandwidth measurement with a full-state guarantee.
+**Current assignment — Note 41M.** Screen a projection on finitely many chosen fermion orbitals with all other occupations unobserved. Test the three-component target, its best unrestricted free overlap and a readout using pair rotations. Retain failures of postselection.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 41K](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 41L](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 41K |
+| Criterion | Assessment after 41L |
 |---|---|
-| Proof | [A shape converse](OpticalStates/whichwave-proof.md) selects the matched family from a pure single-wave requirement without imposing minimum cost. It uses free number-preserving fermions. |
-| Simplicity | Only an exponential in frequency can factor into independent particle and vacancy amplitudes while depending only on the sum. The width and center remain open. |
-| Measurable distinction | [The third shape](OpticalStates/whichwave-check.md) distinguishes one replacement from several partial rotations in an ideal six-orbital simulator. A single click is insufficient. |
+| Proof | [Sharp local stability](OpticalStates/nearshape-proof.md) gives at least 97% template fidelity at 99% whole-state success for any number of free streams. |
+| Simplicity | The first shape change beyond shifting and stretching is split three ways. Adjusting the two free orbitals can absorb two terms. |
+| Measurable distinction | [A limited bandwidth](OpticalStates/nearshape-check.md) can give more than 99.997% conditional agreement between orthogonal waves. The omitted probability mass is essential. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** An exact state condition has replaced the minimum-cost premise. A realistic test needs stability and control of the unobserved modes. The action scale, probability law and an enduring outcome are still assumptions.
+**Current limit.** The pulse inference needs global fidelity. A conditional in-band match cannot supply it. The action scale, probability law and definite outcome are still open.
 
 ## Progress
 
@@ -425,8 +425,9 @@
 | [41I](OpticalStates/halftime.md) | How long a delay can create one neutral wave? | Half a period is necessary and sufficient for the ideal adjacent pair. At a quarter period a specified stream reaches at most 72.86%. |
 | [41J](OpticalStates/linewait.md) | Does the half-period result survive continuous frequencies? | No finite span suffices on the line. For the Lorentzian pair, the smallest achievable error has order pulse width divided by delay span. |
 | [41K](OpticalStates/whichwave.md) | Can one exact neutral wave select its own shape? | Free one-body preparation selects a single-stream exponential orbital family. Several partial rotations can beat one replacement only at fidelity at or below half. |
-| [41L](#from-a-wave-to-a-detector-record) | If preparation is nearly perfect, must the wave be close to a member of the matched family? | Next |
-| [41M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [41L](OpticalStates/nearshape.md) | Does near-perfect preparation still select a pulse family? | At 99% global fidelity the target matches some pulse by at least 97%. The loss factor three is sharp. A narrow conditional frequency window can be arbitrarily misleading. |
+| [41M](#from-a-wave-to-a-detector-record) | Can six selected orbitals test the source without a global reference check? | Next |
+| [41N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1699,7 +1700,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 41K.** The shortest argument is that independent amplitudes depending only on their summed frequency must be exponentials. This removes a cost premise but replaces it with an exact quantum state condition. The geometry and quantum treatment have equal predictive content here.
 
-**Next assignment, 41L.** Screen the stability of shape selection under imperfect global fidelity. Begin with the top singular vector of the symmetric current kernel, test its geometric-sequence concentration in a freely chosen clock, then compare a finite bandwidth measurement with a full-state guarantee.
+**Three hundred and fifty-fifth decision, 29 December 2026.** [41L](OpticalStates/nearshape.md) proves that near certainty still forces the exponential orbital shape with a sharp local coefficient. Two orthogonal waves can have nearly unit overlap after selecting a narrow band.
+
+**Simplicity check after 41L.** The three equal divisions of the first shape distortion explain the sharp factor. The proof combines a known Hardy space estimate with the measured state geometry. The readout and action scale remain premises.
+
+**Next assignment, 41M.** Screen a projection on finitely many chosen fermion orbitals with all other occupations unobserved. Test the three-component target, its best unrestricted free overlap and a readout using pair rotations. Retain failures of postselection.
 
 ## Define what light could minimize
 
@@ -2612,6 +2617,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[41J · The ring and the traveling pulse](OpticalStates/linewait.md)** Half a period works on the ring. On an open line no finite delay span converts this charged pair into a single neutral wave with certainty. Longer filters can approach it.
 
 **[41K · Which wave can be made exactly?](OpticalStates/whichwave.md)** With unrestricted free orbital control, an exact single neutral wave and quiet background force the same pulse family as the earlier geometric minimum. Width, time, stream and the action unit remain free.
+
+**[41L · How much the shape can change](OpticalStates/nearshape.md)** A 99% global single-wave fidelity forces at least 97% agreement with a member of the pulse family. Two orthogonal pulses can look almost identical after selecting a narrow band.
 
 ## Decide what survives
 
