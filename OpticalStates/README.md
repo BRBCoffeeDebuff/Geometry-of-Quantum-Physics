@@ -210,3 +210,11 @@ Run prepare.py and prepare_plot.py as in [Replay](#replay). Deterministic with $
 [Weighted expansion and locality](mixing-proof.md), [instrument](mixing-check.md), [tail](mixing-tail.csv), [transpose](mixing-transpose.csv), [probe settings](mixing-probes.csv), [cutoffs](mixing-cut.csv). [Primary](mixing-test.csv) needs 475 launches per arm. Next test what the wave geometry supplies to the optical argument.
 
 Run mixing.py and mixing_plot.py as in [Replay](#replay). Seed 360624, $10^{-8}$ absolute target. One hundred and forty-three tables and twenty-four figures replayed byte for byte.
+
+## 36Y · Can a clock deformation isolate a single-mode stretch?
+
+29 December 2026 UTC · [Source 783c3e3](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/783c3e3eaccff4c066179de5cd80e1eb17444d8e) · [Frozen comparison 287fab6](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/287fab6af3fe769e120b4d6d56ba53814c80dbc4) · [Closest result and search log](isolate-protocol.md) · [Finding, derivation and test](isolate.md) · [Data](isolate-data.csv) · [Solver](isolate.py) · [Plot](isolate_plot.py)
+
+[Uniform proof](isolate-proof.md), [apparatus and audit](isolate-check.md), [grid and cutoff](isolate-cut.csv), [delay and bare clock](isolate-controls.csv). [Primary](isolate-test.csv) needs 635 repeats for the two specified mean laws. Next examine a finite active device with auxiliary modes.
+
+Run isolate.py and isolate_plot.py as in [Replay](#replay). Deterministic error target $10^{-8}$ on low inputs. One hundred and forty-seven tables and twenty-five figures replayed byte for byte.

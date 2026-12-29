@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 36Y.** Return to the time boundary. Screen whether the single-mode stretch used in the optical reconstruction can itself be isolated from a smooth change of clock and the common quarter turn J. Test a lone retiming first, then a repeated sequence using a second-harmonic clock flow, its inverse and J to cancel passive mode mixing. Prove a convergence statement in the full waveform space or give a counterexample. Separate ideal waveform control, amplitude transport on unknown inputs and the physical cost of causal implementation.
+**Current assignment — Note 36Z.** Screen whether a finite active multimode device with measured action on displacements and a blank return can replace the postulated single-mode drive. Try passive changes of basis and a finite echo. Separate control of means from substitution of complete observed distributions, include the spectator modes and seek a realistic counterexample. Account for mode count and the cost of suppressing unwanted modes.
 
 ## Current assessment
 
@@ -308,8 +308,9 @@
 | [36V](OpticalStates/latent.md) | Can all measured states really be described by one final loss? | Under local repeated drives on joint signals, yes. Positive transmission gives a unique pre-loss quantum state. Zero gives ordinary wave mixtures. |
 | [36W](OpticalStates/prepare.md) | Does the same apparatus reach every optical state before loss? | Every state is approximable in trace norm on finitely many modes given successful records and unrestricted resources. The measured closure is the fixed-loss image. |
 | [36X](OpticalStates/mixing.md) | Can ordinary randomization force continuous quantum dynamics? | Yes if countable recipes of finite mean delivered occupation are interchangeable, including on joints with a spectator. The mean preparation cost can still diverge. |
-| [36Y](#from-a-wave-to-a-detector-record) | Can a clock deformation isolate a single-mode stretch? | Next |
-| [36Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [36Y](OpticalStates/isolate.md) | Can a clock deformation isolate a single-mode stretch? | Clock changes alone fail. Add one common quarter turn and a symmetric sequence converges with inverse-square error across the entire waveform space. |
+| [36Z](#from-a-wave-to-a-detector-record) | Can one finite multimode device supply the optical drive? | Next |
+| [36[ onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1105,7 +1106,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 36X.** The continuity assumption has become a substitution principle for actual ensembles. Dense states and product locality suffice under this stronger mixture rule. The ordinary quantum description remains shorter. The clock origin of the powered stretch deserves a separate test.
 
-**Next assignment, 36Y.** Return to the time boundary. Screen whether the single-mode stretch used in the optical reconstruction can itself be isolated from a smooth change of clock and the common quarter turn J. Test a lone retiming first, then a repeated sequence using a second-harmonic clock flow, its inverse and J to cancel passive mode mixing. Prove a convergence statement in the full waveform space or give a counterexample. Separate ideal waveform control, amplitude transport on unknown inputs and the physical cost of causal implementation.
+**Two hundred and thirty-eighth decision, 29 December 2026.** [36Y](OpticalStates/isolate.md) uses the known frequency sign crossing and symmetric product formula to isolate a stretch. One clock or any number of smooth retimings alone cannot do it. A sequence using the common turn has a trace-norm error bound on waveform maps. A quarter-period delay gives a different output. Strong aliasing at the coarsest time grid was retained.
+
+**Simplicity check after 36Y.** The temporal boundary gives a useful construction with two types of control, one clock flow and a shared phase operation. Standard optics specifies the target stretch directly. Waveform geometry leaves the response to an unknown preparation open.
+
+**Next assignment, 36Z.** Screen whether a finite active multimode device with measured action on displacements and a blank return can replace the postulated single-mode drive. Try passive changes of basis and a finite echo. Separate control of means from substitution of complete observed distributions, include the spectator modes and seek a realistic counterexample. Account for mode count and the cost of suppressing unwanted modes.
 
 ## Define what light could minimize
 
@@ -1784,6 +1789,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[36W · The price of reaching a state](OpticalStates/prepare.md)** A repeated drive and binary comparisons can approach every state on a fixed number of optical modes before final loss. The acceptance probability can be extremely small.
 
 **[36X · The device that reads a recipe](OpticalStates/mixing.md)** With a countable preparation rule and independence on product inputs, a device on the dense optical states has a unique continuous quantum instrument. Finite average delivered occupation does not bound the cost of repeated preparation.
+
+**[36Y · Why waiting gives the wrong wave](OpticalStates/isolate.md)** A smooth clock change and a common quarter turn can approximate a stretch of one mode, with a proof covering arbitrarily high frequencies. Replacing the turn with a delay leaves a large third harmonic. The claim concerns waveform control.
 
 ## Decide what survives
 

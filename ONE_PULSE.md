@@ -925,6 +925,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A lottery with a long tail](OpticalStates/mixing.md) exposes a machine that tries to distinguish two recipes for the same pulse. Requiring equality even for countable lotteries supplies the continuity needed for the optical device argument. Finite signal energy and finite preparation cost are different promises.
 
+## 158. Why waiting gives the wrong wave
+
+[Changing the playback speed](OpticalStates/isolate.md) takes a pure tone to a mixture. A common quarter turn at every frequency lets us cancel the mixing and keep a stretch of the fundamental in the limit. A delay leaves a third harmonic. The controller needs power and an actual filter.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
