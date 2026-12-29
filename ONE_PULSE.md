@@ -757,6 +757,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [An extra quiet reading](OutcomeGeometry/pair.md) replaces the known mean for one interference comparison. For the reference pulse the first detector is silent 68.679% of the time and both are silent 47.168% of the time. Under the specified optics that forces a plus rate above 75%. Lose about half the arriving light to inefficient detectors and a brighter input can mimic both readings while giving only 74.436%.
 
+## 116. Find where whole numbers enter
+
+[Toss a coin for each lit cell](OutcomeGeometry/divide.md). The chance that all survive is a whole-number power of the retention probability. Requiring agreement with every physical division of light gives a known representation by independent marks given their total number. It also works with continuous waves and ordinary Poisson counters. A battery can supply almost any energy per flash.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

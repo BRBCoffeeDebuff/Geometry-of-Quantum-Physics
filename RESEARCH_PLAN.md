@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 35I.** Screen whether consistent silence probabilities across arbitrary divisions of a beam force integer counts without an input photon model. Compare physical splitting with attenuation alone. Test finite resolution and ask what fixes the energy carried by a count.
+**Current assignment — Note 35J.** Screen whether one finite splitter with calorimetric readings and nested quiet events can test a fixed amount per mark without resolving their number. Separate energy proportional to count from equality of every individual deposit. Try arbitrary correlated energies, hidden reservoirs and detector errors.
 
 ## Current assessment
 
@@ -266,8 +266,9 @@
 | [35F](OutcomeGeometry/slice.md) | What fraction of the retained beam does the reader need? | A growing number in a vanishing fraction can suffice in the limit. At any finite number, some lost light forbids the full perfect service. |
 | [35G](OutcomeGeometry/floor.md) | Can a single quiet fraction certify the limiting path geometry? | With a known mean and common rotations, one dark probability controls the complex path matrix. Removing the mean breaks the test. |
 | [35H](OutcomeGeometry/pair.md) | Can two quiet fractions replace calibration of the mean? | Yes for a specified interference bound. Losses in the taps can fake both readings. |
-| [35I](#from-a-wave-to-a-detector-record) | Can splitting a beam into many ports force an integer count? | Next |
-| [35J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [35I](OutcomeGeometry/divide.md) | Can splitting a beam into many ports force an integer count? | A common quiet probability for every grouping gives the established count representation. A single unequal split tests a fractional rule. |
+| [35J](#from-a-wave-to-a-detector-record) | Can one finite splitter check the amount per mark without counting them? | Next |
+| [35K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -894,7 +895,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 35H.** The joint readings remove a source calibration for one fixed observable. The passive response and photon law still do most of the explanatory work. The smooth inequality also holds for continuously varying exponents under the same analytic formula.
 
-**Next assignment, 35I.** Screen whether consistent silence probabilities across arbitrary divisions of a beam force integer counts without an input photon model. Compare physical splitting with attenuation alone. Test finite resolution and ask what fixes the energy carried by a count.
+**One hundred and ninety-sixth decision, 29 December 2026.** [35I](OutcomeGeometry/divide.md) uses a random group of cells to recover the known symmetric point process result without supposing photon arrivals. One unequal splitter gives an exact signed gap and total variation distance for a fractional alternative. Calibration error can fake it.
+
+**Simplicity check after 35I.** The coin picture explains integer powers cheaply. The assumption that every group in every physical instrument has the same quiet response at a given share is expensive. It gives an operational meaning to a count and no rule linking that count to phase or energy.
+
+**Next assignment, 35J.** Screen whether one finite splitter with calorimetric readings and nested quiet events can test a fixed amount per mark without resolving their number. Separate energy proportional to count from equality of every individual deposit. Try arbitrary correlated energies, hidden reservoirs and detector errors.
 
 ## Define what light could minimize
 
@@ -1485,6 +1490,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[35G · Check a complex pattern with a quiet port](OutcomeGeometry/floor.md)** A known mean and one empty-port rate can certify an interference bound despite arbitrary number fluctuations. A different mean can reverse the result.
 
 **[35H · Predict a fringe at unknown brightness](OutcomeGeometry/pair.md)** With two calibrated taps we can bound an interference score even when the average brightness is unknown. The calculation assumes how photons split.
+
+**[35I · Find where whole numbers enter](OutcomeGeometry/divide.md)** Consistency of every detector grouping gives a distribution of integer counts. A fractional substitute can fit every pair of ports and still fail at three.
 
 ## Decide what survives
 

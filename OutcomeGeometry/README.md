@@ -80,3 +80,11 @@ Run floor.py, floor_certificate.py and floor_plot.py as in [Replay](#replay). [L
 [Proof](pair-proof.md) specializes the general linear-program comparison on p. 6 of [Fundamental limits](https://arxiv.org/pdf/2503.17480#page=6). A change of weights gives both a tangent score and the sharp infimum over all photon distributions. A single threshold without a mean fails. [Calibration design](pair-test.csv) uses 153,118 independent paired readings, .001 bias and .01 risk. [Losses](pair-fake.csv) can invalidate it. Next test whether splitting laws justify a count model.
 
 Run pair.py and pair_plot.py with floor.py available as in [Replay](#replay). Deterministic [optical propagation](pair-optical.csv) to $10^{-10}$, [linear programs](pair-opt.csv) to $10^{-8}$ at the largest cutoff, [far-tail solutions](pair-tail.csv) including failed attempts.
+
+## 35I · Can splitting a beam into many ports force an integer count?
+
+29 December 2026 UTC · [Source e3ea543](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e3ea5431284a570008af754e13df2629f0977714) · [Frozen comparison 7cceb69](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/7cceb698d5f62e68f3b4ff62d7d0adb05edb23a7) · [Closest result and search log](divide-protocol.md) · [Finding, derivation and test](divide.md) · [Data](divide-data.csv) · [Solver](divide.py) · [Plot](divide_plot.py)
+
+[Proof](divide-proof.md) uses the established Kallenberg Theorem 12.12 and Baslingker–Dan Theorem 3. One unequal splitter gives an exact TV separation against every integer mixture. A uniform approximation over all fractions is closest at adjacent powers. [Design](divide-test.csv) uses 74,827 launches with .002 bias and .01 risk. [Calibration failure](divide-controls.csv) gives an exact false match. No common energy per mark follows. Next add calibrated calorimetry.
+
+Run divide.py and divide_plot.py as in [Replay](#replay). Deterministic [mask enumeration](divide-groups.csv), [subset inversion](divide-extend.csv) to $10^{-10}$, [independent linear programs](divide-uniform.csv) within $10^{-8}$ at the finest resolution.
