@@ -372,3 +372,11 @@ Run herald.py and herald_plot.py as in [Replay](#replay). Deterministic toleranc
 [Proof](orthogonal-proof.md), [experiment](orthogonal-check.md), [overlap](orthogonal-angle.csv), [number cutoff](orthogonal-grid.csv), [independence](orthogonal-copies.csv). [Designs](orthogonal-test.csv) require 3,726,182 launches for the general test or 8,923 for just the two alternatives. Next return to the boundary formulation.
 
 Run orthogonal.py and orthogonal_plot.py as in [Replay](#replay). Deterministic tolerance $10^{-9}$. Replay matched 250 tables and 44 figures byte for byte.
+
+## 37S · Can joining two minimum-action fillings supply the missing probability geometry?
+
+29 December 2026 UTC · [Source aab3372](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/aab3372bf6f705322692a1ebd81cb132a78ffb39) · [Frozen comparison faf9197](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/faf91975512bcbffc71a8af58abfb7b6215b2cf1) · [Closest result and search log](seam-protocol.md) · [Finding, derivation and test](seam.md) · [Data](seam-data.csv) · [Solver](seam.py) · [Plot](seam_plot.py)
+
+[Proof](seam-proof.md), [experiment](seam-check.md), [bandwidth](seam-band.csv), [strip](seam-strip.csv), [direct lattice](seam-edges.csv), [refinement](seam-mesh.csv), [circle](seam-period.csv). [Design](seam-test.csv) requires 224,810 launches per sign. Next investigate continuation and phase.
+
+Run seam.py and seam_plot.py as in [Replay](#replay). Deterministic checks to $10^{-9}$ on finite identities. Mesh errors are separate. Replay matched 257 tables and 45 figures byte for byte.

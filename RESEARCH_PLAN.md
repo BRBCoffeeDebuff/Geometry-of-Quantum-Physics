@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 37S.** Return to the holographic boundary model. Screen gluing and reflection positivity for the actual minimum-action kernel on wave histories. Distinguish a Euclidean auxiliary field from physical signal time. Compare the finite lattice, a single Fourier mode and separated boundary intervals. Test whether joining two fillings supplies a positive state space, a complex phase or only a real Gaussian weight. Account for the determinant, zero mode and freely chosen action scale. Compare WaveHistory/join, ActionScale/boundary, 33H–K, 36H and 37P before investing.
+**Current assignment — Note 37T.** Screen whether the positive response across the cut determines the full complex wave pairing by continuation. Distinguish rotating the separation variable, rotating the two boundary arguments and translating actual signal time. Check the spectral condition, orientation, contact terms, stability and a finite observable. Compare the chiral current and free-field reconstruction literature with 33G, 36H, 37P and 37S.
 
 ## Current assessment
 
@@ -328,8 +328,9 @@
 | [37P](OpticalStates/quarter.md) | Can two tested phases identify a one-payment preparation and its destination law? | Under the common probability geometry, saturating two weak responses identifies a supplied reference. The match between references is squared wave overlap. A single angle fails. |
 | [37Q](OpticalStates/herald.md) | Can a physical flag prepare the reference without assuming a single excitation? | Four phase comparisons and a blank bound the flagged output in the common probability geometry. In the ideal weak limit it approaches the reference with diverging launch cost. |
 | [37R](OpticalStates/orthogonal.md) | What physical check could justify the common geometry of ordinary and flagged pulses? | The earlier two-copy histogram condition suffices for wave responses with calibration. One more probe shape exposes a mode-insensitive effect that passes every scan along the original shape. |
-| [37S](#from-a-wave-to-a-detector-record) | Can joining two minimum-action fillings supply the missing probability geometry? | Next |
-| [37T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [37S](OpticalStates/seam.md) | Can joining two minimum-action fillings supply the missing probability geometry? | One sign fails positivity. The other gives a real geometry whose distance decays as a pulse moves away from the cut. The optical distance stays fixed. |
+| [37T](#from-a-wave-to-a-detector-record) | Can the dependence across a cut recover the missing phase and the original distance? | Next |
+| [37U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1205,7 +1206,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 37R.** The geometric inequality tests a general premise. The orthogonal probe by itself is much cheaper for this particular fault. More detector calibrations do not explain why the time boundary should give a single map of all preparations. Return to that premise.
 
-**Next assignment, 37S.** Return to the holographic boundary model. Screen gluing and reflection positivity for the actual minimum-action kernel on wave histories. Distinguish a Euclidean auxiliary field from physical signal time. Compare the finite lattice, a single Fourier mode and separated boundary intervals. Test whether joining two fillings supplies a positive state space, a complex phase or only a real Gaussian weight. Account for the determinant, zero mode and freely chosen action scale. Compare WaveHistory/join, ActionScale/boundary, 33H–K, 36H and 37P before investing.
+**Two hundred and fifty-eighth decision, 29 December 2026.** [37S](OpticalStates/seam.md) separates literal joining from the optical comparison. A sign reversal fails a two-by-two test. Normalized positive joining gives a different distance on the original wave labels. A sharp bandwidth cutoff can even reverse the predicted contrast.
+
+**Simplicity check after 37S.** Local gluing gives an elegant real inner product and a clear counterexample to identifying it directly with the optical kernel. The conventional spectral explanation of the two pulses is shorter once the detector is specified.
+
+**Next assignment, 37T.** Screen whether the positive response across the cut determines the full complex wave pairing by continuation. Distinguish rotating the separation variable, rotating the two boundary arguments and translating actual signal time. Check the spectral condition, orientation, contact terms, stability and a finite observable. Compare the chiral current and free-field reconstruction literature with 33G, 36H, 37P and 37S.
 
 ## Define what light could minimize
 
@@ -1924,6 +1929,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[37Q · Did the flag leave the right pulse behind?](OpticalStates/herald.md)** With the proposed comparison geometry, four phase settings and a blank bound how closely a flagged pulse approaches the desired reference. A device that absorbs every pulse can fool a simpler comparison. False flags defeat the weak-input limit.
 
 **[37R · One more wave shape can expose a false match](OpticalStates/orthogonal.md)** A meter that ignores the mode can pass every test along one wave shape. A second shape can make those responses impossible to fit in the proposed geometry. This is a test of what the apparatus measures.
+
+**[37S · Join a pulse to its mirror image](OpticalStates/seam.md)** An upright reflection gives a valid comparison on a cut sheet. Moving a pulse away from the cut sends this comparison toward silence even though its optical distance stays fixed. Inverting the trace breaks positivity.
 
 ## Decide what survives
 

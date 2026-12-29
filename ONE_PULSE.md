@@ -1005,6 +1005,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Exchange the strengths in the two paths and flip one sign](OpticalStates/orthogonal.md). The resulting wave has zero overlap with the original. A meter that ignores the difference can fool every scan in one shape. A second shape can reveal that its probabilities cannot describe the proposed preparation.
 
+## 178. Join a pulse to its mirror image
+
+[Join a pulse to its mirror image](OpticalStates/seam.md). For one sign the normalized overlap exceeds one. The other sign measures how much information reaches the cut. The original optical comparison measures a different distance. The difference survives any constant change of units.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
