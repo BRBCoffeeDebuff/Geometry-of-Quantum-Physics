@@ -1,0 +1,7 @@
+rule,transmission,odd_window
+ideal,1,0.4908421805556
+round,1,0
+corrected,1,0.4908421805556
+ideal,0.8,0.4796188980108
+round,0.8,0
+corrected,0.8,0.05513132782055

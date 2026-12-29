@@ -53,7 +53,8 @@ def main():
                        "oriented.py", "oriented_plot.py",
                        "pairing.py", "pairing_plot.py",
                        "calibrate.py", "calibrate_plot.py",
-                       "blur.py", "blur_plot.py"):
+                       "blur.py", "blur_plot.py",
+                       "steps.py", "steps_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

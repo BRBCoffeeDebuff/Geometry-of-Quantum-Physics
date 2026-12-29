@@ -949,6 +949,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Pair the input and output settings](OpticalStates/blur.md) when comparing a pulse with ordinary waves. This gives a stable prediction if the detector setting has sufficient deliberate spread. Shuffling the same settings gives a different answer.
 
+## 164. The amount on one reading
+
+[A meter can report every odd input as an even result](OpticalStates/steps.md) without changing the average. The depth slope predicted by the harmonic filling supplies a noise comparison. Exact equality fixes all the energy effects in the reconstructed optical domain, while rare levels are hard to check.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

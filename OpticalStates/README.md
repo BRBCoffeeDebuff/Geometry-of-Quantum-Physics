@@ -258,3 +258,11 @@ Run calibrate.py and calibrate_plot.py as in [Replay](#replay). Deterministic $1
 [Positive recipe and stability bound](blur-proof.md), [readout and cost](blur-check.md), [covariance](blur-cov.csv), [scalar failure](blur-witness.csv), [sharp bound](blur-stability.csv), [reference budget](blur-budget.csv). [Primary](blur-test.csv) distinguishes matched from independent controls. Next return to the energy meter.
 
 Run blur.py and blur_plot.py as in [Replay](#replay). Deterministic $10^{-8}$ optical tolerance. The clean replay matched 173 tables and 30 figures.
+
+## 37E · Can a single noise measurement fix the energy readings?
+
+29 December 2026 UTC · [Source c925aa7](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c925aa7d9241aa5c728875f5c56768f32f5521fb) · [Frozen comparison 41cd6d4](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/41cd6d488d089b71c8540d9fc72a4eb5ab8504c9) · [Closest result and search log](steps-protocol.md) · [Finding, derivation and test](steps.md) · [Data](steps-data.csv) · [Solver](steps.py) · [Plot](steps_plot.py)
+
+[Proof and error intervals](steps-proof.md), [instrument and audit](steps-check.md), [finite spacing](steps-depth.csv), [loss](steps-loss.csv), [phase control](steps-dark.csv), [rare levels](steps-tail.csv). [Primary](steps-test.csv) tests rounding only. Next seek a comparison at fixed finite depth.
+
+Run steps.py and steps_plot.py as in [Replay](#replay). Deterministic $10^{-9}$ moment and $10^{-5}$ slope goals. A first failed slope step is retained. Replay matched 179 tables and 31 figures.
