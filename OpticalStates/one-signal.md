@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the shortest route through the evidence up to 38V.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 38Z in brief.
 
 ## Draw one picture
 
@@ -42,6 +42,12 @@ Put that clock on a ring. A [phase ramp](fold.md) can give the right yes or no e
 
 This uses a discrete spectrum on both sides. And success on a number input can still hide damage to the outgoing wave. [Two interference tests](debit-phase.md) reveal an angle that cannot be corrected simply by changing the reading time. We can also [make two optical holograms](fringe.md). Record the surviving light against a reference at two brightnesses. An error in the time origin rotates both arrows together. Their angle difference survives. In this model it is 10.85°. A hidden memory can still change what happens to the wave without changing any of these mean readings.
 
+## When several receivers compete
+
+Give each receiver its own ring. Two incoming excitations can now move [two different rings](rings.md). Connect all the receivers to [one floating conductor](network.md), and attach that conductor to ground through one more equal capacitor. Each step now also charges a common capacitor. Adding the second step costs too much for the light that remains on resonance. This is a familiar way of blocking a second absorption. The first step can still be in a superposition of locations. We need the quantum measurement rule to assign the individual probabilities.
+
+Now [straighten the ring into a long tape](unwrapped.md) with the same marks repeated. A repeating interaction still transfers one unit of momentum when it takes one quantum from the light. A receiver starting between the marks in momentum usually has the wrong energy for a long weak pulse. A ring with a randomly shifted momentum origin can give exactly the same records. The measured step alone cannot tell us the shape of the underlying space.
+
 ## Take stock
 
 | Picture | What it explains | What it uses |
@@ -49,8 +55,9 @@ This uses a discrete spectrum on both sides. And success on a number input can s
 | A sheet filled in from its boundary | A distance between histories | A calibrated clock, measured waveforms, and an energy minimization rule |
 | Two energy curves meeting | Why one forward step can resonate | Discrete light and rotor momenta, a matched frequency and an exchange interaction |
 | Two arrows against a reference | A measurable phase change that survives a common clock error | Two brightnesses, a calibrated reference, the one-step record and ordinary optical statistics |
+| One shared capacitor | Why two separate steps can cost too much | A matched photon energy, integer charges and ordinary electrostatics |
 
-These pictures answer different questions. The first does not yet imply the second. We still have to explain how a pulse shared by several receivers gives one particular receiver a mark.
+These pictures answer different questions. We cannot yet deduce the amount of action or a single lasting mark from the distance between light histories.
 
 ## What could change our minds?
 

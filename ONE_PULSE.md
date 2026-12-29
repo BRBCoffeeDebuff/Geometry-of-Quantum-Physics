@@ -1137,6 +1137,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Connect equal capacitors](OpticalStates/network.md) from each receiver to a neutral conductor and from it to ground. The branch energies count each individual charge squared. The last capacitor counts the sum squared. A simple circuit therefore produces the shared energy law, although the discrete charges still have to come from elsewhere.
 
+## 211. A step without a circle
+
+[Replace a wheel by a long tape](OpticalStates/unwrapped.md) with the same repeating marks. A single periodic exchange still adds one momentum unit. On the tape different starting momenta need different amounts of energy for the step. A long weak rectangular pulse accepts so few of them that an ordinary fixed packet almost always misses.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

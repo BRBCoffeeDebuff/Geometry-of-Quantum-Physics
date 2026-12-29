@@ -1,6 +1,6 @@
 # What the clock explains and what the detector adds
 
-[Short guide through 38V](one-signal.md) · [Project index](../README.md) · [The distance picture](route.md) · [Proofs, data and code](README.md) · [Live research plan](../RESEARCH_PLAN.md)
+[Short guide through 38Z](one-signal.md) · [Project index](../README.md) · [The distance picture](route.md) · [Proofs, data and code](README.md) · [Live research plan](../RESEARCH_PLAN.md)
 
 **We have a geometric comparison of light signals and a conditional reconstruction of optical quantum mechanics. We still lack a physical explanation of why one detector takes one fixed amount of action.** Follow one pulse from its wave shape to a pair of receivers.
 
@@ -77,6 +77,8 @@ The sheet picture helps quantify the missing information. Allow an edge weight o
 **An energy circle.** [Three intended marks](simplex.md) can share their energy with a fourth, even when each pair passes. The energy test has a minimum-distance interpretation. A different argument is needed to find how often the extra answer appears.
 
 **A physical cost.** [One neutral conductor](network.md) links all the terminals. Individual capacitors store the energy of each charge. A capacitor to ground stores the energy of the sum. Choosing equal capacitances maximizes the gap to unwanted integer marks. Continuously variable charges break that argument.
+
+**One step can also occur on a line.** A [repeated wave](unwrapped.md) can supply the same momentum change everywhere. For a fixed spread of starting momenta a weak rectangular pulse eventually misses almost every time. To keep the transfer efficient, the receiver wave has to spread over more and more periods. A set of rings with random offsets mimics every periodic reading.
 
 ## The short route from a wave to two readings
 
@@ -180,4 +182,4 @@ There is also a [split-meter argument](split.md) for sharp and noisy receivers i
 2. The [classical routing model](../PhaseRouting/README.md) still permits rescaling and partial transfers at finite duration. The optical reconstruction uses additional statistical and composition assumptions. The pad test also needs a calibrated relation between phase shifts and energy.
 3. The account assumes there are definite records to compare. It leaves open how one stable record forms, how matter interacts and how propagation in spacetime arises.
 
-The [next investigation](../RESEARCH_PLAN.md) asks what the periodic coupling can do on its own when the initial momentum is continuous.
+The [next investigation](../RESEARCH_PLAN.md) asks whether a shaped pulse can cover the same band of starting momenta at little cost.

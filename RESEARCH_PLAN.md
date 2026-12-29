@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 38Z.** Screen an unwrapped phase coordinate with continuous initial momentum and the same periodic exchange as the compact ring. Determine whether the step, the transfer probability or both survive. Bound the cost in phase extent of approaching the compact response. Compare an ordinary unknown offset on a compact receiver and a fixed preparation on the line.
+**Current assignment — Note 39A.** Screen arbitrary pulse shapes and phase sweeps for an offset band in the one-photon exchange. Derive or break a pulse power versus accepted bandwidth bound with all backward steps retained. Compare a control that knows the offset. Separate the cost of the pulse from energy paid by the photon.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 38V](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 38Z](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 38Y |
+| Criterion | Assessment after 38Z |
 |---|---|
-| Proof | [A neutral conductor and equal capacitors](OpticalStates/network-proof.md) give the maximum-gap kinetic law. For passive networks with matched integer steps, terminal connectivity after removing ground certifies the whole array. |
-| Simplicity | One physical connection replaces an arbitrary matrix of interactions. Classical electrostatics gives its energy. The integer spectrum remains separate. |
-| Measurable distinction | At two given cross coefficients the [passive lower bound](OpticalStates/network-check.md) on the third is 4/9. The earlier extra resonance requires 1/3. No hardware realization or new physics claimed. |
+| Proof | [A periodic exchange on a line](OpticalStates/unwrapped-proof.md) gives one step on absorption. Fixed normalizable packets lose the signal in the weak rectangular pulse limit. High efficiency costs increasing extent on the line. |
+| Simplicity | A repeated coupling suffices for an increment. A wheel with a random offset can reproduce every periodic readout on the line. |
+| Measurable distinction | [At strength 1/32](OpticalStates/unwrapped-check.md) the predicted transfer rates are 99.93% from rest and 12.44% for a uniform band. This tests the preparation under ordinary quantum dynamics. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The passive argument requires integer charge increments. Next separate the periodicity of the coupling from a compact phase space and a discrete initial charge.
+**Current limit.** The preparation bound uses rectangular pulses. Next test whether shaping the pulse removes the trade between accepted momentum range and control resources.
 
 ## Progress
 
@@ -361,8 +361,9 @@
 | [38W](OpticalStates/rings.md) | Can energy matching select both the receiver and one step? | Independent rings allow two simultaneous steps. A shared cross term suppresses the second, while a total-only cost lets opposite motions go free. Calibrated couplings still set the location law. |
 | [38X](OpticalStates/simplex.md) | Can a shortest-distance rule identify the possible deposits and can testing every pair certify the whole receiver? | A distance identifies minimum energy. Pair checks alone miss a three-ring tie. At weak coupling the extra state has probability asymptotic to $g^2/3$ in the example. |
 | [38Y](OpticalStates/network.md) | Does ordinary passive coupling protect one receiver step? | Yes for connected terminals after ground removal and matched single steps. A neutral conductor and equal capacitors realize the largest gap. Integer charge is still assumed. |
-| [38Z](#from-a-wave-to-a-detector-record) | Does an unwrapped phase still give a step, and what does a reliable hit cost? | Next |
-| [39A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [38Z](OpticalStates/unwrapped.md) | Does an unwrapped phase still give a step, and what does a reliable hit cost? | A single harmonic fixes the change even on the line. A fixed packet misses in the weak rectangular pulse limit. Randomly shifted rings exactly imitate its periodic records. |
+| [39A](#from-a-wave-to-a-detector-record) | Can a shaped pulse cover a whole band of starting momenta at little cost? | Next |
+| [39B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1370,7 +1371,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 38Y.** One uncharged conductor replaces a list of cross interactions. The static derivation uses standard electrostatics. The proof of exclusion relies on integer subtotals and a matched frequency. It gives neither a reason for integer charge nor a transition law.
 
-**Next assignment, 38Z.** Screen an unwrapped phase coordinate with continuous initial momentum and the same periodic exchange as the compact ring. Determine whether the step, the transfer probability or both survive. Bound the cost in phase extent of approaching the compact response. Compare an ordinary unknown offset on a compact receiver and a fixed preparation on the line.
+**Two hundred and ninety-first decision, 29 December 2026.** [38Z](OpticalStates/unwrapped.md) shows that a periodic exchange can transfer one momentum unit even on a line. A fixed normalizable packet misses in the weak rectangular pulse limit. An uncertainty bound with attainable leading constant quantifies the cost of approaching certainty. Randomly shifted compact rotors reproduce the periodic observations.
+
+**Simplicity check after 38Z.** A repeated wave explains a momentum increment with fewer topological assumptions. It preserves the quantum of light and the coupling. A repeated readout cannot distinguish continuous sectors from a classical spread of offset rings.
+
+**Next assignment, 39A.** Screen arbitrary pulse shapes and phase sweeps for an offset band in the one-photon exchange. Derive or break a pulse power versus accepted bandwidth bound with all backward steps retained. Compare a control that knows the offset. Separate the cost of the pulse from energy paid by the photon.
 
 ## Define what light could minimize
 
@@ -2155,6 +2160,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[38X · When three receivers admit a fourth answer](OpticalStates/simplex.md)** A shortest-distance rule identifies minimum energy. All pairs can pass their tests while an extra signed deposit costs exactly one unit. The pulse still almost never reaches it.
 
 **[38Y · A shared conductor gives the optimal cost](OpticalStates/network.md)** A neutral conductor and equal capacitors give the largest gap to unintended deposits. A connected passive network excludes the three-site tie under single-step calibration. Continuous classical charge still breaks the argument.
+
+**[38Z · A step without a circle](OpticalStates/unwrapped.md)** A periodic exchange can add one momentum unit on a line. A fixed wavepacket almost always misses a long weak rectangular pulse. A circle with a randomized offset exactly copies the measured statistics.
 
 ## Decide what survives
 
