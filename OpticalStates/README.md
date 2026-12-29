@@ -314,3 +314,11 @@ Run forms.py and forms_plot.py as in [Replay](#replay). Deterministic spectral s
 [Proof](split-proof.md), [comparison](split-check.md), [spectral refinement](split-grid.csv), [operator check](split-operator.csv), [controls](split-controls.csv). [Primary](split-test.csv) uses 32,145 launches per setting. Next check whether repetition replaces sharpness.
 
 Run split.py and split_plot.py as in [Replay](#replay). Deterministic, tolerance $10^{-9}$ for finite identities. Replay matched 210 tables and 37 figures byte for byte.
+
+## 37L · Can repetition and splitting together force a fixed amount without assuming sharpness?
+
+29 December 2026 UTC · [Source f8e2633](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f8e26338c54edd4f86049732f074c6ca49cccdfc) · [Frozen comparison 146e25e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/146e25e25ea82983a2bebd76f61b14d11b1fc17b) · [Closest result and search log](again-protocol.md) · [Finding, derivation and test](again.md) · [Data](again-data.csv) · [Solver](again.py) · [Plot](again_plot.py)
+
+[Proof](again-proof.md), [design](again-check.md), [candidate states](again-state.csv), [superpositions](again-super.csv), [error budget](again-precision.csv), [missing records](again-missing.csv). [Primary](again-test.csv) uses 355 pairs in addition to calibration. Next test a boundary clock symmetry across harmonics.
+
+Run again.py and again_plot.py as in [Replay](#replay). Deterministic sums and quadrature at $10^{-9}$. Replay matched 216 tables and 38 figures byte for byte.

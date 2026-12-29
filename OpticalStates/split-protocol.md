@@ -43,3 +43,7 @@ n9229  site:arxiv.org 'multiplexing' 'arbitrary detectors' identical beam splitt
 n9230  site:arxiv.org 'Gaussification' general operator iterative measurement vacuum beamsplitter Gaussian fixed point recurrence Eisert Browne Theorem matrix elements
 n9231  site:arxiv.org general Gaussification protocol trace class operators recurrence matrices vacuum convergence characteristic function associated noncommutative central limit convolution
 ~~~
+
+## Audit after derivation
+
+On the next cross-frequency review I found the closer internal overlap in [26M §1](../Fields/energy-proof.md#1-what-does-a-passive-splitter-conserve). That note already proves the compound Poisson conclusion for a stationary one-frequency meter. Its [literature log](../Fields/energy-protocol.md) also locates Smirnov Eqs. 4–5. The difference here is deriving diagonality of a bounded score without assuming stationarity. The sharp case then follows by spectral inversion at one rate. The frozen design remains in the linked protocol commit.

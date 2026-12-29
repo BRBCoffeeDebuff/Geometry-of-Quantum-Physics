@@ -19,6 +19,8 @@ This tests a distributional property. Mean energy balance does not imply it.
 
 ## Short proof
 
+[26M §1](../Fields/energy-proof.md#1-what-does-a-passive-splitter-conserve) already gives the scalar argument after imposing stationarity. The additional step here is to obtain the diagonal score operator from vacuum and split data.
+
 Let $B_s=\int e^{-sy}E(dy)$, a positive contraction. It fixes vacuum because $\langle0|(I-B_s)|0\rangle=0$. In particular all its vacuum cross terms vanish. Put $a_s=\langle1|B_s|1\rangle\in(0,1]$ and $f(z)=\langle z|B_s|z\rangle$. The coherent expansion gives
 
 $$

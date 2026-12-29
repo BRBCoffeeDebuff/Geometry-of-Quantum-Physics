@@ -977,6 +977,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Compare one meter with two copies at half power](OpticalStates/split.md). Score the total before averaging. If splitting never changes that average over a range of weak waves, a sharp one-mode energy has equal steps. Paying zero or two at random also passes, but gives a noisy measurement of the input.
 
+## 171. One reliable nonblank reading
+
+[Try a fresh meter on the same oscillator](OpticalStates/again.md). If even one nonzero amount is perfectly reproducible and two score averages survive splitting, the ordinary single-mode measurement rules require a fixed step. A shared memory can make this inference fail.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
