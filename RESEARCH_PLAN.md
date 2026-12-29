@@ -2,20 +2,22 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 41S.** Screen whether the obstructed four-pair spectrum can arise from a single traveling density wave. Require an explicit normalized kernel and a test against distinct numerical decompositions. Avoid treating an arbitrary amplitude matrix as a traveling wave.
+**Current assignment — Note 41T.** Return to the boundary measurement. Screen whether the measured spectral intensity of a single pulse fixes the optimal preparation cost. Start with phase retrieval by reflecting a complex polynomial zero in a three-mode Laguerre pulse. Test clock shifts, direct waveform measurements and an independent phase reference.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 41R](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+[Which distance does a wave minimize?](OpticalStates/which-distance.md) summarizes the eight studies in 41L–41S and separates control cost from distance between temporal histories.
 
-| Criterion | Assessment after 41R |
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 41S](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+
+| Criterion | Assessment after 41S |
 |---|---|
-| Proof | [Counterexample](OpticalStates/fourlinks-proof.md) for four pairs, with exact leading small-angle cost and a quantitative gap for arbitrary free starting states. |
-| Simplicity | The same three exchange links are stronger when two particles are lifted. The full energy budget must cover both inputs. |
-| Measurable distinction | [Two energy splittings](OpticalStates/fourlinks-check.md) differ by a factor of 1.1547 in a proposed simulator. The direct fidelity test needs much greater precision. |
+| Proof | [Traveling-wave example](OpticalStates/lastterm-proof.md) shows why an exact angle rule through three pairs [fails with four](OpticalStates/fourlinks-proof.md) in a finite apparatus. |
+| Simplicity | One corrected pulse coefficient yields the required shape. The angle to a single move predicts too little cost once the same exchange acts more strongly elsewhere. |
+| Measurable distinction | [Two energy splittings](OpticalStates/fourlinks-check.md) in a model apparatus differ by a factor of 1.1547. Identifying the specified wave requires a calibrated phase-sensitive analyzer. All results are mathematical or simulated. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The full-sector budget is a physical premise. The exact finite-angle optimum and the realization as a traveling wave are open.
+**Current limit.** The wave identity is exact. A time-local implementation of the controls, a universal action scale and a mechanism for individual detector records remain open.
 
 ## Progress
 
@@ -432,8 +434,9 @@
 | [41P](OpticalStates/helpers.md) | Can hidden orbitals shorten the optimal route? | The same exact minimum holds for a local target with any finite number of hidden modes. The budget must include their full energy range. |
 | [41Q](OpticalStates/oneangle.md) | Does a single amplitude set the cost? | Yes for up to three matched pairs. The optimal cost is the angle to the strongest single promotion, even if partial rotations start closer. One traveling pulse gives 36 degrees. |
 | [41R](OpticalStates/fourlinks.md) | Does a fourth pair change the answer? | Yes. The full energy range includes two promotions. At four pairs a small symmetric turn costs asymptotically 15.47% more than the angle. |
-| [41S](#from-a-wave-to-a-detector-record) | Can a traveling wave realize the spectrum that breaks the angle rule? | Next |
-| [41T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [41S](OpticalStates/lastterm.md) | Can a traveling wave have the obstructed spectrum? | Yes. One corrected coefficient gives a normalized pulse with three equal weaker amplitudes. Its four-pair cost exceeds the angle in the finite apparatus. |
+| [41T](#from-a-wave-to-a-detector-record) | Can boundary intensity predict the preparation cost without measuring phase? | Next |
+| [41U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1734,7 +1737,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 41R.** The energy range prices configurations a chosen trajectory may leave empty. A single angular distance ceases to be the answer. Ordinary quantum mechanics also gives this result.
 
-**Next assignment, 41S.** Screen whether the obstructed four-pair spectrum can arise from a single traveling density wave. Require an explicit normalized kernel and a test against distinct numerical decompositions. Avoid treating an arbitrary amplitude matrix as a traveling wave.
+**Three hundred and sixty-second decision, 29 December 2026.** [41S](OpticalStates/lastterm.md) realizes the four-pair obstruction with one explicit traveling density wave using known Hankel geometry. A similar pulse with 98.33% squared overlap loses the equal weaker amplitudes.
+
+**Simplicity check after 41S.** An explicit pulse carries the counterexample back to the time model. Known Hankel geometry suffices to specify it. The generator, full energy budget, fermion statistics and action scale remain assumptions.
+
+**Next assignment, 41T.** Return to the boundary measurement. Screen whether the measured spectral intensity of a single pulse fixes the optimal preparation cost. Start with phase retrieval by reflecting a complex polynomial zero in a three-mode Laguerre pulse. Test clock shifts, direct waveform measurements and an independent phase reference.
 
 ## Define what light could minimize
 
@@ -2661,6 +2668,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[41Q · The angle selected by a wave](OpticalStates/oneangle.md)** For one through three matched pairs, the least cost is the angle to the strongest single move. A pulse mixing the first and third shapes gives exactly 36 degrees.
 
 **[41R · A fourth pair changes the answer](OpticalStates/fourlinks.md)** In four pairs the same exchange links are stronger with two promotions than with one. Even a different time-dependent pairwise control cannot attain the small-angle prediction.
+
+**[41S · A traveling wave that breaks the angle rule](OpticalStates/lastterm.md)** One normalized traveling density wave realizes the four-pair counterexample. This is a result about the control of a state in a fermion model. Its interpretation as a physical route for light remains open.
 
 ## Decide what survives
 

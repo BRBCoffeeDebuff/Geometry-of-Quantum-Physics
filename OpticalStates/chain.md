@@ -1,6 +1,6 @@
 # What the clock explains and what the detector adds
 
-[Short guide through 41R](one-signal.md) · [Project index](../README.md) · [The distance picture](route.md) · [Proofs, data and code](README.md) · [Live research plan](../RESEARCH_PLAN.md)
+[Short guide through 41S](one-signal.md) · [Project index](../README.md) · [The distance picture](route.md) · [Proofs, data and code](README.md) · [Live research plan](../RESEARCH_PLAN.md)
 
 **We have a geometric comparison of light signals and a conditional reconstruction of optical quantum mechanics. We still lack a physical explanation of why one detector takes one fixed amount of action.** Follow one pulse from its wave shape to a pair of receivers.
 
@@ -220,6 +220,8 @@ The sheet picture helps quantify the missing information. Allow an edge weight o
 
 **[A fourth pair changes the answer](fourlinks.md)** In four pairs the same exchange links are stronger with two promotions than with one. Even a different time-dependent pairwise control cannot attain the small-angle prediction.
 
+**[A traveling wave that breaks the angle rule](lastterm.md)** One normalized traveling density wave realizes the four-pair counterexample. This is a result about the control of a state in a fermion model. Its interpretation as a physical route for light remains open.
+
 ## The short route from a wave to two readings
 
 **First count the silences on complete pulses.** Suppose the direct reading has the same distribution as the sum of independent readings on equal pieces of the wave. Under repeated subdivision an ordinary pulse behaves statistically like a Poisson number of positive payments. There can be no payment, exactly one, or several. The amount of each payment might still vary.
@@ -322,4 +324,4 @@ There is also a [split-meter argument](split.md) for sharp and noisy receivers i
 2. The [classical routing model](../PhaseRouting/README.md) still permits rescaling and partial transfers at finite duration. The optical reconstruction uses additional statistical and composition assumptions. The pad test also needs a calibrated relation between phase shifts and energy.
 3. The account assumes there are definite records to compare. It leaves open how one stable record forms, how matter interacts and how propagation in spacetime arises.
 
-The [next investigation](../RESEARCH_PLAN.md) follows this question. Can a traveling wave realize the spectrum that breaks the angle rule?
+The [next investigation](../RESEARCH_PLAN.md) follows this question. Can boundary intensity predict the preparation cost without measuring phase?

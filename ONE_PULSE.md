@@ -1421,6 +1421,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A fourth pair changes the answer](OpticalStates/fourlinks.md) · A fourth active pair breaks the simple angle rule. The same three links are stronger when two particles are lifted, even if the chosen signal lifts only one.
 
+## 282. A traveling wave that breaks the angle rule
+
+[A traveling wave that breaks the angle rule](OpticalStates/lastterm.md) · A small correction to the last pulse coefficient makes the three weaker orbital moves equally strong. The four-pair obstruction therefore occurs for a single traveling density wave.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

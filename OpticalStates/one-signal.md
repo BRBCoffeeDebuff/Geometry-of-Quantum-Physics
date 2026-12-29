@@ -2,7 +2,9 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 41R in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 41S in brief.
+
+For the recent source results, [Which distance does a wave minimize?](which-distance.md) compares the boundary calculation, the nearest state and the fastest preparation.
 
 ## The shortest way to see the difference
 
@@ -378,6 +380,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## A fourth pair changes the answer
 
 [See the calculation](fourlinks.md). A fourth active pair breaks the simple angle rule. The same three links are stronger when two particles are lifted, even if the chosen signal lifts only one.
+
+## A traveling wave that breaks the angle rule
+
+[See the calculation](lastterm.md). A small correction to the last pulse coefficient makes the three weaker orbital moves equally strong. The four-pair obstruction therefore occurs for a single traveling density wave.
 
 ## Take stock
 
