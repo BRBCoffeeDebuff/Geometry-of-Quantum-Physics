@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 35Y.** Screen whether the agreement hypothesis can follow from independent detector properties. Keep the Gaussian wave comparison. Try phase invariance of the matched label tests, accessibility of the sharp preparations by wave probes, and normalization without assuming diagonal purity equality. Look for hidden record refinements and a finite counterexample first. Require a physical test of any replacement premise and bound what finite brightness data can establish about the first labels.
+**Current assignment — Note 35Z.** Screen deriving the receiver constraint from ordinary optical composition. Within the joint geometry use vacuum preparations and calibrated passive division. Try an array of weakly responsive, individually matched tests with a vacuum guard. Derive or break coefficient positivity without postulating a thermal comparison or equality of agreement rates. Try to remove individual weak-response assumptions and quantify finite resolution.
 
 ## Current assessment
 
@@ -282,8 +282,9 @@
 | [35V](OutcomeGeometry/scramble.md) | Can scrambling phases explain the joint probabilities missing at three ports? | Yes given equivalence to a mixture of sharp occupations. One additional unequal split suffices for the missing three-port direction. The full family gives ordinary boson counting. |
 | [35W](OutcomeGeometry/gram.md) | Can a distance condition supply the missing link between phase and joint outcomes? | A common Euclidean map of matched probabilities forces the phase equivalence with calibrated one-input trials. Every triangle can pass while the map fails. |
 | [35X](OutcomeGeometry/labels.md) | Can the wave-history distance generate the geometry of individual records? | Gaussian wave comparisons and a saturated record agreement test force Poisson labels. A shared geometry then gives ordinary passive optical counting. Energy needs calibration. |
-| [35Y](#from-a-wave-to-a-detector-record) | Can an ordinary property of the receiver explain why record agreement retains the wave comparison? | Next |
-| [35Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [35Y](OutcomeGeometry/receiver.md) | Can a second receiver give a symbol its number? | Quiet groups and a reciprocal test turn each symbol into a mixture of counts. Sharp accessibility or single-use discrimination then forces one count per symbol. |
+| [35Z](#from-a-wave-to-a-detector-record) | Can ordinary passive division alone supply the missing positivity? | Next |
+| [36A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -974,7 +975,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 35X.** The wave and label pictures now join conditionally. Symbols need no value initially. However the hypothesis of matching rates over an infinite sequence with calibrated phase averaging is substantial. Ordinary quantum optics derives that agreement as well as the counting law. There is no simplification yet for predicting general experiments.
 
-**Next assignment, 35Y.** Screen whether the agreement hypothesis can follow from independent detector properties. Keep the Gaussian wave comparison. Try phase invariance of the matched label tests, accessibility of the sharp preparations by wave probes, and normalization without assuming diagonal purity equality. Look for hidden record refinements and a finite counterexample first. Require a physical test of any replacement premise and bound what finite brightness data can establish about the first labels.
+**Two hundred and twelfth decision, 29 December 2026.** [35Y](OutcomeGeometry/receiver.md) shows exactly how hidden label directions defeat phase blindness with normalization. A grouping law plus a reciprocal thermal-wave test forces nonnegative count mixtures. One-launch separation by arbitrarily fine arrays or complete phase-blind access in the wave span forces their numbering. The infinite accessible case without extra tests is open.
+
+**Simplicity check after 35Y.** The two-way test clarifies which measurement matters, but a separate sharp source, arbitrary subdivisions and reciprocity are expensive premises. The usual quantum calculation is shorter. No departure from it follows.
+
+**Next assignment, 35Z.** Screen deriving the receiver constraint from ordinary optical composition. Within the joint geometry use vacuum preparations and calibrated passive division. Try an array of weakly responsive, individually matched tests with a vacuum guard. Derive or break coefficient positivity without postulating a thermal comparison or equality of agreement rates. Try to remove individual weak-response assumptions and quantify finite resolution.
 
 ## Define what light could minimize
 
@@ -1597,6 +1602,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[35W · Balance two ensembles](OutcomeGeometry/gram.md)** A common Euclidean map of matched tests recovers many-input counting under single-source assumptions. Every triangle can fit even when the whole map fails.
 
 **[35X · Give detector symbols numbers](OutcomeGeometry/labels.md)** Gaussian wave matching and an agreement condition force the Poisson numbering of unnumbered records. A shared geometry recovers ordinary optical counting. The action constant and actual occurrence of a record remain inputs.
+
+**[35Y · Test the meaning of a detector symbol](OutcomeGeometry/receiver.md)** Two distinguishable symbols can look identical to every wave. Quiet tests on divided light give an alternative conditional reconstruction and a finite check of how much one symbol can hide.
 
 ## Decide what survives
 

@@ -208,3 +208,11 @@ Run gram.py and gram_plot.py with reverse.py and scramble.py available as in [Re
 [Proof](labels-proof.md) starts from the known phase-averaged Bessel formula of Allevi et al. Eqs. 1–4. Independent low-brightness comparisons identify a fixed labeling. [Balanced false pass](labels-mix.csv), [restricted positive range](labels-away.csv), [binary imitation](labels-binary.csv), [high levels](labels-low.csv) and [rotated bases](labels-rotation.csv). [Design](labels-check.md) uses [21,099 pairs](labels-test.csv), .002 bias and .01 risk. Next test the physical need for saturation.
 
 Run labels.py and labels_plot.py with reverse.py, ramp.py and weak.py available as in [Replay](#replay). Separate [cutoff](labels-cutoff.csv) and [phase quadrature](labels-angles.csv) checks to $10^{-9}$. All studies through 35X reproduced 145 tables and 24 figures byte for byte.
+
+## 35Y · Can a second receiver give a symbol its number?
+
+29 December 2026 UTC · [Source 6a5c30e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/6a5c30eca226054b65a28f9a9854915973888d13) · [Frozen comparison 37daecd](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/37daecdd27e2aa292f81aef583c230d567c18731) · [Closest result and search log](receiver-protocol.md) · [Finding, derivation and test](receiver.md) · [Data](receiver-data.csv) · [Solver](receiver.py) · [Plot](receiver_plot.py)
+
+[Proof](receiver-proof.md) combines the grouping theorem in 35I and the optical identities of Zambra et al. Eq. 1 and Grygar et al. Eqs. 3–5. [Hidden and ordinary responses](receiver-wave.csv), [signed failure](receiver-signed.csv), [cell resolution](receiver-cells.csv), [finite bounds](receiver-bounds.csv), [separate numerical refinements](receiver-refine.csv). [Quiet test](receiver-test.csv) requires 630 launches at .002 adverse bias and .01 directional risk. Next try passive composition without the thermal comparison.
+
+Run receiver.py with ramp.py available and receiver_plot.py as in [Replay](#replay). Deterministic, $10^{-9}$ tolerance. All 152 tables and 25 figures through 35Y replayed byte for byte.

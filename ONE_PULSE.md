@@ -821,6 +821,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Give the detector symbols numbers](OutcomeGeometry/labels.md). When independent readings agree as often as independent phase-randomized waves pass each other's matched tests, the low-brightness comparisons can identify record labels with whole numbers. A common map of the tests then gives the standard probabilities for passive optics. A label gets a definite energy only under additional measurement assumptions.
 
+## 132. Test the meaning of a detector symbol
+
+[Try a receiver that only checks for silence](OutcomeGeometry/receiver.md). The maker prepares an input matched to a symbol. Send half of it to that receiver. One unit gives silence half the time. A hidden equal mixture of one and two gives silence three times in eight. Many such divisions, together with an independent comparison to waves, can force a numbering of the symbols. A hidden distinction between symbols remains possible unless we can actually resolve it.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
