@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 42S.** Screen quantum positivity of Gaussian-smoothed jump laws. How much independent Gaussian background would make paired readings possible as canonical current statistics? Compare pure attenuation, added classical fluctuations, genuine quantum noise and a classical mixture of displaced vacuum states.
+**Current assignment — Note 42T.** Screen the power cost of imitating the smoothed law at finite resolution. Can a finite frequency band of linear readings be matched exactly by a stationary source, at what minimum energy flux and with what finite test?
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 42R](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 42S](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 42R |
+| Criterion | Assessment after 42S |
 |---|---|
-| Proof | [Opposite turns](OpticalStates/pairweyl-proof.md) exclude the literal paired law for every nonzero Weyl scale at fixed positive jump. |
-| Simplicity | Reflection in auxiliary time and real measurement positivity test different assumptions. The bounded two-setting test makes the distinction visible. |
-| Measurable distinction | [One-mode comparison](OpticalStates/pairweyl-check.md) predicts .773 versus a .711 canonical upper bound at the specified settings. No actual violation has been seen. |
+| Proof | [Shift inequality](OpticalStates/noisefloor-proof.md) requires at least .445139 vacuum variances at unit scale. A full vacuum suffices abstractly. Local normality excludes the exact law at every resolution. |
+| Simplicity | A short gate distinguishes physical energy costs from abstract positivity. The ordinary vacuum remains simpler. |
+| Measurable distinction | [Energy test](OpticalStates/noisefloor-check.md) gives .145 versus at least .313 at a stringent pulse energy bound. Calibration and finite bandwidth limit its use. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The stochastic boundary law needs another interpretation or additional fluctuations. Actual detection and the physical action scale remain open.
+**Current limit.** A finite band could change the energy conclusion. The exact algebraic threshold and origin of the vacuum remain open.
 
 ## Progress
 
@@ -458,8 +458,9 @@
 | [42P](OpticalStates/chords.md) | Without independent surface patches, is the real boundary law unique? | No. Invariant opposite endpoint pairs pass reflection and match every separated current moment. The full reflected space has an extra free component. |
 | [42Q](OpticalStates/heatports.md) | Does a second mathematical field imply twice the measured heat? | Only with two equilibrated open contacts and the assumed energy law. Current-only instruments are exactly blind to the extra uncoupled field. |
 | [42R](OpticalStates/pairweyl.md) | Can a canonical quantum field give the paired law on all linear readings? | No at any nonzero commutator scale for a fixed positive jump. Two finite smearing functions give a bounded uncertainty violation. |
-| [42S](#from-a-wave-to-a-detector-record) | Can extra noise make the paired law admissible? | Next |
-| [42T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [42S](OpticalStates/noisefloor.md) | Can Gaussian noise make the paired law a quantum field state? | At unit commutator scale, .445139 vacuum variances are necessary and one suffices abstractly. Every fixed positive jump fails local normality. |
+| [42T](#from-a-wave-to-a-detector-record) | How much power would a finite band cost? | Next |
+| [42U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1867,7 +1868,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 42R.** A two-setting calculation suffices. It exposes the error of treating an auxiliary noisy boundary as a real linear quantum meter.
 
-**Next assignment, 42S.** Screen quantum positivity of Gaussian-smoothed jump laws. How much independent Gaussian background would make paired readings possible as canonical current statistics? Compare pure attenuation, added classical fluctuations, genuine quantum noise and a classical mixture of displaced vacuum states.
+**Three hundred and eighty-eighth decision, 29 December 2026.** [42S](OpticalStates/noisefloor.md) establishes a necessary noise bound and excludes the exact paired law in ordinary finite-energy pulses.
+
+**Simplicity check after 42S.** The vacuum input rescues a measurement rule by supplying what the geometry was meant to explain. The new bound needs no detector threshold.
+
+**Next assignment, 42T.** Screen the power cost of imitating the smoothed law at finite resolution. Can a finite frequency band of linear readings be matched exactly by a stationary source, at what minimum energy flux and with what finite test?
 
 ## Define what light could minimize
 
@@ -2846,6 +2851,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[42Q · Would the extra field carry heat?](OpticalStates/heatports.md)** One or two fully connected modes give different heat. An uncoupled mode evades every test on the visible field alone.
 
 **[42R · A pair of times fails a quantum measurement test](OpticalStates/pairweyl.md)** Two bounded readings exclude the paired law as a canonical current at every nonzero commutator scale. A fixed short measurement can miss this.
+
+**[42S · How much Gaussian noise would help?](OpticalStates/noisefloor.md)** An entire vacuum contribution works for the abstract measurement rules. The predicted scale invariance costs too much energy at small scales.
 
 ## Decide what survives
 

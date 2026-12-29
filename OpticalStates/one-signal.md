@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 42R in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 42S in brief.
 
 [Can the same surface describe a light pulse and an empty channel?](surface-and-vacuum.md) traces the latest result from a missing sign to two possible laws for the same blank power.
 
@@ -488,6 +488,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## A pair of times fails a quantum measurement test
 
 [See the calculation](pairweyl.md). Wrap each reading around a circle. Two settings cannot both have the concentration predicted by the paired model.
+
+## How much Gaussian noise would help?
+
+[See the calculation](noisefloor.md). A single window isolates the energy cost that the abstract measurement rules leave out.
 
 ## Take stock
 
