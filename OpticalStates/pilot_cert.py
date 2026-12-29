@@ -33,6 +33,10 @@ def template():
     assert abs(b-q)+2*e<F(1,10**9)
     assert b+e<F(4665,10**6)
     assert 2*q-b-3*e>F(466,10**5)
+    # 39S. Tighter bounds on the same trial using the separate past Hilbert norm.
+    assert b+e<F(4664,10**6) and 2*q-b-3*e>F(46638,10**7)
+    assert energy<F(128,1000)**2
+    assert 8*((F(1,10**8)+2*e)**2+F(417,1000)**2/(9*n*n))<F(15,10**8)
     return dict(b=float(b),q=float(q),energy=float(energy),resid2=float(rr),gap=float(gap))
 
 

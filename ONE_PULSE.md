@@ -1213,6 +1213,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Account for the meter](OpticalStates/effort.md). It sends a wave back into the line even when the input is blank. With fifteen preparations the chosen precision costs over 2,010 units of mean line energy. At sixteen, 38.1 units suffice. This proves a resource limit for the chosen apparatus and precision.
 
+## 230. The cost of an adequate reply
+
+[Ask what the receiver needs to do](OpticalStates/replycost.md). A different choice of 32 possible messages meets the same accuracy requirement with a much gentler measurement. Including the energy sent by the source selects eighteen preparations for one class of receiver. Changing their price changes the count.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

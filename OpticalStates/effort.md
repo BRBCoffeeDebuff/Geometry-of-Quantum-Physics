@@ -28,6 +28,6 @@ For context, one full-strength signal has mean energy $\pi/\log2\approx4.53$ in 
 
 To find the best weight, take the cost of filling in the time sheet and **add a cost for how fast the weight changes along its boundary**. This changes the best curve. Even several correlated probes with an arbitrary joint measurement cannot beat one suitably prepared Gaussian pointer at the same energy in this model. Other interactions or access to the outgoing wave change the problem.
 
-The table fixes a precision that is **sufficient** for the controller. A different way of choosing a reply might work with a less precise reading. The large numbers would be misleading if presented as a universal cost of obtaining the desired return. The [next comparison](../RESEARCH_PLAN.md) must test that distinction.
+The table fixes a precision that is **sufficient** for the controller. A different way of choosing a reply might work with a less precise reading. The large numbers would be misleading if presented as a universal cost of obtaining the desired return. [The direct test](replycost.md) finds a much cheaper way to satisfy the controller.
 
 This calculation assumes quantum uncertainty and a conventional field vacuum. The apparatus supplies the energy. There is still no derivation of a single outcome or a universal increment of action from the shape of the wave.

@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 39R in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 39S in brief.
 
 ## Draw one picture
 
@@ -101,6 +101,12 @@ The geometry gives a simple rule. Draw every possible continuation of the part o
 [Put a pointer at the end of the line](effort.md). The wave pushes the pointer and the pointer pushes back. Preparing it to start in a very precise position leaves its momentum uncertain. That adds a wave to the outgoing field even on a blank. The best measurement now has to pay for the slope of the measuring weight along the edge of the same sheet.
 
 At the selected precision, adding a sixteenth signal cuts the required meter energy by more than a factor of fifty. This is an energy calculation for a detector that we specified. It depends on quantum uncertainty. We still have to ask whether the decision actually needs all that precision.
+
+## Does the reply need such a good reading?
+
+[Change the table of replies](replycost.md) while keeping the same five bits. At fifteen signals a meter costing 195 units now does the job. The chosen precision above cost over 2,010. Adding a sixteenth helps by a factor below ten for the actual task. We had asked the meter to be more precise than the job required.
+
+Charge for the light as well. The best count for a Gaussian position reading becomes eighteen. This whole number comes from buying the same pulse repeatedly. We could also vary the brightness continuously. Nothing here requires an individual detector to receive a fixed amount of action.
 
 ## Take stock
 
