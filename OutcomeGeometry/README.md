@@ -88,3 +88,11 @@ Run pair.py and pair_plot.py with floor.py available as in [Replay](#replay). De
 [Proof](divide-proof.md) uses the established Kallenberg Theorem 12.12 and Baslingker–Dan Theorem 3. One unequal splitter gives an exact TV separation against every integer mixture. A uniform approximation over all fractions is closest at adjacent powers. [Design](divide-test.csv) uses 74,827 launches with .002 bias and .01 risk. [Calibration failure](divide-controls.csv) gives an exact false match. No common energy per mark follows. Next add calibrated calorimetry.
 
 Run divide.py and divide_plot.py as in [Replay](#replay). Deterministic [mask enumeration](divide-groups.csv), [subset inversion](divide-extend.csv) to $10^{-10}$, [independent linear programs](divide-uniform.csv) within $10^{-8}$ at the finest resolution.
+
+## 35J · Can one finite splitter check the amount per mark without counting them?
+
+29 December 2026 UTC · [Source 1f83918](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1f8391832f557cc1cda162c97cf2e502f35c224c) · [Frozen comparison bf9726c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/bf9726c0d9f18ccfd7c3a7a8b2f1b275c412370a) · [Closest result and search log](portion-protocol.md) · [Finding, derivation and test](portion.md) · [Data](portion-data.csv) · [Solver](portion.py) · [Plot](portion_plot.py)
+
+[Proof](portion-proof.md) adds joint emptiness and total energy to established partition variance and the response moments of Saldanha et al. Eqs. 4–9. Two bounded scores vanish together exactly at one common amount under conditional independent routing. [Design](portion-test.csv) uses 35,642 launches for two specified controls, bias .002, family risk .01. [Large inputs](portion-tail.csv) and [loss](portion-loss.csv) limit the inference. Next replace the packet model with regrouping of actual readings.
+
+Run portion.py and portion_plot.py as in [Replay](#replay). Deterministic [subset allocation](portion-outcomes.csv), [quantum amplitudes](portion-number.csv) to $10^{-9}$ and [varying amounts](portion-curve.csv).

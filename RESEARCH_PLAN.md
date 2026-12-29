@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 35J.** Screen whether one finite splitter with calorimetric readings and nested quiet events can test a fixed amount per mark without resolving their number. Separate energy proportional to count from equality of every individual deposit. Try arbitrary correlated energies, hidden reservoirs and detector errors.
+**Current assignment — Note 35K.** Screen whether symmetric energy readings on successive equal subdivisions can replace the postulate of independently routed marks. Allow diffuse energy and unlimited refinement. Look for a finite-resolution error bound with measurable inputs and a simpler rational split.
 
 ## Current assessment
 
@@ -267,8 +267,9 @@
 | [35G](OutcomeGeometry/floor.md) | Can a single quiet fraction certify the limiting path geometry? | With a known mean and common rotations, one dark probability controls the complex path matrix. Removing the mean breaks the test. |
 | [35H](OutcomeGeometry/pair.md) | Can two quiet fractions replace calibration of the mean? | Yes for a specified interference bound. Losses in the taps can fake both readings. |
 | [35I](OutcomeGeometry/divide.md) | Can splitting a beam into many ports force an integer count? | A common quiet probability for every grouping gives the established count representation. A single unequal split tests a fractional rule. |
-| [35J](#from-a-wave-to-a-detector-record) | Can one finite splitter check the amount per mark without counting them? | Next |
-| [35K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [35J](OutcomeGeometry/portion.md) | Can one finite splitter check the amount per mark without counting them? | Two means test a common unit for independently routed amounts. Locked pairs pass and bright pulses can hide a large discrepancy. |
+| [35K](#from-a-wave-to-a-detector-record) | Can regrouping energy meters replace independently routed marks? | Next |
+| [35L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -899,7 +900,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 35I.** The coin picture explains integer powers cheaply. The assumption that every group in every physical instrument has the same quiet response at a given share is expensive. It gives an operational meaning to a count and no rule linking that count to phase or energy.
 
-**Next assignment, 35J.** Screen whether one finite splitter with calorimetric readings and nested quiet events can test a fixed amount per mark without resolving their number. Separate energy proportional to count from equality of every individual deposit. Try arbitrary correlated energies, hidden reservoirs and detector errors.
+**One hundred and ninety-seventh decision, 29 December 2026.** [35J](OutcomeGeometry/portion.md) finds an exact two-meter test at complementary fractions related by a square. It allows arbitrary correlations in the pre-existing amounts. Perfectly locked halves and detector-supplied units defeat an inference about elementary incoming energy.
+
+**Simplicity check after 35J.** The complementary fractions turn a comparison with an invisible count into two arithmetic operations on recorded energies and silence. A resolved spectrum is simpler when available. This approach checks a proposed unit, leaving the action conversion and existence of energy-bearing parts as inputs.
+
+**Next assignment, 35K.** Screen whether symmetric energy readings on successive equal subdivisions can replace the postulate of independently routed marks. Allow diffuse energy and unlimited refinement. Look for a finite-resolution error bound with measurable inputs and a simpler rational split.
 
 ## Define what light could minimize
 
@@ -1492,6 +1497,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[35H · Predict a fringe at unknown brightness](OutcomeGeometry/pair.md)** With two calibrated taps we can bound an interference score even when the average brightness is unknown. The calculation assumes how photons split.
 
 **[35I · Find where whole numbers enter](OutcomeGeometry/divide.md)** Consistency of every detector grouping gives a distribution of integer counts. A fractional substitute can fit every pair of ports and still fail at three.
+
+**[35J · Check the amount per mark](OutcomeGeometry/portion.md)** Empty arms and energy imbalance test whether each independently moving part carries the proposed unit. Halves that never separate can pass as whole units.
 
 ## Decide what survives
 

@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What can a drawing of light explain?](RayGeometry/route.md)** · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Find where whole numbers enter](OutcomeGeometry/divide.md) Consistency of every detector grouping gives a distribution of integer counts. A fractional substitute can fit every pair of ports and still fail at three.
+**Current finding** · [Check the amount per mark](OutcomeGeometry/portion.md) Empty arms and energy imbalance test whether each independently moving part carries the proposed unit. Halves that never separate can pass as whole units.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -17,6 +17,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [35G · Can a single quiet fraction certify the limiting path geometry?](OutcomeGeometry/floor.md) | With a known mean and common rotations, one dark probability controls the complex path matrix. Removing the mean breaks the test. |
 | [35H · Can two quiet fractions replace calibration of the mean?](OutcomeGeometry/pair.md) | Yes for a specified interference bound. Losses in the taps can fake both readings. |
 | [35I · Can splitting a beam into many ports force an integer count?](OutcomeGeometry/divide.md) | A common quiet probability for every grouping gives the established count representation. A single unequal split tests a fractional rule. |
+| [35J · Can one finite splitter check the amount per mark without counting them?](OutcomeGeometry/portion.md) | Two means test a common unit for independently routed amounts. Locked pairs pass and bright pulses can hide a large discrepancy. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

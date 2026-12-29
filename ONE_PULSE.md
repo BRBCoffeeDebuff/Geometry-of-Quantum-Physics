@@ -761,6 +761,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Toss a coin for each lit cell](OutcomeGeometry/divide.md). The chance that all survive is a whole-number power of the retention probability. Requiring agreement with every physical division of light gives a known representation by independent marks given their total number. It also works with continuous waves and ordinary Poisson counters. A battery can supply almost any energy per flash.
 
+## 117. Check the amount per mark
+
+[Give the larger output 61.8%](OutcomeGeometry/portion.md). The complementary share equals its square. Two energy meters can then check a common unit per independently moving amount without knowing the initial count distribution. Half plus one and a half gives more imbalance than one plus one. Four halves locked in pairs are indistinguishable from two whole units.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
