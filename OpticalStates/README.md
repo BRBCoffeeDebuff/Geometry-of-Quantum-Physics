@@ -1,4 +1,4 @@
-# 36–37 · From wave geometry to optical states and measurements
+# 36–38 · From wave geometry to optical states and measurements
 
 **[The current argument and its limits](chain.md)** · [Phase areas](pairing.md) · [Calibration](calibrate.md) · [Energy and destination](ports.md) · [What exits](outgoing.md) · [What is stored](local.md) · [The energy counterexample](forms.md) · [The distance picture](route.md) · [The clock sequence](isolate.md) · [The two-pass experiment](multi.md) · [Six-port experiment](rays.md) · [How the reference detector acquires numbers](../OutcomeGeometry/passive.md) · [Research plan](../RESEARCH_PLAN.md) · [Project index](../README.md)
 
@@ -438,3 +438,11 @@ Run poles.py and poles_plot.py as in [Replay](#replay). Deterministic checks to 
 [Proof](spiral-proof.md), [measurement](spiral-check.md), [matched score](spiral-match.csv), [sampling](spiral-grid.csv), [memory cutoffs](spiral-age.csv). [Design](spiral-test.csv) uses 435 optional randomized readings. Next test whether this time profile is extremal.
 
 Regenerate deadline.py, then run spiral.py and spiral_plot.py as in [Replay](#replay). Deterministic identities to $10^{-9}$. Replay matched 292 tables and 52 figures byte for byte.
+
+## 38A · Which causal receiver delivers the most action by every deadline at fixed phase calibration?
+
+29 December 2026 UTC · [Source ad06d52](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ad06d52650f44a22d8097c8548ad55a185ea2dbe) · [Frozen comparison 5edd7b0](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5edd7b028fce232c146e4ca15395366647a3e5d3) · [Closest result and search log](earliest-protocol.md) · [Finding, derivation and test](earliest.md) · [Data](earliest-data.csv) · [Solver](earliest.py) · [Plot](earliest_plot.py)
+
+[Theorem](earliest-proof.md), [experimental design](earliest-check.md), [direct time calculation](earliest-time.csv), [future minimization](earliest-grid.csv), [sensitivity](earliest-sensitivity.csv). [Design](earliest-test.csv) uses 192 optional binary trials to compare a filter with its delayed version. Next test the physical costs of saturating the bound.
+
+Run earliest.py and earliest_plot.py as in [Replay](#replay). Deterministic identities to $10^{-9}$. Replay matched 297 tables and 53 figures byte for byte.

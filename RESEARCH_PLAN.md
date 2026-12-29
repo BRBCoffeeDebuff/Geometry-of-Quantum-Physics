@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 38A.** Screen the sharp early-action bound when every oriented comparison is reduced by the same factor and the full distance is exact. Include time-varying causal receivers with arbitrary channel dimension. Compare minimum-phase theory, least-cost completion, and the limit on real futures in 33H. Determine whether the spiral is optimal or give a counterexample.
+**Current assignment — Note 38B.** Screen the experimental cost of a pair attaining the deadline bound. Do the formal continuations require infinite field energy? Seek a simple nonzero pulse that saturates the inequality with finite field energy. Test exact compact support and controlled approximations. Compare 33H and causal fractional calculus before extending the result.
 
 ## Current assessment
 
@@ -336,8 +336,9 @@
 | [37X](OpticalStates/gated.md) | Can an independent causal signed-area meter avoid the timing price and still be stable at finite deadlines? | With gain and unbounded memory, yes. A simpler origin-based meter is exact on a whole pulse but unstable in a gate. Continuous readings of bounded temporal span cannot add up correctly on arbitrary pulses. |
 | [37Y](OpticalStates/poles.md) | Does stable accumulation of the optical area need infinitely many linear memory variables? | Yes for constant-coefficient linear dynamics with instantaneous bilinear output and all durations. After removing invisible poles, gate stability forces slow inputs to give vanishing area. |
 | [37Z](OpticalStates/spiral.md) | Can just two real readings encode both the optical distance and a calibrated signed area? | Yes with distributed memory. Rotate the inverse square-root weight through the same angle per doubling of age. A single factor restores the area. No finite state or exact gain-free turn follows. |
-| [38A](#from-a-wave-to-a-detector-record) | Which causal receiver delivers the most action by every deadline at fixed phase calibration? | Next |
-| [38B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [38A](OpticalStates/earliest.md) | Which causal receiver delivers the most action by every deadline at fixed phase calibration? | The rotating memory attains a sharp minimum over two continuations for every pulse and deadline. This requires the same oriented fraction on all pairs. The receiver can be time dependent. |
+| [38B](#from-a-wave-to-a-detector-record) | Can real finite-energy test pulses attain the deadline inequality? | Next |
+| [38C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1245,7 +1246,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 37Z.** The two-channel comparison uses one adjustable winding and one purely conventional choice of axes. It is simpler than managing a continuum of cascades. Conventional integration still wins for completed pulses when stability of partial results is irrelevant.
 
-**Next assignment, 38A.** Screen the sharp early-action bound when every oriented comparison is reduced by the same factor and the full distance is exact. Include time-varying causal receivers with arbitrary channel dimension. Compare minimum-phase theory, least-cost completion, and the limit on real futures in 33H. Determine whether the spiral is optimal or give a counterexample.
+**Two hundred and sixty-sixth decision, 29 December 2026.** [38A](OpticalStates/earliest.md) identifies the highest possible early action as a least-cost continuation and proves that the rotating two-output memory attains it at every cut. The second continuation tests orientation. A single trial pair already gives an inequality.
+
+**Simplicity check after 38A.** A single inequality and a filter with a causal inverse replace an optimization over receivers. The reference still needs exact action preservation and a common phase calibration. This offers a simpler timing explanation within ordinary wave theory. It supplies no event rule.
+
+**Next assignment, 38B.** Screen the experimental cost of a pair attaining the deadline bound. Do the formal continuations require infinite field energy? Seek a simple nonzero pulse that saturates the inequality with finite field energy. Test exact compact support and controlled approximations. Compare 33H and causal fractional calculus before extending the result.
 
 ## Define what light could minimize
 
@@ -1980,6 +1985,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[37Y · A slow square tests finite memory](OpticalStates/poles.md)** Even memories that persist forever cannot fix the instability with a finite number of linear states and an instantaneous bilinear readout. A simple leaky receiver loses most of the square when the drawing slows down.
 
 **[37Z · Two outputs from a rotating memory](OpticalStates/spiral.md)** Two real readings of a distributed history give the exact distance and a scaled signed area. With the same orientation accuracy, one test pulse gives 17.53% early action versus 1.96% for a cascade.
+
+**[38A · An earliest record from a least-cost continuation](OpticalStates/earliest.md)** At fixed phase calibration, the two-output memory maximizes the action available by every deadline. Two hypothetical future signals give the minimum. The receiver itself uses only the past.
 
 ## Decide what survives
 

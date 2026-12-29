@@ -6,14 +6,14 @@
 
 Use the [33G](../ActionScale/boundary-proof.md) action convention on real $v=f'$ with compact smooth primitive, then extend by isometry. Write two **real** output coordinates as a complex number. For a reference age $\tau>0$ and real dimensionless $\eta$, set
 $$
-z_\eta[f](t)=\int_0^\infty k_\eta(u)v(t-u)\,du,\qquad
+z_\eta[f] (t)=\int_0^\infty k_\eta(u)v(t-u)\,du,\qquad
 k_\eta(u)=\frac{\exp(i\eta\log(u/\tau))}{\sqrt{\pi u}}. \tag{1}
 $$
 Extend $k$ by zero to negative ages. The input has units square root of power, the output square root of energy. Multiplying $\tau$ by $a>0$ only rotates the whole output by $-\eta\log a$. This is a choice of reference for the **memory channels**.
 
 For a stretch $f_a(t)=f(t/a)$ the field amplitude becomes $v(t/a)/a$, and
 $$
-z_\eta[f_a](at)=a^{-1/2}e^{i\eta\log a}z_\eta[f](t).
+z_\eta[f_a] (at)=a^{-1/2}e^{i\eta\log a}z_\eta[f] (t).
 $$
 
 Conversely, take a locally integrable causal convolution on the field. If it obeys this law for all $a>0$, testing with derivatives of compact primitives implies $k(au)-a^{-1/2+i\eta}k(u)$ is constant as a distribution in $u$. Only zero is compatible with its vanishing at negative ages. Multiplying by $u^{1/2-i\eta}$ on positive ages leaves a dilation-invariant function, constant almost everywhere by translation invariance in log age. Thus (1) is forced up to a complex constant, whose modulus is fixed below. The assumed continuous planar rotation per dilation is itself a physical restriction. A continuous rotation representation of the positive dilation group always has angle $\eta\log a$ by lifting its one-parameter subgroup. If the law is imposed only for doublings it permits an extra arbitrary log-periodic multiplier. That symmetry alone would not guarantee isometry.
@@ -33,7 +33,7 @@ The sign follows from $\arg(i\omega)=(\pi/2)\mathrm{sgn}\,\omega$. The squared d
 
 For real inputs with actions $\mathcal A$, real polarization $B$, and $\sigma(f,g)=\int f g'$, Parseval gives
 $$
-\boxed{\int\overline{z_\eta[f](t)}\,z_\eta[g](t)\,dt
+\boxed{\int\overline{z_\eta[f] (t)}\,z_\eta[g] (t)\,dt
 =B(f,g)-i c\,\sigma(f,g).} \tag{2}
 $$
 Indeed the even term is $B$, and multiplying by the odd sign replaces $|\omega|$ by $\omega$, the multiplier for $-i\partial_t$. In particular $\|z_\eta[f]\|_2^2=\mathcal A(f)$. For $\eta=0$ this is the scalar causal [33H](../ActionScale/credit-proof.md) reading. Reversing the winding conjugates the output. Multiplying the second arrow by $-i$ is the real planar rotation with the sign giving $c$ in [37W Eq. 1](deadline-proof.md).

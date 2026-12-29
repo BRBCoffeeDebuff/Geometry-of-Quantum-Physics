@@ -1037,6 +1037,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Let the weight turn as each sample ages](OpticalStates/spiral.md). Two readings now preserve the whole distance and a known fraction of the phase. Dividing the signed comparison by that fraction restores the area. Changing the winding changes the timing. The exact construction requires a history of unbounded length.
 
+## 186. An earliest record from a least-cost continuation
+
+[Keep the past fixed](OpticalStates/earliest.md). Add a second signal that starts after the deadline. The first record before the deadline cannot be matched by anything from the second. The smallest unmatched cost over all such continuations is the most the best causal receiver can have tallied. At 95% oriented fraction it gives 30.57% early action on a unit tent.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
