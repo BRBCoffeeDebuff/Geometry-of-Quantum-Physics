@@ -2,7 +2,23 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 41I in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 41J in brief.
+
+## The shortest way to see the difference
+
+Start with two streams of electrons. Lift one electron in the first and leave a hole in the second. There is exactly one particle and exactly one vacancy. Can they give one neutral oscillation to a receiver?
+
+| What the mixer can do | What the receiver can get | Why |
+|---|---|---|
+| [Rotate channels independently at each instant](neverpair.md) | With one observed shape and physically forbidden doubles, at best one quantum on half the trials | One possible downward move must share an end with every other move |
+| [Let one path wait on a ring](halftime.md) | One in a chosen stream every time at a half-period delay difference | Adjacent frequencies acquire opposite signs and the two directions can line up |
+| [Let paths wait on an open line](linewait.md) | For this Lorentzian pair, the probability of preparing the exact traveling one-wave state can approach one but never reaches it at finite delay span | No finite delay can distinguish all components arbitrarily close to the filled edge |
+
+These statements use different readouts. The first leaves the rest of the system alone. The last verifies that everything else is quiet. For the ring example the available energy rules out an extra excitation.
+
+The boundary picture is useful twice. The [smoothest filling](onepole.md) of a time history picks a family of cheap transfers. A shortest arc then bounds the physical delay needed to align two directions. **A clock drawn as a circle does not make a traveling pulse periodic.** The measured spacing of the spectrum determines which calculation applies.
+
+The initial sea, the normalization of a quantum, the ability to perform a mode swap and the rule for assigning probabilities are still premises. The exercise predicts what an ideal instrument would report under those premises. There is no experimental evidence here of a departure from quantum mechanics.
 
 ## Does one transfer mean one count?
 
@@ -323,6 +339,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 
 [See the calculation](halftime.md). A common wait cannot help. A difference of half a period can place a particle and a vacancy in one stream, releasing exactly one unit of a density oscillation in this periodic model.
 
+## The ring and the traveling pulse
+
+[See the calculation](linewait.md). A disk chart puts the time history on a circle without changing its spectrum. Only a real gap lets a half-period delay turn this pair into a single wave with certainty.
+
 ## Take stock
 
 | Picture | What it explains | What it uses |
@@ -334,6 +354,8 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 | Two arrows against a reference | A measurable phase change that survives a common clock error | Two brightnesses, a calibrated reference, the one-step record and ordinary optical statistics |
 | One shared capacitor | Why two separate steps can cost too much | A matched photon energy, integer charges and ordinary electrostatics |
 | Nine partially overlapping states | Why a receiver can miss an accuracy target even with unlimited memory | Coherent light, a fixed brightness, a known waveform and the quantum measurement law |
+| A quarter turn between channel directions | The least passive delay span for routing one adjacent pair into the same channel | A physical level gap, unitary channel transfer, and a first-harmonic number swap |
+| A frequency split on an open line | Why finite delay cannot guarantee a single matched traveling wave | A Lorentzian input pair, a bounded impulse span and a global state check |
 | One line of increasing pitch | How evenly a common pulse can reach a range of starting momenta | An exchange rule, a control budget and time to cross the range |
 
 These pictures answer different questions. We cannot yet deduce the amount of action or a single lasting mark from the distance between light histories.

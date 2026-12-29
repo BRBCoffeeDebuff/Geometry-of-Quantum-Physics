@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 41J.** Screen conversion of an open-line pulse with the same bounded physical memory. Test the overlap with one specified neutral wave, independently of success in the entire neutral subspace. Avoid interpreting a chart index as physical energy.
+**Current assignment — Note 41K.** Screen whether the pulse shape itself was an extra premise. Characterize exact single neutral waves reachable by arbitrary number-preserving one-body operations on a filled line. Compare the best one-pair approximation with general Slater preparations and mark where time locality is lost.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 41I](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 41J](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 41I |
+| Criterion | Assessment after 41J |
 |---|---|
-| Proof | [An exact minimum delay](OpticalStates/halftime-proof.md) allows an adjacent particle and vacancy to form a single neutral wave on the periodic ladder. |
-| Simplicity | A half-period delay aligns two channel directions. The shortest arc proves that adding more paths cannot reduce the required span. |
-| Measurable distinction | [One proposed test](OpticalStates/halftime-check.md) compares quarter- and half-period designs in 172 trials. It tests a conventional quantum network. |
+| Proof | [Two different delay laws](OpticalStates/linewait-proof.md) distinguish the physical ring and an open line. The optimal long-delay error for this pulse has order width divided by span. |
+| Simplicity | A continuous pulse includes arbitrarily close frequencies. The same angle bound rules out a finite span for exact alignment. |
+| Measurable distinction | [The matched-wave design](OpticalStates/linewait-check.md) compares spans of four and nearly 128 pulse widths. Verifying all spectator modes is a substantial unresolved experimental demand. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The optimum uses a physical spectral gap and a prescribed source. A clock chosen to represent an open line need not supply that gap. Action scale and individual records remain unexplained.
+**Current limit.** The source and complete reference projection remain assumptions. The shortest arc does not derive the amount of action, a lasting detector outcome or physical spacetime.
 
 ## Progress
 
@@ -423,8 +423,9 @@
 | [41G](OpticalStates/fewpairs.md) | Can a few multiples be allowed? | At a common frequency the centered mean forces a minimum ordered-pair rate. A calibrated grade-two experiment can test the bound with 442 trials. |
 | [41H](OpticalStates/burst.md) | Can the source hide its pairs in arbitrarily rare bursts? | A positive multiple floor survives without a grade cap. For two first-harmonic modes at 90% singles it is only 3.34 per million. |
 | [41I](OpticalStates/halftime.md) | How long a delay can create one neutral wave? | Half a period is necessary and sufficient for the ideal adjacent pair. At a quarter period a specified stream reaches at most 72.86%. |
-| [41J](#from-a-wave-to-a-detector-record) | Does the half-period result survive a continuous spectrum? | Next |
-| [41K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [41J](OpticalStates/linewait.md) | Does the half-period result survive continuous frequencies? | No finite span suffices on the line. For the Lorentzian pair, the smallest achievable error has order pulse width divided by delay span. |
+| [41K](#from-a-wave-to-a-detector-record) | Can the requirement of one neutral wave select the pulse shape? | Next |
+| [41L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1689,7 +1690,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 41I.** An ordinary interferometer explains the construction. A shortest arc gives its optimum over all lossless stationary delay networks in the stated class. This is a genuine simplification of the optimization, conditional on a clock and quantum preparation.
 
-**Next assignment, 41J.** Screen conversion of an open-line pulse with the same bounded physical memory. Test the overlap with one specified neutral wave, independently of success in the entire neutral subspace. Avoid interpreting a chart index as physical energy.
+**Three hundred and fifty-third decision, 29 December 2026.** [41J](OpticalStates/linewait.md) separates a physical frequency gap from a circular coordinate. On the line a finite delay cannot reach the exact matched neutral wave. A family of passive filters proves the asymptotic error order.
+
+**Simplicity check after 41J.** The same quarter turn explains both the finite threshold on a ring and its failure on a continuous line. The matching upper error order needs filter theory. The geometric description simplifies the obstruction without changing the quantum prediction.
+
+**Next assignment, 41K.** Screen whether the pulse shape itself was an extra premise. Characterize exact single neutral waves reachable by arbitrary number-preserving one-body operations on a filled line. Compare the best one-pair approximation with general Slater preparations and mark where time locality is lost.
 
 ## Define what light could minimize
 
@@ -2598,6 +2603,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[41H · Can the mixer hide a bright burst?](OpticalStates/burst.md)** A fixed number of modes at the same harmonic has a uniform gap from certainty even without a grade cap. The explicit gap is hard to measure.
 
 **[41I · A half-period delay makes one wave](OpticalStates/halftime.md)** In the periodic model the shortest route is an arc in channel space. A physical path difference of half a period can align the vacancy with the particle and produce one density quantum every time.
+
+**[41J · The ring and the traveling pulse](OpticalStates/linewait.md)** Half a period works on the ring. On an open line no finite delay span converts this charged pair into a single neutral wave with certainty. Longer filters can approach it.
 
 ## Decide what survives
 

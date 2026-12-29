@@ -1385,6 +1385,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A half-period delay makes one wave](OpticalStates/halftime.md) · A common wait cannot help. A difference of half a period can place a particle and a vacancy in one stream, releasing exactly one unit of a density oscillation in this periodic model.
 
+## 273. The ring and the traveling pulse
+
+[The ring and the traveling pulse](OpticalStates/linewait.md) · A disk chart puts the time history on a circle without changing its spectrum. Only a real gap lets a half-period delay turn this pair into a single wave with certainty.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
