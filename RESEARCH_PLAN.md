@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 36Z.** Screen whether a finite active multimode device with measured action on displacements and a blank return can replace the postulated single-mode drive. Try passive changes of basis and a finite echo. Separate control of means from substitution of complete observed distributions, include the spectator modes and seek a realistic counterexample. Account for mode count and the cost of suppressing unwanted modes.
+**Current assignment — Note 37A.** Screen whether preservation of oriented area can itself follow from reversible optical records. Drop the symplectic premise of 36Z. Start in one mode with an arbitrary real invertible displacement map and an inverse on available scans. Include the zero-transmission endpoint, isotropic magnification, phase conjugation, and an untouched reference. Identify what is learned from nontrivial response of a blank and what already enters through the calibrated readout.
 
 ## Current assessment
 
@@ -309,8 +309,9 @@
 | [36W](OpticalStates/prepare.md) | Does the same apparatus reach every optical state before loss? | Every state is approximable in trace norm on finitely many modes given successful records and unrestricted resources. The measured closure is the fixed-loss image. |
 | [36X](OpticalStates/mixing.md) | Can ordinary randomization force continuous quantum dynamics? | Yes if countable recipes of finite mean delivered occupation are interchangeable, including on joints with a spectator. The mean preparation cost can still diverge. |
 | [36Y](OpticalStates/isolate.md) | Can a clock deformation isolate a single-mode stretch? | Clock changes alone fail. Add one common quarter turn and a symmetric sequence converges with inverse-square error across the entire waveform space. |
-| [36Z](#from-a-wave-to-a-detector-record) | Can one finite multimode device supply the optical drive? | Next |
-| [37A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [36Z](OpticalStates/multi.md) | Can one finite multimode device supply the optical drive? | Yes with whole-scan displacement covariance, independent substitution, suitable passive access and an exact blank return. Active directions then share one transmission. Rare noise defeats a uniform inference from an approximate return. |
+| [37A](#from-a-wave-to-a-detector-record) | Can reversibility force the geometry of phase space? | Next |
+| [37B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1110,7 +1111,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 36Y.** The temporal boundary gives a useful construction with two types of control, one clock flow and a shared phase operation. Standard optics specifies the target stretch directly. Waveform geometry leaves the response to an unknown preparation open.
 
-**Next assignment, 36Z.** Screen whether a finite active multimode device with measured action on displacements and a blank return can replace the postulated single-mode drive. Try passive changes of basis and a finite echo. Separate control of means from substitution of complete observed distributions, include the spectator modes and seek a realistic counterexample. Account for mode count and the cost of suppressing unwanted modes.
+**Two hundred and thirty-ninth decision, 29 December 2026.** [36Z](OpticalStates/multi.md) derives a common transmission from consistency of reversible circuits on the available measured scans. Distinct scalar laws on the same target mode can require more than certainty after five loops. The standard optical decomposition isolates a stretch in two passes. Small return error by itself cannot bound the energy cost.
+
+**Simplicity check after 36Z.** We can remove the special isolated drive as an independent primitive if we already control the passive modes of an active device and have an exact return. A physical account of those controls and of the assumed phase area is still needed.
+
+**Next assignment, 37A.** Screen whether preservation of oriented area can itself follow from reversible optical records. Drop the symplectic premise of 36Z. Start in one mode with an arbitrary real invertible displacement map and an inverse on available scans. Include the zero-transmission endpoint, isotropic magnification, phase conjugation, and an untouched reference. Identify what is learned from nontrivial response of a blank and what already enters through the calibrated readout.
 
 ## Define what light could minimize
 
@@ -1791,6 +1796,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[36X · The device that reads a recipe](OpticalStates/mixing.md)** With a countable preparation rule and independence on product inputs, a device on the dense optical states has a unique continuous quantum instrument. Finite average delivered occupation does not bound the cost of repeated preparation.
 
 **[36Y · Why waiting gives the wrong wave](OpticalStates/isolate.md)** A smooth clock change and a common quarter turn can approximate a stretch of one mode, with a proof covering arbitrarily high frequencies. Replacing the turn with a delay leaves a large third harmonic. The claim concerns waveform control.
+
+**[36Z · Two ways to undo a stretch](OpticalStates/multi.md)** Two uses of a finite multimode device can supply a single stretch under explicit rules for measured distributions. An exact blank return then forces a common effective transmission. A near return can hide rare large errors.
 
 ## Decide what survives
 

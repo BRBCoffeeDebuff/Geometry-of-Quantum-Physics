@@ -929,6 +929,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Changing the playback speed](OpticalStates/isolate.md) takes a pure tone to a mixture. A common quarter turn at every frequency lets us cancel the mixing and keep a stretch of the fundamental in the limit. A delay leaves a third harmonic. The controller needs power and an actual filter.
 
+## 159. Two ways to undo a stretch
+
+[Undoing a stretch in another tone](OpticalStates/multi.md) supplies a comparison that restores an ordinary waveform. Under the exact return and substitution rules it must also restore its measured distribution. Otherwise the reverse sequence could subtract fluctuations until a variance became negative.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

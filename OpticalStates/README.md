@@ -17,7 +17,7 @@ python3 -m pip install -r Absorption/requirements.txt
 python3 -B OpticalStates/verify.py
 ~~~
 
-The [verifier](verify.py) copies scripts into a temporary directory and checks every CSV and figure byte for byte. Fonts and versions affect figure bytes. Individual scripts write beside their source. No measured data, fitted parameters or random seeds are involved. See [the earlier record](../OutcomeGeometry/README.md) for reference detector simulations.
+The [verifier](verify.py) copies scripts into a temporary directory and checks every CSV and figure byte for byte. Fonts and versions affect figure bytes. Individual scripts write beside their source. All results here are analytic or simulated. Randomized checks use fixed seeds in the scripts, including 360624 in 36X and 360626 in 36Z. See [the earlier record](../OutcomeGeometry/README.md) for reference detector simulations.
 
 ## 36A · Does circuit consistency give the optical probability rule for superpositions?
 
@@ -218,3 +218,11 @@ Run mixing.py and mixing_plot.py as in [Replay](#replay). Seed 360624, $10^{-8}$
 [Uniform proof](isolate-proof.md), [apparatus and audit](isolate-check.md), [grid and cutoff](isolate-cut.csv), [delay and bare clock](isolate-controls.csv). [Primary](isolate-test.csv) needs 635 repeats for the two specified mean laws. Next examine a finite active device with auxiliary modes.
 
 Run isolate.py and isolate_plot.py as in [Replay](#replay). Deterministic error target $10^{-8}$ on low inputs. One hundred and forty-seven tables and twenty-five figures replayed byte for byte.
+
+## 36Z · Can one finite multimode device supply the optical drive?
+
+29 December 2026 UTC · [Source 246983c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/246983c7467f3ad00da2c6d1c5a3ea4c7cf319ce) · [Frozen comparison b7f8cb8](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b7f8cb8c89f1bbcdbca888f145eb976bca8d2b90) · [Closest result and search log](multi-protocol.md) · [Finding, derivation and test](multi.md) · [Data](multi-data.csv) · [Solver](multi.py) · [Plot](multi_plot.py)
+
+[Proof and domain](multi-proof.md), [primary and audit](multi-check.md), [loop](multi-loop.csv), [noisy returns](multi-noise.csv), [rare errors](multi-rare.csv). [Design](multi-test.csv) calls for 14 launches after independent calibration. Next test the assumption that the action on displacements preserves oriented area.
+
+Run multi.py and multi_plot.py as in [Replay](#replay). Seed 360626 for the independent noise check, $10^{-9}$ matrix tolerance. The clean replay matched 152 tables and 26 figures byte for byte.
