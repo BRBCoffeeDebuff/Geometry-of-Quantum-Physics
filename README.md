@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Two bits from two windows](OpticalStates/twoprobes.md) Two sign bits distinguish the two promised pulses. Paired analogue moments recover field products at Lebesgue points under stable blank calibration.
+**Current finding** · [Calibrating two receivers with the source off](OpticalStates/polarity.md) The blank can align real signs. Two fixed windows require a fourth power in separation. More receivers change the cost.
 
 [Which parts of a light pulse can a surface remember?](OpticalStates/what-the-image-keeps.md) connects the temporal distance, the information missing from a pair image and the experiment that reads a hidden sign.
 
@@ -217,6 +217,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [42I · Do all the local energy comparisons recover the time-boundary distance?](OpticalStates/localenergy.md) | No. All connected-interval vacuum relative entropies can agree while the harmonic action ratio diverges. An upper band edge restores exact uniqueness, with no uniform stability under free dilation. |
 | [42J · Can two separated regions recover the missing sign?](OpticalStates/twowindows.md) | Yes in the free chiral current. A rescaled entropy difference on small disjoint windows recovers the product of signed fields at regular points. |
 | [42K · Can two commuting local probes replace an entire joint entropy calculation?](OpticalStates/twoprobes.md) | Yes for signed products with a calibrated blank and repeatable displacement. Two sign bits also suffice for a specified binary test. |
+| [42L · Can vacuum fluctuations align the signs of two receivers?](OpticalStates/polarity.md) | Yes, if the cross covariance is trusted. Any procedure restricted to two fixed windows needs order distance to the fourth power in independent blanks. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 42K in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 42L in brief.
 
 For the distinction between a pulse shape and an amount of light, see [What can a recording of light tell us?](shape-and-number.md).
 
@@ -458,6 +458,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## Two bits from two windows
 
 [See the calculation](twoprobes.md). Neither bit identifies the pulse alone. Their agreement does, if the receivers keep their orientation.
+
+## Calibrating two receivers with the source off
+
+[See the calculation](polarity.md). Even source-off readings can supply a relative sign. Small unknown backgrounds can erase that information.
 
 ## Take stock
 

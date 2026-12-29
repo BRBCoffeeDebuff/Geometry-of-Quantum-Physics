@@ -1497,6 +1497,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Two bits from two windows](OpticalStates/twoprobes.md) · Neither bit identifies the pulse alone. Their agreement does, if the receivers keep their orientation.
 
+## 301. Calibrating two receivers with the source off
+
+[Calibrating two receivers with the source off](OpticalStates/polarity.md) · Even source-off readings can supply a relative sign. Small unknown backgrounds can erase that information.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

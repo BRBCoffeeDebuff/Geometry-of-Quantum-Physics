@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 42L.** Screen reference-frame alignment by field correlations. Can vacuum measurements supply the missing relative polarity of two receivers, with what precision and what vulnerability to unknown correlated noise? Compare endpoint-only calibration to intermediate probes with explicit costs.
+**Current assignment — Note 42M.** Screen reflection positivity and the Gaussian free field. Can one half-plane minimum generate the current vacuum and positive-time dynamics used above? Track exactly where statistics, time orientation, the unit of action and the source are supplied.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 42K](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 42L](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 42K |
+| Criterion | Assessment after 42L |
 |---|---|
-| Proof | [Two probes](OpticalStates/twoprobes-proof.md) recover signed products by subtracting blank correlations, even without Gaussian noise under the stated moment assumptions. |
-| Simplicity | Two local bits suffice for the binary example. The physical pulse storage is replaced by relative polarity calibration and a classical record. |
-| Measurable distinction | [Simulated decision](OpticalStates/twoprobes-check.md) predicts 58.4% versus 40.3% agreement. A classical noisy wave can give the same rates. |
+| Proof | [Vacuum alignment](OpticalStates/polarity-proof.md) takes order distance to the fourth power in preparations with just two fixed windows. |
+| Simplicity | An array can reduce that cost. Trust in the blank and in synchronization remains essential. |
+| Measurable distinction | [Binary decision](OpticalStates/polarity-check.md) requires 29,087 pairs with .002 bias allowance at separation four. Ordinary Gaussian fluctuations can match this statistic. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A relative polarity reference and a stable blank are still needed. Counting and individual action remain separate problems.
+**Current limit.** The assumed vacuum does substantial work. What follows from the geometry alone remains open.
 
 ## Progress
 
@@ -451,8 +451,9 @@
 | [42I](OpticalStates/localenergy.md) | Do all the local energy comparisons recover the time-boundary distance? | No. All connected-interval vacuum relative entropies can agree while the harmonic action ratio diverges. An upper band edge restores exact uniqueness, with no uniform stability under free dilation. |
 | [42J](OpticalStates/twowindows.md) | Can two separated regions recover the missing sign? | Yes in the free chiral current. A rescaled entropy difference on small disjoint windows recovers the product of signed fields at regular points. |
 | [42K](OpticalStates/twoprobes.md) | Can two commuting local probes replace an entire joint entropy calculation? | Yes for signed products with a calibrated blank and repeatable displacement. Two sign bits also suffice for a specified binary test. |
-| [42L](#from-a-wave-to-a-detector-record) | Can blank fluctuations align the two references? | Next |
-| [42M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [42L](OpticalStates/polarity.md) | Can vacuum fluctuations align the signs of two receivers? | Yes, if the cross covariance is trusted. Any procedure restricted to two fixed windows needs order distance to the fourth power in independent blanks. |
+| [42M](#from-a-wave-to-a-detector-record) | Does the minimum determine the vacuum? | Next |
+| [42N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1831,7 +1832,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 42K.** Two readings suffice, with matching quadrature references and a stable noise law. The inference uses only classical mean and covariance rules.
 
-**Next assignment, 42L.** Screen reference-frame alignment by field correlations. Can vacuum measurements supply the missing relative polarity of two receivers, with what precision and what vulnerability to unknown correlated noise? Compare endpoint-only calibration to intermediate probes with explicit costs.
+**Three hundred and eighty-first decision, 29 December 2026.** [42L](OpticalStates/polarity.md) bounds even collective endpoint measurements and exhibits the benefit and cost of intermediate receivers.
+
+**Simplicity check after 42L.** Calibration from correlated blanks replaces the pilot with knowledge of the noise law. A pilot can be cheaper.
+
+**Next assignment, 42M.** Screen reflection positivity and the Gaussian free field. Can one half-plane minimum generate the current vacuum and positive-time dynamics used above? Track exactly where statistics, time orientation, the unit of action and the source are supplied.
 
 ## Define what light could minimize
 
@@ -2796,6 +2801,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[42J · Two windows recover a missing sign](OpticalStates/twowindows.md)** For a free coherent current, comparing two windows together recovers relative signs lost on every connected interval.
 
 **[42K · Two bits from two windows](OpticalStates/twoprobes.md)** Two sign bits distinguish the two promised pulses. Paired analogue moments recover field products at Lebesgue points under stable blank calibration.
+
+**[42L · Calibrating two receivers with the source off](OpticalStates/polarity.md)** The blank can align real signs. Two fixed windows require a fourth power in separation. More receivers change the cost.
 
 ## Decide what survives
 
