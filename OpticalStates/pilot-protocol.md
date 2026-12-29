@@ -46,3 +46,17 @@
 17 site:arxiv.org reference pulse phase averaging coherent BPSK exact error probability "total photon number" weak pulses van Enk discrimination Fock
 18 "minimum mean square error" "phase reference" binary coherent state discrimination finite local oscillator Helstrom BPSK MMSE optical energy allocation phase-averaged common phase
 ~~~
+
+## Extension before any computation
+
+A receiver told the magnitude in each binary test has extra information. For the whole amplitude interval compare the best possible single measurement with an ideal homodyne reading and a finite reply table. At full amplitude one pulse carries mean one signal photon. Count copies that the source prepares with the same amplitude, allowing collective measurement and an ideal external phase reference. Try to resolve the integer threshold at the same **expected** excess. Use a uniform proof if successful. Test a deliberately uncorrected linear readout and separate real versus quantized outputs.
+
+* [Bickel 1981, Annals of Statistics, abstract and main asymptotic result](https://doi.org/10.1214/aos/1176345646) already studies the bounded normal mean with quadratic loss and the cosine-squared prior. Only the abstract was available for the initial screen. [Mukhopadhyay et al., review manuscript, Eqs. (8)–(10)](https://arxiv.org/pdf/2411.03850#page=4) surveys quantum van Trees. Use one joint observation in those equations. The interval and coherent displacement task require finite constants at the specific threshold. Record any numerical search for a sufficient receiver separately from its proof.
+
+~~~text
+19 site:arxiv.org van Trees bound cosine squared prior bounded parameter quantum phase estimation quantum Fisher information homodyne displacement minimax bounded intervals π^2
+20 site:arxiv.org minimax bounded Gaussian mean interval cosine prior Fisher van Trees linear shrinkage estimator quantum estimation of coherent state amplitude displacement homodyne
+21 bounded parameter van Trees inequality sinusoidal prior particle in box minimal classical prior Fisher quantum optimal coherent displacement cos squared minimax prior knowledge
+22 minimax bounded normal mean estimator cosine prior tangent prior minimax gaussian limited interval exact risk estimator Casella Strawderman Bickel 1981 large bounds
+23 bounded normal mean restricted Gaussian parameter minimax tan estimator van Trees prior asymptotic Bickel risk estimate interval cos^2 correlated shrinkage
+~~~
