@@ -661,6 +661,10 @@ Two slow units and one fast unit have the same total energy if the fast frequenc
 
 Slide a pulse by one time unit, subtract the two drawings and integrate along the edge. [Let the sheet settle](RayGeometry/budget.md). In this example its cost is 1.04. Under a precise energy constraint on the source, a receiver that accepts only the original state accepts the shifted pulse about 35% of the time. This conclusion tolerates overlapping frequencies. A mean energy measurement alone misses fluctuations that can change the result.
 
+## 92. Put the energy assumption to a test
+
+A classical force can miss the extra energy channel. [Couple a small probe](RayGeometry/probe.md) that can remember what was left behind. The two sources with identical equilibrium curves now give opposite signs for a measured level relative to the empty system. The interaction changes the energy. Turning it off again costs work.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

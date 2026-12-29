@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A light pulse and its time shift](RayGeometry/budget.md) · Under a quantum bound on the source's energy channels, the minimum cost of a sheet spanning two wave histories gives their match probability. Mean energy alone fails.
+**Current finding** · [Probing the energy assumption](RayGeometry/probe.md) · A small exchange probe can distinguish two quantum sources that have the same minimum energy under every classical force. This tests one premise of the [pulse geometry](RayGeometry/budget.md).
 
 | Read the clock and ray studies | What to look for |
 |---|---|
@@ -18,6 +18,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [34H · What if the rotating probe is only nearly dark?](RayGeometry/counts.md) | A calibrated residual bounds the entire released histogram at that bias. Extrapolation fails. |
 | [34I · Can one clock separate every color?](RayGeometry/tones.md) | Exact nonresonance resolves the prepared family. One fast unit can otherwise hide among two slow ones. |
 | [34J · Can two energy minima fix a pulse overlap?](RayGeometry/budget.md) | Yes with an operator energy bound and one clock. This works for continuous frequencies. |
+| [34K · Can a stability test justify the channel bound?](RayGeometry/probe.md) | A family of exchange probes gives an equivalent condition. Independent probes alone miss a joint failure. |
 
 | Read the action scale studies | What to look for |
 |---|---|
