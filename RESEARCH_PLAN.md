@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 37U.** Screen a direct real reconstruction without analytic continuation. At each time cut form an odd difference between the two half-histories. Can the response to opening the cut, integrated over its location, recover the original action? Compare an even difference, a past-only filter and the oriented pairing. Check dimensions, normalization, scale cutoffs, whether any new information is gained, and causal resource cost. Compare 33G–K and the existing wavelet construction.
+**Current assignment — Note 37V.** Screen the best possible phase from mixing the exponential memories at the same instant. Allow any fixed real norm-contractive skew operator, including scale-dependent choices. Compare the best result for one tone with the best uniform guarantee across all frequencies. Check whether changing the memories changes the answer.
 
 ## Current assessment
 
@@ -330,8 +330,9 @@
 | [37R](OpticalStates/orthogonal.md) | What physical check could justify the common geometry of ordinary and flagged pulses? | The earlier two-copy histogram condition suffices for wave responses with calibration. One more probe shape exposes a mode-insensitive effect that passes every scan along the original shape. |
 | [37S](OpticalStates/seam.md) | Can joining two minimum-action fillings supply the missing probability geometry? | One sign fails positivity. The other gives a real geometry whose distance decays as a pulse moves away from the cut. The optical distance stays fixed. |
 | [37T](OpticalStates/turning.md) | Can the dependence across a cut recover the missing phase and the original distance? | Yes conditionally by a known positive-frequency continuation. In physical signal time, real cross terms across gaps leave local terms undetermined. Phase locality plus a fixed spectral orientation removes that ambiguity. |
-| [37U](#from-a-wave-to-a-detector-record) | Can the collection of all cuts give the optical action directly in real time? | Next |
-| [37V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [37U](OpticalStates/cut.md) | Can the collection of all cuts give the optical action directly in real time? | Yes. Odd, centered even and past-only readings each recover the action. Pairing even and odd directly yields only $2/\pi$ of the oriented term. Two causal meters with the same total differ at the deadline. |
+| [37V](#from-a-wave-to-a-detector-record) | Is the phase deficit unavoidable in an instantaneous mixture of causal exponential memories? | Next |
+| [37W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1215,7 +1216,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 37T.** A complete sheet calculation and the known chiral current already contain the pairing. The identification through exact continuation is unstable without bandwidth or regularity information. A single calibrated blank is simpler for the specified extra cost.
 
-**Next assignment, 37U.** Screen a direct real reconstruction without analytic continuation. At each time cut form an odd difference between the two half-histories. Can the response to opening the cut, integrated over its location, recover the original action? Compare an even difference, a past-only filter and the oriented pairing. Check dimensions, normalization, scale cutoffs, whether any new information is gained, and causal resource cost. Compare 33G–K and the existing wavelet construction.
+**Two hundred and sixtieth decision, 29 December 2026.** [37U](OpticalStates/cut.md) recovers the action by integrating the gap derivative over all cuts. The past-only version is a bank of exponential memories. It can lag behind the sharp safe value. Normalized even and odd components directly supply just $2/\pi$ of the signed pairing.
+
+**Simplicity check after 37U.** A Fourier integral remains shorter. The memory representation explains causality but requires a continuum of response times for exactness. A unique detector clock does not follow.
+
+**Next assignment, 37V.** Screen the best possible phase from mixing the exponential memories at the same instant. Allow any fixed real norm-contractive skew operator, including scale-dependent choices. Compare the best result for one tone with the best uniform guarantee across all frequencies. Check whether changing the memories changes the answer.
 
 ## Define what light could minimize
 
@@ -1938,6 +1943,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[37S · Join a pulse to its mirror image](OpticalStates/seam.md)** An upright reflection gives a valid comparison on a cut sheet. Moving a pulse away from the cut sends this comparison toward silence even though its optical distance stays fixed. Inverting the trace breaks positivity.
 
 **[37T · Recovering a wave phase from a real boundary cost](OpticalStates/turning.md)** A known analytic continuation recovers the optical pairing under a choice of positive frequency. Real cross terms on separated pulses alone cannot reveal a local energy cost. Testing the phase or an isolated pulse can expose it.
+
+**[37U · Two causal meters for one optical distance](OpticalStates/cut.md)** A real computation of the minimum needs only the past. It gives a different time profile from another exact causal method. The natural pairing of even and odd cuts misses part of the phase.
 
 ## Decide what survives
 

@@ -69,7 +69,8 @@ def main():
                        "herald.py", "herald_plot.py",
                        "orthogonal.py", "orthogonal_plot.py",
                        "seam.py", "seam_plot.py",
-                       "turning.py", "turning_plot.py"):
+                       "turning.py", "turning_plot.py",
+                       "cut.py", "cut_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

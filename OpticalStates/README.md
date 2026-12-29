@@ -388,3 +388,11 @@ Run seam.py and seam_plot.py as in [Replay](#replay). Deterministic checks to $1
 [Proof](turning-proof.md), [comparison](turning-check.md), [regulator](turning-limit.csv), [frequency cutoff](turning-band.csv), [stability](turning-stability.csv), [shift](turning-shift.csv). [Design](turning-test.csv) takes 9,764 launches for two loop laws. Next look for a real reconstruction using all cuts.
 
 Run turning.py and turning_plot.py as in [Replay](#replay). Deterministic identities to $10^{-9}$. Replay matched 263 tables and 46 figures byte for byte.
+
+## 37U · Can the collection of all cuts give the optical action directly in real time?
+
+29 December 2026 UTC · [Source 72d465f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/72d465f1f5d800baad86c19b91a0fdb747e76a05) · [Frozen comparison 2940ce1](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/2940ce13c8cb6444e35378b4d0059d8b2c8fa386) · [Closest result and search log](cut-protocol.md) · [Finding, derivation and test](cut.md) · [Data](cut-data.csv) · [Solver](cut.py) · [Plot](cut_plot.py)
+
+[Proof](cut-proof.md), [checks](cut-check.md), [real space](cut-real.csv), [rate range](cut-band.csv), [time refinement](cut-grid.csv). [Design](cut-test.csv) uses 23,012 independent launches for two engineered deadline laws. Next optimize the attainable phase.
+
+Run cut.py and cut_plot.py as in [Replay](#replay). Deterministic identities to $10^{-9}$. Replay matched 268 tables and 47 figures byte for byte.

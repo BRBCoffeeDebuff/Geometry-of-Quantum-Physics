@@ -1013,6 +1013,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Try adding a cost for energy](OpticalStates/turning.md). Measurements of the real interaction across a gap cannot see it. The oriented phase can. Fixing a direction for frequency and requiring that disjoint pulses add no order-dependent phase removes the ambiguity in this model.
 
+## 180. Two causal meters for one optical distance
+
+[Slide the cut along the pulse](OpticalStates/cut.md). Comparing the two sides and then eliminating the future gives a meter built of simple fading memories. Combining amplitudes before squaring gives a different meter. They have identical totals but different timing, and a straightforward even and odd pair gives only about 64% of the reference phase.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

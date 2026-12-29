@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What the clock explains and what the detector adds](OpticalStates/chain.md)** · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Recovering a wave phase from a real boundary cost](OpticalStates/turning.md) A known analytic continuation recovers the optical pairing under a choice of positive frequency. Real cross terms on separated pulses alone cannot reveal a local energy cost. Testing the phase or an isolated pulse can expose it.
+**Current finding** · [Two causal meters for one optical distance](OpticalStates/cut.md) A real computation of the minimum needs only the past. It gives a different time profile from another exact causal method. The natural pairing of even and odd cuts misses part of the phase.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -80,6 +80,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [37R · What physical check could justify the common geometry of ordinary and flagged pulses?](OpticalStates/orthogonal.md) | The earlier two-copy histogram condition suffices for wave responses with calibration. One more probe shape exposes a mode-insensitive effect that passes every scan along the original shape. |
 | [37S · Can joining two minimum-action fillings supply the missing probability geometry?](OpticalStates/seam.md) | One sign fails positivity. The other gives a real geometry whose distance decays as a pulse moves away from the cut. The optical distance stays fixed. |
 | [37T · Can the dependence across a cut recover the missing phase and the original distance?](OpticalStates/turning.md) | Yes conditionally by a known positive-frequency continuation. In physical signal time, real cross terms across gaps leave local terms undetermined. Phase locality plus a fixed spectral orientation removes that ambiguity. |
+| [37U · Can the collection of all cuts give the optical action directly in real time?](OpticalStates/cut.md) | Yes. Odd, centered even and past-only readings each recover the action. Pairing even and odd directly yields only $2/\pi$ of the oriented term. Two causal meters with the same total differ at the deadline. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
