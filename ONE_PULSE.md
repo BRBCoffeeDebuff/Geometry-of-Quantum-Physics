@@ -1469,6 +1469,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A sweep before a steady note](OpticalStates/earlychirp.md) · The chamber has to remember the early swept note while capturing the later lower note. No static pitch does both efficiently for every input.
 
+## 294. Split the light before storing it
+
+[Split the light before storing it](OpticalStates/twopoles.md) · Independent tunings help when a pair carries two different notes. A train of sign changes shows why even a known wave can be hard to collect.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

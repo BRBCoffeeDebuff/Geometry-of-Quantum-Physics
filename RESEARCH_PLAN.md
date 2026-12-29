@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 42E.** Screen independent phase space windows and two-chamber photon correlations. Test whether a balanced split and independent static storage can improve the inverse cube to an inverse square. Compare with multimode collection before adding control complexity.
+**Current assignment — Note 42F.** Screen time and frequency concentration inequalities and essential spectra. Can two finite window fractions replace the unbounded moment promises for seeing a pair? Seek a sharp failure example and compare with direct counting.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 42D](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 42E](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 42D |
+| Criterion | Assessment after 42E |
 |---|---|
-| Proof | [Sharp inverse cube](OpticalStates/earlychirp-proof.md) for same-mode storage, including a pure positive-frequency example. |
-| Simplicity | Retuning cannot change the worst-case exponent. Active controls during one launch are outside this proof. |
-| Measurable distinction | [Fixed case](OpticalStates/earlychirp-check.md) falls inside calibration error. The bound describes ordinary wave capture. |
+| Proof | [Split storage](OpticalStates/twopoles-proof.md) changes the sharp power from inverse cube to inverse square for the specified receivers. |
+| Simplicity | The extra register, hold and separate settings buy a better worst-case exponent. Direct counting is simpler. |
+| Measurable distinction | [Two-arm comparison](OpticalStates/twopoles-check.md) still requires millions of trials by the conservative bound. No separation from quantum optics. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A receiver constraint gives no new propagation law or unit of action.
+**Current limit.** Neither better filtering nor the sign sequence supplies a rule for how many photons there are.
 
 ## Progress
 
@@ -444,8 +444,9 @@
 | [42B](OpticalStates/randtime.md) | Can a moving deadline expose every hidden pair? | Any finite list can miss pairs. Independently varying time and pitch over intervals suffices for exact exclusion by a zero double rate. The specified finite test fails. |
 | [42C](OpticalStates/spread.md) | Can a measured pulse duration and bandwidth give a usable lower bound on pair detection? | Registered second moments give an explicit floor proportional asymptotically to the inverse cube of their product. The direct splitter gives a much stronger guarantee. |
 | [42D](OpticalStates/earlychirp.md) | Is the cubic penalty intrinsic to one chamber? | Yes for worst-case simultaneous pair storage in one static resonator. An early chirp defeats every setting to this order even with known pure input. |
-| [42E](#from-a-wave-to-a-detector-record) | What does a second independent chamber buy? | Next |
-| [42F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [42E](OpticalStates/twopoles.md) | What does a second independent chamber buy? | The best guaranteed order for split storage is inverse square. A signed pure wave defeats advance tuning to this order. |
+| [42F](#from-a-wave-to-a-detector-record) | How much of the wave must be inside two measured windows? | Next |
+| [42G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1795,7 +1796,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 42D.** A timing gap and a pitch sweep suffice. The loss comes from a single static response, even if the incident wave is known.
 
-**Next assignment, 42E.** Screen independent phase space windows and two-chamber photon correlations. Test whether a balanced split and independent static storage can improve the inverse cube to an inverse square. Compare with multimode collection before adding control complexity.
+**Three hundred and seventy-fourth decision, 29 December 2026.** [42E](OpticalStates/twopoles.md) proves both bounds with phase-space marginals and sign sequences, then checks four trigger laws.
+
+**Simplicity check after 42E.** Two random settings help. Dropping shape selection entirely still gives the stronger count test under flat response.
+
+**Next assignment, 42F.** Screen time and frequency concentration inequalities and essential spectra. Can two finite window fractions replace the unbounded moment promises for seeing a pair? Seek a sharp failure example and compare with direct counting.
 
 ## Define what light could minimize
 
@@ -2746,6 +2751,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[42C · A floor from duration and bandwidth](OpticalStates/spread.md)** Both second moments give a floor. A direct splitter has much better sensitivity in the promised experiment.
 
 **[42D · A sweep before a steady note](OpticalStates/earlychirp.md)** An early chirp produces a worst-case pair that no single static chamber can capture with better asymptotic power.
+
+**[42E · Split the light before storing it](OpticalStates/twopoles.md)** Two independently tuned chambers improve the worst-case power. Broadband counting remains much simpler if shape is irrelevant.
 
 ## Decide what survives
 

@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A sweep before a steady note](OpticalStates/earlychirp.md) An early chirp produces a worst-case pair that no single static chamber can capture with better asymptotic power.
+**Current finding** · [Split the light before storing it](OpticalStates/twopoles.md) Two independently tuned chambers improve the worst-case power. Broadband counting remains much simpler if shape is irrelevant.
 
 [What can a recording of light tell us?](OpticalStates/shape-and-number.md) explains why a complete geometric image of one-particle coherence can still hide photon pairs.
 
@@ -208,6 +208,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [42B · Can a moving deadline expose every hidden pair?](OpticalStates/randtime.md) | Any finite list can miss pairs. Independently varying time and pitch over intervals suffices for exact exclusion by a zero double rate. The specified finite test fails. |
 | [42C · Can a measured pulse duration and bandwidth give a usable lower bound on pair detection?](OpticalStates/spread.md) | Registered second moments give an explicit floor proportional asymptotically to the inverse cube of their product. The direct splitter gives a much stronger guarantee. |
 | [42D · Is the cubic penalty intrinsic to one chamber?](OpticalStates/earlychirp.md) | Yes for worst-case simultaneous pair storage in one static resonator. An early chirp defeats every setting to this order even with known pure input. |
+| [42E · What does a second independent chamber buy?](OpticalStates/twopoles.md) | The best guaranteed order for split storage is inverse square. A signed pure wave defeats advance tuning to this order. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

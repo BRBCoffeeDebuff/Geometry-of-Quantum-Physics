@@ -183,7 +183,8 @@ def main():
                        "pairblind.py", "pairblind_plot.py",
                        "randtime.py", "randtime_plot.py",
                        "spread.py", "spread_plot.py",
-                       "earlychirp.py", "earlychirp_plot.py"):
+                       "earlychirp.py", "earlychirp_plot.py",
+                       "twopoles.py", "twopoles_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))
