@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [What the receiver can imitate](OpticalStates/poisson.md) A laser with mean photon number one gives a contrast of 31.51 points in the quantum receiver. The earlier test against continuous receiver motion cannot identify nonclassical light. With calibrated number responses the contrast can still separate the models.
+**Current finding** · [Replace hard receiver calibrations](OpticalStates/reference.md) A laser and vacuum suffice to bound a four-rate score for any fixed receiver. The ceiling is 8.12 points versus a prediction of 17.46 with one photon. The source test still needs a high-count monitor and phase control.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -118,6 +118,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [39D · Can a continuous classical exchange traverse the same step under the same sweep?](OpticalStates/smooth.md) | At rest the specified weak sweep confines every phase to less than an eighth of a step. The quantum prediction is 49.10% above half a step. A different pitch law gives a continuous path to one. |
 | [39E · Can rare bright pulses defeat the classical exclusion at fixed mean energy?](OpticalStates/bright.md) | Some bright pulses succeed. A known mean of one bounds classical hits by 24.24%, versus 49.10% with one photon. Randomized energy monitoring can replace the mean premise. |
 | [39F · Does the monitor also separate one photon from mixtures of coherent light at a quantized receiver?](OpticalStates/poisson.md) | A laser exceeds the earlier 25-point cut. With calibrated responses the bound becomes 38.13 points, below the photon prediction of 49.10. A direct one-count test is cheaper. |
+| [39G · Can we test the source with an unknown receiver and two simple references?](OpticalStates/reference.md) | A blank and laser replace two calibrated photon inputs. The sharp 8.12-point coherent limit lies below a one-photon score of 17.46. Removing phase randomization can fake 44.31. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

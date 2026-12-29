@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 39G.** Screen a laser and vacuum reference in place of the supplied one- and two-photon response bounds. Retain the same measurements on the unknown light. Derive a sharp limit for a common arbitrary receiver and try to break it by changing the phase or omitting a reference.
+**Current assignment — Note 39H.** Screen a randomized pair test with a balanced optical splitter. Drop the number monitor, vacuum and laser scores. Allow different arbitrary binary receivers. Derive when one shared distribution of hypothetical clicks exists and try to break its physical premises with switch-dependent modes or shared electronics.
 
 ## Current assessment
 
 **A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 39E](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 39F |
+| Criterion | Assessment after 39G |
 |---|---|
-| Proof | [A bound for coherent mixtures](OpticalStates/poisson-proof.md) uses calibration only through photon number two. Its 38.13-point ceiling is below the specified 48-point minimum for a photon. |
-| Simplicity | A one-count meter alone gives a much simpler test if available. The sweep is useful for studying transfer. |
-| Measurable distinction | [A laser passes the earlier cut](OpticalStates/poisson-check.md) with a quantized receiver. The revised contrast can test the source under calibrated conventional quantum mechanics. No data taken. |
+| Proof | [A sharp bound](OpticalStates/reference-proof.md) permits any fixed binary receiver. A vacuum run, a laser and a bright warning limit coherent light to 8.12 points. |
+| Simplicity | Two reference pulses replace difficult number-input calibrations. The separate monitor and the phase control are still physical assumptions. |
+| Measurable distinction | [The predicted photon score](OpticalStates/reference-check.md) is 17.46 points. Leaving the phase fixed can let a coherent pulse score 44.31. This is a conditional source test within conventional optics, with no data taken. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Calibrating a detector with light already known to contain exactly one and two photons may assume too much. Next try laser and vacuum references.
+**Current limit.** The bright monitor still needs a trusted number threshold. Next test whether comparing different pairs of binary detectors removes that premise.
 
 ## Progress
 
@@ -368,8 +368,9 @@
 | [39D](OpticalStates/smooth.md) | Can a continuous classical exchange traverse the same step under the same sweep? | At rest the specified weak sweep confines every phase to less than an eighth of a step. The quantum prediction is 49.10% above half a step. A different pitch law gives a continuous path to one. |
 | [39E](OpticalStates/bright.md) | Can rare bright pulses defeat the classical exclusion at fixed mean energy? | Some bright pulses succeed. A known mean of one bounds classical hits by 24.24%, versus 49.10% with one photon. Randomized energy monitoring can replace the mean premise. |
 | [39F](OpticalStates/poisson.md) | Does the monitor also separate one photon from mixtures of coherent light at a quantized receiver? | A laser exceeds the earlier 25-point cut. With calibrated responses the bound becomes 38.13 points, below the photon prediction of 49.10. A direct one-count test is cheaper. |
-| [39G](#from-a-wave-to-a-detector-record) | Can we test the source with an unknown receiver and two simple references? | Next |
-| [39H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [39G](OpticalStates/reference.md) | Can we test the source with an unknown receiver and two simple references? | A blank and laser replace two calibrated photon inputs. The sharp 8.12-point coherent limit lies below a one-photon score of 17.46. Removing phase randomization can fake 44.31. |
+| [39H](#from-a-wave-to-a-detector-record) | Can two clicks on randomly paired detectors exclude a coherent mixture without calibrating their responses? | Next |
+| [39I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1408,7 +1409,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 39F.** The convex hull of the one- and two-photon probabilities bounds every coherent mixture. Standard quantum optics already supplies this argument. The sweep costs extra calibration and does not improve source classification over a suitable number meter.
 
-**Next assignment, 39G.** Screen a laser and vacuum reference in place of the supplied one- and two-photon response bounds. Retain the same measurements on the unknown light. Derive a sharp limit for a common arbitrary receiver and try to break it by changing the phase or omitting a reference.
+**Two hundred and ninety-eighth decision, 29 December 2026.** [39G](OpticalStates/reference.md) uses a laser and vacuum to remove trusted photon responses from the coherent bound. Dropping a high-number penalty overestimates it by 6.42 points. An opposite-phase control breaks the rule without phase averaging. An independent bright flag is still required.
+
+**Simplicity check after 39G.** One maximum over the allowed responses replaces a model of the receiver for bounding the classical source. A bright flag and controlled reference remain. The direct one-count experiment still wins on sample size.
+
+**Next assignment, 39H.** Screen a randomized pair test with a balanced optical splitter. Drop the number monitor, vacuum and laser scores. Allow different arbitrary binary receivers. Derive when one shared distribution of hypothetical clicks exists and try to break its physical premises with switch-dependent modes or shared electronics.
 
 ## Define what light could minimize
 
@@ -2207,6 +2212,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[39E · What rare bright pulses can explain](OpticalStates/bright.md)** Arbitrary wave actions and phases give at most 24.24% classical hits if the mean action is one. With an independent energy monitor no mean estimate is needed. This is a conditional test against one classical mechanism, with no departure from quantum physics.
 
 **[39F · What the receiver can imitate](OpticalStates/poisson.md)** A laser with mean photon number one gives a contrast of 31.51 points in the quantum receiver. The earlier test against continuous receiver motion cannot identify nonclassical light. With calibrated number responses the contrast can still separate the models.
+
+**[39G · Replace hard receiver calibrations](OpticalStates/reference.md)** A laser and vacuum suffice to bound a four-rate score for any fixed receiver. The ceiling is 8.12 points versus a prediction of 17.46 with one photon. The source test still needs a high-count monitor and phase control.
 
 ## Decide what survives
 

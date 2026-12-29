@@ -107,7 +107,8 @@ def main():
                        "focus.py", "focus_plot.py",
                        "smooth.py", "smooth_plot.py",
                        "bright.py", "bright_plot.py",
-                       "poisson.py", "poisson_plot.py"):
+                       "poisson.py", "poisson_plot.py",
+                       "reference.py", "reference_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

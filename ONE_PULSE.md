@@ -1165,6 +1165,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Keep the quantum receiver](OpticalStates/poisson.md). A laser passes the earlier test because we changed what absorbs the wave. To recognize the source we need a stronger comparison. If a meter already counts exactly one photon it can do the job with much less data.
 
+## 218. Replace hard receiver calibrations
+
+[Replace two photon calibrations](OpticalStates/reference.md) by running the receiver with a laser and a blank. Scramble the phase so that the receiver cannot tell which input it got from the direction of the wave. The test still needs a separate instrument to warn about bright pulses.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
