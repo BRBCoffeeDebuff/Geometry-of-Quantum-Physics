@@ -42,6 +42,10 @@ Ordinary quantum optics gives all these numbers. If the source is already known 
 
 **The sheet also tells us how to collect several colors.** When the slow wave has half its amplitude left, a wave of triple frequency should have one eighth left. [Programming that rule](collect.md) cancels the unknown return paths through the whole exchange. It needs matching storage oscillators and access to the different frequencies. In the specified extended model this gives complete transfer, compared with 78.57% probability of storing the pair using equal constant rotation rates. For ordinary linear modes either schedule works.
 
-**The memory matters.** Give both systems the same extra internal state. [All the energy can arrive and the pair can still be wrong](relay.md). At a frequency ratio of three the direct exchange cannot exceed 75% agreement. A trusted bank between the two systems restores complete transfer. The next question is what would make a real bank behave that way.
+**The memory matters.** Give both systems the same extra internal state. [All the energy can arrive and the pair can still be wrong](relay.md). At a frequency ratio of three the direct exchange cannot exceed 75% agreement. A trusted bank between the two systems restores complete transfer. [Many simple elements](array.md) can approximate the bank if they start empty, share coherent controls and respect a coupling bound. In a worked example eight elements that each hold at most one excitation give 98.17% recovery. The general bound for unknown upper levels is much weaker.
+
+## Where the explanation stops
+
+These calculations keep the memory reversible. Finding the right wave again is different from learning which element held it. The next test asks what can be recovered if the elements leave a readable record. It must count the cost of reading or erasing that information. No part of the argument explains why one possible measurement outcome becomes an individual fact.
 
 [Current assignment](../RESEARCH_PLAN.md) · [Reproducible research record](README.md)

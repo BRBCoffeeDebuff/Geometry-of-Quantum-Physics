@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What can a drawing of light explain?](RayGeometry/route.md)** · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [All the energy can arrive in the wrong state](RayGeometry/relay.md) · In a two-frequency model every unit of energy arrives, but any direct write matches the intended pair at most 75% of the time. A calibrated intermediate memory restores complete transfer.
+**Current finding** · [What can a drawing of light explain?](RayGeometry/route.md) · A common smoothing depth protects a transfer to known oscillators. [Many small memory elements](RayGeometry/array.md) can approximate them at bounded energy. A lasting record remains an open question.
 
 | Read the clock and ray studies | What to look for |
 |---|---|
@@ -28,6 +28,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [34R · Does the source geometry determine what is stored?](RayGeometry/exchange.md) | Equal resonant links protect transfer. One extra state changes unequal transfer despite identical saturated preparations. |
 | [34S · Can the minimum sheet prescribe the transfer of several colors?](RayGeometry/collect.md) | A common smoothing depth protects the whole path for a saturated input and known storage oscillators. A low frequency cutoff determines the time cost. |
 | [34T · Can the receiver obey the same weak law as the source?](RayGeometry/relay.md) | A counterexample transfers all the energy but cannot exceed 75% pair match. An ordinary auxiliary bank fixes the mismatch. |
+| [34U · Can many small memories supply the missing oscillator bank?](RayGeometry/array.md) | Yes approximately at bounded energy with coherent collective control. Eight specified single-occupancy elements recover the pair with 98.17% probability. |
 
 | Read the action scale studies | What to look for |
 |---|---|

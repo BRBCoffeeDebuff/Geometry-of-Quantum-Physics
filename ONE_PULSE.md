@@ -1,6 +1,6 @@
 # One pulse, two possible times, one detector record
 
-[Research plan](RESEARCH_PLAN.md) · [All studies](README.md) · [Phase and energy](LoopPhase/README.md) · [Absorption](Absorption/README.md) · [What the pad kept](Retention/README.md) · [Receiver tests](Receivers/README.md)
+[Short guide](RayGeometry/route.md) · [Research plan](RESEARCH_PLAN.md) · [All studies](README.md) · [Phase and energy](LoopPhase/README.md) · [Absorption](Absorption/README.md) · [What the pad kept](Retention/README.md) · [Receiver tests](Receivers/README.md)
 
 Imagine a pulse that can reach an apparatus early or late. A recording surface may keep a trace of its arrival. A controlled delay then brings the two alternatives together. One detector lights up when the waves reinforce each other, the other when their relative sign is reversed.
 
@@ -700,6 +700,10 @@ On a relaxed sheet, a ripple at triple frequency keeps the cube of the slower ri
 ## 101. Check what the memory can give back
 
 Receiving four energy units and holding the intended pair are different achievements. Give the memory and source the [same extra state](RayGeometry/relay.md). The allowed direct links preserve two weights, one quarter and three quarters, that would have to trade places for the pair to arrive intact. Even perfect energy transfer gives at most 75% agreement. Ordinary oscillator storage between the systems restores the missing freedom. An energy meter alone misses the distinction.
+
+## 102. Share the wave among many small memories
+
+A single element may be unable to store two excitations. Many elements can share them. At fixed energy, a bound on how strongly they couple lets us [compare the whole exchange with an oscillator](RayGeometry/array.md) without modeling every internal level. Eight specified one-at-a-time elements give 98.17% final recovery in one two-tone example. Concentrating the coupling on a single element defeats the effect. The calculation keeps the elements coherent until recovery. A detector that keeps a readable record during the exchange needs another test.
 
 ## What the geometry has earned
 

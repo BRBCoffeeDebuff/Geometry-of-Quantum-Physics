@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 34U.** Screen whether many initially independent small memories can replace the trusted oscillator bank in 34S and 34T. Require only a known vacuum and single-excitation response plus a stated stability bound. Try to prove a finite-size error estimate uniform over unknown higher levels. Include repeated visits to one element, reversal, detector resources and a falsifying control.
+**Current assignment — Note 34V.** Screen the cost of making element occupancies in 34U into readable records before recovery. Compare recording only total energy, the set of occupied sites, and the assignment of colors. Bound recovery at fixed accessible information, including incomplete and correlated records. Keep permanent records, reversible storage and the selection of an outcome distinct.
 
 ## Current assessment
 
 [What can a drawing of light explain?](RayGeometry/route.md) is the short version. The [holography program](#holography-as-a-core-geometric-question) distinguishes encoding a wave on a boundary, recovering a history from a real instrument and gravitational duality.
 
-| Criterion | Assessment after 34T |
+| Criterion | Assessment after 34U |
 |---|---|
 | Proof | The [harmonic sheet](ActionScale/boundary.md) measures action. A [positive clock, combined energy bound and two saturated preparations](RayGeometry/budget.md) force a coherent overlap for finite-action pulses, even with continuous frequencies. [Checking channels separately](RayGeometry/probe.md) fails. |
 | Simplicity | The sheet explains how time smoothing, energy and distance fit together. Once a coherent source is given, conventional optics is shorter. [A static response alone](RayGeometry/ladder.md) leaves the transfer law undetermined. |
 | Measurable distinction | [Restricted clocks](RayGeometry/energyref.md), [shaped references](RayGeometry/shape.md) and [coherence at fixed totals](RayGeometry/joint.md) give different rates for different apparatus. All are predictions within quantum theory. No laboratory data or demonstrated departure. |
 | End-to-end explanation | Open. We still supply a state space, an action calibration and instrument laws. [Order consistency](RayGeometry/order.md) gives relative weights at the cost of assumptions on joint records. One lasting record, the source of the scale, separated laboratories and interacting matter remain essential questions. |
 
-**Current limit.** [Common-depth collection](RayGeometry/collect.md) protects an exchange into calibrated storage. [Using the same weaker restrictions on both systems](RayGeometry/relay.md) can transfer all the energy with at most 75% agreement with the intended pair. A trusted intermediate bank restores the state. The physical origin of that storage, and of a lasting record, remains open.
+**Current limit.** [Common-depth collection](RayGeometry/collect.md) protects an exchange into calibrated storage. [Using the same weaker restrictions on both systems](RayGeometry/relay.md) can transfer all the energy with at most 75% agreement with the intended pair. [A distributed bank](RayGeometry/array.md) can approximate an ordinary intermediary at bounded energy. It requires phase coherence, independent empty elements and calibrated transitions. The next test addresses what survives a readable record.
 
 ## Progress
 
@@ -252,8 +252,9 @@
 | [34R](RayGeometry/exchange.md) | Does the source geometry determine what is stored? | Equal resonant links protect transfer. One extra state changes unequal transfer despite identical saturated preparations. |
 | [34S](RayGeometry/collect.md) | Can the minimum sheet prescribe the transfer of several colors? | A common smoothing depth protects the whole path for a saturated input and known storage oscillators. A low frequency cutoff determines the time cost. |
 | [34T](RayGeometry/relay.md) | Can the receiver obey the same weak law as the source? | A counterexample transfers all the energy but cannot exceed 75% pair match. An ordinary auxiliary bank fixes the mismatch. |
-| [34U](#from-a-wave-to-a-detector-record) | Can many weakly coupled elements replace the ideal oscillator bank? | Next |
-| [34V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [34U](RayGeometry/array.md) | Can many small memories supply the missing oscillator bank? | Yes approximately at bounded energy with coherent collective control. Eight specified single-occupancy elements recover the pair with 98.17% probability. |
+| [34V](#from-a-wave-to-a-detector-record) | What happens when the intermediate memory keeps a readable record? | Next |
+| [34W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -824,7 +825,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 34T.** Two lengths in each of two orthogonal spaces explain the bound. This elementary geometry is also conventional quantum control. The attempt to give both ends the same weak law fails. Requiring an ordinary intermediate bank is a real extra assumption.
 
-**Next assignment, 34U.** Screen whether many initially independent small memories can replace the trusted oscillator bank in 34S and 34T. Require only a known vacuum and single-excitation response plus a stated stability bound. Try to prove a finite-size error estimate uniform over unknown higher levels. Include repeated visits to one element, reversal, detector resources and a falsifying control.
+**One hundred and eighty-second decision, 29 December 2026.** [34U](RayGeometry/array.md) replaces the specified oscillator bank with independently prepared weak elements using the collective boson limit. It cannot justify treating a readable array as a reversible one. A single intermediate device suffices for one special pair, with no corresponding general guarantee.
+
+**Simplicity check after 34U.** The collective oscillator limit is familiar. The error proof explains which microscopic details can be left unspecified, at the cost of independent systems and common control. For one special pair a single intermediate system and exact reversal are simpler. No reason for an individual record has appeared.
+
+**Next assignment, 34V.** Screen the cost of making element occupancies in 34U into readable records before recovery. Compare recording only total energy, the set of occupied sites, and the assignment of colors. Bound recovery at fixed accessible information, including incomplete and correlated records. Keep permanent records, reversible storage and the selection of an outcome distinct.
 
 ## Define what light could minimize
 
@@ -1387,6 +1392,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[34S · Common depth](RayGeometry/collect.md)** Smoothing coordinates a resonant exchange so that one saturated wave transfers into calibrated storage. In a two-tone model, constant rates with the same angles can store both excitations on only 78.57% of attempts.
 
 **[34T · A state is more than its energy](RayGeometry/relay.md)** A direct exchange can deliver four energy units with certainty but miss the targeted state one quarter of the time. A trusted bank works. Its microscopic origin is the next question.
+
+**[34U · An array of weak elements](RayGeometry/array.md)** At fixed energy the collective memory can approximate a trusted intermediary even with uncharacterized higher levels under a common bound. This uses coherent control across sites. Concentrating the same strength on one element defeats the approximation.
 
 ## Decide what survives
 
