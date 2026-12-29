@@ -90,6 +90,8 @@ The sheet picture helps quantify the missing information. Allow an edge weight o
 
 **Brief bright launches can help, up to a point.** A [necessary energy](bright.md) for each classical hit limits how often a fluctuation can make a mark. A separate energy meter on randomly diverted launches tests this without an upper bound on the mean. The quantum response depends on the choice of receiver, too.
 
+**Change only the receiver.** With a quantum receiver [a laser passes the previous cut](poisson.md). The comparison against a continuous receiver by itself cannot certify the light. In ordinary quantum optics we can set a stronger cut if we trust the one- and two-photon responses. Where an exact one-count meter is available, its separate test needs much less data.
+
 ## The short route from a wave to two readings
 
 **First count the silences on complete pulses.** Suppose the direct reading has the same distribution as the sum of independent readings on equal pieces of the wave. Under repeated subdivision an ordinary pulse behaves statistically like a Poisson number of positive payments. There can be no payment, exactly one, or several. The amount of each payment might still vary.
@@ -192,4 +194,4 @@ There is also a [split-meter argument](split.md) for sharp and noisy receivers i
 2. The [classical routing model](../PhaseRouting/README.md) still permits rescaling and partial transfers at finite duration. The optical reconstruction uses additional statistical and composition assumptions. The pad test also needs a calibrated relation between phase shifts and energy.
 3. The account assumes there are definite records to compare. It leaves open how one stable record forms, how matter interacts and how propagation in spacetime arises.
 
-The [next investigation](../RESEARCH_PLAN.md) asks whether the same monitor can separate a photon from mixtures of coherent light when both illuminate a quantized receiver.
+The [next investigation](../RESEARCH_PLAN.md) asks whether a laser and a blank can replace the receiver's calibration on known one- and two-photon inputs.

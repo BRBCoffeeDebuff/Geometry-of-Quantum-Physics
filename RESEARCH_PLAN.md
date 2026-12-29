@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 39F.** Screen mixtures of coherent light driving the quantized receiver. Keep the calibrated sweep, allow an arbitrary classical distribution of coherent amplitudes, and use exactly the same two records as 39E. Determine if the energy-monitor contrast separates a photon from that broader comparator. Compare the result to direct photon-number measurements and count the detector assumptions.
+**Current assignment — Note 39G.** Screen a laser and vacuum reference in place of the supplied one- and two-photon response bounds. Retain the same measurements on the unknown light. Derive a sharp limit for a common arbitrary receiver and try to break it by changing the phase or omitting a reference.
 
 ## Current assessment
 
 **A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 39E](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 39E |
+| Criterion | Assessment after 39F |
 |---|---|
-| Proof | [A first crossing](OpticalStates/bright-proof.md) requires at least 4.1259765625 energy units in the continuous model at the selected setting. A mean of one then allows at most 24.24% hits even with arbitrary phases. |
-| Simplicity | A tangent and a chord on one kinetic energy curve separate starting a continuous motion from matching a postulated step. The end of the chord remains an input. |
-| Measurable distinction | [The proposed two-arm test](OpticalStates/bright-check.md) compares receiver and high-energy flags. The classical difference cannot be positive in the ideal model. One photon gives 49.10 percentage points under conventional quantum mechanics. No data taken. |
+| Proof | [A bound for coherent mixtures](OpticalStates/poisson-proof.md) uses calibration only through photon number two. Its 38.13-point ceiling is below the specified 48-point minimum for a photon. |
+| Simplicity | A one-count meter alone gives a much simpler test if available. The sweep is useful for studying transfer. |
+| Measurable distinction | [A laser passes the earlier cut](OpticalStates/poisson-check.md) with a quantized receiver. The revised contrast can test the source under calibrated conventional quantum mechanics. No data taken. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A classical wave and a classical receiver were tested together. Next keep the quantum receiver and allow arbitrary mixtures of ordinary coherent waves.
+**Current limit.** Calibrating a detector with light already known to contain exactly one and two photons may assume too much. Next try laser and vacuum references.
 
 ## Progress
 
@@ -367,8 +367,9 @@
 | [39C](OpticalStates/focus.md) | Does an efficient sweep also preserve the shape of a coherent packet? | No translation suffices in the long weak limit. Free evolution and a shift restore most of the mode. Opposite offsets expose a residual phase invisible to the resonant pair. |
 | [39D](OpticalStates/smooth.md) | Can a continuous classical exchange traverse the same step under the same sweep? | At rest the specified weak sweep confines every phase to less than an eighth of a step. The quantum prediction is 49.10% above half a step. A different pitch law gives a continuous path to one. |
 | [39E](OpticalStates/bright.md) | Can rare bright pulses defeat the classical exclusion at fixed mean energy? | Some bright pulses succeed. A known mean of one bounds classical hits by 24.24%, versus 49.10% with one photon. Randomized energy monitoring can replace the mean premise. |
-| [39F](#from-a-wave-to-a-detector-record) | Does the monitor also separate one photon from mixtures of coherent light at a quantized receiver? | Next |
-| [39G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [39F](OpticalStates/poisson.md) | Does the monitor also separate one photon from mixtures of coherent light at a quantized receiver? | A laser exceeds the earlier 25-point cut. With calibrated responses the bound becomes 38.13 points, below the photon prediction of 49.10. A direct one-count test is cheaper. |
+| [39G](#from-a-wave-to-a-detector-record) | Can we test the source with an unknown receiver and two simple references? | Next |
+| [39H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1403,7 +1404,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 39E.** A first crossing and an energy budget replace an assumption about hidden phases or the source distribution. The bounded comparison also avoids certifying a mean from unbounded observations. The particular quantum interaction and a trustworthy readout are still inputs.
 
-**Next assignment, 39F.** Screen mixtures of coherent light driving the quantized receiver. Keep the calibrated sweep, allow an arbitrary classical distribution of coherent amplitudes, and use exactly the same two records as 39E. Determine if the energy-monitor contrast separates a photon from that broader comparator. Compare the result to direct photon-number measurements and count the detector assumptions.
+**Two hundred and ninety-seventh decision, 29 December 2026.** [39F](OpticalStates/poisson.md) finds that the earlier 25-point cut admits ordinary laser light with a quantum receiver. A different bound using the first two nonzero number responses works. The direct frequency of one photon needs fewer launches and assumptions if that readout is available.
+
+**Simplicity check after 39F.** The convex hull of the one- and two-photon probabilities bounds every coherent mixture. Standard quantum optics already supplies this argument. The sweep costs extra calibration and does not improve source classification over a suitable number meter.
+
+**Next assignment, 39G.** Screen a laser and vacuum reference in place of the supplied one- and two-photon response bounds. Retain the same measurements on the unknown light. Derive a sharp limit for a common arbitrary receiver and try to break it by changing the phase or omitting a reference.
 
 ## Define what light could minimize
 
@@ -2200,6 +2205,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[39D · A tangent and a chord](OpticalStates/smooth.md)** At rest the quantum response gives 49.10% above the half-step threshold. The same drive leaves every classical trajectory within an eighth of rest at fixed incident action. A changed drive can give any fraction.
 
 **[39E · What rare bright pulses can explain](OpticalStates/bright.md)** Arbitrary wave actions and phases give at most 24.24% classical hits if the mean action is one. With an independent energy monitor no mean estimate is needed. This is a conditional test against one classical mechanism, with no departure from quantum physics.
+
+**[39F · What the receiver can imitate](OpticalStates/poisson.md)** A laser with mean photon number one gives a contrast of 31.51 points in the quantum receiver. The earlier test against continuous receiver motion cannot identify nonclassical light. With calibrated number responses the contrast can still separate the models.
 
 ## Decide what survives
 

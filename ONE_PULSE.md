@@ -1161,6 +1161,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Let the source fluctuate](OpticalStates/bright.md). A few bright launches can move a continuous receiver. For this sweep each success requires more than four units of incoming wave energy. In the classical model a properly calibrated energy monitor on randomly diverted launches must therefore flag at least as often as the receiver. One photon can move the quantum receiver without setting off that high-energy flag.
 
+## 217. What the receiver can imitate
+
+[Keep the quantum receiver](OpticalStates/poisson.md). A laser passes the earlier test because we changed what absorbs the wave. To recognize the source we need a stronger comparison. If a meter already counts exactly one photon it can do the job with much less data.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
