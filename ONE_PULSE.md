@@ -1505,6 +1505,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Can a minimum make a vacuum?](OpticalStates/reflection.md) · Turning the drawing upside down as it is reflected produces positive lengths and a way to compute the vacuum. The statistical law is a physical input.
 
+## 303. Random arrows on the surface
+
+[Random arrows on the surface](OpticalStates/bulknoise.md) · The noise can pass every covariance check and still give an impossible quantum length when squared readings are compared.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

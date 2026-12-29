@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 42N.** Screen random conformal fields constructed from scale-invariant pulses. Does conformal symmetry of all statistics, the exact covariance and clustering justify the assumption that the entire law depends only on the minimum? Test reflection positivity separately.
+**Current assignment — Note 42O.** Screen the fourth-moment restriction. Can bounded reflected observables exclude every jump component with just finite variance, or do heavy tails evade the test? Keep the same independently scattered slope model and positive-energy requirement.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 42M](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 42N](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 42M |
+| Criterion | Assessment after 42N |
 |---|---|
-| Proof | [Derivative reflection](OpticalStates/reflection-proof.md) reconstructs the free current from a radial clustering field and connects the calibrated action divisor to four times the noise coefficient. |
-| Simplicity | The minimum can serve both pulses and probes. A statistical rule for every probe and a positive-energy interpretation are still premises. |
-| Measurable distinction | [Noise shape test](OpticalStates/reflection-check.md) separates two equal-spectrum laws. The reconstructed action calibration agrees with standard transmission-line quantization. |
+| Proof | [Local slope noise](OpticalStates/bulknoise-proof.md) with finite fourth moments must be Gaussian for reflection positivity in the specified class. |
+| Simplicity | Several laws have the same covariance and symmetries. The quantum length test adds a decisive restriction. |
+| Measurable distinction | [Probe and matrix tests](OpticalStates/bulknoise-check.md) exclude a family of models. Conventional vacuum physics remains consistent. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A ratio between noise and action is fixed. Their common scale, its universality and outcome production remain unexplained.
+**Current limit.** The physical significance of the surface, independent fluctuations and the scale of action still need explanation.
 
 ## Progress
 
@@ -453,8 +453,9 @@
 | [42K](OpticalStates/twoprobes.md) | Can two commuting local probes replace an entire joint entropy calculation? | Yes for signed products with a calibrated blank and repeatable displacement. Two sign bits also suffice for a specified binary test. |
 | [42L](OpticalStates/polarity.md) | Can vacuum fluctuations align the signs of two receivers? | Yes, if the cross covariance is trusted. Any procedure restricted to two fixed windows needs order distance to the fourth power in independent blanks. |
 | [42M](OpticalStates/reflection.md) | Can the time-boundary minimum generate the assumed free vacuum? | A law depending on the minimum for every test, plus clustering, forces Gaussian noise. Derivative reflection gives the positive-energy current. Power calibration fixes a ratio only. |
-| [42N](#from-a-wave-to-a-detector-record) | Does ordinary conformal symmetry force the full law? | Next |
-| [42O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [42N](OpticalStates/bulknoise.md) | Can conformally invariant random arrows on the surface produce the free vacuum? | The construction matches covariance and clusters. It fails reflection positivity at every finite arrow density. Among the stated local slope laws with finite fourth moments only Gaussian noise survives. |
+| [42O](#from-a-wave-to-a-detector-record) | Can rare large arrows evade the argument? | Next |
+| [42P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1841,7 +1842,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 42M.** One quadratic form covers two calculations. The measured noise strength replaces an input action unit and the physical interpretation requires extra assumptions.
 
-**Next assignment, 42N.** Screen random conformal fields constructed from scale-invariant pulses. Does conformal symmetry of all statistics, the exact covariance and clustering justify the assumption that the entire law depends only on the minimum? Test reflection positivity separately.
+**Three hundred and eighty-third decision, 29 December 2026.** [42N](OpticalStates/bulknoise.md) rejects all jump components with finite fourth intensity in this independent local slope model, including arbitrarily weak admixtures.
+
+**Simplicity check after 42N.** The exact metric no longer has to determine every distribution. Independence on an auxiliary surface and quantum reflection are strong assumptions.
+
+**Next assignment, 42O.** Screen the fourth-moment restriction. Can bounded reflected observables exclude every jump component with just finite variance, or do heavy tails evade the test? Keep the same independently scattered slope model and positive-energy requirement.
 
 ## Define what light could minimize
 
@@ -2810,6 +2815,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[42L · Calibrating two receivers with the source off](OpticalStates/polarity.md)** The blank can align real signs. Two fixed windows require a fourth power in separation. More receivers change the cost.
 
 **[42M · Can a minimum make a vacuum?](OpticalStates/reflection.md)** Two statistical assumptions determine Gaussian noise. Reflection of a derivative recovers the conventional current. The scale remains free.
+
+**[42N · Random arrows on the surface](OpticalStates/bulknoise.md)** The minimum and conformal symmetry allow non-Gaussian noise. Positive reflected lengths exclude it under specified independence, slope and moment assumptions.
 
 ## Decide what survives
 
