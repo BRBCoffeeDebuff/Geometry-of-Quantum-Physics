@@ -36,7 +36,7 @@ def template():
     return dict(b=float(b),q=float(q),energy=float(energy),resid2=float(rr),gap=float(gap))
 
 
-def witness():
+def witness(brightness=10,minimum=F(217,10000)):
     # Integer entries in hundredths above the diagonal.
     bands=[[13,16,18,18,18,18,16,13],[-7,-7,-9,-8,-9,-7,-7],
            [4,5,5,5,5,4],[-3,-3,-4,-3,-3],[2,2,2,2],[-2,-1,-2],[1,1],[-1]]
@@ -51,7 +51,7 @@ def witness():
     risk=0
     for i in I:
         for j in I:
-            x=F(5*(i-j)**2,16)
+            x=F(brightness*(i-j)**2,32)
             s=z=1
             for m in range(1,120):
                 z*=-x/m
@@ -61,21 +61,22 @@ def witness():
             assert 0<=lo<=hi<=1
             c=(2*F(j-4,4)*B[i][j]-sum(B[i][k]*B[j][k] for k in I))*v[i]*v[j]/sum(a*a for a in v)
             risk+=min(c*lo,c*hi)
-    assert risk>F(217,10000)
+    assert risk>minimum
     return float(risk)
 
 
-def normal():
-    # Normal CDF, variance 1/44. Composite Simpson panels of length .001.
+def normal(rate=22,sub=1):
+    # Variance 1/(2*rate), Simpson panels of length .001/sub.
+    rate=D(rate)
     with localcontext() as ctx:
         ctx.prec=48
         pi=D("3.141592653589793238462643383279502884197169399375")
-        k=(D(22)/pi).sqrt()
-        h=D(1)/2000
-        rho=[k*(-22*(h*i)**2).exp() for i in range(4101)]
+        k=(rate/pi).sqrt()
+        h=D(1)/(2000*sub)
+        rho=[k*(-rate*(h*i)**2).exp() for i in range(4100*sub+1)]
         c=D(".5")
         out={0:10**12//2}
-        for j in range(1,2051):
+        for j in range(1,2050*sub+1):
             c+=(rho[2*j-2]+4*rho[2*j-1]+rho[2*j])*h/3
             out[j]=int(c*10**12)
             out[-j]=10**12-out[j]

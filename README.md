@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Eleven preparations for one unknown strength](OpticalStates/pilot.md) Take a known waveform of unknown signed amplitude. At one mean photon per full-strength signal, ten identical preparations fail a specified mean-cost test, even with arbitrary joint measurement. Eleven suffice with a perfect reference and access to the complete mode.
+**Current finding** · [How the quiet time helps](OpticalStates/gatecost.md) A detector confined to the step reversal needs fifteen coherent preparations for the stated mean accuracy. Access from arbitrarily early times through the end of the pulse brings that down to twelve. A later answer can benefit from measuring on both sides.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -128,6 +128,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [39N · How much of the past can a minimum-cost ending encode?](OpticalStates/encode.md) | The exact ending determines the whole past, with an unstable inverse. At the fixed energy price two continuous readings attain the target for all allowed signals. One cannot. |
 | [39O · How many distinct messages suffice at the time boundary?](OpticalStates/message.md) | At the chosen price and tolerance, 18 distinct replies are necessary and 32 suffice. The exact fixed message length is five bits. |
 | [39P · Can one unknown optical pulse supply the required information?](OpticalStates/pilot.md) | With a known shape, unknown signed strength and an ideal phase standard, ten unit-brightness coherent preparations fail the chosen mean-cost target. Eleven suffice. |
+| [39Q · Does a deadline raise the number of coherent signals needed?](OpticalStates/gatecost.md) | The exact pulse interval requires 15. With arbitrary earlier access and no later access, 12 suffice and 11 still fail. Centering maximizes information at fixed length for this reversal. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

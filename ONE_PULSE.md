@@ -1205,6 +1205,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Send a pulse of unknown strength](OpticalStates/pilot.md). Ten identical coherent signals fail to meet our target even with unrestricted joint measurement. Eleven suffice with an ideal phase reference. The claim concerns average cost for every strength, with one photon on average per full-strength signal. Giving away the magnitude and asking only for the sign can make one signal enough.
 
+## 228. How the quiet time helps
+
+[Restrict the recording to the pulse](OpticalStates/gatecost.md). About 72% of the information about this reversal remains. The best weighted reading uses the same geometry as finding the shortest signal consistent with the accessible times. At the target mean cost the preparation count goes up from eleven to fifteen. Even starting indefinitely early can only get down to twelve without waiting past the pulse.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

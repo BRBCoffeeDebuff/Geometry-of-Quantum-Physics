@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 39P in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 39Q in brief.
 
 ## Draw one picture
 
@@ -89,6 +89,12 @@ To act nearly as well, [send five bits](message.md). Use two weighted totals of 
 [Hide just the strength and direction of one fixed push](pilot.md). Send that signed strength by a laser pulse, with one photon on average at full power. Even with a perfect reference the wave does not tell us the number exactly. Two slightly different preparations can lead to the same reading.
 
 For our chosen average cost, ten identical preparations still leave too much uncertainty. Eleven suffice if we can measure the entire optical mode. If the sender promises full strength and hides only the sign, one can suffice. Give the receiver only [an equally bright reference](pilot-sign.md) in place of its perfect phase standard and one signal fails again. We had to assume how quantum measurements turn overlapping states into probabilities to get these numbers.
+
+## When must we start listening?
+
+[Listen only while the pulse is there](gatecost.md) and the count rises from eleven to fifteen. The vacuum fluctuations in the quiet parts of a recording are correlated with those in the middle. Including quiet time can make one weighted reading more accurate. Starting early can bring the count down to twelve. To reach eleven in this model the decision must wait until after the pulse.
+
+The geometry gives a simple rule. Draw every possible continuation of the part of the wave that was recorded. Find the one with the smallest action on the sheet. Its squared length tells us how much information about amplitude is available to that detector. The other continuations are a mathematical comparison. They do not tell the earlier detector anything about an actual future choice.
 
 ## Take stock
 
