@@ -1233,6 +1233,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Use two phase components together](OpticalStates/twoaxis.md). One projection mostly removes the photon on the trials it selects. Another mostly adds a photon. The combined output still carries extra mean energy. Exact empty output on success would require giving up the interval restriction or another premise of the proof.
 
+## 235. The price of an empty line
+
+[Count how often a nearly empty wave can be selected](OpticalStates/undo.md). One pair of wave components is correlated with a hidden partner even on blank trials. More accurate reversal on the photon comes at a cost in signal rate. It may also favor blanks.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 39W in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 39X in brief.
 
 ## Draw one picture
 
@@ -129,6 +129,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## Add a second phase component
 
 [Two meters](twoaxis.md) can be read together so the amplitudes for adding light nearly cancel. For one choice the selected trials leave only 0.105 photons in the line on average. Change the relative phase and they leave 1.997. Including all trials gives 1.08 in either case. Exact cancellation for this input would need access beyond the window under our locality assumptions. The second component changes what we can select. We still need a separate account of what the instrument stores.
+
+## Count how often this can work
+
+[An ideal filter](undo.md) could undo the photon excitation on the most common levels in a correlated pair. Higher accuracy forces it to signal less frequently. At sufficiently small error, doubling the number of decimal places of suppression halves the best signal rate. One construction eventually signals more often on blank inputs. We need a separate test of the information carried by a signal.
 
 ## Take stock
 
