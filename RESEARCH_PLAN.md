@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 41I.** Change one physical premise. Screen a stationary lossless mixer with a bounded delay span after a single adjacent transfer. Test the shortest delay needed to place the particle and vacancy in a common stream and count exactly one density quantum.
+**Current assignment — Note 41J.** Screen conversion of an open-line pulse with the same bounded physical memory. Test the overlap with one specified neutral wave, independently of success in the entire neutral subspace. Avoid interpreting a chart index as physical energy.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 41H](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 41I](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 41H |
+| Criterion | Assessment after 41I |
 |---|---|
-| Proof | [A bound without a grade cap](OpticalStates/burst-proof.md) keeps the unconditional single probability strictly below one uniformly at fixed bank size and harmonic. |
-| Simplicity | Each extra measured annihilation changes at most one fermion pair in the original frame. No geometric construction simplifies that argument further. |
-| Measurable distinction | [The count-only design](OpticalStates/burst-check.md) fails at the old false-multiple tolerance. An improved detector would still require millions of trials. |
+| Proof | [An exact minimum delay](OpticalStates/halftime-proof.md) allows an adjacent particle and vacancy to form a single neutral wave on the periodic ladder. |
+| Simplicity | A half-period delay aligns two channel directions. The shortest arc proves that adding more paths cannot reduce the required span. |
+| Measurable distinction | [One proposed test](OpticalStates/halftime-check.md) compares quarter- and half-period designs in 172 trials. It tests a conventional quantum network. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The results constrain instantaneous free mixers. A finite delay changes the physical premise. The absolute action scale and irreversible records remain open.
+**Current limit.** The optimum uses a physical spectral gap and a prescribed source. A clock chosen to represent an open line need not supply that gap. Action scale and individual records remain unexplained.
 
 ## Progress
 
@@ -422,8 +422,9 @@
 | [41F](OpticalStates/neverpair.md) | How often can a source succeed if two counts are forbidden? | Sharp bound r/(r+1) for r active modes. A repeatable mean field tightens it. A finite sample of zero doubles cannot certify the premise. |
 | [41G](OpticalStates/fewpairs.md) | Can a few multiples be allowed? | At a common frequency the centered mean forces a minimum ordered-pair rate. A calibrated grade-two experiment can test the bound with 442 trials. |
 | [41H](OpticalStates/burst.md) | Can the source hide its pairs in arbitrarily rare bursts? | A positive multiple floor survives without a grade cap. For two first-harmonic modes at 90% singles it is only 3.34 per million. |
-| [41I](#from-a-wave-to-a-detector-record) | How much physical delay can turn a charged pair into one neutral wave? | Next |
-| [41J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [41I](OpticalStates/halftime.md) | How long a delay can create one neutral wave? | Half a period is necessary and sufficient for the ideal adjacent pair. At a quarter period a specified stream reaches at most 72.86%. |
+| [41J](#from-a-wave-to-a-detector-record) | Does the half-period result survive a continuous spectrum? | Next |
+| [41K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1684,7 +1685,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 41H.** A bound on the number of remaining excitations closes a loophole. This last step uses ordinary fermion algebra and weighted counting. It gives the disk no explanatory advantage.
 
-**Next assignment, 41I.** Change one physical premise. Screen a stationary lossless mixer with a bounded delay span after a single adjacent transfer. Test the shortest delay needed to place the particle and vacancy in a common stream and count exactly one density quantum.
+**Three hundred and fifty-second decision, 29 December 2026.** [41I](OpticalStates/halftime.md) adds one delayed path after opposite shifts. A half-period span reaches one neutral quantum exactly on the ring. A sharp projective distance bound excludes any shorter stationary lossless network in the stated class.
+
+**Simplicity check after 41I.** An ordinary interferometer explains the construction. A shortest arc gives its optimum over all lossless stationary delay networks in the stated class. This is a genuine simplification of the optimization, conditional on a clock and quantum preparation.
+
+**Next assignment, 41J.** Screen conversion of an open-line pulse with the same bounded physical memory. Test the overlap with one specified neutral wave, independently of success in the entire neutral subspace. Avoid interpreting a chart index as physical energy.
 
 ## Define what light could minimize
 
@@ -2591,6 +2596,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[41G · A measured minimum of pairs](OpticalStates/fewpairs.md)** At the first harmonic a centered mean of .85 in two accepted modes forces at least .05029 ordered pairs per trial. A double contributes two.
 
 **[41H · Can the mixer hide a bright burst?](OpticalStates/burst.md)** A fixed number of modes at the same harmonic has a uniform gap from certainty even without a grade cap. The explicit gap is hard to measure.
+
+**[41I · A half-period delay makes one wave](OpticalStates/halftime.md)** In the periodic model the shortest route is an arc in channel space. A physical path difference of half a period can align the vacancy with the particle and produce one density quantum every time.
 
 ## Decide what survives
 

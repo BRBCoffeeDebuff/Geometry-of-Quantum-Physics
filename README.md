@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Can the mixer hide a bright burst?](OpticalStates/burst.md) A fixed number of modes at the same harmonic has a uniform gap from certainty even without a grade cap. The explicit gap is hard to measure.
+**Current finding** · [A half-period delay makes one wave](OpticalStates/halftime.md) In the periodic model the shortest route is an arc in channel space. A physical path difference of half a period can align the vacancy with the particle and produce one density quantum every time.
 
 ### What the geometry explains so far
 
@@ -182,6 +182,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [41F · How often can a source succeed if two counts are forbidden?](OpticalStates/neverpair.md) | Sharp bound r/(r+1) for r active modes. A repeatable mean field tightens it. A finite sample of zero doubles cannot certify the premise. |
 | [41G · Can a few multiples be allowed?](OpticalStates/fewpairs.md) | At a common frequency the centered mean forces a minimum ordered-pair rate. A calibrated grade-two experiment can test the bound with 442 trials. |
 | [41H · Can the source hide its pairs in arbitrarily rare bursts?](OpticalStates/burst.md) | A positive multiple floor survives without a grade cap. For two first-harmonic modes at 90% singles it is only 3.34 per million. |
+| [41I · How long a delay can create one neutral wave?](OpticalStates/halftime.md) | Half a period is necessary and sufficient for the ideal adjacent pair. At a quarter period a specified stream reaches at most 72.86%. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

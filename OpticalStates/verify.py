@@ -161,7 +161,8 @@ def main():
                        "several.py", "several_plot.py",
                        "neverpair.py", "neverpair_plot.py",
                        "fewpairs.py", "fewpairs_plot.py",
-                       "burst.py", "burst_plot.py"):
+                       "burst.py", "burst_plot.py",
+                       "halftime.py", "halftime_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

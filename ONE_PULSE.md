@@ -1381,6 +1381,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Can the mixer hide a bright burst?](OpticalStates/burst.md) · The source cannot concentrate all its pairs into vanishingly rare bright trials at fixed high single probability. The proven floor is small enough that the earlier grade-controlled design is more practical.
 
+## 272. A half-period delay makes one wave
+
+[A half-period delay makes one wave](OpticalStates/halftime.md) · A common wait cannot help. A difference of half a period can place a particle and a vacancy in one stream, releasing exactly one unit of a density oscillation in this periodic model.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

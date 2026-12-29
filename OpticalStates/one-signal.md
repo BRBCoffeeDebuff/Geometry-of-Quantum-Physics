@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 41H in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 41I in brief.
 
 ## Does one transfer mean one count?
 
@@ -318,6 +318,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## Can the mixer hide a bright burst?
 
 [See the calculation](burst.md). The source cannot concentrate all its pairs into vanishingly rare bright trials at fixed high single probability. The proven floor is small enough that the earlier grade-controlled design is more practical.
+
+## A half-period delay makes one wave
+
+[See the calculation](halftime.md). A common wait cannot help. A difference of half a period can place a particle and a vacancy in one stream, releasing exactly one unit of a density oscillation in this periodic model.
 
 ## Take stock
 
