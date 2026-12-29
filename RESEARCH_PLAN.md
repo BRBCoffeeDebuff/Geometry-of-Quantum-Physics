@@ -2,18 +2,18 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 33Z.** Screen scale-covariant wavelet and harmonic extension embeddings and nonlinear invariant distances. Can an exactly observer-invariant, common-offset, smooth response with a positive translating clock and a unique ground still bend while passing uniform weak calibration? Check the energy ceiling and reassess the entire route from light to a one-unit state.
+**Current assignment — Note 34A.** Screen the geometry of Hamiltonian group actions, moment maps and holomorphic isometries. If every pulse reaches the ceiling with a nonexpanding ray map, must every overlap and phase follow without the common-offset rule or independent port clocks? Test finite and continuous spectra, regularity and failure of restricted data.
 
 ## Current assessment
 
-The most useful minimum is over [histories compatible with what has already arrived](ActionScale/README.md#what-the-time-geometry-explains). It gives a measurable overlap for coherent light at one deadline. It requires no physical shortcut through time. The [boundary and holography program](#holography-as-a-core-geometric-question) asks what can be reconstructed at a surface, what the surface paid and which information can be kept as a record.
+[From a light pulse to one energy unit](ActionScale/route.md) is the short assessment. One boundary construction gives both the [minimum distance between compatible histories](ActionScale/credit.md) and a [mean energy ceiling](ActionScale/height.md) for prepared states. The [holography program](#holography-as-a-core-geometric-question) asks what can be reconstructed from boundaries and what information a receiver can keep.
 
-| Criterion | Assessment after 33P |
+| Criterion | Assessment after 33Z |
 |---|---|
-| Proof | Conditional equality for coherent-state overlap, a sharp compatibility limit after a perfect early reading and a [direct two-preparation comparison](ActionScale/three.md) |
-| Simplicity | One temporal memory and one real projection explain these selected calculations. A [single peak](ActionScale/onepeak.md) eliminates a costly forced zero. The full model still requires quantum inputs. |
-| Measurable distinction | The jointly accessible classical record is more permissive than standard quantum measurement. The proposed geometry agrees with quantum mechanics on the calibrated comparisons. No experiments have been performed. |
-| End-to-end explanation | Open. Derive the physical input ensemble, the universal action scale, how one irreversible outcome occurs and how the same rules compose across separated systems. A change of coordinates alone cannot settle these questions. |
+| Proof | [Energy histogram](ActionScale/spectrum.md) under two speed bounds and equality of a mean. [Joint statistics](ActionScale/ports.md) require extra delay controls. [One-unit tangent](ActionScale/silence.md) for equal-frequency modes. |
+| Simplicity | The same harmonic sheet relates smoothing and energy to probability. Conventional coherent states remain shorter given the source. A [smooth counterexample](ActionScale/bend.md) blocks inference from local distances and symmetry alone. |
+| Measurable distinction | Tests distinguish different calibrated preparations and constraints on retained readings. No departure from quantum mechanics and no physical measurements. |
+| End-to-end explanation | Open. The probability rule, inputs, scale, physical record and composition across separated labs need independent explanations. |
 
 ## Progress
 
@@ -229,8 +229,9 @@ The most useful minimum is over [histories compatible with what has already arri
 | [33W](ActionScale/ports.md) | Can one mean fix the two receiving ports? | With independent delays and partial smoothing bounds, yes for joint energy statistics. Exactly one unit is never guaranteed. |
 | [33X](ActionScale/silence.md) | Is there a one-unit direction at silence? | Yes for two equal-frequency modes with the additional controls. Turning down the source does not prepare it. |
 | [33Y](ActionScale/boost.md) | Does observer symmetry explain the time ruler? | It selects the scalar action weighting for a quadratic ruler. Approximate comparisons can miss fine structure. |
-| [33Z](#from-a-wave-to-a-detector-record) | Can a curved comparison preserve all observer symmetries? | Next |
-| [34A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [33Z](ActionScale/bend.md) | Can a perfectly calibrated local response still bend? | Yes, even with exact Doppler symmetry and a unique ground. It misses the energy ceiling. |
+| [34A](#from-a-wave-to-a-detector-record) | Does saturation across inputs also fix their relative phases? | Next |
+| [34B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -717,7 +718,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 33Y.** Observer invariance eliminates a free frequency response for a single polarization. It gives the same known field norm with an unfixed multiplier. The premises include quadraticity and the collinear transformation of a free wave.
 
-**Next assignment, 33Z.** Screen scale-covariant wavelet and harmonic extension embeddings and nonlinear invariant distances. Can an exactly observer-invariant, common-offset, smooth response with a positive translating clock and a unique ground still bend while passing uniform weak calibration? Check the energy ceiling and reassess the entire route from light to a one-unit state.
+**One hundred and sixty-first decision, 29 December 2026.** [33Z](ActionScale/bend.md) preserves uniform local distance, every common offset and the full time and scale symmetry, yet loses 10.27% of the mean energy. [Route assessment](ActionScale/route.md) separates conditional reconstruction from the open physical premises.
+
+**Simplicity check after 33Z.** The nonlinear surface is more costly and earns no place as a preferred physical mechanism. It blocks a false shortcut. The positive account has one useful common geometry but still imports a state law, a scale, physical clock and readout.
+
+**Next assignment, 34A.** Screen the geometry of Hamiltonian group actions, moment maps and holomorphic isometries. If every pulse reaches the ceiling with a nonexpanding ray map, must every overlap and phase follow without the common-offset rule or independent port clocks? Test finite and continuous spectra, regularity and failure of restricted data.
 
 ## Define what light could minimize
 
@@ -1238,6 +1243,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[33X · A direction at silence](ActionScale/silence.md)** The one-unit vector is the derivative of the reachable family. Its existence and the chance of preparing it are different claims.
 
 **[33Y · The time ruler](ActionScale/boost.md)** The scalar action geometry follows from an invariant quadratic rule. The absolute multiplier remains free and discrete near-symmetries can be misleading.
+
+**[33Z · A smooth counterexample](ActionScale/bend.md)** A nonlinear preparation can have every infinitesimal distance and affine symmetry right. It still loses energy and changes the vacuum probability.
 
 ## Decide what survives
 

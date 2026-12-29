@@ -4,6 +4,8 @@
 
 A crest can circle a boundary once per second. To count energy in the passing wave we need a way to turn cycles per second into joules. These studies distinguish the coefficient in the wave equations, differences between allowed energies, the readout of a single trial and the physical origin of a shared scale. All results here are mathematical or simulated.
 
+**[Short guide from a light pulse to one energy unit](route.md)** · [Energy bound](height.md) · [Joint law](ports.md) · [One-unit tangent](silence.md) · [Strongest counterexample](bend.md)
+
 ## What the time geometry explains
 
 **What is being minimized?** Fix the parts of two waves already seen at one position. Change the unobserved continuations to make the two complete waves as close as possible. The least difference in wave action equals the cost accumulated by one [causal memory](credit.md). In the [surface picture](boundary.md), the same calculation lets a sheet relax with part of its boundary held fixed. Its extra coordinate controls smoothing. Physical propagation is supplied by the wave equation.
@@ -210,3 +212,9 @@ Conditional [proof](ground-proof.md). Nearby common offsets are imposed only on 
 29 December 2026 UTC · [Source e2550c7](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e2550c7387b82ffb25cbbfbb4255861fa9377bf5) · [Frozen comparison 2032ede](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/2032ede321070632102930d651f860f1435a3349) · [Closest result and search log](boost-protocol.md) · [Finding, derivation and test](boost.md) · [Data](boost-data.csv) · [Solver](boost.py) · [Plot](boost_plot.py)
 
 [Proof](boost-proof.md) on real test primitives specializes the Gross and affine-group precedents. Time translation and exact collinear boost invariance fix a quadratic spectral metric up to one action scale per scalar channel. [Near periods](boost-approx.csv) break the finite inference. Run boost.py and boost_plot.py, deterministic [grid](boost-grid.csv) within $10^{-8}$ on refinement, [ratio scan](boost-scan.csv). [Vacuum comparison](boost-test.csv) needs 4,644 launches, gap .16369 and .005 bias at .01 errors. Next challenge quadraticity directly on the surface.
+
+## 33Z · A smooth nonlinear response on the same surface
+
+29 December 2026 UTC · [Source 88e5431](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/88e54312e13dc15206caaab2bd5ce021c5e5e056) · [Frozen comparison be491df](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/be491df54fee839db3ad2c93c13232ff90b22887) · [Closest result and search log](bend-protocol.md) · [Finding, derivation and test](bend.md) · [Data](bend-data.csv) · [Solver](bend.py) · [Plot](bend_plot.py)
+
+[Counterexample](bend-proof.md) combines the continuous wavelet isometry with a circle, using the affine area measure of Bacry–Muzy §2.1 and the nonexpansion principle of Mallat Prop. 2.5. Every local distance and all shifts and scalings survive. A finite bend reduces energy. Run bend.py and bend_plot.py without seeds. [Refinement](bend-refine.csv) to $10^{-8}$, [finite windows and wrong area](bend-window.csv), [scan](bend-scan.csv) and [vacuum test](bend-test.csv) with 3,964 launches at .005 bias and .01 errors. [Assessment](route.md). Next check whether energy equality for a whole family can also fix phase without finite offset assumptions.

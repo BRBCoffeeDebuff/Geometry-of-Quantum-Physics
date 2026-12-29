@@ -617,6 +617,10 @@ Distances can stay the same while a triangle's phase changes. Under a particular
 
 [Imagine approaching a traveling pulse](ActionScale/boost.md). Each frequency and its share of the wave's energy increase by the same factor. Divide one by the other to keep a common ruler. For one polarization, demanding this symmetry of a quadratic rule picks the same weighting as the least-slope sheet. Two finite precision checks can miss a ripple hidden between them.
 
+## 81. Try to fool every small test at once
+
+[Measure the slope of the sheet at every scale](ActionScale/bend.md) and wind part of each reading around a circle. This bend respects every shift and rescaling and the local response to every small perturbation. It can still fall short of the energy ceiling. The [short route through the results](ActionScale/route.md) identifies which premises did real work.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
