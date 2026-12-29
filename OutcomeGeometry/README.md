@@ -56,3 +56,11 @@ Run scan.py and scan_plot.py after the earlier scripts as in [Replay](#replay). 
 [Proof](weak-proof.md) uses the beam-splitter overlaps of Nair Eqs. 11–17 and the known coherent limit of weak rotations. Concentration of total input number suffices for the limiting complex path kernel. Shared fluctuations can defeat it. The tap alone can be phase blind even with exact agreement of count laws and unread path statistics. [Homodyne comparison](weak-homodyne.csv) at fixed number versus coherent preparation gives 50% versus 80.676% in the programmed pair test. [225 attempts per source](weak-test.csv) at .01 total bias and .01 risk. Next return part of the retained beam.
 
 Run weak.py and weak_plot.py with silence.py available as in [Replay](#replay). Independent number recurrences to $10^{-10}$ and [quadrature densities](weak-curve.csv) integrated to $10^{-11}$. Deterministic.
+
+## 35F · How much retained light needs to come back?
+
+29 December 2026 UTC · [Source 64daf05](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/64daf05d7c663369bf29ede5ee96d4c4c2f85aae) · [Frozen comparison c8ed936](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c8ed9360249ff0bf0679dee5345aab45a7e6e290) · [Closest result and search log](slice-protocol.md) · [Finding, derivation and test](slice.md) · [Data](slice-data.csv) · [Solver](slice.py) · [Plot](slice_plot.py)
+
+[Proof](slice-proof.md) specializes Miatto et al. Eqs. 4–6 and resolves the accessible number sectors. Returning 1/64 of the retained beam raises the best plus score from 80.21% to 95.90% at 64 incident photons and one mean diverted. Any inaccessible fraction forbids exact silent recovery with only definitive path reports at finite size. The observable penalty can be extremely small. [Test](slice-test.csv) uses 983 attempts per setting, .01 total bias and .01 directional risk. Next ask whether a single dark-output calibration suffices for the unread evolution.
+
+Run slice.py and slice_plot.py with silence.py available as in [Replay](#replay). [Three-mode states](slice-direct.csv) and [full access](slice-full.csv) to $10^{-9}$. [Asymptotic results](slice-asymptotic.csv) · [Plot samples](slice-curve.csv). Deterministic.

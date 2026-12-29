@@ -745,6 +745,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Divert one photon in 256 on average](OutcomeGeometry/weak.md) from an exact 64-photon source. The small output has nearly Poisson counts. Interference on the controlling paths is close to the coherent calculation. Yet the tap cannot distinguish two phase settings at all. The retained beam carries a perfect record of how many photons the tap got, making the phase visible only in their relation. A coherent input lets a reader with a reference distinguish the same settings with 80.68% accuracy by a simple sign test.
 
+## 113. Send some of the original beam to the reader
+
+[Give the reader one part in 64](OutcomeGeometry/slice.md) of the retained beam along with the light in the tap. On a balanced path pair this raises the best plus rate from 80.21% to 95.90% in a 64-photon example. The missing beam can carry almost no evidence and yet forbid perfect correction. Sometimes every photon is missing. The likelihood of that event depends on the path. A phase adjustment cannot restore unequal proportions.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

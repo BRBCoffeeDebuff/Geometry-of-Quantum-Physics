@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 35F.** Screen partial access to the retained beam. Compute the best phase correction on a vacuum-setting and one outer path, and the best identification of two outer labels. Can the full four-path service of 35A survive any lost fraction? Distinguish exact impossibility from finite losses too small to see.
+**Current assignment — Note 35G.** Screen a single vacuum-probability calibration for the weak transfer limit. Given the mean number and the passive single-mode rotation, can a dark fraction certify the full complex path evolution without a distributional assumption? Seek finite precision bounds and controls that retain the same readout while defeating stronger conclusions.
 
 ## Current assessment
 
@@ -263,8 +263,9 @@
 | [35C](OutcomeGeometry/span.md) | How much phase can escape a whole interval of time distances? | Equal energy leaves a cubic short-delay ambiguity. Two positive spectra differ by 4.28 milliradians at 85% of the window. |
 | [35D](OutcomeGeometry/scan.md) | Can two energy readings as a function of delay supply the missing phase? | Yes for the coherent law. The area of the energy difference works on the observed interval, yet a number state breaks the extrapolation. |
 | [35E](OutcomeGeometry/weak.md) | Can many weak transfers generate the light geometry and a readable mark? | Concentrated incident number gives the full overlap limit. The tapped light can still contain no readable relative phase. |
-| [35F](#from-a-wave-to-a-detector-record) | What fraction of the retained beam does the reader need? | Next |
-| [35G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [35F](OutcomeGeometry/slice.md) | What fraction of the retained beam does the reader need? | A growing number in a vanishing fraction can suffice in the limit. At any finite number, some lost light forbids the full perfect service. |
+| [35G](#from-a-wave-to-a-detector-record) | Can a single silent fraction certify the limiting path geometry? | Next |
+| [35H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -879,7 +880,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 35E.** Many weak transfers explain one complex kernel without demanding a pure coherent source. They also require quantum number states, calibrated passive rotations, number concentration and growing energy. They do not explain where the quantum came from.
 
-**Next assignment, 35F.** Screen partial access to the retained beam. Compute the best phase correction on a vacuum-setting and one outer path, and the best identification of two outer labels. Can the full four-path service of 35A survive any lost fraction? Distinguish exact impossibility from finite losses too small to see.
+**One hundred and ninety-third decision, 29 December 2026.** [35F](OutcomeGeometry/slice.md) separates two binary tasks and a service on all four paths. The right resource for approximate binary feedback is the accessible mean reference number. A rare event can still rule out perfection.
+
+**Simplicity check after 35F.** A dot product between two availability directions gives the exact optimum on a pair. The power on that dot product counts photons already supplied. The geometric explanation simplifies a receiver calculation without accounting for photon discreteness.
+
+**Next assignment, 35G.** Screen a single vacuum-probability calibration for the weak transfer limit. Given the mean number and the passive single-mode rotation, can a dark fraction certify the full complex path evolution without a distributional assumption? Seek finite precision bounds and controls that retain the same readout while defeating stronger conclusions.
 
 ## Define what light could minimize
 
@@ -1464,6 +1469,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[35D · Energy integrated over delay](OutcomeGeometry/scan.md)** With the coherent energy law an ordinary energy interferogram gives exactly the missing phase. One quantum, a coherent state of mean one and an even mixture of zero and two all pass the same mean scan but give three different control outcomes.
 
 **[35E · Read the weak tap](OutcomeGeometry/weak.md)** A strong number source can give a coherent path overlap in the weak limit and no phase information in the tap itself. Shared brightness and forgotten phase have distinct effects.
+
+**[35F · Give the reader part of the retained beam](OutcomeGeometry/slice.md)** A passive mixer and phase feedback attain the pair optimum. One returned photon on average helps substantially. Exact correction of every silent message with four labels is much stricter.
 
 ## Decide what survives
 
