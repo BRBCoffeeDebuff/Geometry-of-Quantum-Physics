@@ -1,6 +1,6 @@
 # 36 · From wave geometry to optical states
 
-[Start with a six-port experiment](rays.md) · [How the reference detector acquires numbers](../OutcomeGeometry/passive.md) · [Research plan](../RESEARCH_PLAN.md) · [Project index](../README.md)
+**[Short guide to the argument and its limits](route.md)** · [Six-port experiment](rays.md) · [How the reference detector acquires numbers](../OutcomeGeometry/passive.md) · [Research plan](../RESEARCH_PLAN.md) · [Project index](../README.md)
 
 A wave is a useful probe. There can be other preparations that look very different from waves. Which probability rules can they have if they work in the same optical circuits?
 

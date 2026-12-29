@@ -6,16 +6,16 @@
 
 ## Current assessment
 
-**The strongest result is a conditional reconstruction of quantum probabilities for optical superpositions.** [A six-port experiment](OpticalStates/rays.md) introduces the result. [The first unit](OutcomeGeometry/passive.md) explains the required optical resources. The [holography program](#holography-as-a-core-geometric-question) distinguishes boundary encoding, physical readout and gravitational duality.
+**The geometric program has two conditional successes and an open gap between them.** [A clock, a wave and a detector](OpticalStates/route.md) is the short route through the results. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling of a time boundary, a physical record and a gravitational duality.
 
-| Criterion | Assessment after 36A |
+| Criterion | Assessment after 36K |
 |---|---|
-| Proof | Start with a [minimum on time histories](ActionScale/boundary.md), calibrated Gaussian matching, [shared probability geometry](OutcomeGeometry/gram.md), a [reference detector and independent circuits](OutcomeGeometry/passive-proof.md). [36A](OpticalStates/rays-proof.md) forces a density operator for the wave-visible component of any count-normalized preparation. Perfect self-matching and full wave access give squared projections between rays. |
-| Simplicity | A dark port isolates the first level. Known optical synthesis lets us test every finite superposition. Ordinary quantum mechanics gives the probability directly once amplitudes and signals are specified. The reconstruction takes more assumptions and work. |
-| Measurable distinction | [Quarter-turn contrast](OpticalStates/rays-check.md) of 0.251 percentage points against a phase-erased signal. [Hidden information](OutcomeGeometry/receiver.md) breaks a stronger inference. No experiments or measured departure from standard physics. |
-| End-to-end explanation | Open. Supplied comparison geometry, action scale and sharp records still do substantial work. General physical dynamics, the occurrence of a single permanent record and interacting matter remain unresolved. |
+| Proof | [Mixing and one disk symmetry](OpticalStates/clock.md) fix the Gaussian of the minimum action up to calibration. [Two histograms](OpticalStates/parity.md) give a common geometry for signed comparisons. If calibrated pass probabilities have the requisite shared map, [a dark reference](OutcomeGeometry/passive.md) and [optical circuits](OpticalStates/rays.md) recover count directions and the squared-projection rule for accessible sharp states. |
+| Simplicity | The boundary explains the weighting of frequencies and diagnoses a [vacuum noise cost](OpticalStates/emission.md). The full reconstruction still uses more assumptions than a conventional optical calculation. |
+| Measurable distinction | [An even–odd interference comparison](OpticalStates/parity-check.md) gives a 22.48 percentage point contrast at 95% efficiency. This is a conventional quantum prediction. No experiment or measured deviation is claimed. |
+| End-to-end explanation | Open. The calibrated count is an input in the histogram argument. A common law for physical propagation, energy scales, interacting matter and the formation of a single permanent record remains missing. |
 
-**Current limit.** The result uses the consistency of every finite circuit. Individual events can be exceptionally rare. The [six-port test](OpticalStates/rays-test.csv) illustrates that cost. Next test a local process against an independent reference.
+**Current limit.** The histograms alone permit a signed comparison of [minus one thirtieth](OpticalStates/parity-proof.md#two-failure-cases). Establishing positive state probabilities requires more. Also, [calibration on empty input](OpticalStates/minimum.md) can leave a device completely wrong on two photons.
 
 ## Progress
 
@@ -314,6 +314,7 @@ This is the project's “time space” hypothesis. Its strongest form says the g
 |---|---|---|
 | **Optical holography** | A measured boundary interference pattern determines both the field and the energy removed from it. | [27U result](WaveHistory/hologram.md). Compare phase-sensitive reconstruction with cases where the individual beam powers are hidden, then change one splitter setting. Count the reference, retention and reset. |
 | **Temporal boundary data** | The phase on a surface over a finite interval distinguishes a minimum-time route from a coherent sum over arrivals. | [27W proof and instrument](WaveHistory/comb.md). A cap on the length of a delay line can change the answer even with all exits observed. Use the retarded wave equation with a specified incoming field as the baseline. Define aperture, bandwidth, dispersion and boundary conditions. Seek distinct delayed histories with identical accessible data. Include destructive interference, later arrivals and loss. Compare information lost by a minimum with [the two switches](TemporalPaths/minimum.md) and [the finite-delay result](WaveHistory/range.md). |
+| **Filling a wave history** | A minimum for a prescribed time boundary gives both a comparison law and all physical predictions. | [Clock symmetry](OpticalStates/clock.md) selects the distance. [Stationary optics](OpticalStates/phase.md) permits a uniform prediction bound from one distance. [Arbitrary devices](OpticalStates/boundary.md) can evade strong finite-precision guarantees. A smoothing direction alone supplies no detector or gravitational bulk. |
 | **Gravitational holography** | A boundary information or area constraint fixes an individual transfer of action or determines the probabilities. | [27V audit](WaveHistory/window-proof.md) of the units and hypotheses of [the quantum light-sheet result](https://arxiv.org/abs/1404.5635) and [the communication bound](https://arxiv.org/abs/1611.05821) first. Distinguish conditional bounds on averages from individual readings. [27X](WaveHistory/edges.md) tests one small building block of [holographic codes](https://arxiv.org/abs/1503.06237) against ordinary quantum recovery. |
 | **Possible common explanation** | The same rule for composing adjacent regions predicts a phase, a causal response, a probability and a unit of action. | Write the map in both directions, identify what gets discarded, and exhibit a held-out test. Count all assumptions about the Hilbert space, probability, calibration, state, boundary clock, geometry and constants. Retire any claimed derivation that puts the answer into the encoding. |
 
@@ -1130,6 +1131,8 @@ A fixed continuous finite-time map on connected inputs cannot produce varying ex
 **Notes 23–26.** A successful optical construction is the first part of a theory. Preserve the same physical primitives as the tests become harder. State every additional assumption when it first enters.
 
 ### 23   Reconstruct the quantum state and dynamics
+
+**[Optical reconstruction, 29 December 2026](OpticalStates/route.md).** A calibrated [sharp optical comparison](OpticalStates/rays.md) and the [local replacement rule](OpticalStates/device.md) recover state and process structure on the specified domain. [Two histograms](OpticalStates/parity.md) test a premise of that reconstruction. The [finite-energy counterexample](OpticalStates/minimum.md) requires monitoring the energy a device can supply as well as the energy in its inputs.
 
 **[Single-system checkpoint, 27 December 2026](StateGeometry/README.md).** A perfect fringe can miss unused directions. One additive periodic control that is independently known to reach every pure balanced state selects three real ball coordinates. This premise needs independent support. [The exact limits](StateGeometry/dial.md) include a clock that reaches the optimal bound in higher dimensions.
 

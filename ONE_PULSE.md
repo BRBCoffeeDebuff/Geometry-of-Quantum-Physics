@@ -1,6 +1,6 @@
 # One pulse, two possible times, one detector record
 
-[From waves to detector symbols](OutcomeGeometry/labels.md) · [Amount and recipient](OutcomeGeometry/action.md) · [Wave guide](RayGeometry/route.md) · [Research plan](RESEARCH_PLAN.md) · [All studies](README.md) · [Phase and energy](LoopPhase/README.md) · [Absorption](Absorption/README.md) · [What the pad kept](Retention/README.md) · [Receiver tests](Receivers/README.md)
+[A clock, a wave and a detector](OpticalStates/route.md) · [From waves to detector symbols](OutcomeGeometry/labels.md) · [Amount and recipient](OutcomeGeometry/action.md) · [Wave guide](RayGeometry/route.md) · [Research plan](RESEARCH_PLAN.md) · [All studies](README.md) · [Phase and energy](LoopPhase/README.md) · [Absorption](Absorption/README.md) · [What the pad kept](Retention/README.md) · [Receiver tests](Receivers/README.md)
 
 Imagine a pulse that can reach an apparatus early or late. A recording surface may keep a trace of its arrival. A controlled delay then brings the two alternatives together. One detector lights up when the waves reinforce each other, the other when their relative sign is reversed.
 
@@ -877,6 +877,9 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 | Question | Shortest useful account so far | Physical input still needed |
 |---|---|---|
+| Which distance compares two waves? | [Mix two comparisons and change the clock](OpticalStates/clock.md) | A symmetry of the full waveform and an action calibration |
+| Does every comparison fit on one map? | [Compare two ordinary histograms](OpticalStates/parity.md) | A calibrated signed count and the separate interpretation as a probability |
+| How much light comes from empty input? | [Inspect both senses of phase rotation](OpticalStates/emission.md) | A driven quantum channel and calibrated mean fields. A [minimum](OpticalStates/minimum.md) can fix a state |
 | What can be distinguished by one deadline? | [Minimize the action difference between completions](ActionScale/overlap.md) | Coherent inputs, vacuum fluctuations, phase reference and action scale |
 | Can the best readings be kept together? | [Check one quarter-turn overlap](ActionScale/retain.md) | One preparation, causality and quantum measurement compatibility |
 | Can the source pass the two-reading test? | [Let the clock divide a single peak](ActionScale/onepeak.md) | Calibrated receiver, bandwidth, noise, isolation and an actual joint readout |
