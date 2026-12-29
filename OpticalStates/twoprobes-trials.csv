@@ -1,0 +1,3 @@
+source,launches,repetitions,error
+plus,412,20000,0.0002
+minus,412,20000,0.00025

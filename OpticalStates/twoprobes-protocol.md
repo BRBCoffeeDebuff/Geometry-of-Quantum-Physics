@@ -7,7 +7,7 @@
 Ask whether actual scalar field readings in two separated windows can replace [42J](twowindows-proof.md) for recovering signs. Work with its free current first. Compare the classical relative entropy to the same blank on any real linear quadrature with the full algebraic relative entropy. Then remove the assumption of a fixed absolute sign across preparations. Compare the signed products recovered by subtracting a vacuum calibration. Identify how much quantum structure this step uses.
 
 * [39Q §§1–2](gatecost-proof.md), [Fröb and Much, Proposition 5.2, p. 28 and Proposition 5.3](https://arxiv.org/pdf/2611.17948#page=28) already give the local projection optimum and compare Fisher information with the modular metric. A local matched quadrature and its minimum action are prior results. [Eq. (5), Theorem 1 of Dyda](https://arxiv.org/pdf/1103.3387#page=1) and [the existing screen](gatecost-protocol.md) give the power function or Green kernel for the exterior-zero half-Laplacian. No claim of originality for the semicircle. Related finite Gaussian optimization also treats different divergences, e.g. [§B of this paper](https://arxiv.org/pdf/2603.12182#page=6) on max-relative entropy.
-* [Quantized correlation estimators](https://doi.org/10.1088/0004-637X/765/2/135) and [Price-type calculations](https://arxiv.org/pdf/1812.09985#page=6) are antecedents for sign bits. Use direct conditional integration for nonzero input means. The van Vleck arcsine law for zero means alone cannot serve as the signal prediction here. The [first-order coherence matrix](https://arxiv.org/pdf/1912.09321#page=6) and the rank-one reconstruction of a deterministic profile are conventional. Keep a random common sign distinct from independent random phases.
+* [Quantized correlation estimators, PDF p. 4](https://arxiv.org/pdf/1210.7271#page=4) and [Voigtlaender, Corollary 2](https://arxiv.org/pdf/1710.03576#page=4) are antecedents for sign bits. Use direct conditional integration for nonzero input means. The van Vleck arcsine law for zero means alone cannot serve as the signal prediction here. The [first-order coherence matrix, Eq. (19)](https://arxiv.org/pdf/1912.09321#page=6) and the rank-one reconstruction of a deterministic profile are conventional. Keep a random common sign distinct from independent random phases.
 * Searched Gaussian displacement, local field metrology, torsion on disconnected intervals, crack potentials, correlation receivers and sign quantization. Read open preprints, indexed records and existing reference trails. No systematic survey or priority claim. Remaining comparisons are the two-window coefficients in the same normalization, a measurable replacement and its calibration cost.
 
 ## Frozen comparison
@@ -40,4 +40,13 @@ Ask whether actual scalar field readings in two separated windows can replace [4
 10 site:arxiv.org conditional mutual information of Gaussian sign current homodyne classical measurement relative entropy displacement optimal classical fisher information
 11 site:arxiv.org bivariate gaussian thresholds nonzero means Price theorem plackett formula arcsine quantized signals Van Vleck correlation sign estimator
 12 site:arxiv.org coherences from correlations field randomized common sign relative phase ghost imaging interference quadratures ensemble homodyne cross covariance rank-one recovery Gaussian shifts quadratic
+~~~
+
+## Reference verification
+
+The initial search returned an unrelated recursive least-squares paper for the sign-quantization query. Checking the paper disqualified it. The Price theorem and correlation citations above were corrected against the open PDFs with this follow-up search.
+
+~~~text
+13 site:arxiv.org general version Price theorem Voigtlaender nonlinear outputs Gaussian bivariate correlation signs arcsin
+13 site:arxiv.org van vleck correlators sign quantized signals Gaussian bivariate clipped likelihood optimal Johnson
 ~~~

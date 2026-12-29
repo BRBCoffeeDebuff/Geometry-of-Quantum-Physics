@@ -1493,6 +1493,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Two windows recover a missing sign](OpticalStates/twowindows.md) · Two small windows jointly see the product of signed field values that every connected-interval power summary misses.
 
+## 300. Two bits from two windows
+
+[Two bits from two windows](OpticalStates/twoprobes.md) · Neither bit identifies the pulse alone. Their agreement does, if the receivers keep their orientation.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
