@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 40K in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 40L in brief.
 
 ## Draw one picture
 
@@ -185,6 +185,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## What remains after a long wait
 
 [See the calculation](persist.md). Four copies have three relative delays. With a density limit the strongest allowed contrast falls as the inverse cube of the waiting window. A line in a detector memory can remain.
+
+## A shift on the octave ruler
+
+[See the calculation](doppler.md). Move the entire spectrum up by ten percent. The amount crossing a threshold was in one interval just below it. A comparison with the initial wave limits the mass in every such interval.
 
 ## Take stock
 

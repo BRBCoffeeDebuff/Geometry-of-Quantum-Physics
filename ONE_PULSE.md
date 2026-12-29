@@ -1289,6 +1289,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [What remains after a long wait](OpticalStates/persist.md) · Four copies have three relative delays. With a density limit the strongest allowed contrast falls as the inverse cube of the waiting window. A line in a detector memory can remain.
 
+## 249. A shift on the octave ruler
+
+[A shift on the octave ruler](OpticalStates/doppler.md) · Move the entire spectrum up by ten percent. The amount crossing a threshold was in one interval just below it. A comparison with the initial wave limits the mass in every such interval.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

@@ -19,6 +19,10 @@ One controlled scale change of factor 1.1 on each basis preparation, against a b
 
 Use a log-frequency pulse with independent time and spectral quadratures, an attached zero mode, a very narrow packet and a deliberately unscaled internal register. Test softer spectra than 40K permits. Hold out waits 75 and 150 and a change of dilation width. Require $10^{-8}$ absolute agreement after independent refinements. Check what changes for discrete scaling alone, negative frequencies, a frame change of the entire experiment and bypassing the clock. No inference of a universal action unit from state-space kinematics.
 
+## Signed control
+
+[Horsley and Bugler–Lamb, introduction and Eq. (21) discussion](https://arxiv.org/pdf/1601.05636#page=4) address frequency reversal in moving media. That is a different mechanism. Here deliberately extend the generator to both signs and allow zero as an intermediate level. Compare the power of the long-window decay with the nonnegative case. Distinguish a physical negative generator from conjugate coefficients of a real field.
+
 ## Queries
 
 ~~~text
@@ -52,4 +56,8 @@ Use a log-frequency pulse with independent time and spectral quadratures, an att
 14 site:arxiv.org "Beurling-Selberg majorant" interval integral Fourier lemma supported interval large sieve Vaaler majorizes
 15 site:arxiv.org controlled unitary estimate trace of unitary mixed state DQC1 interferometric measurement Uhlmann fidelity visibility Tr rho U
 15 site:arxiv.org controlled frequency dilation coherent quantum pulse time scaling photon Doppler interferometers frequency rescaling optical dilation experiment quantum
+16 site:arxiv.org signed spectrum translation generator real wave complexification opposite frequencies Koopman spectrum angles ensemble absolute positive frequency selection photons phase probability theory
+16 site:arxiv.org four point correlation zero mode intermediate vacuum disconnected contributions spectral decomposition positive energy transfer filter frequency quantum optics vacuum decoherence spectroscopy
+17 site:arxiv.org energy transfer condition positive spectrum vacuum intermediate state product spectral bounds Arveson photon detector coincidence time integrals spectral cutoff forward cone
+17 site:arxiv.org real waves negative frequency energy spectroscopy distinction quantum classical noise power spectrum positive negative frequencies detector transition probability
 ~~~

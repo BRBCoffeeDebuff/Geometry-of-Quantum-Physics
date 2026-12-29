@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 40L.** Screen the effect of physical boosts on the persistence question. Can bounded response to a change of observer give a finite time limit for a free light signal, including very low frequencies and a vacuum component? Separate internal clocks, boundaries and the free field.
+**Current assignment — Note 40M.** Screen a simpler test based on the order of waiting and rescaling. Can two interfering histories cancel the free beam exactly and leave only frequencies of an internal memory? Test interactions, path phase, unscaled motion and the cost of a controlled dilation.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 40K](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 40L](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 40K |
+| Criterion | Assessment after 40L |
 |---|---|
-| Proof | [Persistent contrast](OpticalStates/persist-proof.md) forces connected point levels at infinite time. The finite cubic upper bound for bounded frequency density has optimal leading constant. |
-| Simplicity | Four freely shifted copies have three relative delays. Their overlap gives a sharp power law. Testing translation alone is much simpler. |
-| Measurable distinction | [Finite tests](OpticalStates/persist-check.md) can reject a density cap or a translating gate model. Quantum mechanics agrees. No data were collected. |
+| Proof | [The scale comparison](OpticalStates/doppler-proof.md) bounds two successive phase transfers even with arbitrarily soft radiation and a vacuum component. |
+| Simplicity | One shift on an octave ruler covers many frequency windows. A physical scale change on all tested modes is a substantial premise. |
+| Measurable distinction | [Joint test](OpticalStates/doppler-check.md) distinguishes a model of a free beam from a protected clock under stated assumptions. Both have conventional quantum explanations. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Sharp lines in a memory can survive even when the incoming light has none. Neither action quantization nor an irreversible record follows.
+**Current limit.** A free beam and a stationary detector transform differently. No action unit or irreversible event is derived.
 
 ## Progress
 
@@ -399,8 +399,9 @@
 | [40I](OpticalStates/tower.md) | Can the transferred phase force a ladder? | When the apparatus has no independent clock, an interference measurement on four uses can require three equally spaced levels. A coherent controller can imitate that signal. |
 | [40J](OpticalStates/wait.md) | Can we remove the hidden clock? | Independent free waits after the drive reveal two successive frequency gaps within a chosen tolerance. A continuous spectrum can reproduce the measured probability exactly. |
 | [40K](OpticalStates/persist.md) | Does interference persist as the clock window grows? | A fixed source can sustain the signal indefinitely only through connected point levels. For bounded frequency density, the four-copy contrast has a sharp cubic upper bound. |
-| [40L](#from-a-wave-to-a-detector-record) | Can geometry under a change of observer do the job of the density assumption? | Next |
-| [40M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [40L](OpticalStates/doppler.md) | Can changing observer expose a hidden clock? | Sliding a wave along a logarithmic frequency axis bounds every interval of one relative width. Two scale comparisons limit the four-copy signal even with vacuum and arbitrarily soft frequencies. |
+| [40M](#from-a-wave-to-a-detector-record) | Can the scale and the wait be combined to remove the free beam directly? | Next |
+| [40N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1565,7 +1566,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 40K.** Overlap of four pulses suggests the cubic power. One delayed gate is enough to test translation alone. A cyclic comparison adds information about connected intervals.
 
-**Next assignment, 40L.** Screen the effect of physical boosts on the persistence question. Can bounded response to a change of observer give a finite time limit for a free light signal, including very low frequencies and a vacuum component? Separate internal clocks, boundaries and the free field.
+**Three hundred and twenty-ninth decision, 29 December 2026.** [40L](OpticalStates/doppler.md) replaces the density cap with a finite scale comparison for a nonnegative generator. Bounded speed under scaling restores the cubic decay. Independent negative levels permit a slower decay through zero.
+
+**Simplicity check after 40L.** A translation on a logarithmic axis sweeps exactly one interval past any threshold. The argument has a direct geometric meaning. Calibrating a scale change on every mode remains hard.
+
+**Next assignment, 40M.** Screen a simpler test based on the order of waiting and rescaling. Can two interfering histories cancel the free beam exactly and leave only frequencies of an internal memory? Test interactions, path phase, unscaled motion and the cost of a controlled dilation.
 
 ## Define what light could minimize
 
@@ -2426,6 +2431,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[40J · Waiting after the drive](OpticalStates/wait.md)** A hidden clock can be excluded from the free evolution by design. Separate waits reveal two nearby intervals. A continuum can still imitate sharp lines.
 
 **[40K · What remains after a long wait](OpticalStates/persist.md)** With a bound on spectral density, doubling the time window divides the allowed four-copy contrast by eight. Without a quantitative condition a continuum can fade arbitrarily slowly.
+
+**[40L · A shift on the octave ruler](OpticalStates/doppler.md)** Two inputs and a calibrated change of frequency scale replace a spectral density assumption. A detector clock can lie outside the scaling law.
 
 ## Decide what survives
 
