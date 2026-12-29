@@ -889,6 +889,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Exchange the displaced parts](OpticalStates/attenuate.md). Two recipes give exactly the same chance of silence at every setting. Half the light can reveal a difference if the receiver sees a second mode. If equality always survives this one operation and repeated passes restore a blank, the missing area rule follows.
 
+## 149. Where ordinary waves stop
+
+[Straight lines and a curve](OpticalStates/factors.md). With a strict ceiling on signal size, ordinary reference waves can check every direction. Without one the same apparatus can miss a failure even if we add as many ordinary ports as we like. A single extra input carrying four excitations can expose it.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

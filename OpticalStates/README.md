@@ -138,3 +138,11 @@ Run area.py and area_plot.py as in [Replay](#replay). Deterministic integrations
 [Proof](attenuate-proof.md) uses the Gaussian response and conditional preparation. [Screen](attenuate-protocol.md) gives the prior forward optical formulas and coherent tomography. [Instrument](attenuate-check.md), [exchanged mixtures](attenuate-swap.csv), [Gaussian integrals](attenuate-mesh.csv), [repeated passes](attenuate-reset.csv), [conditional controls](attenuate-filter.csv). [Registered test](attenuate-test.csv) needs 1,521 launches at .002 bias and .01 risk. Next examine the auxiliary source.
 
 Run attenuate.py and attenuate_plot.py as in [Replay](#replay). Deterministic comparisons, $10^{-8}$ absolute tolerance. Eighty-eight tables and fifteen figures replayed byte for byte.
+
+## 36P · Can ordinary waves alone certify a multimode state?
+
+29 December 2026 UTC · [Source 22fcfbf](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/22fcfbf7c399738b5512c32fdee3c850c366ef58) · [Frozen comparison 763923c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/763923c142bab871c6d9649ed661fd75a1951859) · [Closest result and search log](factors-protocol.md) · [Finding, derivation and test](factors.md) · [Data](factors-data.csv) · [Solver](factors.py) · [Plot](factors_plot.py)
+
+[Proof](factors-proof.md), [instrument](factors-check.md), [tap limits](factors-taps.csv), [omitted tails](factors-tail.csv), [uniform gap and extension failure](factors-gap.csv). [Primary](factors-test.csv) needs 1,161,001 launches at ideal resolution. Next allow multiple copies.
+
+Run factors.py and factors_plot.py as in [Replay](#replay). Deterministic with $10^{-8}$ absolute target. Ninety-three tables and sixteen figures replayed byte for byte.

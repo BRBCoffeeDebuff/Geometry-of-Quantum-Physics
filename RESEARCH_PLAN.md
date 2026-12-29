@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 36P.** Screen whether the extra dark source in the multimode reconstruction can be removed. Start with a finite occupation cutoff. Try matching finitely many Taylor coefficients of a polynomial by a product of affine factors, then confront the infinite tail, analytic zeros and the price of small success probabilities. Do not infer a result for unlimited inputs from finite support.
+**Current assignment — Note 36Q.** Check prior work on joint tests of independent identical preparations. Try to falsify the signed table with multiple copies and ordinary passive controls. Distinguish ability to prepare an auxiliary state, tensor positivity of measured patterns and full quantum positivity.
 
 ## Current assessment
 
@@ -299,8 +299,9 @@
 | [36M](OpticalStates/silent.md) | Can silent ports alone generate the local curvature test? | Yes under a calibrated rule for ignoring an output. No photon-number postulate is needed. Several modes use an extra source with a zero in its quiet response. |
 | [36N](OpticalStates/area.md) | Can displacement symmetry and remote conditioning force the integral for ignoring a port? | No. An unmatched mode gives .35 by integration and .50 for the actual marginal. With conditioning, the missing law is exactly a common single-port area. |
 | [36O](OpticalStates/attenuate.md) | Can one ordinary attenuator calibrate the area of a whole quiet scan? | Yes if it preserves equality of entire scans, transmits displacements and resets on repetition. A hidden mode breaks equality. |
-| [36P](#from-a-wave-to-a-detector-record) | Can ordinary wave references alone certify a multimode state? | Next |
-| [36Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [36P](OpticalStates/factors.md) | Can ordinary waves alone certify a multimode state? | Yes for known finite degree. An infinite table with a curved zero witness passes every single-input test while failing positivity. |
+| [36Q](#from-a-wave-to-a-detector-record) | Can identical copies supply the missing test? | Next |
+| [36R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1060,7 +1061,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 36O.** The exchange proof replaces an integral postulate by statements about one device and its repeated use. These assumptions have physical content and are exactly as demanding together under the other controls. Standard quantum optics agrees on the chosen mode space.
 
-**Next assignment, 36P.** Screen whether the extra dark source in the multimode reconstruction can be removed. Start with a finite occupation cutoff. Try matching finitely many Taylor coefficients of a polynomial by a product of affine factors, then confront the infinite tail, analytic zeros and the price of small success probabilities. Do not infer a result for unlimited inputs from finite support.
+**Two hundred and twenty-ninth decision, 29 December 2026.** [36P](OpticalStates/factors.md) matches any finite coefficient list by affine factors and proves a uniform distance obstruction for a curved zero. A signed infinite table passes all single-input ordinary wave circuits and fails with a separate occupation-four input. No claim about arbitrary copies.
+
+**Simplicity check after 36P.** Finite coefficient matching replaces an auxiliary source by a support assumption. The curved zero obstruction exposes one cost of removing both promises. This concerns certification of the ordinary state space, with no reduction in its size.
+
+**Next assignment, 36Q.** Check prior work on joint tests of independent identical preparations. Try to falsify the signed table with multiple copies and ordinary passive controls. Distinguish ability to prepare an auxiliary state, tensor positivity of measured patterns and full quantum positivity.
 
 ## Define what light could minimize
 
@@ -1721,6 +1726,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[36N · What a detector sees beyond its reference](OpticalStates/area.md)** A single unresolved pulse component breaks the inference from integrated joint silence to a local probability. The missing assumption is equivalent to a common area for conditional single-port responses.
 
 **[36O · Can loss reveal what a quiet scan misses?](OpticalStates/attenuate.md)** Two mixtures with identical incident scans can disagree after attenuation. Requiring that equality survive one fixed loss, together with eventual reset and the optical controls, fixes the area used to ignore a port.
+
+**[36P · Where ordinary waves stop](OpticalStates/factors.md)** A known occupation cutoff allows every direction to be checked with ordinary reference waves. Without it, straight lines of zeros leave room for a nonquantum table that passes every single-input test.
 
 ## Decide what survives
 

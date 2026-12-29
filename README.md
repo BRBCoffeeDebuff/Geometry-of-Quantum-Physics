@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · A clock, a wave and a detector](OpticalStates/route.md)** · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Can loss reveal what a quiet scan misses?](OpticalStates/attenuate.md) Two mixtures with identical incident scans can disagree after attenuation. Requiring that equality survive one fixed loss, together with eventual reset and the optical controls, fixes the area used to ignore a port.
+**Current finding** · [Where ordinary waves stop](OpticalStates/factors.md) A known occupation cutoff allows every direction to be checked with ordinary reference waves. Without it, straight lines of zeros leave room for a nonquantum table that passes every single-input test.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -49,6 +49,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [36M · Can silent ports alone generate the local curvature test?](OpticalStates/silent.md) | Yes under a calibrated rule for ignoring an output. No photon-number postulate is needed. Several modes use an extra source with a zero in its quiet response. |
 | [36N · Can displacement symmetry and remote conditioning force the integral for ignoring a port?](OpticalStates/area.md) | No. An unmatched mode gives .35 by integration and .50 for the actual marginal. With conditioning, the missing law is exactly a common single-port area. |
 | [36O · Can one ordinary attenuator calibrate the area of a whole quiet scan?](OpticalStates/attenuate.md) | Yes if it preserves equality of entire scans, transmits displacements and resets on repetition. A hidden mode breaks equality. |
+| [36P · Can ordinary waves alone certify a multimode state?](OpticalStates/factors.md) | Yes for known finite degree. An infinite table with a curved zero witness passes every single-input test while failing positivity. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
