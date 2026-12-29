@@ -1113,6 +1113,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A traveling wave](OpticalStates/moving.md) can give a freely moving rotor one positive momentum step on nearly every one-unit input. Send in two and it nearly returns to ready. The geometry of a half turn and a full turn explains the failure. The drive supplies energy and the optical input sets its strength.
 
+## 205. The detector that misses four
+
+[Three pushes](OpticalStates/onehit.md) with a quarter-cycle change on the middle push give the rotor almost the same step on one, two and three excitations. Four brings it back near rest. Extending the sequence works for every fixed input in a limit of growing duration. The rotor takes its energy from the drive. The light keeps its number.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

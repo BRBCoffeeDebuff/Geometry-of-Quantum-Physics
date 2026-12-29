@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 38T.** Screen a single live rotor with shaped traveling controls. Can it leave zero untouched and record one positive momentum unit for every occupied input with just one final measurement? Compare a known selective spin pulse and successive modular probes. Bound leakage, duration and work with and without an input cutoff. Identify where the unit and power enter.
+**Current assignment — Note 38U.** Screen direct exchange of a light excitation for rotor momentum. Can one rotor absorb a single unit on any occupied input with one final reading, while suppressing vacuum events and accounting for the switch work? Compare controlled photon subtraction, an atom and a single fixed phase. Expose any assumed quantization.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the two-minute summary through 38P](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the two-minute summary through 38T](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 38S |
+| Criterion | Assessment after 38T |
 |---|---|
-| Proof | A [live rotor](OpticalStates/moving-proof.md) can approach a directed transfer with finite work. A single traveling square pulse cannot do so exactly. In the weak limit it measures parity, so two inputs approach the blank. |
-| Simplicity | A half turn and a full turn explain the one-input success and two-input failure. Ordinary Bragg diffraction provides the mechanism. The drive supplies the energy. |
-| Measurable distinction | At two revolutions the [predicted probabilities](OpticalStates/moving-check.md) of positive momentum one are 99.23% with motion and zero with frozen density. No laboratory data or departure from quantum mechanics. |
+| Proof | The [shaped rotor sequence](OpticalStates/onehit-proof.md) approaches a one-step indication on every fixed nonempty preparation. The time grows without bound. With finite mean number the mean kinetic gain approaches the nonempty fraction in rotor units. |
+| Simplicity | Three rotations explain how the first missed input moves from two to four. The phase sequence assumes discrete inputs, a quantum rotor and an external actuator. |
+| Measurable distinction | At matched duration the [one-input success rate](OpticalStates/onehit-check.md) changes from 50.01% to 99.99785%. Two alone cannot identify the phase effect. Simulated within standard quantum mechanics. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Accurate transfer on one specified input gives no general test of emptiness. Next seek a single shaped drive that produces the same positive step on all occupied inputs.
+**Current limit.** The light keeps every excitation. Next test whether it can supply exactly one unit while the actuator does vanishing work.
 
 ## Progress
 
@@ -355,8 +355,9 @@
 | [38Q](OpticalStates/spacing.md) | Can a clock reading optical phase turns give an exact vacuum record? | One bounded phase pointer tests zero perfectly on every positive sum only for contributions on a common lattice. This fixes no absolute scale. A two-sided law with finite variance and unbounded support defeats the converse without the span assumption. |
 | [38R](OpticalStates/fold.md) | Can the clock record a full turn at finite kinetic cost? | A continuous phase that climbs then returns can keep the blank law exactly with finite mean kinetic energy. Its signed mean momentum vanishes. Concentrating one positive momentum costs energy inversely proportional to the miss probability. |
 | [38S](OpticalStates/moving.md) | Does letting the rotor move give a directed record at finite work? | A resonant traveling wave approaches one positive step at finite work but growing duration. It sends input two back toward the blank. No finite square pulse of this form gives perfect directed transfer. |
-| [38T](#from-a-wave-to-a-detector-record) | Can one rotor register exactly one step for any nonempty input in a controlled limit? | Next |
-| [38U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [38T](OpticalStates/onehit.md) | Can one rotor register exactly one step for any nonempty input in a controlled limit? | Yes on each fixed preparation. Three pushes cover inputs one through three but almost miss four. A growing sequence has bounded mean work at finite mean number and diverging duration. |
+| [38U](#from-a-wave-to-a-detector-record) | Can the light itself pay for the step? | Next |
+| [38V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1340,7 +1341,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 38S.** A two-state rotation suffices to predict a parity response in a controlled limit. The infinite ladder matters for exact claims. The apparatus already uses a calibrated number, moving field and readout. It gives no new physical law.
 
-**Next assignment, 38T.** Screen a single live rotor with shaped traveling controls. Can it leave zero untouched and record one positive momentum unit for every occupied input with just one final measurement? Compare a known selective spin pulse and successive modular probes. Bound leakage, duration and work with and without an input cutoff. Identify where the unit and power enter.
+**Two hundred and eighty-fifth decision, 29 December 2026.** [38T](OpticalStates/onehit.md) uses known modular rotations on a full rotor. The estimated one-step error vanishes on each fixed preparation and the mean kinetic work approaches the nonempty fraction at finite mean number. Every design keeps a blind spot. The constant-phase duration control explains success on two alone. The light retains its excitation.
+
+**Simplicity check after 38T.** Two resonant states explain the phase choice. Keeping all momenta matters for work and accuracy. Modular measurements are known. The physical cost of one mark can be paid by a separate drive even when the light remains intact.
+
+**Next assignment, 38U.** Screen direct exchange of a light excitation for rotor momentum. Can one rotor absorb a single unit on any occupied input with one final reading, while suppressing vacuum events and accounting for the switch work? Compare controlled photon subtraction, an atom and a single fixed phase. Expose any assumed quantization.
 
 ## Define what light could minimize
 
@@ -2113,6 +2118,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[38R · An accurate clock can turn both ways](OpticalStates/fold.md)** A phase imprint can put almost every rotor into one positive momentum state while the mean is zero. The missing events carry large reverse momenta. The cost of high accuracy diverges even when the test of emptiness works perfectly.
 
 **[38S · A good first hit can hide a bad second one](OpticalStates/moving.md)** A moving wave puts the rotor in the first positive momentum state on 99.23% of one-unit inputs. Two inputs make it return to zero 94.12% of the time. The travel and switching of the drive supply the work.
+
+**[38T · The detector that misses four](OpticalStates/onehit.md)** A quarter-cycle change in the middle of three pushes brings the first three occupied inputs to almost the same mark. Input four nearly always misses. We can move the blind spot outward by waiting longer. The wave drive pays for the signal.
 
 ## Decide what survives
 

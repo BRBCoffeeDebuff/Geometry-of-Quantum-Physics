@@ -1,0 +1,30 @@
+# 38T · Test the signed step and check the calculation
+
+[Interpretation](onehit.md) · [Proof](onehit-proof.md) · [Frozen comparison](onehit-protocol.md)
+
+## An instrument and its decisive control
+
+Prepare a ring in momentum zero, a separate control mode in number two, and calibrate the frequency $E_0/\hbar$ from the free level spacing. The physical device needs the conditional potential of the proof. An easier analogue could program a classical ripple at the same strength and sort final angular modes. This tests the diffraction law only. A one-particle measurement reports a signed momentum per release. An ensemble intensity measurement instead needs an uncertainty model for bulk fractions. Count $+1$ explicitly. A lamp indicating any departure from rest confuses negative motion with success.
+
+Use $g=1/64$. Apply three intervals of $16\pi$ with offsets $0,-\pi/2,0$ in radians. The predicted probability of $+1$ is **0.99947008**. Input two under the old $32\pi$ constant-phase pulse gives **0.000000589**. [Primary test](onehit-test.csv) compares the shaped result with the short-pulse benchmark. For 11 independent shaped releases, six or more steps reject that benchmark. Five or fewer reject the calibrated shaped prediction. The adverse margin is half the predicted gap less 0.02 per model. Hoeffding's one-sided bound $\exp(-2N m^2)$ is below 0.0064 in either direction at margin $m=0.4797347$ rounded down. Use the threshold 0.49973533. Unresolved launches must give the same decision assigned both ways or the test is inconclusive. This only separates two very different predicted rates. It cannot verify a failure probability of order $10^{-4}$.
+
+**The primary comparison cannot attribute success to phase control.** At the same $48\pi$ duration a constant phase gives 0.99950813. The [neighboring inputs](onehit-compare.csv) separate the profiles. At input one the difference is 0.499896. At three it is 0.497599. These are diagnostics following the frozen plan. If separately replicated, input one at equal duration would make a better primary contrast. With the same bias limits and a known benchmark, 44 independent shaped trials suffice by the same formula at risk 0.01. Estimating both rates requires uncertainty on both arms. With 0.005 risk per arm and the midpoint threshold, 51 per arm suffice for this latter comparison by a union bound. No data have been taken.
+
+Calibration must precede interpreting either test. Use independent preparations for initial mode and number purity, a free beat for the direction and rate, and measured drive traces for amplitude, phase switches and time. Verify the readout with signed reference modes and record losses, missed launches, backgrounds and recovery delays. For example assign 0.006 to preparation bias, 0.006 to readout and drift, and 0.008 to control. At $n=2$ an integrated per-unit supremum potential error below 0.002 suffices for that last allowance by Duhamel and a factor of two for probabilities. This assumes a calibrated free rotor. Randomize settings and bound common drift separately. A 1% speed error alone lowers the primary rate to 0.97583, exceeding the whole bias allowance. [Reversal](onehit-controls.csv) moves the peak to $-1$. A 5% strength change leaves about 0.9935 on input two. Monitor actuator work separately from kinetic gain. No claims of demonstrated precision or discrimination against standard physics.
+
+## Reproduce
+
+Use the [pinned versions](README.md#replay) at repository root.
+
+~~~sh
+export OPENBLAS_NUM_THREADS=1
+python3 -B OpticalStates/onehit.py
+python3 -B OpticalStates/onehit_plot.py
+~~~
+
+The [solver](onehit.py) and [figure](onehit_plot.py) are deterministic. No seed, trial sampling or fitted phases. The [174 rows](onehit-data.csv) use $g=1/64,1/128,M^{-3}$ with duplicate strengths omitted. Phase columns use radians, modulo $2\pi$, omitted near zero amplitude. The bound is on failure at the selected *modular* target. For multiples of $M$ that target is zero. Numerical checks are separate from the infinite-ladder proof.
+
+* [Phase synthesis](onehit-angles.csv) using powers of $X$ missed the amplitude tolerance at $M=16$. Across 200 diagnostic points the largest rest-amplitude discrepancy was $1.78\times10^{-9}$. Retain this failed calculation. Interpolating $F$ at Chebyshev nodes and extracting leading terms by cosine orthogonality brings it below $1.2\times10^{-12}$. Positive normalization factors cancel in taking the arguments. We make no numerical stability claim for arbitrary degree.
+* [Momentum cutoff](onehit-grid.csv) keeps $-L,\dots,L+1$. Production uses $L=64$. At the checked inputs $L=1$ changed the step probability by up to 0.3413, $L=4$ by less than $3.6\times10^{-10}$, and $L=96$ by less than $1.8\times10^{-14}$. Kinetic differences for 96 were below $2.8\times10^{-14}$. A conservative check at the primary setting follows by expanding in the interaction picture. The first $L$ hops agree exactly, so the state error is at most $2\sum_{j>L}(2ngT)^j/j!$ with $2ngT=3\pi$. This estimate need not be useful at the largest inputs. Refinement there is numerical evidence.
+* [Time integration](onehit-rk.csv) independently integrates the traveling wave in the free laboratory interaction picture with DOP853 at fixed $L=6$, restarting at every switch. Compare with the exact rotating-frame matrix propagator at that cutoff, including all lab phases. At the coarsest tolerance deviations reach $1.63\times10^{-8}$ in probability. At the finest the state norm difference is below $1.7\times10^{-12}$ and every probability difference is below $6\times10^{-14}$. The main solver has no time grid inside a segment.
+* The work check sums the change of potential at every switch on the unaltered state and uses drive speed times momentum change during motion. The largest absolute energy residual in the main table is below $10^{-14}$. All finite-strength misses in the reader table are much larger than the numerical differences. None of these mesh points is an experimental repetition.

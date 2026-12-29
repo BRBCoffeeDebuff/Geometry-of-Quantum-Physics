@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the shortest route through the evidence up to 38P.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the shortest route through the evidence up to 38T.
 
 ## Draw one picture
 
@@ -30,8 +30,14 @@ Suppose a two-level atom absorbs from a cavity. The rotation angle is proportion
 
 This is where geometry helps most. A rotation makes a missed detection predictable. Standard quantum mechanics gives that rotation directly. We still owe an explanation of why the levels exist, why they share a unit, and how a single permanent record forms.
 
+## Can a circle explain a fixed step?
+
+A clock with a bounded range of phase turns can [recognize zero perfectly](spacing.md) for arbitrary sums of positive inputs only if the inputs share a common step. Try 1 and a half. They share a step of a half. Try 1 and the square root of two. No step works. Requiring a perfect clock is a strong extra assumption, and the argument gives no value in joule seconds.
+
+Put that clock on a ring. A [phase ramp](fold.md) can give the right yes or no even when its mean push is zero. Let the ring [move during the push](moving.md) and it can end up turning forward. Two excitations can make it miss. [Shift the middle of three pushes](onehit.md) by a quarter cycle and the miss moves to four. We can keep moving it outward by taking longer. All the while, the light keeps every excitation. A powered indicator and an absorber can show the same mark.
+
 ## What could change our minds?
 
 For a first laboratory check of the time geometry, [overlap two probe windows](meter-check.md) and record every first reading. In the ideal endpoint model the first blank rate changes from 70.71% to 67.20%. The proposed comparison needs 21,799 independent launches per setting and systematic error under 0.003 in the difference. A later probe switched on after the first has finished must leave the first rate alone. This tests a calibrated interaction within conventional physics. No experiment has been run.
 
-The next question is whether a clock coupled to the generator of phase turns can make a discrete record with fewer assumptions. Count what is put into the clock, how its final position is read and where any transferred energy comes from. A solution that assumes an integer spectrum still has to explain that spectrum.
+Next, follow the light itself. Can a moving ring acquire its step from the incident light while the switches supply negligible work? A solution that assumes an integer spectrum still has to explain that spectrum.
