@@ -1357,6 +1357,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One charge and one wave](OpticalStates/wavecount.md) · The cleanest possible transfer can excite many density waves. Even an ideal linear filter can get exactly one counted wave in at most about 68.39% of trials here. That upper limit depends on what the receiver can couple to.
 
+## 266. The effect of small pulse errors
+
+[The effect of small pulse errors](OpticalStates/almost.md) · Changing the time origin and width is essential. A nearly clean signal stays close to some ideal pulse, and the ceiling on one counted wave changes continuously. Calibrating how clean it is can take millions of trials.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

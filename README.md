@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [One charge and one wave](OpticalStates/wavecount.md) The cleanest charged pulse cannot guarantee one neutral wave quantum. Linear filtering gives a sharp supremum of 68.39% under the stated assumptions.
+**Current finding** · [The effect of small pulse errors](OpticalStates/almost.md) The upper bound on single-wave counts survives small defects. In three channels the explicit bound requires careful independent calibration of the source.
 
 ### What the geometry explains so far
 
@@ -176,6 +176,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [40Z · Can distinguishability replace the imposed mean transfer?](OpticalStates/quiet.md) | In a filled ring the cheapest perfectly distinguishable free-fermion signal is one orthogonal transfer. Two receivers can still look unchanged one trial in four. |
 | [41A · Can a surface replace the fixed clock?](OpticalStates/onepole.md) | Least stretching for a distinct signal selects a shared Lorentzian clock on a filled line. No nonconstant optimal drive can switch off exactly. |
 | [41B · Can one charge guarantee one neutral wave?](OpticalStates/wavecount.md) | At most 68.39% singles for the specified linear readouts of a minimum pulse, with a 64.19% optimum for stationary two-channel filtering. |
+| [41C · Can tiny pulse errors defeat the ceiling?](OpticalStates/almost.md) | For three channels and two defects below one part per million the unconditional one-wave probability stays below 69.3%. Calibrating the defects is costly. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

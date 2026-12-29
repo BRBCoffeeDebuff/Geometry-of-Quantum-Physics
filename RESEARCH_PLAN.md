@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 41C.** Screen stability of the one-wave ceiling for nonoptimal signals. Test whether small excess stretching and nearly perfect global distinction force closeness to the common Lorentzian pair even with no low-frequency cutoff.
+**Current assignment — Note 41D.** Screen whether abandoning minimum stretching permits a deterministic single neutral wave. Compare a resolved wave packet with all other modes unobserved, the full one-wave sector and a charge-sensitive receiver. Start with one observed current mode and the smallest Slater counterexample.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 41B](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 41C](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 41B |
+| Criterion | Assessment after 41C |
 |---|---|
-| Proof | [A sharp ceiling](OpticalStates/wavecount-proof.md) of about 68.39% for one counted neutral quantum from a minimum signal holds for linear filters with vacuum auxiliaries. The stationary two-channel optimum is about 64.19%. |
-| Simplicity | Geometry selects a common pulse and limits the weight of one component. Ordinary bosonization gives the measured counts. A reliable detector still needs an interaction and an irreversible record. |
-| Measurable distinction | [A proposed test](OpticalStates/wavecount-check.md) predicts a single-count rate changing from 36.57% to 54.68% with analyzer angle at 80% efficiency. This is a conventional prediction. |
+| Proof | [A uniform stability estimate](OpticalStates/almost-proof.md) keeps the exactly-one rate below 69.3% for three channels and two preparation errors at most one part in a million. |
+| Simplicity | The sheet still predicts the minimum. Conventional fermion algebra is needed to show that an imperfect pulse remains close to it. |
+| Measurable distinction | [A conditional test](OpticalStates/almost-check.md) can separate the .70 and .95 rates in 175 trials, but even one preparation check may require millions of independent trials. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A clean charge transfer and a single quantum of light are distinct. The conversion, common action unit and individual persistent records remain open.
+**Current limit.** The ceiling concerns linear density readout of near-optimal free fermion drives. General sources, charge-sensitive instruments, the origin of the action unit and one enduring record remain open.
 
 ## Progress
 
@@ -416,8 +416,9 @@
 | [40Z](OpticalStates/quiet.md) | Can distinguishability replace the imposed mean transfer? | In a filled ring the cheapest perfectly distinguishable free-fermion signal is one orthogonal transfer. Two receivers can still look unchanged one trial in four. |
 | [41A](OpticalStates/onepole.md) | Can a surface replace the fixed clock? | Least stretching for a distinct signal selects a shared Lorentzian clock on a filled line. No nonconstant optimal drive can switch off exactly. |
 | [41B](OpticalStates/wavecount.md) | Can one charge guarantee one neutral wave? | A 68.394% upper bound on singles for the specified linear readouts of a minimum pulse, with a 64.19% optimum for stationary two-channel filtering. |
-| [41C](#from-a-wave-to-a-detector-record) | Can a small excess over minimum stretching defeat the single-wave ceiling? | Next |
-| [41D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [41C](OpticalStates/almost.md) | Can tiny pulse errors defeat the ceiling? | For three channels and two defects below one part per million the unconditional one-wave probability stays below 69.3%. Calibrating the defects is costly. |
+| [41D](#from-a-wave-to-a-detector-record) | Can a freely chosen drive put exactly one quantum in a specified neutral mode? | Next |
+| [41E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1652,7 +1653,13 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Reproduction checkpoint, 40V–41B.** [Seven studies](OpticalStates/one-signal.md#does-one-transfer-mean-one-count) begin at [c389997](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c38999766384ec0df2f42daee57adacd7385234e). The [combined verifier](OpticalStates/verify_counts.py) reproduced 47 tables and seven figures in a disposable directory. [The index](OpticalStates/README.md#41b--can-one-charge-guarantee-one-neutral-wave) links each study to its comparison, proof or failure, data and solver. No experimental data entered these decisions.
 
-**Next assignment, 41C.** Screen stability of the one-wave ceiling for nonoptimal signals. Test whether small excess stretching and nearly perfect global distinction force closeness to the common Lorentzian pair even with no low-frequency cutoff.
+**Three hundred and forty-sixth decision, 29 December 2026.** [41C](OpticalStates/almost.md) proves stability for the density-wave ceiling near the harmonic minimum. The clock must be allowed to move. A variable determinant breaks the matched-shape conclusion even at zero defect.
+
+**Simplicity check after 41C.** The shape theorem survives small errors. The proof needs the Slater distribution, an analytic concentration theorem and the exact total-current constraint. This adds no predictive advantage over the underlying quantum theory.
+
+**Current reproduction checkpoint, 40V–41C.** The [updated eight-study guide](OpticalStates/one-signal.md#does-one-transfer-mean-one-count) connects the [minimum pulse](OpticalStates/onepole.md), [single-wave ceiling](OpticalStates/wavecount.md) and [stability estimate](OpticalStates/almost.md). Run `python3 -B OpticalStates/verify_counts.py` from the repository root with the versions in the [check record](OpticalStates/almost-check.md). All 54 tables and eight figures reproduced byte for byte. The proof applies to a pure free fermion mixer of determinant one, followed by linear readout of diagonal density waves with vacuum auxiliary modes. The global charge, the number of waves and the permanent detector record are different observables.
+
+**Next assignment, 41D.** Screen whether abandoning minimum stretching permits a deterministic single neutral wave. Compare a resolved wave packet with all other modes unobserved, the full one-wave sector and a charge-sensitive receiver. Start with one observed current mode and the smallest Slater counterexample.
 
 ## Define what light could minimize
 
@@ -2547,6 +2554,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[41A · The cheapest pulse on an open line](OpticalStates/onepole.md)** A harmonic surface counts excitations of a filled line. Its minimum selects a common Lorentzian shape for the particle and vacancy with a constant determinant. A physical action unit is still assumed.
 
 **[41B · One charge and one wave](OpticalStates/wavecount.md)** The cleanest charged pulse cannot guarantee one neutral wave quantum. Linear filtering gives a sharp supremum of 68.39% under the stated assumptions.
+
+**[41C · The effect of small pulse errors](OpticalStates/almost.md)** The upper bound on single-wave counts survives small defects. In three channels the explicit bound requires careful independent calibration of the source.
 
 ## Decide what survives
 
