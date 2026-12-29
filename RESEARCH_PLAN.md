@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 42A.** Screen the meaning of a complete resonator scan for excitation number. Can all one-mode count distributions at one deadline certify a single excitation against vacuum and pair contamination? Compare conventional anticorrelation and resolved two-mode tests.
+**Current assignment — Note 42B.** Screen the effect of changing the deadline. Can finitely many times certify one photon without a rank promise? Compare a sliding gate, identical chambers and a broadband coincidence. Track time resolution and any assumed count rule.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 41Z](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 42A](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 41Z |
+| Criterion | Assessment after 42A |
 |---|---|
-| Proof | [Two-rate classification](OpticalStates/tworates-proof.md) for a normalized pure input against arbitrary mixtures. |
-| Simplicity | A factor of two follows from exponential decay and the squared response. It cannot set a photon energy. |
-| Measurable distinction | [Direct mode test](OpticalStates/tworates-check.md) separates an orthogonal pair that the wrong scan misses. Conventional propagation agrees. |
+| Proof | [Exact counterexample and threshold](OpticalStates/pairblind-proof.md) for recovering photon number from the entire stored-mode count law at one deadline. |
+| Simplicity | A broadband coincidence can reveal what the entire scanned image misses. Number sectors and their readout remain premises. |
+| Measurable distinction | [Triggered test](OpticalStates/pairblind-check.md) predicts .065% versus 10.53% coincidences under specified detector conditions. Standard quantum mechanics agrees. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Complete scans are mathematical data on many copies. Pure-mode identification by itself does not certify the excitation number.
+**Current limit.** No lab experiment has been performed. The count and action laws still need a physical derivation.
 
 ## Progress
 
@@ -440,8 +440,9 @@
 | [41X](OpticalStates/widths.md) | Can finitely many linewidths ever replace a continuous scan? | With both ranks bounded by r, 2r equally spaced decays suffice. Any 2r−1 leave orthogonal rank-r sources indistinguishable, even with all arrival times. |
 | [41Y](OpticalStates/rankrow.md) | Can the chamber verify its own rank assumption? | Yes in exact arithmetic. To identify rank at most r against all positive competitors, 2r consecutive multiples suffice at known total. Unknown total needs 2r+1 rows. |
 | [41Z](OpticalStates/tworates.md) | Which two rates can certify one shape? | Only a two-to-one ratio works universally against mixtures at known total. Every other pair admits an orthogonal counterexample. |
-| [42A](#from-a-wave-to-a-detector-record) | Do all one-chamber counts certify exactly one excitation? | Next |
-| [42B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [42A](OpticalStates/pairblind.md) | Do all one-chamber counts certify exactly one excitation? | Only under extra restrictions. A three-shape source of single photons and a source emitting vacuum or pairs can give the same complete stored count laws. A broadband coincidence separates them. |
+| [42B](#from-a-wave-to-a-detector-record) | Can a moving deadline expose every hidden pair? | Next |
+| [42C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1774,7 +1775,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 41Z.** Doubling the decay makes two comparison rates coincide in the analytic reconstruction. A small ratio uncertainty destroys the guarantee over all sources.
 
-**Next assignment, 42A.** Screen the meaning of a complete resonator scan for excitation number. Can all one-mode count distributions at one deadline certify a single excitation against vacuum and pair contamination? Compare conventional anticorrelation and resolved two-mode tests.
+**Three hundred and seventieth decision, 29 December 2026.** [42A](OpticalStates/pairblind.md) proves failure at rank three and certification at rank at most two. The equal-time filter diagonal misses a known kind of pair node transported by moment cancellations.
+
+**Simplicity check after 42A.** A first-order image is enough for the one-body matrix. A simple broadband splitter tests the occupation ambiguity without inverting a scan.
+
+**Next assignment, 42B.** Screen the effect of changing the deadline. Can finitely many times certify one photon without a rank promise? Compare a sliding gate, identical chambers and a broadband coincidence. Track time resolution and any assumed count rule.
 
 ## Define what light could minimize
 
@@ -2717,6 +2722,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[41Y · How much is one known total worth?](OpticalStates/rankrow.md)** A calibrated total saves a row and allows the instrument to check a rank promise against all positive competitors.
 
 **[41Z · The only pair of rates that works for every pure pulse](OpticalStates/tworates.md)** To exclude arbitrary mixtures with two complete scans and a known total, the rates must be in a ratio of two.
+
+**[42A · One photon or sometimes two?](OpticalStates/pairblind.md)** Every single-chamber scan at one time can miss pairs. Two broadband counters can see them.
 
 ## Decide what survives
 

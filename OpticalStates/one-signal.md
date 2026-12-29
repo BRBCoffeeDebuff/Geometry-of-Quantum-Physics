@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 41Z in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 42A in brief.
 
 For the recent source results, [Which distance does a wave minimize?](which-distance.md) compares the boundary calculation, the nearest state and the fastest preparation.
 
@@ -412,6 +412,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## The only pair of rates that works for every pure pulse
 
 [See the calculation](tworates.md). One chamber should ring twice as long as the other to test all pure shapes with known input norm. Other ratios admit counterexamples.
+
+## One photon or sometimes two?
+
+[See the calculation](pairblind.md). An empty launch or a hidden pair can look exactly like one excitation to a single tunable chamber. Whole-pulse coincidences can tell them apart.
 
 ## Take stock
 

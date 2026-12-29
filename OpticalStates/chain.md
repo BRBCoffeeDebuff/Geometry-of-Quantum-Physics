@@ -1,6 +1,6 @@
 # What the clock explains and what the detector adds
 
-[Short guide through 41Z](one-signal.md) · [Project index](../README.md) · [The distance picture](route.md) · [Proofs, data and code](README.md) · [Live research plan](../RESEARCH_PLAN.md)
+[Short guide through 42A](one-signal.md) · [Project index](../README.md) · [The distance picture](route.md) · [Proofs, data and code](README.md) · [Live research plan](../RESEARCH_PLAN.md)
 
 **We have a geometric comparison of light signals and a conditional reconstruction of optical quantum mechanics. We still lack a physical explanation of why one detector takes one fixed amount of action.** Follow one pulse from its wave shape to a pair of receivers.
 
@@ -236,6 +236,8 @@ The sheet picture helps quantify the missing information. Allow an edge weight o
 
 **[The only pair of rates that works for every pure pulse](tworates.md)** To exclude arbitrary mixtures with two complete scans and a known total, the rates must be in a ratio of two.
 
+**[One photon or sometimes two?](pairblind.md)** Every single-chamber scan at one time can miss pairs. Two broadband counters can see them.
+
 ## The short route from a wave to two readings
 
 **First count the silences on complete pulses.** Suppose the direct reading has the same distribution as the sum of independent readings on equal pieces of the wave. Under repeated subdivision an ordinary pulse behaves statistically like a Poisson number of positive payments. There can be no payment, exactly one, or several. The amount of each payment might still vary.
@@ -338,4 +340,4 @@ There is also a [split-meter argument](split.md) for sharp and noisy receivers i
 2. The [classical routing model](../PhaseRouting/README.md) still permits rescaling and partial transfers at finite duration. The optical reconstruction uses additional statistical and composition assumptions. The pad test also needs a calibrated relation between phase shifts and energy.
 3. The account assumes there are definite records to compare. It leaves open how one stable record forms, how matter interacts and how propagation in spacetime arises.
 
-The [next investigation](../RESEARCH_PLAN.md) follows this question. Do all one-chamber counts certify exactly one excitation?
+The [next investigation](../RESEARCH_PLAN.md) follows this question. Can a moving deadline expose every hidden pair?

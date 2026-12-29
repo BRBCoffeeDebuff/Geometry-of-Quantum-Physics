@@ -1453,6 +1453,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The only pair of rates that works for every pure pulse](OpticalStates/tworates.md) · One chamber should ring twice as long as the other to test all pure shapes with known input norm. Other ratios admit counterexamples.
 
+## 290. One photon or sometimes two?
+
+[One photon or sometimes two?](OpticalStates/pairblind.md) · An empty launch or a hidden pair can look exactly like one excitation to a single tunable chamber. Whole-pulse coincidences can tell them apart.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

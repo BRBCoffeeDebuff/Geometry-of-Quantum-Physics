@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [The only pair of rates that works for every pure pulse](OpticalStates/tworates.md) To exclude arbitrary mixtures with two complete scans and a known total, the rates must be in a ratio of two.
+**Current finding** · [One photon or sometimes two?](OpticalStates/pairblind.md) Every single-chamber scan at one time can miss pairs. Two broadband counters can see them.
 
 [Which distance does a wave minimize?](OpticalStates/which-distance.md) follows one example from the boundary description to the fastest available preparation and the fourth pair that breaks the simple rule.
 
@@ -202,6 +202,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [41X · Can finitely many linewidths ever replace a continuous scan?](OpticalStates/widths.md) | With both ranks bounded by r, 2r equally spaced decays suffice. Any 2r−1 leave orthogonal rank-r sources indistinguishable, even with all arrival times. |
 | [41Y · Can the chamber verify its own rank assumption?](OpticalStates/rankrow.md) | Yes in exact arithmetic. To identify rank at most r against all positive competitors, 2r consecutive multiples suffice at known total. Unknown total needs 2r+1 rows. |
 | [41Z · Which two rates can certify one shape?](OpticalStates/tworates.md) | Only a two-to-one ratio works universally against mixtures at known total. Every other pair admits an orthogonal counterexample. |
+| [42A · Do all one-chamber counts certify exactly one excitation?](OpticalStates/pairblind.md) | Only under extra restrictions. A three-shape source of single photons and a source emitting vacuum or pairs can give the same complete stored count laws. A broadband coincidence separates them. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
