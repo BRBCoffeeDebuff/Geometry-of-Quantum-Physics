@@ -713,6 +713,10 @@ One question is how much energy entered the bank. Another is which two sites hel
 
 If high and low tones have identical location probabilities, the site gives the tone away no more than an independent die roll. [With eight blank states](RayGeometry/decode.md) a new receiver can move the location information out of the array and perfectly restore the unknown two-tone state. If the report includes the tone, even unlimited space cannot restore the interference. The recovered energy alone looks identical.
 
+## 105. Interrupt the choice
+
+Let the two fractions of light wander fairly until one reaches zero. A path that starts with 70% wins 70% of the time. Keep the same dynamics when equivalent labels are combined. For continuous diffusion that demand fixes the rate of wandering apart from one time unit. Now [recombine the paths early](RayGeometry/diffusion.md). Two mixtures with identical input statistics for a single path qubit give **60.48% and 68.81%** at one output if the fractions are the instantaneous intensities and the phases remain aligned. A very weak path usually dies too soon. Even changing the phases cannot preserve both the ordinary mixture rule and continuous coherence at the start. A hidden apparatus variable need never be a recombinable beam.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

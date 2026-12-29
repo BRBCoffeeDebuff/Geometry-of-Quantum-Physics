@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 34X.** Screen continuous stochastic selection on a simplex of detector intensities. Ask whether invariance under splitting or joining equivalent labels, with empty channels staying empty, fixes a law and outcome weights. Challenge it with ordinary interference after an interrupted selection, preparation mixtures and measured clock costs. Separate record assumptions from hidden paths.
+**Current assignment — Note 34Y.** Screen sudden changes of the shares. At a fixed interruption time require the same intensity law under regrouping and the same average output for equivalent preparations. Classify aligned phases first and look for counterexamples with varying phases. Determine which aspects of a sudden selection could be distinguished by a measurement.
 
 ## Current assessment
 
@@ -255,8 +255,9 @@
 | [34U](RayGeometry/array.md) | Can many small memories supply the missing oscillator bank? | Yes approximately at bounded energy with coherent collective control. Eight specified single-occupancy elements recover the pair with 98.17% probability. |
 | [34V](RayGeometry/marks.md) | What survives when the bank leaves a readable report? | At eight elements the fixed recovery falls from 98.17% to 3.51% for readable sites and to 1.75% for a full assignment. |
 | [34W](RayGeometry/decode.md) | Can a different receiver restore the marked wave? | Yes for an unknown two-tone excitation if the site gives no clue to the tone and enough blank space is supplied. A readable tone blocks perfect phase recovery. |
-| [34X](#from-a-wave-to-a-detector-record) | Can a single rule for splitting and joining channels explain how a winner emerges? | Next |
-| [34Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [34X](RayGeometry/diffusion.md) | Can wandering shares explain the choice? | Neutral diffusion selects a port, but using its shares in an ordinary wave fails an interference test. |
+| [34Y](#from-a-wave-to-a-detector-record) | Does an abrupt choice escape the interference obstruction? | Next |
+| [34Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -839,7 +840,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 34W.** The location is an error label in familiar quantum error correction. The rank bound identifies the memory needed to keep it. It clarifies the physical cost, while leaving the origin of actual records untouched.
 
-**Next assignment, 34X.** Screen continuous stochastic selection on a simplex of detector intensities. Ask whether invariance under splitting or joining equivalent labels, with empty channels staying empty, fixes a law and outcome weights. Challenge it with ordinary interference after an interrupted selection, preparation mixtures and measured clock costs. Separate record assumptions from hidden paths.
+**One hundred and eighty-fifth decision, 29 December 2026.** [34X](RayGeometry/diffusion.md) keeps the absorption result and rejects continuous ordinary wave readout with preparation equivalence. Two identical density matrices differ by 8.33 points in the fixed-phase version.
+
+**Simplicity check after 34X.** The square-root sphere fixes a covariance under a strong grouping premise. It leaves the clock, the initial squared amplitudes and chance as inputs. The usual density matrix predicts equality at every time. Eliminating one interpretation is useful even though no new prediction has been verified.
+
+**Next assignment, 34Y.** Screen sudden changes of the shares. At a fixed interruption time require the same intensity law under regrouping and the same average output for equivalent preparations. Classify aligned phases first and look for counterexamples with varying phases. Determine which aspects of a sudden selection could be distinguished by a measurement.
 
 ## Define what light could minimize
 
@@ -1408,6 +1413,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[34V · Reading the bank](RayGeometry/marks.md)** The cost depends on what the marker distinguishes and how the detector retrieves the wave. Two guessing scores with separate measurements obey a sharp bound. Poor recovery alone cannot establish whether a readable record exists.
 
 **[34W · Recovery with a blank register](RayGeometry/decode.md)** A location-only mark need not harm an unknown qubit. Space and the accessibility of discarded records determine how much can be restored. The result uses quantum error correction.
+
+**[34X · Interrupt a stochastic choice](RayGeometry/diffusion.md)** The same groupings that fix a simple geometric diffusion drive the weakest paths to extinction too fast for ordinary coherent readout. Hidden shares without that readout remain possible.
 
 ## Decide what survives
 
