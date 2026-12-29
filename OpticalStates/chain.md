@@ -1,6 +1,6 @@
 # What the clock explains and what the detector adds
 
-[Short guide through 39Z](one-signal.md) · [Project index](../README.md) · [The distance picture](route.md) · [Proofs, data and code](README.md) · [Live research plan](../RESEARCH_PLAN.md)
+[Short guide through 40A](one-signal.md) · [Project index](../README.md) · [The distance picture](route.md) · [Proofs, data and code](README.md) · [Live research plan](../RESEARCH_PLAN.md)
 
 **We have a geometric comparison of light signals and a conditional reconstruction of optical quantum mechanics. We still lack a physical explanation of why one detector takes one fixed amount of action.** Follow one pulse from its wave shape to a pair of receivers.
 
@@ -132,6 +132,8 @@ The sheet picture helps quantify the missing information. Allow an edge weight o
 
 **What does the time window really limit?** [Change the two wave shapes](retune.md) inside a fixed gate. At high carrier the meter rarely signals on the given photon. The blank response falls even faster, and increasingly little light remains on the selected trials.
 
+**How frequently can we select an empty output?** [Weight the components by the noise they admit](budgetline.md). A single oscillator can approach the leading bound on every operation in the time window. At useful false alarm rates use the finite integrals, since their limiting formula converges slowly.
+
 ## The short route from a wave to two readings
 
 **First count the silences on complete pulses.** Suppose the direct reading has the same distribution as the sum of independent readings on equal pieces of the wave. Under repeated subdivision an ordinary pulse behaves statistically like a Poisson number of positive payments. There can be no payment, exactly one, or several. The amount of each payment might still vary.
@@ -234,4 +236,4 @@ There is also a [split-meter argument](split.md) for sharp and noisy receivers i
 2. The [classical routing model](../PhaseRouting/README.md) still permits rescaling and partial transfers at finite duration. The optical reconstruction uses additional statistical and composition assumptions. The pad test also needs a calibrated relation between phase shifts and energy.
 3. The account assumes there are definite records to compare. It leaves open how one stable record forms, how matter interacts and how propagation in spacetime arises.
 
-The [next investigation](../RESEARCH_PLAN.md) asks how often a local operation can signal and leave global vacuum at a fixed blank rate.
+The [next investigation](../RESEARCH_PLAN.md) tests whether the linear pointer dynamics can realize the selected oscillator operation.

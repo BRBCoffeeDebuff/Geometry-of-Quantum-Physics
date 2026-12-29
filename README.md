@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Retuning within the same time window](OpticalStates/retune.md) The vacuum background of a fixed set of readings limits how informative a near-perfect removal can be. Retuning two waves inside the same gate escapes a uniform relative floor. The useful signals become very rare and the required frequencies grow.
+**Current finding** · [A nearly optimal local signal](OpticalStates/budgetline.md) At most one blank signal in 10,000 allows about 21 joint successes in 100 photon launches for this pulse. Shaping the measured components by the interval geometry brings a specific quantum operation close to the upper bound.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -138,6 +138,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [39X · How often can a local pair leave almost perfect vacuum?](OpticalStates/undo.md) | For a fixed noncommuting pair the best signal rate falls inversely with the logarithm of the required error suppression. The first construction eventually favors blanks. |
 | [39Y · How rare can blank signals be at nearly perfect removal?](OpticalStates/alarms.md) | One normalized area gives a sharp limiting blank-to-photon signal ratio. For the cubic pair it is 0.0707242. A revised inverse reaches this limit and the earlier success law together. |
 | [39Z · Is the blank ratio a property of the gate or of a particular pair?](OpticalStates/retune.md) | Any fixed finite bank has a positive relative floor near vacuum. Retuning both weights in the very same gate removes that floor at the cost of rare signals and growing physical frequencies. |
+| [40A · How often can a local signal leave vacuum under a blank budget?](OpticalStates/budgetline.md) | For this pulse the leading rate is proportional to d times the eighth power of ln(1/d), where d is the blank cap. At one false signal in 10,000 the finite ceiling is 21.51%. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 39Z in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 40A in brief.
 
 ## Draw one picture
 
@@ -141,6 +141,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## Retune the waves inside the window
 
 [Changing both sampled shapes](retune.md) allows a quieter signal on the same input. Draw time as the log of the ratio of elapsed and remaining duration. A Gaussian on that drawing gives two smooth weights in the ordinary lab clock. Increasing the carrier can reduce both relative blank alarms and the conditional chance of remaining light. The signal rate falls sharply and the frequency cost grows.
+
+## Count joint successes
+
+[Set a cap of one false signal per 10,000 blanks](budgetline.md). Weight each frequency on the stretched clock by its usefulness for this particular photon. A smooth filter and a conditional quantum operation give 21.37 signals leaving the line empty per 100 photon launches. A mathematical bound gives at most 21.51, even with arbitrary access in the window. This says how useful the filter can be if we can implement its readout. We still need to build that readout into the dynamics.
 
 ## Take stock
 

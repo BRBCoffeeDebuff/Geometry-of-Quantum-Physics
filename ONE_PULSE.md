@@ -1245,6 +1245,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Change what the apparatus listens for](OpticalStates/retune.md) without changing the incoming photon or the interval. Both the chance of remaining light and the relative blank rate can fall together. Far into this limit the meter almost never signals. A physical frequency cap prevents the same improvement.
 
+## 238. A nearly optimal local signal
+
+[Set the allowable blank rate](OpticalStates/budgetline.md). The elapsed and remaining times give a coordinate where a good filter is easy to describe. For this photon the detector can signal and leave vacuum on 21.37% of launches with one false signal in 10,000 blanks allowed. The operation still assumes a number-sensitive readout.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
