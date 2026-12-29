@@ -85,7 +85,8 @@ def main():
                        "binary.py", "binary_plot.py",
                        "anchor.py", "anchor_plot.py",
                        "windows.py", "windows_plot.py",
-                       "ticks.py", "ticks_plot.py"):
+                       "ticks.py", "ticks_plot.py",
+                       "meter.py", "meter_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

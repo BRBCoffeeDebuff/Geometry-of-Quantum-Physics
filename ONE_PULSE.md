@@ -1077,6 +1077,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Spread the fractional phase turns uniformly](OpticalStates/ticks.md) and a fixed past weight can sample independent coherent fluctuations at every tick. A second choice with identical strengths uses the future. Both the phase and the duration of memory matter. The mean frequency can approach half a cycle per tick, but cannot reach it.
 
+## 196. An early reading while another probe listens
+
+[Two probes can listen at the same time](OpticalStates/meter.md). The area drawn by their moving weights determines how strongly one moves the other. The independent clock cancels that area and the separate overlap of their interior slopes. The return of a probe to its ground state still has to be measured.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

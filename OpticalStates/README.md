@@ -2,7 +2,7 @@
 
 **[The current argument and its limits](chain.md)** · [Phase areas](pairing.md) · [Calibration](calibrate.md) · [Energy and destination](ports.md) · [What exits](outgoing.md) · [What is stored](local.md) · [The energy counterexample](forms.md) · [The distance picture](route.md) · [The clock sequence](isolate.md) · [The two-pass experiment](multi.md) · [Six-port experiment](rays.md) · [How the reference detector acquires numbers](../OutcomeGeometry/passive.md) · [Research plan](../RESEARCH_PLAN.md) · [Project index](../README.md)
 
-**[An independent clock](ticks.md)** · [Two times on one beam](windows.md) · [When vacuum calibration matters](anchor.md) · [The optimum binary response](binary.md) · [A gate and a memory](memory.md) · [The energy limit](budget.md) · [The cost of two templates](filters.md) · [The blank probability fails](blank.md) · [A finite-energy test pair](partner.md) · [The sharp early limit](earliest.md) · [Two visible readings](spiral.md) · [Limits of finite memory](poles.md)
+**[An early reading](meter.md)** · [An independent clock](ticks.md) · [Two times on one beam](windows.md) · [When vacuum calibration matters](anchor.md) · [The optimum binary response](binary.md) · [A gate and a memory](memory.md) · [The energy limit](budget.md) · [The cost of two templates](filters.md) · [The blank probability fails](blank.md) · [A finite-energy test pair](partner.md) · [The sharp early limit](earliest.md) · [Two visible readings](spiral.md) · [Limits of finite memory](poles.md)
 
 **[Four sides of a square](gated.md)** · [The timing price of a full phase](deadline.md) · [Turning simultaneous memories](mixer.md) · [A moving cut](cut.md) · [Recovering phase from separated pulses](turning.md) · [Joining two parts of the sheet](seam.md)
 
@@ -520,3 +520,11 @@ Run windows.py and windows_plot.py as in [Replay](#replay). Deterministic resolv
 [Proof](ticks-proof.md), [memory theorem](ticks-tail.md), [experiment](ticks-check.md), [folding](ticks-fold.csv), [phase and time grids](ticks-grid.csv), [finite memory](ticks-cut.csv), [direct drive](ticks-drive.csv), [waveforms](ticks-wave.csv), [sample size](ticks-test.csv). Next screen time-ordered measurement of overlapping histories.
 
 Run ticks.py and ticks_plot.py as in [Replay](#replay). Resolved spectral identities within $10^{-8}$, with separate errors on finite grids. Replay matched 353 tables and 62 figures byte for byte.
+
+## 38K · Can an actual meter release the independent readings at each tick?
+
+29 December 2026 UTC · [Source 842c350](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/842c3501024ca951f14418f405620b55383df125) · [Frozen comparison 8ea3f47](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/8ea3f47558493901efba3142e70089780aae8750) · [Closest result and search log](meter-protocol.md) · [Finding, derivation and test](meter.md) · [Data](meter-data.csv) · [Solver](meter.py) · [Plot](meter_plot.py)
+
+[Proof](meter-proof.md), [memory and work](meter-cost.md), [experimental design](meter-check.md), [power balance](meter-line.csv), [finite width](meter-width.csv), [wave equation](meter-wave.csv), [clock cuts](meter-clock.csv), [curves](meter-curve.csv), [sample size](meter-test.csv). Next distinguish occupation per attempt from occupation per signal.
+
+Run meter.py and meter_plot.py as in [Replay](#replay). Resolved endpoint checks to $10^{-8}$, separate finite-size and mesh errors. Replay matched 360 tables and 63 figures byte for byte.

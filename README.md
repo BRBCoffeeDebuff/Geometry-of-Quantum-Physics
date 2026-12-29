@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What the clock explains and what the detector adds](OpticalStates/chain.md)** · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [How much past does an independent clock need?](OpticalStates/ticks.md) One ideal filter gives independent readings of a coherent wave at clock ticks. Its memory has to reach into the distant past. An exponentially fading meter with the same mean mode frequency fails the clock test. Turning the ideal observables into a working detector remains open.
+**Current finding** · [An early reading while another probe listens](OpticalStates/meter.md) An area on the time boundary measures the motion one probe transmits to another. A different overlap in the harmonic interior gives their shared fluctuations. Separate probes can read an ideal finite clock list in the endpoint limit. The controls pay for a disturbance even on vacuum.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -96,6 +96,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [38H · Does keeping the vacuum calibration break the equality with a noiseless processor?](OpticalStates/anchor.md) | Yes for the unit arch. With the vacuum rate fixed, the best worst-case error rises from 23.52 points for a noiseless processor to between 27.11 and 28.70 for a quantum receiver. |
 | [38I · Can two disjoint times supply independent registrations on a single field?](OpticalStates/windows.md) | Sometimes for one chosen delay. At unbounded delays, exact independence on vacuum forces a fixed bounded local meter to be uninformative under the specified chiral assumptions. |
 | [38J · Can a clock sample independent readings by keeping the past?](OpticalStates/ticks.md) | Yes for an ideal family of quadratures. Exact independence at each tick excludes exponentially short memory in the stated norm. The lowest mean frequency is approached, never reached. |
+| [38K · Can an actual meter release the independent readings at each tick?](OpticalStates/meter.md) | A controlled line and separate probes give the desired finite list as a limit. The signed area measures probe disturbance. An ideal ground test supplies the binary decision. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
