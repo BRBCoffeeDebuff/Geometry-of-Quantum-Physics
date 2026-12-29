@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Which output receives one unit?](ActionScale/ports.md) A delay and smoothing argument gives a conditional 70/30 split for the calibrated gains. It also puts a 36.79% ceiling on exactly one unit per launch for this family. The preparation and readout of individual quanta remain open.
+**Current finding** · [The first change away from silence](ActionScale/silence.md) is a one-unit state for two equal-frequency outputs under explicit time and energy conditions. The construction explains a state-space direction. Preparing that state and fixing the action unit require additional physics.
 
 | Read the action scale studies | What to look for |
 |---|---|
@@ -31,6 +31,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [33U · What does reaching the wave energy imply?](ActionScale/height.md) | Two local speed bounds and a saturated mean fix the vacuum probability along a smoothed pulse family. |
 | [33V · Does reaching that mean fix individual energy statistics?](ActionScale/spectrum.md) | Yes for total energy under the path hypotheses. Broadband counts and port labels remain ambiguous. |
 | [33W · Can one mean fix the two receiving ports?](ActionScale/ports.md) | With independent delays and partial smoothing bounds, yes for joint energy statistics. Exactly one unit is never guaranteed. |
+| [33X · Is there a one-unit direction at silence?](ActionScale/silence.md) | Yes for two equal-frequency modes with the additional controls. Turning down the source does not prepare it. |
 
 | Read the receiver studies | What to look for |
 |---|---|

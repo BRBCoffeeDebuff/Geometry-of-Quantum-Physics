@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 33X.** Screen vacuum tangent vectors, one-particle reconstruction and weak light. Does a normalized direction at silence define an actual unit-energy ray, and what would it take to prepare one? Separate linearity across directions, probability of heralding, conditioning and detector losses.
+**Current assignment — Note 33Y.** Screen the prior Lorentz and Doppler arguments and harmonic metrics. Does observer invariance of a quadratic comparison rule for complete traveling waveforms select the time-boundary action without presupposing its spectral weight? Test finite boost ratios, absolute scale, polarization and limits of experimental access.
 
 ## Current assessment
 
@@ -227,8 +227,9 @@ The most useful minimum is over [histories compatible with what has already arri
 | [33U](ActionScale/height.md) | What does reaching the wave energy imply? | Two local speed bounds and a saturated mean fix the vacuum probability along a smoothed pulse family. |
 | [33V](ActionScale/spectrum.md) | Does reaching that mean fix individual energy statistics? | Yes for total energy under the path hypotheses. Broadband counts and port labels remain ambiguous. |
 | [33W](ActionScale/ports.md) | Can one mean fix the two receiving ports? | With independent delays and partial smoothing bounds, yes for joint energy statistics. Exactly one unit is never guaranteed. |
-| [33X](#from-a-wave-to-a-detector-record) | Is there a one-unit state at the edge of silence? | Next |
-| [33Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [33X](ActionScale/silence.md) | Is there a one-unit direction at silence? | Yes for two equal-frequency modes with the additional controls. Turning down the source does not prepare it. |
+| [33Y](#from-a-wave-to-a-detector-record) | Does observer symmetry select the time geometry? | Next |
+| [33Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -707,7 +708,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 33W.** The two-port argument trades independent coherent modes for commuting delay generators, calibrated responses and empty-port endpoints. It explains which partial tests matter. The conventional product law is shorter, and neither supplies a deterministic single-unit source.
 
-**Next assignment, 33X.** Screen vacuum tangent vectors, one-particle reconstruction and weak light. Does a normalized direction at silence define an actual unit-energy ray, and what would it take to prepare one? Separate linearity across directions, probability of heralding, conditioning and detector losses.
+**One hundred and fifty-ninth decision, 29 December 2026.** [33X](ActionScale/silence.md) reconstructs a single excitation as a tangent. A physical herald still costs success probability, and false positives can defeat the weak limit.
+
+**Simplicity check after 33X.** The same family now gives both a continuous wave and its one-unit direction. It needs two independent delay controls and a common scale. A flag and an analyzer are additional devices. Conventional quantum optics makes both predictions with the same observables.
+
+**Next assignment, 33Y.** Screen the prior Lorentz and Doppler arguments and harmonic metrics. Does observer invariance of a quadratic comparison rule for complete traveling waveforms select the time-boundary action without presupposing its spectral weight? Test finite boost ratios, absolute scale, polarization and limits of experimental access.
 
 ## Define what light could minimize
 
@@ -1224,6 +1229,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[33V · Energy readings](ActionScale/spectrum.md)** The smoothing path gives the Laplace transform of a known radiation law, even without postulating elementary events. A total-energy record leaves the receiving channel open.
 
 **[33W · Two ports](ActionScale/ports.md)** Independent delays give a route to allocation statistics with precise extra premises. A Poisson source never gives exactly one unit more often than $1/e$.
+
+**[33X · A direction at silence](ActionScale/silence.md)** The one-unit vector is the derivative of the reachable family. Its existence and the chance of preparing it are different claims.
 
 ## Decide what survives
 

@@ -609,6 +609,10 @@ Distances can stay the same while a triangle's phase changes. Under a particular
 
 [Give each output its own adjustable delay](ActionScale/ports.md). Knowing both histograms and the histogram of their sum can still leave the assignment uncertain. Extra checks while the pulses are smoothed let us compute the full table. For equal frequencies, a total of one goes to the stronger door 70% of the time in the example. Even the best setting of this family gives a total of one in only about 37% of launches.
 
+## 79. Separate a direction from a preparation
+
+[The first change away from the silent state](ActionScale/silence.md) has exactly one energy unit for two equal-frequency tones with independently controlled delays. The direction remembers both amplitudes and their relative phase. Turning the power down only brings the source closer to silence. A physical flag that isolates this change is an extra instrument. With enough false flags the weakest pulses become the least useful.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
