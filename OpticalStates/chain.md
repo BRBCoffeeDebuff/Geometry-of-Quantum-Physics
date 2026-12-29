@@ -1,6 +1,6 @@
 # What the clock explains and what the detector adds
 
-[Short guide through 41F](one-signal.md) · [Project index](../README.md) · [The distance picture](route.md) · [Proofs, data and code](README.md) · [Live research plan](../RESEARCH_PLAN.md)
+[Short guide through 41G](one-signal.md) · [Project index](../README.md) · [The distance picture](route.md) · [Proofs, data and code](README.md) · [Live research plan](../RESEARCH_PLAN.md)
 
 **We have a geometric comparison of light signals and a conditional reconstruction of optical quantum mechanics. We still lack a physical explanation of why one detector takes one fixed amount of action.** Follow one pulse from its wave shape to a pair of receivers.
 
@@ -196,6 +196,8 @@ The sheet picture helps quantify the missing information. Allow an edge weight o
 
 **[One missing count in every r + 1 on average](neverpair.md)** If the apparatus forbids multiple readings, r active modes give at most r/(r+1) singles. A coherent mean field can only decrease this ceiling.
 
+**[A measured minimum of pairs](fewpairs.md)** At the first harmonic a centered mean of .85 in two accepted modes forces at least .05029 ordered pairs per trial. A double contributes two.
+
 ## The short route from a wave to two readings
 
 **First count the silences on complete pulses.** Suppose the direct reading has the same distribution as the sum of independent readings on equal pieces of the wave. Under repeated subdivision an ordinary pulse behaves statistically like a Poisson number of positive payments. There can be no payment, exactly one, or several. The amount of each payment might still vary.
@@ -298,4 +300,4 @@ There is also a [split-meter argument](split.md) for sharp and noisy receivers i
 2. The [classical routing model](../PhaseRouting/README.md) still permits rescaling and partial transfers at finite duration. The optical reconstruction uses additional statistical and composition assumptions. The pad test also needs a calibrated relation between phase shifts and energy.
 3. The account assumes there are definite records to compare. It leaves open how one stable record forms, how matter interacts and how propagation in spacetime arises.
 
-The [next investigation](../RESEARCH_PLAN.md) follows this question. Can a few multiples be allowed in a test with a numerical rejection threshold?
+The [next investigation](../RESEARCH_PLAN.md) follows this question. Do rare bright events undermine the test without a hard cap?

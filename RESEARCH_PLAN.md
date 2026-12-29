@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 41G.** Screen and derive a finite-error comparison using the measured second factorial moment. Begin with modes at the same harmonic and a separately calibrated phase mean. Distinguish small pair probability from a small pair moment.
+**Current assignment — Note 41H.** Screen whether the model itself limits rare bright events. Try bounding the third factorial moment on states with at most two fermion replacements to avoid imposing a per-trial energy cutoff.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 41F](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 41G](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 41F |
+| Criterion | Assessment after 41G |
 |---|---|
-| Proof | [A sharp count bound](OpticalStates/neverpair-proof.md) replaces the earlier strict inequalities. With zero multiples, one mode can succeed at most half the time, two at most two thirds. |
-| Simplicity | The shared vacancy explains saturation. One disk argument handles arbitrary time-local drives and includes a phase-sensitive correction. |
-| Measurable distinction | [Two modes and 156 trials](OpticalStates/neverpair-check.md) separate the conditional bound from .95 with a .02 bias budget. Exact pair exclusion must be known independently. |
+| Proof | [A pair-moment bound](OpticalStates/fewpairs-proof.md) permits multiple readings at a common harmonic. A centered mean of .85 in two first-harmonic modes forces at least .05029 ordered pairs per trial. |
+| Simplicity | Two moves require different endpoints. The frequency and projection assumptions are visible in the bound. |
+| Measurable distinction | [One conditional design](OpticalStates/fewpairs-check.md) rejects at 401 singles and at most two multiples in 442 trials. A grade cap of four breaks the same design. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Rare doubles would invalidate the exact premise. The sharp bound is a standard quantum result for this class of drives. It leaves the action scale and record unresolved.
+**Current limit.** An unknown bright tail defeats conversion of a pair moment into a probability by the grade argument alone. The action scale and number statistics remain inputs.
 
 ## Progress
 
@@ -420,8 +420,9 @@
 | [41D](OpticalStates/resolved.md) | Can an arbitrary time-local mixer guarantee one quantum in a selected mode? | Exact single counts are impossible in any one smooth density mode of this free model. An energy-selective swap evades the restriction. |
 | [41E](OpticalStates/several.md) | Can several accepted wave modes guarantee one quantum? | No finite smooth bank reaches certainty. With m mixed channels the chance can be 1 − 1/m and each accepted mode sees only 1/m. |
 | [41F](OpticalStates/neverpair.md) | How often can a source succeed if two counts are forbidden? | Sharp bound r/(r+1) for r active modes. A repeatable mean field tightens it. A finite sample of zero doubles cannot certify the premise. |
-| [41G](#from-a-wave-to-a-detector-record) | Can a few multiples be allowed in a test with a numerical rejection threshold? | Next |
-| [41H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [41G](OpticalStates/fewpairs.md) | Can a few multiples be allowed? | At a common frequency the centered mean forces a minimum ordered-pair rate. A calibrated grade-two experiment can test the bound with 442 trials. |
+| [41H](#from-a-wave-to-a-detector-record) | Do rare bright events undermine the test without a hard cap? | Next |
+| [41I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1674,7 +1675,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 41F.** A common direction and the disk mean value property now give the two earlier impossibilities and a sharp rate in the same argument. Quantum statistics are still assumed.
 
-**Next assignment, 41G.** Screen and derive a finite-error comparison using the measured second factorial moment. Begin with modes at the same harmonic and a separately calibrated phase mean. Distinguish small pair probability from a small pair moment.
+**Three hundred and fiftieth decision, 29 December 2026.** [41G](OpticalStates/fewpairs.md) drops the exact exclusion premise for a single harmonic. A projection variance and a bipartite norm inequality turn the two ends of a transition into a count test. The grade-four version with the same rule fails.
+
+**Simplicity check after 41G.** Projection of a simplex explains the first cap. Fermionic antisymmetry and an established entropy inequality are needed for the observable bound. Conventional quantum mechanics gives identical statistics.
+
+**Next assignment, 41H.** Screen whether the model itself limits rare bright events. Try bounding the third factorial moment on states with at most two fermion replacements to avoid imposing a per-trial energy cutoff.
 
 ## Define what light could minimize
 
@@ -2577,6 +2582,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[41E · A nearly certain count can hide an uncertain wave](OpticalStates/several.md)** A finite bank cannot always return one quantum. With 100 mixed channels and 99 accepted modes, a simple drive can already succeed 99% of the time.
 
 **[41F · One missing count in every r + 1 on average](OpticalStates/neverpair.md)** If the apparatus forbids multiple readings, r active modes give at most r/(r+1) singles. A coherent mean field can only decrease this ceiling.
+
+**[41G · A measured minimum of pairs](OpticalStates/fewpairs.md)** At the first harmonic a centered mean of .85 in two accepted modes forces at least .05029 ordered pairs per trial. A double contributes two.
 
 ## Decide what survives
 

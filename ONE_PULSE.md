@@ -1373,6 +1373,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One missing count in every r + 1 on average](OpticalStates/neverpair.md) · If two counts are physically impossible, one mode must be blank at least half the time. A reference wave can reveal a repeatable field and force the limit even lower.
 
+## 270. A measured minimum of pairs
+
+[A measured minimum of pairs](OpticalStates/fewpairs.md) · A double contains two ordered pairs. A burst of 20 contains 380. Measuring how often a burst occurs therefore needs a separate control on its size.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
