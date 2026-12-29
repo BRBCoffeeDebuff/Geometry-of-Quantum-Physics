@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 39W.** Screen which premise prevents this meter from removing a photon. Keep fixed-momentum probes but allow a second field weight. Compare commuting and conjugate components, a complete optical mode and compact gate weights. Seek a counterexample to the mean bound with two probes or a wider obstruction. Distinguish changes of mean, exact vacuum and a stored payment.
+**Current assignment — Note 39X.** Screen and bound how often the two-component gate can yield an almost empty outgoing field. Compare arbitrary instruments on this pair with the two fixed probes. Test the success versus error scaling, the role of blank alarms and the limit of a complete optical mode.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 39V](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 39W](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 39V |
+| Criterion | Assessment after 39W |
 |---|---|
-| Proof | [One measured quadrature](OpticalStates/remains-proof.md) leaves at least one excitation in the original mode on average on every selected one-photon ensemble. [An all-orders bound](OpticalStates/remains-empty.md) limits the empty-mode probability to 56.973% for the cubic. |
-| Simplicity | One squared slope prices the added mean number. A mode angle says how this divides between output shapes. The optical state and measurement rule are supplied. |
-| Measurable distinction | [An independent output monitor](OpticalStates/remains-check.md) distinguishes the meter from an empty-output assumption. This is a prediction within conventional physics. No experiment run. |
+| Proof | [Two phase components](OpticalStates/twoaxis-proof.md) break the single-pointer conditional mean bound. For photons of this form a strictly local instrument cannot select exact vacuum with positive probability. |
+| Simplicity | One overlap and a relative phase explain the cancellation. The coherent pointer projection and incident number state are physical inputs. |
+| Measurable distinction | [A delayed counter](OpticalStates/twoaxis-check.md) distinguishes the two signs within standard physics. No experiment run. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The pointer result supplies evidence about the input. It cannot certify that the original mode is empty. The single-component assumption is the next test.
+**Current limit.** High conditional vacuum probability can come at a cost in useful signals. The interval obstruction alone gives no rate.
 
 ## Progress
 
@@ -384,8 +384,9 @@
 | [39T](OpticalStates/matched.md) | Can the same geometry select the source pulse and the reading? | Use the same antisymmetric curve to send and read a signed amplitude. Maximum free action never gives the best timed pulse. A simple cubic achieves over 99.45% of the best information in the main example. |
 | [39U](OpticalStates/recognize.md) | What can the same timed meter tell us about a single photon? | At 100 false alarms per million blanks, position gives about 1,151 hits per million photon trials. Any measurement of the same pointer is limited to about 1,218. The interaction adds energy to the line. |
 | [39V](OpticalStates/remains.md) | When this meter signals, what remains in the outgoing light? | No readout of this pointer can certify that the incoming mode is empty. On a hit it contains at least one photon on average. A different question is whether any photons remain on a particular trial. |
-| [39W](#from-a-wave-to-a-detector-record) | Can a second field component let the meter remove a photon? | Next |
-| [39X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [39W](OpticalStates/twoaxis.md) | Can a second meter help remove the photon? | A coherent choice of two readings lowers the mean left on selected trials to 0.105. For this photon no strictly local operation can guarantee empty output on a nonzero fraction of launches. |
+| [39X](#from-a-wave-to-a-detector-record) | How often can a local pair leave almost perfect vacuum? | Next |
+| [39Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1490,7 +1491,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 39V.** One mode overlap allocates a positive gradient cost between the incoming shape and the other modes. The mean number identity simplifies the count. Energy retains a frequency cross term. A universal payment still requires a new physical argument.
 
-**Next assignment, 39W.** Screen which premise prevents this meter from removing a photon. Keep fixed-momentum probes but allow a second field weight. Compare commuting and conjugate components, a complete optical mode and compact gate weights. Seek a counterexample to the mean bound with two probes or a wider obstruction. Distinguish changes of mean, exact vacuum and a stored payment.
+**Three hundred and fourteenth decision, 29 December 2026.** [39W](OpticalStates/twoaxis.md) breaks the conditional mean bound once the second phase component enters, then excludes exact vacuum heralding on this one-photon input by any bounded interval operation, including ones with false alarms.
+
+**Simplicity check after 39W.** The angle between two weights and their quarter turns gives a short account of interference. A joint quantum measurement is added. Silence after a signal and a payment to a detector are different questions.
+
+**Next assignment, 39X.** Screen and bound how often the two-component gate can yield an almost empty outgoing field. Compare arbitrary instruments on this pair with the two fixed probes. Test the success versus error scaling, the role of blank alarms and the limit of a complete optical mode.
 
 ## Define what light could minimize
 
@@ -2321,6 +2326,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[39U · Recognizing one photon](OpticalStates/recognize.md)** A nearly optimal amplitude meter misses over 99.8% of single photons at the chosen false-alarm cap. Changing the final measurement helps a little. A positive report alone cannot establish absorption.
 
 **[39V · What leaves after a signal](OpticalStates/remains.md)** On any selected trials of the one-photon input, the original mode still holds at least one excitation on average for this single coupling. Even the best possible choice of rare events leaves it empty at most 56.973% of the time.
+
+**[39W · Two components can select nearly empty output](OpticalStates/twoaxis.md)** At the primary setting, a coherent two-meter signal leaves vacuum with probability 94.77% on selected photon launches. No strictly local operation can make it exactly 100% for this input at nonzero success.
 
 ## Decide what survives
 

@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 39V in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 39W in brief.
 
 ## Draw one picture
 
@@ -125,6 +125,10 @@ Even a yes leaves a question. Did the detector take a photon from the wave? The 
 [Look at the light again after a yes](remains.md). With this meter, the original optical mode still holds at least one photon on average. Sometimes it is empty. Even if we accepted the most unusual reports, we could make it empty on at most 56.973% of the selected trials for this pulse.
 
 The apparatus sends a wave back into the line. The angle between the mode it hears and the mode we sent determines where the extra mean number goes. Counting what comes out does not say whether any particular photon stayed or was replaced.
+
+## Add a second phase component
+
+[Two meters](twoaxis.md) can be read together so the amplitudes for adding light nearly cancel. For one choice the selected trials leave only 0.105 photons in the line on average. Change the relative phase and they leave 1.997. Including all trials gives 1.08 in either case. Exact cancellation for this input would need access beyond the window under our locality assumptions. The second component changes what we can select. We still need a separate account of what the instrument stores.
 
 ## Take stock
 
