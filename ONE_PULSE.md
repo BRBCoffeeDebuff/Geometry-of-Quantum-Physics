@@ -1365,6 +1365,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Why empty trials matter](OpticalStates/resolved.md) · A balanced one-step drive gives no multiples but half the trials are blank. A selective change of two energy levels makes one quantum for certain. That operation needs more than an instantaneous rotation of the streams.
 
+## 268. A nearly certain count can hide an uncertain wave
+
+[A nearly certain count can hide an uncertain wave](OpticalStates/several.md) · With three mixed channels, two orthogonal differences each give a single on one third of trials, and together on two thirds. More channels make the total increasingly reliable at increasing cost.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

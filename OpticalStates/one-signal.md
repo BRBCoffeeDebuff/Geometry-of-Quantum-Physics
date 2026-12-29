@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 41D in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 41E in brief.
 
 ## Does one transfer mean one count?
 
@@ -302,6 +302,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## Why empty trials matter
 
 [See the calculation](resolved.md). A balanced one-step drive gives no multiples but half the trials are blank. A selective change of two energy levels makes one quantum for certain. That operation needs more than an instantaneous rotation of the streams.
+
+## A nearly certain count can hide an uncertain wave
+
+[See the calculation](several.md). With three mixed channels, two orthogonal differences each give a single on one third of trials, and together on two thirds. More channels make the total increasingly reliable at increasing cost.
 
 ## Take stock
 

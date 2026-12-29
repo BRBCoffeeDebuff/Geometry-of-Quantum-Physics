@@ -157,7 +157,8 @@ def main():
                        "onepole.py", "onepole_plot.py",
                        "wavecount.py", "wavecount_plot.py",
                        "almost.py", "almost_plot.py",
-                       "resolved.py", "resolved_plot.py"):
+                       "resolved.py", "resolved_plot.py",
+                       "several.py", "several_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Why empty trials matter](OpticalStates/resolved.md) Even unrestricted time-local mixing cannot guarantee one quantum in a chosen density wave. A selective swap of two energy levels can do so.
+**Current finding** · [A nearly certain count can hide an uncertain wave](OpticalStates/several.md) A finite bank cannot always return one quantum. With 100 mixed channels and 99 accepted modes, a simple drive can already succeed 99% of the time.
 
 ### What the geometry explains so far
 
@@ -178,6 +178,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [41B · Can one charge guarantee one neutral wave?](OpticalStates/wavecount.md) | At most 68.39% singles for the specified linear readouts of a minimum pulse, with a 64.19% optimum for stationary two-channel filtering. |
 | [41C · Can tiny pulse errors defeat the ceiling?](OpticalStates/almost.md) | For three channels and two defects below one part per million the unconditional one-wave probability stays below 69.3%. Calibrating the defects is costly. |
 | [41D · Can an arbitrary time-local mixer guarantee one quantum in a selected mode?](OpticalStates/resolved.md) | Exact single counts are impossible in any one smooth density mode of this free model. An energy-selective swap evades the restriction. |
+| [41E · Can several accepted wave modes guarantee one quantum?](OpticalStates/several.md) | No finite smooth bank reaches certainty. With m mixed channels the chance can be 1 − 1/m and each accepted mode sees only 1/m. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
