@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 36H.** Return to the origin of the wave distance. Screen whether independent binary matches, passive mixing of two arbitrary histories and symmetry under a single nonuniform change of the time coordinate force the Gaussian of the sheet minimum. Try a circle Möbius transformation of the primitive, challenge covariance under general clock changes and quantify the apparatus cost. Keep distinct a symmetry of the description and a physical operation.
+**Current assignment — Note 36I.** Screen what a fixed apparatus must emit when asked to retime unknown waves. Compare newly prepared coherent histories with a deterministic device reproducing just their first moments. Test a vacuum noise floor against spontaneous radiation from frequency mixing and identify any quantum assumptions imported.
 
 ## Current assessment
 
@@ -291,8 +291,9 @@
 | [36E](OpticalStates/phase.md) | Can one wave constrain an entire passive phase device? | The least sheet action of a waveform difference bounds every signal under a mean-energy limit. The optimal energy allocation gives any exponent below one-half in distance. |
 | [36F](OpticalStates/match.md) | Which preparation is best when only one binary match is read? | Exact constants differ for a coherent wave and a product of empty and single-excitation superpositions. The latter is optimal when charging only sent energy. |
 | [36G](OpticalStates/bypass.md) | Can selective use of a bypass make a reference affordable? | Random use of balanced paths gives the optimum when each frequency loses its phase separately. A common time shift allows a cheaper example. |
-| [36H](#from-a-wave-to-a-detector-record) | Does the time boundary itself select the action distance used in matching? | Next |
-| [36I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [36H](OpticalStates/clock.md) | Does the time boundary select the action distance used in matching? | Independent balanced comparisons plus time shifts and one disk symmetry fix the action law up to scale. General clock changes fail. |
+| [36I](#from-a-wave-to-a-detector-record) | Can a device physically implement a general clock change without emitting into vacuum? | Next |
+| [36J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1019,7 +1020,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 36G.** One clock rule gives a memorable explanation for the protected interference. The energy saving is small and requires extra control of frequency conversion. The calculation is still conventional quantum mechanics.
 
-**Next assignment, 36H.** Return to the origin of the wave distance. Screen whether independent binary matches, passive mixing of two arbitrary histories and symmetry under a single nonuniform change of the time coordinate force the Gaussian of the sheet minimum. Try a circle Möbius transformation of the primitive, challenge covariance under general clock changes and quantify the apparatus cost. Keep distinct a symmetry of the description and a physical operation.
+**Two hundred and twenty-first decision, 29 December 2026.** [36H](OpticalStates/clock.md) derives the Gaussian of the minimum boundary action from a mixer equality and two clock symmetries. The spectral uniqueness and degree identities have established antecedents. Two real probes break overly broad covariance. A single fixed map is exponentially insensitive to high harmonics.
+
+**Simplicity check after 36H.** The same disk now explains a distance and identifies a symmetry sufficient to select it. The symmetry is an added premise. The empty fraction is immediate from conventional coherent counting, which still needs the detector response.
+
+**Next assignment, 36I.** Screen what a fixed apparatus must emit when asked to retime unknown waves. Compare newly prepared coherent histories with a deterministic device reproducing just their first moments. Test a vacuum noise floor against spontaneous radiation from frequency mixing and identify any quantum assumptions imported.
 
 ## Define what light could minimize
 
@@ -1660,6 +1665,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[36F · Optimize a single warning](OpticalStates/match.md)** A binary test optimized for all frequencies favors vacuum and one excitation per mode in superposition. Charging the rest of the apparatus can change the comparison.
 
 **[36G · Tell one clock from many phase references](OpticalStates/bypass.md)** A common time shift preserves interference between different harmonic patterns of equal energy. A concrete example uses that distinction to lower the optical energy needed for a comparison.
+
+**[36H · Use one clock change to weigh every harmonic](OpticalStates/clock.md)** A balanced mixer forces a squared distance. Time shifts and a single disk symmetry fix it to the minimum action, up to calibration. An ordinary ripple in the clock breaks that symmetry.
 
 ## Decide what survives
 

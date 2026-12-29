@@ -72,3 +72,11 @@ Run match.py and match_plot.py as in [Replay](#replay). Deterministic tensor and
 [Derivation](bypass-proof.md) applies independent rotation averaging as in Bartlett et al. §II A and distinguishes coherence within equal-energy sectors. [Check](bypass-check.md), [subsets](bypass-subsets.csv), [rotation averages](bypass-twirl.csv), [joint phase grid](bypass-grid.csv). [Primary classifications](bypass-test.csv) need 77 launches per setting at .002 bias and .01 family risk. Next examine the source of the temporal metric.
 
 Run bypass.py and bypass_plot.py as in [Replay](#replay). Finite occupation enumeration and unitary controls within $10^{-9}$. Forty tables and seven figures replayed byte for byte.
+
+## 36H · Does the time boundary select the action distance used in matching?
+
+29 December 2026 UTC · [Source c26d936](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c26d93655eb7c77cc2c1cec3364e224f353c4823) · [Frozen comparison afbe4d2](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/afbe4d2c9dcd650b74c57275c52815c76ad33d93) · [Closest result and search log](clock-protocol.md) · [Finding, derivation and test](clock.md) · [Data](clock-data.csv) · [Solver](clock.py) · [Plot](clock_plot.py)
+
+[Derivation](clock-proof.md) uses parallelogram polarization and coefficient comparison in the setting of Arazy and Fisher, Theorem 1. [Check](clock-check.md), [mesh](clock-mesh.csv), [band limits](clock-cutoff.csv), [broken controls](clock-control.csv), [conditioning](clock-cross.csv). [Primary classification](clock-test.csv) needs 155 launches at .002 bias and .01 directional risk. The source link in the frozen protocol had a mistyped hash suffix, corrected with the results. Next distinguish re-preparation from a single physical operation.
+
+Run clock.py and clock_plot.py as in [Replay](#replay). Spectral identities within $10^{-9}$ absolute error. Separate lattice bias. Forty-six tables and eight figures replayed byte for byte.

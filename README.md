@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · A probability rule for superpositions](OpticalStates/rays.md)** · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Tell one clock from many phase references](OpticalStates/bypass.md) A common time shift preserves interference between different harmonic patterns of equal energy. A concrete example uses that distinction to lower the optical energy needed for a comparison.
+**Current finding** · [Use one clock change to weigh every harmonic](OpticalStates/clock.md) A balanced mixer forces a squared distance. Time shifts and a single disk symmetry fix it to the minimum action, up to calibration. An ordinary ripple in the clock breaks that symmetry.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -41,6 +41,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [36E · Can one wave constrain an entire passive phase device?](OpticalStates/phase.md) | The least sheet action of a waveform difference bounds every signal under a mean-energy limit. The optimal energy allocation gives any exponent below one-half in distance. |
 | [36F · Which preparation is best when only one binary match is read?](OpticalStates/match.md) | Exact constants differ for a coherent wave and a product of empty and single-excitation superpositions. The latter is optimal when charging only sent energy. |
 | [36G · Can selective use of a bypass make a reference affordable?](OpticalStates/bypass.md) | Random use of balanced paths gives the optimum when each frequency loses its phase separately. A common time shift allows a cheaper example. |
+| [36H · Does the time boundary select the action distance used in matching?](OpticalStates/clock.md) | Independent balanced comparisons plus time shifts and one disk symmetry fix the action law up to scale. General clock changes fail. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

@@ -17,8 +17,8 @@ def hashes(folder):
 
 def main():
     expected = hashes(ROOT)
-    with tempfile.TemporaryDirectory(prefix="outcome-replay-") as scratch:
-        dest = Path(scratch)/"OutcomeGeometry"
+    with tempfile.TemporaryDirectory(prefix="optics-replay-") as scratch:
+        dest = Path(scratch)/"OpticalStates"
         dest.mkdir()
         env = dict(os.environ, OPENBLAS_NUM_THREADS="1", OMP_NUM_THREADS="4",
                    MPLCONFIGDIR=str(Path(scratch)/"mpl"), XDG_CACHE_HOME=scratch, MPLBACKEND="Agg")
@@ -30,7 +30,8 @@ def main():
                        "boundary.py", "boundary_plot.py",
                        "phase.py", "phase_plot.py",
                        "match.py", "match_plot.py",
-                       "bypass.py", "bypass_plot.py"):
+                       "bypass.py", "bypass_plot.py",
+                       "clock.py", "clock_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

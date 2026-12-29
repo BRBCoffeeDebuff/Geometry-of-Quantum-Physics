@@ -857,6 +857,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Forget the time origin](OpticalStates/bypass.md). A pair at harmonics one and two rotates just as much as a single excitation at harmonic three. This can preserve a comparison that is erased if each frequency gets an independent random phase. The difference changes which references are useful.
 
+## 141. Use one clock change to weigh every harmonic
+
+[Change the rate of the clock](OpticalStates/clock.md). A particular distortion of a wave more than doubles its energy while preserving the minimum action. If matching both mixed signals together and this one distortion preserve success, every harmonic gets its action weight. Other clock changes can destroy the match.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

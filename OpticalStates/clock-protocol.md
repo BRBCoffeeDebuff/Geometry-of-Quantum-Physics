@@ -1,6 +1,6 @@
 # 36H · Which changes of clock select the distance?
 
-29 December 2026 UTC · [Source c26d936](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c26d93655eb7da887aa0150b1baa409c201ef62c)
+29 December 2026 UTC · [Source c26d936](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c26d93655eb7c77cc2c1cec3364e224f353c4823)
 
 Start with smooth real periodic primitives modulo constants. Ask if perfect self-matches, independent matched experiments, invariance of their joint pass rate under one balanced sum-and-difference mixer on both preparations and tests, continuity, choice of time origin and a single fixed nonuniform retiming force the Gaussian of the [minimum time-history action](../ActionScale/boundary-proof.md). Try to derive both the difference law and the spectral weighting. Distinguish retiming the primitive from retiming the power carrier itself. Keep separate the speed of light and the rate at which an apparatus prepares a history.
 
