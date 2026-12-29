@@ -6,16 +6,16 @@
 
 ## Current assessment
 
-**Two on/off detectors can help reconstruct a quantum state of light.** [A clock, a wave and a detector](OpticalStates/route.md) traces the argument from the temporal boundary to optical records. [What silence measures](OpticalStates/silent.md) gives the simplest current detector assumptions. The [holography program](#holography-as-a-core-geometric-question) keeps the mathematical filling, physical memory and gravitational claims separate.
+**The geometry of wave histories gives a distance. Optical measurements supply additional rules.** [A clock, a wave and a detector](OpticalStates/route.md) traces the shortest current argument and its failure cases. The [holography program](#holography-as-a-core-geometric-question) keeps the mathematical filling, physical memory and gravitational claims separate.
 
-| Criterion | Assessment after 36M |
+| Criterion | Assessment after 36R |
 |---|---|
-| Proof | [Mixing and a disk symmetry](OpticalStates/clock.md) select the Gaussian of the minimum action up to calibration. Given a Gaussian reference, independent products, passive mixing and a rule for ignoring ports, [threshold events](OpticalStates/silent-proof.md) force the [positive state representation](OpticalStates/screen-proof.md) for the measured optical system. The multimode construction uses copies of one source with a quiet-probability zero. |
-| Simplicity | The on/off route drops a photon-count postulate, a common probability map and analytic regularity. It still assumes continuously adjustable displacements, a calibrated integral and consistency in arbitrarily large finite circuits. The forward quantum calculation remains shorter. |
-| Measurable distinction | The [four-detector test](OpticalStates/silent-check.md) predicts about .0008% versus 2.82% success for identical versus distinguishable inputs at the specified loss and background. Conventional quantum mechanics gives the same contrast. No experiments or measured deviations are claimed. |
-| End-to-end explanation | Open. The wave comparison must be physically realized as the quiet response. The procedure assumes actual detector records and leaves their occurrence, the value of the universal action scale, physical propagation and interacting matter unresolved. |
+| Proof | [Mixing and a disk symmetry](OpticalStates/clock.md) select the exponential of the minimum action up to calibration. Identifying this with an optical quiet response is an extra premise. [One attenuator](OpticalStates/attenuate-proof.md) under exact substitution and reset can enforce the discard integral. [Threshold signs](OpticalStates/silent-proof.md) then give a positive quantum state for the measured modes with a [repeatable source missing one term](OpticalStates/missing-proof.md), or with [known finite support](OpticalStates/factors-proof.md). |
+| Simplicity | One-bit measurements and ordinary wave references suffice for one mode. For many modes the limiting filter can use even a mixture of pairs and vacuum. Preparation, displacements, independent composition, access to arbitrarily large finite networks and exact calibration still carry substantial physical assumptions. Forward quantum optics is shorter. |
+| Measurable distinction | [Two matched pulses](OpticalStates/missing-check.md) predict 0.915% and 4.211% tap events. Randomizing the phase of the squeezed pulse leaves that prediction unchanged. A [hidden mode](OpticalStates/attenuate.md) can spoil discard calibration. Conventional quantum optics gives the same comparisons. No experimental data or observed discrepancy. |
+| End-to-end explanation | Open. These results assume real detector records. They leave the universal action scale, the physical origin of the reference, propagation and interacting matter, and the formation of one lasting outcome unresolved. |
 
-**Current limit.** [One false distribution](OpticalStates/screen-check.md) passes every displaced local test. A joint test breaks it but [two percent loss](OpticalStates/silent-check.md) can conceal the failure. The next target is the integral calibration for ignoring a port.
+**Current limit.** With ordinary reference waves alone, [no fixed ceiling on combined independent copies](OpticalStates/copies-proof.md) enforces state positivity for every input by valid pattern frequencies alone. The required counterexample may change with the ceiling. Unlimited composition remains open.
 
 ## Progress
 

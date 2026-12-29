@@ -40,6 +40,14 @@ Now split off a small fraction of the light. Require the main detector to stay q
 
 The argument has no photon-number assumption. It already assumes that each launch gives recorded answers. It leaves the physical amount deposited on such a launch open. And it uses all finite circuits, with arbitrarily small probabilities allowed. [A realistic loss example](silent-check.md) shows why even a two-percent loss matters.
 
+### Two parts that the distance alone cannot supply
+
+**Ignoring a port.** [One ordinary attenuator](attenuate.md) offers an independent check on the area rule. If two preparations give exactly the same quiet scan, the device must keep them indistinguishable. Take repeated passes to restore the blank. Together with displacement covariance, mixing and conditioning these requirements fix the area. A detector sensitive to an extra waveform can thwart the comparison. In one example equal incident scans become 32.22% versus 27.89% silence after a half-power pass.
+
+**A reference pulse.** The original proof used a pulse with no chance of silence at a chosen displacement. [A weaker route](missing.md) needs a pulse that sometimes clicks. As the tap gets smaller, the chance of a tap click with the rest quiet, divided by the fraction tapped, must tend to zero. A pulse made of vacuum and pairs has this property. Both members of a pair must enter the small tap to produce the event. Randomizing the phase leaves this property intact. The special resource is a feature of the light statistics. It does not establish a particular history of the phase.
+
+[Ordinary reference waves](factors.md) can replace the special pulse if there is a strict upper limit on how many excitations the unknown signal contains. Without that promise, a table can fail the quantum positivity rule while returning valid probabilities in every permitted circuit up to [any preset number of independent copies](copies.md). Each larger ceiling may require a different table. We have no proof either way for a single table tested at all ceilings.
+
 ### Why we changed the argument
 
 A light meter can distinguish two preparations that respond almost identically to ordinary waves. Does that mean that it has access to a completely hidden direction? [Two experiments](parity.md) address this. First measure the distance between two independent wave-reference readings. Then mix the inputs and count marks in the difference output. If the two histograms agree under the specified calibration, the average sign of that count, even positive and odd negative, is a dot product. Every vector on this map is accessible in principle to wave probes.
@@ -68,11 +76,11 @@ A real test of simplification counts assumptions, including the instruments need
 | Task | Input being spent | What is earned |
 |---|---|---|
 | Compare two real periodic histories | One real trace per channel, zero constant carrier, fixed period, mixer law, clock symmetries and one action calibration | A unique relative weight for every harmonic and one binary match probability for each pair |
-| Infer the state from silence | One bit per detector, a complex reference setting per mode, passive optics, independence and integration over ignored outputs. In several modes also a source with a zero | A unique positive quantum state for the map and the calibrated threshold probabilities |
+| Infer the state from silence | One bit per detector, a complex reference setting per mode, passive optics, independence and [calibrated discard](attenuate.md). In several modes also [an appropriate source](missing.md) or [finite support](factors.md) | A unique positive quantum state for the map and the calibrated threshold probabilities |
 | Infer a common map from two histograms | Two real coordinates per optical mode per reference reading, integer count, a radial calibration for every pair | Signed comparison geometry and full wave access. A match interpretation still needs support |
 | Recover sharp optical probabilities from the map | Accessible sharp labels, independent products, passive mixing with known complex coefficients, exhaustiveness and consistency of finite circuits | A count basis and probabilities for all accessible sharp optical superpositions within the hypotheses |
 | Predict one squeezed output | One specified mode, two complex gain coefficients, mean vacuum occupation, bosonic channel rules | A bound on every event and a complete count law at equality |
 
 Conventional quantum mechanics gives the predictions more directly once states, dynamics and measurements are specified. The geometric approach has been most useful for identifying a minimum, finding where information is lost and exposing hidden assumptions. So far no calibrated experiment in this record separates it from conventional quantum mechanics. A universal action scale, the origin of one lasting outcome, the dynamics of interacting matter and a geometric account of the full range of quantum phenomena remain open.
 
-**The next question** is why ignoring a port should equal integrating its reference settings. That identity is immediate in the conventional theory and remains an assumption in the geometric account. The [current assignment](../RESEARCH_PLAN.md) tracks the live question and the [index](README.md) links proofs, prior work, counterexamples and replay commands.
+**The next question** is whether the missing resource can follow from the way independent signals combine or from a physically calibrated operation on time histories. The [current assignment](../RESEARCH_PLAN.md) tracks the live question. The [index](README.md) links proofs, prior work, counterexamples and replay commands.
