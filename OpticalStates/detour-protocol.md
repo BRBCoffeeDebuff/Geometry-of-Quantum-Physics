@@ -18,6 +18,10 @@ Take three fermions in exactly six orthogonal orbitals and the [wave of 41M](six
 2. Check extremal and random complex determinants, a deliberately allowed three-body shortcut, a bounded pairwise construction and random nonsymmetric Hamiltonians varying in time. Work with all 20 amplitudes. Compare a matrix exponential, an independent time stepper with refinement, and analytic motion where available. Check the exclusion of a direct matrix element separately. Use $10^{-9}$ algebra tolerance and $10^{-8}$ refined state tolerance, frozen seeds 4117 and 4118. Hold out complex orbitals and piecewise controls from analytic examples.
 3. Predeclare one primary discrimination test if a gap survives, a known closest preparation versus the pairwise ceiling at the cost of the explicit single-promotion route. Use the calibrated whole-register target test, all triggers, midpoint of the gap in success probability, absolute bias at most one tenth of that gap per hypothesis and one-sided risks .01. Compare the standard quantum Hamiltonian and an ordinary network of 20 complex amplitudes with matched links. Label the premise actually tested. Retain failure of any claim of optimality without proof.
 
+## Focused screen after the comparison suggested a stronger result
+
+Queries 22–26 also checked a sharp angle from an arbitrary free preparation and an inequality for complementary overlaps. The fixed initial-state restriction of the closest W paper is explicit immediately after Eq. (6). [Goll and Jonsson, Quantum 10, 2160, §§2–3](https://arxiv.org/pdf/2504.15175#page=3) test a different proposal using integrated energy uncertainty and ground-state paths. Their counterexamples reinforce the need to include excursions outside an encoded subspace. We use the full spectral range and allow all such excursions in the three-particle space. An exploratory optimization on three real orbital angles, with and without phases, suggested the squared complementary overlap inequality. Reproduce it in the checks. This was hypothesis generation, separate from the held-out tests.
+
 ## Queries
 
 ~~~text
@@ -42,4 +46,9 @@ Take three fermions in exactly six orthogonal orbitals and the [wave of 41M](six
 19 arXiv W state XY coupling optimal preparation single excitation minimum time rotation star networks maximum eigenvalue one excitation
 20 site:chem.libretexts.org Slater-Condon rules "three" mismatches one two electron operators
 21 "The fastest generation" W state alternative initial states k-local brachistochrone bounded energy range GHZ Dicke geometric optimization 2026
+22 "W state" "arccos" "two-body" optimal preparation speed limit from any product state 1/sqrt(3) energy spectral range
+23 W state optimal generation arbitrary initial product closest product quantum speed limit arccos(1/sqrt 3) two-body three qubits geometric entanglement fastest W
+24 three fermion maximum Slater determinant overlap complementary determinant difference squared W state 1/3 Borland Dennis qubit inequalities Slater orthogonal complement
+25 constrained metric quantum state preparation duration W state k-body geodesic arbitrary separable starting point generators 2025 2026 speed limit
+26 "Geometric speed limit of state preparation and curved control spaces" Hamiltonian fidelity equation quantum control quench
 ~~~
