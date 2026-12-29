@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 40M.** Screen a simpler test based on the order of waiting and rescaling. Can two interfering histories cancel the free beam exactly and leave only frequencies of an internal memory? Test interactions, path phase, unscaled motion and the cost of a controlled dilation.
+**Current assignment — Note 40N.** Screen energy conservation during actual reception. Can the same interaction commute with a scale change on free light, respect total frequency and deposit a fixed nonzero amount in an unscaled clock? Seek a quantitative tradeoff under approximate symmetry, calibrated controls and finite energy resolution.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 40L](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 40M](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 40L |
+| Criterion | Assessment after 40M |
 |---|---|
-| Proof | [The scale comparison](OpticalStates/doppler-proof.md) bounds two successive phase transfers even with arbitrarily soft radiation and a vacuum component. |
-| Simplicity | One shift on an octave ruler covers many frequency windows. A physical scale change on all tested modes is a substantial premise. |
-| Measurable distinction | [Joint test](OpticalStates/doppler-check.md) distinguishes a model of a free beam from a protected clock under stated assumptions. Both have conventional quantum explanations. |
+| Proof | [Two identities](OpticalStates/scaled-proof.md) characterize a frequency that changes scale and a conserved part that stays fixed. An ordinary shared-duration clock cancels out. |
+| Simplicity | One signal can test wave cancellation. Its single fringe cannot identify a clock uniquely. Different internal durations require actual control. |
+| Measurable distinction | [The two-path proposal](OpticalStates/scaled-check.md) tests cancellation, with exact false positives from ordinary loss of path coherence. No evidence of new physics. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A free beam and a stationary detector transform differently. No action unit or irreversible event is derived.
+**Current limit.** Scale and time geometry can separate contributions to a phase under controlled evolution. A fixed transfer into a real detector and an irreversible record remain open.
 
 ## Progress
 
@@ -400,8 +400,9 @@
 | [40J](OpticalStates/wait.md) | Can we remove the hidden clock? | Independent free waits after the drive reveal two successive frequency gaps within a chosen tolerance. A continuous spectrum can reproduce the measured probability exactly. |
 | [40K](OpticalStates/persist.md) | Does interference persist as the clock window grows? | A fixed source can sustain the signal indefinitely only through connected point levels. For bounded frequency density, the four-copy contrast has a sharp cubic upper bound. |
 | [40L](OpticalStates/doppler.md) | Can changing observer expose a hidden clock? | Sliding a wave along a logarithmic frequency axis bounds every interval of one relative width. Two scale comparisons limit the four-copy signal even with vacuum and arbitrarily soft frequencies. |
-| [40M](#from-a-wave-to-a-detector-record) | Can the scale and the wait be combined to remove the free beam directly? | Next |
-| [40N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [40M](OpticalStates/scaled.md) | Can two histories cancel the wave exactly? | Waiting before or after scaling can give every wave component the same angle. A clock reveals itself only if the routes give it different active durations. |
+| [40N](#from-a-wave-to-a-detector-record) | If a whole interaction respects the same scale symmetry, can it transfer anything into a fixed clock? | Next |
+| [40O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1570,7 +1571,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 40L.** A translation on a logarithmic axis sweeps exactly one interval past any threshold. The argument has a direct geometric meaning. Calibrating a scale change on every mode remains hard.
 
-**Next assignment, 40M.** Screen a simpler test based on the order of waiting and rescaling. Can two interfering histories cancel the free beam exactly and leave only frequencies of an internal memory? Test interactions, path phase, unscaled motion and the cost of a controlled dilation.
+**Three hundred and thirtieth decision, 29 December 2026.** [40M](OpticalStates/scaled.md) classifies a scalable frequency and an invariant conserved remainder by two operator identities. A single input can imitate the clock law for all times. A passive optical delay leaves an always-running memory invisible.
+
+**Simplicity check after 40M.** Ten ticks at a rate ten percent higher give the same phase as eleven ordinary ticks. The simplicity is conditional on active control of the internal duration.
+
+**Next assignment, 40N.** Screen energy conservation during actual reception. Can the same interaction commute with a scale change on free light, respect total frequency and deposit a fixed nonzero amount in an unscaled clock? Seek a quantitative tradeoff under approximate symmetry, calibrated controls and finite energy resolution.
 
 ## Define what light could minimize
 
@@ -2433,6 +2438,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[40K · What remains after a long wait](OpticalStates/persist.md)** With a bound on spectral density, doubling the time window divides the allowed four-copy contrast by eight. Without a quantitative condition a continuum can fade arbitrarily slowly.
 
 **[40L · A shift on the octave ruler](OpticalStates/doppler.md)** Two inputs and a calibrated change of frequency scale replace a spectral density assumption. A detector clock can lie outside the scaling law.
+
+**[40M · Two routes to the same wave phase](OpticalStates/scaled.md)** A scale change and a compensating wait can erase the wave contribution exactly. A clock running on the table throughout both histories disappears as well.
 
 ## Decide what survives
 

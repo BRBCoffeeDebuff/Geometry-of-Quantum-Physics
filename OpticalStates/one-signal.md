@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 40L in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 40M in brief.
 
 ## Draw one picture
 
@@ -189,6 +189,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## A shift on the octave ruler
 
 [See the calculation](doppler.md). Move the entire spectrum up by ten percent. The amount crossing a threshold was in one interval just below it. A comparison with the initial wave limits the mass in every such interval.
+
+## Two routes to the same wave phase
+
+[See the calculation](scaled.md). Ten ticks at a rate ten percent higher match eleven ordinary ticks. One wave can follow two histories and end in the same state. A clock on the table cannot reveal the difference unless its own active duration changes.
 
 ## Take stock
 

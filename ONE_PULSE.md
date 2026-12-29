@@ -1293,6 +1293,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A shift on the octave ruler](OpticalStates/doppler.md) · Move the entire spectrum up by ten percent. The amount crossing a threshold was in one interval just below it. A comparison with the initial wave limits the mass in every such interval.
 
+## 250. Two routes to the same wave phase
+
+[Two routes to the same wave phase](OpticalStates/scaled.md) · Ten ticks at a rate ten percent higher match eleven ordinary ticks. One wave can follow two histories and end in the same state. A clock on the table cannot reveal the difference unless its own active duration changes.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
