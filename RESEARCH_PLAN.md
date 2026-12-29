@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 39A.** Screen arbitrary pulse shapes and phase sweeps for an offset band in the one-photon exchange. Derive or break a pulse power versus accepted bandwidth bound with all backward steps retained. Compare a control that knows the offset. Separate the cost of the pulse from energy paid by the photon.
+**Current assignment — Note 39B.** Screen linear frequency sweeps for the full one-photon ladder. Decide whether a long weak scan attains the common-pulse bound at fixed integrated squared strength. Check band edges, other levels and the trade in duration. Compare a sweep with an offset error and the same pulse with no sweep.
 
 ## Current assessment
 
 **A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 38Z](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 38Z |
+| Criterion | Assessment after 39A |
 |---|---|
-| Proof | [A periodic exchange on a line](OpticalStates/unwrapped-proof.md) gives one step on absorption. Fixed normalizable packets lose the signal in the weak rectangular pulse limit. High efficiency costs increasing extent on the line. |
-| Simplicity | A repeated coupling suffices for an increment. A wheel with a random offset can reproduce every periodic readout on the line. |
-| Measurable distinction | [At strength 1/32](OpticalStates/unwrapped-check.md) the predicted transfer rates are 99.93% from rest and 12.44% for a uniform band. This tests the preparation under ordinary quantum dynamics. |
+| Proof | [The photon-number boundary](OpticalStates/band-proof.md) and a log integral give an upper bound on transfer over a band for any common pulse, even with arbitrarily many backward steps. |
+| Simplicity | An auxiliary half-plane gives a pulse budget without simulating every waveform. Two-state magnetic resonance has a known version of this result. |
+| Measurable distinction | [The proposed test](OpticalStates/band-check.md) separates the common ceiling of 26.54% from a controller that knows each offset, at 99.93%. Both are conventional quantum predictions. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The preparation bound uses rectangular pulses. Next test whether shaping the pulse removes the trade between accepted momentum range and control resources.
+**Current limit.** The integral constrains all pulses under the exchange assumptions. It leaves attainment, phase coherence and the origin of the unit open.
 
 ## Progress
 
@@ -362,8 +362,9 @@
 | [38X](OpticalStates/simplex.md) | Can a shortest-distance rule identify the possible deposits and can testing every pair certify the whole receiver? | A distance identifies minimum energy. Pair checks alone miss a three-ring tie. At weak coupling the extra state has probability asymptotic to $g^2/3$ in the example. |
 | [38Y](OpticalStates/network.md) | Does ordinary passive coupling protect one receiver step? | Yes for connected terminals after ground removal and matched single steps. A neutral conductor and equal capacitors realize the largest gap. Integer charge is still assumed. |
 | [38Z](OpticalStates/unwrapped.md) | Does an unwrapped phase still give a step, and what does a reliable hit cost? | A single harmonic fixes the change even on the line. A fixed packet misses in the weak rectangular pulse limit. Randomly shifted rings exactly imitate its periodic records. |
-| [39A](#from-a-wave-to-a-detector-record) | Can a shaped pulse cover a whole band of starting momenta at little cost? | Next |
-| [39B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [39A](OpticalStates/band.md) | Can a shaped pulse cover a whole band of starting momenta at little cost? | With one common pulse, mean transfer is bounded by one minus an exponential in squared strength integrated over time divided by bandwidth. Offset information bypasses the bound. |
+| [39B](#from-a-wave-to-a-detector-record) | Can a linear sweep approach the best possible average over the whole band? | Next |
+| [39C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1375,7 +1376,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 38Z.** A repeated wave explains a momentum increment with fewer topological assumptions. It preserves the quantum of light and the coupling. A repeated readout cannot distinguish continuous sectors from a classical spread of offset rings.
 
-**Next assignment, 39A.** Screen arbitrary pulse shapes and phase sweeps for an offset band in the one-photon exchange. Derive or break a pulse power versus accepted bandwidth bound with all backward steps retained. Compare a control that knows the offset. Separate the cost of the pulse from energy paid by the photon.
+**Two hundred and ninety-second decision, 29 December 2026.** [39A](OpticalStates/band.md) uses the extreme photon-number row of the unitary and a boundary log inequality to extend a pulse bandwidth bound to infinitely many backward steps. A common scan nearly doubles the constant-pulse rate. Knowledge of the starting offset breaks the bound's premise.
+
+**Simplicity check after 39A.** The familiar magnetic resonance trade survives all the backward steps. A single boundary inequality controls every prescribed pulse. It simplifies a design problem under conventional quantum mechanics and derives no action scale.
+
+**Next assignment, 39B.** Screen linear frequency sweeps for the full one-photon ladder. Decide whether a long weak scan attains the common-pulse bound at fixed integrated squared strength. Check band edges, other levels and the trade in duration. Compare a sweep with an offset error and the same pulse with no sweep.
 
 ## Define what light could minimize
 
@@ -2162,6 +2167,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[38Y · A shared conductor gives the optimal cost](OpticalStates/network.md)** A neutral conductor and equal capacitors give the largest gap to unintended deposits. A connected passive network excludes the three-site tie under single-step calibration. Continuous classical charge still breaks the argument.
 
 **[38Z · A step without a circle](OpticalStates/unwrapped.md)** A periodic exchange can add one momentum unit on a line. A fixed wavepacket almost always misses a long weak rectangular pulse. A circle with a randomized offset exactly copies the measured statistics.
+
+**[39A · A common pulse has a coverage limit](OpticalStates/band.md)** A frequency scan raises predicted transfer from 12.44% to 24.02%. At the same budget a single pulse cannot exceed 26.54% averaged over the chosen band. A controller told the offset reaches 99.93%.
 
 ## Decide what survives
 

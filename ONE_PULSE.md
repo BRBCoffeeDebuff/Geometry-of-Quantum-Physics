@@ -1141,6 +1141,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Replace a wheel by a long tape](OpticalStates/unwrapped.md) with the same repeating marks. A single periodic exchange still adds one momentum unit. On the tape different starting momenta need different amounts of energy for the step. A long weak rectangular pulse accepts so few of them that an ordinary fixed packet almost always misses.
 
+## 212. A common pulse has a coverage limit
+
+[Change the pitch](OpticalStates/band.md) during a pulse to reach more starting momenta. The price of covering a wider band is set by the time integral of squared strength. The proof recovers a limit on the real responses by examining a mathematical continuation away from the boundary. A different setting for each starting momentum evades this limit.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
