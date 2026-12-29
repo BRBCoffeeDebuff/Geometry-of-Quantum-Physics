@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [What fixes the missing phase?](ActionScale/rigid.md) An exact Gaussian distance law for pure preparations leaves a choice of signed area. A lower-bounded clock fixes it for moving waves. The Gaussian law and absolute scale remain inputs.
+**Current finding** · [Two probability tests](ActionScale/divide.md) force a squared distance on weak waves. A tiny error in the tests can still hide a factor of two in the small-signal response.
 
 | Read the action scale studies | What to look for |
 |---|---|
@@ -25,6 +25,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [33O · Does the record test require a linear detector?](ActionScale/bins.md) | No on the quantum side. Fixed bins retain the contrast, but a distribution-free sampling guarantee is expensive. |
 | [33P · Can two physical input settings test the retained record?](ActionScale/three.md) | Yes. A virtual prefix adds a phase constraint that distances alone miss. A conditional design needs 3.84 million launches. |
 | [33Q · Can distances and time fix the phase?](ActionScale/rigid.md) | An exact Gaussian transition law leaves a skew contraction. A lower-bounded advancing clock fixes the quarter turn on moving modes. |
+| [33R · Can probabilities fix the metric?](ActionScale/divide.md) | Common offsets and equal division imply a quadratic distance. Absolute errors can mask a wrong weak response. |
 
 | Read the receiver studies | What to look for |
 |---|---|

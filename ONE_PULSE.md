@@ -585,6 +585,10 @@ Send vacuum or a single coherent pulse. Imagine a third waveform with the same p
 
 Distances can stay the same while a triangle's phase changes. Under a particular Gaussian law, changing that phase requires some clock component to run backward in energy. Its possible energies would reach arbitrarily far down. [A finite energy floor fixes the phase](ActionScale/rigid.md) for moving waves. A stroboscope sampling at fixed intervals can miss the difference.
 
+## 73. Find the halfway point
+
+[Compare two waves](ActionScale/divide.md), then add the same wave to both. Suppose that changes nothing. Suppose also that two independent tests against silence at half power pass together as often as one at full power. Dividing twice gives half the amplitude. In the distance inferred from the probabilities, that places the halfway wave exactly on the straight line joining its neighbors. The scale of this ruler is still unknown. A tiny extra oscillation can even fool a finite-precision test of its scale.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

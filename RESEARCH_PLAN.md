@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 33R.** Screen stability under probabilistic division, stationary kernels and optical attenuation tests. Can invariance of transition probabilities under a common wave offset and a single empty-port probability identity force the Gaussian law without assuming product-ray dynamics, smoothness or finite moments? Check local versus global offsets, finite-precision failure and the remaining scale.
+**Current assignment — Note 33S.** Screen characterizations by clock spectrum and oscillator symmetries. On one rotating plane can a unique ground and common offsets force the Gaussian law without equal division or a displacement representation? Check degeneracy and a finite probability diagnostic.
 
 ## Current assessment
 
@@ -221,8 +221,9 @@ The most useful minimum is over [histories compatible with what has already arri
 | [33O](ActionScale/bins.md) | Does the record test require a linear detector? | No on the quantum side. Fixed bins retain the contrast, but a distribution-free sampling guarantee is expensive. |
 | [33P](ActionScale/three.md) | Can two physical input settings test the retained record? | Yes. A virtual prefix adds a phase constraint that distances alone miss. A conditional design needs 3.84 million launches. |
 | [33Q](ActionScale/rigid.md) | Can distances and time fix the phase? | An exact Gaussian transition law leaves a skew contraction. A lower-bounded advancing clock fixes the quarter turn on moving modes. |
-| [33R](#from-a-wave-to-a-detector-record) | Can two probability symmetries replace the Gaussian assumption? | Next |
-| [33S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [33R](ActionScale/divide.md) | Can probabilities fix the metric? | Common offsets and equal division imply a quadratic distance. Absolute errors can mask a wrong weak response. |
+| [33S](#from-a-wave-to-a-detector-record) | Does a unique ground replace division? | Next |
+| [33T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -677,7 +678,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 33Q.** This route removes the explicit splitter and the commutation law as starting assumptions for the prepared kernel. It keeps Hilbert rays, a whole Gaussian transition law, calibrated distances and a continuous advancing clock. It explains the orientation with fewer devices, while the cost in preparation assumptions is still high.
 
-**Next assignment, 33R.** Screen stability under probabilistic division, stationary kernels and optical attenuation tests. Can invariance of transition probabilities under a common wave offset and a single empty-port probability identity force the Gaussian law without assuming product-ray dynamics, smoothness or finite moments? Check local versus global offsets, finite-precision failure and the remaining scale.
+**One hundred and fifty-third decision, 29 December 2026.** [33R](ActionScale/divide.md) replaces a prescribed Gaussian by two probability identities. Two divisions preserve midpoints. Dropping either identity permits failures, and an upper bound on absolute error leaves the local scale uncontrolled.
+
+**Simplicity check after 33R.** Two testable probability symmetries explain the Gaussian shape, with the same state coordinates and one unknown quadratic response. The conventional coherent-state calculation remains shorter given its state law. Neither fixes an individual deposit.
+
+**Next assignment, 33S.** Screen characterizations by clock spectrum and oscillator symmetries. On one rotating plane can a unique ground and common offsets force the Gaussian law without equal division or a displacement representation? Check degeneracy and a finite probability diagnostic.
 
 ## Define what light could minimize
 
@@ -1182,6 +1187,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[33P · The third corner is a limit](ActionScale/three.md)** gives a finite-setting result about a retained record with no detector slope assumption. Its counterexample moves the problem to the origin of the triangular phase.
 
 **[33Q · Distances plus time](ActionScale/rigid.md)** identifies the orientation of phase as a consequence of lower-bounded continuous evolution under an exact probability geometry. It also identifies what finite clock calibration misses.
+
+**[33R · A straight ruler](ActionScale/divide.md)** Two probability tests suffice for a local quadratic ruler. Its calibration is free and small absolute errors can conceal a factor of two.
 
 ## Decide what survives
 

@@ -1,0 +1,27 @@
+"""Common offsets and a weak response hidden on a short scale."""
+from common import read,ROOT,style,blue,orange,gray,ink,green
+import matplotlib.pyplot as plt
+import numpy as np
+style(plt)
+fig,(a,b)=plt.subplots(1,2,figsize=(12.3,5.3))
+fig.subplots_adjust(left=.078,right=.957,top=.704,bottom=.18,wspace=.32)
+fig.text(.044,.91,"Adding the same wave to both inputs can expose hidden motion",weight="bold",size=16.2)
+fig.text(.044,.82,"All four examples pass the vacuum division test. A finite offset test still misses the ninth harmonic.",color=gray)
+r=read("divide-data")
+col=lambda r,k:np.array([float(v[k]) for v in r])
+x=np.arange(4)
+a.bar(x-.16,col(r,"raw"),width=.32,color=blue,label="Original pair")
+a.bar(x+.16,col(r,"shift"),width=.32,color=orange,label="With common offset")
+a.set(xticks=x,xticklabels=["1","3","5","9"],ylim=(0,.53),ylabel="Mean swap result",xlabel="Harmonic carried by a quarter of the input")
+a.set_title("Pairwise transition probabilities",size=12,pad=11)
+a.legend(frameon=False,loc="upper left",fontsize=10,ncol=2)
+r=read("divide-near")
+x=col(r,"K")
+b.set_xscale("log",base=2)
+b.plot(x,col(r,"inferred_at_one"),marker="o",lw=2.2,color=blue,label="Unit separation")
+b.plot(x,col(r,"inferred_at_small"),marker="o",lw=2.2,color=green,label="Very close pair")
+b.set(xlim=(1.5,1350),ylim=(.9,2.2),xlabel="Frequency of a weak hidden component",ylabel="Inferred squared-distance coefficient")
+b.set_xticks([2,8,32,128,512],labels=["2","8","32","128","512"])
+b.set_title("Small division errors can hide a factor of two",size=12,pad=11)
+b.legend(frameon=False,loc="center right",fontsize=10)
+fig.savefig(ROOT/"divide.png",dpi=180)
