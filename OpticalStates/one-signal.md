@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 41M in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 41N in brief.
 
 ## The shortest way to see the difference
 
@@ -358,6 +358,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## A missing particle and its partner
 
 [See the calculation](six.md). Six orbitals suffice to test a source assumption. A free source scores at most half with four frames but can look perfect if we throw away trials.
+
+## A test with two counters
+
+[See the calculation](totals.md). The number lifted by the source and the fluctuations after mixing constrain each other. We can test free preparation with two totals if we keep every trial.
 
 ## Take stock
 

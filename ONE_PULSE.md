@@ -1401,6 +1401,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A missing particle and its partner](OpticalStates/six.md) · Six orbitals suffice to test a source assumption. A free source scores at most half with four frames but can look perfect if we throw away trials.
 
+## 277. A test with two counters
+
+[A test with two counters](OpticalStates/totals.md) · The number lifted by the source and the fluctuations after mixing constrain each other. We can test free preparation with two totals if we keep every trial.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
