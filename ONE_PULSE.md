@@ -901,6 +901,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Two identical quiet rates](OpticalStates/missing.md) can hide different pulses. One contains pairs and never singles. Divert a little of its light and a tap can announce the other member of the pair. A one-percent loss can seriously degrade this reference.
 
+## 152. A noisy ruler for a stretched wave
+
+[Move the reference at random](OpticalStates/ruler.md). The pulse that stays quiet most often depends on the whole distribution of reference positions. Under Gaussian shifts it is exactly the pulse predicted for an ideal stretch. Two fixed positions with the same spread pick a different pulse.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

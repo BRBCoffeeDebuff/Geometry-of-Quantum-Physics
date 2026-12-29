@@ -162,3 +162,11 @@ Run copies.py and copies_plot.py as in [Replay](#replay). Seed 362901, $10^{-8}$
 [Proof](missing-proof.md), [instrument](missing-check.md), [quiet integrals](missing-integral.csv), [loss](missing-loss.csv), [finite heralds](missing-herald.csv), [purity](missing-purity.csv), [false purity at large amplitude](missing-escape.csv). [Primary](missing-test.csv) needs 9,615 launches. [Reference correction](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b792dff) before testing. Next check whether a separate source is essential.
 
 Run missing.py and missing_plot.py as in [Replay](#replay). Deterministic at $10^{-8}$ absolute target. One hundred and six tables and eighteen figures replayed byte for byte.
+
+## 36S · Can a noisy reference select the pulse of a specified stretch?
+
+29 December 2026 UTC · [Source a8a2d88](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a8a2d88678e86dab4efdfa1ce26fd98978f591a3) · [Frozen comparison 84cc3ad](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/84cc3ad6d90c42d200e763379ba9acac86843372) · [Closest result and search log](ruler-protocol.md) · [Finding, derivation and test](ruler.md) · [Data](ruler-data.csv) · [Solver](ruler.py) · [Plot](ruler_plot.py)
+
+[Kernel proof and two-copy bound](ruler-proof.md), [measurement and error budget](ruler-check.md), [mesh](ruler-mesh.csv), [gain](ruler-curve.csv), [loss](ruler-loss.csv), [pairs](ruler-pairs.csv), [shared control](ruler-shared.csv). [Primary](ruler-test.csv) needs 3,279 launches. Next ask what would require optimality.
+
+Run ruler.py and ruler_plot.py as in [Replay](#replay). Seed 360519 only for the two-copy stress cases. Absolute target $10^{-8}$. One hundred and thirteen tables and nineteen figures replayed byte for byte.

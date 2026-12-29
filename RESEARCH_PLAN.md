@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 36S.** Return to unrestricted composition. Screen the sign of the generating polynomial for occurrences of the curved direction, including high-degree and many-copy tests. Determine what an activation would have to accomplish, or derive a weaker reproducible source from a clock operation whose assumptions can be tested separately. Keep the temporal distance and physical emission logically distinct.
+**Current assignment — Note 36T.** Screen whether reversible action on a wave and its phase reference can predict the optimal quiet score without assuming it. Start with a single stretch and weak wave probes. Challenge the result with a device that knows the input, hidden coordinates and an independently added random displacement. Require an explicit distinction between a coordinate change, a physically driven operation and a device preserving optical comparisons. Keep the unrestricted-copy question of 36Q open.
 
 ## Current assessment
 
@@ -302,8 +302,9 @@
 | [36P](OpticalStates/factors.md) | Can ordinary waves alone certify a multimode state? | Yes for known finite degree. An infinite table with a curved zero witness passes every single-input test while failing positivity. |
 | [36Q](OpticalStates/copies.md) | Can identical copies supply the missing test? | No fixed ceiling works for all tables. A counterexample may depend on that ceiling. Unlimited composition is open. |
 | [36R](OpticalStates/missing.md) | Which one-mode pulse supplies the missing test? | An absent first term with some light suffices. Every pure pulse other than an ordinary coherent wave qualifies after displacement. Loss can spoil it. |
-| [36S](#from-a-wave-to-a-detector-record) | Can the model supply its own reference? | Next |
-| [36T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [36S](OpticalStates/ruler.md) | Can a noisy reference select the pulse of a specified stretch? | One quiet rate certifies a centered squeezed pulse at its optimum. Two independent copies eliminate a constant offset. Saturation is a physical assumption. |
+| [36T](#from-a-wave-to-a-detector-record) | Can physical reversibility explain the optimal pulse? | Next |
+| [36U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1075,7 +1076,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 36R.** An absent term is enough even without a complete phase model. It can be inferred as a slope with on/off devices, though finite precision cannot establish equality. The optical state description still depends on a physical reference or another explicit promise.
 
-**Next assignment, 36S.** Return to unrestricted composition. Screen the sign of the generating polynomial for occurrences of the curved direction, including high-degree and many-copy tests. Determine what an activation would have to accomplish, or derive a weaker reproducible source from a clock operation whose assumptions can be tested separately. Keep the temporal distance and physical emission logically distinct.
+**Two hundred and thirty-second decision, 29 December 2026.** [36S](OpticalStates/ruler.md) uses the wave comparison kernel and a Gaussian choice of reference to certify the resource in 36R with one bit per launch. The two-copy version has an explicit distance bound. Equal variance with two discrete offsets selects a different pulse. No saturation law follows from merely labeling a clock.
+
+**Simplicity check after 36S.** The kernel comes from the single-mode comparison geometry. The chosen distribution of settings encodes the intended gain. One bit suffices for a useful diagnostic, while standard optical thermal decomposition gives the shorter proof. The optimizer still needs a physical preparation mechanism.
+
+**Next assignment, 36T.** Screen whether reversible action on a wave and its phase reference can predict the optimal quiet score without assuming it. Start with a single stretch and weak wave probes. Challenge the result with a device that knows the input, hidden coordinates and an independently added random displacement. Require an explicit distinction between a coordinate change, a physically driven operation and a device preserving optical comparisons. Keep the unrestricted-copy question of 36Q open.
 
 ## Define what light could minimize
 
@@ -1742,6 +1747,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[36Q · Repeating a test with more light](OpticalStates/copies.md)** No fixed number of independent copies rules out every invalid table by requiring valid detector probabilities in passive experiments. The example can depend on the allowed number.
 
 **[36R · A pulse with a missing first term](OpticalStates/missing.md)** Squeezed light can supply the reference needed to reconstruct multimode states. Randomizing its phase still works. This tells us what the instrument needs and leaves the physical origin of the pulse open.
+
+**[36S · A noisy ruler for a stretched wave](OpticalStates/ruler.md)** Randomly shifting a reference along one axis selects a unique pulse at the largest possible quiet probability. For a gain of two the maximum is 40%. Independent mixtures of ordinary waves stop at 34.30%.
 
 ## Decide what survives
 

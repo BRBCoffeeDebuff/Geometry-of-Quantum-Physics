@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · A clock, a wave and a detector](OpticalStates/route.md)** · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A pulse with a missing first term](OpticalStates/missing.md) Squeezed light can supply the reference needed to reconstruct multimode states. Randomizing its phase still works. This tells us what the instrument needs and leaves the physical origin of the pulse open.
+**Current finding** · [A noisy ruler for a stretched wave](OpticalStates/ruler.md) Randomly shifting a reference along one axis selects a unique pulse at the largest possible quiet probability. For a gain of two the maximum is 40%. Independent mixtures of ordinary waves stop at 34.30%.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -52,6 +52,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [36P · Can ordinary waves alone certify a multimode state?](OpticalStates/factors.md) | Yes for known finite degree. An infinite table with a curved zero witness passes every single-input test while failing positivity. |
 | [36Q · Can identical copies supply the missing test?](OpticalStates/copies.md) | No fixed ceiling works for all tables. A counterexample may depend on that ceiling. Unlimited composition is open. |
 | [36R · Which one-mode pulse supplies the missing test?](OpticalStates/missing.md) | An absent first term with some light suffices. Every pure pulse other than an ordinary coherent wave qualifies after displacement. Loss can spoil it. |
+| [36S · Can a noisy reference select the pulse of a specified stretch?](OpticalStates/ruler.md) | One quiet rate certifies a centered squeezed pulse at its optimum. Two independent copies eliminate a constant offset. Saturation is a physical assumption. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
