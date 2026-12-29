@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 39E.** Screen rare classical pulses of large action. Keep the same mean incident energy, allow arbitrary classical correlations of action and phase, and bound the probability of crossing half a step in 39D. State how a finite experiment could support the mean constraint, and what happens when it cannot.
+**Current assignment — Note 39F.** Screen mixtures of coherent light driving the quantized receiver. Keep the calibrated sweep, allow an arbitrary classical distribution of coherent amplitudes, and use exactly the same two records as 39E. Determine if the energy-monitor contrast separates a photon from that broader comparator. Compare the result to direct photon-number measurements and count the detector assumptions.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 39C](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 39E](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 39D |
+| Criterion | Assessment after 39E |
 |---|---|
-| Proof | [The control work](OpticalStates/smooth-proof.md) bounds how far a classical receiver can move under the weak sweep for every starting phase. A different sweep produces a continuous path from zero to one. |
-| Simplicity | The same parabola has a tangent at the starting point and a chord to a selected endpoint. The chord needs that endpoint as input. |
-| Measurable distinction | [At rest](OpticalStates/smooth-check.md) the specified classical model gives zero above a half step at strength 1/128. The standard quantum response is 49.10%. No data taken. |
+| Proof | [A first crossing](OpticalStates/bright-proof.md) requires at least 4.1259765625 energy units in the continuous model at the selected setting. A mean of one then allows at most 24.24% hits even with arbitrary phases. |
+| Simplicity | A tangent and a chord on one kinetic energy curve separate starting a continuous motion from matching a postulated step. The end of the chord remains an input. |
+| Measurable distinction | [The proposed two-arm test](OpticalStates/bright-check.md) compares receiver and high-energy flags. The classical difference cannot be positive in the ideal model. One photon gives 49.10 percentage points under conventional quantum mechanics. No data taken. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The classical comparison fixes the initial wave action. Next permit arbitrarily bright rare pulses while keeping their mean fixed.
+**Current limit.** A classical wave and a classical receiver were tested together. Next keep the quantum receiver and allow arbitrary mixtures of ordinary coherent waves.
 
 ## Progress
 
@@ -366,8 +366,9 @@
 | [39B](OpticalStates/chirp.md) | Can a linear sweep approach the best possible average over the whole band? | Yes in a long weak limit. The edges can stay far below the mean. Slightly widening the sweep gives the same optimum uniformly. Every finite pulse falls strictly short on average. |
 | [39C](OpticalStates/focus.md) | Does an efficient sweep also preserve the shape of a coherent packet? | No translation suffices in the long weak limit. Free evolution and a shift restore most of the mode. Opposite offsets expose a residual phase invisible to the resonant pair. |
 | [39D](OpticalStates/smooth.md) | Can a continuous classical exchange traverse the same step under the same sweep? | At rest the specified weak sweep confines every phase to less than an eighth of a step. The quantum prediction is 49.10% above half a step. A different pitch law gives a continuous path to one. |
-| [39E](#from-a-wave-to-a-detector-record) | Can rare bright pulses defeat the classical exclusion at fixed mean energy? | Next |
-| [39F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [39E](OpticalStates/bright.md) | Can rare bright pulses defeat the classical exclusion at fixed mean energy? | Some bright pulses succeed. A known mean of one bounds classical hits by 24.24%, versus 49.10% with one photon. Randomized energy monitoring can replace the mean premise. |
+| [39F](#from-a-wave-to-a-detector-record) | Does the monitor also separate one photon from mixtures of coherent light at a quantized receiver? | Next |
+| [39G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1398,7 +1399,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 39D.** One parabola explains the two matching conditions. The quantum model needs the step supplied in advance. A classical model tuned for continuous motion gives no quantization. The measured difference is between specified classical and quantum models.
 
-**Next assignment, 39E.** Screen rare classical pulses of large action. Keep the same mean incident energy, allow arbitrary classical correlations of action and phase, and bound the probability of crossing half a step in 39D. State how a finite experiment could support the mean constraint, and what happens when it cannot.
+**Two hundred and ninety-sixth decision, 29 December 2026.** [39E](OpticalStates/bright.md) bounds the classical energy needed on each successful launch. A rare 4.5-unit wave can reach the half-step test at a chosen phase. The necessary initial energy still caps the hit rate at 24.24% for a mean of one. A separate high-energy flag gives a bounded test without a mean assumption.
+
+**Simplicity check after 39E.** A first crossing and an energy budget replace an assumption about hidden phases or the source distribution. The bounded comparison also avoids certifying a mean from unbounded observations. The particular quantum interaction and a trustworthy readout are still inputs.
+
+**Next assignment, 39F.** Screen mixtures of coherent light driving the quantized receiver. Keep the calibrated sweep, allow an arbitrary classical distribution of coherent amplitudes, and use exactly the same two records as 39E. Determine if the energy-monitor contrast separates a photon from that broader comparator. Compare the result to direct photon-number measurements and count the detector assumptions.
 
 ## Define what light could minimize
 
@@ -2193,6 +2198,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[39C · The phase left by a sweep](OpticalStates/focus.md)** At strength 1/64 the predicted transfer rate is 48.31%. A second instrument looking for the original shape accepts 0.64% after the central shift and 47.43% after a quadratic phase correction. A small remaining angle reveals the next state.
 
 **[39D · A tangent and a chord](OpticalStates/smooth.md)** At rest the quantum response gives 49.10% above the half-step threshold. The same drive leaves every classical trajectory within an eighth of rest at fixed incident action. A changed drive can give any fraction.
+
+**[39E · What rare bright pulses can explain](OpticalStates/bright.md)** Arbitrary wave actions and phases give at most 24.24% classical hits if the mean action is one. With an independent energy monitor no mean estimate is needed. This is a conditional test against one classical mechanism, with no departure from quantum physics.
 
 ## Decide what survives
 

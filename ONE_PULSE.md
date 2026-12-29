@@ -1157,6 +1157,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Draw a tangent and a chord](OpticalStates/smooth.md) on the receiver's kinetic energy curve. To begin moving continuously from rest, a weak classical wave needs a different pitch from the one connecting zero and one directly. A classical receiver can still take one unit under a changed control, and stopping early gives any fraction.
 
+## 216. What rare bright pulses can explain
+
+[Let the source fluctuate](OpticalStates/bright.md). A few bright launches can move a continuous receiver. For this sweep each success requires more than four units of incoming wave energy. In the classical model a properly calibrated energy monitor on randomly diverted launches must therefore flag at least as often as the receiver. One photon can move the quantum receiver without setting off that high-energy flag.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

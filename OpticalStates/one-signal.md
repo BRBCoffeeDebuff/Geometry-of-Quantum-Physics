@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 39C in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 39E in brief.
 
 ## Draw one picture
 
@@ -55,6 +55,12 @@ Try changing the pitch during the pulse. [A second boundary calculation](band.md
 [A straight sweep of pitch](chirp.md) approaches that limit as the pulse gets longer. A receiver at the edge only sees half a crossing. At a budget giving 50% in the interior, the edge gets just 14.64%. Sweep a little beyond both ends to give every receiver the full passage. This is useful for designing a pulse. The boundary calculation starts with a specified quantum interaction.
 
 Now [ask for the same wave back](focus.md). In one worked example, out of a hundred launches about 48 give the right momentum change. After a simple shift fewer than one in a hundred gives the right shape as well. Allowing a calibrated period of free motion before a shift recovers about 47. A phase comparison of opposite starting momenta also reveals a small effect from a state the receiver almost never ends up in.
+
+## What actually needs a quantum?
+
+[Draw the energy curve](smooth.md) for a receiver at rest. A weak wave trying to start continuous motion must match the slope at the origin. A quantum exchange taking one whole step must match the line joining zero and one. These are different slopes. A control can pass through the second while staying far from the first. A different drive moves the classical receiver smoothly all the way to one, with any fraction available by stopping early.
+
+[Allow the incoming energy to vary](bright.md). For the original weak drive a continuous receiver can pass the half-step test only on launches with more than four units of incoming energy. An independent meter can check how often pulses that bright arrive. In the one-photon quantum calculation a single unit suffices on about half the launches. This is a proposed test of a particular classical receiver. Quantum mechanics already gives the second prediction.
 
 ## Take stock
 

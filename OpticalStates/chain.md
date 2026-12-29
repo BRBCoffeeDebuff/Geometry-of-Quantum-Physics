@@ -1,6 +1,6 @@
 # What the clock explains and what the detector adds
 
-[Short guide through 39C](one-signal.md) · [Project index](../README.md) · [The distance picture](route.md) · [Proofs, data and code](README.md) · [Live research plan](../RESEARCH_PLAN.md)
+[Short guide through 39E](one-signal.md) · [Project index](../README.md) · [The distance picture](route.md) · [Proofs, data and code](README.md) · [Live research plan](../RESEARCH_PLAN.md)
 
 **We have a geometric comparison of light signals and a conditional reconstruction of optical quantum mechanics. We still lack a physical explanation of why one detector takes one fixed amount of action.** Follow one pulse from its wave shape to a pair of receivers.
 
@@ -87,6 +87,8 @@ The sheet picture helps quantify the missing information. Allow an edge weight o
 **A transferred wave can lose its shape.** An [interference test](focus.md) recovers the phase after a sweep. A shift alone eventually fails to match the original coherent wave. Extra free evolution restores most of it. A small angle between opposite starting momenta detects an intermediate state invisible in the two-state prediction.
 
 **What if action flows continuously?** [The same energy graph](smooth.md) gives two matching conditions. The quantum exchange connects the ends of a chord. The classical receiver starts on the tangent. The program tuned for the chord can leave it nearly at rest. A different program takes it continuously from zero to one.
+
+**Brief bright launches can help, up to a point.** A [necessary energy](bright.md) for each classical hit limits how often a fluctuation can make a mark. A separate energy meter on randomly diverted launches tests this without an upper bound on the mean. The quantum response depends on the choice of receiver, too.
 
 ## The short route from a wave to two readings
 
@@ -190,4 +192,4 @@ There is also a [split-meter argument](split.md) for sharp and noisy receivers i
 2. The [classical routing model](../PhaseRouting/README.md) still permits rescaling and partial transfers at finite duration. The optical reconstruction uses additional statistical and composition assumptions. The pad test also needs a calibrated relation between phase shifts and energy.
 3. The account assumes there are definite records to compare. It leaves open how one stable record forms, how matter interacts and how propagation in spacetime arises.
 
-The [next investigation](../RESEARCH_PLAN.md) asks whether a classical ensemble with the same mean but rare bright pulses can evade this exclusion.
+The [next investigation](../RESEARCH_PLAN.md) asks whether the same monitor can separate a photon from mixtures of coherent light when both illuminate a quantized receiver.
