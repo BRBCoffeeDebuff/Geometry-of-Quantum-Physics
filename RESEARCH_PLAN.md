@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 37C.** Screen whether knowledge of the response to ordinary wave inputs alone can replace the full unknown-input shift law. Exchange independent displacement lotteries, examine injectivity of Gaussian smoothing and challenge pointwise recovery with rare exceptional settings. Include joints, possible continuity costs and the stability of any inference.
+**Current assignment — Note 37D.** Screen the stability of the recovered displacement law. Try a broad but finite random reference and a deliberately smoothed readout to control finite calibration errors without unstable deconvolution. Seek a bound or failure for the actual quiet probability. Distinguish known offsets, hidden control error and assumptions already implied by the one-mode scan. Test against a high-frequency adversary and ordinary quantum sensitivity.
 
 ## Current assessment
 
@@ -312,8 +312,9 @@
 | [36Z](OpticalStates/multi.md) | Can one finite multimode device supply the optical drive? | Yes with whole-scan displacement covariance, independent substitution, suitable passive access and an exact blank return. Active directions then share one transmission. Rare noise defeats a uniform inference from an approximate return. |
 | [37A](OpticalStates/oriented.md) | Can reversibility force the geometry of phase space? | For one mode, if the centered blank response changes. A reversible area change would force all available scans to be ordinary wave mixtures. An independent reference excludes reversed orientation. |
 | [37B](OpticalStates/pairing.md) | Does a reversible optical device preserve every phase pairing? | Yes for any finite number of modes with measured displacement covariance, substitution, a changed blank and joint control beside one spare. Slopes of silence for up to three forward uses and their reverses force the full form. |
-| [37C](#from-a-wave-to-a-detector-record) | Can tests on ordinary waves supply the displacement law? | Next |
-| [37D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [37C](OpticalStates/calibrate.md) | Can tests on ordinary waves supply the displacement law? | Yes with exact wave calibration, substitution and a compensated continuous random offset. One order of wave return then gives both inverses on unknown inputs. Exceptional labels can evade the bare inference. |
+| [37D](#from-a-wave-to-a-detector-record) | Can finite calibration error control predictions on unknown inputs? | Next |
+| [37E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1125,7 +1126,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 37B.** The same operational argument now handles one or many modes. It removes the need to posit a symplectic matrix but presumes exact action on all available displaced inputs. Standard quantum optics is shorter once the commutation relations are given.
 
-**Next assignment, 37C.** Screen whether knowledge of the response to ordinary wave inputs alone can replace the full unknown-input shift law. Exchange independent displacement lotteries, examine injectivity of Gaussian smoothing and challenge pointwise recovery with rare exceptional settings. Include joints, possible continuity costs and the stability of any inference.
+**Two hundred and forty-second decision, 29 December 2026.** [37C](OpticalStates/calibrate.md) uses the density of Gaussian translates and displacement lotteries to replace covariance on every unknown by calibration on ordinary waves. The compensated procedure is exact on every available scan. A restricted atom-permuting machine shows why almost everywhere needs care. The stronger preparation and countable-mixture route gives the raw result on finite-mean inputs.
+
+**Simplicity check after 37C.** Exact calibration on ordinary waves and one direction of return can replace stronger assumptions on all unknown inputs for the compensated setup. The remaining requirement of exact continuous calibration makes the stability question central.
+
+**Next assignment, 37D.** Screen the stability of the recovered displacement law. Try a broad but finite random reference and a deliberately smoothed readout to control finite calibration errors without unstable deconvolution. Seek a bound or failure for the actual quiet probability. Distinguish known offsets, hidden control error and assumptions already implied by the one-mode scan. Test against a high-frequency adversary and ordinary quantum sensitivity.
 
 ## Define what light could minimize
 
@@ -1812,6 +1817,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[37A · The size and direction of a loop](OpticalStates/oriented.md)** For one optical mode, exact reversibility on measured distributions and a changed empty response force area preservation. Using the device beside an independent reference also forces the orientation. An ordinary wave relabeling defeats the conclusion without the response condition.
 
 **[37B · What a spare mode can tell us](OpticalStates/pairing.md)** A maximum of silence cannot have a slope. Using that fact beside one spare mode forces a reversible device with a changed blank to preserve every phase pairing under explicit scan laws. Total volume alone misses the restriction.
+
+**[37C · Borrow a reference, then return it](OpticalStates/calibrate.md)** Random displacement and compensation recover a rule for unknown inputs from ordinary-wave calibration and exact exchangeability. A discrete grid can hide a point exception. The error of direct inversion can be large.
 
 ## Decide what survives
 

@@ -941,6 +941,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [An empty spare arm](OpticalStates/pairing.md) lets us test the relations between many tones. A slope of silence at a perfect return would require a probability above one on one side. With measured shift and reversal laws this forces preservation of the sum of signed areas even when tones mix.
 
+## 162. Borrow a reference, then return it
+
+[Add a small random wave and subtract its calibrated contribution](OpticalStates/calibrate.md). With exact mixture rules this can replace an assumption about how a machine treats every unknown pulse. A finite displacement grid can still hit or miss a special setting.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

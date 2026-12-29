@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What the clock explains and what the detector adds](OpticalStates/chain.md)** · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [What a spare mode can tell us](OpticalStates/pairing.md) A maximum of silence cannot have a slope. Using that fact beside one spare mode forces a reversible device with a changed blank to preserve every phase pairing under explicit scan laws. Total volume alone misses the restriction.
+**Current finding** · [Borrow a reference, then return it](OpticalStates/calibrate.md) Random displacement and compensation recover a rule for unknown inputs from ordinary-wave calibration and exact exchangeability. A discrete grid can hide a point exception. The error of direct inversion can be large.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -62,6 +62,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [36Z · Can one finite multimode device supply the optical drive?](OpticalStates/multi.md) | Yes with whole-scan displacement covariance, independent substitution, suitable passive access and an exact blank return. Active directions then share one transmission. Rare noise defeats a uniform inference from an approximate return. |
 | [37A · Can reversibility force the geometry of phase space?](OpticalStates/oriented.md) | For one mode, if the centered blank response changes. A reversible area change would force all available scans to be ordinary wave mixtures. An independent reference excludes reversed orientation. |
 | [37B · Does a reversible optical device preserve every phase pairing?](OpticalStates/pairing.md) | Yes for any finite number of modes with measured displacement covariance, substitution, a changed blank and joint control beside one spare. Slopes of silence for up to three forward uses and their reverses force the full form. |
+| [37C · Can tests on ordinary waves supply the displacement law?](OpticalStates/calibrate.md) | Yes with exact wave calibration, substitution and a compensated continuous random offset. One order of wave return then gives both inverses on unknown inputs. Exceptional labels can evade the bare inference. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

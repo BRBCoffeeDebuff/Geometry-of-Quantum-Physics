@@ -242,3 +242,11 @@ Run oriented.py and oriented_plot.py as in [Replay](#replay). Deterministic $10^
 [Derivation](pairing-proof.md), [apparatus and audit](pairing-check.md), [circuits](pairing-words.csv), [step refinement](pairing-step.csv), [mixed bases](pairing-random.csv), [earlier failure](pairing-tap.csv). [Primary](pairing-test.csv) compares the active circuit with bypass. Next question the shift law on unknown inputs.
 
 Run pairing.py and pairing_plot.py as in [Replay](#replay). Seed 3702 and $10^{-8}$ slope tolerance. Clean replay matched 162 tables and 28 figures byte for byte.
+
+## 37C · Can tests on ordinary waves supply the displacement law?
+
+29 December 2026 UTC · [Source a0d39a1](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a0d39a15101471b0c8f8da16bb7ca22e0a75b67d) · [Frozen comparison dd3e4cd](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/dd3e4cd5fcbe7833ec9f4839d83a18651ebbfee4) · [Closest result and search log](calibrate-protocol.md) · [Finding, derivation and test](calibrate.md) · [Data](calibrate-data.csv) · [Solver](calibrate.py) · [Plot](calibrate_plot.py)
+
+[Proof and restricted counterexample](calibrate-proof.md), [apparatus](calibrate-check.md), [number cutoff](calibrate-cut.csv), [null settings](calibrate-null.csv), [smoothing](calibrate-blur.csv). [Primary](calibrate-test.csv) compares two controllers at half transmission. Next test finite-error stability.
+
+Run calibrate.py and calibrate_plot.py as in [Replay](#replay). Deterministic $10^{-8}$ absolute tolerance on the optical comparisons. Replay matched 167 tables and 29 figures byte for byte.
