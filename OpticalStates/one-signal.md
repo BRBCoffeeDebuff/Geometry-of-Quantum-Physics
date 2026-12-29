@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 40D in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 40E in brief.
 
 ## Draw one picture
 
@@ -157,6 +157,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## How little energy can the meter add?
 
 [See the calculation](faint.md). Turn the coupling down while listening to faster variations. In the limit the meter can do as well to leading order as any local meter, although both succeed very rarely. Counting all attempts makes the energy cost per success diverge.
+
+## A loop that favors photons over blanks
+
+[See the calculation](paircost.md). Follow two weights as a point around a loop. The stretch of the filling stays fixed under reflection while the signed area changes sign. That can turn a signal that favors the photon into a signal that mostly leaves light behind.
 
 ## Take stock
 

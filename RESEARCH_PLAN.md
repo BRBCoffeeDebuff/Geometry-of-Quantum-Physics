@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 40E.** Screen a sharp coefficient for weak probes when the energy allowance is comparable to the blank rate. Test whether the entire meter can be reduced to the geometry of two real waveforms. Compare this cost with a fixed payment and account for what the meter leaves unexplained.
+**Current assignment — Note 40F.** Screen exact implementation of the prescribed pushes by a closed controller with conserved total action in a calibrated optical mode. Compare the full family of number inputs with a finite range, bound the required reservoir and distinguish approximating a number histogram from a coherent detector operation.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 40D](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 40E](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 40D |
+| Criterion | Assessment after 40E |
 |---|---|
-| Proof | [Two simultaneous limits](OpticalStates/faint-proof.md) give a sharp leading success law for the cubic photon. Added energy per launch may vanish, while cost per success diverges. |
-| Simplicity | Adjusting both wave shape and meter strength separates frequency from line energy. The result uses conventional quantum mechanics. |
-| Measurable distinction | [The finite ceiling](OpticalStates/faint-check.md) tests a restricted coupling with independently calibrated energy. No new empirical data or deviation from standard predictions. |
+| Proof | [Two real waveforms](OpticalStates/paircost-proof.md) suffice in the weak limit under matched energy and blank constraints. With ratio 0.01 the best joint probability per energy tends to 0.156455 for the cubic input. |
+| Simplicity | [An oriented loop](OpticalStates/paircost-loop.png) makes the reduction in blank response visible as a cancellation of stretching and twice signed area. The auxiliary filling is determined by the histories. |
+| Measurable distinction | [An all-strength test](OpticalStates/paircost-check.md) can exclude commuting field readings. It agrees with ordinary quantum optics. No experimental data. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** With energy allowance comparable to the blank allowance, only the order of the best success probability is known.
+**Current limit.** The controller that powers a displacement is still prescribed. The coefficient concerns disturbance of the wave and does not imply a detector payment.
 
 ## Progress
 
@@ -392,8 +392,9 @@
 | [40B](OpticalStates/drive.md) | Can the local pointer dynamics implement the removal operation? | One simultaneous displacement implements the exact operator at efficiency at most 1/(2π). Relaxing the requirement on higher levels lets the fixed smooth pair reach 7.41% joint success in a finite design. |
 | [40C](OpticalStates/adjust.md) | What does the pointer restriction cost after retuning? | A finite design reaches 11.08% joint success under an 11.37% ceiling at one blank signal per 10,000. Retuning restores the leading small-blank law. |
 | [40D](OpticalStates/faint.md) | How little energy can the meter add? | Under a fixed positive energy cap even a bounded range of controls matches the leading small-blank law. Energy per success still diverges. |
-| [40E](#from-a-wave-to-a-detector-record) | How much success can a fixed budget per success buy? | Next |
-| [40F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [40E](OpticalStates/paircost.md) | Can one loop describe a whole bank of probes? | Two real time weights give the sharp weak limit. Stretching minus twice signed area gives the leading blank rate of their interference measurement. |
+| [40F](#from-a-wave-to-a-detector-record) | Can a closed controller pay for the prescribed push? | Next |
+| [40G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1530,7 +1531,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 40D.** A single inequality for the derivative of a wave bounds backaction at all frequencies. The controls and the selective measurement remain assumptions.
 
-**Next assignment, 40E.** Screen a sharp coefficient for weak probes when the energy allowance is comparable to the blank rate. Test whether the entire meter can be reduced to the geometry of two real waveforms. Compare this cost with a fixed payment and account for what the meter leaves unexplained.
+**Three hundred and twenty-second decision, 29 December 2026.** [40E](OpticalStates/paircost.md) reduces the weak limit of an entire bank of probes to one loop of two real histories. The direction around it controls blank noise. A verified coefficient and a finite test separate this mechanism from any commuting field readout.
+
+**Simplicity check after 40E.** The boundary picture makes the sign of the interference visible. Direct quantum optics gives the same result with one complex amplitude. The two real waveforms replace an arbitrary bank only for this question and limit.
+
+**Next assignment, 40F.** Screen exact implementation of the prescribed pushes by a closed controller with conserved total action in a calibrated optical mode. Compare the full family of number inputs with a finite range, bound the required reservoir and distinguish approximating a number histogram from a coherent detector operation.
 
 ## Define what light could minimize
 
@@ -2377,6 +2382,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[40C · Retune the meter under a blank budget](OpticalStates/adjust.md)** At one false signal per 10,000 the fixed smooth design reaches 7.41% joint success. Retuning gives 10.79% and changing the exponent gives 11.08%. The upper limit on a single push is 11.37%.
 
 **[40D · How little energy can the meter add?](OpticalStates/faint.md)** Energy per launch can tend to zero while the leading joint rate survives. The cost of all attempts divided by successes must diverge.
+
+**[40E · A loop that favors photons over blanks](OpticalStates/paircost.md)** Two real weights attain the weak limit of any number of these probes. An ordinary harmonic filling gives the leading blank rate after subtracting twice the loop area.
 
 ## Decide what survives
 

@@ -55,3 +55,14 @@ Check both orientations at the primary setting using an independent conformal ch
 12 site:arxiv.org levitons minimal excitation Lorentzian pulses analytic in half plane negative frequency particle hole excitation loop phase area excess noise optimization
 12 site:arxiv.org quantum pumps harmonic extension dissipative area noise optimal minimal holes adiabatic pumping conformal driven charge Makhlin Mirlin
 ~~~
+
+
+## Scope of the commuting control
+
+Checked the broader row-norm argument against [quantum channels, §II](https://arxiv.org/pdf/1012.4685#page=2) and the [local click tradeoff](https://arxiv.org/pdf/2601.10354#page=1). The elementary equality of the two squared norms for a normal Kraus operator is standard. A normal **selected** operation is a stronger restriction than a unital channel after averaging outcomes. Compare the former with the particular joint record, without claiming a witness against all unital channels.
+~~~text
+13 site:arxiv.org normal Kraus operator unital quantum instruments transition probabilities doubly stochastic channels row sums detailed balance subunital vacuum return yes probability
+13 site:arxiv.org commuting Kraus operators photon absorption number transition probability normal operator vacuum dark count detector commutator non demolition
+14 site:arxiv.org commutative measurement algebra Reeh Schlieder vacuum signal noise inequality commuting local measurement field transition probability selfadjoint operator one particle dark count click
+14 site:arxiv.org qubit transition probabilities nonunital witness unital quantum channel equal transition probabilities detailed balance reversible
+~~~
