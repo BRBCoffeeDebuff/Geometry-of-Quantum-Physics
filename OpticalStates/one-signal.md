@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 42P in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 42Q in brief.
 
 [Can the same surface describe a light pulse and an empty channel?](surface-and-vacuum.md) traces the latest result from a missing sign to two possible laws for the same blank power.
 
@@ -480,6 +480,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## A pair of times changes the answer
 
 [See the calculation](chords.md). Two endpoints can carry opposite contributions. The resulting model passes the reflection test but has extra information when readings use the same instant twice.
+
+## Would the extra field carry heat?
+
+[See the calculation](heatports.md). Heat can identify an extra fully connected channel. The receiver cannot identify an exactly uncoupled one.
 
 ## Take stock
 

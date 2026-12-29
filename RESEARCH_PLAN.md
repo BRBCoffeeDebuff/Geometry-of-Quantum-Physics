@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 42Q.** Screen mode multiplicity, thermodynamics and observable algebras. Would the extra component of the pair construction have to carry measurable energy in a one-direction channel? Compare the cyclic space of separated readings with the full reflected space. Identify which identification of the physical Hamiltonian and of accessible controls is needed before using heat transport as a test.
+**Current assignment — Note 42R.** Screen the quantum characteristic-function test. Can the non-Gaussian law of boundary pairs describe actual linear quadrature readings of even one canonical current with the measured vacuum covariance? Seek a finite inequality with explicit robustness to losses and imperfect time windows.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 42P](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 42Q](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 42P |
+| Criterion | Assessment after 42Q |
 |---|---|
-| Proof | [Invariant pairs](OpticalStates/chords-proof.md) give a non-Gaussian boundary law with the correct covariance, positive reflection and identical separated moments. |
-| Simplicity | The simple surface argument needs independent patches. The pair counterexample separates an auxiliary probability law from the physically observed field. |
-| Measurable distinction | [One gate](OpticalStates/chords-check.md) distinguishes engineered noises. The usual local chiral quantum field still predicts its Gaussian vacuum. |
+| Proof | [Heat comparison](OpticalStates/heatports-proof.md) separates a translation mode from a physical channel. A dark mode is invisible even under feedback. |
+| Simplicity | Temperature and contact rank are independent physical inputs. Conventional transport is the shorter calculation. |
+| Measurable distinction | [Mode test](OpticalStates/heatports-check.md) predicts 38.4% versus 30.8% quiet packets. Classical noise with Poisson detection agrees. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The boundary geometry leaves open which degrees of freedom are physical. Noise normalization, matter coupling and individual outcomes remain open.
+**Current limit.** The reflected space does not determine which contacts exist or which auxiliary readings represent real quantum measurements.
 
 ## Progress
 
@@ -456,8 +456,9 @@
 | [42N](OpticalStates/bulknoise.md) | Can conformally invariant random arrows on the surface produce the free vacuum? | The construction matches covariance and clusters. It fails reflection positivity at every finite arrow density. Among the stated local slope laws with finite fourth moments only Gaussian noise survives. |
 | [42O](OpticalStates/raretails.md) | Can heavy tails evade the Gaussian selection rule? | No for the specified independent surface noise. Bounded cosines of two probes with different cancellation orders suffice under finite variance. |
 | [42P](OpticalStates/chords.md) | Without independent surface patches, is the real boundary law unique? | No. Invariant opposite endpoint pairs pass reflection and match every separated current moment. The full reflected space has an extra free component. |
-| [42Q](#from-a-wave-to-a-detector-record) | Must the extra component carry energy? | Next |
-| [42R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [42Q](OpticalStates/heatports.md) | Does a second mathematical field imply twice the measured heat? | Only with two equilibrated open contacts and the assumed energy law. Current-only instruments are exactly blind to the extra uncoupled field. |
+| [42R](#from-a-wave-to-a-detector-record) | Can the pair law be read as a physical current? | Next |
+| [42S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1857,7 +1858,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 42P.** The boundary formulation alone admits extra information at coincident times. Specifying the local quantum field is a stronger premise.
 
-**Next assignment, 42Q.** Screen mode multiplicity, thermodynamics and observable algebras. Would the extra component of the pair construction have to carry measurable energy in a one-direction channel? Compare the cyclic space of separated readings with the full reflected space. Identify which identification of the physical Hamiltonian and of accessible controls is needed before using heat transport as a test.
+**Three hundred and eighty-sixth decision, 29 December 2026.** [42Q](OpticalStates/heatports.md) distinguishes an extra translation generator from a measured channel and compares equal-power noise laws.
+
+**Simplicity check after 42Q.** Standard heat transport gives the answer once coupling is specified. The pair picture supplies no new contact law.
+
+**Next assignment, 42R.** Screen the quantum characteristic-function test. Can the non-Gaussian law of boundary pairs describe actual linear quadrature readings of even one canonical current with the measured vacuum covariance? Seek a finite inequality with explicit robustness to losses and imperfect time windows.
 
 ## Define what light could minimize
 
@@ -2832,6 +2837,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[42O · A bounded test for very rare jumps](OpticalStates/raretails.md)** Even jumps with infinite fourth moment fail positive reflection for the independent local slope model. Finite variance suffices.
 
 **[42P · A pair of times changes the answer](OpticalStates/chords.md)** Opposite endpoint pairs pass positive reflection and every separated current test. Their full stochastic law differs. No modified local quantum outcome follows.
+
+**[42Q · Would the extra field carry heat?](OpticalStates/heatports.md)** One or two fully connected modes give different heat. An uncoupled mode evades every test on the visible field alone.
 
 ## Decide what survives
 

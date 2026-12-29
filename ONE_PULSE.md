@@ -1517,6 +1517,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A pair of times changes the answer](OpticalStates/chords.md) · Two endpoints can carry opposite contributions. The resulting model passes the reflection test but has extra information when readings use the same instant twice.
 
+## 306. Would the extra field carry heat?
+
+[Would the extra field carry heat?](OpticalStates/heatports.md) · Heat can identify an extra fully connected channel. The receiver cannot identify an exactly uncoupled one.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
