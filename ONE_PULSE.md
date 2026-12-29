@@ -1341,6 +1341,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A grid of charges](OpticalStates/chargeplane.md) · A square grid allows quarter turns. A triangular one allows sixth turns. Neither allows 30°. Two observed waves can nevertheless turn by 30° if they are special combinations of twelve underlying waves.
 
+## 262. One transfer at minimum energy
+
+[One transfer at minimum energy](OpticalStates/chargecost.md) · A double needs a second vacancy lower on the ladder. At a mean of one transfer, mixing doubles with blanks costs more energy than transferring one every time.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

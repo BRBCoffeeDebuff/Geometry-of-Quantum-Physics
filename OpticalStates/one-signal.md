@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 40X in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 40Y in brief.
 
 ## Can a signal divide?
 
@@ -261,6 +261,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## A grid of charges
 
 [See the calculation](chargeplane.md). A square grid allows quarter turns. A triangular one allows sixth turns. Neither allows 30°. Two observed waves can nevertheless turn by 30° if they are special combinations of twelve underlying waves.
+
+## One transfer at minimum energy
+
+[See the calculation](chargecost.md). A double needs a second vacancy lower on the ladder. At a mean of one transfer, mixing doubles with blanks costs more energy than transferring one every time.
 
 ## Take stock
 

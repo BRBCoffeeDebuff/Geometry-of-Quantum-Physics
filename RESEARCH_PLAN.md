@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 40Y.** Screen charged rather than neutral current excitations. Check whether they admit exact mixing and an integer transfer. Compare the cost and statistics of repeated excitation in a specified temporal mode.
+**Current assignment — Note 40Z.** Replace the imposed integer mean by a requirement to distinguish a signal from the filled reference. Classify all optimal directions and check stability, multiple sources and what a receiver alone can see.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 40X](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 40Y](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 40X |
+| Criterion | Assessment after 40Y |
 |---|---|
-| Proof | [A sharp bound](OpticalStates/chargeplane-proof.md) limits the two-current reference test at 30° to 75% in any rank-two even lattice algebra with the stated symmetry. |
-| Simplicity | A rotation of graph paper misses most grid points. In two dimensions the same restriction even limits leakage through degenerate charged states. |
-| Measurable distinction | [Reference test](OpticalStates/chargeplane-check.md) compares two conventional field models. Extra axes evade it and separate powers can be misleading. |
+| Proof | [An energy gap](OpticalStates/chargecost-proof.md) forces a single transfer at fixed mean one from one filled source. An excess of 1% allows at most 2% outside the target subspace. |
+| Simplicity | The cost of removing the second particle is the shortest explanation. The time geometry gives a drive achieving the minimum. |
+| Measurable distinction | [Two matched drives](OpticalStates/chargecost-check.md) yield 0% versus 25% multiple receiver particles at the same mean energy and harmonic cost. Both predictions use ordinary fermion physics. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Compact charges are added structure. They still leave the action unit and the physical readout open.
+**Current limit.** A charge transfer costs energy at both source and receiver. The common action unit and the choice of mean remain assumptions.
 
 ## Progress
 
@@ -412,8 +412,9 @@
 | [40V](OpticalStates/visible.md) | Can both counters see the split? | A spectral energy sum and a bound on single high-frequency remnants give at least 66.77% of trials with two visible quanta at a 2% cutoff. |
 | [40W](OpticalStates/timedpair.md) | Can the counters stop listening? | An independently timed tapered pulse and two passive filters leave a 17.45% two-counter floor under the octave model. |
 | [40X](OpticalStates/chargeplane.md) | Would a grid of charges let a splitter turn freely? | For two neutral currents in a rank-two lattice algebra, the best unconditional agreement with a 30° turn is 75% even with enhanced symmetry. |
-| [40Y](#from-a-wave-to-a-detector-record) | Can two charged signals mix freely and still behave like ordinary light? | Next |
-| [40Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [40Y](OpticalStates/chargecost.md) | When does the shortest charged drive deliver one? | At mean transfer one from a single filled ladder, least drive energy forces one transfer. Excess energy bounds errors. A second source breaks certainty. |
+| [40Z](#from-a-wave-to-a-detector-record) | Can distinguishability replace the assumed mean transfer? | Next |
+| [41A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1630,7 +1631,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 40X.** The grid rule adds a charge lattice, calibrated axes and a full algebra symmetry.
 
-**Next assignment, 40Y.** Screen charged rather than neutral current excitations. Check whether they admit exact mixing and an integer transfer. Compare the cost and statistics of repeated excitation in a specified temporal mode.
+**Three hundred and forty-second decision, 29 December 2026.** [40Y](OpticalStates/chargecost.md) obtains a single transfer and unrestricted port rotation for charged signals at a conditional energy minimum. The charge unit, filled edge, mean and optimization are inputs.
+
+**Simplicity check after 40Y.** A second vacancy costs more than the first. The circle describes the drive and the ladder explains the records. The calibrated unit and the selected mean remain separate inputs.
+
+**Next assignment, 40Z.** Replace the imposed integer mean by a requirement to distinguish a signal from the filled reference. Classify all optimal directions and check stability, multiple sources and what a receiver alone can see.
 
 ## Define what light could minimize
 
@@ -2517,6 +2522,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[40W · A finite listening time](OpticalStates/timedpair.md)** One derivative bound controls lost coincidences. A delayed pulse defeats a test based on spectral intensities alone.
 
 **[40X · A grid of charges](OpticalStates/chargeplane.md)** A compact two-current model has a sharp 75% ceiling for a 30° rotation test. A permutation of twelve hidden axes can imitate the target exactly.
+
+**[40Y · One transfer at minimum energy](OpticalStates/chargecost.md)** A single filled source and a minimum-energy drive turn a calibrated mean of one into one transfer on every ideal trial. The output direction stays free.
 
 ## Decide what survives
 
