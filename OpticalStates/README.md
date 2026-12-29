@@ -2,7 +2,7 @@
 
 **[The current argument and its limits](chain.md)** · [Phase areas](pairing.md) · [Calibration](calibrate.md) · [Energy and destination](ports.md) · [What exits](outgoing.md) · [What is stored](local.md) · [The energy counterexample](forms.md) · [The distance picture](route.md) · [The clock sequence](isolate.md) · [The two-pass experiment](multi.md) · [Six-port experiment](rays.md) · [How the reference detector acquires numbers](../OutcomeGeometry/passive.md) · [Research plan](../RESEARCH_PLAN.md) · [Project index](../README.md)
 
-**[An early reading](meter.md)** · [An independent clock](ticks.md) · [Two times on one beam](windows.md) · [When vacuum calibration matters](anchor.md) · [The optimum binary response](binary.md) · [A gate and a memory](memory.md) · [The energy limit](budget.md) · [The cost of two templates](filters.md) · [The blank probability fails](blank.md) · [A finite-energy test pair](partner.md) · [The sharp early limit](earliest.md) · [Two visible readings](spiral.md) · [Limits of finite memory](poles.md)
+**[A bit and a payment](payment.md)** · [An early reading](meter.md) · [An independent clock](ticks.md) · [Two times on one beam](windows.md) · [When vacuum calibration matters](anchor.md) · [The optimum binary response](binary.md) · [A gate and a memory](memory.md) · [The energy limit](budget.md) · [The cost of two templates](filters.md) · [The blank probability fails](blank.md) · [A finite-energy test pair](partner.md) · [The sharp early limit](earliest.md) · [Two visible readings](spiral.md) · [Limits of finite memory](poles.md)
 
 **[Four sides of a square](gated.md)** · [The timing price of a full phase](deadline.md) · [Turning simultaneous memories](mixer.md) · [A moving cut](cut.md) · [Recovering phase from separated pulses](turning.md) · [Joining two parts of the sheet](seam.md)
 
@@ -528,3 +528,11 @@ Run ticks.py and ticks_plot.py as in [Replay](#replay). Resolved spectral identi
 [Proof](meter-proof.md), [memory and work](meter-cost.md), [experimental design](meter-check.md), [power balance](meter-line.csv), [finite width](meter-width.csv), [wave equation](meter-wave.csv), [clock cuts](meter-clock.csv), [curves](meter-curve.csv), [sample size](meter-test.csv). Next distinguish occupation per attempt from occupation per signal.
 
 Run meter.py and meter_plot.py as in [Replay](#replay). Resolved endpoint checks to $10^{-8}$, separate finite-size and mesh errors. Replay matched 360 tables and 63 figures byte for byte.
+
+## 38L · Does the calibrated bit require a single outgoing excitation or even fix the mean cost?
+
+29 December 2026 UTC · [Source 2a3cb08](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/2a3cb085606b1a2e89f6a1ae01d031e460f16204) · [Frozen comparison 29b24f3](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/29b24f3c15678378d0f87577e8c004f6436cd5bc) · [Closest result and search log](payment-protocol.md) · [Finding, derivation and test](payment.md) · [Data](payment-data.csv) · [Solver](payment.py) · [Plot](payment_plot.py)
+
+[Proof](payment-proof.md), [experiment](payment-check.md), [bounds](payment-bounds.csv), [phase](payment-phase.csv), [truncation](payment-grid.csv), [alternatives](payment-alternatives.csv), [registered counts](payment-observed.csv), [sample size](payment-test.csv). Next release the calibration.
+
+Run payment.py and payment_plot.py as in [Replay](#replay). Resolved probabilities within $10^{-9}$, separate occupation tail errors. Replay matched 367 tables and 64 figures byte for byte.

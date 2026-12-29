@@ -1081,6 +1081,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Two probes can listen at the same time](OpticalStates/meter.md). The area drawn by their moving weights determines how strongly one moves the other. The independent clock cancels that area and the separate overlap of their interior slopes. The return of a probe to its ground state still has to be measured.
 
+## 197. A bit does not fix a payment
+
+[Keep the bit probabilities and change a phase](OpticalStates/payment.md). The least costly wave update need not be unique. Reversing the sign across a zero of the signal amplitude turns an even output into an odd one. The chance of exactly one matched excitation on signals rises from zero to 96.60% without changing the mean occupation.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

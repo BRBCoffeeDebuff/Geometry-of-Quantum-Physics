@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 38L.** Screen the connection between the probability of a signal and an individual unit of action. Keep the exact single-quadrature blank law. Derive the outgoing mode counts on vacuum conditional on the probe test. Try a general nondemolition instrument, bound its energy cost and test whether one excitation per signal can follow. Track which conditions a counterexample drops.
+**Current assignment — Note 38M.** Screen whether changing the entire binary calibration can make exactly one excitation certain on signals while preserving the quadrature. Fix the vacuum signal rate. Find the sharp one-excitation fraction and examine its energetic attainability. Check approximate preservation and identify a test using actual quadrature data.
 
 ## Current assessment
 
 **A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 38K |
+| Criterion | Assessment after 38L |
 |---|---|
-| Proof | [A bank of line probes](OpticalStates/meter-proof.md) implements the ideal clock bits on any finite list as a limit. A normalized [translation probe](OpticalStates/meter-cost.md) adds at least half a unit of mean occupation on vacuum. |
-| Simplicity | A signed boundary area measures disturbance and an interior overlap measures shared noise. Ordinary optics gives the same predictions. A controlled oscillator and a ground projection per tick are additional inputs. |
-| Measurable distinction | [A second probe](OpticalStates/meter-check.md) can lower the first return by 3.51 percentage points when their couplings overlap. Coupling only after the first deadline leaves it unchanged. No lab results or departures from standard theory. |
+| Proof | [A line probe](OpticalStates/meter-proof.md) realizes a calibrated bit in a limit. Preserving the measured quadrature gives a sharp [96.60% ceiling](OpticalStates/payment-proof.md) on one matched excitation given a signal for that calibration. |
+| Simplicity | The speed of a pair of amplitudes fixes a least mean occupation. Their relative phase across a zero still changes the number statistics. Ordinary measurement theory gives the same result. |
+| Measurable distinction | For [one calibrated count model](OpticalStates/payment-check.md), signal plus multiple counts occurs on 6.21% of all launches versus .0234% for an imposed replacement. These are different instruments within quantum mechanics. No new lab data. |
 | End-to-end explanation | Open. Ideal weak preparation requires ever more launches. It still presupposes a flag, a shared probability geometry and actual records. The universal action scale, irreversible selection, interactions of matter and physical spacetime dynamics remain unexplained. |
 
-**Current limit.** The controls pay for a mean disturbance. A mean need not say what was transferred on any particular trial. Next test the link between the outgoing mode and the probe bit.
+**Current limit.** A common reporting law and even a common minimum cost do not select an individual outgoing action. Next relax the reporting law. A fixed deposit inside a detector would still need a separate account.
 
 ## Progress
 
@@ -347,8 +347,9 @@
 | [38I](OpticalStates/windows.md) | Can two disjoint times supply independent registrations on a single field? | Sometimes for one chosen delay. At unbounded delays, exact independence on vacuum forces a fixed bounded local meter to be uninformative under the specified chiral assumptions. |
 | [38J](OpticalStates/ticks.md) | Can a clock sample independent readings by keeping the past? | Yes for an ideal family of quadratures. Exact independence at each tick excludes exponentially short memory in the stated norm. The lowest mean frequency is approached, never reached. |
 | [38K](OpticalStates/meter.md) | Can an actual meter release the independent readings at each tick? | A controlled line and separate probes give the desired finite list as a limit. The signed area measures probe disturbance. An ideal ground test supplies the binary decision. |
-| [38L](#from-a-wave-to-a-detector-record) | Does the calibrated bit require a single outgoing excitation or even fix the mean cost? | Next |
-| [38M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [38L](OpticalStates/payment.md) | Does the calibrated bit require a single outgoing excitation or even fix the mean cost? | No. Preserving the measured quadrature limits the one-excitation fraction on signals to 96.60%. Two equally cheap phase choices reach this ceiling and zero respectively. |
+| [38M](#from-a-wave-to-a-detector-record) | Could a different calibration give exactly one outgoing excitation per signal? | Next |
+| [38N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1300,7 +1301,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 38K.** One boundary area and one interior overlap suffice for two ideal vacuum probes. Linear wave mechanics gives the same response. Ordinary quantum optics gives the probabilities. Separate meters, switch controls and the ground test add physical assumptions, with no derivation of a definite result.
 
-**Next assignment, 38L.** Screen the connection between the probability of a signal and an individual unit of action. Keep the exact single-quadrature blank law. Derive the outgoing mode counts on vacuum conditional on the probe test. Try a general nondemolition instrument, bound its energy cost and test whether one excitation per signal can follow. Track which conditions a counterexample drops.
+**Two hundred and seventy-seventh decision, 29 December 2026.** [38L](OpticalStates/payment.md) separates the bit from the action left in the outgoing wave. A linear probe gives one matched excitation on 60.36% of its signals. Among arbitrary quadrature-preserving instruments the minimum mean occupation is .40309. Opposite field parities can attain it with identical bit probabilities.
+
+**Simplicity check after 38L.** The speed of a two-component amplitude gives a minimum occupation. It leaves a phase undetermined at a zero. Conventional quantum instruments make the ambiguity explicit. The action in the outgoing mode and an irreversible deposit inside the detector are distinct observables.
+
+**Next assignment, 38M.** Screen whether changing the entire binary calibration can make exactly one excitation certain on signals while preserving the quadrature. Fix the vacuum signal rate. Find the sharp one-excitation fraction and examine its energetic attainability. Check approximate preservation and identify a test using actual quadrature data.
 
 ## Define what light could minimize
 
@@ -2057,6 +2062,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[38J · How much past does an independent clock need?](OpticalStates/ticks.md)** One ideal filter gives independent readings of a coherent wave at clock ticks. Its memory has to reach into the distant past. An exponentially fading meter with the same mean mode frequency fails the clock test. Turning the ideal observables into a working detector remains open.
 
 **[38K · An early reading while another probe listens](OpticalStates/meter.md)** An area on the time boundary measures the motion one probe transmits to another. A different overlap in the harmonic interior gives their shared fluctuations. Separate probes can read an ideal finite clock list in the endpoint limit. The controls pay for a disturbance even on vacuum.
+
+**[38L · A bit does not fix a payment](OpticalStates/payment.md)** Two instruments with identical reporting rates on every input and the same minimum mean outgoing occupation can leave opposite parities on signals. Even the optimal one-excitation fraction is below one for the prescribed response with a preserved quadrature.
 
 ## Decide what survives
 
