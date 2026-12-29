@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 36V.** Screen whether the apparent final attenuation can be removed mathematically for every available input if the same repeatable device acts locally on combinations of modes. Test strong amplification followed by measurement of both components on split arms, the zero-transmission endpoint, and weak pair heralding and balanced interference as possible probes. Prove positivity before identifying a latent state.
+**Current assignment — Note 36W.** Screen whether the same controls can prepare every pre-loss state to arbitrary accuracy. Start with a heralded reference and a binary amplified comparison, derive its full kernel on occupations and test its convergence and resources. Keep state preparation separate from the positivity theorem, the actual transmitted state and any proposal to reverse physical loss.
 
 ## Current assessment
 
@@ -305,8 +305,9 @@
 | [36S](OpticalStates/ruler.md) | Can a noisy reference select the pulse of a specified stretch? | One quiet rate certifies a centered squeezed pulse at its optimum. Two independent copies eliminate a constant offset. Saturation is a physical assumption. |
 | [36T](OpticalStates/reverse.md) | Does physical reversibility alone explain the stretched pulse? | No. Substitution and undoing constrain two scans to be Gaussian. One reciprocal ratio then forces the ideal pulse. |
 | [36U](OpticalStates/echo.md) | Is fixed loss the only remaining freedom? | At the level of measured single-mode transformations, yes under repeated shift transport, substitution and a perfect quarter-turn echo. The underlying input states still need checking. |
-| [36V](#from-a-wave-to-a-detector-record) | Can all measured states really be described by one final loss? | Next |
-| [36W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [36V](OpticalStates/latent.md) | Can all measured states really be described by one final loss? | Under local repeated drives on joint signals, yes. Positive transmission gives a unique pre-loss quantum state. Zero gives ordinary wave mixtures. |
+| [36W](#from-a-wave-to-a-detector-record) | Does the same apparatus reach every optical state before loss? | Next |
+| [36X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1090,7 +1091,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 36U.** The measured update for arbitrary sequences now requires only a gain and one effective transmission, given the displacement controls and the echo. This simplifies the transformation law. It leaves open whether all the measured inputs have a physical representation before this apparent loss.
 
-**Next assignment, 36V.** Screen whether the apparent final attenuation can be removed mathematically for every available input if the same repeatable device acts locally on combinations of modes. Test strong amplification followed by measurement of both components on split arms, the zero-transmission endpoint, and weak pair heralding and balanced interference as possible probes. Prove positivity before identifying a latent state.
+**Two hundred and thirty-fifth decision, 29 December 2026.** [36V](OpticalStates/latent.md) uses high gain on two split arms and a weak pair as a reference to prove positivity before loss on every available finite-mode input. Zero gives a classical wave distribution. A fake inverse with positive Wigner function demands a negative probability for one herald click and two silences at finite gain.
+
+**Simplicity check after 36V.** A powered operation on actual arms can supply both the reference and the measurement needed to prove positivity. This removes an independently stipulated special source but introduces joint control at arbitrarily large gains. It leaves conventional quantum optics shorter and gives the same predictions.
+
+**Next assignment, 36W.** Screen whether the same controls can prepare every pre-loss state to arbitrary accuracy. Start with a heralded reference and a binary amplified comparison, derive its full kernel on occupations and test its convergence and resources. Keep state preparation separate from the positivity theorem, the actual transmitted state and any proposal to reverse physical loss.
 
 ## Define what light could minimize
 
@@ -1763,6 +1768,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[36T · A perfect return can hide different light](OpticalStates/reverse.md)** Randomized preparations constrain the shape of the empty-input pulse. Exchanging the wave probe with the receiver tests an extra symmetry that can select the ideal stretch.
 
 **[36U · An echo fixes the drive up to one number](OpticalStates/echo.md)** A quarter turn between two equal drives can give perfect silence. The slope must vanish there. With calibrated shift and mixture controls, the whole sequence law then depends on a single scalar.
+
+**[36V · A negative entry hidden by loss](OpticalStates/latent.md)** Using repeated local stretches and threshold detectors, every available pulse must admit a quantum state before the common positive loss. An impossibility can hide even from every single wave component.
 
 ## Decide what survives
 

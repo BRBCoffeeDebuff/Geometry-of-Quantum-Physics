@@ -913,6 +913,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Turn the wave a quarter cycle](OpticalStates/echo.md) between uses of the same drive. Perfect silence is a peak. If the two wave components had a hidden correlation, one side of the peak would require a probability above one. One number remains to calibrate the observed transformation.
 
+## 155. A negative entry hidden by loss
+
+[Look before the loss](OpticalStates/latent.md). Every single wave component of a proposed input can have a perfectly good distribution while the input itself contains a negative weight. Mixing with a pulse announced by a partner click exposes it. With repeatable drives the test extends to all available optical preparations.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

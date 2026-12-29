@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · A clock, a wave and a detector](OpticalStates/route.md)** · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [An echo fixes the drive up to one number](OpticalStates/echo.md) A quarter turn between two equal drives can give perfect silence. The slope must vanish there. With calibrated shift and mixture controls, the whole sequence law then depends on a single scalar.
+**Current finding** · [A negative entry hidden by loss](OpticalStates/latent.md) Using repeated local stretches and threshold detectors, every available pulse must admit a quantum state before the common positive loss. An impossibility can hide even from every single wave component.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -55,6 +55,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [36S · Can a noisy reference select the pulse of a specified stretch?](OpticalStates/ruler.md) | One quiet rate certifies a centered squeezed pulse at its optimum. Two independent copies eliminate a constant offset. Saturation is a physical assumption. |
 | [36T · Does physical reversibility alone explain the stretched pulse?](OpticalStates/reverse.md) | No. Substitution and undoing constrain two scans to be Gaussian. One reciprocal ratio then forces the ideal pulse. |
 | [36U · Is fixed loss the only remaining freedom?](OpticalStates/echo.md) | At the level of measured single-mode transformations, yes under repeated shift transport, substitution and a perfect quarter-turn echo. The underlying input states still need checking. |
+| [36V · Can all measured states really be described by one final loss?](OpticalStates/latent.md) | Under local repeated drives on joint signals, yes. Positive transmission gives a unique pre-loss quantum state. Zero gives ordinary wave mixtures. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

@@ -186,3 +186,11 @@ Run reverse.py and reverse_plot.py as in [Replay](#replay). Deterministic with $
 [Proof](echo-proof.md), [comparison](echo-check.md), [inferred scalar](echo-infer.csv), [broken controls](echo-broken.csv), [slope](echo-slope.csv), [non-Gaussian inputs](echo-other.csv). [Primary](echo-test.csv) needs 3,716 launches. Next test the attainable input space.
 
 Run echo.py and echo_plot.py as in [Replay](#replay). Deterministic, $10^{-8}$ target. One hundred and twenty-five tables and twenty-one figures replayed byte for byte.
+
+## 36V · Can all measured states really be described by one final loss?
+
+29 December 2026 UTC · [Source a35aa1e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a35aa1e9d9789a9c4542c21ffecce686b8cb8c3b) · [Frozen comparison 17e97d6](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/17e97d643c8c9930408a82fd6770130a8c1b8bde) · [Closest result and search log](latent-protocol.md) · [Finding, derivation and test](latent.md) · [Data](latent-data.csv) · [Solver](latent.py) · [Plot](latent_plot.py)
+
+[Proof](latent-proof.md), [finite contradiction](latent-check.md), [candidate](latent-prior.csv), [quadrature](latent-mesh.csv), [physical pairs](latent-pairs.csv), [dark counts](latent-loss.csv), [ordinary-wave endpoint](latent-zero.csv). [Primary](latent-test.csv) needs 47,970 launches. Next test reachability.
+
+Run latent.py and latent_plot.py as in [Replay](#replay). Deterministic, $10^{-8}$ absolute target. One hundred and thirty-two tables and twenty-two figures replayed byte for byte.
