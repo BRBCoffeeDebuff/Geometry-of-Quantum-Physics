@@ -112,3 +112,11 @@ Run parity.py and parity_plot.py as in [Replay](#replay). Absolute tolerance $10
 [Proof](screen-proof.md) credits Van Herstraeten and Chabaud Theorem 3 and Aralov et al. Theorem 1. [Instrument](screen-check.md), [local curves](screen-local.csv), [derivative grid](screen-mesh.csv), [jitter and failed double-precision check](screen-jitter.csv), [nine-port experiment](screen-many.csv), [cost](screen-cost.csv). [Test](screen-test.csv) uses 580 launches at .002 bias and .01 directional risk. Next try only silent events.
 
 Run screen.py and screen_plot.py as in [Replay](#replay). Target $10^{-8}$ absolute, higher precision check for small jitter. Seventy-one tables and twelve figures replayed byte for byte.
+
+## 36M · Can silent ports alone generate the local curvature test?
+
+29 December 2026 UTC · [Source 4ad3150](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4ad3150b52043149edb4c745d980bdf0e2929a7b) · [Frozen comparison 59ccefe](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/59ccefef8c2cf7740fbd4366544b7bc9495bde8b) · [Closest result and search log](silent-protocol.md) · [Finding, derivation and test](silent.md) · [Data](silent-data.csv) · [Solver](silent.py) · [Plot](silent_plot.py)
+
+[Proof](silent-proof.md) credits Rohde Fig. 4 and the threshold inclusion–exclusion formula. [Checks](silent-check.md), [radial integrals](silent-mesh.csv), [loss](silent-loss.csv), [source preparation](silent-source.csv). [Four-flag benchmark](silent-test.csv) uses 12,454 gates at .0005 additional bias and .01 directional risk. Next examine the integral used for ignoring outputs.
+
+Run silent.py and silent_plot.py as in [Replay](#replay). Absolute target $10^{-8}$ on converged event probabilities. Seventy-six tables and thirteen figures replayed byte for byte.

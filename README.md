@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · A clock, a wave and a detector](OpticalStates/route.md)** · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Two local meter responses can force a quantum state](OpticalStates/screen.md) The blank and first-mark rules, extended to independent references and passive circuits, force the ordinary quantum description of a wave reading. An explicit cloud passes every local test and fails after one split.
+**Current finding** · [Recover the optical state from silence](OpticalStates/silent.md) A detector need only distinguish quiet from click. Under a single rule for integrating out a port, weak taps force the curvature tests and the optical state. The proof explains which calibration still carries physical information.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -46,6 +46,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [36J · Can approaching the least emission fix the record distribution?](OpticalStates/minimum.md) | Two gains and minimum emission force a squeezed vacuum. Exact mean fields then fix the device. At every positive tolerance a two-photon test can fail completely. |
 | [36K · Can a physical comparison replace two assumptions about the geometry of probabilities?](OpticalStates/parity.md) | A calibrated radial histogram forces signed interference averages onto one map visible to waves. Valid histograms can still give a negative comparison. |
 | [36L · Can ordinary output probabilities force the missing positivity without identifying parity with a match?](OpticalStates/screen.md) | Yes with a joint rule for blank and first-mark outcomes. Passive circuits then force a positive optical state. One port alone fails. |
+| [36M · Can silent ports alone generate the local curvature test?](OpticalStates/silent.md) | Yes under a calibrated rule for ignoring an output. No photon-number postulate is needed. Several modes use an extra source with a zero in its quiet response. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

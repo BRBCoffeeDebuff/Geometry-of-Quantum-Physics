@@ -877,6 +877,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Test a cloud of wave readings](OpticalStates/screen.md). One detector's blank and first-mark probabilities can look valid for every displacement. A second detector after equal splitting exposes a negative joint rate. The joint curvature rule in all finite passive circuits forces an ordinary density matrix for the cloud.
 
+## 146. Recover the optical state from silence
+
+[Use only quiet or click](OpticalStates/silent.md). A weak tap with the main arm quiet detects the first change in the probability of silence. The joint pattern recovers the meter rule and the optical state, provided ignoring a port is equivalent to integrating its reference settings. The amount left at the detector remains unknown.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
