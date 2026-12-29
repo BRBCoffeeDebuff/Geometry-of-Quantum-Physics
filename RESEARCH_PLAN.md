@@ -310,7 +310,7 @@
 | [36X](OpticalStates/mixing.md) | Can ordinary randomization force continuous quantum dynamics? | Yes if countable recipes of finite mean delivered occupation are interchangeable, including on joints with a spectator. The mean preparation cost can still diverge. |
 | [36Y](OpticalStates/isolate.md) | Can a clock deformation isolate a single-mode stretch? | Clock changes alone fail. Add one common quarter turn and a symmetric sequence converges with inverse-square error across the entire waveform space. |
 | [36Z](#from-a-wave-to-a-detector-record) | Can one finite multimode device supply the optical drive? | Next |
-| [36[ onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [37A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
