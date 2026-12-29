@@ -605,6 +605,10 @@ Distances can stay the same while a triangle's phase changes. Under a particular
 
 [Differently filtered copies of the same pulse](ActionScale/spectrum.md) keep track of much more than the mean. At the energy ceiling the weight of every energy has a fixed fading rate in the depth direction. The resulting total looks as though a random number of frequencies were drawn from the wave and added together. A meter that records only that sum cannot tell which pieces went into it.
 
+## 78. Watch both doors
+
+[Give each output its own adjustable delay](ActionScale/ports.md). Knowing both histograms and the histogram of their sum can still leave the assignment uncertain. Extra checks while the pulses are smoothed let us compute the full table. For equal frequencies, a total of one goes to the stronger door 70% of the time in the example. Even the best setting of this family gives a total of one in only about 37% of launches.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

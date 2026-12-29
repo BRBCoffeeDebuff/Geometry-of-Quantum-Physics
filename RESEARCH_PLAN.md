@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 33W.** Screen mode-resolved energy laws, commuting translations and optical coherence. Can independently delayed output paths with geometric speed bounds and one saturated total mean determine the joint distribution of energy at several ports? Specify precisely which compatibility and vacuum assumptions supply extra physics. Test a correlated control, a one-quantum sector and missed events.
+**Current assignment — Note 33X.** Screen vacuum tangent vectors, one-particle reconstruction and weak light. Does a normalized direction at silence define an actual unit-energy ray, and what would it take to prepare one? Separate linearity across directions, probability of heralding, conditioning and detector losses.
 
 ## Current assessment
 
@@ -226,8 +226,9 @@ The most useful minimum is over [histories compatible with what has already arri
 | [33T](ActionScale/pulse.md) | Can the one-tone argument explain a pulse? | No. A nonlinear pulse can pass every fixed-shape weak calibration with a unique ground. |
 | [33U](ActionScale/height.md) | What does reaching the wave energy imply? | Two local speed bounds and a saturated mean fix the vacuum probability along a smoothed pulse family. |
 | [33V](ActionScale/spectrum.md) | Does reaching that mean fix individual energy statistics? | Yes for total energy under the path hypotheses. Broadband counts and port labels remain ambiguous. |
-| [33W](#from-a-wave-to-a-detector-record) | Can the sheet give joint energy statistics at several ports? | Next |
-| [33X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [33W](ActionScale/ports.md) | Can one mean fix the two receiving ports? | With independent delays and partial smoothing bounds, yes for joint energy statistics. Exactly one unit is never guaranteed. |
+| [33X](#from-a-wave-to-a-detector-record) | Is there a one-unit state at the edge of silence? | Next |
+| [33Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -702,7 +703,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 33V.** One pulse and the same sheet now predict an entire energy law, assuming spectral readout. The shortest conventional account draws independent coherent occupation numbers. The geometric argument identifies conditions under which the total has that law. Resolving components is a further measurement.
 
-**Next assignment, 33W.** Screen mode-resolved energy laws, commuting translations and optical coherence. Can independently delayed output paths with geometric speed bounds and one saturated total mean determine the joint distribution of energy at several ports? Specify precisely which compatibility and vacuum assumptions supply extra physics. Test a correlated control, a one-quantum sector and missed events.
+**One hundred and fifty-eighth decision, 29 December 2026.** [33W](ActionScale/ports.md) requires speed control after partial filtering. Three complete histograms can miss a change from 70% to 62.61% at total one, and equal-efficiency threshold detection can be blind to it.
+
+**Simplicity check after 33W.** The two-port argument trades independent coherent modes for commuting delay generators, calibrated responses and empty-port endpoints. It explains which partial tests matter. The conventional product law is shorter, and neither supplies a deterministic single-unit source.
+
+**Next assignment, 33X.** Screen vacuum tangent vectors, one-particle reconstruction and weak light. Does a normalized direction at silence define an actual unit-energy ray, and what would it take to prepare one? Separate linearity across directions, probability of heralding, conditioning and detector losses.
 
 ## Define what light could minimize
 
@@ -1217,6 +1222,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[33U · A second use for the harmonic sheet](ActionScale/height.md)** At the energy ceiling the state must track the full descent toward silence. This explains a vacuum probability under two local speed conditions.
 
 **[33V · Energy readings](ActionScale/spectrum.md)** The smoothing path gives the Laplace transform of a known radiation law, even without postulating elementary events. A total-energy record leaves the receiving channel open.
+
+**[33W · Two ports](ActionScale/ports.md)** Independent delays give a route to allocation statistics with precise extra premises. A Poisson source never gives exactly one unit more often than $1/e$.
 
 ## Decide what survives
 

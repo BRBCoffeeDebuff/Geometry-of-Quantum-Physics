@@ -45,7 +45,8 @@ def main():
                        "ground.py", "ground_plot.py",
                        "pulse.py", "pulse_plot.py",
                        "height.py", "height_plot.py",
-                       "spectrum.py", "spectrum_plot.py"):
+                       "spectrum.py", "spectrum_plot.py",
+                       "ports.py", "ports_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))
