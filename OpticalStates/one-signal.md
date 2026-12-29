@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 39O in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 39P in brief.
 
 ## Draw one picture
 
@@ -84,6 +84,12 @@ Now let the earlier wave have equal positive and negative areas. Charge the same
 
 To act nearly as well, [send five bits](message.md). Use two weighted totals of the earlier wave to locate a point on a drawing. Pick the closest of 32 marked spots, each with a prepared reply. Four bits can specify only 16 replies and we have 18 examples that each need their own. This is a limit on a particular task at a chosen accuracy. The instrument still has to read the wave and supply the energy.
 
+## Could the controller read a single unknown pulse?
+
+[Hide just the strength and direction of one fixed push](pilot.md). Send that signed strength by a laser pulse, with one photon on average at full power. Even with a perfect reference the wave does not tell us the number exactly. Two slightly different preparations can lead to the same reading.
+
+For our chosen average cost, ten identical preparations still leave too much uncertainty. Eleven suffice if we can measure the entire optical mode. If the sender promises full strength and hides only the sign, one can suffice. Give the receiver only [an equally bright reference](pilot-sign.md) in place of its perfect phase standard and one signal fails again. We had to assume how quantum measurements turn overlapping states into probabilities to get these numbers.
+
 ## Take stock
 
 | Picture | What it explains | What it uses |
@@ -92,6 +98,7 @@ To act nearly as well, [send five bits](message.md). Use two weighted totals of 
 | Two energy curves meeting | Why one forward step can resonate | Discrete light and rotor momenta, a matched frequency and an exchange interaction |
 | Two arrows against a reference | A measurable phase change that survives a common clock error | Two brightnesses, a calibrated reference, the one-step record and ordinary optical statistics |
 | One shared capacitor | Why two separate steps can cost too much | A matched photon energy, integer charges and ordinary electrostatics |
+| Nine partially overlapping states | Why a receiver can miss an accuracy target even with unlimited memory | Coherent light, a fixed brightness, a known waveform and the quantum measurement law |
 | One line of increasing pitch | How evenly a common pulse can reach a range of starting momenta | An exchange rule, a control budget and time to cross the range |
 
 These pictures answer different questions. We cannot yet deduce the amount of action or a single lasting mark from the distance between light histories.

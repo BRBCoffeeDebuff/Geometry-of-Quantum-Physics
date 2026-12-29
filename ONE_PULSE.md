@@ -1201,6 +1201,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Send a five-bit index](OpticalStates/message.md). Two weighted readings select a prepared return. Eighteen possible pasts demand mutually different answers, so four bits always fail somewhere. A library of 32 waveforms meets the cost tolerance for the entire class, including a specified reading error. The bound counts information passed across a cut, excluding the fixed equipment.
 
+## 227. Eleven preparations for one unknown strength
+
+[Send a pulse of unknown strength](OpticalStates/pilot.md). Ten identical coherent signals fail to meet our target even with unrestricted joint measurement. Eleven suffice with an ideal phase reference. The claim concerns average cost for every strength, with one photon on average per full-strength signal. Giving away the magnitude and asking only for the sign can make one signal enough.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

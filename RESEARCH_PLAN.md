@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 39P.** Screen a quantum limit to reading the two coordinates. Replace access to a classical trace by one unknown coherent optical state. Compare the accuracy required by the return task with the distinguishability of incident states. Count independent copies, reference fields and access time. Separate any bound using the entire field from what an instrument can attain by the deadline.
+**Current assignment — Note 39Q.** Screen a deadline version of the signed-amplitude test. Restrict observations to the raw field in the actual duration of the step reversal, then allow an earlier start or later finish. Bound the information lost relative to the complete mode by continuing the same local mean in different ways. Test whether one local quadrature attains the bound needed to decide the copy count. Distinguish a local algebra bound from a realizable receiver.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 39O](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 39P](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 39O |
+| Criterion | Assessment after 39P |
 |---|---|
-| Proof | [Eighteen separated histories and a 32-reply cover](OpticalStates/message-proof.md) prove a minimum fixed length of five bits for a specified classical return task. |
-| Simplicity | Two weighted measurements locate a point in an ellipse. Send the closest prepared answer. The fine structure of the signal is bounded separately. |
-| Measurable distinction | [An executable test](OpticalStates/message-check.md) includes one failed control and a reading error budget. Conventional wave analysis gives the same predictions. No laboratory data taken. |
+| Proof | [A nine-state lower bound and a 32-reply measurement](OpticalStates/pilot-proof.md) settle the integer number of preparations for one signed strength at fixed brightness, price and mean tolerance. |
+| Simplicity | A single unknown strength replaces the full waveform. Eleven coherent preparations suffice with a perfect phase reference. The [five-bit classical result](OpticalStates/message.md) assumed precise readings. |
+| Measurable distinction | [An experiment with two optical counters](OpticalStates/pilot-check.md) includes no-click penalties. Coherent waves with Poisson counting give the same statistics. No laboratory data taken. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The processor assumes an accurate measurement of a signed field. The information available from a single optical state must be tested separately.
+**Current limit.** The ideal receiver can measure an entire mode before choosing a reply. What can a device learn from just the field that reaches it before the deadline?
 
 ## Progress
 
@@ -377,8 +377,9 @@
 | [39M](OpticalStates/afford.md) | Can a simpler return keep the action advantage at a fixed energy budget? | With energy 2.25, two levels give action 0.80489, at most 0.01757 above the best waveform. Reversing the same levels raises action to 0.97457. |
 | [39N](OpticalStates/encode.md) | How much of the past can a minimum-cost ending encode? | The exact ending determines the whole past, with an unstable inverse. At the fixed energy price two continuous readings attain the target for all allowed signals. One cannot. |
 | [39O](OpticalStates/message.md) | How many distinct messages suffice at the time boundary? | At the chosen price and tolerance, 18 distinct replies are necessary and 32 suffice. The exact fixed message length is five bits. |
-| [39P](#from-a-wave-to-a-detector-record) | Can one unknown optical pulse supply the required information? | Next |
-| [39Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [39P](OpticalStates/pilot.md) | Can one unknown optical pulse supply the required information? | With a known shape, unknown signed strength and an ideal phase standard, ten unit-brightness coherent preparations fail the chosen mean-cost target. Eleven suffice. |
+| [39Q](#from-a-wave-to-a-detector-record) | Does a deadline raise the number of coherent signals needed? | Next |
+| [39R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1454,7 +1455,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 39O.** The question of memory becomes a drawing of an ellipse with dots. We can check every omitted component against a cost allowance. Reading the wave to this precision and powering the return are still external operations.
 
-**Next assignment, 39P.** Screen a quantum limit to reading the two coordinates. Replace access to a classical trace by one unknown coherent optical state. Compare the accuracy required by the return task with the distinguishability of incident states. Count independent copies, reference fields and access time. Separate any bound using the entire field from what an instrument can attain by the deadline.
+**Three hundred and seventh decision, 29 December 2026.** [39P](OpticalStates/pilot.md) settles a one-parameter optical sensing benchmark. An overlap matrix for nine strengths rules out ten preparations. Eleven with a perfect phase reference and 32 possible replies suffice at the required mean excess. With just the sign unknown, an equally bright reference has a calculable penalty.
+
+**Simplicity check after 39P.** Nine overlapping states explain the limit and a small staircase describes a sufficient receiver. The measurement law, clock, phase standard and a powered reply are still assumed. Geometry has helped budget information. It has not derived the probability law or the photon.
+
+**Next assignment, 39Q.** Screen a deadline version of the signed-amplitude test. Restrict observations to the raw field in the actual duration of the step reversal, then allow an earlier start or later finish. Bound the information lost relative to the complete mode by continuing the same local mean in different ways. Test whether one local quadrature attains the bound needed to decide the copy count. Distinguish a local algebra bound from a realizable receiver.
 
 ## Define what light could minimize
 
@@ -2271,6 +2276,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[39N · The exact ending remembers the past](OpticalStates/encode.md)** At a fixed energy price the entire past can be identified from an exact optimal ending. Inversion is unstable. One continuous reading fails the prescribed cost accuracy, and two suffice for all allowed pasts. This is a result about a specified processor.
 
 **[39O · Five bits for a return pulse](OpticalStates/message.md)** At fixed penalty and tolerance, an ideal classical processor needs exactly five bits of changing information at the cut. The device still needs calibrated sensing and playback. This is a cost of a specific task.
+
+**[39P · Eleven preparations for one unknown strength](OpticalStates/pilot.md)** Take a known waveform of unknown signed amplitude. At one mean photon per full-strength signal, ten identical preparations fail a specified mean-cost test, even with arbitrary joint measurement. Eleven suffice with a perfect reference and access to the complete mode.
 
 ## Decide what survives
 

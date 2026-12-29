@@ -1,6 +1,6 @@
 # What the clock explains and what the detector adds
 
-[Short guide through 39O](one-signal.md) · [Project index](../README.md) · [The distance picture](route.md) · [Proofs, data and code](README.md) · [Live research plan](../RESEARCH_PLAN.md)
+[Short guide through 39P](one-signal.md) · [Project index](../README.md) · [The distance picture](route.md) · [Proofs, data and code](README.md) · [Live research plan](../RESEARCH_PLAN.md)
 
 **We have a geometric comparison of light signals and a conditional reconstruction of optical quantum mechanics. We still lack a physical explanation of why one detector takes one fixed amount of action.** Follow one pulse from its wave shape to a pair of receivers.
 
@@ -110,6 +110,8 @@ The sheet picture helps quantify the missing information. Allow an edge weight o
 
 **How much information has to cross the cut?** At a fixed energy price and tolerance, [five bits suffice and four fail](message.md). Eighteen pasts need different answers. A library of 32 returns covers the entire input class. This counts the message between two devices with fixed clocks, calibrated meters and power.
 
+**Can the controller actually read the input?** For one known shape of unknown signed strength, [ten coherent preparations fail and eleven suffice](pilot.md) at the specified mean cost, brightness and ideal phase access. If only the sign is missing, [the reference pulse matters](pilot-sign.md). We count the empty trials. This imports the quantum overlap and the measurement law.
+
 ## The short route from a wave to two readings
 
 **First count the silences on complete pulses.** Suppose the direct reading has the same distribution as the sum of independent readings on equal pieces of the wave. Under repeated subdivision an ordinary pulse behaves statistically like a Poisson number of positive payments. There can be no payment, exactly one, or several. The amount of each payment might still vary.
@@ -212,4 +214,4 @@ There is also a [split-meter argument](split.md) for sharp and noisy receivers i
 2. The [classical routing model](../PhaseRouting/README.md) still permits rescaling and partial transfers at finite duration. The optical reconstruction uses additional statistical and composition assumptions. The pad test also needs a calibrated relation between phase shifts and energy.
 3. The account assumes there are definite records to compare. It leaves open how one stable record forms, how matter interacts and how propagation in spacetime arises.
 
-The [next investigation](../RESEARCH_PLAN.md) asks how well a single unknown optical state can supply the information the controller used.
+The [next investigation](../RESEARCH_PLAN.md) asks what a measurement confined to the pulse interval can extract by the deadline.
