@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 35P.** Screen whether the geometric noise and sensitivity argument can infer an action scale using independently calibrated energy readings and wave changes, with no prespecified unit or generator identification. Seek a scale-free criterion across several frequencies. Distinguish variation along one ray from transverse measurements and conservation from efficiency.
+**Current assignment — Note 35Q.** Screen whether monitored passive attenuation can replace the statistical efficiency assumption. Compare the energy transmitted on all launches with the subset where the other arm absorbs nothing. Ask what conservation and serial and parallel composition force without photon or ray assumptions. Include sources with fixed energy and classical alternatives.
 
 ## Current assessment
 
@@ -273,8 +273,9 @@
 | [35M](OutcomeGeometry/local.md) | Are interchangeable cells necessary for integer energy readings? | No. Cellwise blank and variance bounds force integer amounts and individual means under fine physical subdivision. Higher correlations remain free. |
 | [35N](OutcomeGeometry/ramp.md) | Can an amplitude path from vacuum reach a sure single unit? | No under the same speed and variance bounds. Saturating one endpoint mean forces a Poisson total and permits at most 36.79% singles. |
 | [35O](OutcomeGeometry/paths.md) | How many timed comparisons fix a joint energy law? | For d outputs, d+1 weighted paths suffice and are necessary for these tests on arbitrary nonnegative readings. Finite rational choices can hide correlations. |
-| [35P](#from-a-wave-to-a-detector-record) | Can independent sensitivity and fluctuation measurements determine a common action scale? | Next |
-| [35Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [35P](OutcomeGeometry/meter.md) | Can the detector tell us the size of a quantum? | Two measured action scales agree for calibrated coherent pulses. Agreement forces the compound Poisson energy law. A single photon under loss fails it. |
+| [35Q](#from-a-wave-to-a-detector-record) | Can watching the rejected light explain the common action scale? | Next |
+| [35R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -929,7 +930,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 35O.** The time coordinate reduces the number of paths, but each still requires a continuum of preparations. At finite resolution a direct joint energy histogram is preferable when both meters are available. The inferred product law concerns energies alone.
 
-**Next assignment, 35P.** Screen whether the geometric noise and sensitivity argument can infer an action scale using independently calibrated energy readings and wave changes, with no prespecified unit or generator identification. Seek a scale-free criterion across several frequencies. Distinguish variation along one ray from transverse measurements and conservation from efficiency.
+**Two hundred and third decision, 29 December 2026.** [35P](OutcomeGeometry/meter.md) removes the assumed action from the comparison. Integrated sensitivity and noise give a lower and an upper estimate. Equality determines one common scale on the tested families. Every positive scale works in a possible family.
+
+**Simplicity check after 35P.** A bound on histograms needs fewer structural assumptions than a quantum model. Explaining all outcomes now owes us an account of why some preparations reach efficiency and others do not. A common meter gain can change the answer.
+
+**Next assignment, 35Q.** Screen whether monitored passive attenuation can replace the statistical efficiency assumption. Compare the energy transmitted on all launches with the subset where the other arm absorbs nothing. Ask what conservation and serial and parallel composition force without photon or ray assumptions. Include sources with fixed energy and classical alternatives.
 
 ## Define what light could minimize
 
@@ -1534,6 +1539,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[35N · Turn up a pulse from silence](OutcomeGeometry/ramp.md)** A single amplitude change under the two speed and noise limits cannot guarantee one unit. The strongest single rate at saturation is about 37%.
 
 **[35O · Time two controls differently](OutcomeGeometry/paths.md)** Two separate paths and one mixed rate can fix the joint distribution. Equal rates can hide a change even when both single-arm histograms and the total agree.
+
+**[35P · Measure action in two ways](OutcomeGeometry/meter.md)** A changing energy histogram and its fluctuations yield two action estimates. Agreement fixes a coherent pulse law for the calibrated means. Ordinary single photons under loss can separate the estimates.
 
 ## Decide what survives
 

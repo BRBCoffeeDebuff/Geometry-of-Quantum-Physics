@@ -785,6 +785,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Change the two outputs at different rates](OutcomeGeometry/paths.md) to expose a correlation invisible to their individual energy histograms and their sum. An irrational rate ratio separates every pair of whole readings in principle. Finite instruments can only check part of this claim.
 
+## 123. Measure action in two ways
+
+[Smooth the incoming wave](OutcomeGeometry/meter.md) and measure two effects in joules and seconds. The change of the energy histogram and its spread give equally sized actions for a coherent pulse. They disagree for a single photon under loss despite identical mean energies. The equality law constrains the preparation.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

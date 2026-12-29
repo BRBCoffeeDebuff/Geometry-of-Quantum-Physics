@@ -136,3 +136,11 @@ Run ramp.py and ramp_plot.py as in [Replay](#replay). Deterministic [step refine
 [Proof and scope](paths-proof.md) use Tanguy et al. Theorems 1–3 and the quantitative Heppes Proposition 2.3. Distinct laws matching all projections can agree with the full control conditions. [Test](paths-test.csv) uses 35,978 launches, .002 bias and .01 risk. [Resolution](paths-gaps.csv) and [swap counterexamples](paths-swaps.csv). Next remove the supplied unit.
 
 Run paths.py and paths_plot.py with ramp.py available as in [Replay](#replay). Independent displaced modes, cutoffs to 64 and [full tilted responses](paths-tilt.csv). Halving the final derivative step to .000005 gave error below $10^{-9}$.
+
+## 35P · Can the detector tell us the size of a quantum?
+
+29 December 2026 UTC · [Source 6fc2924](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/6fc292431eacf81215a3ad31b1b60b505bfd1ad0) · [Frozen comparison 4355598](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4355598bad4b7a44d406f163fff7bc1d6f76c095) · [Closest result and search log](meter-protocol.md) · [Finding, derivation and test](meter.md) · [Data](meter-data.csv) · [Solver](meter.py) · [Plot](meter_plot.py)
+
+[Proof](meter-proof.md) integrates the known speed bound of Nicholson et al. Eq. 9. The finite score gives a lower bound on discrepancy at a fixed action. [Test](meter-test.csv) uses 741 trials, .003 bias and .01 directional risk. [Gamma controls](meter-gamma.csv) pass endpoint calibration. Next replace efficiency by observed splitting conditions.
+
+Run meter.py and meter_plot.py with ramp.py available as in [Replay](#replay). Adaptive integration, [support and chord refinement](meter-steps.csv) to $10^{-9}$ and $10^{-4}$ respectively. [Mode calculation](meter-score.csv) agrees within $10^{-9}$.

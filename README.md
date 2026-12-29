@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · Can the shape of a pulse explain a detector reading?](OutcomeGeometry/route.md)** · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Time two controls differently](OutcomeGeometry/paths.md) Two separate paths and one mixed rate can fix the joint distribution. Equal rates can hide a change even when both single-arm histograms and the total agree.
+**Current finding** · [Measure action in two ways](OutcomeGeometry/meter.md) A changing energy histogram and its fluctuations yield two action estimates. Agreement fixes a coherent pulse law for the calibrated means. Ordinary single photons under loss can separate the estimates.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -23,6 +23,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [35M · Are interchangeable cells necessary for integer energy readings?](OutcomeGeometry/local.md) | No. Cellwise blank and variance bounds force integer amounts and individual means under fine physical subdivision. Higher correlations remain free. |
 | [35N · Can an amplitude path from vacuum reach a sure single unit?](OutcomeGeometry/ramp.md) | No under the same speed and variance bounds. Saturating one endpoint mean forces a Poisson total and permits at most 36.79% singles. |
 | [35O · How many timed comparisons fix a joint energy law?](OutcomeGeometry/paths.md) | For d outputs, d+1 weighted paths suffice and are necessary for these tests on arbitrary nonnegative readings. Finite rational choices can hide correlations. |
+| [35P · Can the detector tell us the size of a quantum?](OutcomeGeometry/meter.md) | Two measured action scales agree for calibrated coherent pulses. Agreement forces the compound Poisson energy law. A single photon under loss fails it. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
