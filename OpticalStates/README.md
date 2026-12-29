@@ -1340,3 +1340,11 @@ Run earlychirp.py and earlychirp_plot.py per [Replay](#replay). Five tables and 
 [Proof](twopoles-proof.md), [test](twopoles-check.md), [controls](twopoles-signs.csv), [grid](twopoles-grid.csv), [counts](twopoles-clicks.csv). Next replace moments by window fractions.
 
 Run twopoles.py and twopoles_plot.py per [Replay](#replay). Eight tables and a figure reproduced byte for byte.
+
+## 42F · How much of the wave must be inside two measured windows?
+
+29 December 2026 UTC · [Source a082422](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a0824225a51cfe18d7afc300c5ce0ff17292b6f4) · [Frozen comparison 63ebbeb](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/63ebbeba94fd10196d4c7300ced0e5cdcb39ca68) · [Closest result and search log](inside-protocol.md) · [Finding, derivation and test](inside.md) · [Data](inside-data.csv) · [Solver](inside.py) · [Plot](inside_plot.py)
+
+[Proof](inside-proof.md), [checks](inside-check.md), [edge](inside-edge.csv), [receiver data](inside-data.csv), [test](inside-test.csv). Next ask what the whole pair image determines.
+
+Run inside.py and inside_plot.py per [Replay](#replay). Six tables and a figure reproduced byte for byte.

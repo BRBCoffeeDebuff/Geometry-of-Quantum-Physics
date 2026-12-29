@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 42F.** Screen time and frequency concentration inequalities and essential spectra. Can two finite window fractions replace the unbounded moment promises for seeing a pair? Seek a sharp failure example and compare with direct counting.
+**Current assignment — Note 42G.** Screen multiphoton temporal and spectral tomography. Can a single continuously retuned chamber recover a whole pair state from its mean and double records? Compare independent settings, find any hidden phases and separate state reconstruction from detecting the presence of a pair.
 
 ## Current assessment
 
@@ -445,8 +445,9 @@
 | [42C](OpticalStates/spread.md) | Can a measured pulse duration and bandwidth give a usable lower bound on pair detection? | Registered second moments give an explicit floor proportional asymptotically to the inverse cube of their product. The direct splitter gives a much stronger guarantee. |
 | [42D](OpticalStates/earlychirp.md) | Is the cubic penalty intrinsic to one chamber? | Yes for worst-case simultaneous pair storage in one static resonator. An early chirp defeats every setting to this order even with known pure input. |
 | [42E](OpticalStates/twopoles.md) | What does a second independent chamber buy? | The best guaranteed order for split storage is inverse square. A signed pure wave defeats advance tuning to this order. |
-| [42F](#from-a-wave-to-a-detector-record) | How much of the wave must be inside two measured windows? | Next |
-| [42G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [42F](OpticalStates/inside.md) | How much of the wave must be inside two measured windows? | The sharp threshold for uniform detection by a compact injective pair receiver is halfway from one to the optimal single-wave sum. |
+| [42G](#from-a-wave-to-a-detector-record) | Can a chamber image contain a whole pair state? | Next |
+| [42H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1800,7 +1801,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 42E.** Two random settings help. Dropping shape selection entirely still gives the stronger count test under flat response.
 
-**Next assignment, 42F.** Screen time and frequency concentration inequalities and essential spectra. Can two finite window fractions replace the unbounded moment promises for seeing a pair? Seek a sharp failure example and compare with direct counting.
+**Three hundred and seventy-fifth decision, 29 December 2026.** [42F](OpticalStates/inside.md) proves the threshold including equality and gives a finite calibration example.
+
+**Simplicity check after 42F.** Two fractions require a known normalization. For direct counting only the time fraction is needed.
+
+**Next assignment, 42G.** Screen multiphoton temporal and spectral tomography. Can a single continuously retuned chamber recover a whole pair state from its mean and double records? Compare independent settings, find any hidden phases and separate state reconstruction from detecting the presence of a pair.
 
 ## Define what light could minimize
 
@@ -2753,6 +2758,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[42D · A sweep before a steady note](OpticalStates/earlychirp.md)** An early chirp produces a worst-case pair that no single static chamber can capture with better asymptotic power.
 
 **[42E · Split the light before storing it](OpticalStates/twopoles.md)** Two independently tuned chambers improve the worst-case power. Broadband counting remains much simpler if shape is irrelevant.
+
+**[42F · One photon can escape](OpticalStates/inside.md)** Two finite window fractions can replace long-tail moment assumptions. One escaping photon sets a sharp threshold.
 
 ## Decide what survives
 

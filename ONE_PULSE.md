@@ -1473,6 +1473,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Split the light before storing it](OpticalStates/twopoles.md) · Independent tunings help when a pair carries two different notes. A train of sign changes shows why even a known wave can be hard to collect.
 
+## 295. One photon can escape
+
+[One photon can escape](OpticalStates/inside.md) · A late photon can stay in the color band. That sets an exact threshold for what average images can guarantee about a pair.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
