@@ -5,8 +5,7 @@ from scipy.stats import binom
 from common import save
 
 
-def enclose():
-    lam=6200
+def integral(lam):
     pi=F(314159,100000)
     h=F(1,500)
     step=1-h+h**2/2-h**3/6+h**4/24
@@ -23,11 +22,17 @@ def enclose():
         factor=t/(1+lam*t)+t**3/(lam+t)
         acc+=ceil(scale*base*factor)
     tail=2*right*60**7/(1-F(7,60))
-    val=(1+F(lam,10000))*(h*acc/scale+tail)
+    return h*acc/scale+tail,tail,h
+
+
+def enclose():
+    lam=6200
+    upper,tail,h=integral(lam)
+    val=(1+F(lam,10000))*upper
     bound=ceil(val*10**9)/1e9
     assert bound<.216
     save("budgetline-bound",[dict(lambda_dual=lam,spacing=float(h),last=60,
-         integral_upper=float(h*acc/scale+tail),tail_upper=float(tail),upper=bound)])
+         integral_upper=float(upper),tail_upper=float(tail),upper=bound)])
 
 
 def test():

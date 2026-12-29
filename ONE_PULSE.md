@@ -1253,6 +1253,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Build the operator from a pair of linear pushes](OpticalStates/drive.md). Their angle can select changes by one level. Their radial weights decide which starting levels give a signal. Insisting that only the first level can respond reduces success.
 
+## 240. Retune the meter under a blank budget
+
+[Retune the meter under a blank budget](OpticalStates/adjust.md) · A measurement that ignores more excitations can listen to a stronger part of the wave at the same allowed blank rate. At very low rates this can undo the leading efficiency loss. At practical rates the meter restriction still matters.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

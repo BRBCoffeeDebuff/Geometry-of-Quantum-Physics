@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [What two linear probes can remove](OpticalStates/drive.md) On the fixed smooth wave pair a single interaction reaches 3.31% joint success with an exact scaled removal rule, or 7.41% when it may also signal on higher levels. The earlier ideal instruction gives 20.79%.
+**Current finding** · [Retune the meter under a blank budget](OpticalStates/adjust.md) At one false signal per 10,000 the fixed smooth design reaches 7.41% joint success. Retuning gives 10.79% and changing the exponent gives 11.08%. The upper limit on a single push is 11.37%.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -140,6 +140,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [39Z · Is the blank ratio a property of the gate or of a particular pair?](OpticalStates/retune.md) | Any fixed finite bank has a positive relative floor near vacuum. Retuning both weights in the very same gate removes that floor at the cost of rare signals and growing physical frequencies. |
 | [40A · How often can a local signal leave vacuum under a blank budget?](OpticalStates/budgetline.md) | For this pulse the leading rate is proportional to d times the eighth power of ln(1/d), where d is the blank cap. At one false signal in 10,000 the finite ceiling is 21.51%. |
 | [40B · Can the local pointer dynamics implement the removal operation?](OpticalStates/drive.md) | One simultaneous displacement implements the exact operator at efficiency at most 1/(2π). Relaxing the requirement on higher levels lets the fixed smooth pair reach 7.41% joint success in a finite design. |
+| [40C · What does the pointer restriction cost after retuning?](OpticalStates/adjust.md) | A finite design reaches 11.08% joint success under an 11.37% ceiling at one blank signal per 10,000. Retuning restores the leading small-blank law. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

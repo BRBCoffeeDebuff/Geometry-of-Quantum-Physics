@@ -78,7 +78,7 @@ def analytic(label,z,c,reverse=False):
         any_phase_bound=(sqrt(u)+sqrt(q*v))**2/(e*(1+q)) if label!="ideal" else "")
 
 
-def direct(label,z,c,size,nodes,angles,reverse=False):
+def direct(label,z,c,size,nodes,angles,reverse=False,exact_grid=False):
     # Discretize the actual skew generator, integrate its exponential over
     # radial pointer momenta, then Fourier select the angular pointer outcome.
     q,u,v,E=c
@@ -94,6 +94,9 @@ def direct(label,z,c,size,nodes,angles,reverse=False):
     i=np.arange(16)
     indices=i[:,None]-i[None,:]+(-1 if reverse else 1)
     phase=np.exp(2j*pi*indices[:,:,None]*np.arange(angles)/angles).mean(axis=2)
+    if exact_grid:
+        # Exact average over roots of unity. Retain all aliases of this grid.
+        phase=(indices % angles == 0).astype(float)
     K=D*phase
     # Independently apply K to a thermal purification, its two excitations
     # and an orthogonal one-photon spectator.

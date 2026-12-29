@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 40C.** Screen the best joint signal and global vacuum probability for one controlled displacement when both the measured waves and probe readout can vary at fixed blank budget. Include arbitrary auxiliary states and control banks in the upper bound. Check whether the exact synthesis loss persists in the small-blank limit. Price the physical signal and the energy paid by the controls separately.
+**Current assignment — Note 40D.** Screen the best joint success under a second constraint on mean energy emitted into the line. Check fixed, shrinking and zero budgets and the cost of rare control settings. Seek a sharp law with bounded or weak deterministic couplings. Separate real energy retained in a record from the prescribed field disturbance.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 40B](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 40C](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 40B |
+| Criterion | Assessment after 40C |
 |---|---|
-| Proof | [One controlled push](OpticalStates/drive-proof.md) can synthesize the one-to-zero operation at a sharp maximum efficiency of 1/(2π). The response to one state alone is a different optimization. |
-| Simplicity | An angular harmonic selects a one-level change. The radial distribution determines which levels can change. The meter still needs an engineered state and a coherent readout. |
-| Measurable distinction | [An independent second-level test](OpticalStates/drive-check.md) separates exact removal from a more efficient response to the calibrated input. No experiment or departure from conventional quantum optics. |
+| Proof | [Retuning a linear probe](OpticalStates/adjust-proof.md) recovers the leading joint success law at small blank rate. A finite gap survives at the primary setting. |
+| Simplicity | One projection norm and the interval frequency weight bound all single displacement interactions. The fixed-strength construction sends increasing energy into the line. |
+| Measurable distinction | [A three-rate test](OpticalStates/adjust-check.md) can rule out a single controlled push under calibrated assumptions. No deviation from quantum mechanics or experimental data. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Holding the measured wave pair fixed leaves some of the allowed blank rate unused. Energy radiated by the meter and energy retained by a detector are separate.
+**Current limit.** The allowed mean energy of the meter output was unconstrained. The actual source of the action step and a lasting record are still open.
 
 ## Progress
 
@@ -390,8 +390,9 @@
 | [39Z](OpticalStates/retune.md) | Is the blank ratio a property of the gate or of a particular pair? | Any fixed finite bank has a positive relative floor near vacuum. Retuning both weights in the very same gate removes that floor at the cost of rare signals and growing physical frequencies. |
 | [40A](OpticalStates/budgetline.md) | How often can a local signal leave vacuum under a blank budget? | For this pulse the leading rate is proportional to d times the eighth power of ln(1/d), where d is the blank cap. At one false signal in 10,000 the finite ceiling is 21.51%. |
 | [40B](OpticalStates/drive.md) | Can the local pointer dynamics implement the removal operation? | One simultaneous displacement implements the exact operator at efficiency at most 1/(2π). Relaxing the requirement on higher levels lets the fixed smooth pair reach 7.41% joint success in a finite design. |
-| [40C](#from-a-wave-to-a-detector-record) | How much does the pointer restriction cost if the measured waves can change? | Next |
-| [40D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [40C](OpticalStates/adjust.md) | What does the pointer restriction cost after retuning? | A finite design reaches 11.08% joint success under an 11.37% ceiling at one blank signal per 10,000. Retuning restores the leading small-blank law. |
+| [40D](#from-a-wave-to-a-detector-record) | Must the work delivered to the wave grow as blank signals fall? | Next |
+| [40E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1520,7 +1521,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 40B.** A circle explains the single transition. The exact rule needs radial cancellation as well. Pointer preparation and a coherent joint readout replace the assumed ideal oscillator rule, with a substantial reduction in the success rate on the fixed mode.
 
-**Next assignment, 40C.** Screen the best joint signal and global vacuum probability for one controlled displacement when both the measured waves and probe readout can vary at fixed blank budget. Include arbitrary auxiliary states and control banks in the upper bound. Check whether the exact synthesis loss persists in the small-blank limit. Price the physical signal and the energy paid by the controls separately.
+**Three hundred and twentieth decision, 29 December 2026.** [40C](OpticalStates/adjust.md) bounds the entire family of controlled displacements. Even two Gaussian probes with a joint projection match the leading success law of the full interval when retuned. The relative gap closes slowly and the field energy cost of this construction grows.
+
+**Simplicity check after 40C.** The logarithmic frequency factor explains why a constant loss of efficiency need not change the leading law. The same distinction is visible in ordinary quantum optics.
+
+**Next assignment, 40D.** Screen the best joint success under a second constraint on mean energy emitted into the line. Check fixed, shrinking and zero budgets and the cost of rare control settings. Seek a sharp law with bounded or weak deterministic couplings. Separate real energy retained in a record from the prescribed field disturbance.
 
 ## Define what light could minimize
 
@@ -2363,6 +2368,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[40A · A nearly optimal local signal](OpticalStates/budgetline.md)** At most one blank signal in 10,000 allows about 21 joint successes in 100 photon launches for this pulse. Shaping the measured components by the interval geometry brings a specific quantum operation close to the upper bound.
 
 **[40B · What two linear probes can remove](OpticalStates/drive.md)** On the fixed smooth wave pair a single interaction reaches 3.31% joint success with an exact scaled removal rule, or 7.41% when it may also signal on higher levels. The earlier ideal instruction gives 20.79%.
+
+**[40C · Retune the meter under a blank budget](OpticalStates/adjust.md)** At one false signal per 10,000 the fixed smooth design reaches 7.41% joint success. Retuning gives 10.79% and changing the exponent gives 11.08%. The upper limit on a single push is 11.37%.
 
 ## Decide what survives
 

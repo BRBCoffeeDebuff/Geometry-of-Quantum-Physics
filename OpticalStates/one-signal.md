@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 40B in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 40C in brief.
 
 ## Draw one picture
 
@@ -149,6 +149,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## Build the removal rule
 
 [Two probes can implement the rule at reduced probability](drive.md). The angle of their push selects the one-level change. The radial weights must also cancel every transition starting above one. Giving up that cancellation can improve the rate for the actual photon. Either design sends energy into the line on average.
+
+## Retune the meter under a blank budget
+
+[See the calculation](adjust.md). A measurement that ignores more excitations can listen to a stronger part of the wave at the same allowed blank rate. At very low rates this can undo the leading efficiency loss. At practical rates the meter restriction still matters.
 
 ## Take stock
 
