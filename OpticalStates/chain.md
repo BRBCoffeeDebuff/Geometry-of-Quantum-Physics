@@ -1,6 +1,6 @@
 # What the clock explains and what the detector adds
 
-[Short guide through 39E](one-signal.md) · [Project index](../README.md) · [The distance picture](route.md) · [Proofs, data and code](README.md) · [Live research plan](../RESEARCH_PLAN.md)
+[Short guide through 39K](one-signal.md) · [Project index](../README.md) · [The distance picture](route.md) · [Proofs, data and code](README.md) · [Live research plan](../RESEARCH_PLAN.md)
 
 **We have a geometric comparison of light signals and a conditional reconstruction of optical quantum mechanics. We still lack a physical explanation of why one detector takes one fixed amount of action.** Follow one pulse from its wave shape to a pair of receivers.
 
@@ -99,6 +99,8 @@ The sheet picture helps quantify the missing information. Allow an edge weight o
 **Try to make the time boundary count.** [Wrap its integrated signal around a dial](turns.md). Its net turn is zero for all the original pulses. On a steady one-turn input, closed outputs matching both signed means cost at least 41.42% more energy. An interior constrained to the dial has a divergent cost. A shrinking hand removes that divergence by adding a radial degree of freedom.
 
 **Choose the ending late.** [A steady signal and a reversing one](prefix.md) may start the same. A causal device must give both the same early response. For a choice at three quarters, per-record closure and energy limit that response to 0.530 along the balanced direction. The ordinary reversing pulse calls for 0.750. A delay can resolve the conflict.
+
+**Allow occasional expensive outputs.** The [nearest whole-turn endpoint](finish.md) gives an energy bill for each early observation. A device allowed one energy unit on average can reproduce the ordinary early trace on at most 39.77% of launches. The result is sharp. This analogue uses a steady input and a prescribed circumference that ordinary optical pulses do not supply.
 
 ## The short route from a wave to two readings
 
@@ -202,4 +204,4 @@ There is also a [split-meter argument](split.md) for sharp and noisy receivers i
 2. The [classical routing model](../PhaseRouting/README.md) still permits rescaling and partial transfers at finite duration. The optical reconstruction uses additional statistical and composition assumptions. The pad test also needs a calibrated relation between phase shifts and energy.
 3. The account assumes there are definite records to compare. It leaves open how one stable record forms, how matter interacts and how propagation in spacetime arises.
 
-The [next investigation](../RESEARCH_PLAN.md) asks whether the observed early waveform can test closure even when only average energy is bounded.
+The [next investigation](../RESEARCH_PLAN.md) returns to the optical boundary and asks what a finite ending time adds to the cost of completing a measured pulse.

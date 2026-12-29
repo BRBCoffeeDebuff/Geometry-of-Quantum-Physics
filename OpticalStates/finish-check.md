@@ -1,0 +1,26 @@
+# 39K · The smallest record and what could fake it
+
+[Reader](finish.md) · [Protocol](finish-protocol.md) · [Theorem](finish-proof.md)
+
+## What to wire up
+
+Keep the [39J experiment](prefix-check.md), including independent switch choice, signed calibration, absolute deadline, and registration of every launch. Read two signed integrals at the actual output before the last quarter. Store them separately, divide by the independently supplied $L$ and use the nearest integer in each coordinate. The [formula](finish-proof.md) gives the score without needing to resolve a power trace. Use the returning preparation for the primary comparison. Keep the steady trials, final angles, timing, input records, energy and controller state. Verify no advance information, no credited delay and closed outputs by the deadline. A label known in advance invalidates the bound.
+
+The mean steady energy includes all emissions and must be bounded independently, for example by accounting for supplied energy and net withdrawal from any initially charged storage. A small empirical average on a finite sample of an unbounded variable cannot certify that premise. A bounded overrun of $\Delta$ normalized energy units increases the allowed mean score by at most $\Delta/C$. A separately certified chance of closure failure costs at most that probability on the bounded score, provided the same unconditional energy budget still holds. This is a test of a joint physical model. A failure can indicate an unaccounted energy source or the wrong time window rather than a property of the wave.
+
+Use the [midpoint](finish-test.csv) 0.69882940 with 0.02 total adverse shift per hypothesis. The remaining margin 0.28117059 gives $2\exp(-2N d^2)<0.01$ for 34 independent **returning** launches. The fair-switch expectation is 68 total. A minimum possible mean above the cut challenges the specified compact model. A maximum possible mean at or below it challenges ideal instantaneous balancing on the returning input. Use $[0,1]$ for ambiguous or missing launches. The calibration risk is separate. Use independent trials or establish the requisite conditional bounds. An energy reservoir with memory can invalidate an independent-trials calculation. Only this comparison has an inference rule. There is no measurement data set.
+
+A conservative score error bound for a vector area error of norm $\epsilon$ is
+$$
+\left(\frac{2}{\sqrt{sC}}+\frac{\sqrt2}{(1-s)C}\right)\epsilon .
+$$
+Where the score is unsaturated, $\|v\|\le\sqrt{sC}$ and the distance to the nearest integer pair is at most $1/\sqrt2$. Differentiate each quadratic piece and integrate along the segment, using continuity at ties and clipping. The coefficient is 3.706 here. An error of 0.005 alone could use almost the entire budget. The [perturbations](finish-error.csv) include a gate extending into the returning pulse. Saturation can conceal such an error on that pulse. A late gate can also reveal the ending, invalidating equality in law. Independent timing calibration is essential.
+
+## Checks and comparisons
+
+* [The two-point distribution](finish-controls.csv) spends 2.51472 on the costly trials and zero otherwise. An ordinary steady output followed by an unobserved reset after the deadline would score one at observed energy one. Its actual included endpoint is $(0.7071,0.7071)$, which fails closure. Recording full periods matters.
+* Direct equality of the target signed integrals achieves the same maximal ideal gap. It is unstable under arbitrarily small calibration errors. The old clipped projection has a gap of only $0.75-0.61872=0.13128$ under this null. The [nearest-integer score](finish-profile.csv) is continuous and need not grow with the size of the measured displacement. The cusp occurs when a different whole turn becomes cheaper.
+* [Switching halfway](finish-data.csv) leaves no gap. At two thirds the ceiling is 0.5. At 0.9 it is 0.28215 but the returning input requires nine energy units. These are diagnostics. No choice of the best observed setting enters the primary decision.
+* Run [finish.py](finish.py) and [finish_plot.py](finish_plot.py) as in [Replay](README.md#replay). Deterministic. The [finite optimization](finish-grid.csv) chooses a probability distribution on two-dimensional grids with 8 to 64 intervals per dimension. It evaluates the energy of the two intervals for each of nine candidate endpoints on $[-1,1]^2$. Those endpoints include every nearest integer there. The score independently wraps each area into a centered unit interval. With the reference and zero included, the optimal means match to $10^{-8}$. Several bare grids also attain the limit because a mixture of quiet and intermediate-cost histories saturates the linear part of the score. The separate [39J steering solves](prefix-grid.csv) check the within-interval minimization. The grid is not a set of experimental trials.
+
+**Scope decision.** The mean constraint removes a strong assumption from 39J. It does not establish compactness in nature. A device restricted to the original zero-integral input class can implement the ordinary mixer exactly. Without an independently identified compact variable, its period and a physical winding drive, this remains a controlled waveform example. Return to the original optical domain.

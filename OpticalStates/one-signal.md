@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 39E in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 39K in brief.
 
 ## Draw one picture
 
@@ -61,6 +61,16 @@ Now [ask for the same wave back](focus.md). In one worked example, out of a hund
 [Draw the energy curve](smooth.md) for a receiver at rest. A weak wave trying to start continuous motion must match the slope at the origin. A quantum exchange taking one whole step must match the line joining zero and one. These are different slopes. A control can pass through the second while staying far from the first. A different drive moves the classical receiver smoothly all the way to one, with any fraction available by stopping early.
 
 [Allow the incoming energy to vary](bright.md). For the original weak drive a continuous receiver can pass the half-step test only on launches with more than four units of incoming energy. An independent meter can check how often pulses that bright arrive. In the one-photon quantum calculation a single unit suffices on about half the launches. This is a proposed test of a particular classical receiver. Quantum mechanics already gives the second prediction.
+
+## Are we testing the wave or the receiver?
+
+[Change only the receiver](poisson.md) and an ordinary laser exceeds the earlier threshold. A laser reference and a blank can [replace two hard calibrations](reference.md) if we have an independent warning for bright pulses. We can also [compare different pairs](pairs.md). Split the signal in two and send those halves to two stations chosen from six. If every station could have had an answer ready, and two yeses never occur together, at most one entry of that list says yes. One photon in the model gives too many yeses for that picture. A hidden tag telling each half where it came from could imitate the result.
+
+## Could the hand on a dial count the action?
+
+Drive the hand with the signed waveform. On the original pulses it always comes back by exactly as much as it advanced. There is no net turn at any brightness. Suppose we introduce a steady input that makes [one whole turn](turns.md). The balanced mixer calls for about 0.707 turns at each output. If the outputs must also make whole turns, even matching those two averages needs at least 41.42% extra energy.
+
+[Decide late](prefix.md) whether to keep going or reverse. A live device must first respond to both starts in the same way. Draw the two measured movements as a point. To finish on a whole number of turns each, it must reach a point with two integer coordinates. The [nearest such point](finish.md) gives a lower bound on energy. That simplifies a proposed waveform test. It supplies no reason why light should have such a dial.
 
 ## Take stock
 

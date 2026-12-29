@@ -1181,6 +1181,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Choose how to end the pulse](OpticalStates/prefix.md) three quarters of the way through. A live mixer must already have given the same response whichever ending we choose. Finishing at whole turns on the steady input then forces an energy or timing cost. A quarter-period delay suffices only because we allow the steady output to wind back to zero.
 
+## 222. The least cost of finishing
+
+[Find the nearest possible finish](OpticalStates/finish.md) from the two early readings. Moving steadily there would be cheapest. This supplies a bounded comparison even if a mixer sometimes uses more energy than the steady pulse supplied. It can afford to imitate the ordinary early response on at most 39.77% of trials at the prescribed mean.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

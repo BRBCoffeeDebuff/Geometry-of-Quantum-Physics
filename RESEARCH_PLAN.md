@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 39K.** Screen the weakest useful energy premise for the delayed-choice comparison. Keep the same input histories and use only their common early portion. Allow rare high-energy steady outputs, requiring just a mean budget. Test whether a bounded statistic of accessible waveforms gives a sharp decision, then reassess relevance to optical experiments.
+**Current assignment — Note 39L.** Return to noncompact, zero-area light signals. The unrestricted deadline infimum is known from 33H. Screen a finite last time by which the compensating field must finish. Find the sharp action cost, check whether a finite-energy tail can attain it, and give a controlled waveform comparison.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 39E](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 39K](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 39J |
+| Criterion | Assessment after 39K |
 |---|---|
-| Proof | [A sharp delay threshold](OpticalStates/prefix-proof.md) separates whole-record processing from a live response. At energy budget three the mixer needs a quarter period, or three quarters if the steady output must retain a turn. |
-| Simplicity | The signed areas and a quadratic energy budget suffice. Ordinary linear mixing needs no winding rule or waiting time. |
-| Measurable distinction | [The controlled waveform proposal](OpticalStates/prefix-check.md) gives early readings 0.750 versus at most 0.530 on the specified trials. This conditional comparison has no photon data. |
+| Proof | [The nearest permitted endpoint](OpticalStates/finish-proof.md) supplies a sharp, bounded test of the dial model even with only a mean energy budget. Its best imitation rate is 39.77%. |
+| Simplicity | Two early integrals suffice. The compact dial adds assumptions without improving an ordinary optical prediction. |
+| Measurable distinction | [The comparison](OpticalStates/finish-check.md) requires a steady drive and closure within a fixed period. No data taken and no difference from quantum optics on the original pulses. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The projection test assumes a bound on each steady output. Next allow large rare pulses and only an average energy limit.
+**Current limit.** Set aside winding as a source of the photon step. Return to finite-duration real waveforms and bound their action from the part already measured.
 
 ## Progress
 
@@ -372,8 +372,9 @@
 | [39H](OpticalStates/pairs.md) | Can two clicks on randomly paired detectors exclude a coherent mixture without calibrating their responses? | For six possible stations, 24.55% clicks per selected station require at least 3.15% coincidences on a common list. One photon predicts zero. Switching must hide port and partner. |
 | [39I](OpticalStates/turns.md) | Can compact time histories supply an integer while still letting light split? | Zero-mean pulses have no net turns. With one turn a balanced mean split of closed signals costs 41.42% extra energy. A filled disk confined to a circle has divergent cost. |
 | [39J](OpticalStates/prefix.md) | Can a live mixer preserve integer turns while treating all ordinary pulses correctly? | On the specified histories a late reversal gives an early reading of 0.750 versus a limit of 0.530. A quarter-period delay suffices if the steady output may unwind. Keeping a whole turn requires three quarters. |
-| [39K](#from-a-wave-to-a-detector-record) | Can the early waveform alone test closure using only a mean energy budget? | Next |
-| [39L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [39K](OpticalStates/finish.md) | Can the early waveform alone test closure using only a mean energy budget? | The nearest possible finish costs at least 2.515 energy units on the target trace. Under a mean budget of one, a causal device can imitate it on at most 39.77% of launches, a sharp limit. |
+| [39L](#from-a-wave-to-a-detector-record) | How much action must a pulse have when its compensating tail has a deadline? | Next |
+| [39M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1428,7 +1429,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 39J.** Two constant-speed segments prove the delay bound without a microscopic model or a postulated future influence. The ordinary mixer is simpler. Closure and precise energy limits are extra physical inputs.
 
-**Next assignment, 39K.** Screen the weakest useful energy premise for the delayed-choice comparison. Keep the same input histories and use only their common early portion. Allow rare high-energy steady outputs, requiring just a mean budget. Test whether a bounded statistic of accessible waveforms gives a sharp decision, then reassess relevance to optical experiments.
+**Three hundred and second decision, 29 December 2026.** [39K](OpticalStates/finish.md) uses the nearest integer endpoint to remove the per-launch energy cap. A score from just two early integrals has the largest possible normalized mean gap against a deterministic target. Winding still adds no optical step on the original domain.
+
+**Simplicity check after 39K.** Two areas and a nearest point replace a cap on every launch. That is a genuine simplification of the analogue test. The extra compact dial, supplied scale and steady input make it a poor explanation of ordinary light. Keep the minimum-cost technique and move back to the real optical waveform.
+
+**Next assignment, 39L.** Return to noncompact, zero-area light signals. The unrestricted deadline infimum is known from 33H. Screen a finite last time by which the compensating field must finish. Find the sharp action cost, check whether a finite-energy tail can attain it, and give a controlled waveform comparison.
 
 ## Define what light could minimize
 
@@ -2235,6 +2240,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[39I · One turn cannot split like a wave](OpticalStates/turns.md)** The ordinary optical histories already have zero winding. If we add one turn, reproducing the balanced signed means with closed outputs needs 41.42% extra energy. The finite disk filling uses a radial degree of freedom.
 
 **[39J · How long must the mixer wait?](OpticalStates/prefix.md)** A device allowed to see the entire record can treat net winding separately. A late choice of reversal prevents a live device from doing so at the same energy. A measured delay or extra supplied energy can explain the apparent conflict.
+
+**[39K · The least cost of finishing](OpticalStates/finish.md)** A nearest point on the integer lattice bounds energy from just two early readings. The old per-trial bound fails under a mean budget. A new bounded score is optimal for the ideal reference. The assumed winding still lacks a physical basis for light.
 
 ## Decide what survives
 
