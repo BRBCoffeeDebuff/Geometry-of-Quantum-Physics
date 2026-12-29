@@ -24,3 +24,11 @@ The [verifier](verify.py) copies scripts into a temporary directory and checks e
 [Proof](rays-proof.md) applies [Aralov et al.](https://doi.org/10.1103/ktc9-9rjb), preprint Lemma 1 and Theorem 1, to a passive test in the opposite direction. [Instrument](rays-check.md), [phase and sign control](rays-phase.csv), [refinement](rays-refine.csv), [one and three modes](rays-extra.csv), [swap failure](rays-swap.csv). [Contrast](rays-test.csv) needs 4,152,435 gates per setting at .0001 adverse bias and .01 risk. Next assess local transformations.
 
 Run rays.py and rays_plot.py as in [Replay](#replay). Independent optical paths against analytic polynomials, $10^{-9}$ tolerance. Six tables and one figure replayed byte for byte.
+
+## 36B · What can an untouched reference tell us about a device?
+
+29 December 2026 UTC · [Source f958fdc](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f958fdcfb29044584c58b7c2c6963045b6f73fe7) · [Frozen comparison 5c7a42a](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5c7a42aa074a76e5f0ca3ac6c27ce882bef2b962) · [Closest result and search log](device-protocol.md) · [Finding, derivation and test](device.md) · [Data](device-data.csv) · [Solver](device.py) · [Plot](device_plot.py)
+
+[Proof](device-proof.md) specializes Wilson and Ormrod Theorem 2 and faithful probe duality. [Controls and comparison](device-check.md), [transpose](device-transpose.csv), [loss branches](device-branches.csv), [cutoff](device-cutoff.csv), [high-level reversals](device-flip.csv). [Contrast](device-test.csv) needs 51 triggers at .002 bias and .01 risk for the stated idealized laws. Next assess optimal reference sensitivity.
+
+Run device.py and device_plot.py as in [Replay](#replay). Deterministic path and operator calculations to $10^{-9}$. Twelve tables and two figures replayed byte for byte.

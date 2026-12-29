@@ -833,6 +833,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A six-port comparison](OpticalStates/rays.md) tests a sum of three alternatives with different totals. A quarter-turn of one wave can extinguish the event. The same construction, generalized by earlier optical work, can probe any finite direction in a space of amplitudes. Requiring a legal result each time enforces the usual quantum probabilities on sharp, fully accessible preparations.
 
+## 135. Compare the order of two readings
+
+[Keep one half of a pair as a reference](OpticalStates/device.md). A hypothetical device can reverse a correlation while leaving both individual histograms alone. Changing the order exposes it. Requiring the same joint results in both orders and being able to replace an input by an equivalent one leads back to quantum operations.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

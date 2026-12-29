@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 36B.** Screen the extension from preparations to transformations. Can an independently processed entangled pair plus local ordering and physically interchangeable preparations force the completely positive instrument rule without assuming linear dynamics? Try a transpose and a nonlinear counterexample. Keep all outcomes, include infinite occupation and quantify the limits of finite reference energy.
+**Current assignment — Note 36C.** Screen the best sensitivity attainable with one fixed finite-energy reference for all mean-bounded optical signals. Compare power-law and geometric weights. Seek matching upper and lower bounds, including a phase change at a rare level, and rule out any unjustified inference from a few measured outcomes to full channel accuracy.
 
 ## Current assessment
 
@@ -285,8 +285,9 @@
 | [35Y](OutcomeGeometry/receiver.md) | Can a second receiver give a symbol its number? | Quiet groups and a reciprocal test turn each symbol into a mixture of counts. Sharp accessibility or single-use discrimination then forces one count per symbol. |
 | [35Z](OutcomeGeometry/passive.md) | Can ordinary passive division supply the missing positivity? | An accessible dark symbol and consistent joint tests in passive circuits force the Poisson numbering. The agreement and thermal comparisons can both be dropped. |
 | [36A](OpticalStates/rays.md) | Does circuit consistency give the optical probability rule for superpositions? | All finite directions can be tested. Normalized accessible sharp states have squared-overlap probabilities, even across modes and occupation totals. |
-| [36B](#from-a-wave-to-a-detector-record) | Can a local device acquire the quantum instrument law from consistency with a remote reference? | Next |
-| [36C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [36B](OpticalStates/device.md) | What can an untouched reference tell us about a device? | Order and substitution conditions recover a quantum instrument on a dense set. Unchanged marginals allow an explicit nonlinear counterexample. |
+| [36C](#from-a-wave-to-a-detector-record) | How accurately can one finite-energy source test an arbitrary optical process? | Next |
+| [36D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -989,7 +990,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 36A.** The negative-count argument has become a general consistency test. The apparatus is much more complex than the conventional one-line probability rule. It is a conditional reconstruction, with no observed disagreement.
 
-**Next assignment, 36B.** Screen the extension from preparations to transformations. Can an independently processed entangled pair plus local ordering and physically interchangeable preparations force the completely positive instrument rule without assuming linear dynamics? Try a transpose and a nonlinear counterexample. Keep all outcomes, include infinite occupation and quantify the limits of finite reference energy.
+**Two hundred and fifteenth decision, 29 December 2026.** [36B](OpticalStates/device.md) uses prior local applicability and channel-state duality. Selective reference tests and substitutable preparations give the instrument law on every finite occupation block. Extending the physical claim needs regularity. Separate marginal checks miss a reversal of correlations. A finite set of sources cannot steer every finite-mean input exactly.
+
+**Simplicity check after 36B.** Order independence of full records is stronger than absence of a local change. The derivation exposes assumptions needed to use an optical device. The usual channel formula remains shorter for prediction.
+
+**Next assignment, 36C.** Screen the best sensitivity attainable with one fixed finite-energy reference for all mean-bounded optical signals. Compare power-law and geometric weights. Seek matching upper and lower bounds, including a phase change at a rare level, and rule out any unjustified inference from a few measured outcomes to full channel accuracy.
 
 ## Define what light could minimize
 
@@ -1618,6 +1623,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[35Z · Use a dark port to identify the first unit](OutcomeGeometry/passive.md)** One accessible symbol that never occurs on vacuum can suffice for a conditional reconstruction of counting by interference. The rule requires calibrated waves, independent matched tests and a common geometry.
 
 **[36A · Test a superposition](OpticalStates/rays.md)** The same wave geometry and optical apparatus constrain phase-sensitive preparations to use quantum probabilities, including entangled directions. Preparation, normalization and the geometry itself remain assumptions.
+
+**[36B · Compare the order of two readings](OpticalStates/device.md)** An untouched reference can constrain the operations on light. The separate readings alone miss a nonlinear change of correlations. Even an ideal reference with support everywhere can be badly conditioned.
 
 ## Decide what survives
 
