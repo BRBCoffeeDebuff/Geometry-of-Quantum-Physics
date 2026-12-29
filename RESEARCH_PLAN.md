@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 39T.** Screen whether the same time geometry can select the incident pulse and the meter together. Fix their duration, the energy of the light and the energy added by the meter. Encode one signed amplitude independently of the shape of the desired reply. Vary all zero-area pulses. Test whether maximizing free-field action also maximizes information read in time. Seek a simple pair and a bound valid over all shapes. Keep the action unit and readout assumptions visible.
+**Current assignment — Note 39U.** Screen whether the new matched geometry predicts a single photon record. Replace a coherent displacement by one photon of the same normalized optical mode. Compare the 39T timed pointer to the ideal full-mode counter and the 26E locality obstruction. At a fixed vacuum false-alarm probability derive the best binary decision from a pointer position. Test arbitrary pointer readouts if possible. Distinguish a record about a photon from a measured transfer of one unit.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 39S](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 39T](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 39S |
+| Criterion | Assessment after 39T |
 |---|---|
-| Proof | [A new controller](OpticalStates/replycost-proof.md) and [lower bounds](OpticalStates/replycost-bounds.md) exclude a claimed need for extreme precision. The best count is eighteen for a Gaussian reading and either seventeen or eighteen for general measurements on the coupled probe bank. |
-| Simplicity | The time sheet prices precision. The choice of a reply also uses the possible inputs and the cost of errors. Changing the price of a pulse changes the optimum count. |
-| Measurable distinction | [Two tables on vacuum](OpticalStates/replycost-check.md) give different rates of the middle two codes. A classical model with the same reading noise agrees. No experiment run. |
+| Proof | [A single antisymmetric curve](OpticalStates/matched-proof.md) optimizes the incoming waveform and the timed meter. Maximizing free action selects a different shape. [Bounds](OpticalStates/matched-bounds.md) cover all admissible curves and energy splits. |
+| Simplicity | Minimize the cost of the smoothest filling and the speed of its boundary. This explains a matching rule. The free vacuum and quantum uncertainty set the costs. |
+| Measurable distinction | [A smooth pulse versus a ramp](OpticalStates/matched-check.md) reverses which carries more usable information when access is time limited. Ordinary quantum physics agrees. No experiment run. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Restricting the source to identical repetitions of a fixed shape creates an integer choice. Brightness can be continuous. The action scale and measurement law remain physical inputs.
+**Current limit.** The common curve selects a sensitive meter for a signed amplitude. It still assumes the preparation, the clock, a quantum of action and the probability rule. A good amplitude estimate need not identify a single photon.
 
 ## Progress
 
@@ -381,8 +381,9 @@
 | [39Q](OpticalStates/gatecost.md) | Does a deadline raise the number of coherent signals needed? | The exact pulse interval requires 15. With arbitrary earlier access and no later access, 12 suffice and 11 still fail. Centering maximizes information at fixed length for this reversal. |
 | [39R](OpticalStates/effort.md) | How much energy does a timed reading cost the detector? | For the prescribed precision a single Gaussian pointer is optimal in the coupled bank. The cost in line energy drops by more than fiftyfold from 15 to 16 signals. |
 | [39S](OpticalStates/replycost.md) | How much meter energy does the actual reply require? | A five-bit reply works at 195 units where the old precision cost over 2,010. Including signal energy selects eighteen preparations for a Gaussian position reading. |
-| [39T](#from-a-wave-to-a-detector-record) | Can a single geometry choose both the light pulse and how to listen? | Next |
-| [39U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [39T](OpticalStates/matched.md) | Can the same geometry select the source pulse and the reading? | Use the same antisymmetric curve to send and read a signed amplitude. Maximum free action never gives the best timed pulse. A simple cubic achieves over 99.45% of the best information in the main example. |
+| [39U](#from-a-wave-to-a-detector-record) | What can the same timed meter tell us about a single photon? | Next |
+| [39V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -401,6 +402,7 @@ This is the project's “time space” hypothesis. Its strongest form says the g
 | **Optical holography** | A measured boundary interference pattern determines both the field and the energy removed from it. | [27U result](WaveHistory/hologram.md). [38V](OpticalStates/fringe.md) uses two brightnesses and four reference phases to test the outgoing wave. The signed area cancels a common delay. [Hidden storage](OpticalStates/fringe-proof.md) can evade all first moments. Count the reference, retention and reset. |
 | **Temporal boundary data** | The phase on a surface over a finite interval distinguishes a minimum-time route from a coherent sum over arrivals. | [27W proof and instrument](WaveHistory/comb.md). A cap on the length of a delay line can change the answer even with all exits observed. Use the retarded wave equation with a specified incoming field as the baseline. Define aperture, bandwidth, dispersion and boundary conditions. Seek distinct delayed histories with identical accessible data. Include destructive interference, later arrivals and loss. Compare information lost by a minimum with [the two switches](TemporalPaths/minimum.md) and [the finite-delay result](WaveHistory/range.md). |
 | **Filling a wave history** | A minimum for a prescribed time boundary gives both a comparison law and all physical predictions. | [Clock symmetry](OpticalStates/clock.md) selects the distance. [Stationary optics](OpticalStates/phase.md) permits a uniform prediction bound from one distance. [Arbitrary devices](OpticalStates/boundary.md) can evade strong finite-precision guarantees. The [deadline minimum](OpticalStates/earliest.md) gives a causal comparison. [Restricting the boundary](OpticalStates/memory-proof.md) measures what the receiver forgets. Its [universal detector interpretation](OpticalStates/blank.md) fails. A smoothing direction alone supplies no detector or gravitational bulk. |
+| **Source and meter** | The boundary history with greatest action should give the clearest reading within the gate. | [39T](OpticalStates/matched.md) disproves that ordering. [One geometric minimum](OpticalStates/matched-proof.md#4-one-curve-and-one-budget) prices two field contributions. Its boundary term still imports a quantum noise law. |
 | **Memory across a time cut** | How much about a past field must be retained in order to answer it? | [39N](OpticalStates/encode.md) gives exact but unstable reconstruction from a complete optimal ending. [39O](OpticalStates/message.md) needs five bits to approach optimal cost under the stated assumptions. This does not fix a physical capacity per area. |
 | **Boundary limits on transfer** | A measured response along a band fixes the control cost and the transmitted wave. | [39A](OpticalStates/band-proof.md) bounds integrated strength using an analytic continuation into a half-plane. [39B](OpticalStates/chirp.md) proves the bound is sharp in a long weak limit. The auxiliary coordinate represents damping. Test the missing phase separately. |
 | **Gravitational holography** | A boundary information or area constraint fixes an individual transfer of action or determines the probabilities. | [27V audit](WaveHistory/window-proof.md) of the units and hypotheses of [the quantum light-sheet result](https://arxiv.org/abs/1404.5635) and [the communication bound](https://arxiv.org/abs/1611.05821) first. Distinguish conditional bounds on averages from individual readings. [27X](WaveHistory/edges.md) tests one small building block of [holographic codes](https://arxiv.org/abs/1503.06237) against ordinary quantum recovery. |
@@ -1474,7 +1476,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 39S.** The state geometry helps compute precision. A choice among replies requires a loss and a rule for using the measurement. The conventional calculation has the same ingredients. An apparent discrete optimum vanishes with continuous brightness.
 
-**Next assignment, 39T.** Screen whether the same time geometry can select the incident pulse and the meter together. Fix their duration, the energy of the light and the energy added by the meter. Encode one signed amplitude independently of the shape of the desired reply. Vary all zero-area pulses. Test whether maximizing free-field action also maximizes information read in time. Seek a simple pair and a bound valid over all shapes. Keep the action unit and readout assumptions visible.
+**Three hundred and eleventh decision, 29 December 2026.** [39T](OpticalStates/matched.md) proves an exact common shape rule for the source and meter. The pulse with most free action is never the timed optimum. Sharing a field budget reduces to one minimum over boundary curves. At effective strength 10.65 the minimum lies between 80.0953 and 80.0961 units.
+
+**Simplicity check after 39T.** One curve and the price of its slopes describe the best use of two field budgets. Ordinary matched filtering explains the alignment and quantum field theory supplies the noise. The boundary reduction eliminates a separate optimization of the transmitted shape.
+
+**Next assignment, 39U.** Screen whether the new matched geometry predicts a single photon record. Replace a coherent displacement by one photon of the same normalized optical mode. Compare the 39T timed pointer to the ideal full-mode counter and the 26E locality obstruction. At a fixed vacuum false-alarm probability derive the best binary decision from a pointer position. Test arbitrary pointer readouts if possible. Distinguish a record about a photon from a measured transfer of one unit.
 
 ## Define what light could minimize
 
@@ -2299,6 +2305,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[39R · The push from the meter](OpticalStates/effort.md)** For a bank of pointers at the end of a transmission line, one Gaussian pointer attains the best precision for a given mean energy sent back. Adding one signal or listening earlier sharply reduces the required energy near the precision limit.
 
 **[39S · The cost of an adequate reply](OpticalStates/replycost.md)** At fifteen signals, changing the five-bit decoder brings the meter energy down from a precision target costing over 2,010 units to a sufficient 195. Under a joint field budget, eighteen preparations are optimal for a Gaussian reading.
+
+**[39T · One curve for source and meter](OpticalStates/matched.md)** The pulse with greatest total action never gives the clearest timed reading in this model. The best shape to transmit is also the best weight to listen with. A simple cubic captures over 99.45% of the available information in the worked example.
 
 ## Decide what survives
 

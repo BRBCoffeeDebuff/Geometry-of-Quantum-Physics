@@ -1217,6 +1217,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Ask what the receiver needs to do](OpticalStates/replycost.md). A different choice of 32 possible messages meets the same accuracy requirement with a much gentler measurement. Including the energy sent by the source selects eighteen preparations for one class of receiver. Changing their price changes the count.
 
+## 231. One curve for source and meter
+
+[Use the same curve twice](OpticalStates/matched.md). Send a smooth two-sided pulse. Weight the meter by the same curve. This nearly maximizes precision for the chosen energy price. A straight ramp carries more free action yet yields a less precise timed reading. That distinction concerns the information about an amplitude. It leaves the origin of one quantum open.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

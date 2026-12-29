@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 39S in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 39T in brief.
 
 ## Draw one picture
 
@@ -107,6 +107,12 @@ At the selected precision, adding a sixteenth signal cuts the required meter ene
 [Change the table of replies](replycost.md) while keeping the same five bits. At fifteen signals a meter costing 195 units now does the job. The chosen precision above cost over 2,010. Adding a sixteenth helps by a factor below ten for the actual task. We had asked the meter to be more precise than the job required.
 
 Charge for the light as well. The best count for a Gaussian position reading becomes eighteen. This whole number comes from buying the same pulse repeatedly. We could also vary the brightness continuously. Nothing here requires an individual detector to receive a fixed amount of action.
+
+## Could we change the light itself?
+
+[Give the sender a choice of shape](matched.md) to communicate the signed number. The best shape for the light and the best curve to weight the reading are the same. A smooth push followed by its opposite comes close. A straight ramp carries more total action than our simple smooth pulse, yet gives a worse reading in time.
+
+Here the sheet helps with a design choice. Find one curve that makes the sheet easy to fill and keeps the curve from changing too fast. We used the usual light and noise laws to set both prices. We still have to ask how that design performs when the incoming field contains a single photon.
 
 ## Take stock
 
