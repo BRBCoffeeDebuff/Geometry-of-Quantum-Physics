@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 40R.** Screen whether a limit on the number of independent correlations between the two outputs forces all-or-none transfer. Check exact and approximate limits and whether the physical premise is realistic.
+**Current assignment — Note 40S.** Screen whether enforcing an order on incident and outgoing arrival times could replace the finite-rank premise. Distinguish causal signaling from an inequality on positive-frequency clock probabilities.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 40Q](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 40R](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 40Q |
+| Criterion | Assessment after 40R |
 |---|---|
-| Proof | [The optimal two-color profile](OpticalStates/sheettime-proof.md) has infinite absolute mean delay. A bounded timing score can exclude perfect marks of the energy split. |
-| Simplicity | The same minimum stretch used for pulse action also measures scaled absolute delay with a different edge variable. |
-| Measurable distinction | [A proposed clock check](OpticalStates/sheettime-check.md) gives 0.4484 for calibrated coherent pairs against a perfect-mark upper limit of 0.3152. No experiment was conducted. |
+| Proof | [Two different chirps](OpticalStates/chirplimit-proof.md) cannot both yield finite Schmidt rank for a nonzero continuous pair under a fixed total-frequency-preserving conversion. |
+| Simplicity | A quadratic phase isolates the cost of a partial transfer. A finite set of ports supplies no exact bound on the number of correlations. |
+| Measurable distinction | [Two-copy interference](OpticalStates/chirplimit-check.md) can reject a two-term cap on a calibrated pure pair. No physical experiment was performed. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The harmonic identity is ordinary Fourier analysis. It does not derive a fixed payment or the formation of a record.
+**Current limit.** The finite-rank premise is stronger than finite apparatus resolution. A coherent whole transfer still needs an account of the record.
 
 ## Progress
 
@@ -405,8 +405,9 @@
 | [40O](OpticalStates/fraction.md) | Can every color divide exactly 60 / 40? | With separate energy spaces and no total-energy atoms, only zero and one can carry exact fractions with positive probability. A continuous spread of shares remains allowed. |
 | [40P](OpticalStates/pairtime.md) | Can two colors share a fast response? | The best common spectrum passes 66.86% of share and timing checks. Separate spectra can pass 68.82% under one fixed clock. |
 | [40Q](OpticalStates/sheettime.md) | Can a clock detect a mark that nobody reads? | Integrating the harmonic filling at one depth gives an exponential timing score. Total stretch is the scaled mean absolute delay. The ideal 40P optimum has infinite mean. |
-| [40R](#from-a-wave-to-a-detector-record) | Does a partial transfer always require infinitely many independent correlations? | Next |
-| [40S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [40R](OpticalStates/chirplimit.md) | Could two incident phases force whole transfer? | If the joint pure wave has finite Schmidt rank for two distinct chirps, a fixed conversion preserving total frequency cannot feed two continuous positive outputs at once. |
+| [40S](#from-a-wave-to-a-detector-record) | Can a no-advance rule for measured time alone exclude a partial payment? | Next |
+| [40T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1595,7 +1596,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 40Q.** A single harmonic filling gives an entire family of timing scores. Its boundary is the pair amplitude, distinct from the integrated classical field in 33G.
 
-**Next assignment, 40R.** Screen whether a limit on the number of independent correlations between the two outputs forces all-or-none transfer. Check exact and approximate limits and whether the physical premise is realistic.
+**Three hundred and thirty-fifth decision, 29 December 2026.** [40R](OpticalStates/chirplimit.md) proves a two-phase obstruction and bounds the number of effective modes. A finite port count cannot justify a finite Schmidt rank.
+
+**Simplicity check after 40R.** The cross term from squaring a sum makes one no-go theorem easy to picture. An exact finite correlation cap remains an additional assumption.
+
+**Next assignment, 40S.** Screen whether enforcing an order on incident and outgoing arrival times could replace the finite-rank premise. Distinguish causal signaling from an inequality on positive-frequency clock probabilities.
 
 ## Define what light could minimize
 
@@ -2468,6 +2473,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[40P · A fixed clock exposes a tradeoff](OpticalStates/pairtime.md)** One fixed clock gives a 1.97 percentage point advantage to retuning the wave with color. Rescaling the clock erases the gap.
 
 **[40Q · The clock and the hidden mark](OpticalStates/sheettime.md)** A persistent mark of which half of the allowed range a share occupies limits timing coincidence. Reversing phase can mimic a loss of coherence on a single test.
+
+**[40R · Two versions of one light pulse](OpticalStates/chirplimit.md)** A quadratic phase adds a cross term to the two outputs. Finite lists of product waves cannot describe both chirps if both outputs receive energy in a continuous pair.
 
 ## Decide what survives
 

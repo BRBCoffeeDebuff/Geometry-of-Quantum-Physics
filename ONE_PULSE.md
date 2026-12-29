@@ -1313,6 +1313,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The clock and the hidden mark](OpticalStates/sheettime.md) · Write the wave for possible energy splits along the edge of a sheet. The interior predicts how soon the two signals can arrive together. A hidden mark can change the timing while leaving the split histogram untouched.
 
+## 255. Two versions of one light pulse
+
+[Two versions of one light pulse](OpticalStates/chirplimit.md) · Changing the phase leaves every color equally strong. It can demand indefinitely many correlated patterns in two output waves. A grid can hide them.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

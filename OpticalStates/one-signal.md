@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 40Q in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 40R in brief.
 
 ## The shortest route through the latest results
 
@@ -217,6 +217,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## The clock and the hidden mark
 
 [See the calculation](sheettime.md). Write the wave for possible energy splits along the edge of a sheet. The interior predicts how soon the two signals can arrive together. A hidden mark can change the timing while leaving the split histogram untouched.
+
+## Two versions of one light pulse
+
+[See the calculation](chirplimit.md). Changing the phase leaves every color equally strong. It can demand indefinitely many correlated patterns in two output waves. A grid can hide them.
 
 ## Take stock
 
