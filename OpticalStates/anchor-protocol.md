@@ -34,3 +34,13 @@ n9577  site:arxiv.org optical displacement binary receiver Neyman Pearson unknow
 n9578  site:arxiv.org quantum local measurements lower bounds Gaussian post-processing binary sign of quadrature noisy joint homodyne stochastic postprocessing effects
 n9579  site:arxiv.org testing normal mean alternatives both signs likelihood ratio symmetric two-sided test Neyman Pearson Gaussian threshold absolute value optimal
 ~~~
+
+## Supplemental homodyne screen before optimizing the acceptance
+
+The first fixed-probe evaluation showed that the usual central acceptance misses other visible settings. To bound the best postprocessing, use the [generalized Neyman–Pearson lemma, Theorem 1.3](https://sites.stat.washington.edu/jaw/COURSES/580s/581/LECTNOTES/ch6a.pdf#page=6) and compare [least favorable mixture bounds, Lemma 1](https://www.princeton.edu/~umueller/nuisance.pdf#page=8). Try accepting inside a central interval and in the far tails. Use a positive combination of two opposite errors for a lower bound. Treat this as a secondary design calculation with no experimental inference. Keep the original primary probe.
+
+~~~text
+n9580  Neyman Pearson two constraints unbiased tests Gaussian location nuisance symmetric normal mean minimax bounded tails acceptance intervals power weighted size Chebyshev systems
+n9581  optimal approximation test constrained power at multiple points normal mean alternatives size unbiased two sided tests critical function finite intervals Tchebycheff systems dual minimax testing
+n9582  site:arxiv.org minimax estimation normal absolute mean bounded bias one observation optimum kernel Chebyshev Gaussian approximation convex duality
+~~~
