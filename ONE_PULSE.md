@@ -917,6 +917,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Look before the loss](OpticalStates/latent.md). Every single wave component of a proposed input can have a perfectly good distribution while the input itself contains a negative weight. Mixing with a pulse announced by a partner click exposes it. With repeatable drives the test extends to all available optical preparations.
 
+## 156. The price of reaching a state
+
+[Prepare a pulse with a quarter-cycle phase](OpticalStates/prepare.md). For one setting the target weight before loss reaches 99.36% but the apparatus accepts about one launch in 46 million. Even perfect preparation still leaves loss at the receiver.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

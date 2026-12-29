@@ -194,3 +194,11 @@ Run echo.py and echo_plot.py as in [Replay](#replay). Deterministic, $10^{-8}$ t
 [Proof](latent-proof.md), [finite contradiction](latent-check.md), [candidate](latent-prior.csv), [quadrature](latent-mesh.csv), [physical pairs](latent-pairs.csv), [dark counts](latent-loss.csv), [ordinary-wave endpoint](latent-zero.csv). [Primary](latent-test.csv) needs 47,970 launches. Next test reachability.
 
 Run latent.py and latent_plot.py as in [Replay](#replay). Deterministic, $10^{-8}$ absolute target. One hundred and thirty-two tables and twenty-two figures replayed byte for byte.
+
+## 36W · Does the same apparatus reach every optical state before loss?
+
+29 December 2026 UTC · [Source dd624c6](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/dd624c6937b253f18879bac48460ad12a8c45e88) · [Frozen comparison 2ee5d18](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/2ee5d183e84b8ca749ddb86c6562b006fcd2ca9b) · [Closest result and search log](prepare-protocol.md) · [Finding, derivation and test](prepare.md) · [Data](prepare-data.csv) · [Solver](prepare.py) · [Plot](prepare_plot.py)
+
+[Proof of density](prepare-proof.md), [phase experiment](prepare-check.md), [kernel](prepare-kernel.csv), [cutoffs](prepare-cut.csv), [ideal comparison](prepare-ideal.csv). [Primary](prepare-test.csv) needs 339,854 launches. Next test unknown devices on the dense family.
+
+Run prepare.py and prepare_plot.py as in [Replay](#replay). Deterministic with $10^{-8}$ absolute target. One hundred and thirty-seven tables and twenty-three figures replayed byte for byte.

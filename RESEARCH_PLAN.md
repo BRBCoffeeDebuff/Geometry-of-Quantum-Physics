@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 36W.** Screen whether the same controls can prepare every pre-loss state to arbitrary accuracy. Start with a heralded reference and a binary amplified comparison, derive its full kernel on occupations and test its convergence and resources. Keep state preparation separate from the positivity theorem, the actual transmitted state and any proposal to reverse physical loss.
+**Current assignment — Note 36X.** Screen whether a device acting on the dense available preparations is forced to have continuous quantum dynamics by equality of countable mixtures and local action on independent references. Try a summable expansion into signed available states, then check the cost, flagged outcomes, finite-randomization failures and the distinction between a mathematical channel and its physical implementation.
 
 ## Current assessment
 
@@ -306,8 +306,9 @@
 | [36T](OpticalStates/reverse.md) | Does physical reversibility alone explain the stretched pulse? | No. Substitution and undoing constrain two scans to be Gaussian. One reciprocal ratio then forces the ideal pulse. |
 | [36U](OpticalStates/echo.md) | Is fixed loss the only remaining freedom? | At the level of measured single-mode transformations, yes under repeated shift transport, substitution and a perfect quarter-turn echo. The underlying input states still need checking. |
 | [36V](OpticalStates/latent.md) | Can all measured states really be described by one final loss? | Under local repeated drives on joint signals, yes. Positive transmission gives a unique pre-loss quantum state. Zero gives ordinary wave mixtures. |
-| [36W](#from-a-wave-to-a-detector-record) | Does the same apparatus reach every optical state before loss? | Next |
-| [36X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [36W](OpticalStates/prepare.md) | Does the same apparatus reach every optical state before loss? | Every state is approximable in trace norm on finitely many modes given successful records and unrestricted resources. The measured closure is the fixed-loss image. |
+| [36X](#from-a-wave-to-a-detector-record) | Can ordinary randomization force continuous quantum dynamics? | Next |
+| [36Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1095,7 +1096,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 36V.** A powered operation on actual arms can supply both the reference and the measurement needed to prove positivity. This removes an independently stipulated special source but introduces joint control at arbitrarily large gains. It leaves conventional quantum optics shorter and gives the same predictions.
 
-**Next assignment, 36W.** Screen whether the same controls can prepare every pre-loss state to arbitrary accuracy. Start with a heralded reference and a binary amplified comparison, derive its full kernel on occupations and test its convergence and resources. Keep state preparation separate from the positivity theorem, the actual transmitted state and any proposal to reverse physical loss.
+**Two hundred and thirty-sixth decision, 29 December 2026.** [36W](OpticalStates/prepare.md) bounds the two rescaled binary effects uniformly over all occupations. Conditional remote preparation then reaches a dense set of states before loss. One example with 99.36% target weight costs about 46 million launches per success. Dark heralds spoil the clean limit.
+
+**Simplicity check after 36W.** The proof replaces ideal single-excitation and vacuum tests by approximate binary comparisons with a quantified price. Ordinary optics supplies the synthesis methods. Neither efficient control nor continuity of an arbitrary new device has yet been established.
+
+**Next assignment, 36X.** Screen whether a device acting on the dense available preparations is forced to have continuous quantum dynamics by equality of countable mixtures and local action on independent references. Try a summable expansion into signed available states, then check the cost, flagged outcomes, finite-randomization failures and the distinction between a mathematical channel and its physical implementation.
 
 ## Define what light could minimize
 
@@ -1770,6 +1775,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[36U · An echo fixes the drive up to one number](OpticalStates/echo.md)** A quarter turn between two equal drives can give perfect silence. The slope must vanish there. With calibrated shift and mixture controls, the whole sequence law then depends on a single scalar.
 
 **[36V · A negative entry hidden by loss](OpticalStates/latent.md)** Using repeated local stretches and threshold detectors, every available pulse must admit a quantum state before the common positive loss. An impossibility can hide even from every single wave component.
+
+**[36W · The price of reaching a state](OpticalStates/prepare.md)** A repeated drive and binary comparisons can approach every state on a fixed number of optical modes before final loss. The acceptance probability can be extremely small.
 
 ## Decide what survives
 
