@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 34V.** Screen the cost of making element occupancies in 34U into readable records before recovery. Compare recording only total energy, the set of occupied sites, and the assignment of colors. Bound recovery at fixed accessible information, including incomplete and correlated records. Keep permanent records, reversible storage and the selection of an outcome distinct.
+**Current assignment — Note 34W.** Screen recovery of an unknown wave after a site or color record in the bank. Let the receiver change its decoder while the external report remains inaccessible. Compare preservation of phase and transferred energy. Count the blank memory, discarded information, reset or work needed for the better decoder. Include a case of genuine information loss.
 
 ## Current assessment
 
@@ -253,8 +253,9 @@
 | [34S](RayGeometry/collect.md) | Can the minimum sheet prescribe the transfer of several colors? | A common smoothing depth protects the whole path for a saturated input and known storage oscillators. A low frequency cutoff determines the time cost. |
 | [34T](RayGeometry/relay.md) | Can the receiver obey the same weak law as the source? | A counterexample transfers all the energy but cannot exceed 75% pair match. An ordinary auxiliary bank fixes the mismatch. |
 | [34U](RayGeometry/array.md) | Can many small memories supply the missing oscillator bank? | Yes approximately at bounded energy with coherent collective control. Eight specified single-occupancy elements recover the pair with 98.17% probability. |
-| [34V](#from-a-wave-to-a-detector-record) | What happens when the intermediate memory keeps a readable record? | Next |
-| [34W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [34V](RayGeometry/marks.md) | What survives when the bank leaves a readable report? | At eight elements the fixed recovery falls from 98.17% to 3.51% for readable sites and to 1.75% for a full assignment. |
+| [34W](#from-a-wave-to-a-detector-record) | Can the wave still be recovered with a different decoder? | Next |
+| [34X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -829,7 +830,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 34U.** The collective oscillator limit is familiar. The error proof explains which microscopic details can be left unspecified, at the cost of independent systems and common control. For one special pair a single intermediate system and exact reversal are simpler. No reason for an individual record has appeared.
 
-**Next assignment, 34V.** Screen the cost of making element occupancies in 34U into readable records before recovery. Compare recording only total energy, the set of occupied sites, and the assignment of colors. Bound recovery at fixed accessible information, including incomplete and correlated records. Keep permanent records, reversible storage and the selection of an outcome distinct.
+**One hundred and eighty-third decision, 29 December 2026.** [34V](RayGeometry/marks.md) bounds the recovery rate even if a different measurement is used for each level of detail. A phase error with no record can defeat the same test. The fixed recovery rule must be challenged.
+
+**Simplicity check after 34V.** Counting distinguishable groups explains the perfect records. The joint uncertainty bound adds a test for noisy records. Ordinary quantum interference still supplies the probabilities, the chosen reverse exchange and the assumed record coupling.
+
+**Next assignment, 34W.** Screen recovery of an unknown wave after a site or color record in the bank. Let the receiver change its decoder while the external report remains inaccessible. Compare preservation of phase and transferred energy. Count the blank memory, discarded information, reset or work needed for the better decoder. Include a case of genuine information loss.
 
 ## Define what light could minimize
 
@@ -1394,6 +1399,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[34T · A state is more than its energy](RayGeometry/relay.md)** A direct exchange can deliver four energy units with certainty but miss the targeted state one quarter of the time. A trusted bank works. Its microscopic origin is the next question.
 
 **[34U · An array of weak elements](RayGeometry/array.md)** At fixed energy the collective memory can approximate a trusted intermediary even with uncharacterized higher levels under a common bound. This uses coherent control across sites. Concentrating the same strength on one element defeats the approximation.
+
+**[34V · Reading the bank](RayGeometry/marks.md)** The cost depends on what the marker distinguishes and how the detector retrieves the wave. Two guessing scores with separate measurements obey a sharp bound. Poor recovery alone cannot establish whether a readable record exists.
 
 ## Decide what survives
 

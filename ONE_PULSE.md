@@ -705,6 +705,10 @@ Receiving four energy units and holding the intended pair are different achievem
 
 A single element may be unable to store two excitations. Many elements can share them. At fixed energy, a bound on how strongly they couple lets us [compare the whole exchange with an oscillator](RayGeometry/array.md) without modeling every internal level. Eight specified one-at-a-time elements give 98.17% final recovery in one two-tone example. Concentrating the coupling on a single element defeats the effect. The calculation keeps the elements coherent until recovery. A detector that keeps a readable record during the exchange needs another test.
 
+## 103. Record the sites before recovery
+
+One question is how much energy entered the bank. Another is which two sites held it. A third asks which tone went where. With the original reader, [these three records](RayGeometry/marks.md) leave recovery at 98.17%, 3.51% and 1.75% respectively. These are idealized model predictions for eight elements. Recording one total need not distinguish any of the 56 successful assignments. A phase error alone can also ruin recovery.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
