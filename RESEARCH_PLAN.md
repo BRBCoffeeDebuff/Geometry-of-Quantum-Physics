@@ -2,15 +2,15 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 34A.** Screen the geometry of Hamiltonian group actions, moment maps and holomorphic isometries. If every pulse reaches the ceiling with a nonexpanding ray map, must every overlap and phase follow without the common-offset rule or independent port clocks? Test finite and continuous spectra, regularity and failure of restricted data.
+**Current assignment — Note 34B.** Screen full-support ensemble calibration, energy-constrained continuity and approximate rigidity. Can equality of one averaged energy replace pointwise saturation? Determine what a finite shortfall can hide at one target input and whether any useful bound survives at finite bandwidth. State sample costs and an explicit failure case.
 
 ## Current assessment
 
 [From a light pulse to one energy unit](ActionScale/route.md) is the short assessment. One boundary construction gives both the [minimum distance between compatible histories](ActionScale/credit.md) and a [mean energy ceiling](ActionScale/height.md) for prepared states. The [holography program](#holography-as-a-core-geometric-question) asks what can be reconstructed from boundaries and what information a receiver can keep.
 
-| Criterion | Assessment after 33Z |
+| Criterion | Assessment after 34A |
 |---|---|
-| Proof | [Energy histogram](ActionScale/spectrum.md) under two speed bounds and equality of a mean. [Joint statistics](ActionScale/ports.md) require extra delay controls. [One-unit tangent](ActionScale/silence.md) for equal-frequency modes. |
+| Proof | [One clock and full local distance control](RayGeometry/clock.md) fix relative phases when every preparation reaches the ceiling. [Energy histogram](ActionScale/spectrum.md) under two speed bounds and equality of a mean. [Joint statistics](ActionScale/ports.md) require extra delay controls. [One-unit tangent](ActionScale/silence.md) for equal-frequency modes. |
 | Simplicity | The same harmonic sheet relates smoothing and energy to probability. Conventional coherent states remain shorter given the source. A [smooth counterexample](ActionScale/bend.md) blocks inference from local distances and symmetry alone. |
 | Measurable distinction | Tests distinguish different calibrated preparations and constraints on retained readings. No departure from quantum mechanics and no physical measurements. |
 | End-to-end explanation | Open. The probability rule, inputs, scale, physical record and composition across separated labs need independent explanations. |
@@ -230,8 +230,9 @@
 | [33X](ActionScale/silence.md) | Is there a one-unit direction at silence? | Yes for two equal-frequency modes with the additional controls. Turning down the source does not prepare it. |
 | [33Y](ActionScale/boost.md) | Does observer symmetry explain the time ruler? | It selects the scalar action weighting for a quadratic ruler. Approximate comparisons can miss fine structure. |
 | [33Z](ActionScale/bend.md) | Can a perfectly calibrated local response still bend? | Yes, even with exact Doppler symmetry and a unique ground. It misses the energy ceiling. |
-| [34A](#from-a-wave-to-a-detector-record) | Does saturation across inputs also fix their relative phases? | Next |
-| [34B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [34A](RayGeometry/clock.md) | Does the clock also determine relative phases? | A full distance bound and energy saturation across inputs force the coherent kernel. Individual histories alone fail. |
+| [34B](#from-a-wave-to-a-detector-record) | Can a mean over random preparations replace an entire calibration curve? | Next |
+| [34C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -722,7 +723,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 33Z.** The nonlinear surface is more costly and earns no place as a preferred physical mechanism. It blocks a false shortcut. The positive account has one useful common geometry but still imports a state law, a scale, physical clock and readout.
 
-**Next assignment, 34A.** Screen the geometry of Hamiltonian group actions, moment maps and holomorphic isometries. If every pulse reaches the ceiling with a nonexpanding ray map, must every overlap and phase follow without the common-offset rule or independent port clocks? Test finite and continuous spectra, regularity and failure of restricted data.
+**One hundred and sixty-second decision, 29 December 2026.** [34A](RayGeometry/clock.md) needs one advancing clock, upper distance control on all changes of shape and energy saturation across preparations. The orientation follows by transporting a phase comparison along the harmonic sheet. The pure-ray framework and scale remain assumptions.
+
+**Simplicity check after 34A.** One advancing clock replaces independently adjustable phase controls for reconstructing the state kernel. The cost is a distance bound and energy calibration on a full ball of inputs. Calabi rigidity supplies the last mathematical step. No detector outcome or scale is derived.
+
+**Next assignment, 34B.** Screen full-support ensemble calibration, energy-constrained continuity and approximate rigidity. Can equality of one averaged energy replace pointwise saturation? Determine what a finite shortfall can hide at one target input and whether any useful bound survives at finite bandwidth. State sample costs and an explicit failure case.
 
 ## Define what light could minimize
 
@@ -1245,6 +1250,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[33Y · The time ruler](ActionScale/boost.md)** The scalar action geometry follows from an invariant quadratic rule. The absolute multiplier remains free and discrete near-symmetries can be misleading.
 
 **[33Z · A smooth counterexample](ActionScale/bend.md)** A nonlinear preparation can have every infinitesimal distance and affine symmetry right. It still loses energy and changes the vacuum probability.
+
+**[34A · One clock and every shape](RayGeometry/clock.md)** A bound across waveform changes makes phase transport rigid. A phase twist defeats tests confined to one history at a time.
 
 ## Decide what survives
 

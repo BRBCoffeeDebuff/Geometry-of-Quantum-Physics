@@ -27,6 +27,8 @@ Cut off the measured history at a deadline. Minimizing over compatible endings g
 
 The last two steps require controlled output modes. The single-frequency example and the broadband packet illustrate different regimes. A broadband energy need not be an integer multiple of one particular frequency.
 
+**A shorter route for a whole family.** [Note 34A](../RayGeometry/clock.md) uses one advancing clock and a speed bound on every change of waveform. If every regular input reaches its energy ceiling, even the phase between different inputs follows. This removes the need for a separate common-offset rule to get the coherent overlap. Interpreting specific port meters remains a further physical step.
+
 ## The best attempt to disprove it
 
 A [curved encoding](bend-proof.md) reads the very same sheet at every scale. It has a unique lowest state, every collinear scale symmetry, every time shift and exactly the prescribed response to infinitesimal changes everywhere. It still misses the wave energy. For the [calibrated pulse](bend-data.csv) its mean is .89735 instead of 1, and its vacuum probability is .42608 instead of .36788. The failed inference was that symmetry and local distances by themselves force all finite probabilities. This counterexample is more elaborate than the ordinary source. Its value is the assumption it exposes.

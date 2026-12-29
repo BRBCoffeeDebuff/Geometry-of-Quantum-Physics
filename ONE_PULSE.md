@@ -621,6 +621,10 @@ Distances can stay the same while a triangle's phase changes. Under a particular
 
 [Measure the slope of the sheet at every scale](ActionScale/bend.md) and wind part of each reading around a circle. This bend respects every shift and rescaling and the local response to every small perturbation. It can still fall short of the energy ceiling. The [short route through the results](ActionScale/route.md) identifies which premises did real work.
 
+## 82. Compare neighboring drawings
+
+[Slide one drawing while changing its shape](RayGeometry/clock.md). At the energy ceiling, a pure time shift already reaches the speed limit. Taking both signs of a small additional change reveals how it lines up with the clock. Smoothing the drawings until both become silence gives a common phase reference. If the speed bound applies across shapes, this fixes the whole interference rule for coherent inputs.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

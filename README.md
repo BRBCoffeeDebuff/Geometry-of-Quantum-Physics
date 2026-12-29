@@ -2,9 +2,13 @@
 
 Can a shortest-distance rule explain why quantum outcome frequencies scale with squared amplitudes? This project tests that idea with mathematical models, simulations, and independent quantum calculations.
 
-**[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
+**[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [From a light pulse to one energy unit](ActionScale/route.md) explains what the time geometry can recover, where the derivation needs an energy condition, and why the one-unit state still needs a source and a detector.
+**Current finding** · [Can one clock fix interference?](RayGeometry/clock.md) A calibrated energy equality and a distance bound across different shapes force the coherent overlap. [The short guide](ActionScale/route.md) links the time geometry to energy and a one-unit state.
+
+| Read the clock and ray studies | What to look for |
+|---|---|
+| [34A · Does the clock also determine relative phases?](RayGeometry/clock.md) | A full distance bound and energy saturation across inputs force the coherent kernel. Individual histories alone fail. |
 
 | Read the action scale studies | What to look for |
 |---|---|
