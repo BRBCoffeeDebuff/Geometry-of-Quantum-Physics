@@ -1457,6 +1457,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One photon or sometimes two?](OpticalStates/pairblind.md) · An empty launch or a hidden pair can look exactly like one excitation to a single tunable chamber. Whole-pulse coincidences can tell them apart.
 
+## 291. Why a moving clock can expose a hidden pair
+
+[Why a moving clock can expose a hidden pair](OpticalStates/randtime.md) · A pair hidden at selected times must sometimes emerge if the chamber varies both its pitch and its stop time. The resulting signal may be too small to measure.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

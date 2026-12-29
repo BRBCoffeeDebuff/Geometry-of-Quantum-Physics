@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 42A in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 42B in brief.
 
 For the recent source results, [Which distance does a wave minimize?](which-distance.md) compares the boundary calculation, the nearest state and the fastest preparation.
 
@@ -416,6 +416,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## One photon or sometimes two?
 
 [See the calculation](pairblind.md). An empty launch or a hidden pair can look exactly like one excitation to a single tunable chamber. Whole-pulse coincidences can tell them apart.
+
+## Why a moving clock can expose a hidden pair
+
+[See the calculation](randtime.md). A pair hidden at selected times must sometimes emerge if the chamber varies both its pitch and its stop time. The resulting signal may be too small to measure.
 
 ## Take stock
 
