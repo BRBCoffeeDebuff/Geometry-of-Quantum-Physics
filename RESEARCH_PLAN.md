@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 39L.** Return to noncompact, zero-area light signals. The unrestricted deadline infimum is known from 33H. Screen a finite last time by which the compensating field must finish. Find the sharp action cost, check whether a finite-energy tail can attain it, and give a controlled waveform comparison.
+**Current assignment — Note 39M.** Screen and derive an energy-limited version of the finite optical completion. Fix the same unit past and unit return time. Impose an independent total energy ceiling, compare a physically simple return with the continuum optimum and bound the discretization gap. Test whether the action advantage survives at the same energy budget.
 
 ## Current assessment
 
 **A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 39K](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 39K |
+| Criterion | Assessment after 39L |
 |---|---|
-| Proof | [The nearest permitted endpoint](OpticalStates/finish-proof.md) supplies a sharp, bounded test of the dial model even with only a mean energy budget. Its best imitation rate is 39.77%. |
-| Simplicity | Two early integrals suffice. The compact dial adds assumptions without improving an ordinary optical prediction. |
-| Measurable distinction | [The comparison](OpticalStates/finish-check.md) requires a steady drive and closure within a fixed period. No data taken and no difference from quantum optics on the original pulses. |
+| Proof | [A finite last time](OpticalStates/ending-proof.md) raises the optical action bound. Two weighted areas decide whether a finite-energy waveform attains it. |
+| Simplicity | One geometric change of clock and a square integral explain how much a deadline costs. A separate energy premise is needed for realizable designs. |
+| Measurable distinction | [A 64-step return](OpticalStates/ending-check.md) saves 0.13105 action units and almost doubles energy against a steady return. Ordinary wave analysis agrees. No data taken. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Set aside winding as a source of the photon step. Return to finite-duration real waveforms and bound their action from the part already measured.
+**Current limit.** The ideal least-action shape can require infinite energy. Next compare feasible signals under an independent energy limit.
 
 ## Progress
 
@@ -373,8 +373,9 @@
 | [39I](OpticalStates/turns.md) | Can compact time histories supply an integer while still letting light split? | Zero-mean pulses have no net turns. With one turn a balanced mean split of closed signals costs 41.42% extra energy. A filled disk confined to a circle has divergent cost. |
 | [39J](OpticalStates/prefix.md) | Can a live mixer preserve integer turns while treating all ordinary pulses correctly? | On the specified histories a late reversal gives an early reading of 0.750 versus a limit of 0.530. A quarter-period delay suffices if the steady output may unwind. Keeping a whole turn requires three quarters. |
 | [39K](OpticalStates/finish.md) | Can the early waveform alone test closure using only a mean energy budget? | The nearest possible finish costs at least 2.515 energy units on the target trace. Under a mean budget of one, a causal device can imitate it on at most 39.77% of launches, a sharp limit. |
-| [39L](#from-a-wave-to-a-detector-record) | How much action must a pulse have when its compensating tail has a deadline? | Next |
-| [39M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [39L](OpticalStates/ending.md) | How much action must a pulse have when its compensating tail has a deadline? | A change of clock gives the sharp lower limit. A unit box with unit return time can approach 0.748328 but cannot reach it with finite energy. Both ends of the tail must be checked. |
+| [39M](#from-a-wave-to-a-detector-record) | Can a simpler return keep the action advantage at a fixed energy budget? | Next |
+| [39N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1433,7 +1434,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 39K.** Two areas and a nearest point replace a cap on every launch. That is a genuine simplification of the analogue test. The extra compact dial, supplied scale and steady input make it a poor explanation of ordinary light. Keep the minimum-cost technique and move back to the real optical waveform.
 
-**Next assignment, 39L.** Return to noncompact, zero-area light signals. The unrestricted deadline infimum is known from 33H. Screen a finite last time by which the compensating field must finish. Find the sharp action cost, check whether a finite-energy tail can attain it, and give a controlled waveform comparison.
+**Three hundred and third decision, 29 December 2026.** [39L](OpticalStates/ending.md) uses a boundary clock change to convert a finite last time to the unlimited case. The excess action is an integral of a square, and the minimum is attained at finite energy only when two weighted areas vanish. The unit box fails at both ends.
+
+**Simplicity check after 39L.** A change of clock and two signed areas replace a search over all possible endings. The original optical action geometry does something useful. An action minimum alone can demand infinite energy, so it cannot generally determine a physical pulse.
+
+**Next assignment, 39M.** Screen and derive an energy-limited version of the finite optical completion. Fix the same unit past and unit return time. Impose an independent total energy ceiling, compare a physically simple return with the continuum optimum and bound the discretization gap. Test whether the action advantage survives at the same energy budget.
 
 ## Define what light could minimize
 
@@ -2242,6 +2247,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[39J · How long must the mixer wait?](OpticalStates/prefix.md)** A device allowed to see the entire record can treat net winding separately. A late choice of reversal prevents a live device from doing so at the same energy. A measured delay or extra supplied energy can explain the apparent conflict.
 
 **[39K · The least cost of finishing](OpticalStates/finish.md)** A nearest point on the integer lattice bounds energy from just two early readings. The old per-trial bound fails under a mean budget. A new bounded score is optimal for the ideal reference. The assumed winding still lacks a physical basis for light.
+
+**[39L · The last possible time for the wave](OpticalStates/ending.md)** A change of clock gives the least possible action of a pulse that must finish by a deadline. For the unit pulse a 64-step return saves 14.85% in action but costs nearly twice the energy of a flat return. The exact lower limit would require infinite energy.
 
 ## Decide what survives
 

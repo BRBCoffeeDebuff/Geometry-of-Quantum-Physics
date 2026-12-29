@@ -1185,6 +1185,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Find the nearest possible finish](OpticalStates/finish.md) from the two early readings. Moving steadily there would be cheapest. This supplies a bounded comparison even if a mixer sometimes uses more energy than the steady pulse supplied. It can afford to imitate the ordinary early response on at most 39.77% of trials at the prescribed mean.
 
+## 223. The last possible time for the wave
+
+[Specify when the wave must end](OpticalStates/ending.md). Stretch the last available instant to infinity on a new clock. The old geometric minimum then bounds the action of the entire pulse. Extending the deadline helps for every nonzero past. A finite-power source generally cannot attain the ideal shape.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
