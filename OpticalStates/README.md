@@ -2,7 +2,7 @@
 
 **[The current argument and its limits](chain.md)** · [Phase areas](pairing.md) · [Calibration](calibrate.md) · [Energy and destination](ports.md) · [What exits](outgoing.md) · [What is stored](local.md) · [The energy counterexample](forms.md) · [The distance picture](route.md) · [The clock sequence](isolate.md) · [The two-pass experiment](multi.md) · [Six-port experiment](rays.md) · [How the reference detector acquires numbers](../OutcomeGeometry/passive.md) · [Research plan](../RESEARCH_PLAN.md) · [Project index](../README.md)
 
-**[The timing price of a full phase](deadline.md)** · [Turning simultaneous memories](mixer.md) · [A moving cut](cut.md) · [Recovering phase from separated pulses](turning.md) · [Joining two parts of the sheet](seam.md)
+**[Four sides of a square](gated.md)** · [The timing price of a full phase](deadline.md) · [Turning simultaneous memories](mixer.md) · [A moving cut](cut.md) · [Recovering phase from separated pulses](turning.md) · [Joining two parts of the sheet](seam.md)
 
 **[Testing another wave shape](orthogonal.md)** · [What comes out after a flag](herald.md) · [Ordinary pulses and matched sources](quarter.md) · [Shared payments](joint.md) · [One exact amount](symbol.md) · [Several colors](harmonics.md) · [A fresh meter](again.md) · [Independent splitting](split.md)
 
@@ -414,3 +414,11 @@ Run mixer.py and mixer_plot.py as in [Replay](#replay). Deterministic identities
 [Proof and cascade construction](deadline-proof.md), [measurement](deadline-check.md), [leak sensitivity](deadline-leak.csv), [truncation](deadline-tail.csv), [rotation grid](deadline-grid.csv). [Design](deadline-test.csv) gives 1,708 optional binary readings under the ideal calibration. Directly check the silent input first. Next separate a signed area meter from the action channels.
 
 Run deadline.py and deadline_plot.py as in [Replay](#replay). Deterministic identities to $10^{-9}$. Replay matched 277 tables and 49 figures byte for byte.
+
+## 37X · Can an independent causal signed-area meter avoid the timing price and still be stable at finite deadlines?
+
+29 December 2026 UTC · [Source 37f0e2b](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/37f0e2b6c1d1fdbde7ce158b83cba8279830806b) · [Frozen comparison c4a95a0](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c4a95a093f7d6a7251d088c5b42d1ea62019dc07) · [Closest result and search log](gated-protocol.md) · [Finding, derivation and test](gated.md) · [Data](gated-data.csv) · [Solver](gated.py) · [Plot](gated_plot.py)
+
+[Proof and alternative](gated-proof.md), [instrument](gated-check.md), [integration](gated-grid.csv), [reference](gated-origin.csv), [rectangle](gated-rectangle.csv). [Design](gated-test.csv) gives 1,627 optional randomized readings for two meter rules. Next distinguish finite temporal reach from a finite number of variables.
+
+Run gated.py and gated_plot.py as in [Replay](#replay). Deterministic identities to $10^{-9}$. Replay matched 282 tables and 50 figures byte for byte.

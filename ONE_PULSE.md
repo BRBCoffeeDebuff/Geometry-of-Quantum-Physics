@@ -1025,6 +1025,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Play a signal that starts after the cut, then play its rotated companion](OpticalStates/deadline.md). With a common causal action-preserving receiver and gain-free rotation, agreement at 99% leaves room for at most 1.99% early action on the companion. The full analytic description of a particular pair assigns 10.33% there. It uses the recorded future.
 
+## 183. The phase that four local readings miss
+
+[Draw a square in four separated movements](OpticalStates/gated.md). Starting each side at a fresh origin gives no area. The enclosed unit requires information linking the sides. A separate signed meter can sum the right area as the signal arrives, but the simplest one can produce arbitrarily large partial readings at fixed action budget.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

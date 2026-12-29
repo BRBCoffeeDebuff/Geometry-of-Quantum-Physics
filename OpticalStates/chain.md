@@ -22,6 +22,8 @@ There is also a real-time way to get the whole distance. [Slide the cut along th
 
 **One short test explains the price.** Play a waveform that begins after noon, then in a separate run play its broadband quarter turn. Can a gain-free rotation of the first record agree with the second? Everything recorded on the second run before noon is missing from the first. Agreement at 99% of the full oriented comparison leaves at most $1-0.99^2=1.99\%$ of the squared norm there. This [timing limit](deadline.md) assumes a common causal receiver that preserves action. On stored waveforms the conventional two-component calculation can use future data. A known repeating tone is a different problem again.
 
+**A simpler alternative is to measure the signed area separately.** Imagine the two signals moving a pen horizontally and vertically. Keep its position from the start and add up the triangles it sweeps. This gives the full phase geometry directly. [Four separated sides of a square](gated.md) show why resetting the pen between moves loses the result. Keeping an origin forever can instead give huge partial readings even at fixed total action. A collection of fading memories with an explicit gain can give stable readings if it covers arbitrarily long times.
+
 ## The short route from a wave to two readings
 
 **First count the silences.** Suppose the direct reading has the same distribution as the sum of independent readings on equal pieces of the wave. Under repeated subdivision an ordinary pulse behaves statistically like a Poisson number of positive payments. There can be no payment, exactly one, or several. The amount of each payment might still vary.
@@ -124,4 +126,4 @@ There is also a [split-meter argument](split.md) for sharp and noisy receivers i
 2. The [classical routing model](../PhaseRouting/README.md) still permits rescaling and partial transfers at finite duration. The optical reconstruction uses additional statistical and composition assumptions. The pad test also needs a calibrated relation between phase shifts and energy.
 3. The account assumes there are definite records to compare. It leaves open how one stable record forms, how matter interacts and how propagation in spacetime arises.
 
-The [next investigation](../RESEARCH_PLAN.md) separates the signed area from the positive action record. Can a second meter keep the phase information without becoming overly sensitive to long, weak signals?
+The [next investigation](../RESEARCH_PLAN.md) asks how many memory variables a stable phase meter needs. A single running position can remember a distant past. The number of variables and the length of the memory are separate questions.

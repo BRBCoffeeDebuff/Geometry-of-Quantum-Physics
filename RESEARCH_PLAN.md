@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 37X.** Screen the simpler alternative of accumulating the signed area directly from the field and its primitive, separately from the positive action meter. Check the full integral and any smooth finite gate for a uniform bound in the minimum action norm. Vary the primitive reference, low-frequency cutoff and pulse duration. Compare 33G–J and 37T–W. Ask what this changes for a receiver required to act before the pulse ends.
+**Current assignment — Note 37Y.** Screen whether a finite number of linear causal memory variables can supply stable additive area readings for every duration. Allow an arbitrarily long past, rational time-invariant responses including integrators and an instantaneous bilinear output. Test low-frequency poles, cancellations, direct feedthrough and a finite-band approximation. Compare 37V–X before adding components.
 
 ## Current assessment
 
 **A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 37W |
+| Criterion | Assessment after 37X |
 |---|---|
-| Proof | The [minimum over a time boundary](OpticalStates/clock.md) supplies a squared distance. [Moving the cut](OpticalStates/cut.md) gives causal meters for it. [A pair of signals](OpticalStates/deadline-proof.md) constrains the phase that those same records can represent. The [conditional single-event rule](OpticalStates/quarter.md) still needs a common probability geometry and a source. [Testing a second wave shape](OpticalStates/orthogonal.md) can expose a false identification of that source. |
-| Simplicity | A right triangle explains the timing bound. The sheet and the filter bank explain different features of the distance. A single conventional frequency integral is shorter for computing it. Neither picture reduces the independent physical assumptions needed for a detector. |
+| Proof | The [minimum over a time boundary](OpticalStates/clock.md) supplies a squared distance. [Moving the cut](OpticalStates/cut.md) gives causal meters for it. [A pair of signals](OpticalStates/deadline-proof.md) constrains the phase that those same records can represent. The [conditional single-event rule](OpticalStates/quarter.md) still needs a common probability geometry and a source. [Testing a second wave shape](OpticalStates/orthogonal.md) can expose a false identification of that source. [A square](OpticalStates/gated-proof.md) rules out summing stable readings of uniformly bounded time span to get the oriented area on all signals. |
+| Simplicity | For a complete pulse, two running positions and one area sum give the phase geometry directly. A square explains what resetting loses. The conventional integral is just as short. Stable measurements inside a gate require more care. |
 | Measurable distinction | In the [deadline design](OpticalStates/deadline-check.md), 99% orientation agreement bounds the early action fraction by 1.99% for a silent first input. Offline analysis assigns 10.33% to the chosen companion and already fails silence on the first input. This separates processing rules. There are no laboratory results or departures from quantum mechanics. |
 | End-to-end explanation | Open. Ideal weak preparation requires ever more launches. It still presupposes a flag, a shared probability geometry and actual records. The universal action scale, irreversible selection, interactions of matter and physical spacetime dynamics remain unexplained. |
 
-**Current limit.** The holographic filling compares complete histories. Full phase on stored data is compatible with causal propagation. Requiring the same channels to deliver an instantaneous phase and a timely positive action record is restrictive. No extra time direction, faster travel, gravitational duality or fundamental measurement law follows. Next examine a separate signed-area meter.
+**Current limit.** A surface fixed by wave history is a mathematical form of holography. No extra time direction, faster travel, gravitational duality or fundamental measurement law follows. A separate signed meter with gain and arbitrarily long memories can give stable partial readings. Next ask how many memory variables are necessary.
 
 ## Progress
 
@@ -333,8 +333,9 @@
 | [37U](OpticalStates/cut.md) | Can the collection of all cuts give the optical action directly in real time? | Yes. Odd, centered even and past-only readings each recover the action. Pairing even and odd directly yields only $2/\pi$ of the oriented term. Two causal meters with the same total differ at the deadline. |
 | [37V](OpticalStates/mixer.md) | Is the phase deficit unavoidable in an instantaneous mixture of causal exponential memories? | Yes for a fixed real skew contraction. One-stage memories achieve at best $2/\pi$ uniformly, rising to .79097 with two stages. A mixer tuned to one frequency can do better at that frequency. |
 | [37W](OpticalStates/deadline.md) | Can causal meters approach a full phase without indefinitely postponing the record? | No for a causal isometry with a simultaneous contraction and all real waveforms. A two-input test bounds the early action by one minus the squared score. A family of causal designs approaches unity while postponing the action. |
-| [37X](#from-a-wave-to-a-detector-record) | Can an independent causal signed-area meter avoid the timing price and still be stable at finite deadlines? | Next |
-| [37Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [37X](OpticalStates/gated.md) | Can an independent causal signed-area meter avoid the timing price and still be stable at finite deadlines? | With gain and unbounded memory, yes. A simpler origin-based meter is exact on a whole pulse but unstable in a gate. Continuous readings of bounded temporal span cannot add up correctly on arbitrary pulses. |
+| [37Y](#from-a-wave-to-a-detector-record) | Does stable accumulation of the optical area need infinitely many linear memory variables? | Next |
+| [37Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1230,7 +1231,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 37W.** A projection onto two time intervals gives the useful inequality. A simple silence check already distinguishes the ideal offline reference. The cascade adds a proof of attainability in a limit and complexity as a device. A definite event, the absolute scale and a law of observation remain separate.
 
-**Next assignment, 37X.** Screen the simpler alternative of accumulating the signed area directly from the field and its primitive, separately from the positive action meter. Check the full integral and any smooth finite gate for a uniform bound in the minimum action norm. Vary the primitive reference, low-frequency cutoff and pulse duration. Compare 33G–J and 37T–W. Ask what this changes for a receiver required to act before the pulse ends.
+**Two hundred and sixty-third decision, 29 December 2026.** [37X](OpticalStates/gated.md) separates a signed area meter from a positive action record. The unit square contradicts exact addition of continuous readings of bounded time span. A gain-corrected bank with unbounded reach supplies stable readings and the correct total.
+
+**Simplicity check after 37X.** One running position per signal and an area accumulator suffice for complete pulses. The instability of short readings is real under the action norm. Keeping the positive action meter separate avoids an unnecessary demand on the geometry. The cost of finite-dimensional stable realization remains open.
+
+**Next assignment, 37Y.** Screen whether a finite number of linear causal memory variables can supply stable additive area readings for every duration. Allow an arbitrarily long past, rational time-invariant responses including integrators and an instantaneous bilinear output. Test low-frequency poles, cancellations, direct feedthrough and a finite-band approximation. Compare 37V–X before adding components.
 
 ## Define what light could minimize
 
@@ -1959,6 +1964,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[37V · The best phase from simultaneous memories](OpticalStates/mixer.md)** A rotation among fading memories guarantees at most 63.66% of the signed area across all frequencies. A second stage raises the guarantee to 79.10% while keeping exactly the same distance.
 
 **[37W · A timing cost for representing phase](OpticalStates/deadline.md)** A causal action-preserving receiver that approaches perfect simultaneous phase rotation on all real inputs must postpone its action beyond every fixed deadline. One pair of waveforms already gives a quantitative test.
+
+**[37X · The phase that four local readings miss](OpticalStates/gated.md)** The four sides of a square enclose one unit of area, yet each side measured from a fresh origin gives zero. The same obstruction holds for arbitrary continuous additive readings of bounded temporal span. A stable solution uses long memory and gain.
 
 ## Decide what survives
 
