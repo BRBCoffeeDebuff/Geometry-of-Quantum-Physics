@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Two routes to the same wave phase](OpticalStates/scaled.md) A scale change and a compensating wait can erase the wave contribution exactly. A clock running on the table throughout both histories disappears as well.
+**Current finding** · [A fixed payment breaks the light’s scale symmetry](OpticalStates/charge.md) Two orders can give 70% excitation in both cases while the outgoing light distinguishes every paid run. A separate reservoir can restore the symmetry of the measured rates.
 
 ### What the geometry explains so far
 
@@ -161,6 +161,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [40K · Does interference persist as the clock window grows?](OpticalStates/persist.md) | A fixed source can sustain the signal indefinitely only through connected point levels. For bounded frequency density, the four-copy contrast has a sharp cubic upper bound. |
 | [40L · Can changing observer expose a hidden clock?](OpticalStates/doppler.md) | Sliding a wave along a logarithmic frequency axis bounds every interval of one relative width. Two scale comparisons limit the four-copy signal even with vacuum and arbitrarily soft frequencies. |
 | [40M · Can two histories cancel the wave exactly?](OpticalStates/scaled.md) | Waiting before or after scaling can give every wave component the same angle. A clock reveals itself only if the routes give it different active durations. |
+| [40N · Can the free wave’s symmetry survive a fixed payment?](OpticalStates/charge.md) | Conserving total energy while scaling only the light rules out a transfer to a fixed detector if the complete operation respects that scale. Equal detector rates alone miss it. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

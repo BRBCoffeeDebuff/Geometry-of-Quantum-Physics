@@ -140,7 +140,8 @@ def main():
                        "wait.py", "wait_plot.py",
                        "persist.py", "persist_plot.py",
                        "doppler.py", "doppler_plot.py",
-                       "scaled.py", "scaled_plot.py"):
+                       "scaled.py", "scaled_plot.py",
+                       "charge.py", "charge_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

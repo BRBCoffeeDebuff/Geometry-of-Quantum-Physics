@@ -2,7 +2,15 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 40M in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 40N in brief.
+
+## The shortest route through the latest results
+
+Start with [two units of light and a detector that takes one](charge.md). Raising the frequency before or after the payment changes the leftover light. Recording only the detector misses the difference. A reservoir that pays the detector itself can erase the whole effect.
+
+Then ask what a sharp frequency tells us. [A hidden clock can fake two equal steps](tower.md). [Separate waits](wait.md) can expose that clock if the light is isolated, but a narrow continuous band can mimic the result. [Persistence](persist.md) separates lines from bands only in an ideal limit or with another quantitative assumption.
+
+Finally, [slide the spectrum](doppler.md) and [compare two orders of a wait](scaled.md). Both use the same geometry of a stretched time history. They help identify where a phase might reside. They still need an independently calibrated receiver. [How much stock the controller needs](accuracy.md) is a separate, precision-dependent calculation.
 
 ## Draw one picture
 
@@ -193,6 +201,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## Two routes to the same wave phase
 
 [See the calculation](scaled.md). Ten ticks at a rate ten percent higher match eleven ordinary ticks. One wave can follow two histories and end in the same state. A clock on the table cannot reveal the difference unless its own active duration changes.
+
+## A fixed payment breaks the light’s scale symmetry
+
+[See the calculation](charge.md). Raise two units by ten percent, then subtract one. That leaves 1.2. Subtract first and raise the remainder instead. That leaves 1.1. A detector that reports one in both cases hides this difference.
 
 ## Take stock
 

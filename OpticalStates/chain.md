@@ -1,6 +1,6 @@
 # What the clock explains and what the detector adds
 
-[Short guide through 40M](one-signal.md) · [Project index](../README.md) · [The distance picture](route.md) · [Proofs, data and code](README.md) · [Live research plan](../RESEARCH_PLAN.md)
+[Short guide through 40N](one-signal.md) · [Project index](../README.md) · [The distance picture](route.md) · [Proofs, data and code](README.md) · [Live research plan](../RESEARCH_PLAN.md)
 
 **We have a geometric comparison of light signals and a conditional reconstruction of optical quantum mechanics. We still lack a physical explanation of why one detector takes one fixed amount of action.** Follow one pulse from its wave shape to a pair of receivers.
 
@@ -158,6 +158,8 @@ The sheet picture helps quantify the missing information. Allow an edge weight o
 
 **[Two routes to the same wave phase](scaled.md)** A scale change and a compensating wait can erase the wave contribution exactly. A clock running on the table throughout both histories disappears as well.
 
+**[A fixed payment breaks the light’s scale symmetry](charge.md)** Two orders can give 70% excitation in both cases while the outgoing light distinguishes every paid run. A separate reservoir can restore the symmetry of the measured rates.
+
 ## The short route from a wave to two readings
 
 **First count the silences on complete pulses.** Suppose the direct reading has the same distribution as the sum of independent readings on equal pieces of the wave. Under repeated subdivision an ordinary pulse behaves statistically like a Poisson number of positive payments. There can be no payment, exactly one, or several. The amount of each payment might still vary.
@@ -260,4 +262,4 @@ There is also a [split-meter argument](split.md) for sharp and noisy receivers i
 2. The [classical routing model](../PhaseRouting/README.md) still permits rescaling and partial transfers at finite duration. The optical reconstruction uses additional statistical and composition assumptions. The pad test also needs a calibrated relation between phase shifts and energy.
 3. The account assumes there are definite records to compare. It leaves open how one stable record forms, how matter interacts and how propagation in spacetime arises.
 
-The [next investigation](../RESEARCH_PLAN.md) follows this question. If a whole interaction respects the same scale symmetry, can it transfer anything into a fixed clock?
+The [next investigation](../RESEARCH_PLAN.md) follows this question. Can a detector whose own energy scale follows the color take a fixed action, and what must it retain?

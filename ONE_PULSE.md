@@ -1297,6 +1297,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Two routes to the same wave phase](OpticalStates/scaled.md) · Ten ticks at a rate ten percent higher match eleven ordinary ticks. One wave can follow two histories and end in the same state. A clock on the table cannot reveal the difference unless its own active duration changes.
 
+## 251. A fixed payment breaks the light’s scale symmetry
+
+[A fixed payment breaks the light’s scale symmetry](OpticalStates/charge.md) · Raise two units by ten percent, then subtract one. That leaves 1.2. Subtract first and raise the remainder instead. That leaves 1.1. A detector that reports one in both cases hides this difference.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

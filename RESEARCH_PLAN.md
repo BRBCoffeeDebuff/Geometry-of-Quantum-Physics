@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 40N.** Screen energy conservation during actual reception. Can the same interaction commute with a scale change on free light, respect total frequency and deposit a fixed nonzero amount in an unscaled clock? Seek a quantitative tradeoff under approximate symmetry, calibrated controls and finite energy resolution.
+**Current assignment — Note 40O.** Screen the physically different proposal of a fixed action across colors. Let a light pulse of continuous energy leave a specified fraction in a detector that also scales. Can ordinary independent outgoing sectors realize an exact proportional split with normalizable states? Separate complete absorption into a continuum from partial transfer and quantify the role of bandwidth, finite resolution and a shared mode label.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 40M](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 40N](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 40M |
+| Criterion | Assessment after 40N |
 |---|---|
-| Proof | [Two identities](OpticalStates/scaled-proof.md) characterize a frequency that changes scale and a conserved part that stays fixed. An ordinary shared-duration clock cancels out. |
-| Simplicity | One signal can test wave cancellation. Its single fringe cannot identify a clock uniquely. Different internal durations require actual control. |
-| Measurable distinction | [The two-path proposal](OpticalStates/scaled-check.md) tests cancellation, with exact false positives from ordinary loss of path coherence. No evidence of new physics. |
+| Proof | [The obstruction](OpticalStates/charge-proof.md) rules out a net payment to an unscaled sector when the whole interaction preserves total energy and respects the light’s dilation. |
+| Simplicity | Changing the order of scaling and subtracting one energy gap gives a direct measurement. The main effect follows from ordinary energy accounting. |
+| Measurable distinction | [Two energy histograms](OpticalStates/charge-check.md) distinguish the order of payment and scaling even at equal detector rates. Both classical and quantum models agree. No data yet. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Scale and time geometry can separate contributions to a phase under controlled evolution. A fixed transfer into a real detector and an irreversible record remain open.
+**Current limit.** The obstruction applies to fixed energy. Fixed action across colors can require different energies. An unscaled source may also pay the detector.
 
 ## Progress
 
@@ -401,8 +401,9 @@
 | [40K](OpticalStates/persist.md) | Does interference persist as the clock window grows? | A fixed source can sustain the signal indefinitely only through connected point levels. For bounded frequency density, the four-copy contrast has a sharp cubic upper bound. |
 | [40L](OpticalStates/doppler.md) | Can changing observer expose a hidden clock? | Sliding a wave along a logarithmic frequency axis bounds every interval of one relative width. Two scale comparisons limit the four-copy signal even with vacuum and arbitrarily soft frequencies. |
 | [40M](OpticalStates/scaled.md) | Can two histories cancel the wave exactly? | Waiting before or after scaling can give every wave component the same angle. A clock reveals itself only if the routes give it different active durations. |
-| [40N](#from-a-wave-to-a-detector-record) | If a whole interaction respects the same scale symmetry, can it transfer anything into a fixed clock? | Next |
-| [40O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [40N](OpticalStates/charge.md) | Can the free wave’s symmetry survive a fixed payment? | Conserving total energy while scaling only the light rules out a transfer to a fixed detector if the complete operation respects that scale. Equal detector rates alone miss it. |
+| [40O](#from-a-wave-to-a-detector-record) | Can a detector whose own energy scale follows the color take a fixed action, and what must it retain? | Next |
+| [40P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1575,7 +1576,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 40M.** Ten ticks at a rate ten percent higher give the same phase as eleven ordinary ticks. The simplicity is conditional on active control of the internal duration.
 
-**Next assignment, 40N.** Screen energy conservation during actual reception. Can the same interaction commute with a scale change on free light, respect total frequency and deposit a fixed nonzero amount in an unscaled clock? Seek a quantitative tradeoff under approximate symmetry, calibrated controls and finite energy resolution.
+**Three hundred and thirty-first decision, 29 December 2026.** [40N](OpticalStates/charge.md) shows why exact scale covariance of the whole receiver prevents charging the unscaled sector. Measuring the outgoing wave distinguishes two orders with the very same detector rate. A reservoir-fed detector is an explicit escape.
+
+**Simplicity check after 40N.** Two orders of subtraction and scaling differ by an amount seen in the remaining wave. Classical energy accounting already gives the effect. No coherent circuit or hidden winner is needed.
+
+**Next assignment, 40O.** Screen the physically different proposal of a fixed action across colors. Let a light pulse of continuous energy leave a specified fraction in a detector that also scales. Can ordinary independent outgoing sectors realize an exact proportional split with normalizable states? Separate complete absorption into a continuum from partial transfer and quantify the role of bandwidth, finite resolution and a shared mode label.
 
 ## Define what light could minimize
 
@@ -2440,6 +2445,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[40L · A shift on the octave ruler](OpticalStates/doppler.md)** Two inputs and a calibrated change of frequency scale replace a spectral density assumption. A detector clock can lie outside the scaling law.
 
 **[40M · Two routes to the same wave phase](OpticalStates/scaled.md)** A scale change and a compensating wait can erase the wave contribution exactly. A clock running on the table throughout both histories disappears as well.
+
+**[40N · A fixed payment breaks the light’s scale symmetry](OpticalStates/charge.md)** Two orders can give 70% excitation in both cases while the outgoing light distinguishes every paid run. A separate reservoir can restore the symmetry of the measured rates.
 
 ## Decide what survives
 

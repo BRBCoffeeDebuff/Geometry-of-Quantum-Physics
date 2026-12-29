@@ -17,6 +17,10 @@ The free light generator $G$ scales by $a>1$ under a unitary $V$. A detector gen
 
 Use units in which detector step 1 is independently calibrated. Scale 1.1, initial light uniform on $[2,2.04]$, detector at zero, conversion probability 0.7 on both paths. Compare two independent runs with the two orderings before considering a path interferometer. Test sensitivity to finite energy resolution and small out-of-band tails. Use 200 independent trials per order, 1% target size for a single directional test, 0.02 bias budget per observed probability. Controls include no exchange, energy supplied by an external drive, equal elastic rates, phase variation, a broad packet of width 0.4, a wrong calibration and a threshold reached in just one order. Hold out widths 0.065 and 0.22. Use a direct conserving rotation and independent output integration. Require absolute probability agreement within $10^{-9}$ for a boundary-resolved integration. State exactly how much of the previous scale hypothesis is being abandoned if a receiver works.
 
+## Broad-packet screen
+
+The sharp maximum overlap of two translated waveforms of bounded support is already [31B and its prior results](../Retention/gate-protocol.md), including Haagerup and de la Harpe, Theorem 1. See also [later treatment, Theorem 1.6](https://arxiv.org/pdf/1202.3962#page=4) and [finite quantum batteries, Eq. (11)](https://arxiv.org/pdf/1908.10884#page=4). Apply this directly in the frequency coordinate only when each incident frequency has the same transfer probability.
+
 ## Queries
 
 ~~~text
@@ -40,4 +44,8 @@ Use units in which detector step 1 is independently calibrated. Scale 1.1, initi
 9 site:arxiv.org quantum collision thermostat quantum maps narrow wave packets stationary scattering energies qudit Jacob Parrondo Esposito
 10 site:arxiv.org Fuchs Caves fidelity minimum Bhattacharyya coefficient POVM fidelity overlap statistical distance quantum states measurement theorem
 10 site:arxiv.org fringe visibility detector fidelity which path Englert inequality generalized interferometer detector overlap visibility fidelity Banaszek
+11 site:arxiv.org numerical radius nilpotent translation operator overlap time finite width interval autocorrelation shifted function Haagerup de la Harpe triangle support maximum correlation
+11 site:arxiv.org maximum overlap shifted wavepacket limited energy ladder reference frame catalytic coherence sine state cos pi phase optimal energy conserving quantum battery
+12 site:arxiv.org optimal state finite quantum battery overlap translation by gap coherence energy conserving operation shifted target sine state Ozawa Chiribella energy requirement
+12 site:arxiv.org communications autocorrelation compact interval shift constrained maximum finite support overlap cosine numerical radius quantum pulse
 ~~~
