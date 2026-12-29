@@ -104,3 +104,11 @@ Run minimum.py and minimum_plot.py as in [Replay](#replay). Absolute tolerance $
 [Proof](parity-proof.md) reverses the setting of the known exchange measurement in Eq. 8 of the [two-copy study](https://arxiv.org/pdf/2211.12992#page=2). [Checks](parity-check.md), [quadrature](parity-mesh.csv), [signed control](parity-signed.csv), [loss and cutoff](parity-counts.csv), [separate readings](parity-cats.csv), [refinement](parity-refine.csv). [Primary comparison](parity-test.csv) uses 189 launches at .002 bias and .01 directional risk. Next test closure under additional circuits.
 
 Run parity.py and parity_plot.py as in [Replay](#replay). Absolute tolerance $10^{-8}$ for converged checks. Sixty-four tables and eleven figures replayed byte for byte.
+
+## 36L · Can ordinary output probabilities force the missing positivity without identifying parity with a match?
+
+29 December 2026 UTC · [Source ac55557](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ac555575a488cf95cbbb44cbdade8fbe9725f36f) · [Frozen comparison 744987f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/744987fdfc3582d4a50e31eb6c220e11fb6af1c9) · [Closest result and search log](screen-protocol.md) · [Finding, derivation and test](screen.md) · [Data](screen-data.csv) · [Solver](screen.py) · [Plot](screen_plot.py)
+
+[Proof](screen-proof.md) credits Van Herstraeten and Chabaud Theorem 3 and Aralov et al. Theorem 1. [Instrument](screen-check.md), [local curves](screen-local.csv), [derivative grid](screen-mesh.csv), [jitter and failed double-precision check](screen-jitter.csv), [nine-port experiment](screen-many.csv), [cost](screen-cost.csv). [Test](screen-test.csv) uses 580 launches at .002 bias and .01 directional risk. Next try only silent events.
+
+Run screen.py and screen_plot.py as in [Replay](#replay). Target $10^{-8}$ absolute, higher precision check for small jitter. Seventy-one tables and twelve figures replayed byte for byte.

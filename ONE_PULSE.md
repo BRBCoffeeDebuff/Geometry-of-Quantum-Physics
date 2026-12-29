@@ -873,6 +873,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Compare two pulses](OpticalStates/parity.md). One experiment records the distance between their wave readings. The other mixes the pulses and counts. If the histograms agree under a precise calibration then the odd–even averages fit on one geometric map. A dot product can still be negative.
 
+## 145. Two local meter responses can force a quantum state
+
+[Test a cloud of wave readings](OpticalStates/screen.md). One detector's blank and first-mark probabilities can look valid for every displacement. A second detector after equal splitting exposes a negative joint rate. The joint curvature rule in all finite passive circuits forces an ordinary density matrix for the cloud.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

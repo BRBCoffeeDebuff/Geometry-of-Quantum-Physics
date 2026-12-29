@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 36L.** Screen whether single-output radial calibration, independent sources and passive optical circuits already force positivity of every inferred state without postulating that parity is a match. Try to remove both the signed comparison and the shared map as premises. Test how little calibrated counting and how many auxiliary sources this needs. Keep physical readout distinct from identification of a state.
+**Current assignment — Note 36M.** Screen whether first-mark calibration can be removed by using only blank and nonblank detectors after weak taps. Compare probabilities for different subsets of blank ports on the same launch. Try to replace the special auxiliary source by a single input that can be made exactly dark against a wave. Track joint calibration, finite losses and the cost of a rare conditioning event.
 
 ## Current assessment
 
@@ -295,8 +295,9 @@
 | [36I](OpticalStates/emission.md) | Can a device physically implement a general clock change without emitting into vacuum? | A frequency reversal forces a mean cost on vacuum in quantum mechanics. Rare gain breaks a universal click-rate inference. |
 | [36J](OpticalStates/minimum.md) | Can approaching the least emission fix the record distribution? | Two gains and minimum emission force a squeezed vacuum. Exact mean fields then fix the device. At every positive tolerance a two-photon test can fail completely. |
 | [36K](OpticalStates/parity.md) | Can a physical comparison replace two assumptions about the geometry of probabilities? | A calibrated radial histogram forces signed interference averages onto one map visible to waves. Valid histograms can still give a negative comparison. |
-| [36L](#from-a-wave-to-a-detector-record) | Can ordinary output probabilities force the missing positivity without identifying parity with a match? | Next |
-| [36M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [36L](OpticalStates/screen.md) | Can ordinary output probabilities force the missing positivity without identifying parity with a match? | Yes with a joint rule for blank and first-mark outcomes. Passive circuits then force a positive optical state. One port alone fails. |
+| [36M](#from-a-wave-to-a-detector-record) | Can silent ports alone generate the local curvature test? | Next |
+| [36N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1040,7 +1041,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 36K.** The map follows from a testable distributional relation. This spends a count model and a calibration on every pair. Conventional quantum mechanics gives the parity identity by swapping two inputs. The reciprocal argument clarifies assumptions but is longer.
 
-**Next assignment, 36L.** Screen whether single-output radial calibration, independent sources and passive optical circuits already force positivity of every inferred state without postulating that parity is a match. Try to remove both the signed comparison and the shared map as premises. Test how little calibrated counting and how many auxiliary sources this needs. Keep physical readout distinct from identification of a state.
+**Two hundred and twenty-fifth decision, 29 December 2026.** [36L](OpticalStates/screen.md) uses a local differential detector rule on joint screens and ordinary nonnegative event probabilities to force a unique positive density operator. Gaussian averaging and tightness remove any analytic input assumption. One extra reference source type suffices in several modes. Calibration of the detector response remains open.
+
+**Simplicity check after 36L.** The proof replaces a common probability map and accessibility with specific receiver and circuit laws. It reduces what needs to be assumed about a count meter, but the local curvature calibration remains substantial. Conventional quantum optics predicts the same responses.
+
+**Next assignment, 36M.** Screen whether first-mark calibration can be removed by using only blank and nonblank detectors after weak taps. Compare probabilities for different subsets of blank ports on the same launch. Try to replace the special auxiliary source by a single input that can be made exactly dark against a wave. Track joint calibration, finite losses and the cost of a rare conditioning event.
 
 ## Define what light could minimize
 
@@ -1691,6 +1696,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[36J · When the least emission fixes the state](OpticalStates/minimum.md)** The two gains and the minimum noise pin down a squeezed vacuum. Testing a whole device is harder. Even an arbitrarily small excess permits complete failure on two photons unless other constraints intervene.
 
 **[36K · Can two ordinary histograms force a single geometric map?](OpticalStates/parity.md)** Yes for the signed comparisons under a specific radial calibration. The map is visible to waves. A negative comparison shows why identifying it with a probability still requires evidence.
+
+**[36L · Two local meter responses can force a quantum state](OpticalStates/screen.md)** The blank and first-mark rules, extended to independent references and passive circuits, force the ordinary quantum description of a wave reading. An explicit cloud passes every local test and fails after one split.
 
 ## Decide what survives
 
