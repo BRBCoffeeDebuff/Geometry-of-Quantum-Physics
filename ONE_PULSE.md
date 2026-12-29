@@ -1397,6 +1397,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [How much the shape can change](OpticalStates/nearshape.md) · At 99% whole-state fidelity the wave itself must match some member of the family by at least 97%. Selecting a small band of frequencies can hide an entirely wrong shape.
 
+## 276. A missing particle and its partner
+
+[A missing particle and its partner](OpticalStates/six.md) · Six orbitals suffice to test a source assumption. A free source scores at most half with four frames but can look perfect if we throw away trials.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

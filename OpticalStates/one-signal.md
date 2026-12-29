@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 41L in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 41M in brief.
 
 ## The shortest way to see the difference
 
@@ -354,6 +354,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## How much the shape can change
 
 [See the calculation](nearshape.md). At 99% whole-state fidelity the wave itself must match some member of the family by at least 97%. Selecting a small band of frequencies can hide an entirely wrong shape.
+
+## A missing particle and its partner
+
+[See the calculation](six.md). Six orbitals suffice to test a source assumption. A free source scores at most half with four frames but can look perfect if we throw away trials.
 
 ## Take stock
 
