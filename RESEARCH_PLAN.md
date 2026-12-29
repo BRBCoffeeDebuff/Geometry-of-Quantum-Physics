@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 34C.** Screen finite calibration and tangent rigidity. For equal-frequency modes, does energy equality on just the individual basis directions plus the global distance bound force the one-unit tangent for every superposition? Test what fails at finite amplitude and what a herald would measure.
+**Current assignment — Note 34D.** Screen approximate energy and moment constraints on a single frequency. Under the global nonexpansion bound, can finite calibration accuracy fix a one-unit state or only a window of useful strengths? Try a dead zone, track false heralds, and separate mathematical existence from a detector record.
 
 ## Current assessment
 
@@ -232,8 +232,9 @@
 | [33Z](ActionScale/bend.md) | Can a perfectly calibrated local response still bend? | Yes, even with exact Doppler symmetry and a unique ground. It misses the energy ceiling. |
 | [34A](RayGeometry/clock.md) | Does the clock also determine relative phases? | A full distance bound and energy saturation across inputs force the coherent kernel. Individual histories alone fail. |
 | [34B](RayGeometry/ensemble.md) | Can a single ensemble mean suffice? | Yes exactly on a sphere with full support. Small average losses can hide large local failures. |
-| [34C](#from-a-wave-to-a-detector-record) | Can a finite list fix the one-unit directions? | Next |
-| [34D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [34C](RayGeometry/basis.md) | Can separate basis checks fix a shared direction? | A linear one-unit tangent follows at equal frequency. Strong superpositions can still fail. |
+| [34D](#from-a-wave-to-a-detector-record) | Can a small error erase the one-unit tangent? | Next |
+| [34E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -732,7 +733,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 34B.** One exact average replaces pointwise equality. Its precision cost rises rapidly with the number of modes, and the full distance premise remains. For a specific failure the direct comparison is shorter.
 
-**Next assignment, 34C.** Screen finite calibration and tangent rigidity. For equal-frequency modes, does energy equality on just the individual basis directions plus the global distance bound force the one-unit tangent for every superposition? Test what fails at finite amplitude and what a herald would measure.
+**One hundred and sixty-fourth decision, 29 December 2026.** [34C](RayGeometry/basis.md) obtains the weak direction and a finite ideal flag bound from exact axis means plus global distance control. Projecting onto a one-norm ball preserves each calibration while changing bright mixtures.
+
+**Simplicity check after 34C.** At a common frequency only one exact energy measurement law per input basis direction is needed for the tangent, plus upper distance control for all combinations. This is less than a whole coherent family but predicts less. The measurement rule and flag remain physical inputs.
+
+**Next assignment, 34D.** Screen approximate energy and moment constraints on a single frequency. Under the global nonexpansion bound, can finite calibration accuracy fix a one-unit state or only a window of useful strengths? Try a dead zone, track false heralds, and separate mathematical existence from a detector record.
 
 ## Define what light could minimize
 
@@ -1259,6 +1264,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[34A · One clock and every shape](RayGeometry/clock.md)** A bound across waveform changes makes phase transport rigid. A phase twist defeats tests confined to one history at a time.
 
 **[34B · One exact average](RayGeometry/ensemble.md)** Smoothing makes the sphere sufficient for a mathematical identity. Rare failures make this an expensive way to check a particular pulse.
+
+**[34C · A finite basis](RayGeometry/basis.md)** Axis calibrations plus an all-input bound fix weak superpositions. Bright mixtures can still lose energy in a way invisible on every axis.
 
 ## Decide what survives
 
