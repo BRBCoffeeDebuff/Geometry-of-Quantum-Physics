@@ -2,7 +2,7 @@
 
 **[What one signal tells us through 38P](one-signal.md)** · [The current argument and its limits](chain.md) · [Phase areas](pairing.md) · [Calibration](calibrate.md) · [Energy and destination](ports.md) · [What exits](outgoing.md) · [What is stored](local.md) · [The energy counterexample](forms.md) · [The distance picture](route.md) · [The clock sequence](isolate.md) · [The two-pass experiment](multi.md) · [Six-port experiment](rays.md) · [How the reference detector acquires numbers](../OutcomeGeometry/passive.md) · [Research plan](../RESEARCH_PLAN.md) · [Project index](../README.md)
 
-**[A rotor with inertia](fold.md)** · [A shared step](spacing.md) · [A finite blank record](stopping.md) · [Two states and many pushes](pulses.md) · [A fixed action level](level.md) · [A histogram test](ceiling.md) · [A bit and a payment](payment.md) · [An early reading](meter.md) · [An independent clock](ticks.md) · [Two times on one beam](windows.md) · [When vacuum calibration matters](anchor.md) · [The optimum binary response](binary.md) · [A gate and a memory](memory.md) · [The energy limit](budget.md) · [The cost of two templates](filters.md) · [The blank probability fails](blank.md) · [A finite-energy test pair](partner.md) · [The sharp early limit](earliest.md) · [Two visible readings](spiral.md) · [Limits of finite memory](poles.md)
+**[A traveling wave](moving.md)** · [A rotor with inertia](fold.md) · [A shared step](spacing.md) · [A finite blank record](stopping.md) · [Two states and many pushes](pulses.md) · [A fixed action level](level.md) · [A histogram test](ceiling.md) · [A bit and a payment](payment.md) · [An early reading](meter.md) · [An independent clock](ticks.md) · [Two times on one beam](windows.md) · [When vacuum calibration matters](anchor.md) · [The optimum binary response](binary.md) · [A gate and a memory](memory.md) · [The energy limit](budget.md) · [The cost of two templates](filters.md) · [The blank probability fails](blank.md) · [A finite-energy test pair](partner.md) · [The sharp early limit](earliest.md) · [Two visible readings](spiral.md) · [Limits of finite memory](poles.md)
 
 **[Four sides of a square](gated.md)** · [The timing price of a full phase](deadline.md) · [Turning simultaneous memories](mixer.md) · [A moving cut](cut.md) · [Recovering phase from separated pulses](turning.md) · [Joining two parts of the sheet](seam.md)
 
@@ -584,3 +584,11 @@ Run spacing.py and spacing_plot.py as in [Replay](#replay). Deterministic checks
 [Proof](fold-proof.md), [sharp coefficient](fold-price.md), [experiment and tests](fold-check.md), [grids](fold-grid.csv), [cutoffs](fold-trunc.csv), [orders](fold-orders.csv), [smoothing](fold-smooth.csv), [alternative preparation](fold-ready.csv), [cost](fold-price.csv), [independent calculation](fold-ode.csv), [sample size](fold-test.csv). Next let the rotor move during the interaction.
 
 Run fold.py and fold_plot.py as in [Replay](#replay). Resolved probabilities agree within $10^{-9}$, with the discontinuous amplitude sampling exception and correction recorded. Replay matched 409 tables and 70 figures byte for byte.
+
+## 38S · Does letting the rotor move give a directed record at finite work?
+
+29 December 2026 UTC · [Source 991da01](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/991da01499c632085df67893cc7d380ca148a39d) · [Frozen comparison a7f474c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a7f474cb9aced3051db6e058695a79e0a5bbc782) · [Closest result and search log](moving-protocol.md) · [Finding, derivation and test](moving.md) · [Data](moving-data.csv) · [Solver](moving.py) · [Plot](moving_plot.py)
+
+[Proof](moving-proof.md), [experimental and numerical checks](moving-check.md), [time traces](moving-trace.csv), [controls](moving-controls.csv), [momentum cutoffs](moving-grid.csv), [independent propagation](moving-rk.csv), [sample size](moving-test.csv). Next test a single conditional step for all occupied inputs.
+
+Run moving.py and moving_plot.py as in [Replay](#replay). Deterministic resolved checks agree within $10^{-9}$. Replay matched 415 tables and 71 figures byte for byte.

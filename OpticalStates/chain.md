@@ -64,6 +64,8 @@ The sheet picture helps quantify the missing information. Allow an edge weight o
 
 **Inspect the rotating pointer.** A [phase that rises and falls](fold.md) gives exactly the same blank rates as a full ramp. Let the return take just one tenth of the ring. About 80% of trials deliver one positive momentum unit. The opposite motion hidden in the rest makes the mean exactly zero. A perfect endpoint shift by a discontinuous ramp would require infinite kinetic energy halfway through the imprint.
 
+**Let the rotor move.** A [weak traveling potential](moving.md) produces a forward transfer on 99.23% of one-unit inputs at the two-revolution setting. It returns to ready for 94.12% of two-unit inputs. The full calculation accounts for both torque and the work done by the drive.
+
 ## The short route from a wave to two readings
 
 **First count the silences on complete pulses.** Suppose the direct reading has the same distribution as the sum of independent readings on equal pieces of the wave. Under repeated subdivision an ordinary pulse behaves statistically like a Poisson number of positive payments. There can be no payment, exactly one, or several. The amount of each payment might still vary.
@@ -166,4 +168,4 @@ There is also a [split-meter argument](split.md) for sharp and noisy receivers i
 2. The [classical routing model](../PhaseRouting/README.md) still permits rescaling and partial transfers at finite duration. The optical reconstruction uses additional statistical and composition assumptions. The pad test also needs a calibrated relation between phase shifts and energy.
 3. The account assumes there are definite records to compare. It leaves open how one stable record forms, how matter interacts and how propagation in spacetime arises.
 
-The [next investigation](../RESEARCH_PLAN.md) asks how allowing the pointer to move during the coupling changes the attainable momentum and the required work.
+The [next investigation](../RESEARCH_PLAN.md) asks whether one shaped drive can register the same positive momentum step on any nonempty input.

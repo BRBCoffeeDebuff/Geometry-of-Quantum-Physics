@@ -1109,6 +1109,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [An accurate clock](OpticalStates/fold.md) can turn both ways. Make the phase climb for nine tenths of the circle, then come down quickly. The rotor yields one positive unit of momentum about 80% of the time. Rarer large reverse changes make the mean zero. Preserving the same empty-test probabilities does not specify a payment.
 
+## 204. A good first hit can hide a bad second one
+
+[A traveling wave](OpticalStates/moving.md) can give a freely moving rotor one positive momentum step on nearly every one-unit input. Send in two and it nearly returns to ready. The geometry of a half turn and a full turn explains the failure. The drive supplies energy and the optical input sets its strength.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
