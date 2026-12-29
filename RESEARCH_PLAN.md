@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 40Q.** Screen whether the harmonic filling used in the action geometry also measures the mean absolute separation of these arrivals. Check tails, sharp bounds and finite observation times.
+**Current assignment — Note 40R.** Screen whether a limit on the number of independent correlations between the two outputs forces all-or-none transfer. Check exact and approximate limits and whether the physical premise is realistic.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 40P](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 40Q](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 40P |
+| Criterion | Assessment after 40Q |
 |---|---|
-| Proof | [Exact bounds](OpticalStates/pairtime-proof.md) distinguish one common amplitude from retuning it across two bands at a fixed clock. |
-| Simplicity | At fixed total frequency, varying the share is what lets the wave localize a relative delay. |
-| Measurable distinction | [A proposed test](OpticalStates/pairtime-check.md) separates 66.86% and 68.82% for ideal waves. A 3% pair loss can hide the gap. No experiment was conducted. |
+| Proof | [The optimal two-color profile](OpticalStates/sheettime-proof.md) has infinite absolute mean delay. A bounded timing score can exclude perfect marks of the energy split. |
+| Simplicity | The same minimum stretch used for pulse action also measures scaled absolute delay with a different edge variable. |
+| Measurable distinction | [A proposed clock check](OpticalStates/sheettime-check.md) gives 0.4484 for calibrated coherent pairs against a perfect-mark upper limit of 0.3152. No experiment was conducted. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The external clock and a particular two-output readout are inputs.
+**Current limit.** The harmonic identity is ordinary Fourier analysis. It does not derive a fixed payment or the formation of a record.
 
 ## Progress
 
@@ -404,8 +404,9 @@
 | [40N](OpticalStates/charge.md) | Can the free wave’s symmetry survive a fixed payment? | Conserving total energy while scaling only the light rules out a transfer to a fixed detector if the complete operation respects that scale. Equal detector rates alone miss it. |
 | [40O](OpticalStates/fraction.md) | Can every color divide exactly 60 / 40? | With separate energy spaces and no total-energy atoms, only zero and one can carry exact fractions with positive probability. A continuous spread of shares remains allowed. |
 | [40P](OpticalStates/pairtime.md) | Can two colors share a fast response? | The best common spectrum passes 66.86% of share and timing checks. Separate spectra can pass 68.82% under one fixed clock. |
-| [40Q](#from-a-wave-to-a-detector-record) | Does the best score require unbounded delays? | Next |
-| [40R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [40Q](OpticalStates/sheettime.md) | Can a clock detect a mark that nobody reads? | Integrating the harmonic filling at one depth gives an exponential timing score. Total stretch is the scaled mean absolute delay. The ideal 40P optimum has infinite mean. |
+| [40R](#from-a-wave-to-a-detector-record) | Does a partial transfer always require infinitely many independent correlations? | Next |
+| [40S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1590,7 +1591,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 40P.** The direction along fixed total frequency gives a simple picture of relative time. Conventional Fourier propagation gives identical scores.
 
-**Next assignment, 40Q.** Screen whether the harmonic filling used in the action geometry also measures the mean absolute separation of these arrivals. Check tails, sharp bounds and finite observation times.
+**Three hundred and thirty-fourth decision, 29 December 2026.** [40Q](OpticalStates/sheettime.md) excludes a persistent perfect mark from a high enough timing score with a calibrated support bound. A low score can arise from phase alone.
+
+**Simplicity check after 40Q.** A single harmonic filling gives an entire family of timing scores. Its boundary is the pair amplitude, distinct from the integrated classical field in 33G.
+
+**Next assignment, 40R.** Screen whether a limit on the number of independent correlations between the two outputs forces all-or-none transfer. Check exact and approximate limits and whether the physical premise is realistic.
 
 ## Define what light could minimize
 
@@ -2461,6 +2466,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[40O · The two edges of the energy map](OpticalStates/fraction.md)** An exact interior share is a line of zero area in two continuous energy coordinates. Empty states give the two axes their own probability.
 
 **[40P · A fixed clock exposes a tradeoff](OpticalStates/pairtime.md)** One fixed clock gives a 1.97 percentage point advantage to retuning the wave with color. Rescaling the clock erases the gap.
+
+**[40Q · The clock and the hidden mark](OpticalStates/sheettime.md)** A persistent mark of which half of the allowed range a share occupies limits timing coincidence. Reversing phase can mimic a loss of coherence on a single test.
 
 ## Decide what survives
 

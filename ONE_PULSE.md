@@ -1309,6 +1309,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A fixed clock exposes a tradeoff](OpticalStates/pairtime.md) · A narrow range of splits blurs the difference of arrival times. Use one stopwatch to see why a shape good for one color can be worse at another.
 
+## 254. The clock and the hidden mark
+
+[The clock and the hidden mark](OpticalStates/sheettime.md) · Write the wave for possible energy splits along the edge of a sheet. The interior predicts how soon the two signals can arrive together. A hidden mark can change the timing while leaving the split histogram untouched.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
