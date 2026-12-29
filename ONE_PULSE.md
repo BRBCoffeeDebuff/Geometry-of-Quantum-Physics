@@ -1089,6 +1089,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The tail alone rules out perfect preparation](OpticalStates/ceiling.md) if the unconditional vacuum histogram survives. A one-excitation wave gives extra large readings. At any fixed positive signal rate the signals alone exceed the entire allowed tail far enough out. No choice of blank wave can undo those trials.
 
+## 199. One light on the panel, many states inside
+
+[One fixed detector level](OpticalStates/level.md) can conceal several different states. Under the calibrated translation law even the best single state misses a third of all signals. Four states sharing an action can already hold over 99.5%. A different two-state mechanism matches the blank law by supplying the nonlinear rotation explicitly.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

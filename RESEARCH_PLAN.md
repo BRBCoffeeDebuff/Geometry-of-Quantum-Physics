@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 38N.** Screen the amount inside the probe itself. Keep a pure initial pointer, the calibrated Gaussian return law and translation coupling. Can all signals enter a fixed action level with finite degeneracy? Quantify the least leakage and ask what changes if the pointer, coupling law or number of storage modes is changed. Compare with a direct oscillator readout.
+**Current assignment — Note 38O.** Screen whether a two-state receiver driven by a time sequence of linear couplings to the same real quadrature can produce the Gaussian return. Allow noncommuting controls. Compare exact and approximate agreement at finite integrated strength. Identify an observable finite test, and separate the cost of the control from the action deposited.
 
 ## Current assessment
 
 **A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 38M |
+| Criterion | Assessment after 38N |
 |---|---|
-| Proof | [One vacuum histogram](OpticalStates/ceiling-proof.md) rules out exactly one matched outgoing excitation on every signal at any positive rate. Approaching the optimum requires [logarithmically growing mean occupation](OpticalStates/ceiling-cost.md). |
-| Simplicity | Signals alone would overfill the vacuum tail. No detailed detector response is required. The standard one-excitation wavefunction supplies the input to the proof. |
-| Measurable distinction | At the reference rate, 80% efficient [quadrature readout](OpticalStates/ceiling-check.md) predicts at least 6.35% in a specified tail for perfect signals versus 4.50% on vacuum. These are incompatible output requirements within ordinary physics. No lab observations. |
+| Proof | For a pure [translation probe](OpticalStates/level-proof.md) the calibrated return law forces leakage outside every finite-dimensional signal level. A nonlinear two-state control supplies a counterexample when translation is dropped. |
+| Simplicity | The blank law fixes the overlap of any two translated states. The usual oscillator density matrix gives the same optimum. Two return rates suffice for a weaker test at the reference gain. |
+| Measurable distinction | [Paired vacuum bits and a broadened input](OpticalStates/level-test.md) give a 0.844 percentage point contrast against a one-state translation readout. This compares apparatus models within quantum mechanics. No lab data. |
 | End-to-end explanation | Open. Ideal weak preparation requires ever more launches. It still presupposes a flag, a shared probability geometry and actual records. The universal action scale, irreversible selection, interactions of matter and physical spacetime dynamics remain unexplained. |
 
-**Current limit.** Bounds on a wave leaving the apparatus cannot settle the energy stored in the detector. Next examine a fixed action level of the probe itself.
+**Current limit.** A finite number of states at one stored action cannot implement the exact translation model. The bit does not fix the occupied level or its degeneracy. Next test time-dependent control of a two-state probe.
 
 ## Progress
 
@@ -349,8 +349,9 @@
 | [38K](OpticalStates/meter.md) | Can an actual meter release the independent readings at each tick? | A controlled line and separate probes give the desired finite list as a limit. The signed area measures probe disturbance. An ideal ground test supplies the binary decision. |
 | [38L](OpticalStates/payment.md) | Does the calibrated bit require a single outgoing excitation or even fix the mean cost? | No. Preserving the measured quadrature limits the one-excitation fraction on signals to 96.60%. Two equally cheap phase choices reach this ceiling and zero respectively. |
 | [38M](OpticalStates/ceiling.md) | Could a different calibration give exactly one outgoing excitation per signal? | No at any positive rate if a single unconditional vacuum quadrature histogram is preserved in the tested mode. At 29.29% the ceiling is 97.78%, attainable only at infinite mean occupation. |
-| [38N](#from-a-wave-to-a-detector-record) | Can the detector itself store exactly one fixed unit on every signal? | Next |
-| [38O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [38N](OpticalStates/level.md) | Can the detector itself store exactly one fixed unit on every signal? | No for a pure translation probe with the calibrated Gaussian return and finite degeneracy. One state can hold at most 66.97% of signals. A nonlinear rotation evades this restriction. |
+| [38O](#from-a-wave-to-a-detector-record) | Can finite linear control of a two-state probe reproduce the return law? | Next |
+| [38P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1310,7 +1311,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 38M.** One histogram and a rate replace process tomography for this exclusion. The explanation is the usual oscillator wavefunction and nonnegative probabilities. It does not address what the detector stores or where the quantum of action comes from.
 
-**Next assignment, 38N.** Screen the amount inside the probe itself. Keep a pure initial pointer, the calibrated Gaussian return law and translation coupling. Can all signals enter a fixed action level with finite degeneracy? Quantify the least leakage and ask what changes if the pointer, coupling law or number of storage modes is changed. Compare with a direct oscillator readout.
+**Two hundred and seventy-ninth decision, 29 December 2026.** [38N](OpticalStates/level.md) bounds storage in the detector independently of the outgoing wave. The return law fixes the geometry of a pure translation orbit. The signal mixture has an infinite tail. Two input widths already exclude confinement to a single signal state at the reference setting, though this weaker test fails at half gain.
+
+**Simplicity check after 38N.** The translation comparison replaces a particular oscillator by a rule for overlaps. Ordinary projection of the same oscillator is the shorter calculation. The two-width test avoids a full calibration for a weaker exclusion. Degeneracy and the action step still need independent physical justification.
+
+**Next assignment, 38O.** Screen whether a two-state receiver driven by a time sequence of linear couplings to the same real quadrature can produce the Gaussian return. Allow noncommuting controls. Compare exact and approximate agreement at finite integrated strength. Identify an observable finite test, and separate the cost of the control from the action deposited.
 
 ## Define what light could minimize
 
@@ -2071,6 +2076,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[38L · A bit does not fix a payment](OpticalStates/payment.md)** Two instruments with identical reporting rates on every input and the same minimum mean outgoing occupation can leave opposite parities on signals. Even the optimal one-excitation fraction is below one for the prescribed response with a preserved quadrature.
 
 **[38M · Too many large readings](OpticalStates/ceiling.md)** Perfect single-excitation signals would force more large field readings than an unchanged vacuum histogram allows, even with arbitrary blank states. This restricts outgoing waves. Energy stored inside a detector is a separate question.
+
+**[38N · One light on the panel, many states inside](OpticalStates/level.md)** A pure detector moved by translations with the calibrated Gaussian return law needs infinitely many states. At most 66.97% of signals can occupy one specified state and 99.51% can fit into four states with the same action. Two return rates test a weaker claim. A nonlinear control can reproduce the rates with one signal state.
 
 ## Decide what survives
 

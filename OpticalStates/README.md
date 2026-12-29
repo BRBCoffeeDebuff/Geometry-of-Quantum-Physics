@@ -2,7 +2,7 @@
 
 **[The current argument and its limits](chain.md)** · [Phase areas](pairing.md) · [Calibration](calibrate.md) · [Energy and destination](ports.md) · [What exits](outgoing.md) · [What is stored](local.md) · [The energy counterexample](forms.md) · [The distance picture](route.md) · [The clock sequence](isolate.md) · [The two-pass experiment](multi.md) · [Six-port experiment](rays.md) · [How the reference detector acquires numbers](../OutcomeGeometry/passive.md) · [Research plan](../RESEARCH_PLAN.md) · [Project index](../README.md)
 
-**[A histogram test](ceiling.md)** · [A bit and a payment](payment.md) · [An early reading](meter.md) · [An independent clock](ticks.md) · [Two times on one beam](windows.md) · [When vacuum calibration matters](anchor.md) · [The optimum binary response](binary.md) · [A gate and a memory](memory.md) · [The energy limit](budget.md) · [The cost of two templates](filters.md) · [The blank probability fails](blank.md) · [A finite-energy test pair](partner.md) · [The sharp early limit](earliest.md) · [Two visible readings](spiral.md) · [Limits of finite memory](poles.md)
+**[A fixed action level](level.md)** · [A histogram test](ceiling.md) · [A bit and a payment](payment.md) · [An early reading](meter.md) · [An independent clock](ticks.md) · [Two times on one beam](windows.md) · [When vacuum calibration matters](anchor.md) · [The optimum binary response](binary.md) · [A gate and a memory](memory.md) · [The energy limit](budget.md) · [The cost of two templates](filters.md) · [The blank probability fails](blank.md) · [A finite-energy test pair](partner.md) · [The sharp early limit](earliest.md) · [Two visible readings](spiral.md) · [Limits of finite memory](poles.md)
 
 **[Four sides of a square](gated.md)** · [The timing price of a full phase](deadline.md) · [Turning simultaneous memories](mixer.md) · [A moving cut](cut.md) · [Recovering phase from separated pulses](turning.md) · [Joining two parts of the sheet](seam.md)
 
@@ -544,3 +544,11 @@ Run payment.py and payment_plot.py as in [Replay](#replay). Resolved probabiliti
 [Sharp probability proof](ceiling-proof.md), [logarithmic cost](ceiling-cost.md), [test](ceiling-check.md), [independent histogram](ceiling-hist.csv), [finite-cost sequence](ceiling-ramp.csv), [rates](ceiling-curve.csv), [tail sampling](ceiling-test.csv). Next examine a deposit in the probe itself.
 
 Run ceiling.py and ceiling_plot.py as in [Replay](#replay). Resolved identities within $10^{-9}$ with separate quadrature, tail and transition-width controls. Replay matched 372 tables and 65 figures byte for byte.
+
+## 38N · Can the detector itself store exactly one fixed unit on every signal?
+
+29 December 2026 UTC · [Source 5857f00](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5857f00d4450debc4a2da7b109b60287bffad7f0) · [Frozen comparison c3e59f1](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c3e59f111b0d483d10198a4bc7968e925a1609f0) · [Closest result and search log](level-protocol.md) · [Finding, derivation and test](level.md) · [Data](level-data.csv) · [Solver](level.py) · [Plot](level_plot.py)
+
+[Proof](level-proof.md), [experiment](level-test.md), [numerical checks](level-check.md), [grids](level-grid.csv), [ordinary basis](level-vector.csv), [ladder](level-ladder.csv), [scores](level-scores.csv), [sample size](level-test.csv). Next examine finite control of a two-state probe.
+
+Run level.py and level_plot.py as in [Replay](#replay). Deterministic resolved probabilities agree within $10^{-9}$. Replay matched 378 tables and 66 figures byte for byte.
