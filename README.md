@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Can one clock separate the colors?](RayGeometry/tones.md) · A single source test fixes a multimode coherent family under exact frequency separation and rotating couplings. At a 1 to 2 resonance both sources pass that test but predict different vacuum probabilities.
+**Current finding** · [A light pulse and its time shift](RayGeometry/budget.md) · Under a quantum bound on the source's energy channels, the minimum cost of a sheet spanning two wave histories gives their match probability. Mean energy alone fails.
 
 | Read the clock and ray studies | What to look for |
 |---|---|
@@ -17,6 +17,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [34G · Can one dark rotation fix a source?](RayGeometry/dark.md) | At one nonzero force, zero lowering strength across all frequencies forces the ordinary vacuum ladder. |
 | [34H · What if the rotating probe is only nearly dark?](RayGeometry/counts.md) | A calibrated residual bounds the entire released histogram at that bias. Extrapolation fails. |
 | [34I · Can one clock separate every color?](RayGeometry/tones.md) | Exact nonresonance resolves the prepared family. One fast unit can otherwise hide among two slow ones. |
+| [34J · Can two energy minima fix a pulse overlap?](RayGeometry/budget.md) | Yes with an operator energy bound and one clock. This works for continuous frequencies. |
 
 | Read the action scale studies | What to look for |
 |---|---|

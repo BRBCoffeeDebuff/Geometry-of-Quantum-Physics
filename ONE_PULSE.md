@@ -657,6 +657,10 @@ An instrument gives an upper limit on silence. At the [tested force](RayGeometry
 
 Two slow units and one fast unit have the same total energy if the fast frequency is double. [A hidden link](RayGeometry/tones.md) can leave a pair of rotating probes silent at one alignment but change the zero fraction when one phase reverses. If every whole-number combination has a different total and the probes are exactly silent, the prepared states are fixed on their continuous lowest branch. Even then the rest of the apparatus can differ.
 
+## 91. Compare two entire pulses
+
+Slide a pulse by one time unit, subtract the two drawings and integrate along the edge. [Let the sheet settle](RayGeometry/budget.md). In this example its cost is 1.04. Under a precise energy constraint on the source, a receiver that accepts only the original state accepts the shifted pulse about 35% of the time. This conclusion tolerates overlapping frequencies. A mean energy measurement alone misses fluctuations that can change the result.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
