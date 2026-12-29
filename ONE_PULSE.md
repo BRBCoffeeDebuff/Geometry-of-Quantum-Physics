@@ -993,6 +993,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Check which receivers stay silent](OpticalStates/joint.md). If one payment is shared, two receivers count it as activity. The whole apparatus counts it once. In the model a 20% sharing rule preserves both average deposits and the entire total distribution, yet changes the second receiver's chance of silence from 74.08% to 67.03%.
 
+## 175. What a quarter turn can establish
+
+[Turn a faint wave a quarter cycle](OpticalStates/quarter.md). The first changes in two perpendicular directions determine a unit reference in the specified geometry. Comparing two such references gives the squared overlap of their wave shapes. A detector can follow an entire intensity scan on one phase while ignoring the other phase.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

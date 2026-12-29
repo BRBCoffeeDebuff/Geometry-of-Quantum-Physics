@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 37P.** Screen whether a matched nonblank reference can be identified by ordinary wave probes at just two phases without assuming phase symmetry or full visibility. If so test exclusive single-event routing for a separately supplied preparation, and distinguish the preparation from a selected subset of ordinary launches. Compare 33X and 35X–Z. Try a single phase, finite errors, an unobserved direction, a false reference and an ordinary one-pulse alternative.
+**Current assignment — Note 37Q.** Screen whether a physical flag on an ordinary wave can supply the missing reference. Try phase averaging, requiring a verified blank branch and weak disturbance when the flag is ignored. Compare a continuous phase average, a finite list of phases and a phase-stable launch. Track the scaling needed for errors, flag rate, usable copies and preservation of interference. Challenge the geometry with hidden records and an ordinary nondestructive quantum counter. Compare 33X, 35X and 37P.
 
 ## Current assessment
 
@@ -325,8 +325,9 @@
 | [37M](OpticalStates/harmonics.md) | Can the geometry of a time boundary relate the steps of many colors? | Under two whole-wave split laws, a single pooled score can test a common action step across a finite band. Equal weighting improves the worst-mode precision. |
 | [37N](OpticalStates/symbol.md) | Can one visible nonblank symbol turn the distance law into fixed payments without the full optical reconstruction? | Yes for ordinary waves with independent equal subdivision and a phase-insensitive, fully visible unit reference. An interval can imitate the entire one-step curve. |
 | [37O](OpticalStates/joint.md) | Can one time profile test both the step and its destination on ordinary waves? | Additive silence rates rule out shared increments under joint subdivision. A bounded score checks their size. A time scan covers other waveforms only with extra response assumptions. |
-| [37P](#from-a-wave-to-a-detector-record) | Can two tested phases identify a one-payment preparation and its destination law? | Next |
-| [37Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [37P](OpticalStates/quarter.md) | Can two tested phases identify a one-payment preparation and its destination law? | Under the common probability geometry, saturating two weak responses identifies a supplied reference. The match between references is squared wave overlap. A single angle fails. |
+| [37Q](#from-a-wave-to-a-detector-record) | Can a physical flag prepare the reference without assuming a single excitation? | Next |
+| [37R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1190,7 +1191,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 37O.** The log blank probabilities explain a separation between shared payments and coincidences. Two simple laws are distinguishable at realistic sample counts given good calibration. The finite guarantee on an arbitrary response is too sensitive to small errors. The measured action scale and existence of records remain inputs.
 
-**Next assignment, 37P.** Screen whether a matched nonblank reference can be identified by ordinary wave probes at just two phases without assuming phase symmetry or full visibility. If so test exclusive single-event routing for a separately supplied preparation, and distinguish the preparation from a selected subset of ordinary launches. Compare 33X and 35X–Z. Try a single phase, finite errors, an unobserved direction, a false reference and an ordinary one-pulse alternative.
+**Two hundred and fifty-fifth decision, 29 December 2026.** [37P](OpticalStates/quarter.md) identifies a matched reference by its response in two wave quadratures, allowing hidden components and phase sensitivity. The squared overlap rule follows in that geometry. This does not construct the required preparation. A quarter turn is best conditioned.
+
+**Simplicity check after 37P.** The two-arrow calculation is shorter than reconstructing an entire optical state space to identify one reference. Ordinary quantum mechanics gives the same probabilities from a supplied state and analyzer more directly. The joint probability geometry and physical existence of a matching source carry the main burden.
+
+**Next assignment, 37Q.** Screen whether a physical flag on an ordinary wave can supply the missing reference. Try phase averaging, requiring a verified blank branch and weak disturbance when the flag is ignored. Compare a continuous phase average, a finite list of phases and a phase-stable launch. Track the scaling needed for errors, flag rate, usable copies and preservation of interference. Challenge the geometry with hidden records and an ordinary nondestructive quantum counter. Compare 33X, 35X and 37P.
 
 ## Define what light could minimize
 
@@ -1903,6 +1908,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[37N · A detector that knows one amount](OpticalStates/symbol.md)** Positive increments can hit the same exact amount only once. One phase-insensitive reference fully described by wave comparisons then fixes the step up to an integer divisor. A finite window can conceal a continuum.
 
 **[37O · Did the whole payment go to one receiver?](OpticalStates/joint.md)** A shared payment counts twice in the individual activity rates and once in the total. Under independent subdivision, comparing silence rates detects this. A separate score tests the amount. Most launches of an ordinary pulse still fail to give exactly one payment.
+
+**[37P · What a quarter turn can establish](OpticalStates/quarter.md)** Two perpendicular responses can identify a supplied reference in the wave geometry. The probability of matching another such reference is the squared overlap of their wave shapes. The source of these references remains open.
 
 ## Decide what survives
 

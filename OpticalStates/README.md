@@ -346,3 +346,11 @@ Run symbol.py and symbol_plot.py as in [Replay](#replay). Deterministic toleranc
 [Proof](joint-proof.md), [finite bound](joint-finite.md), [instrument](joint-check.md), [refinement](joint-refine.csv), [subdivision](joint-grid.csv), [errors](joint-bias.csv), [profiles](joint-shape.csv). [Primary](joint-test.csv) needs 2,083 launches for two fixed alternatives. Next distinguish an actual one-payment preparation from conditional counting.
 
 Run joint.py and joint_plot.py as in [Replay](#replay). Deterministic tolerance $10^{-9}$. Replay matched 233 tables and 41 figures byte for byte.
+
+## 37P · Can two tested phases identify a one-payment preparation and its destination law?
+
+29 December 2026 UTC · [Source d031067](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d03106738463321530cc07f65c6e9b0aff39bb57) · [Frozen comparison 4249838](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4249838b8a39f771abc5ae81fff302803f5f5c7e) · [Closest result and search log](quarter-protocol.md) · [Finding, derivation and test](quarter.md) · [Data](quarter-data.csv) · [Solver](quarter.py) · [Plot](quarter_plot.py)
+
+[Proof](quarter-proof.md), [measurement](quarter-check.md), [phase errors](quarter-angle.csv), [faint probes](quarter-weak.csv), [counterexamples](quarter-controls.csv), [refinement](quarter-grid.csv). [Primary](quarter-test.csv) needs 70 second-phase launches for a specific blind alternative. Next study physical preparation.
+
+Run quarter.py and quarter_plot.py as in [Replay](#replay). Deterministic checks to $10^{-9}$. Replay matched 239 tables and 42 figures byte for byte.
