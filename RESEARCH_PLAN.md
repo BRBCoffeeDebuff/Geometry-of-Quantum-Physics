@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 33V.** Screen normalized imaginary-time survival laws, coherent energy statistics and infinite divisibility. Does reaching the geometry's energy ceiling fix the full spectral law of a pulse from its boundary waveform? Distinguish an energy measurement, a number record, degeneracies, the scale problem and a finite calibration.
+**Current assignment — Note 33W.** Screen mode-resolved energy laws, commuting translations and optical coherence. Can independently delayed output paths with geometric speed bounds and one saturated total mean determine the joint distribution of energy at several ports? Specify precisely which compatibility and vacuum assumptions supply extra physics. Test a correlated control, a one-quantum sector and missed events.
 
 ## Current assessment
 
@@ -225,8 +225,9 @@ The most useful minimum is over [histories compatible with what has already arri
 | [33S](ActionScale/ground.md) | Can a clock explain equal division? | Yes on a rotating plane with a unique ground and common offsets. Extra stationary states can defeat it. |
 | [33T](ActionScale/pulse.md) | Can the one-tone argument explain a pulse? | No. A nonlinear pulse can pass every fixed-shape weak calibration with a unique ground. |
 | [33U](ActionScale/height.md) | What does reaching the wave energy imply? | Two local speed bounds and a saturated mean fix the vacuum probability along a smoothed pulse family. |
-| [33V](#from-a-wave-to-a-detector-record) | Does one mean determine a full energy distribution? | Next |
-| [33W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [33V](ActionScale/spectrum.md) | Does reaching that mean fix individual energy statistics? | Yes for total energy under the path hypotheses. Broadband counts and port labels remain ambiguous. |
+| [33W](#from-a-wave-to-a-detector-record) | Can the sheet give joint energy statistics at several ports? | Next |
+| [33X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -697,7 +698,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 33U.** The same harmonic sheet now connects action, energy and the chance of a vacuum match. It uses one real time history, a calibrated action unit, a clock and two local speed bounds along an entire smoothing path. Conventional coherent states predict the same means and probabilities more directly. The explanatory gain is a sufficient condition independent of the coherent ansatz.
 
-**Next assignment, 33V.** Screen normalized imaginary-time survival laws, coherent energy statistics and infinite divisibility. Does reaching the geometry's energy ceiling fix the full spectral law of a pulse from its boundary waveform? Distinguish an energy measurement, a number record, degeneracies, the scale problem and a finite calibration.
+**One hundred and fifty-seventh decision, 29 December 2026.** [33V](ActionScale/spectrum.md) recovers the ordinary compound-Poisson law for measured energy. The derivation requires no independent emission hypothesis. A three-level control passes boundary checks and fails at depth.
+
+**Simplicity check after 33V.** One pulse and the same sheet now predict an entire energy law, assuming spectral readout. The shortest conventional account draws independent coherent occupation numbers. The geometric argument identifies conditions under which the total has that law. Resolving components is a further measurement.
+
+**Next assignment, 33W.** Screen mode-resolved energy laws, commuting translations and optical coherence. Can independently delayed output paths with geometric speed bounds and one saturated total mean determine the joint distribution of energy at several ports? Specify precisely which compatibility and vacuum assumptions supply extra physics. Test a correlated control, a one-quantum sector and missed events.
 
 ## Define what light could minimize
 
@@ -1210,6 +1215,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[33T · Moving pulses](ActionScale/pulse.md)** Full time translations permit bending that a rotating plane forbids. An exact weak calibration along every fixed shape still misses it.
 
 **[33U · A second use for the harmonic sheet](ActionScale/height.md)** At the energy ceiling the state must track the full descent toward silence. This explains a vacuum probability under two local speed conditions.
+
+**[33V · Energy readings](ActionScale/spectrum.md)** The smoothing path gives the Laplace transform of a known radiation law, even without postulating elementary events. A total-energy record leaves the receiving channel open.
 
 ## Decide what survives
 

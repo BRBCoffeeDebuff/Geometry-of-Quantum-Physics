@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [The energy ceiling of a pulse](ActionScale/height.md) ties a minimum surface in the time history to a probability. Given two local response bounds, reaching the wave energy fixes the chance of matching silence. No action unit or detector event has been derived.
+**Current finding** · [One pulse and its energy histogram](ActionScale/spectrum.md) links harmonic smoothing in time to the full distribution of energy when two local speed bounds and a saturated mean hold. Individual sensor records and the absolute unit are still open.
 
 | Read the action scale studies | What to look for |
 |---|---|
@@ -29,6 +29,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [33S · Can a clock explain equal division?](ActionScale/ground.md) | Yes on a rotating plane with a unique ground and common offsets. Extra stationary states can defeat it. |
 | [33T · Can the one-tone argument explain a pulse?](ActionScale/pulse.md) | No. A nonlinear pulse can pass every fixed-shape weak calibration with a unique ground. |
 | [33U · What does reaching the wave energy imply?](ActionScale/height.md) | Two local speed bounds and a saturated mean fix the vacuum probability along a smoothed pulse family. |
+| [33V · Does reaching that mean fix individual energy statistics?](ActionScale/spectrum.md) | Yes for total energy under the path hypotheses. Broadband counts and port labels remain ambiguous. |
 
 | Read the receiver studies | What to look for |
 |---|---|

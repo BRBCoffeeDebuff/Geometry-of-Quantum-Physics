@@ -601,6 +601,10 @@ Distances can stay the same while a triangle's phase changes. Under a particular
 
 [Slide the same drawing in two directions](ActionScale/height.md). Along the edge of the sheet it advances in time. Across the sheet it smooths out. These motions change the waveform equally fast. Suppose each limits how fast the corresponding prepared state can change. If the pulse carries as much mean energy as those limits allow, it has to lose energy as fast as possible at every depth to reach silence. The chance of matching silence then follows from the area calculation. A bent preparation with the same local speeds has less energy to lose.
 
+## 77. Read the whole histogram
+
+[Differently filtered copies of the same pulse](ActionScale/spectrum.md) keep track of much more than the mean. At the energy ceiling the weight of every energy has a fixed fading rate in the depth direction. The resulting total looks as though a random number of frequencies were drawn from the wave and added together. A meter that records only that sum cannot tell which pieces went into it.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
