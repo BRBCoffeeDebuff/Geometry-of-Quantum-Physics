@@ -48,7 +48,8 @@ def main():
                        "marks.py", "marks_plot.py",
                        "decode.py", "decode_plot.py",
                        "diffusion.py", "diffusion_plot.py",
-                       "jumps.py", "jumps_plot.py"):
+                       "jumps.py", "jumps_plot.py",
+                       "meter.py", "meter_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 34Z.** Screen the law for a readable nondemolition meter. Drop phase alignment. Ask whether a common record mechanism that gives ordinary conditional forecasts for all inputs can also respect regrouping, even just for second moments. Look for finite calibration tests and identify what remains assumed about the reality of a record.
+**Current assignment — Note 35A.** Screen a light pulse carrying a path record. Use the boundary action and phase to compute the best rate of unambiguous reports with the same efficiency on every path. Require in addition that on every silent trial the unknown wave could be fully recovered by reading and correcting phases. Look for a separating example at the smallest possible dimension.
 
 ## Current assessment
 
 [What can a drawing of light explain?](RayGeometry/route.md) is the short version. The [holography program](#holography-as-a-core-geometric-question) distinguishes encoding a wave on a boundary, recovering a history from a real instrument and gravitational duality.
 
-| Criterion | Assessment after 34U |
+| Criterion | Assessment after 34Z |
 |---|---|
 | Proof | The [harmonic sheet](ActionScale/boundary.md) measures action. A [positive clock, combined energy bound and two saturated preparations](RayGeometry/budget.md) force a coherent overlap for finite-action pulses, even with continuous frequencies. [Checking channels separately](RayGeometry/probe.md) fails. |
 | Simplicity | The sheet explains how time smoothing, energy and distance fit together. Once a coherent source is given, conventional optics is shorter. [A static response alone](RayGeometry/ladder.md) leaves the transfer law undetermined. |
 | Measurable distinction | [Restricted clocks](RayGeometry/energyref.md), [shaped references](RayGeometry/shape.md) and [coherence at fixed totals](RayGeometry/joint.md) give different rates for different apparatus. All are predictions within quantum theory. No laboratory data or demonstrated departure. |
 | End-to-end explanation | Open. We still supply a state space, an action calibration and instrument laws. [Order consistency](RayGeometry/order.md) gives relative weights at the cost of assumptions on joint records. One lasting record, the source of the scale, separated laboratories and interacting matter remain essential questions. |
 
-**Current limit.** [Common-depth collection](RayGeometry/collect.md) protects an exchange into calibrated storage. [Using the same weaker restrictions on both systems](RayGeometry/relay.md) can transfer all the energy with at most 75% agreement with the intended pair. [A distributed bank](RayGeometry/array.md) can approximate an ordinary intermediary at bounded energy. It requires phase coherence, independent empty elements and calibrated transitions. The next test addresses what survives a readable record.
+**Current limit.** [Memory can carry a record without losing the entire encoded wave](RayGeometry/decode.md). [Continuous selection by neutral wandering](RayGeometry/diffusion.md) fails an interrupted interference comparison. [Allow abrupt changes](RayGeometry/jumps.md) and exact grouping with phase preservation forces unchanged shares or a complete selection. [Require ordinary forecasts from actual messages](RayGeometry/meter.md) and a related conclusion follows without fixing phases. The latter is classical conditioning. Both arguments impose a strong consistency across alternative ways of labeling paths. Neither generates an actual event. A silent record need not leave the incident wave intact.
 
 ## Progress
 
@@ -257,8 +257,9 @@
 | [34W](RayGeometry/decode.md) | Can a different receiver restore the marked wave? | Yes for an unknown two-tone excitation if the site gives no clue to the tone and enough blank space is supplied. A readable tone blocks perfect phase recovery. |
 | [34X](RayGeometry/diffusion.md) | Can wandering shares explain the choice? | Neutral diffusion selects a port, but using its shares in an ordinary wave fails an interference test. |
 | [34Y](RayGeometry/jumps.md) | Does an abrupt choice escape the interference obstruction? | Preserving phases, regrouping and mixture equality permits only no change or one complete selection. |
-| [34Z](#from-a-wave-to-a-detector-record) | Can an actual meter support these hidden intermediate shares? | Next |
-| [35A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [34Z](RayGeometry/meter.md) | Can an actual meter support these hidden intermediate shares? | Three priors test reveal-or-silent forecasts without any phase assumption. Pairs alone can miss a shortlist. |
+| [35A](#from-a-wave-to-a-detector-record) | Can a pulse reveal a path and otherwise leave the wave fully recoverable? | Next |
+| [35B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -849,7 +850,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 34Y.** The geometric loss explains when a hidden jump gives precisely ordinary projection mixed with doing nothing. Projection is still the simpler description for predictions. Permitting arbitrary phase changes makes the history ambiguous again.
 
-**Next assignment, 34Z.** Screen the law for a readable nondemolition meter. Drop phase alignment. Ask whether a common record mechanism that gives ordinary conditional forecasts for all inputs can also respect regrouping, even just for second moments. Look for finite calibration tests and identify what remains assumed about the reality of a record.
+**One hundred and eighty-seventh decision, 29 December 2026.** [34Z](RayGeometry/meter.md) asks what a reader can infer. A specified forecast law for every grouping forces exact revelation or no information. Three priors and one label against all others expose intermediate knowledge. No account yet of where one report came from.
+
+**Simplicity check after 34Z.** Three forecast errors replace a family of latent histories. Ordinary Bayesian conditioning is the simplest explanation for the measured numbers. The square-root geometry in 34Y explains the wave effect. The data of a path meter alone do not require it.
+
+**Next assignment, 35A.** Screen a light pulse carrying a path record. Use the boundary action and phase to compute the best rate of unambiguous reports with the same efficiency on every path. Require in addition that on every silent trial the unknown wave could be fully recovered by reading and correcting phases. Look for a separating example at the smallest possible dimension.
 
 ## Define what light could minimize
 
@@ -1422,6 +1427,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[34X · Interrupt a stochastic choice](RayGeometry/diffusion.md)** The same groupings that fix a simple geometric diffusion drive the weakest paths to extinction too fast for ordinary coherent readout. Hidden shares without that readout remain possible.
 
 **[34Y · Undo the split](RayGeometry/jumps.md)** A squared distance between internal amplitude directions is exactly the loss in the interference test. Positivity rules out partial changes under exact grouping and phase preservation. Approximate measurements and arbitrary phases expose the limitations.
+
+**[34Z · Read a complete report](RayGeometry/meter.md)** Fixed calibrated forecasts constrain histories even when arbitrary phase changes conceal them. Distinguish evidence in the available messages from information in unobserved matter or light.
 
 ## Decide what survives
 

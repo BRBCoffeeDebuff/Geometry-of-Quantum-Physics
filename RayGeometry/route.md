@@ -44,8 +44,18 @@ Ordinary quantum optics gives all these numbers. If the source is already known 
 
 **The memory matters.** Give both systems the same extra internal state. [All the energy can arrive and the pair can still be wrong](relay.md). At a frequency ratio of three the direct exchange cannot exceed 75% agreement. A trusted bank between the two systems restores complete transfer. [Many simple elements](array.md) can approximate the bank if they start empty, share coherent controls and respect a coupling bound. In a worked example eight elements that each hold at most one excitation give 98.17% recovery. The general bound for unknown upper levels is much weaker.
 
+**A readable record changes the problem.** If a pair of waves marks exactly which two sites were occupied, [the original collection played backward](marks.md) now gives only 3.51% recovery in the eight-site example. The same effect could also arise from bad phase control. For one wave carrying an unknown mixture of two colors, [a different receiver](decode.md) can recover the colors together even if the site is known. It needs an extra register with eight blank states. If the record distinguishes the colors too, full recovery is lost.
+
+## Where does one answer come from?
+
+Try letting the shares wander fairly until one path has everything. The initial fractions then give the eventual winning chances. This is an old argument. Demand the same process when equivalent labels are combined and, for continuous diffusion, the motion is fixed up to a clock. [Interrupt the motion and try to interfere the paths](diffusion.md). If the shares are actual wave intensities, weak paths disappear too rapidly to preserve ordinary interference. Two identical input density matrices give **60.48% and 68.81%** at one output in the fixed-phase version.
+
+[Allow sudden changes](jumps.md). Divide one arm into two tracks and later undo the split. With phases preserved any change of proportions leaves some wave in the unused port. If all groupings agree and equivalent mixtures stay equivalent, this cannot happen while another arm is occupied. The process may leave the wave alone or select a path outright. Random changes of phase can conceal other histories.
+
+[Require a meter we can actually read](meter.md). Use its report to forecast the eventual path. If forecasts are ordinary conditional probabilities and even just their covariances respect all groupings, every message either reveals the whole label or tells us nothing about it. Test at three different input proportions to distinguish a noisy answer from an occasional certain one. This step needs no phase assumption and no quantum mechanics beyond the specified preparation rule.
+
 ## Where the explanation stops
 
-These calculations keep the memory reversible. Finding the right wave again is different from learning which element held it. The next test asks what can be recovered if the elements leave a readable record. It must count the cost of reading or erasing that information. No part of the argument explains why one possible measurement outcome becomes an individual fact.
+The strongest geometric simplification is the common minimum for smoothing, action and the overlap of two light histories. Its predictive use still requires source and receiver physics. Ordinary conditioning gives the shortest account of the latest meter test. It presupposes an actual record. Equal evidence about the paths can also leave very different amounts of interference. The [next question](../RESEARCH_PLAN.md) concerns how much of a wave a silent light meter can return.
 
 [Current assignment](../RESEARCH_PLAN.md) · [Reproducible research record](README.md)

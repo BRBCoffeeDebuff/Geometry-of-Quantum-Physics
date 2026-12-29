@@ -721,6 +721,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Divide one arm in two](RayGeometry/jumps.md). If its proportions change, the inverse splitter leaves some light in an unused port. This can only reduce the interference with the other arm when phases remain aligned. If regrouping labels leaves the share law unchanged and mixtures keep their usual meaning, that reduction must average to zero for every split. The shares either stay put or go entirely to one path. Random changes of phase can conceal partial transfers. The next question is what an observer could infer from a record.
 
+## 107. Ask how often the meter is partly right
+
+[Two meters](RayGeometry/meter.md) remove half our squared prediction error on a balanced pair. One gives a certain answer half the time. The other is wrong on 14.64% of all trials. Change the input to 90/10 and the noisy meter leaves 73.53% of the error, while the occasional certain answer still leaves half. Use three initial mixtures. One sign-definite difference detects messages carrying partial knowledge. For more paths compare each with a mixture of all the rest. This check needs a full record and calibrated conditional probabilities. It never explains why a message exists.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

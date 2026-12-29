@@ -1,0 +1,9 @@
+labels,report,max_pair_gap,min_one_against_rest,max_one_against_rest
+3,pair_list,0,0.05103668261563,0.05103668261563
+3,half_reveal,0,0,0
+4,pair_list,5.551115123126e-17,0.0952380952381,0.0952380952381
+4,half_reveal,0,0,0
+5,pair_list,0,0.1197505197505,0.1197505197505
+5,half_reveal,0,0,0
+8,pair_list,0,0.140625,0.140625
+8,half_reveal,0,0,0

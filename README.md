@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What can a drawing of light explain?](RayGeometry/route.md)** · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Divide a path and reunite it](RayGeometry/jumps.md) With phases preserved, exact grouping and ordinary mixture rules allow the initial shares or one complete selection. Randomizing phase can hide partial changes.
+**Current finding** · [How much does the meter really tell us?](RayGeometry/meter.md) Three input proportions separate occasional certain answers from a noisy answer every time, under calibrated conditions. Geometry has yet to explain why a single report is made.
 
 | Read the clock and ray studies | What to look for |
 |---|---|
@@ -33,6 +33,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [34W · Can a different receiver restore the marked wave?](RayGeometry/decode.md) | Yes for an unknown two-tone excitation if the site gives no clue to the tone and enough blank space is supplied. A readable tone blocks perfect phase recovery. |
 | [34X · Can wandering shares explain the choice?](RayGeometry/diffusion.md) | Neutral diffusion selects a port, but using its shares in an ordinary wave fails an interference test. |
 | [34Y · Does an abrupt choice escape the interference obstruction?](RayGeometry/jumps.md) | Preserving phases, regrouping and mixture equality permits only no change or one complete selection. |
+| [34Z · Can an actual meter support these hidden intermediate shares?](RayGeometry/meter.md) | Three priors test reveal-or-silent forecasts without any phase assumption. Pairs alone can miss a shortlist. |
 
 | Read the action scale studies | What to look for |
 |---|---|
