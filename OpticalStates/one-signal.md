@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 41W in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 41X in brief.
 
 For the recent source results, [Which distance does a wave minimize?](which-distance.md) compares the boundary calculation, the nearest state and the fastest preparation.
 
@@ -400,6 +400,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## One resonator, one deadline
 
 [See the calculation](polescan.md). A ringing chamber tells the two signs apart. Delay both pulses and any measurement of how much has arrived becomes small.
+
+## How many ways must the chamber ring?
+
+[See the calculation](widths.md). One fewer row of a resonance scan can hide orthogonal sources. Even the separating row can demand unrealistic precision.
 
 ## Take stock
 

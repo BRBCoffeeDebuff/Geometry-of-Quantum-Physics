@@ -1441,6 +1441,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One resonator, one deadline](OpticalStates/polescan.md) · A ringing chamber tells the two signs apart. Delay both pulses and any measurement of how much has arrived becomes small.
 
+## 287. How many ways must the chamber ring?
+
+[How many ways must the chamber ring?](OpticalStates/widths.md) · One fewer row of a resonance scan can hide orthogonal sources. Even the separating row can demand unrealistic precision.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
