@@ -96,3 +96,11 @@ Run divide.py and divide_plot.py as in [Replay](#replay). Deterministic [mask en
 [Proof](portion-proof.md) adds joint emptiness and total energy to established partition variance and the response moments of Saldanha et al. Eqs. 4–9. Two bounded scores vanish together exactly at one common amount under conditional independent routing. [Design](portion-test.csv) uses 35,642 launches for two specified controls, bias .002, family risk .01. [Large inputs](portion-tail.csv) and [loss](portion-loss.csv) limit the inference. Next replace the packet model with regrouping of actual readings.
 
 Run portion.py and portion_plot.py as in [Replay](#replay). Deterministic [subset allocation](portion-outcomes.csv), [quantum amplitudes](portion-number.csv) to $10^{-9}$ and [varying amounts](portion-curve.csv).
+
+## 35K · Can regrouping energy meters replace independently routed marks?
+
+29 December 2026 UTC · [Source 2edad66](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/2edad6675556b00fc5f5ebf8c3724c3eac258ee5) · [Frozen comparison 5fc2ffa](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5fc2ffaacfd516a00f12e2531ffe86aafaa8a015) · [Closest result and search log](refine-protocol.md) · [Finding, derivation and test](refine.md) · [Data](refine-data.csv) · [Solver](refine.py) · [Plot](refine_plot.py)
+
+[Proof and finite bound](refine-proof.md) specialize Kallenberg's representation of processes with interchangeable increments, 1973, using a collision argument. Conditional on the symmetry, two observed means determine unit sizes without an input photon distribution. [Design](refine-test.csv) uses 27,868 attempts, .002 total bias per mean and .01 family risk for [two specified controls](refine-controls.csv). [A smear inside each cell](refine-hidden.csv) defeats any finite hierarchy. Next seek a dynamical reason for the equalities.
+
+Run refine.py and refine_plot.py as in [Replay](#replay). Deterministic enumeration to $10^{-9}$ through 16 cells and [finite discrepancies](refine-depth.csv) through 131,072 cells.

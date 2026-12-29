@@ -765,6 +765,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Give the larger output 61.8%](OutcomeGeometry/portion.md). The complementary share equals its square. Two energy meters can then check a common unit per independently moving amount without knowing the initial count distribution. Half plus one and a half gives more imbalance than one plus one. Four halves locked in pairs are indistinguishable from two whole units.
 
+## 118. Divide the detector one more time
+
+[Four equal cells](OutcomeGeometry/refine.md) give two tests using quiet regions and fluctuations in energy. Suppose we can keep subdividing, every relabeling of equal cells is harmless and adding readings always agrees with building a coarser detector. Then exact zeros in both tests force the same energy statistics as equal, independently allocated units. Smoothly spreading each amount within the smallest tested cell fools every test to that depth. Only a finer measurement can reveal the difference.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

@@ -38,7 +38,7 @@ A bright beam can be especially misleading. With 128 parts, half of size .5 and 
 
 Use a common narrow frequency band, one occupied input, a vacuum auxiliary, and two calibrated energy-absorbing receivers. Verify the split with independent power measurements and vary the direction of the apparatus. Calibrate zero discrimination, loss, linearity and noise with blanks and energy injections. Compare to a candidate energy $e_0$ set separately. A meter reporting an integer only after dividing its signal by that same candidate can predetermine the answer. Keep both raw energies from every clocked launch, with explicit accounting for missing and unready responses.
 
-The [design](portion-test.csv) uses 35,642 independent launches for the two specified controls with a .002 adverse bias allowance and at most .01 probability of a false rejection across the two checks. This is a feasibility calculation. No experimental data have been collected. With two well separated known spectral lines and sufficient resolution the raw histogram may be simpler. These scores target arbitrary unknown pulse mixtures and use only zero events, a function of the measured total and a squared difference.
+The [design](portion-test.csv) uses 35,642 independent launches for the two specified controls with a .002 adverse bias allowance and at most .01 probability of a false rejection across the two checks. This is a feasibility calculation. No experimental data have been collected. With well separated energy peaks and sufficient resolution the raw histogram may be simpler. These scores target arbitrary unknown pulse mixtures and use only zero events, a function of the measured total and a squared difference.
 
 ## What did we explain?
 

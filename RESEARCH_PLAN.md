@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 35K.** Screen whether symmetric energy readings on successive equal subdivisions can replace the postulate of independently routed marks. Allow diffuse energy and unlimited refinement. Look for a finite-resolution error bound with measurable inputs and a simpler rational split.
+**Current assignment — Note 35L.** Screen whether the minimum action for time-shifted waves can supply the energy tests in 35K. Compare mean energy, curvature of delay interference and the first change of blank probability at a weak tap. Avoid importing the full photon distribution. Look for counterexamples when the clock generator and the deposited energy differ. Check 26M, 33U–W and 34A before extending the argument.
 
 ## Current assessment
 
@@ -268,8 +268,9 @@
 | [35H](OutcomeGeometry/pair.md) | Can two quiet fractions replace calibration of the mean? | Yes for a specified interference bound. Losses in the taps can fake both readings. |
 | [35I](OutcomeGeometry/divide.md) | Can splitting a beam into many ports force an integer count? | A common quiet probability for every grouping gives the established count representation. A single unequal split tests a fractional rule. |
 | [35J](OutcomeGeometry/portion.md) | Can one finite splitter check the amount per mark without counting them? | Two means test a common unit for independently routed amounts. Locked pairs pass and bright pulses can hide a large discrepancy. |
-| [35K](#from-a-wave-to-a-detector-record) | Can regrouping energy meters replace independently routed marks? | Next |
-| [35L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [35K](OutcomeGeometry/refine.md) | Can regrouping energy meters replace independently routed marks? | Yes in distribution. Additive interchangeable cells and two zero means force equal units at every resolution. The symmetry must persist under further subdivision. |
+| [35L](#from-a-wave-to-a-detector-record) | Can the same time geometry predict both count and energy fluctuations? | Next |
+| [35M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -904,7 +905,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 35J.** The complementary fractions turn a comparison with an invisible count into two arithmetic operations on recorded energies and silence. A resolved spectrum is simpler when available. This approach checks a proposed unit, leaving the action conversion and existence of energy-bearing parts as inputs.
 
-**Next assignment, 35K.** Screen whether symmetric energy readings on successive equal subdivisions can replace the postulate of independently routed marks. Allow diffuse energy and unlimited refinement. Look for a finite-resolution error bound with measurable inputs and a simpler rational split.
+**One hundred and ninety-eighth decision, 29 December 2026.** [35K](OutcomeGeometry/refine.md) derives the whole equal-unit allocation law from two population equalities and exchangeable, consistently aggregated energy readings at every dyadic resolution. A smooth component is excluded by the first equality. A counterexample can agree through any finite depth.
+
+**Simplicity check after 35K.** Interchangeable energy readings replace an input list of particles. The price is a hierarchy of physical comparisons and two exact fluctuation laws. Ordinary quantum optics needs fewer assumptions to predict this particular detector distribution once a photon state is specified.
+
+**Next assignment, 35L.** Screen whether the minimum action for time-shifted waves can supply the energy tests in 35K. Compare mean energy, curvature of delay interference and the first change of blank probability at a weak tap. Avoid importing the full photon distribution. Look for counterexamples when the clock generator and the deposited energy differ. Check 26M, 33U–W and 34A before extending the argument.
 
 ## Define what light could minimize
 
@@ -1499,6 +1504,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[35I · Find where whole numbers enter](OutcomeGeometry/divide.md)** Consistency of every detector grouping gives a distribution of integer counts. A fractional substitute can fit every pair of ports and still fail at three.
 
 **[35J · Check the amount per mark](OutcomeGeometry/portion.md)** Empty arms and energy imbalance test whether each independently moving part carries the proposed unit. Halves that never separate can pass as whole units.
+
+**[35K · Divide the detector one more time](OutcomeGeometry/refine.md)** Two four-cell checks force equal-unit statistics if every refinement stays interchangeable and additive. A smooth spread can copy all tested readings and fail at the next split.
 
 ## Decide what survives
 
