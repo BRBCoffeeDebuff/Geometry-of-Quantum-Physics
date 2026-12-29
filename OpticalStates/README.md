@@ -154,3 +154,11 @@ Run factors.py and factors_plot.py as in [Replay](#replay). Deterministic with $
 [Fixed-ceiling theorem](copies-proof.md) and [check](copies-check.md). [All searches](copies-starts.csv), [optimal rows found](copies-rows.csv), [rotation](copies-mix.csv), [parity histograms](copies-parity.csv). [Primary](copies-test.csv) uses 175 independent launches. Next test unrestricted repetition.
 
 Run copies.py and copies_plot.py as in [Replay](#replay). Seed 362901, $10^{-8}$ normalized threshold. Ninety-nine tables and seventeen figures replayed byte for byte.
+
+## 36R · Which one-mode pulse supplies the missing test?
+
+29 December 2026 UTC · [Source bcaab2e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/bcaab2ef3c1b337062f4fb0ea66e7d25186e3b4e) · [Frozen comparison 77b3523](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/77b3523144729c7cffc71c88b1f8491a5225338f) · [Closest result and search log](missing-protocol.md) · [Finding, derivation and test](missing.md) · [Data](missing-data.csv) · [Solver](missing.py) · [Plot](missing_plot.py)
+
+[Proof](missing-proof.md), [instrument](missing-check.md), [quiet integrals](missing-integral.csv), [loss](missing-loss.csv), [finite heralds](missing-herald.csv), [purity](missing-purity.csv), [false purity at large amplitude](missing-escape.csv). [Primary](missing-test.csv) needs 9,615 launches. [Reference correction](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b792dff) before testing. Next check whether a separate source is essential.
+
+Run missing.py and missing_plot.py as in [Replay](#replay). Deterministic at $10^{-8}$ absolute target. One hundred and six tables and eighteen figures replayed byte for byte.

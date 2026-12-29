@@ -897,6 +897,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Repeat the preparation](OpticalStates/copies.md). Two independent mixtures give odd difference counts a quarter of the time. Tell both sources to make the same random choice, and all odd counts disappear. Even a perfect parity comparison can miss a broken independence assumption.
 
+## 151. A pulse with a missing first term
+
+[Two identical quiet rates](OpticalStates/missing.md) can hide different pulses. One contains pairs and never singles. Divert a little of its light and a tap can announce the other member of the pair. A one-percent loss can seriously degrade this reference.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

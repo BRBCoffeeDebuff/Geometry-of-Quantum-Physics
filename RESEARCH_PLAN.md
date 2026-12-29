@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 36R.** Screen methods that do not need a uniform lower bound on excluding the curved direction. Try to track the full distribution of its occurrences across copies, or find an experimentally meaningful operation that removes the resource gap. Distinguish a formal negative average from an individual forbidden outcome.
+**Current assignment — Note 36S.** Return to unrestricted composition. Screen the sign of the generating polynomial for occurrences of the curved direction, including high-degree and many-copy tests. Determine what an activation would have to accomplish, or derive a weaker reproducible source from a clock operation whose assumptions can be tested separately. Keep the temporal distance and physical emission logically distinct.
 
 ## Current assessment
 
@@ -301,8 +301,9 @@
 | [36O](OpticalStates/attenuate.md) | Can one ordinary attenuator calibrate the area of a whole quiet scan? | Yes if it preserves equality of entire scans, transmits displacements and resets on repetition. A hidden mode breaks equality. |
 | [36P](OpticalStates/factors.md) | Can ordinary waves alone certify a multimode state? | Yes for known finite degree. An infinite table with a curved zero witness passes every single-input test while failing positivity. |
 | [36Q](OpticalStates/copies.md) | Can identical copies supply the missing test? | No fixed ceiling works for all tables. A counterexample may depend on that ceiling. Unlimited composition is open. |
-| [36R](#from-a-wave-to-a-detector-record) | Does unrestricted repetition change the result? | Next |
-| [36S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [36R](OpticalStates/missing.md) | Which one-mode pulse supplies the missing test? | An absent first term with some light suffices. Every pure pulse other than an ordinary coherent wave qualifies after displacement. Loss can spoil it. |
+| [36S](#from-a-wave-to-a-detector-record) | Can the model supply its own reference? | Next |
+| [36T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1070,7 +1071,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 36Q.** Independence is essential to the parity explanation. Even granting it, bounded passive tests leave a gap. The state space in conventional optics remains simpler to posit than this set of consistency requirements.
 
-**Next assignment, 36R.** Screen methods that do not need a uniform lower bound on excluding the curved direction. Try to track the full distribution of its occurrences across copies, or find an experimentally meaningful operation that removes the resource gap. Distinguish a formal negative average from an individual forbidden outcome.
+**Two hundred and thirty-first decision, 29 December 2026.** [36R](OpticalStates/missing.md) replaces the dark setting by a vanishing initial weak-tap slope and a nonzero chance of light. This works even for a mixture of pairs and vacuum. The first relative term alone also recognizes exact single-mode purity for independent copies, with no uniform precision guarantee. The clock need not supply such a pulse.
+
+**Simplicity check after 36R.** An absent term is enough even without a complete phase model. It can be inferred as a slope with on/off devices, though finite precision cannot establish equality. The optical state description still depends on a physical reference or another explicit promise.
+
+**Next assignment, 36S.** Return to unrestricted composition. Screen the sign of the generating polynomial for occurrences of the curved direction, including high-degree and many-copy tests. Determine what an activation would have to accomplish, or derive a weaker reproducible source from a clock operation whose assumptions can be tested separately. Keep the temporal distance and physical emission logically distinct.
 
 ## Define what light could minimize
 
@@ -1735,6 +1740,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[36P · Where ordinary waves stop](OpticalStates/factors.md)** A known occupation cutoff allows every direction to be checked with ordinary reference waves. Without it, straight lines of zeros leave room for a nonquantum table that passes every single-input test.
 
 **[36Q · Repeating a test with more light](OpticalStates/copies.md)** No fixed number of independent copies rules out every invalid table by requiring valid detector probabilities in passive experiments. The example can depend on the allowed number.
+
+**[36R · A pulse with a missing first term](OpticalStates/missing.md)** Squeezed light can supply the reference needed to reconstruct multimode states. Randomizing its phase still works. This tells us what the instrument needs and leaves the physical origin of the pulse open.
 
 ## Decide what survives
 
