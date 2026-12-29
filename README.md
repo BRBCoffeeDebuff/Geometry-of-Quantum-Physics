@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What can a drawing of light explain?](RayGeometry/route.md)** · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [What survives a readable record?](RayGeometry/marks.md) · In the eight-element calculation a total-energy record preserves 98.17% recovery. Recording the two occupied sites leaves 3.51%. The comparison uses a fixed receiver.
+**Current finding** · [A readable location can coexist with a perfect wave](RayGeometry/decode.md) · A new receiver can preserve an unknown two-tone excitation if the location gives no clue to its frequency. It needs space to keep the site label.
 
 | Read the clock and ray studies | What to look for |
 |---|---|
@@ -30,6 +30,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [34T · Can the receiver obey the same weak law as the source?](RayGeometry/relay.md) | A counterexample transfers all the energy but cannot exceed 75% pair match. An ordinary auxiliary bank fixes the mismatch. |
 | [34U · Can many small memories supply the missing oscillator bank?](RayGeometry/array.md) | Yes approximately at bounded energy with coherent collective control. Eight specified single-occupancy elements recover the pair with 98.17% probability. |
 | [34V · What survives when the bank leaves a readable report?](RayGeometry/marks.md) | At eight elements the fixed recovery falls from 98.17% to 3.51% for readable sites and to 1.75% for a full assignment. |
+| [34W · Can a different receiver restore the marked wave?](RayGeometry/decode.md) | Yes for an unknown two-tone excitation if the site gives no clue to the tone and enough blank space is supplied. A readable tone blocks perfect phase recovery. |
 
 | Read the action scale studies | What to look for |
 |---|---|

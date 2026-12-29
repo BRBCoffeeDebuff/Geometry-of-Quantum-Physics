@@ -709,6 +709,10 @@ A single element may be unable to store two excitations. Many elements can share
 
 One question is how much energy entered the bank. Another is which two sites held it. A third asks which tone went where. With the original reader, [these three records](RayGeometry/marks.md) leave recovery at 98.17%, 3.51% and 1.75% respectively. These are idealized model predictions for eight elements. Recording one total need not distinguish any of the 56 successful assignments. A phase error alone can also ruin recovery.
 
+## 104. Recover the wave while keeping the site report
+
+If high and low tones have identical location probabilities, the site gives the tone away no more than an independent die roll. [With eight blank states](RayGeometry/decode.md) a new receiver can move the location information out of the array and perfectly restore the unknown two-tone state. If the report includes the tone, even unlimited space cannot restore the interference. The recovered energy alone looks identical.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
