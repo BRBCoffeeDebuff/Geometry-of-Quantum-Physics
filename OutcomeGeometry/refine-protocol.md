@@ -6,7 +6,7 @@
 
 ## Literature
 
-* Kallenberg, [Canonical representations and convergence criteria for processes with interchangeable increments, 1973, pp. 23–36](https://link.springer.com/search?query=Canonical+representations+and+convergence+criteria+for+processes+with+interchangeable+increments). [Definition 3.2 and displayed representation immediately below it, reference 14](https://chaumont.pages.math.cnrs.fr/rpdfiles/cu2.pdf#page=7) give the modern statement with independent uniform jump positions, arbitrary jump sizes, a linear term and a possible Brownian bridge. The symmetric random measure representation and [35I](divide-protocol.md) are prior. The question here is which observed energy equalities force exclusively unit jumps, and what remains at finite depth with no regularity assumed for zero events.
+* Kallenberg, [Canonical representations and convergence criteria for processes with interchangeable increments, 1973, pp. 23–36](https://doi.org/10.1007/BF00736005). [Definition 3.2 and displayed representation immediately below it, reference 14](https://chaumont.pages.math.cnrs.fr/rpdfiles/cu2.pdf#page=7) give the modern statement with independent uniform jump positions, arbitrary jump sizes, a linear term and a possible Brownian bridge. The symmetric random measure representation and [35I](divide-protocol.md) are prior. The question here is which observed energy equalities force exclusively unit jumps, and what remains at finite depth with no regularity assumed for zero events.
 * Diaconis and Freedman, [Finite Exchangeable Sequences, Annals of Probability 8 (1980), abstract and sampling comparison](https://doi.org/10.1214/aop/1176994663). Sampling with and without replacement and the collision coupling are standard. Seek a bound uniform over an **unbounded number of occupied cells as the resolution grows** for these particular two measurements.
 * [True photo-counting statistics of multiple on-off detectors, Eqs. 13 and B1](https://arxiv.org/pdf/1202.5106#page=6) discusses the large-array limit under an optical count model. [35J](portion-protocol.md) screens energy fluctuation and detector calibration studies. Looked for symmetric random measures, subdivision laws, finite exchangeability, click saturation and later work on sampling. Some primary texts accessible only through abstracts, bibliographies or later reproductions of the theorem. No priority claim.
 
@@ -38,4 +38,16 @@ n8213  "exchangeable increments" "uniform" Kallenberg "representation" nondecrea
 n8214  "exchangeable random measures" "canonical representation" theorem 1.25 Kallenberg Symmetries simple unit interval coefficient formula
 n8215  finite number binary photon detectors multiplexing arbitrary detection number limit total variation error collision probability formula no collision (n)_k photon numbers
 n8216  bound occupancy number from void probability random subset exchangeability empirical sparse measure partition energy weights concentration atoms probability collision random mask Bernoulli uniform convergence
+~~~
+
+## Bibliographic checks after the proof
+
+Confirmed the 1973 Kallenberg DOI and the separate Diaconis–Freedman article on pp. 745–764, and checked the edition used in [35I](divide-protocol.md).
+
+~~~text
+n8217  "Canonical representations and convergence criteria for processes with interchangeable increments" DOI Kallenberg 1973 springer 10.1007 BF
+n8218  "Finite Exchangeable Sequences" DOI Diaconis Freedman site:projecteuclid.org
+n8219  "Foundations of Modern Probability" Kallenberg 2002 2nd edition 978-1-4757-4015-8
+n8220  "10.1214/aop/1176994663" Diaconis Freedman
+n8221  site:link.springer.com "Canonical representations" "Theorem 2" Kallenberg interchangeable increments Theorem 1 representation
 ~~~

@@ -6,16 +6,16 @@
 
 ## Current assessment
 
-[What can a drawing of light explain?](RayGeometry/route.md) is the short version. The [holography program](#holography-as-a-core-geometric-question) distinguishes encoding a wave on a boundary, recovering a history from a real instrument and gravitational duality.
+[Can the shape of a pulse explain a detector reading?](OutcomeGeometry/route.md) is the short version. Start with [light and time](RayGeometry/route.md) for the wave calculation. The [holography program](#holography-as-a-core-geometric-question) separates a boundary encoding, an instrument capable of reading it and a gravitational duality.
 
-| Criterion | Assessment after 34Z |
+| Criterion | Assessment after 35K |
 |---|---|
-| Proof | The [harmonic sheet](ActionScale/boundary.md) measures action. A [positive clock, combined energy bound and two saturated preparations](RayGeometry/budget.md) force a coherent overlap for finite-action pulses, even with continuous frequencies. [Checking channels separately](RayGeometry/probe.md) fails. |
-| Simplicity | The sheet explains how time smoothing, energy and distance fit together. Once a coherent source is given, conventional optics is shorter. [A static response alone](RayGeometry/ladder.md) leaves the transfer law undetermined. |
-| Measurable distinction | [Restricted clocks](RayGeometry/energyref.md), [shaped references](RayGeometry/shape.md) and [coherence at fixed totals](RayGeometry/joint.md) give different rates for different apparatus. All are predictions within quantum theory. No laboratory data or demonstrated departure. |
-| End-to-end explanation | Open. We still supply a state space, an action calibration and instrument laws. [Order consistency](RayGeometry/order.md) gives relative weights at the cost of assumptions on joint records. One lasting record, the source of the scale, separated laboratories and interacting matter remain essential questions. |
+| Proof | The [harmonic sheet](ActionScale/boundary.md) measures action. With a [positive clock, a combined energy bound and two saturated preparations](RayGeometry/budget.md) the coherent overlap follows. Separately, [two four-cell averages and consistency of additive readings under every subdivision](OutcomeGeometry/refine-proof.md) force equal-unit statistics. A common cause for both results is open. |
+| Simplicity | The time picture unifies smoothing and action. [An energy scan](OutcomeGeometry/scan.md) restores phase under a source assumption. The [coin argument](OutcomeGeometry/divide.md) explains integer powers. For a known photon state ordinary optics is shorter than the converse argument. |
+| Measurable distinction | [Two pulses with identical sampled distances](OutcomeGeometry/delays.md) give 57.38% and 50% at a phase analyzer. [Unequal amounts with the same total](OutcomeGeometry/portion.md) change partition fluctuations. These are distinctions among specified models and preparations. No laboratory data or demonstrated departure from quantum theory. |
+| End-to-end explanation | Open. The [four-cell result](OutcomeGeometry/refine.md) checks a candidate unit. It presupposes actual energy readings and strong symmetries. A common action scale, individual irreversible outcome, composition of separated systems and dynamics of interacting matter still need an explanation. |
 
-**Current limit.** [Memory can carry a record without losing the entire encoded wave](RayGeometry/decode.md). [Continuous selection by neutral wandering](RayGeometry/diffusion.md) fails an interrupted interference comparison. [Allow abrupt changes](RayGeometry/jumps.md) and exact grouping with phase preservation forces unchanged shares or a complete selection. [Require ordinary forecasts from actual messages](RayGeometry/meter.md) and a related conclusion follows without fixing phases. The latter is classical conditioning. Both arguments impose a strong consistency across alternative ways of labeling paths. Neither generates an actual event. A silent record need not leave the incident wave intact.
+**Current limit.** A [smooth spread](OutcomeGeometry/refine-hidden.csv) can agree through any finite subdivision. Two halves that never separate [pass as one unit](OutcomeGeometry/portion.md). The cost of an unlimited subdivision premise is real. The [interrupted diffusion comparison](RayGeometry/diffusion.md) eliminates a simple model for producing one answer, while [readable evidence](RayGeometry/meter.md) presupposes a report. The immediate priority is to connect a timing measurement to energy from the signal and test what fails when another reservoir supplies the output.
 
 ## Progress
 

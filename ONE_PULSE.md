@@ -794,6 +794,9 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 | Does a single report imply a single wave? | [Count only the fast waves](Receivers/longring.md) | A calibrated frequency response and number resolution |
 | Is the visible wave repeatable? | Compare [rows of amplitudes](Receivers/purity.md), then [interfere independent copies](Receivers/ratepurity.md) | Known preparation family, coherent number selection and independent sources |
 | Can a later choice change a mark already read? | [Test the earlier marginal](Absorption/routes.md) with a later independent switch | A clock, a genuinely closed record and a causal response law |
+| Can six time distances predict recovery? | [Two spectra with the same six lengths](OutcomeGeometry/delays.md) give different results | Orientation of the phase and an actual source law |
+| Does a quiet arm imply a definite number? | [Keep a random group of cells](OutcomeGeometry/divide.md) to recover a count distribution | Consistent physical regrouping, including every small detector |
+| What would force equal amounts? | [Compare which regions stay empty and how unevenly energy divides](OutcomeGeometry/refine.md) | A candidate unit, additive exchangeable energy readings at every scale and two precise means |
 | When is the result permanent? | Attempt to erase the record and recover interference | Which systems are accessible and what physically prevents reversal |
 
 **Verdict.** Geometry simplifies the description of interference and the limits on recording. The [local race](TemporalPaths/minimum.md) and [brightest final pad](Receivers/fan.md) each fail a specified comparison. The calculations still use quantum or classical wave laws, and the detector model adds assumptions. There is no end-to-end derivation or measured departure from quantum physics here. The [research plan](RESEARCH_PLAN.md) tracks which additional physical premises each proposed explanation needs.

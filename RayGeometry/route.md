@@ -56,6 +56,6 @@ Try letting the shares wander fairly until one path has everything. The initial 
 
 ## Where the explanation stops
 
-The strongest geometric simplification is the common minimum for smoothing, action and the overlap of two light histories. Its predictive use still requires source and receiver physics. Ordinary conditioning gives the shortest account of the latest meter test. It presupposes an actual record. Equal evidence about the paths can also leave very different amounts of interference. The [next question](../RESEARCH_PLAN.md) concerns how much of a wave a silent light meter can return.
+The strongest geometric simplification is the common minimum for smoothing, action and the overlap of two light histories. Its predictive use still requires source and receiver physics. Ordinary conditioning gives the shortest account of the latest meter test. It presupposes an actual record. Equal evidence about the paths can also leave very different amounts of interference. The [next guide](../OutcomeGeometry/route.md) follows this question into four-path experiments and asks what would force light to arrive in equal amounts.
 
 [Current assignment](../RESEARCH_PLAN.md) · [Reproducible research record](README.md)
