@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · A clock, a wave and a detector](OpticalStates/route.md)** · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [What a detector sees beyond its reference](OpticalStates/area.md) A single unresolved pulse component breaks the inference from integrated joint silence to a local probability. The missing assumption is equivalent to a common area for conditional single-port responses.
+**Current finding** · [Can loss reveal what a quiet scan misses?](OpticalStates/attenuate.md) Two mixtures with identical incident scans can disagree after attenuation. Requiring that equality survive one fixed loss, together with eventual reset and the optical controls, fixes the area used to ignore a port.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -48,6 +48,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [36L · Can ordinary output probabilities force the missing positivity without identifying parity with a match?](OpticalStates/screen.md) | Yes with a joint rule for blank and first-mark outcomes. Passive circuits then force a positive optical state. One port alone fails. |
 | [36M · Can silent ports alone generate the local curvature test?](OpticalStates/silent.md) | Yes under a calibrated rule for ignoring an output. No photon-number postulate is needed. Several modes use an extra source with a zero in its quiet response. |
 | [36N · Can displacement symmetry and remote conditioning force the integral for ignoring a port?](OpticalStates/area.md) | No. An unmatched mode gives .35 by integration and .50 for the actual marginal. With conditioning, the missing law is exactly a common single-port area. |
+| [36O · Can one ordinary attenuator calibrate the area of a whole quiet scan?](OpticalStates/attenuate.md) | Yes if it preserves equality of entire scans, transmits displacements and resets on repetition. A hidden mode breaks equality. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

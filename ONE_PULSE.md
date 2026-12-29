@@ -885,6 +885,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Ignore one detector](OpticalStates/area.md). A reference can cancel one pulse shape while a meter also sees a second shape. Integrating over all settings of the reference can give 35% even when the local detector is quiet on exactly half of all launches. This is a failure of the calibration, with no change in local records under remote settings.
 
+## 148. Can loss reveal what a quiet scan misses?
+
+[Exchange the displaced parts](OpticalStates/attenuate.md). Two recipes give exactly the same chance of silence at every setting. Half the light can reveal a difference if the receiver sees a second mode. If equality always survives this one operation and repeated passes restore a blank, the missing area rule follows.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

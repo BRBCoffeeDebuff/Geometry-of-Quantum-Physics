@@ -130,3 +130,11 @@ Run silent.py and silent_plot.py as in [Replay](#replay). Absolute target $10^{-
 [Proof](area-proof.md) compares the normalized covariant observables of Kiukas et al. Eq. 4 with binary scans and the mode-overlap setting of Tiedau et al. Eq. 14. [Instrument](area-check.md), [joint bits](area-remote.csv), [radial scans](area-radial.csv), [random displacement](area-heat.csv), [finite range](area-truncation.csv). [Primary comparison](area-test.csv) needs 906 launches at .002 bias and .01 directional risk. Next examine attenuation.
 
 Run area.py and area_plot.py as in [Replay](#replay). Deterministic integrations with target $10^{-8}$ absolute. Eighty-two tables and fourteen figures reproduced byte for byte.
+
+## 36O · Can one ordinary attenuator calibrate the area of a whole quiet scan?
+
+29 December 2026 UTC · [Source 3154958](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3154958c3b76aad837dc4c6c047418ba68f3cbe2) · [Frozen comparison c01edfb](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c01edfb6e8ee92dcb85ec4e58eab0cc1f3e2855d) · [Closest result and search log](attenuate-protocol.md) · [Finding, derivation and test](attenuate.md) · [Data](attenuate-data.csv) · [Solver](attenuate.py) · [Plot](attenuate_plot.py)
+
+[Proof](attenuate-proof.md) uses the Gaussian response and conditional preparation. [Screen](attenuate-protocol.md) gives the prior forward optical formulas and coherent tomography. [Instrument](attenuate-check.md), [exchanged mixtures](attenuate-swap.csv), [Gaussian integrals](attenuate-mesh.csv), [repeated passes](attenuate-reset.csv), [conditional controls](attenuate-filter.csv). [Registered test](attenuate-test.csv) needs 1,521 launches at .002 bias and .01 risk. Next examine the auxiliary source.
+
+Run attenuate.py and attenuate_plot.py as in [Replay](#replay). Deterministic comparisons, $10^{-8}$ absolute tolerance. Eighty-eight tables and fifteen figures replayed byte for byte.

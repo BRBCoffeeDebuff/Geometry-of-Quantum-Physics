@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 36O.** Screen whether requiring one known passive attenuator to depend continuously on the incident quiet curve is enough to force the integral rule. Test equal curves, pointwise and uniform continuity, broad random displacements and repeated attenuation. Seek a bound on the cost of replacing exact continuity by measured tolerances.
+**Current assignment — Note 36P.** Screen whether the extra dark source in the multimode reconstruction can be removed. Start with a finite occupation cutoff. Try matching finitely many Taylor coefficients of a polynomial by a product of affine factors, then confront the infinite tail, analytic zeros and the price of small success probabilities. Do not infer a result for unlimited inputs from finite support.
 
 ## Current assessment
 
@@ -298,8 +298,9 @@
 | [36L](OpticalStates/screen.md) | Can ordinary output probabilities force the missing positivity without identifying parity with a match? | Yes with a joint rule for blank and first-mark outcomes. Passive circuits then force a positive optical state. One port alone fails. |
 | [36M](OpticalStates/silent.md) | Can silent ports alone generate the local curvature test? | Yes under a calibrated rule for ignoring an output. No photon-number postulate is needed. Several modes use an extra source with a zero in its quiet response. |
 | [36N](OpticalStates/area.md) | Can displacement symmetry and remote conditioning force the integral for ignoring a port? | No. An unmatched mode gives .35 by integration and .50 for the actual marginal. With conditioning, the missing law is exactly a common single-port area. |
-| [36O](#from-a-wave-to-a-detector-record) | Can one ordinary attenuator calibrate the area of a whole quiet scan? | Next |
-| [36P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [36O](OpticalStates/attenuate.md) | Can one ordinary attenuator calibrate the area of a whole quiet scan? | Yes if it preserves equality of entire scans, transmits displacements and resets on repetition. A hidden mode breaks equality. |
+| [36P](#from-a-wave-to-a-detector-record) | Can ordinary wave references alone certify a multimode state? | Next |
+| [36Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1055,7 +1056,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 36N.** The one-port area is a simpler statement of the calibration, still a premise. A random-wave comparison is exactly equivalent when all mixtures are allowed. The counterexample uses ordinary quantum optics.
 
-**Next assignment, 36O.** Screen whether requiring one known passive attenuator to depend continuously on the incident quiet curve is enough to force the integral rule. Test equal curves, pointwise and uniform continuity, broad random displacements and repeated attenuation. Seek a bound on the cost of replacing exact continuity by measured tolerances.
+**Two hundred and twenty-eighth decision, 29 December 2026.** [36O](OpticalStates/attenuate.md) replaces the area premise by exact substitution under one nontrivial loss and reset under repetition. Exchanging the displaced components of two mixtures eliminates the need for a continuity modulus in the exact proof. Conditioning supplies a Gaussian cutoff. There is no quantitative promise without an error model.
+
+**Simplicity check after 36O.** The exchange proof replaces an integral postulate by statements about one device and its repeated use. These assumptions have physical content and are exactly as demanding together under the other controls. Standard quantum optics agrees on the chosen mode space.
+
+**Next assignment, 36P.** Screen whether the extra dark source in the multimode reconstruction can be removed. Start with a finite occupation cutoff. Try matching finitely many Taylor coefficients of a polynomial by a product of affine factors, then confront the infinite tail, analytic zeros and the price of small success probabilities. Do not infer a result for unlimited inputs from finite support.
 
 ## Define what light could minimize
 
@@ -1714,6 +1719,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[36M · Recover the optical state from silence](OpticalStates/silent.md)** A detector need only distinguish quiet from click. Under a single rule for integrating out a port, weak taps force the curvature tests and the optical state. The proof explains which calibration still carries physical information.
 
 **[36N · What a detector sees beyond its reference](OpticalStates/area.md)** A single unresolved pulse component breaks the inference from integrated joint silence to a local probability. The missing assumption is equivalent to a common area for conditional single-port responses.
+
+**[36O · Can loss reveal what a quiet scan misses?](OpticalStates/attenuate.md)** Two mixtures with identical incident scans can disagree after attenuation. Requiring that equality survive one fixed loss, together with eventual reset and the optical controls, fixes the area used to ignore a port.
 
 ## Decide what survives
 
