@@ -613,6 +613,10 @@ Distances can stay the same while a triangle's phase changes. Under a particular
 
 [The first change away from the silent state](ActionScale/silence.md) has exactly one energy unit for two equal-frequency tones with independently controlled delays. The direction remembers both amplitudes and their relative phase. Turning the power down only brings the source closer to silence. A physical flag that isolates this change is an extra instrument. With enough false flags the weakest pulses become the least useful.
 
+## 80. Let a second observer move
+
+[Imagine approaching a traveling pulse](ActionScale/boost.md). Each frequency and its share of the wave's energy increase by the same factor. Divide one by the other to keep a common ruler. For one polarization, demanding this symmetry of a quadratic rule picks the same weighting as the least-slope sheet. Two finite precision checks can miss a ripple hidden between them.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

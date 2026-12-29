@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 33Y.** Screen the prior Lorentz and Doppler arguments and harmonic metrics. Does observer invariance of a quadratic comparison rule for complete traveling waveforms select the time-boundary action without presupposing its spectral weight? Test finite boost ratios, absolute scale, polarization and limits of experimental access.
+**Current assignment — Note 33Z.** Screen scale-covariant wavelet and harmonic extension embeddings and nonlinear invariant distances. Can an exactly observer-invariant, common-offset, smooth response with a positive translating clock and a unique ground still bend while passing uniform weak calibration? Check the energy ceiling and reassess the entire route from light to a one-unit state.
 
 ## Current assessment
 
@@ -228,8 +228,9 @@ The most useful minimum is over [histories compatible with what has already arri
 | [33V](ActionScale/spectrum.md) | Does reaching that mean fix individual energy statistics? | Yes for total energy under the path hypotheses. Broadband counts and port labels remain ambiguous. |
 | [33W](ActionScale/ports.md) | Can one mean fix the two receiving ports? | With independent delays and partial smoothing bounds, yes for joint energy statistics. Exactly one unit is never guaranteed. |
 | [33X](ActionScale/silence.md) | Is there a one-unit direction at silence? | Yes for two equal-frequency modes with the additional controls. Turning down the source does not prepare it. |
-| [33Y](#from-a-wave-to-a-detector-record) | Does observer symmetry select the time geometry? | Next |
-| [33Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [33Y](ActionScale/boost.md) | Does observer symmetry explain the time ruler? | It selects the scalar action weighting for a quadratic ruler. Approximate comparisons can miss fine structure. |
+| [33Z](#from-a-wave-to-a-detector-record) | Can a curved comparison preserve all observer symmetries? | Next |
+| [34A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -712,7 +713,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 33X.** The same family now gives both a continuous wave and its one-unit direction. It needs two independent delay controls and a common scale. A flag and an analyzer are additional devices. Conventional quantum optics makes both predictions with the same observables.
 
-**Next assignment, 33Y.** Screen the prior Lorentz and Doppler arguments and harmonic metrics. Does observer invariance of a quadratic comparison rule for complete traveling waveforms select the time-boundary action without presupposing its spectral weight? Test finite boost ratios, absolute scale, polarization and limits of experimental access.
+**One hundred and sixtieth decision, 29 December 2026.** [33Y](ActionScale/boost.md) selects the one-polarization spectral weight under exact observer and time symmetry. A narrow ripple can pass finite tests of two independent ratios to arbitrarily high precision.
+
+**Simplicity check after 33Y.** Observer invariance eliminates a free frequency response for a single polarization. It gives the same known field norm with an unfixed multiplier. The premises include quadraticity and the collinear transformation of a free wave.
+
+**Next assignment, 33Z.** Screen scale-covariant wavelet and harmonic extension embeddings and nonlinear invariant distances. Can an exactly observer-invariant, common-offset, smooth response with a positive translating clock and a unique ground still bend while passing uniform weak calibration? Check the energy ceiling and reassess the entire route from light to a one-unit state.
 
 ## Define what light could minimize
 
@@ -1231,6 +1236,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[33W · Two ports](ActionScale/ports.md)** Independent delays give a route to allocation statistics with precise extra premises. A Poisson source never gives exactly one unit more often than $1/e$.
 
 **[33X · A direction at silence](ActionScale/silence.md)** The one-unit vector is the derivative of the reachable family. Its existence and the chance of preparing it are different claims.
+
+**[33Y · The time ruler](ActionScale/boost.md)** The scalar action geometry follows from an invariant quadratic rule. The absolute multiplier remains free and discrete near-symmetries can be misleading.
 
 ## Decide what survives
 
