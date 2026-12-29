@@ -42,3 +42,14 @@ For a single fully addressed input channel with positive frequencies and passive
 11 Bosonic mode tomography minimum number ports measurement n-photon states identical photons projection separability linear optical passive inversion Banchi arxiv
 11 time frequency filtered N-photon correlations tomography nonuniqueness identical measurements different arrival filters equal time joint density detection
 ~~~
+
+## Follow-up before treating a partial set of independent stops
+
+The two endpoint designs above motivated a resource question after the initial triple computation. With several groups of chambers, each group sharing one stop, determine the trade between the number of distinct rows and the number of different stop times. The further search again returned [del Valle et al., Eq. (1)](https://doi.org/10.1103/PhysRevLett.109.183601), which allows multiple sensor times but aims at calculating the correlation. Treat this extension as exploratory and require the proof to cover arbitrary groupings. No new experimental test or priority claim.
+
+~~~text
+12 minimum number independent times for detecting n photons time frequency correlation equal sensor time groups Lorentzian filters number distinct settings grouped count completeness
+12 equal time distinct frequency sensors N photon filtered correlation projection kernel number distinct times independent detectors photon correlation vanishing
+13 higher order coherence photon counting many time optical detection number independent arrival times frequencies multi-time correlation functions reconstruction photon tomography n body marginal
+13 photon number tomography photon bunching correlations permutation grouped measurements N bodies bosonic states same channel filtered field
+~~~
