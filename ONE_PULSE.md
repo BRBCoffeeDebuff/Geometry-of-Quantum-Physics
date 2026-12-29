@@ -1329,6 +1329,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A trap in testing scale symmetry](OpticalStates/octaves.md) · Scale every frequency by two and a whole pattern of resonances moves up one rung. The junction repeats its response while it converts one vibration into several. Doubling alone does not enforce a fixed count.
 
+## 259. Two clicks above a finite cutoff
+
+[Two clicks above a finite cutoff](OpticalStates/visible.md) · Suppose only one large piece survives above a cutoff. Either it took nearly everything or a substantial amount escaped below the cutoff. Bound both possibilities to prove that two counters can still register a split.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

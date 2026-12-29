@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 40V.** Screen the detection of extra quanta at a finite low-frequency threshold in the current example. Bound missing weight or find an inclusive readout without invisible soft modes. Keep symmetry tests separate from particle counting.
+**Current assignment — Note 40W.** Screen a causal frequency response and finite launch window. Bound the clipping error in actual two-counter probabilities and challenge the preparation and switching assumptions.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 40U](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 40V](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 40U |
+| Criterion | Assessment after 40V |
 |---|---|
-| Proof | [The counterexample](OpticalStates/octaves-proof.md) obeys locality on the light ray and exact doubling but changes particle number. Continuous covariance was essential in 40T. |
-| Simplicity | A geometric series of phase scales explains why checking octaves alone misses the difference. A mean squared chord measures the weight outside one excitation. |
-| Measurable distinction | [Bounds for the reference band](OpticalStates/octaves-check.md) place at least 90.43% of launches outside the one-excitation sector of this model. Low-energy detection remains unresolved. No experiment has been run. |
+| Proof | [A finite-band bound](OpticalStates/visible-proof.md) guarantees two or more visible excitations in at least 66.77% of the reference launches under the 40U model. |
+| Simplicity | One squared chord gives the inclusive energy at a frequency. A separate counting argument connects energy averages to individual trials. |
+| Measurable distinction | [Two counters](OpticalStates/visible-check.md) give a lower coincidence rate of 21.36% with 80% efficiency and complete collection of the band. This is a proposed test. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A mathematical field model still assumes a vacuum, an action convention, and quantum probabilities. No microscopic detector or fundamental departure is established.
+**Current limit.** No detector time coverage is guaranteed yet. The mathematical field conversion still assumes quantum kinematics and one initial excitation.
 
 ## Progress
 
@@ -409,8 +409,9 @@
 | [40S](OpticalStates/earlyshare.md) | Can a clock enforce whole transfer? | A uniform bound by the incident past excludes positive energies on both arms for a source reaching zero frequency. Timing probabilities and energy give different comparisons. |
 | [40T](OpticalStates/lightline.md) | What can a local junction do without a time scale? | In a fixed free current theory, a vacuum-preserving reversible local junction respecting translations and all dilations can only rotate or reflect the currents. |
 | [40U](OpticalStates/octaves.md) | Does exact doubling suffice for whole transfer? | Even exact doubling on the whole local current model allows extra excitations. Two independent exact ratios would restore the continuous symmetry. |
-| [40V](#from-a-wave-to-a-detector-record) | Can a finite detector tell that one excitation has become several? | Next |
-| [40W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [40V](OpticalStates/visible.md) | Can both counters see the split? | A spectral energy sum and a bound on single high-frequency remnants give at least 66.77% of trials with two visible quanta at a 2% cutoff. |
+| [40W](#from-a-wave-to-a-detector-record) | Can a receiver collect enough of the pair within a specified finite time? | Next |
+| [40X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1615,7 +1616,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 40U.** Doubling just reindexes a geometric sequence. The mean squared chord gives the fraction leaving one excitation. The field representation itself is assumed.
 
-**Next assignment, 40V.** Screen the detection of extra quanta at a finite low-frequency threshold in the current example. Bound missing weight or find an inclusive readout without invisible soft modes. Keep symmetry tests separate from particle counting.
+**Three hundred and thirty-ninth decision, 29 December 2026.** [40V](OpticalStates/visible.md) retains a finite-band coincidence lower bound without assuming every soft mode can be counted. Finite observation time is still uncalibrated.
+
+**Simplicity check after 40V.** A missing-energy budget and the shape of the spectrum constrain how many trials can hide the split.
+
+**Next assignment, 40W.** Screen a causal frequency response and finite launch window. Bound the clipping error in actual two-counter probabilities and challenge the preparation and switching assumptions.
 
 ## Define what light could minimize
 
@@ -2496,6 +2501,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[40T · A local junction on a light ray](OpticalStates/lightline.md)** In an ideal free field, locality and exact scale symmetry reduce reversible routing to a rotation or reflection. The mixing angle and the quantum source remain inputs.
 
 **[40U · A trap in testing scale symmetry](OpticalStates/octaves.md)** A junction can repeat exactly every octave and still create additional excitations. A second exact scale ratio such as three changes the conclusion.
+
+**[40V · Two clicks above a finite cutoff](OpticalStates/visible.md)** A mean squared chord predicts where the energy goes. Its geometry bounds two-click events even with low frequencies missing.
 
 ## Decide what survives
 

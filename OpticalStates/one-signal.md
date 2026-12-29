@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 40U in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 40V in brief.
 
 ## Can a signal divide?
 
@@ -249,6 +249,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## A trap in testing scale symmetry
 
 [See the calculation](octaves.md). Scale every frequency by two and a whole pattern of resonances moves up one rung. The junction repeats its response while it converts one vibration into several. Doubling alone does not enforce a fixed count.
+
+## Two clicks above a finite cutoff
+
+[See the calculation](visible.md). Suppose only one large piece survives above a cutoff. Either it took nearly everything or a substantial amount escaped below the cutoff. Bound both possibilities to prove that two counters can still register a split.
 
 ## Take stock
 
