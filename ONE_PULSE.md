@@ -1001,6 +1001,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Check the pulse after an early flag](OpticalStates/herald.md). The flag could be right while the pulse has been absorbed. Compare the output with four phases of an ordinary wave and with silence. Under the geometric assumptions the readings bound the quality of the flagged preparation. A false flag on one in a thousand empty launches can overwhelm the weakest pulses.
 
+## 177. One more wave shape can expose a false match
+
+[Exchange the strengths in the two paths and flip one sign](OpticalStates/orthogonal.md). The resulting wave has zero overlap with the original. A meter that ignores the difference can fool every scan in one shape. A second shape can reveal that its probabilities cannot describe the proposed preparation.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

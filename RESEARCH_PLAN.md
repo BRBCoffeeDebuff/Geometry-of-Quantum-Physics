@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 37R.** Screen the common probability geometry itself. Can consistency of a real flag on a boundary waveform constrain its outgoing comparisons without assuming a joint inner product of norm at most one? Try a finite test by interpolating wave probes, repeat comparison and passive recombination. Separate a falsification of the geometry from a bound on mixtures of ordinary waves. Try an explicit response outside the geometry that passes the five comparisons and the reported silences. Compare 35W, 36V and 37P–Q before extending.
+**Current assignment — Note 37S.** Return to the holographic boundary model. Screen gluing and reflection positivity for the actual minimum-action kernel on wave histories. Distinguish a Euclidean auxiliary field from physical signal time. Compare the finite lattice, a single Fourier mode and separated boundary intervals. Test whether joining two fillings supplies a positive state space, a complex phase or only a real Gaussian weight. Account for the determinant, zero mode and freely chosen action scale. Compare WaveHistory/join, ActionScale/boundary, 33H–K, 36H and 37P before investing.
 
 ## Current assessment
 
 **A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 37Q |
+| Criterion | Assessment after 37R |
 |---|---|
-| Proof | The [minimum over a time boundary](OpticalStates/clock.md) weights difference energy by inverse angular frequency. [Silence rates](OpticalStates/joint.md) separate shared payments from coincidences under subdivision. [Two quadratures](OpticalStates/quarter.md) identify the single-event reference in a common probability geometry. [Four angles and a blank](OpticalStates/herald-proof.md) can bound how near a real flagged preparation comes to that reference, provided its comparison vector has norm at most one. |
+| Proof | The [minimum over a time boundary](OpticalStates/clock.md) weights difference energy by inverse angular frequency. [Silence rates](OpticalStates/joint.md) separate shared payments from coincidences under subdivision. [Two quadratures](OpticalStates/quarter.md) identify the single-event reference in a common probability geometry. [Four angles and a blank](OpticalStates/herald-proof.md) can bound how near a real flagged preparation comes to that reference, provided its comparison vector has norm at most one. [A second wave shape](OpticalStates/orthogonal.md) can expose failure of the norm premise. |
 | Simplicity | Two perpendicular directions explain the squared overlap rule without reconstructing the whole optical state space. The output test needs less information than a full device model. Ordinary quantum optics gives the same predictions for a specified device more directly. |
-| Measurable distinction | In the [70/30 example](OpticalStates/joint-check.md) two laws give identical means and totals but differ in port silence by 7.05 percentage points. The [herald test](OpticalStates/herald-check.md) distinguishes two path-coherence models. A complete absorber can fool the primary alone. No experimental data or departure from ordinary quantum mechanics. |
+| Measurable distinction | The [orthogonal-probe test](OpticalStates/orthogonal-check.md) predicts 0 versus 3.41% joint flag and match rates for two fixed models. An ordinary quantum device can realize the misleading alternative by testing the probe alone. No laboratory observations or departure from quantum mechanics. |
 | End-to-end explanation | Open. Ideal weak preparation requires ever more launches. It still presupposes a flag, a shared probability geometry and actual records. The universal action scale, irreversible selection, interactions of matter and physical spacetime dynamics remain unexplained. |
 
-**Current limit.** The mathematical filling is determined by its time boundary. This has not established a physical interior, extra direction of time or gravitational duality. The transition probability geometry is an additional hypothesis. The next study asks how to test it directly.
+**Current limit.** Time-boundary minimization has given a comparison of signals. It leaves open why physical tests should share the resulting probability geometry. No extra direction of physical time, shorter light path or gravitational duality has been established. The next study asks what composing adjacent regions can supply.
 
 ## Progress
 
@@ -327,8 +327,9 @@
 | [37O](OpticalStates/joint.md) | Can one time profile test both the step and its destination on ordinary waves? | Additive silence rates rule out shared increments under joint subdivision. A bounded score checks their size. A time scan covers other waveforms only with extra response assumptions. |
 | [37P](OpticalStates/quarter.md) | Can two tested phases identify a one-payment preparation and its destination law? | Under the common probability geometry, saturating two weak responses identifies a supplied reference. The match between references is squared wave overlap. A single angle fails. |
 | [37Q](OpticalStates/herald.md) | Can a physical flag prepare the reference without assuming a single excitation? | Four phase comparisons and a blank bound the flagged output in the common probability geometry. In the ideal weak limit it approaches the reference with diverging launch cost. |
-| [37R](#from-a-wave-to-a-detector-record) | What physical check could justify the common geometry of ordinary and flagged pulses? | Next |
-| [37S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [37R](OpticalStates/orthogonal.md) | What physical check could justify the common geometry of ordinary and flagged pulses? | The earlier two-copy histogram condition suffices for wave responses with calibration. One more probe shape exposes a mode-insensitive effect that passes every scan along the original shape. |
+| [37S](#from-a-wave-to-a-detector-record) | Can joining two minimum-action fillings supply the missing probability geometry? | Next |
+| [37T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1200,7 +1201,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 37Q.** This avoids a complete quantum device model when interpreting a small set of comparisons, at the cost of the joint norm bound. Ordinary quantum optics still gives the shorter explanation of the proposed instrument. There is no new effect outside standard quantum predictions.
 
-**Next assignment, 37R.** Screen the common probability geometry itself. Can consistency of a real flag on a boundary waveform constrain its outgoing comparisons without assuming a joint inner product of norm at most one? Try a finite test by interpolating wave probes, repeat comparison and passive recombination. Separate a falsification of the geometry from a bound on mixtures of ordinary waves. Try an explicit response outside the geometry that passes the five comparisons and the reported silences. Compare 35W, 36V and 37P–Q before extending.
+**Two hundred and fifty-seventh decision, 29 December 2026.** [37R](OpticalStates/orthogonal.md) uses the diagonal of 36K to justify the visible norm under explicit calibrations. A single wave shape can hide an unresolved comparison at every intensity. A second shape can violate the proposed norm bound. This tests the measurement assumptions, with no evidence against conventional physics.
+
+**Simplicity check after 37R.** The geometric inequality tests a general premise. The orthogonal probe by itself is much cheaper for this particular fault. More detector calibrations do not explain why the time boundary should give a single map of all preparations. Return to that premise.
+
+**Next assignment, 37S.** Return to the holographic boundary model. Screen gluing and reflection positivity for the actual minimum-action kernel on wave histories. Distinguish a Euclidean auxiliary field from physical signal time. Compare the finite lattice, a single Fourier mode and separated boundary intervals. Test whether joining two fillings supplies a positive state space, a complex phase or only a real Gaussian weight. Account for the determinant, zero mode and freely chosen action scale. Compare WaveHistory/join, ActionScale/boundary, 33H–K, 36H and 37P before investing.
 
 ## Define what light could minimize
 
@@ -1917,6 +1922,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[37P · What a quarter turn can establish](OpticalStates/quarter.md)** Two perpendicular responses can identify a supplied reference in the wave geometry. The probability of matching another such reference is the squared overlap of their wave shapes. The source of these references remains open.
 
 **[37Q · Did the flag leave the right pulse behind?](OpticalStates/herald.md)** With the proposed comparison geometry, four phase settings and a blank bound how closely a flagged pulse approaches the desired reference. A device that absorbs every pulse can fool a simpler comparison. False flags defeat the weak-input limit.
+
+**[37R · One more wave shape can expose a false match](OpticalStates/orthogonal.md)** A meter that ignores the mode can pass every test along one wave shape. A second shape can make those responses impossible to fit in the proposed geometry. This is a test of what the apparatus measures.
 
 ## Decide what survives
 

@@ -40,6 +40,12 @@ Suppose the outgoing preparations also fit in the same probability geometry, wit
 
 This is a conditional route from a drawing of a wave to an optical preparation and a routing law. The geometric filling of a boundary, an inner product between tests, and a device that removes vacuum are three distinct ingredients. A [fixed-phase input cannot survive a perfect vacuum check unchanged in every comparison](herald-proof.md#4-a-stronger-disturbance-claim-fails). Randomizing the common phase changes that conclusion.
 
+## The most informative failure
+
+A [meter that responds to total count and ignores the mode](orthogonal.md) gives exactly the desired response for **every** comparison with the original wave shape, even if the outgoing pulse is missing. Give it a second wave shape with zero overlap with the first. For input strength .1 and comparison strength one, it still gives a match on 35.86% of flagged launches. The ideal preparation gives zero. This is a concrete reason to test what the apparatus is comparing.
+
+Under the common geometry the nine measured probabilities must fit a vector of length at most one. The rival needs squared length 1.376. Its failure is visible to that test under the assumed calibration. At a different strength it slips through. The [two-copy histogram argument](parity.md) can justify the visible norm under a stronger experimental law. A finite check can reject inconsistent responses but cannot establish the law for all waveforms.
+
 ## What happens if the pulse is stretched and then restored?
 
 Resolve one tone into cosine and sine. Double the first and halve the second. A quarter turn swaps their roles. Repeat the same stretch. The original wave is restored apart from the turn. Now try with an empty input. Did the machine make light along the way?
@@ -110,4 +116,4 @@ There is also a [split-meter argument](split.md) for sharp and noisy receivers i
 2. The [classical routing model](../PhaseRouting/README.md) still permits rescaling and partial transfers at finite duration. The optical reconstruction uses additional statistical and composition assumptions. The pad test also needs a calibrated relation between phase shifts and energy.
 3. The account assumes there are definite records to compare. It leaves open how one stable record forms, how matter interacts and how propagation in spacetime arises.
 
-The [next investigation](../RESEARCH_PLAN.md) asks whether the common probability geometry can itself be justified or falsified for a flagged preparation.
+The [next investigation](../RESEARCH_PLAN.md) returns to the time boundary. It asks which features of the probability geometry follow from joining adjacent minimum-action regions and which have to be supplied separately.

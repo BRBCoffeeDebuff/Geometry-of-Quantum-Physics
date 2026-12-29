@@ -2,7 +2,7 @@
 
 **[The current argument and its limits](chain.md)** · [Phase areas](pairing.md) · [Calibration](calibrate.md) · [Energy and destination](ports.md) · [What exits](outgoing.md) · [What is stored](local.md) · [The energy counterexample](forms.md) · [The distance picture](route.md) · [The clock sequence](isolate.md) · [The two-pass experiment](multi.md) · [Six-port experiment](rays.md) · [How the reference detector acquires numbers](../OutcomeGeometry/passive.md) · [Research plan](../RESEARCH_PLAN.md) · [Project index](../README.md)
 
-**[What comes out after a flag](herald.md)** · [Ordinary pulses and matched sources](quarter.md) · [Shared payments](joint.md) · [One exact amount](symbol.md) · [Several colors](harmonics.md) · [A fresh meter](again.md) · [Independent splitting](split.md)
+**[Testing another wave shape](orthogonal.md)** · [What comes out after a flag](herald.md) · [Ordinary pulses and matched sources](quarter.md) · [Shared payments](joint.md) · [One exact amount](symbol.md) · [Several colors](harmonics.md) · [A fresh meter](again.md) · [Independent splitting](split.md)
 
 **[From threshold measurements to an optical state](silent.md)** · [Why the area matters](attenuate.md) · [A weaker source](missing.md) · [Limits of ordinary waves](factors.md) · [Why repetition matters](copies.md) · [Check a clock pulse](ruler.md) · [Local test and proof](screen.md) · [Why the signed-average route needs care](parity.md)
 
@@ -364,3 +364,11 @@ Run quarter.py and quarter_plot.py as in [Replay](#replay). Deterministic checks
 [Proof](herald-proof.md), [instrument](herald-check.md), [additional screen](herald-protocol.md#additional-screen-before-evaluating-the-random-wave-control), [loss](herald-loss.csv), [disturbance](herald-ignored.csv), [random waves](herald-wave.csv), [refinement](herald-grid.csv). [Primary](herald-test.csv) needs 59,274 launches for two specified laws. Next audit the common probability geometry.
 
 Run herald.py and herald_plot.py as in [Replay](#replay). Deterministic tolerance $10^{-9}$. Replay matched 245 tables and 43 figures byte for byte.
+
+## 37R · What physical check could justify the common geometry of ordinary and flagged pulses?
+
+29 December 2026 UTC · [Source 3ca1fd6](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3ca1fd6457f22c35cdbb244964cbcc28632daeca) · [Frozen comparison 8c0851e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/8c0851e76083adda38334a8bb2af9f228c0a2981) · [Closest result and search log](orthogonal-protocol.md) · [Finding, derivation and test](orthogonal.md) · [Data](orthogonal-data.csv) · [Solver](orthogonal.py) · [Plot](orthogonal_plot.py)
+
+[Proof](orthogonal-proof.md), [experiment](orthogonal-check.md), [overlap](orthogonal-angle.csv), [number cutoff](orthogonal-grid.csv), [independence](orthogonal-copies.csv). [Designs](orthogonal-test.csv) require 3,726,182 launches for the general test or 8,923 for just the two alternatives. Next return to the boundary formulation.
+
+Run orthogonal.py and orthogonal_plot.py as in [Replay](#replay). Deterministic tolerance $10^{-9}$. Replay matched 250 tables and 44 figures byte for byte.

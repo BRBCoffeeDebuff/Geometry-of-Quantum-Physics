@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What the clock explains and what the detector adds](OpticalStates/chain.md)** · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Did the flag leave the right pulse behind?](OpticalStates/herald.md) With the proposed comparison geometry, four phase settings and a blank bound how closely a flagged pulse approaches the desired reference. A device that absorbs every pulse can fool a simpler comparison. False flags defeat the weak-input limit.
+**Current finding** · [One more wave shape can expose a false match](OpticalStates/orthogonal.md) A meter that ignores the mode can pass every test along one wave shape. A second shape can make those responses impossible to fit in the proposed geometry. This is a test of what the apparatus measures.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -77,6 +77,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [37O · Can one time profile test both the step and its destination on ordinary waves?](OpticalStates/joint.md) | Additive silence rates rule out shared increments under joint subdivision. A bounded score checks their size. A time scan covers other waveforms only with extra response assumptions. |
 | [37P · Can two tested phases identify a one-payment preparation and its destination law?](OpticalStates/quarter.md) | Under the common probability geometry, saturating two weak responses identifies a supplied reference. The match between references is squared wave overlap. A single angle fails. |
 | [37Q · Can a physical flag prepare the reference without assuming a single excitation?](OpticalStates/herald.md) | Four phase comparisons and a blank bound the flagged output in the common probability geometry. In the ideal weak limit it approaches the reference with diverging launch cost. |
+| [37R · What physical check could justify the common geometry of ordinary and flagged pulses?](OpticalStates/orthogonal.md) | The earlier two-copy histogram condition suffices for wave responses with calibration. One more probe shape exposes a mode-insensitive effect that passes every scan along the original shape. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
