@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 40W.** Screen a causal frequency response and finite launch window. Bound the clipping error in actual two-counter probabilities and challenge the preparation and switching assumptions.
+**Current assignment — Note 40X.** Screen compact charge lattices on the light line. Determine how imposing discrete charges affects continuously adjustable current mixing, including enhanced symmetries and extra modes.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 40V](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 40W](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 40V |
+| Criterion | Assessment after 40W |
 |---|---|
-| Proof | [A finite-band bound](OpticalStates/visible-proof.md) guarantees two or more visible excitations in at least 66.77% of the reference launches under the 40U model. |
-| Simplicity | One squared chord gives the inclusive energy at a frequency. A separate counting argument connects energy averages to individual trials. |
-| Measurable distinction | [Two counters](OpticalStates/visible-check.md) give a lower coincidence rate of 21.36% with 80% efficiency and complete collection of the band. This is a proposed test. |
+| Proof | [A finite-window calculation](OpticalStates/timedpair-proof.md) guarantees a 17.45% coincidence floor for the specified pulse, filters and octave junction. |
+| Simplicity | The frequency derivative controls missed counts. A delayed whole pulse with identical spectral power can miss the gate almost entirely. |
+| Measurable distinction | [A proposed test](OpticalStates/timedpair-check.md) needs 341 calibrated launches under the stated error budget. It distinguishes two conventional quantum models. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** No detector time coverage is guaranteed yet. The mathematical field conversion still assumes quantum kinematics and one initial excitation.
+**Current limit.** A causal filter and an ideal time observable still leave microscopic detection open.
 
 ## Progress
 
@@ -410,8 +410,9 @@
 | [40T](OpticalStates/lightline.md) | What can a local junction do without a time scale? | In a fixed free current theory, a vacuum-preserving reversible local junction respecting translations and all dilations can only rotate or reflect the currents. |
 | [40U](OpticalStates/octaves.md) | Does exact doubling suffice for whole transfer? | Even exact doubling on the whole local current model allows extra excitations. Two independent exact ratios would restore the continuous symmetry. |
 | [40V](OpticalStates/visible.md) | Can both counters see the split? | A spectral energy sum and a bound on single high-frequency remnants give at least 66.77% of trials with two visible quanta at a 2% cutoff. |
-| [40W](#from-a-wave-to-a-detector-record) | Can a receiver collect enough of the pair within a specified finite time? | Next |
-| [40X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [40W](OpticalStates/timedpair.md) | Can the counters stop listening? | An independently timed tapered pulse and two passive filters leave a 17.45% two-counter floor under the octave model. |
+| [40X](#from-a-wave-to-a-detector-record) | Can quantized charges coexist with continuous mixing of two currents? | Next |
+| [40Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1620,7 +1621,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 40V.** A missing-energy budget and the shape of the spectrum constrain how many trials can hide the split.
 
-**Next assignment, 40W.** Screen a causal frequency response and finite launch window. Bound the clipping error in actual two-counter probabilities and challenge the preparation and switching assumptions.
+**Three hundred and fortieth decision, 29 December 2026.** [40W](OpticalStates/timedpair.md) retains a finite-window comparison with a causal filter. A time shift at identical spectral power defeats any clock-free version.
+
+**Simplicity check after 40W.** A clock and a tapered pulse suffice to bound time loss.
+
+**Next assignment, 40X.** Screen compact charge lattices on the light line. Determine how imposing discrete charges affects continuously adjustable current mixing, including enhanced symmetries and extra modes.
 
 ## Define what light could minimize
 
@@ -2503,6 +2508,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[40U · A trap in testing scale symmetry](OpticalStates/octaves.md)** A junction can repeat exactly every octave and still create additional excitations. A second exact scale ratio such as three changes the conclusion.
 
 **[40V · Two clicks above a finite cutoff](OpticalStates/visible.md)** A mean squared chord predicts where the energy goes. Its geometry bounds two-click events even with low frequencies missing.
+
+**[40W · A finite listening time](OpticalStates/timedpair.md)** One derivative bound controls lost coincidences. A delayed pulse defeats a test based on spectral intensities alone.
 
 ## Decide what survives
 

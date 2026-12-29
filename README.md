@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Two clicks above a finite cutoff](OpticalStates/visible.md) A mean squared chord predicts where the energy goes. Its geometry bounds two-click events even with low frequencies missing.
+**Current finding** · [A finite listening time](OpticalStates/timedpair.md) One derivative bound controls lost coincidences. A delayed pulse defeats a test based on spectral intensities alone.
 
 ### What the geometry explains so far
 
@@ -170,6 +170,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [40T · What can a local junction do without a time scale?](OpticalStates/lightline.md) | In a fixed free current theory, a vacuum-preserving reversible local junction respecting translations and all dilations can only rotate or reflect the currents. |
 | [40U · Does exact doubling suffice for whole transfer?](OpticalStates/octaves.md) | Even exact doubling on the whole local current model allows extra excitations. Two independent exact ratios would restore the continuous symmetry. |
 | [40V · Can both counters see the split?](OpticalStates/visible.md) | A spectral energy sum and a bound on single high-frequency remnants give at least 66.77% of trials with two visible quanta at a 2% cutoff. |
+| [40W · Can the counters stop listening?](OpticalStates/timedpair.md) | An independently timed tapered pulse and two passive filters leave a 17.45% two-counter floor under the octave model. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

@@ -1333,6 +1333,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Two clicks above a finite cutoff](OpticalStates/visible.md) · Suppose only one large piece survives above a cutoff. Either it took nearly everything or a substantial amount escaped below the cutoff. Bound both possibilities to prove that two counters can still register a split.
 
+## 260. A finite listening time
+
+[A finite listening time](OpticalStates/timedpair.md) · A clock matters. Slide the pulse far enough and both counters can miss it even though the power at every frequency stays the same.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
