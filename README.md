@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A nearly certain count can hide an uncertain wave](OpticalStates/several.md) A finite bank cannot always return one quantum. With 100 mixed channels and 99 accepted modes, a simple drive can already succeed 99% of the time.
+**Current finding** · [One missing count in every r + 1 on average](OpticalStates/neverpair.md) If the apparatus forbids multiple readings, r active modes give at most r/(r+1) singles. A coherent mean field can only decrease this ceiling.
 
 ### What the geometry explains so far
 
@@ -179,6 +179,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [41C · Can tiny pulse errors defeat the ceiling?](OpticalStates/almost.md) | For three channels and two defects below one part per million the unconditional one-wave probability stays below 69.3%. Calibrating the defects is costly. |
 | [41D · Can an arbitrary time-local mixer guarantee one quantum in a selected mode?](OpticalStates/resolved.md) | Exact single counts are impossible in any one smooth density mode of this free model. An energy-selective swap evades the restriction. |
 | [41E · Can several accepted wave modes guarantee one quantum?](OpticalStates/several.md) | No finite smooth bank reaches certainty. With m mixed channels the chance can be 1 − 1/m and each accepted mode sees only 1/m. |
+| [41F · How often can a source succeed if two counts are forbidden?](OpticalStates/neverpair.md) | Sharp bound r/(r+1) for r active modes. A repeatable mean field tightens it. A finite sample of zero doubles cannot certify the premise. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

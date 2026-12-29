@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 41E in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 41F in brief.
 
 ## Does one transfer mean one count?
 
@@ -306,6 +306,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## A nearly certain count can hide an uncertain wave
 
 [See the calculation](several.md). With three mixed channels, two orthogonal differences each give a single on one third of trials, and together on two thirds. More channels make the total increasingly reliable at increasing cost.
+
+## One missing count in every r + 1 on average
+
+[See the calculation](neverpair.md). If two counts are physically impossible, one mode must be blank at least half the time. A reference wave can reveal a repeatable field and force the limit even lower.
 
 ## Take stock
 

@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 41F.** Screen a sharp rate bound at fixed mode count assuming zero multiple events. Retain the shared-vacancy example as a lower bound and test the cost of a weak violation.
+**Current assignment — Note 41G.** Screen and derive a finite-error comparison using the measured second factorial moment. Begin with modes at the same harmonic and a separately calibrated phase mean. Distinguish small pair probability from a small pair moment.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 41E](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 41F](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 41E |
+| Criterion | Assessment after 41F |
 |---|---|
-| Proof | [A finite-bank theorem](OpticalStates/several-proof.md) excludes exact total one in any finite set of smooth modes. The supremum over growing systems equals one. |
-| Simplicity | For the explicit pulses the chance is the probability of two different vacancy addresses. The general result needs a common clock and a boundary rank constraint. |
-| Measurable distinction | [A calibrated three-channel test](OpticalStates/several-check.md) separates two thirds from certainty in 108 trials. Without independent calibration, loss can exactly imitate the result. |
+| Proof | [A sharp count bound](OpticalStates/neverpair-proof.md) replaces the earlier strict inequalities. With zero multiples, one mode can succeed at most half the time, two at most two thirds. |
+| Simplicity | The shared vacancy explains saturation. One disk argument handles arbitrary time-local drives and includes a phase-sensitive correction. |
+| Measurable distinction | [Two modes and 156 trials](OpticalStates/neverpair-check.md) separate the conditional bound from .95 with a .02 bias budget. Exact pair exclusion must be known independently. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The obstruction for arbitrary finite banks is strict but lacks a fixed statistical margin. The source, number measurement and action scale are still quantum premises.
+**Current limit.** Rare doubles would invalidate the exact premise. The sharp bound is a standard quantum result for this class of drives. It leaves the action scale and record unresolved.
 
 ## Progress
 
@@ -419,8 +419,9 @@
 | [41C](OpticalStates/almost.md) | Can tiny pulse errors defeat the ceiling? | For three channels and two defects below one part per million the unconditional one-wave probability stays below 69.3%. Calibrating the defects is costly. |
 | [41D](OpticalStates/resolved.md) | Can an arbitrary time-local mixer guarantee one quantum in a selected mode? | Exact single counts are impossible in any one smooth density mode of this free model. An energy-selective swap evades the restriction. |
 | [41E](OpticalStates/several.md) | Can several accepted wave modes guarantee one quantum? | No finite smooth bank reaches certainty. With m mixed channels the chance can be 1 − 1/m and each accepted mode sees only 1/m. |
-| [41F](#from-a-wave-to-a-detector-record) | How many blanks must remain when multiple counts are forbidden? | Next |
-| [41G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [41F](OpticalStates/neverpair.md) | How often can a source succeed if two counts are forbidden? | Sharp bound r/(r+1) for r active modes. A repeatable mean field tightens it. A finite sample of zero doubles cannot certify the premise. |
+| [41G](#from-a-wave-to-a-detector-record) | Can a few multiples be allowed in a test with a numerical rejection threshold? | Next |
+| [41H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1669,7 +1670,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 41E.** The example reduces to the chance of two independent addresses differing. Exclusion of certainty needs an analytic rank argument on the disk. The receiver still assumes the number law.
 
-**Next assignment, 41F.** Screen a sharp rate bound at fixed mode count assuming zero multiple events. Retain the shared-vacancy example as a lower bound and test the cost of a weak violation.
+**Three hundred and forty-ninth decision, 29 December 2026.** [41F](OpticalStates/neverpair.md) proves the sharp blank floor 1/(r+1) for any time-local smooth drive with exactly excluded multiples and r active density modes. The phase-sensitive refinement also covers coherent vacuum amplitudes.
+
+**Simplicity check after 41F.** A common direction and the disk mean value property now give the two earlier impossibilities and a sharp rate in the same argument. Quantum statistics are still assumed.
+
+**Next assignment, 41G.** Screen and derive a finite-error comparison using the measured second factorial moment. Begin with modes at the same harmonic and a separately calibrated phase mean. Distinguish small pair probability from a small pair moment.
 
 ## Define what light could minimize
 
@@ -2570,6 +2575,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[41D · Why empty trials matter](OpticalStates/resolved.md)** Even unrestricted time-local mixing cannot guarantee one quantum in a chosen density wave. A selective swap of two energy levels can do so.
 
 **[41E · A nearly certain count can hide an uncertain wave](OpticalStates/several.md)** A finite bank cannot always return one quantum. With 100 mixed channels and 99 accepted modes, a simple drive can already succeed 99% of the time.
+
+**[41F · One missing count in every r + 1 on average](OpticalStates/neverpair.md)** If the apparatus forbids multiple readings, r active modes give at most r/(r+1) singles. A coherent mean field can only decrease this ceiling.
 
 ## Decide what survives
 

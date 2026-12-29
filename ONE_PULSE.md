@@ -1369,6 +1369,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A nearly certain count can hide an uncertain wave](OpticalStates/several.md) · With three mixed channels, two orthogonal differences each give a single on one third of trials, and together on two thirds. More channels make the total increasingly reliable at increasing cost.
 
+## 269. One missing count in every r + 1 on average
+
+[One missing count in every r + 1 on average](OpticalStates/neverpair.md) · If two counts are physically impossible, one mode must be blank at least half the time. A reference wave can reveal a repeatable field and force the limit even lower.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
