@@ -112,3 +112,11 @@ Run refine.py and refine_plot.py as in [Replay](#replay). Deterministic enumerat
 [Proof](curvature-proof.md) combines the established energy-variance speed relation and partition noise comparison of Takeoka et al. Eqs. 1–3 with the 35K hierarchy. No supplied count law or Poisson preparation. Interchangeable arrays and calibrated spectral response remain. [Test](curvature-test.csv) uses 1,932 and 308 independent launches, bias .003 and .01 family risk. A hidden power source preserves the phase and changes the absorbed energy imbalance. Next drop interchangeability.
 
 Run curvature.py and curvature_plot.py with weak.py available as in [Replay](#replay). Deterministic [array enumeration](curvature-cells.csv) and [creation amplitudes](curvature-number.csv) to $10^{-9}$. [Phase and tap steps](curvature-curve.csv).
+
+## 35M · Are interchangeable cells necessary for integer energy readings?
+
+29 December 2026 UTC · [Source 994adc5](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/994adc5a37de3bb92cce7affd5d394e642946e0a) · [Frozen comparison 6f4e85d](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/6f4e85d0620d425a814d73357f9665e93f1e3617) · [Closest result and search log](local-protocol.md) · [Finding, derivation and test](local.md) · [Data](local-data.csv) · [Solver](local.py) · [Plot](local_plot.py)
+
+[Proof](local-proof.md) uses the elementary second-moment bound and relates it to Daley–Vere-Jones Eq. 9.3.17. The order of the finite rounding error is sharp. Exact one- and two-address statistics need not determine triples, as expected from the prior realizability results. [Design](local-test.csv) uses 44 trials at .02 bias and .01 risk. Next test if a smooth source path can supply a guaranteed single unit.
+
+Run local.py and local_plot.py with weak.py available as in [Replay](#replay). [Resolution controls](local-bounds.csv), [missed small signals](local-threshold.csv) and exact address enumeration with independent optical amplitudes to $10^{-9}$.

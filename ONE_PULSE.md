@@ -773,6 +773,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Divert a tiny fraction, then compare opposite time shifts](OutcomeGeometry/curvature.md) on fresh pulses. If both changes of the preparation are bounded by the action of the changed wave, the calibrated mean leaves no room for unequal energy amounts. The conditions include interchangeable additive cells and a clock that probes the fluctuation of the measured energy. A power supply hidden inside the reader can defeat the comparison.
 
+## 120. Remove the symmetry between detectors
+
+[Subdivide each detector](OutcomeGeometry/local.md) until the action in each part is small. Under two local response limits and calibrated total energy the original detector readings have to be integers, with means fixed by the wave shares. A guaranteed total of one then gives the usual 70/30 chances. The theory still owes us that guaranteed total.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
