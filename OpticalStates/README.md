@@ -202,3 +202,11 @@ Run latent.py and latent_plot.py as in [Replay](#replay). Deterministic, $10^{-8
 [Proof of density](prepare-proof.md), [phase experiment](prepare-check.md), [kernel](prepare-kernel.csv), [cutoffs](prepare-cut.csv), [ideal comparison](prepare-ideal.csv). [Primary](prepare-test.csv) needs 339,854 launches. Next test unknown devices on the dense family.
 
 Run prepare.py and prepare_plot.py as in [Replay](#replay). Deterministic with $10^{-8}$ absolute target. One hundred and thirty-seven tables and twenty-three figures replayed byte for byte.
+
+## 36X · Can ordinary randomization force continuous quantum dynamics?
+
+29 December 2026 UTC · [Source 8844c65](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/8844c65442ba1d1f3df69cbe91b84572c99b2188) · [Frozen comparison f339f07](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f339f0716675f694070b916d16720e8c2b3b2914) · [Closest result and search log](mixing-protocol.md) · [Finding, derivation and test](mixing.md) · [Data](mixing-data.csv) · [Solver](mixing.py) · [Plot](mixing_plot.py)
+
+[Weighted expansion and locality](mixing-proof.md), [instrument](mixing-check.md), [tail](mixing-tail.csv), [transpose](mixing-transpose.csv), [probe settings](mixing-probes.csv), [cutoffs](mixing-cut.csv). [Primary](mixing-test.csv) needs 475 launches per arm. Next test what the wave geometry supplies to the optical argument.
+
+Run mixing.py and mixing_plot.py as in [Replay](#replay). Seed 360624, $10^{-8}$ absolute target. One hundred and forty-three tables and twenty-four figures replayed byte for byte.

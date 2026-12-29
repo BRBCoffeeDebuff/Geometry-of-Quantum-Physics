@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 36X.** Screen whether a device acting on the dense available preparations is forced to have continuous quantum dynamics by equality of countable mixtures and local action on independent references. Try a summable expansion into signed available states, then check the cost, flagged outcomes, finite-randomization failures and the distinction between a mathematical channel and its physical implementation.
+**Current assignment — Note 36Y.** Return to the time boundary. Screen whether the single-mode stretch used in the optical reconstruction can itself be isolated from a smooth change of clock and the common quarter turn J. Test a lone retiming first, then a repeated sequence using a second-harmonic clock flow, its inverse and J to cancel passive mode mixing. Prove a convergence statement in the full waveform space or give a counterexample. Separate ideal waveform control, amplitude transport on unknown inputs and the physical cost of causal implementation.
 
 ## Current assessment
 
@@ -307,8 +307,9 @@
 | [36U](OpticalStates/echo.md) | Is fixed loss the only remaining freedom? | At the level of measured single-mode transformations, yes under repeated shift transport, substitution and a perfect quarter-turn echo. The underlying input states still need checking. |
 | [36V](OpticalStates/latent.md) | Can all measured states really be described by one final loss? | Under local repeated drives on joint signals, yes. Positive transmission gives a unique pre-loss quantum state. Zero gives ordinary wave mixtures. |
 | [36W](OpticalStates/prepare.md) | Does the same apparatus reach every optical state before loss? | Every state is approximable in trace norm on finitely many modes given successful records and unrestricted resources. The measured closure is the fixed-loss image. |
-| [36X](#from-a-wave-to-a-detector-record) | Can ordinary randomization force continuous quantum dynamics? | Next |
-| [36Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [36X](OpticalStates/mixing.md) | Can ordinary randomization force continuous quantum dynamics? | Yes if countable recipes of finite mean delivered occupation are interchangeable, including on joints with a spectator. The mean preparation cost can still diverge. |
+| [36Y](#from-a-wave-to-a-detector-record) | Can a clock deformation isolate a single-mode stretch? | Next |
+| [36Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1100,7 +1101,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 36W.** The proof replaces ideal single-excitation and vacuum tests by approximate binary comparisons with a quantified price. Ordinary optics supplies the synthesis methods. Neither efficient control nor continuity of an arbitrary new device has yet been established.
 
-**Next assignment, 36X.** Screen whether a device acting on the dense available preparations is forced to have continuous quantum dynamics by equality of countable mixtures and local action on independent references. Try a summable expansion into signed available states, then check the cost, flagged outcomes, finite-randomization failures and the distinction between a mathematical channel and its physical implementation.
+**Two hundred and thirty-seventh decision, 29 December 2026.** [36X](OpticalStates/mixing.md) uses the standard absolutely summable quotient argument on energy-weighted approximations. Blindness to equal countable mixtures forces trace contraction and a unique quantum instrument with product locality on a joint domain. A toy tail flag defeats finite affinity alone. The countable premise has real cost.
+
+**Simplicity check after 36X.** The continuity assumption has become a substitution principle for actual ensembles. Dense states and product locality suffice under this stronger mixture rule. The ordinary quantum description remains shorter. The clock origin of the powered stretch deserves a separate test.
+
+**Next assignment, 36Y.** Return to the time boundary. Screen whether the single-mode stretch used in the optical reconstruction can itself be isolated from a smooth change of clock and the common quarter turn J. Test a lone retiming first, then a repeated sequence using a second-harmonic clock flow, its inverse and J to cancel passive mode mixing. Prove a convergence statement in the full waveform space or give a counterexample. Separate ideal waveform control, amplitude transport on unknown inputs and the physical cost of causal implementation.
 
 ## Define what light could minimize
 
@@ -1777,6 +1782,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[36V · A negative entry hidden by loss](OpticalStates/latent.md)** Using repeated local stretches and threshold detectors, every available pulse must admit a quantum state before the common positive loss. An impossibility can hide even from every single wave component.
 
 **[36W · The price of reaching a state](OpticalStates/prepare.md)** A repeated drive and binary comparisons can approach every state on a fixed number of optical modes before final loss. The acceptance probability can be extremely small.
+
+**[36X · The device that reads a recipe](OpticalStates/mixing.md)** With a countable preparation rule and independence on product inputs, a device on the dense optical states has a unique continuous quantum instrument. Finite average delivered occupation does not bound the cost of repeated preparation.
 
 ## Decide what survives
 

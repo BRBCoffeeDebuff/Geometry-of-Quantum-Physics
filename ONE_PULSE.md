@@ -921,6 +921,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Prepare a pulse with a quarter-cycle phase](OpticalStates/prepare.md). For one setting the target weight before loss reaches 99.36% but the apparatus accepts about one launch in 46 million. Even perfect preparation still leaves loss at the receiver.
 
+## 157. The device that reads a recipe
+
+[A lottery with a long tail](OpticalStates/mixing.md) exposes a machine that tries to distinguish two recipes for the same pulse. Requiring equality even for countable lotteries supplies the continuity needed for the optical device argument. Finite signal energy and finite preparation cost are different promises.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
