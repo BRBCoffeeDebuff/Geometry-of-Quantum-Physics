@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 34M.** Screen probability reconstructions using compatible filter order, sequential composition and calibrated branch amplitudes. Can a reversible two-output splitter and nondisturbance of compatible sharp records determine the survival rule and the squared probabilities, including in two dimensions, without an assumed mean function? Break one premise at a time.
+**Current assignment — Note 34N.** Screen coherent state comparison and finite phase references. For the matched pulse test of 34J, how close can a number-conserving reader with a finite independent reference get to the ideal overlap while never rejecting a true match? Compare a passive splitter with joint operations, identify the conserved charge, and bound the resource cost.
 
 ## Current assessment
 
@@ -244,8 +244,9 @@
 | [34J](RayGeometry/budget.md) | Can two energy minima fix a pulse overlap? | Yes with an operator energy bound and one clock. This works for continuous frequencies. |
 | [34K](RayGeometry/probe.md) | Can a stability test justify the channel bound? | A family of exchange probes gives an equivalent condition. Independent probes alone miss a joint failure. |
 | [34L](RayGeometry/quiet.md) | Do silent transmissions fix the energy histogram? | A conditional mean curve and a joint filter law suffice. Finite checks leave exact ambiguity. |
-| [34M](#from-a-wave-to-a-detector-record) | Can we derive the filter law from the order of measurements? | Next |
-| [34N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [34M](RayGeometry/order.md) | Does reversing a tap and a path test fix probabilities? | Under conditional state geometry and symmetry, yes. Two fixed taps can miss sharp variations at finite precision. |
+| [34N](#from-a-wave-to-a-detector-record) | How much phase reference does a pulse comparison require? | Next |
+| [34O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -784,7 +785,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 34L.** The derivative of the silence curve is an economical explanation of the filter experiment. Supplying every conditional mean can encode the very probability rule being sought. Keep this as a consistency check and test the instrument assumptions directly.
 
-**Next assignment, 34M.** Screen probability reconstructions using compatible filter order, sequential composition and calibrated branch amplitudes. Can a reversible two-output splitter and nondisturbance of compatible sharp records determine the survival rule and the squared probabilities, including in two dimensions, without an assumed mean function? Break one premise at a time.
+**One hundred and seventy-fourth decision, 29 December 2026.** [34M](RayGeometry/order.md) recovers squared probabilities in a local two-order idealization. It requires state sufficiency and amplitude calibration. Two finite-precision controls can miss large errors.
+
+**Simplicity check after 34M.** One example of the squared rule follows by counting four equal parts. The general proof still assumes a strong law of conditional rays, compatible instruments and an exclusive record. No improvement on ordinary quantum mechanics in predictive reach has emerged.
+
+**Next assignment, 34N.** Screen coherent state comparison and finite phase references. For the matched pulse test of 34J, how close can a number-conserving reader with a finite independent reference get to the ideal overlap while never rejecting a true match? Compare a passive splitter with joint operations, identify the conserved charge, and bound the resource cost.
 
 ## Define what light could minimize
 
@@ -1331,6 +1336,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[34K · A small exchange probe](RayGeometry/probe.md)** can uncover a failure of the energy bound even when classical forces and individual probes pass. The energy gained by lowering the reference level cannot be harvested without further work.
 
 **[34L · Silent filters](RayGeometry/quiet.md)** recovers one energy law from a family of selective means and a specified instrument. No finite menu determines an unrestricted histogram.
+
+**[34M · Reverse the tap](RayGeometry/order.md)** tests the sharp probability and the instrument response together. A tunable tap can bound one input directly while two fixed taps can fail at finite precision.
 
 ## Decide what survives
 

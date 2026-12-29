@@ -669,6 +669,10 @@ A classical force can miss the extra energy channel. [Couple a small probe](RayG
 
 Tap the wave and measure the energy that passes through. If the tap is quiet, large energies can be underrepresented. The [mean in this group](RayGeometry/quiet.md) tells us how fast the chance of silence changes as we increase the tap. With a specified filter rule the whole mean curve fixes the histogram. Two different histograms can still agree at every setting on a finite checklist.
 
+## 94. Read the path first or last
+
+Send equal amplitudes along two paths. On path 1 tap half the power. A [path record and a tap record](RayGeometry/order.md) should have the same joint frequencies in either order for this compatible apparatus. Half times half gives a quarter through on path 1. All of the second half passes on path 2. Among the through trials, path 1 now has a third. This explains an unequal probability using symmetry and an order comparison, conditional on how the tap changes the surviving state.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

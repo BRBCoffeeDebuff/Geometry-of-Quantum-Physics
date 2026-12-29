@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [What can be learned from silence?](RayGeometry/quiet.md) · A calibrated filter connects smoothing to the energy histogram. Two sources can agree on silence and mean readings at every setting in a finite test and still give different histograms.
+**Current finding** · [Does measurement order matter?](RayGeometry/order.md) · Comparing a path test with a selective tap recovers the squared rule under explicit apparatus assumptions. Two exact settings can suffice mathematically while their finite-precision versions fail.
 
 | Read the clock and ray studies | What to look for |
 |---|---|
@@ -20,6 +20,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [34J · Can two energy minima fix a pulse overlap?](RayGeometry/budget.md) | Yes with an operator energy bound and one clock. This works for continuous frequencies. |
 | [34K · Can a stability test justify the channel bound?](RayGeometry/probe.md) | A family of exchange probes gives an equivalent condition. Independent probes alone miss a joint failure. |
 | [34L · Do silent transmissions fix the energy histogram?](RayGeometry/quiet.md) | A conditional mean curve and a joint filter law suffice. Finite checks leave exact ambiguity. |
+| [34M · Does reversing a tap and a path test fix probabilities?](RayGeometry/order.md) | Under conditional state geometry and symmetry, yes. Two fixed taps can miss sharp variations at finite precision. |
 
 | Read the action scale studies | What to look for |
 |---|---|
