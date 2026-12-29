@@ -45,10 +45,14 @@ A quiet scan measures the chance of no response for each reference setting. Each
 
 A conventional physicist can start with states, evolution and measurement operators and obtain the optical predictions more quickly. The reconstruction helps identify which experimental consistencies constrain those operators. None of these simulations distinguishes the reconstruction from ordinary quantum optics.
 
+## Does the machine have to preserve phase geometry?
+
+Draw a small square in the two reference settings for one mode. [A reversible device that changes the centered blank response](oriented.md) must preserve its area under the measured shift and substitution rules. With a reference it also has to preserve the direction around the square. A reversible magnifier that violates the area rule would restrict every available preparation to ordinary random waves. This argument uses a two-sided inverse on observed distributions. A high return rate by itself cannot supply that inverse.
+
 ## Where the chain breaks
 
-1. The area used to calibrate the reference and the preservation of phase-space area by the drive still enter the reasoning. Neither gives a universal value for the quantum of action.
+1. The reference calibration is still supplied. The multimode proof also assumes that the drive preserves all the relevant phase pairings. A ratio of areas gives no universal value for the quantum of action.
 2. A probability for each pattern of quiet and click records presupposes such records. A measured amount of energy needs a separate calibration. The [continuous transfer model](../PhaseRouting/README.md) still admits rescaling and finite-duration sharing.
 3. Interacting matter, propagation, spacetime and the origin of a single irreversible outcome need physical explanations beyond these optical tests.
 
-The [next investigation](../RESEARCH_PLAN.md) asks whether the oriented area of a wave's two components can be inferred from reversible measurements. Any answer has to survive the ordinary-wave example in the first row of the table.
+The [next investigation](../RESEARCH_PLAN.md) asks whether the one-mode area argument extends to a finite device that mixes several modes. Total volume alone cannot constrain all the phase pairings.

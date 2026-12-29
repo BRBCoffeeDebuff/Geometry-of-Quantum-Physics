@@ -226,3 +226,11 @@ Run isolate.py and isolate_plot.py as in [Replay](#replay). Deterministic error 
 [Proof and domain](multi-proof.md), [primary and audit](multi-check.md), [loop](multi-loop.csv), [noisy returns](multi-noise.csv), [rare errors](multi-rare.csv). [Design](multi-test.csv) calls for 14 launches after independent calibration. Next test the assumption that the action on displacements preserves oriented area.
 
 Run multi.py and multi_plot.py as in [Replay](#replay). Seed 360626 for the independent noise check, $10^{-9}$ matrix tolerance. The clean replay matched 152 tables and 26 figures byte for byte.
+
+## 37A · Can reversibility force the geometry of phase space?
+
+29 December 2026 UTC · [Source db5032d](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/db5032db1d84bb083f4920f36465ec904f9ae2ff) · [Frozen comparison 2806af2](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/2806af29bc140c9c7e6a248eb31582a76e9d5fc0) · [Closest result and search log](oriented-protocol.md) · [Finding, derivation and test](oriented.md) · [Data](oriented-data.csv) · [Solver](oriented.py) · [Plot](oriented_plot.py)
+
+[Proof](oriented-proof.md), [apparatus and error analysis](oriented-check.md), [classical area tests](oriented-area.csv), [magnification failure](oriented-scale.csv). [Decision](oriented-test.csv) compares a noisy conjugator with a bypass after calibration. Next test simultaneous control of several modes.
+
+Run oriented.py and oriented_plot.py as in [Replay](#replay). Deterministic $10^{-9}$ target. All 156 tables and 27 figures reproduced byte for byte.

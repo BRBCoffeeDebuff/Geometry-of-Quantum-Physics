@@ -2,18 +2,18 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 37A.** Screen whether preservation of oriented area can itself follow from reversible optical records. Drop the symplectic premise of 36Z. Start in one mode with an arbitrary real invertible displacement map and an inverse on available scans. Include the zero-transmission endpoint, isotropic magnification, phase conjugation, and an untouched reference. Identify what is learned from nontrivial response of a blank and what already enters through the calibrated readout.
+**Current assignment — Note 37B.** Screen the finite multimode case without presupposing symplectic action. Ask whether a reversible linear displacement map with a changed centered blank and passive access beside an untouched mode preserves the full symplectic form. Look for a volume-preserving counterexample first. Consider conjugated passive rotations and their generated group. Avoid any closure argument that silently assumes continuity of untested devices. State what fewer accessible modes would change.
 
 ## Current assessment
 
 **A boundary minimum compares histories. A separate optical argument constrains possible detector statistics.** [What the clock explains and what the detector adds](OpticalStates/chain.md) gives the complete short route and where it breaks. The [holography program](#holography-as-a-core-geometric-question) separates the mathematical filling, physical memory and gravity.
 
-| Criterion | Assessment after 36Z |
+| Criterion | Assessment after 37A |
 |---|---|
-| Proof | [Clock symmetry](OpticalStates/clock.md) selects a relative weighting of frequencies. [Clock control plus a phase turn](OpticalStates/isolate-proof.md) isolates a stretch in a waveform limit. Independently, [one exact blank return](OpticalStates/multi-proof.md) for a finite active device with passive access and full shift and substitution rules gives one effective transmission. Positive transmission and joint tests give [states before loss](OpticalStates/latent.md), [dense conditional preparations](OpticalStates/prepare.md) and, with countable mixtures and locality, [quantum instruments](OpticalStates/mixing.md). |
-| Simplicity | The optical proof no longer needs a special auxiliary source or an isolated drive as independent inputs when the full controlled circuit is available. It uses stronger readout, randomization and control assumptions. Ordinary quantum mechanics remains shorter for prediction. |
-| Measurable distinction | The eight-cycle waveform test predicts first cosine 1.99935 for the common turn versus 1.26660 for a delay. [Fourteen launches](OpticalStates/multi-check.md) after calibration distinguish two specified return-noise levels with at least 95% power. These comparisons test apparatus models. They give no measured or predicted discrepancy with standard quantum optics. |
-| End-to-end explanation | Open. The optical analysis assumes detector outcomes, calibrated action and a symplectic drive. It leaves the physical origin of the quantum of action, the production of one stable outcome, propagation and interacting matter unresolved. |
+| Proof | [The boundary minimum](OpticalStates/clock.md) measures a difference between histories. [Smooth clocks plus a common turn](OpticalStates/isolate-proof.md) generate a waveform stretch in a limit. [One-mode oriented area](OpticalStates/oriented-proof.md) follows for a reversible drive changing the centered blank on the measured domain with an independent reference. [The multimode argument](OpticalStates/multi-proof.md) still assumes symplectic action. Positive common transmission under the joint scan rules gives [states before loss](OpticalStates/latent.md), [dense preparation](OpticalStates/prepare.md) and with countable mixtures and locality, [quantum instruments](OpticalStates/mixing.md). |
+| Simplicity | Reversibility and one reference can replace an assumed area law in one mode. Exact substitution, calibrated readout and repeatability still carry much of the explanation. Conventional quantum optics remains shorter for forward prediction. |
+| Measurable distinction | [Phase conjugation](OpticalStates/oriented-check.md) at gain two and half transmission predicts 86.77% silence with minimum Gaussian noise versus 83.86% for bypass. Perfect local reflection would require 110.94% and is excluded algebraically. This tests optical implementations. No laboratory results or departures from standard quantum optics. |
+| End-to-end explanation | Open. Relative area preservation gives no universal action unit. The argument assumes observation of actual detector records. Interacting matter, propagation and the production of one stable record remain unresolved. |
 
 **Current limit.** The waveform theorem does not guarantee a law for unknown optical preparations. Nearly perfect return can hide arbitrarily large energy in rare events. Keeping the common phase geometry while rescaling classical wave amplitudes still changes the deposited amount.
 
@@ -310,8 +310,9 @@
 | [36X](OpticalStates/mixing.md) | Can ordinary randomization force continuous quantum dynamics? | Yes if countable recipes of finite mean delivered occupation are interchangeable, including on joints with a spectator. The mean preparation cost can still diverge. |
 | [36Y](OpticalStates/isolate.md) | Can a clock deformation isolate a single-mode stretch? | Clock changes alone fail. Add one common quarter turn and a symmetric sequence converges with inverse-square error across the entire waveform space. |
 | [36Z](OpticalStates/multi.md) | Can one finite multimode device supply the optical drive? | Yes with whole-scan displacement covariance, independent substitution, suitable passive access and an exact blank return. Active directions then share one transmission. Rare noise defeats a uniform inference from an approximate return. |
-| [37A](#from-a-wave-to-a-detector-record) | Can reversibility force the geometry of phase space? | Next |
-| [37B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [37A](OpticalStates/oriented.md) | Can reversibility force the geometry of phase space? | For one mode, if the centered blank response changes. A reversible area change would force all available scans to be ordinary wave mixtures. An independent reference excludes reversed orientation. |
+| [37B](#from-a-wave-to-a-detector-record) | Does a reversible optical device preserve every phase pairing? | Next |
+| [37C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1115,7 +1116,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 36Z.** We can remove the special isolated drive as an independent primitive if we already control the passive modes of an active device and have an exact return. A physical account of those controls and of the assumed phase area is still needed.
 
-**Next assignment, 37A.** Screen whether preservation of oriented area can itself follow from reversible optical records. Drop the symplectic premise of 36Z. Start in one mode with an arbitrary real invertible displacement map and an inverse on available scans. Include the zero-transmission endpoint, isotropic magnification, phase conjugation, and an untouched reference. Identify what is learned from nontrivial response of a blank and what already enters through the calibrated readout.
+**Two hundred and fortieth decision, 29 December 2026.** [37A](OpticalStates/oriented.md) removes the symplectic matrix assumption for one active mode under a two-sided inverse on available scans and joint use beside a reference. The magnification argument rules out every nonclassical scan when area changes. Local reflection requires a probability greater than one in a finite example. Classical labels and isolated transposition give distinct counterexamples.
+
+**Simplicity check after 37A.** The one-mode argument turns a geometric postulate into exact operational requirements. The two-sided inverse and controlled reference have costs. Standard quantum mechanics still gives the admissible optical predictions more directly.
+
+**Next assignment, 37B.** Screen the finite multimode case without presupposing symplectic action. Ask whether a reversible linear displacement map with a changed centered blank and passive access beside an untouched mode preserves the full symplectic form. Look for a volume-preserving counterexample first. Consider conjugated passive rotations and their generated group. Avoid any closure argument that silently assumes continuity of untested devices. State what fewer accessible modes would change.
 
 ## Define what light could minimize
 
@@ -1798,6 +1803,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[36Y · Why waiting gives the wrong wave](OpticalStates/isolate.md)** A smooth clock change and a common quarter turn can approximate a stretch of one mode, with a proof covering arbitrarily high frequencies. Replacing the turn with a delay leaves a large third harmonic. The claim concerns waveform control.
 
 **[36Z · Two ways to undo a stretch](OpticalStates/multi.md)** Two uses of a finite multimode device can supply a single stretch under explicit rules for measured distributions. An exact blank return then forces a common effective transmission. A near return can hide rare large errors.
+
+**[37A · The size and direction of a loop](OpticalStates/oriented.md)** For one optical mode, exact reversibility on measured distributions and a changed empty response force area preservation. Using the device beside an independent reference also forces the orientation. An ordinary wave relabeling defeats the conclusion without the response condition.
 
 ## Decide what survives
 

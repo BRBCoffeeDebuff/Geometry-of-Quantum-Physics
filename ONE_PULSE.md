@@ -933,6 +933,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Undoing a stretch in another tone](OpticalStates/multi.md) supplies a comparison that restores an ordinary waveform. Under the exact return and substitution rules it must also restore its measured distribution. Otherwise the reverse sequence could subtract fluctuations until a variance became negative.
 
+## 160. The size and direction of a loop
+
+[A tiny loop of reference settings](OpticalStates/oriented.md) has an area and a direction. A reversible transformation that changes the empty response must preserve the area under the scan rules. Trying to reverse one arm of a joint experiment predicts 110.94% silence in a finite example. Neither result fixes the absolute scale.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
