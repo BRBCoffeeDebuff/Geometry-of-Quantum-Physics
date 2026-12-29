@@ -282,3 +282,11 @@ Run finite.py and finite_plot.py as in [Replay](#replay). Seed 3706, absolute ta
 [Proof](ports-proof.md), [instrument](ports-check.md), [rotations](ports-sector.csv), [one-excitation precision](ports-scale.csv), [level crowding](ports-tail.csv). [Primary](ports-test.csv) takes 1,605,766 launches per setting. A swap alone takes 5,948 by a direct diagnostic. Next check the outgoing field and receiver.
 
 Run ports.py and ports_plot.py as in [Replay](#replay). Deterministic sums at four cutoffs, tolerance $10^{-9}$ and exact fractions. Replay matched 190 tables and 33 figures byte for byte.
+
+## 37H · Can a correct reading and an empty outgoing field establish a retained deposit?
+
+29 December 2026 UTC · [Source a82df09](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a82df0929382e4bb8ed2e8fe26600600eb5d8b5e) · [Frozen comparison 0d3f448](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/0d3f44843edce2e85d499b6a0b64030a5ce9dc1a) · [Closest result and search log](outgoing-protocol.md) · [Finding, derivation and test](outgoing.md) · [Data](outgoing-data.csv) · [Solver](outgoing.py) · [Plot](outgoing_plot.py)
+
+[Proof](outgoing-proof.md), [experiment](outgoing-check.md), [reference](outgoing-reference.csv), [stores](outgoing-balance.csv), [phase control](outgoing-phase.csv), [rare bursts](outgoing-tail.csv). The [primary monitor test](outgoing-test.csv) needs 13,091 launches. Next examine direct control of the local energy generator.
+
+Run outgoing.py and outgoing_plot.py as in [Replay](#replay). Deterministic sums and trace norms, tolerance $10^{-9}$. Replay matched 196 tables and 34 figures byte for byte.

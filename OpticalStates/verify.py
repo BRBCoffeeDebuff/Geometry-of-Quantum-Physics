@@ -56,7 +56,8 @@ def main():
                        "blur.py", "blur_plot.py",
                        "steps.py", "steps_plot.py",
                        "finite.py", "finite_plot.py",
-                       "ports.py", "ports_plot.py"):
+                       "ports.py", "ports_plot.py",
+                       "outgoing.py", "outgoing_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

@@ -961,6 +961,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Two energy displays can be crossed](OpticalStates/ports.md) and still give the right total every time. Turn down each arm by a different amount and compare the new reports with the old ones. The errors reveal a swap. A separate check of the spacing of the readings catches fractional imitations. All these checks concern what the displays say.
 
+## 167. A quiet exit and three possible stores
+
+[Checking the exits](OpticalStates/outgoing.md) can establish that no light remains in the monitored modes. A second receiver or a hidden store can still take all the energy, with the very same reports and the very same exiting light. The receiving pad and the time of inspection matter.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

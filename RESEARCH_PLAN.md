@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 37H.** Screen the gap between accurate reports and retained energy. Compare nondestructive measurement, diversion to an unseen outlet and absorption in a named receiver. Test whether monitoring all outgoing modes for silence on a single mixture of full support identifies the output on every input and branch. Audit finite loss and rare errors. Specify what independent energy balance and storage measurement would still be needed.
+**Current assignment — Note 37I.** Screen controlled clock comparisons of incident light, reported energy and the local generator of each pad. Test whether one randomized interference experiment on a faithful mixture can certify matching energies and labels, including continuous spectra, without assuming direct pad energy readout. Try aliasing, hidden stores, decoherence, phase conventions and the cost of coherently controlling a macroscopic receiver. Keep the action standard and source of the record explicit.
 
 ## Current assessment
 
@@ -317,8 +317,9 @@
 | [37E](OpticalStates/steps.md) | Can a single noise measurement fix the energy readings? | Given calibrated means and a local slope, equality at one full-support phase-randomized input forces the spectral energy law on the represented modes. An unbiased repeatable meter can round away all odd readings. |
 | [37F](OpticalStates/finite.md) | Can two bounded averages at finite depth certify an energy meter? | Yes under the optical measurement rules and exact source calibration. A likelihood-ratio identity tests every effect. High occupations can be practically invisible. |
 | [37G](OpticalStates/ports.md) | Can a finite-depth comparison test both recipient and amount? | Yes for reported occupations under the optical calibration assumptions. Equal filters hide a swap. Unequal filters and a spacing check identify the ideal joint effects at exact agreement. |
-| [37H](#from-a-wave-to-a-detector-record) | Can a correct reading and an empty outgoing field establish a retained deposit? | Next |
-| [37I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [37H](OpticalStates/outgoing.md) | Can a correct reading and an empty outgoing field establish a retained deposit? | No. The optical operation can be fixed even with a spectator, yet three energy-conserving receivers can store the energy in different places. |
+| [37I](#from-a-wave-to-a-detector-record) | Can a clock comparison test the physical energy on each pad? | Next |
+| [37J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1150,7 +1151,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 37G.** A direct rate check is much cheaper for a specified swap. The joint comparison is valuable for ruling out arbitrary alternative reports at exact equality. It needs distinct controls and an external energy scale. It cannot certify a physical deposit.
 
-**Next assignment, 37H.** Screen the gap between accurate reports and retained energy. Compare nondestructive measurement, diversion to an unseen outlet and absorption in a named receiver. Test whether monitoring all outgoing modes for silence on a single mixture of full support identifies the output on every input and branch. Audit finite loss and rare errors. Specify what independent energy balance and storage measurement would still be needed.
+**Two hundred and forty-seventh decision, 29 December 2026.** [37H](OpticalStates/outgoing.md) uses a faithful mixture and one monitor to identify the output field at exact silence under a positive efficiency bound. It gives a finite-error instrument estimate with an arbitrary reference. Three energy-conserving isometries give identical optical operations with opposite named-pad retention.
+
+**Simplicity check after 37H.** Positivity makes the emptiness test short. The energy claim requires a separate physical boundary and local balance, or measurement on the pad. Optical predictions still coincide with quantum theory.
+
+**Next assignment, 37I.** Screen controlled clock comparisons of incident light, reported energy and the local generator of each pad. Test whether one randomized interference experiment on a faithful mixture can certify matching energies and labels, including continuous spectra, without assuming direct pad energy readout. Try aliasing, hidden stores, decoherence, phase conventions and the cost of coherently controlling a macroscopic receiver. Keep the action standard and source of the record explicit.
 
 ## Define what light could minimize
 
@@ -1847,6 +1852,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[37F · Two averages for an energy meter](OpticalStates/finite.md)** Two bounded averages on a phase-randomized pulse at different brightness settings can certify the ideal total-energy probabilities at exact agreement. This leaves unresolved which equal-frequency port was credited and where the energy was stored.
 
 **[37G · Checking the amount and the port](OpticalStates/ports.md)** Two settings of independently dimmed light can test the joint energy reports of an optical device. Exact agreement fixes its reported probabilities under calibrated optical assumptions. The same reports could come from devices that store the energy in different places.
+
+**[37H · A quiet exit and three possible stores](OpticalStates/outgoing.md)** Perfect joint reports and a quiet optical exit can identify the entire measured optical operation. Three energy-conserving devices can still put the energy on the named pad, on its neighbor or in a hidden store.
 
 ## Decide what survives
 

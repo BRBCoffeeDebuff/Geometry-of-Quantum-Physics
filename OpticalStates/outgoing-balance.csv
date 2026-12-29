@@ -1,0 +1,11 @@
+rule,time,first,second,field,pad,named,hidden,sum
+correct,1,0.7,0.3,0,1,1,0,1
+correct,2,0.7,0.3,0,1,1,0,1
+opposite,1,0.7,0.3,0,1,0,0,1
+opposite,2,0.7,0.3,0,1,0,0,1
+hidden,1,0.7,0.3,0,0,0,1,1
+hidden,2,0.7,0.3,0,0,0,1,1
+pass,1,0.7,0.3,1,0,0,0,1
+pass,2,0.7,0.3,1,0,0,0,1
+delayed release,1,0.7,0.3,0,1,1,0,1
+delayed release,2,0.7,0.3,1,0,0,0,1
