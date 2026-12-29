@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 41Y.** Screen strict completeness against unrestricted mixed competitors. Can the resonator certify the rank assumption by measuring another row? Check whether normalization matters and which tests survive finite precision.
+**Current assignment — Note 41Z.** Screen which pairs of decay rates can verify purity against every mixture with calibrated total. Test whether a ratio of two is the only possibility. Include both sides of that ratio and weaknesses close to equality.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 41X](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 41Y](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 41X |
+| Criterion | Assessment after 41Y |
 |---|---|
-| Proof | [Sharp width count](OpticalStates/widths-proof.md) for two rank-bounded states with orthogonal witnesses one row below the optimum. |
-| Simplicity | A source of rank at most r needs 2r decay rates in a suitable design. Each row is an ideal continuum. |
-| Measurable distinction | [Planned comparison](OpticalStates/widths-check.md) fails. Its probability gap .000378 is smaller than the allowed .001 bias per source. Conventional propagation agrees. |
+| Proof | [Sharp counts](OpticalStates/rankrow-proof.md) against unrestricted positive competitors, with known and unknown input total. |
+| Simplicity | Calibration replaces one complete pitch scan. The lower spectral edge supplies a crucial analytic extension. |
+| Measurable distinction | [Two-arm proposal](OpticalStates/rankrow-check.md) predicts zero versus 3.20 matches per thousand under stated calibrations. Standard wave propagation agrees. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** No finite sample guarantee follows from analytic continuation. The rank promise is supplied for both candidates.
+**Current limit.** Exact rank certification requires continuous ideal data. The absolute input norm and formation of a lasting detector mark remain outside this proof.
 
 ## Progress
 
@@ -438,8 +438,9 @@
 | [41V](OpticalStates/blind.md) | What does a symmetric time window determine for mixtures? | With five frequency bins the window recovers the real matrix. Even both complete histograms hide orthogonal pulses. A quarter-turn projection completes tomography with four time bins. |
 | [41W](OpticalStates/polescan.md) | Can one passive resonator see the hidden phase? | A resonator separates the pair. An open scan over pitch and decay recovers any positive-frequency state exactly, with no uniform finite precision guarantee. |
 | [41X](OpticalStates/widths.md) | Can finitely many linewidths ever replace a continuous scan? | With both ranks bounded by r, 2r equally spaced decays suffice. Any 2r−1 leave orthogonal rank-r sources indistinguishable, even with all arrival times. |
-| [41Y](#from-a-wave-to-a-detector-record) | Can the chamber verify its own rank assumption? | Next |
-| [41Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [41Y](OpticalStates/rankrow.md) | Can the chamber verify its own rank assumption? | Yes in exact arithmetic. To identify rank at most r against all positive competitors, 2r consecutive multiples suffice at known total. Unknown total needs 2r+1 rows. |
+| [41Z](#from-a-wave-to-a-detector-record) | Which two rates can certify one shape? | Next |
+| [42A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1764,7 +1765,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 41X.** A count of two rows per shape replaces a two-dimensional image in exact arithmetic. Each row still demands a continuous pitch scan.
 
-**Next assignment, 41Y.** Screen strict completeness against unrestricted mixed competitors. Can the resonator certify the rank assumption by measuring another row? Check whether normalization matters and which tests survive finite precision.
+**Three hundred and sixty-eighth decision, 29 December 2026.** [41Y](OpticalStates/rankrow.md) proves optimal strict counts using the Cauchy jump and boundary orthogonality. A poorly chosen pair fails even with known trace.
+
+**Simplicity check after 41Y.** Calibrated brightness and positivity remove a premise about unknown competitors. They do not set the physical scale.
+
+**Next assignment, 41Z.** Screen which pairs of decay rates can verify purity against every mixture with calibrated total. Test whether a ratio of two is the only possibility. Include both sides of that ratio and weaknesses close to equality.
 
 ## Define what light could minimize
 
@@ -2703,6 +2708,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[41W · One resonator, one deadline](OpticalStates/polescan.md)** A ringing chamber sees hidden phase. Exact recovery on an open scan has no uniform precision guarantee.
 
 **[41X · How many ways must the chamber ring?](OpticalStates/widths.md)** Two continuous pitch scans per independent source shape suffice. Removing one can hide orthogonal inputs.
+
+**[41Y · How much is one known total worth?](OpticalStates/rankrow.md)** A calibrated total saves a row and allows the instrument to check a rank promise against all positive competitors.
 
 ## Decide what survives
 

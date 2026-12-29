@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [How many ways must the chamber ring?](OpticalStates/widths.md) Two continuous pitch scans per independent source shape suffice. Removing one can hide orthogonal inputs.
+**Current finding** · [How much is one known total worth?](OpticalStates/rankrow.md) A calibrated total saves a row and allows the instrument to check a rank promise against all positive competitors.
 
 [Which distance does a wave minimize?](OpticalStates/which-distance.md) follows one example from the boundary description to the fastest available preparation and the fourth pair that breaks the simple rule.
 
@@ -200,6 +200,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [41V · What does a symmetric time window determine for mixtures?](OpticalStates/blind.md) | With five frequency bins the window recovers the real matrix. Even both complete histograms hide orthogonal pulses. A quarter-turn projection completes tomography with four time bins. |
 | [41W · Can one passive resonator see the hidden phase?](OpticalStates/polescan.md) | A resonator separates the pair. An open scan over pitch and decay recovers any positive-frequency state exactly, with no uniform finite precision guarantee. |
 | [41X · Can finitely many linewidths ever replace a continuous scan?](OpticalStates/widths.md) | With both ranks bounded by r, 2r equally spaced decays suffice. Any 2r−1 leave orthogonal rank-r sources indistinguishable, even with all arrival times. |
+| [41Y · Can the chamber verify its own rank assumption?](OpticalStates/rankrow.md) | Yes in exact arithmetic. To identify rank at most r against all positive competitors, 2r consecutive multiples suffice at known total. Unknown total needs 2r+1 rows. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
