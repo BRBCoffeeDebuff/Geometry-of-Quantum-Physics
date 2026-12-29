@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 42C.** Screen stability under physically measured temporal and spectral spread. Seek a lower bound for detecting a pair with a random time and pitch, or an orthogonal sequence defeating the bound. Compare the broadband benchmark and the cost of verifying the spread before adding a new premise.
+**Current assignment — Note 42D.** Screen the worst-case response of one resonator over all possible settings. Can a different scan improve the inverse-cube scaling? Test opposite frequencies and separated arrival times together before optimizing the settings.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 42B](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 42C](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 42B |
+| Criterion | Assessment after 42C |
 |---|---|
-| Proof | [Moving-clock theorem](OpticalStates/randtime-proof.md) and exact examples evading any finite list of deadlines. |
-| Simplicity | Two controls can exclude a pair mathematically. Direct broadband counting is simpler for the tested inputs. |
-| Measurable distinction | [Randomized test](OpticalStates/randtime-check.md) fails at the fixed precision. The [broadband comparison](OpticalStates/pairblind-check.md) survives within ordinary quantum optics. |
+| Proof | [Explicit lower bound](OpticalStates/spread-proof.md) on double storage from marginal second moments. |
+| Simplicity | A finite scan is possible. Its score floor is far smaller than with a direct broadband splitter. |
+| Measurable distinction | [Binary comparison](OpticalStates/spread-check.md) gives sufficient counts of 233 million versus 282 under strict calibration, within ordinary optics. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The photon sectors, the action scale and a physical readout remain inputs. No departure from standard quantum mechanics or evidence of a shorter physical path has been found.
+**Current limit.** The bound needs independent limits on missed tails and assumes number sectors. It does not set an action unit.
 
 ## Progress
 
@@ -442,8 +442,9 @@
 | [41Z](OpticalStates/tworates.md) | Which two rates can certify one shape? | Only a two-to-one ratio works universally against mixtures at known total. Every other pair admits an orthogonal counterexample. |
 | [42A](OpticalStates/pairblind.md) | Do all one-chamber counts certify exactly one excitation? | Only under extra restrictions. A three-shape source of single photons and a source emitting vacuum or pairs can give the same complete stored count laws. A broadband coincidence separates them. |
 | [42B](OpticalStates/randtime.md) | Can a moving deadline expose every hidden pair? | Any finite list can miss pairs. Independently varying time and pitch over intervals suffices for exact exclusion by a zero double rate. The specified finite test fails. |
-| [42C](#from-a-wave-to-a-detector-record) | Can a measured pulse duration and bandwidth give a usable lower bound on pair detection? | Next |
-| [42D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [42C](OpticalStates/spread.md) | Can a measured pulse duration and bandwidth give a usable lower bound on pair detection? | Registered second moments give an explicit floor proportional asymptotically to the inverse cube of their product. The direct splitter gives a much stronger guarantee. |
+| [42D](#from-a-wave-to-a-detector-record) | Is the cubic penalty intrinsic to one chamber? | Next |
+| [42E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1785,7 +1786,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 42B.** Time supplies a phase for the total frequency, while pitch tests how the pair shares it. Whole-pulse counting is experimentally simpler here.
 
-**Next assignment, 42C.** Screen stability under physically measured temporal and spectral spread. Seek a lower bound for detecting a pair with a random time and pitch, or an orthogonal sequence defeating the bound. Compare the broadband benchmark and the cost of verifying the spread before adding a new premise.
+**Three hundred and seventy-second decision, 29 December 2026.** [42C](OpticalStates/spread.md) bounds double capture of an arbitrary mixed pair and tests a broken clock and carrier. The hard edge of 42A evades the rms time assumption.
+
+**Simplicity check after 42C.** A positive integral controls a finite receiver despite interference. Counting the whole pulse needs only the temporal bound here.
+
+**Next assignment, 42D.** Screen the worst-case response of one resonator over all possible settings. Can a different scan improve the inverse-cube scaling? Test opposite frequencies and separated arrival times together before optimizing the settings.
 
 ## Define what light could minimize
 
@@ -2732,6 +2737,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[42A · One photon or sometimes two?](OpticalStates/pairblind.md)** Every single-chamber scan at one time can miss pairs. Two broadband counters can see them.
 
 **[42B · Why a moving clock can expose a hidden pair](OpticalStates/randtime.md)** Randomizing the actual gate can remove an exact ambiguity. The calibrated broadband test remains simpler for these sources.
+
+**[42C · A floor from duration and bandwidth](OpticalStates/spread.md)** Both second moments give a floor. A direct splitter has much better sensitivity in the promised experiment.
 
 ## Decide what survives
 

@@ -1461,6 +1461,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Why a moving clock can expose a hidden pair](OpticalStates/randtime.md) · A pair hidden at selected times must sometimes emerge if the chamber varies both its pitch and its stop time. The resulting signal may be too small to measure.
 
+## 292. A floor from duration and bandwidth
+
+[A floor from duration and bandwidth](OpticalStates/spread.md) · A known time window and bandwidth give a detection guarantee. A direct splitter requires far fewer launches for the same decision.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

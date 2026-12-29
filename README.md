@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Why a moving clock can expose a hidden pair](OpticalStates/randtime.md) Randomizing the actual gate can remove an exact ambiguity. The calibrated broadband test remains simpler for these sources.
+**Current finding** · [A floor from duration and bandwidth](OpticalStates/spread.md) Both second moments give a floor. A direct splitter has much better sensitivity in the promised experiment.
 
 [What can a recording of light tell us?](OpticalStates/shape-and-number.md) explains why a complete geometric image of one-particle coherence can still hide photon pairs.
 
@@ -206,6 +206,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [41Z · Which two rates can certify one shape?](OpticalStates/tworates.md) | Only a two-to-one ratio works universally against mixtures at known total. Every other pair admits an orthogonal counterexample. |
 | [42A · Do all one-chamber counts certify exactly one excitation?](OpticalStates/pairblind.md) | Only under extra restrictions. A three-shape source of single photons and a source emitting vacuum or pairs can give the same complete stored count laws. A broadband coincidence separates them. |
 | [42B · Can a moving deadline expose every hidden pair?](OpticalStates/randtime.md) | Any finite list can miss pairs. Independently varying time and pitch over intervals suffices for exact exclusion by a zero double rate. The specified finite test fails. |
+| [42C · Can a measured pulse duration and bandwidth give a usable lower bound on pair detection?](OpticalStates/spread.md) | Registered second moments give an explicit floor proportional asymptotically to the inverse cube of their product. The direct splitter gives a much stronger guarantee. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

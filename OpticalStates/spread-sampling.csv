@@ -1,0 +1,5 @@
+case,side,n,scaled_cut,wrong
+resonator,low,233413129,237231,0.00121
+resonator,high,233413129,237231,0.0013
+broadband,low,282,15,0
+broadband,high,282,15,0.00156

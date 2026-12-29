@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 42B in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 42C in brief.
 
 For the distinction between a pulse shape and an amount of light, see [What can a recording of light tell us?](shape-and-number.md).
 
@@ -422,6 +422,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## Why a moving clock can expose a hidden pair
 
 [See the calculation](randtime.md). A pair hidden at selected times must sometimes emerge if the chamber varies both its pitch and its stop time. The resulting signal may be too small to measure.
+
+## A floor from duration and bandwidth
+
+[See the calculation](spread.md). A known time window and bandwidth give a detection guarantee. A direct splitter requires far fewer launches for the same decision.
 
 ## Take stock
 
