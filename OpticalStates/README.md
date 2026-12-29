@@ -178,3 +178,11 @@ Run ruler.py and ruler_plot.py as in [Replay](#replay). Seed 360519 only for the
 [Proof and countermodel](reverse-proof.md), [instrument](reverse-check.md), [quadrature](reverse-mesh.csv), [loss](reverse-sweep.csv), [fresh noise](reverse-noise.csv), [correlated stress cases](reverse-stress.csv). [Primary](reverse-test.csv) needs 114 launches per arm. Next classify reversible families under composition.
 
 Run reverse.py and reverse_plot.py as in [Replay](#replay). Deterministic with $10^{-8}$ absolute target. One hundred and nineteen tables and twenty figures replayed byte for byte.
+
+## 36U · Is fixed loss the only remaining freedom?
+
+29 December 2026 UTC · [Source e81d349](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e81d34972381fc4c6ee7f342260866c7f5f1edac) · [Frozen comparison 51bbd8c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/51bbd8c2af081d22fd79f495e0736d41625e9c1f) · [Closest result and search log](echo-protocol.md) · [Finding, derivation and test](echo.md) · [Data](echo-data.csv) · [Solver](echo.py) · [Plot](echo_plot.py)
+
+[Proof](echo-proof.md), [comparison](echo-check.md), [inferred scalar](echo-infer.csv), [broken controls](echo-broken.csv), [slope](echo-slope.csv), [non-Gaussian inputs](echo-other.csv). [Primary](echo-test.csv) needs 3,716 launches. Next test the attainable input space.
+
+Run echo.py and echo_plot.py as in [Replay](#replay). Deterministic, $10^{-8}$ target. One hundred and twenty-five tables and twenty-one figures replayed byte for byte.

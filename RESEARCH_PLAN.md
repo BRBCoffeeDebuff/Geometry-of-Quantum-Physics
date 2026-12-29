@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 36U.** Screen repeated reversible stretches and rotations with common displacement calibration. Classify any remaining freedom in output covariances and on other available inputs. Decide whether the constant loss in 36T exhausts that freedom. Challenge the classification with correlations, hidden coordinates and a loop of settings with identity net action on mean waves.
+**Current assignment — Note 36V.** Screen whether the apparent final attenuation can be removed mathematically for every available input if the same repeatable device acts locally on combinations of modes. Test strong amplification followed by measurement of both components on split arms, the zero-transmission endpoint, and weak pair heralding and balanced interference as possible probes. Prove positivity before identifying a latent state.
 
 ## Current assessment
 
@@ -304,8 +304,9 @@
 | [36R](OpticalStates/missing.md) | Which one-mode pulse supplies the missing test? | An absent first term with some light suffices. Every pure pulse other than an ordinary coherent wave qualifies after displacement. Loss can spoil it. |
 | [36S](OpticalStates/ruler.md) | Can a noisy reference select the pulse of a specified stretch? | One quiet rate certifies a centered squeezed pulse at its optimum. Two independent copies eliminate a constant offset. Saturation is a physical assumption. |
 | [36T](OpticalStates/reverse.md) | Does physical reversibility alone explain the stretched pulse? | No. Substitution and undoing constrain two scans to be Gaussian. One reciprocal ratio then forces the ideal pulse. |
-| [36U](#from-a-wave-to-a-detector-record) | Is fixed loss the only remaining freedom? | Next |
-| [36V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [36U](OpticalStates/echo.md) | Is fixed loss the only remaining freedom? | At the level of measured single-mode transformations, yes under repeated shift transport, substitution and a perfect quarter-turn echo. The underlying input states still need checking. |
+| [36V](#from-a-wave-to-a-detector-record) | Can all measured states really be described by one final loss? | Next |
+| [36W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1085,7 +1086,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 36T.** The wave comparison now predicts the 36S optimum from a different calibration. The Gaussian form follows from classical probability. Reversibility on available inputs alone fails because readout efficiency can remain hidden. The unitary forward calculation is still shorter.
 
-**Next assignment, 36U.** Screen repeated reversible stretches and rotations with common displacement calibration. Classify any remaining freedom in output covariances and on other available inputs. Decide whether the constant loss in 36T exhausts that freedom. Challenge the classification with correlations, hidden coordinates and a loop of settings with identity net action on mean waves.
+**Two hundred and thirty-fourth decision, 29 December 2026.** [36U](OpticalStates/echo.md) derives one scalar law for all measured words of stretches and rotations. The peak derivative kills hidden cross covariance. Weak-tap positivity bounds the scalar. An apparent countermodel predicts 100.44% silence just beside the peak. Inverse loss on arbitrary inputs has not been justified.
+
+**Simplicity check after 36U.** The measured update for arbitrary sequences now requires only a gain and one effective transmission, given the displacement controls and the echo. This simplifies the transformation law. It leaves open whether all the measured inputs have a physical representation before this apparent loss.
+
+**Next assignment, 36V.** Screen whether the apparent final attenuation can be removed mathematically for every available input if the same repeatable device acts locally on combinations of modes. Test strong amplification followed by measurement of both components on split arms, the zero-transmission endpoint, and weak pair heralding and balanced interference as possible probes. Prove positivity before identifying a latent state.
 
 ## Define what light could minimize
 
@@ -1756,6 +1761,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[36S · A noisy ruler for a stretched wave](OpticalStates/ruler.md)** Randomly shifting a reference along one axis selects a unique pulse at the largest possible quiet probability. For a gain of two the maximum is 40%. Independent mixtures of ordinary waves stop at 34.30%.
 
 **[36T · A perfect return can hide different light](OpticalStates/reverse.md)** Randomized preparations constrain the shape of the empty-input pulse. Exchanging the wave probe with the receiver tests an extra symmetry that can select the ideal stretch.
+
+**[36U · An echo fixes the drive up to one number](OpticalStates/echo.md)** A quarter turn between two equal drives can give perfect silence. The slope must vanish there. With calibrated shift and mixture controls, the whole sequence law then depends on a single scalar.
 
 ## Decide what survives
 

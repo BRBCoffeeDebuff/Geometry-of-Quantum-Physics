@@ -909,6 +909,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Exchange preparation and detection](OpticalStates/reverse.md). An empty input can return perfectly whether or not the forward drive produced a squeezed pulse. Move a wave probe from after the drive to before the reverse drive. Equal peak-normalized rates at one nonzero setting force the ideal pulse under exact shift and mixture controls.
 
+## 154. An echo fixes the drive up to one number
+
+[Turn the wave a quarter cycle](OpticalStates/echo.md) between uses of the same drive. Perfect silence is a peak. If the two wave components had a hidden correlation, one side of the peak would require a probability above one. One number remains to calibrate the observed transformation.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
