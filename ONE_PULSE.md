@@ -593,6 +593,10 @@ Distances can stay the same while a triangle's phase changes. Under a particular
 
 [Compare two tones](ActionScale/ground.md) as one arrow circles the other at a fixed distance from the origin. A single lowest state and a clock with no energy below it force a simple average near silence. The average cost of comparing the arrows equals the sum of the costs of each against silence. That property picks out squared distance. Add a coordinate that can store amplitude without using any clock energy and the argument breaks.
 
+## 75. Let the pulse move away
+
+[A pulse on a line](ActionScale/pulse.md) never needs to come back around. Encode part of its height as a point on a small circle at each time. Two nearby heights have nearly the same distance around the rim and across the chord. Large changes expose the bend. These traces can move with a unique lowest-energy state even though the probability law has changed. We must check how much energy the new traces carry.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
