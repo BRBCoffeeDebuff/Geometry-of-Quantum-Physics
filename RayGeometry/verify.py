@@ -38,7 +38,8 @@ def main():
                        "quiet.py", "quiet_plot.py",
                        "order.py", "order_plot.py",
                        "reference.py", "reference_plot.py",
-                       "energyref.py", "energyref_plot.py"):
+                       "energyref.py", "energyref_plot.py",
+                       "shape.py", "shape_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

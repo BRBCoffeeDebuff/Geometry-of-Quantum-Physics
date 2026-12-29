@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 34P.** Screen stationary linear optics for pulse comparison with a finite coherent reference. Optimize the reference spectrum under an energy budget and true-match acceptance. Distinguish a physically realizable causal receiver, a frequency-by-frequency idealization and unrestricted joint operations.
+**Current assignment — Note 34Q.** Screen comparison of the same pulse and a single copy under simultaneous conservation of energy and excitation number. Test whether allowing redistribution among colors helps, locate the first useful sector, and price the extra operation. Keep all modes and trials.
 
 ## Current assessment
 
@@ -247,8 +247,9 @@
 | [34M](RayGeometry/order.md) | Does reversing a tap and a path test fix probabilities? | Under conditional state geometry and symmetry, yes. Two fixed taps can miss sharp variations at finite precision. |
 | [34N](RayGeometry/reference.md) | What phase reference does the pulse test need? | A coherent reference costs inverse accuracy in mean number. A number superposition can achieve inverse square error in its size. |
 | [34O](RayGeometry/energyref.md) | Can a discrete clock recognize a continuous pulse? | Vacuum coherence is inaccessible in this stationary test. The sharp acceptance floor is 58.61%. |
-| [34P](#from-a-wave-to-a-detector-record) | Where should a passive receiver spend its reference energy? | Next |
-| [34Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [34P](RayGeometry/shape.md) | Where should a passive receiver spend its reference energy? | Tuning the reference spectrum helps for a known shift, hurts at twice the shift. |
+| [34Q](#from-a-wave-to-a-detector-record) | Does conserving each color cost more than conserving both total energy and total number? | Next |
+| [34R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -799,7 +800,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 34O.** Separating atomic and continuous energy gives a particularly simple explanation of a reference limit. It improves the interpretation of the pulse test. It depends on quantum probability, the source spectrum and exact energy symmetry of the whole readout. No new law of propagation follows.
 
-**Next assignment, 34P.** Screen stationary linear optics for pulse comparison with a finite coherent reference. Optimize the reference spectrum under an energy budget and true-match acceptance. Distinguish a physically realizable causal receiver, a frequency-by-frequency idealization and unrestricted joint operations.
+**One hundred and seventy-seventh decision, 29 December 2026.** [34P](RayGeometry/shape.md) finds the passive limit for a coherent reference at fixed energy and shows how a causal filter can approach it. A short filter and a mistimed reference erase the advantage.
+
+**Simplicity check after 34P.** Projection onto a dark output and ordinary coherent counting give the shortest design calculation. The wave distance identifies a target. It leaves the cost and timing of the instrument open.
+
+**Next assignment, 34Q.** Screen comparison of the same pulse and a single copy under simultaneous conservation of energy and excitation number. Test whether allowing redistribution among colors helps, locate the first useful sector, and price the extra operation. Keep all modes and trials.
 
 ## Define what light could minimize
 
@@ -1352,6 +1357,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[34N · Finite phase reference](RayGeometry/reference.md)** quantifies the excess acceptance under number conservation. Sine-shaped number amplitudes eventually beat a coherent reference, with a required mean-number lower bound.
 
 **[34O · A discrete clock](RayGeometry/energyref.md)** cannot mix the vacuum with continuous energy under the stated conservation law. Its limiting acceptance is strictly worse than a continuous clock's, even for dense lines.
+
+**[34P · Passive optics](RayGeometry/shape.md)** A one-unit reference designed for the specified shift brings false matches from 59.45% to 58.41%. A shifted reference of its own can erase the gain.
 
 ## Decide what survives
 

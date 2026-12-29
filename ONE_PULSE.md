@@ -681,6 +681,10 @@ A test that always recognizes the original pulse should reject a shifted one as 
 
 An empty pulse leaves only the clock's energy. If the clock has sharp lines, the combined energy then lies on those lines. Add a continuously distributed positive pulse energy and the total almost surely misses all of them. [A stationary reader](RayGeometry/energyref.md) cannot combine those two alternatives in a phase comparison. Packing the lines closer together does not remove that obstacle. Real line widths and any additional timing source matter.
 
+## 97. Give the reference a different shape
+
+An exact copy lets a beam splitter cancel a known input at one exit. A shift spoils the cancellation. Some colors barely change while others almost reverse. With the same energy to spend, give more to the useful colors and adjust the mixing so the original still cancels. In [a passive comparison](RayGeometry/shape.md) that brings false matches from 59.45% to 58.41%. Double the time shift and the copy wins. A dark exit, a precise phase reference and a vacuum counter all enter the prediction.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
