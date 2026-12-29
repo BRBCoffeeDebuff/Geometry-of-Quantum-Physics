@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 36F.** Screen the directly observable version. For stationary phases, optimize the guarantee using the failure probability of one matched test instead of the logarithmic distance. Compare coherent waves against arbitrary entangled probes with the same mean energy budget. Check whether low occupation superpositions can beat every coherent design. Explicitly cost the phase reference and distinguish an ideal match from a practical measurement.
+**Current assignment — Note 36G.** Screen a total-energy comparison without an external phase reference. Try independent random use of balanced two-path tests and prove or break optimality under independent phase rotations at each frequency. Relax this to one common time shift. Seek a finite counterexample before drawing a conclusion about a universal cost.
 
 ## Current assessment
 
@@ -289,8 +289,9 @@
 | [36C](OpticalStates/probe.md) | How accurately can one finite-energy source test an arbitrary optical process? | For d optical modes a common power bound is possible exactly below exponent 1/(d+1). The best constant at each admissible exponent is attained by a coherent reference. |
 | [36D](OpticalStates/boundary.md) | Can a single reference cover a complete harmonic boundary? | For a periodic bosonic field the best error at fixed mean energy falls as the inverse logarithm of reference precision. No positive power survives for unrestricted devices. |
 | [36E](OpticalStates/phase.md) | Can one wave constrain an entire passive phase device? | The least sheet action of a waveform difference bounds every signal under a mean-energy limit. The optimal energy allocation gives any exponent below one-half in distance. |
-| [36F](#from-a-wave-to-a-detector-record) | Which preparation is best when only one binary match is read? | Next |
-| [36G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [36F](OpticalStates/match.md) | Which preparation is best when only one binary match is read? | Exact constants differ for a coherent wave and a product of empty and single-excitation superpositions. The latter is optimal when charging only sent energy. |
+| [36G](#from-a-wave-to-a-detector-record) | Can selective use of the bypass make a reference affordable? | Next |
+| [36H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1009,7 +1010,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 36E.** A single classical distance now avoids a search over all input quantum states for a uniform guarantee. It does not derive the detector, the absolute action unit or which outcome appears. A phase change on one complete pattern would evade the argument.
 
-**Next assignment, 36F.** Screen the directly observable version. For stationary phases, optimize the guarantee using the failure probability of one matched test instead of the logarithmic distance. Compare coherent waves against arbitrary entangled probes with the same mean energy budget. Check whether low occupation superpositions can beat every coherent design. Explicitly cost the phase reference and distinguish an ideal match from a practical measurement.
+**Two hundred and nineteenth decision, 29 December 2026.** [36F](OpticalStates/match.md) uses known binary phase discrimination results to solve the simultaneous single-match comparison. A single reversal forces a necessary floor per mode. A product over harmonics attains the optimal one-sided guarantee even against joint probe alternatives. A direct bypass implementation spends unlimited reference energy in the infinite-band limit.
+
+**Simplicity check after 36F.** The known odd-even phase rule explains the preferred input. The precise allocation depends on which energy costs we count. There is no inference about how a detector acquires its first unit.
+
+**Next assignment, 36G.** Screen a total-energy comparison without an external phase reference. Try independent random use of balanced two-path tests and prove or break optimality under independent phase rotations at each frequency. Relax this to one common time shift. Seek a finite counterexample before drawing a conclusion about a universal cost.
 
 ## Define what light could minimize
 
@@ -1646,6 +1651,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[36D · Test an entire temporal boundary](OpticalStates/boundary.md)** The many ways of placing equal energy in a periodic field limit what one reference can establish about an arbitrary device. The best asymptotic precision is logarithmic.
 
 **[36E · Use the minimum of a wave history](OpticalStates/phase.md)** For linear lossless phase devices, one boundary distance limits the change in every event probability at bounded mean energy. The result depends strongly on the apparatus class.
+
+**[36F · Optimize a single warning](OpticalStates/match.md)** A binary test optimized for all frequencies favors vacuum and one excitation per mode in superposition. Charging the rest of the apparatus can change the comparison.
 
 ## Decide what survives
 

@@ -56,3 +56,11 @@ Run boundary.py and boundary_plot.py as in [Replay](#replay). Exact enumeration 
 [Proof](phase-proof.md) uses the temporal minimum of 33G and the unitary discrimination formula in Becker et al. Theorem 1. [Checks](phase-check.md), [lattice convergence](phase-sheet.csv), [Fock cutoff](phase-oscillator.csv), [causal resonator](phase-resonance.csv), [multiple harmonics](phase-two.csv). [Detection design](phase-test.csv) needs 10,911 gates at .0001 adverse bias and .01 risk. Next optimize a binary matched reading.
 
 Run phase.py and phase_plot.py as in [Replay](#replay). Independent Fourier, displacement and matrix calculations, absolute tolerance $10^{-9}$ on exact comparisons. Thirty tables and five figures replayed byte for byte.
+
+## 36F · Which preparation is best when only one binary match is read?
+
+29 December 2026 UTC · [Source 14603c1](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/14603c16e229f370e5da04bb0fbf790f919956b9) · [Frozen comparison 66db5d9](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/66db5d9cca58330b2d698c01fea71772e125ba7c) · [Closest result and search log](match-protocol.md) · [Finding, derivation and test](match.md) · [Data](match-data.csv) · [Solver](match.py) · [Plot](match_plot.py)
+
+[Proof](match-proof.md) applies the known single-reversal resource from Nair et al., Corollary 1, to the simultaneous comparison. [Design](match-check.md), [costs](match-cutoff.csv), [failure curve](match-curve.csv), [tensor checks](match-checks.csv). [Primary contrast](match-test.csv) needs 5,958 launches per setting at .002 adverse bias and .01 directional risk. Next count the reference energy.
+
+Run match.py and match_plot.py as in [Replay](#replay). Deterministic tensor and oscillator checks to $10^{-9}$. Thirty-five tables and six figures through 36F.

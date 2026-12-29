@@ -849,6 +849,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Draw the difference of two wave histories](OpticalStates/phase.md). The minimum squared slope of a sheet spanning that difference limits the change on any signal sent through two lossless phase devices. This is a useful sense in which time geometry simplifies a quantum calculation. It uses the ordinary quantum action of a phase shift on repeated excitations.
 
+## 139. Optimize a single warning
+
+[Optimize one binary match](OpticalStates/match.md). An empty component in superposition with a single excitation makes a strong test of phase reversal. But a bypass supplying one excitation at each frequency can cost much more energy than the sample receives. The score changes when we charge for the whole device.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
