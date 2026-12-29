@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 41H.** Screen whether the model itself limits rare bright events. Try bounding the third factorial moment on states with at most two fermion replacements to avoid imposing a per-trial energy cutoff.
+**Current assignment — Note 41I.** Change one physical premise. Screen a stationary lossless mixer with a bounded delay span after a single adjacent transfer. Test the shortest delay needed to place the particle and vacancy in a common stream and count exactly one density quantum.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 41G](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 41H](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 41G |
+| Criterion | Assessment after 41H |
 |---|---|
-| Proof | [A pair-moment bound](OpticalStates/fewpairs-proof.md) permits multiple readings at a common harmonic. A centered mean of .85 in two first-harmonic modes forces at least .05029 ordered pairs per trial. |
-| Simplicity | Two moves require different endpoints. The frequency and projection assumptions are visible in the bound. |
-| Measurable distinction | [One conditional design](OpticalStates/fewpairs-check.md) rejects at 401 singles and at most two multiples in 442 trials. A grade cap of four breaks the same design. |
+| Proof | [A bound without a grade cap](OpticalStates/burst-proof.md) keeps the unconditional single probability strictly below one uniformly at fixed bank size and harmonic. |
+| Simplicity | Each extra measured annihilation changes at most one fermion pair in the original frame. No geometric construction simplifies that argument further. |
+| Measurable distinction | [The count-only design](OpticalStates/burst-check.md) fails at the old false-multiple tolerance. An improved detector would still require millions of trials. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** An unknown bright tail defeats conversion of a pair moment into a probability by the grade argument alone. The action scale and number statistics remain inputs.
+**Current limit.** The results constrain instantaneous free mixers. A finite delay changes the physical premise. The absolute action scale and irreversible records remain open.
 
 ## Progress
 
@@ -421,8 +421,9 @@
 | [41E](OpticalStates/several.md) | Can several accepted wave modes guarantee one quantum? | No finite smooth bank reaches certainty. With m mixed channels the chance can be 1 − 1/m and each accepted mode sees only 1/m. |
 | [41F](OpticalStates/neverpair.md) | How often can a source succeed if two counts are forbidden? | Sharp bound r/(r+1) for r active modes. A repeatable mean field tightens it. A finite sample of zero doubles cannot certify the premise. |
 | [41G](OpticalStates/fewpairs.md) | Can a few multiples be allowed? | At a common frequency the centered mean forces a minimum ordered-pair rate. A calibrated grade-two experiment can test the bound with 442 trials. |
-| [41H](#from-a-wave-to-a-detector-record) | Do rare bright events undermine the test without a hard cap? | Next |
-| [41I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [41H](OpticalStates/burst.md) | Can the source hide its pairs in arbitrarily rare bursts? | A positive multiple floor survives without a grade cap. For two first-harmonic modes at 90% singles it is only 3.34 per million. |
+| [41I](#from-a-wave-to-a-detector-record) | How much physical delay can turn a charged pair into one neutral wave? | Next |
+| [41J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1679,7 +1680,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 41G.** Projection of a simplex explains the first cap. Fermionic antisymmetry and an established entropy inequality are needed for the observable bound. Conventional quantum mechanics gives identical statistics.
 
-**Next assignment, 41H.** Screen whether the model itself limits rare bright events. Try bounding the third factorial moment on states with at most two fermion replacements to avoid imposing a per-trial energy cutoff.
+**Three hundred and fifty-first decision, 29 December 2026.** [41H](OpticalStates/burst.md) removes the grade cap and phase calibration from a fixed-frequency bound. The earlier false-multiple tolerance fails. At one false multiple per million the conditional design requires 13.9 million trials.
+
+**Simplicity check after 41H.** A bound on the number of remaining excitations closes a loophole. This last step uses ordinary fermion algebra and weighted counting. It gives the disk no explanatory advantage.
+
+**Next assignment, 41I.** Change one physical premise. Screen a stationary lossless mixer with a bounded delay span after a single adjacent transfer. Test the shortest delay needed to place the particle and vacancy in a common stream and count exactly one density quantum.
 
 ## Define what light could minimize
 
@@ -2584,6 +2589,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[41F · One missing count in every r + 1 on average](OpticalStates/neverpair.md)** If the apparatus forbids multiple readings, r active modes give at most r/(r+1) singles. A coherent mean field can only decrease this ceiling.
 
 **[41G · A measured minimum of pairs](OpticalStates/fewpairs.md)** At the first harmonic a centered mean of .85 in two accepted modes forces at least .05029 ordered pairs per trial. A double contributes two.
+
+**[41H · Can the mixer hide a bright burst?](OpticalStates/burst.md)** A fixed number of modes at the same harmonic has a uniform gap from certainty even without a grade cap. The explicit gap is hard to measure.
 
 ## Decide what survives
 

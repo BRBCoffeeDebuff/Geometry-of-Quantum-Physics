@@ -1377,6 +1377,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A measured minimum of pairs](OpticalStates/fewpairs.md) · A double contains two ordered pairs. A burst of 20 contains 380. Measuring how often a burst occurs therefore needs a separate control on its size.
 
+## 271. Can the mixer hide a bright burst?
+
+[Can the mixer hide a bright burst?](OpticalStates/burst.md) · The source cannot concentrate all its pairs into vanishingly rare bright trials at fixed high single probability. The proven floor is small enough that the earlier grade-controlled design is more practical.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

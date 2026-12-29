@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 41G in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 41H in brief.
 
 ## Does one transfer mean one count?
 
@@ -314,6 +314,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## A measured minimum of pairs
 
 [See the calculation](fewpairs.md). A double contains two ordered pairs. A burst of 20 contains 380. Measuring how often a burst occurs therefore needs a separate control on its size.
+
+## Can the mixer hide a bright burst?
+
+[See the calculation](burst.md). The source cannot concentrate all its pairs into vanishingly rare bright trials at fixed high single probability. The proven floor is small enough that the earlier grade-controlled design is more practical.
 
 ## Take stock
 
