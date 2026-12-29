@@ -2,6 +2,8 @@
 
 **[The current argument and its limits](chain.md)** · [Phase areas](pairing.md) · [Calibration](calibrate.md) · [Energy and destination](ports.md) · [What exits](outgoing.md) · [What is stored](local.md) · [The energy counterexample](forms.md) · [The distance picture](route.md) · [The clock sequence](isolate.md) · [The two-pass experiment](multi.md) · [Six-port experiment](rays.md) · [How the reference detector acquires numbers](../OutcomeGeometry/passive.md) · [Research plan](../RESEARCH_PLAN.md) · [Project index](../README.md)
 
+**[The timing price of a full phase](deadline.md)** · [Turning simultaneous memories](mixer.md) · [A moving cut](cut.md) · [Recovering phase from separated pulses](turning.md) · [Joining two parts of the sheet](seam.md)
+
 **[Testing another wave shape](orthogonal.md)** · [What comes out after a flag](herald.md) · [Ordinary pulses and matched sources](quarter.md) · [Shared payments](joint.md) · [One exact amount](symbol.md) · [Several colors](harmonics.md) · [A fresh meter](again.md) · [Independent splitting](split.md)
 
 **[From threshold measurements to an optical state](silent.md)** · [Why the area matters](attenuate.md) · [A weaker source](missing.md) · [Limits of ordinary waves](factors.md) · [Why repetition matters](copies.md) · [Check a clock pulse](ruler.md) · [Local test and proof](screen.md) · [Why the signed-average route needs care](parity.md)
@@ -404,3 +406,11 @@ Run cut.py and cut_plot.py as in [Replay](#replay). Deterministic identities to 
 [Proof](mixer-proof.md), [controls](mixer-check.md), [rate grid](mixer-grid.csv), [finite-tone optimum](mixer-prior.csv). [Design](mixer-test.csv) gives 313 randomized trials for one specified mixer versus full rotation. Next test the timing price.
 
 Run mixer.py and mixer_plot.py as in [Replay](#replay). Deterministic identities to $10^{-9}$. Replay matched 272 tables and 48 figures byte for byte.
+
+## 37W · Can causal meters approach a full phase without indefinitely postponing the record?
+
+29 December 2026 UTC · [Source 33606dd](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/33606dd56dfc003c067f9e3b43a00353da1fb98b) · [Frozen comparison 436b66b](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/436b66b048d3f621a89a228ec0b6374000bbd56a) · [Closest result and search log](deadline-protocol.md) · [Finding, derivation and test](deadline.md) · [Data](deadline-data.csv) · [Solver](deadline.py) · [Plot](deadline_plot.py)
+
+[Proof and cascade construction](deadline-proof.md), [measurement](deadline-check.md), [leak sensitivity](deadline-leak.csv), [truncation](deadline-tail.csv), [rotation grid](deadline-grid.csv). [Design](deadline-test.csv) gives 1,708 optional binary readings under the ideal calibration. Directly check the silent input first. Next separate a signed area meter from the action channels.
+
+Run deadline.py and deadline_plot.py as in [Replay](#replay). Deterministic identities to $10^{-9}$. Replay matched 277 tables and 49 figures byte for byte.

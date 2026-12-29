@@ -14,6 +14,14 @@ This is the part of holography we can use directly here. Data on a boundary dete
 
 We can also ask which comparisons would select this particular distance. [Independent comparisons, a balanced mixer and a symmetry of the disk](clock.md) select an exponential of minus the cost divided by a calibrated action. It is an extra hypothesis that this is the chance a real detector stays quiet. Ordinary quantum optics predicts that response for displaced coherent light with the appropriate efficiency.
 
+## Does the sheet describe a live receiver?
+
+[Joining two reflected pieces](seam.md) gives a positive comparison with a catch. It gets smaller when the pulse moves away from the join. The original distance stays the same. To recover the conventional phase from that real interaction we can [choose a frequency direction and impose a locality condition](turning.md). Real comparisons across a gap alone can miss a cost proportional to ordinary field energy.
+
+There is also a real-time way to get the whole distance. [Slide the cut along the pulse](cut.md) and the calculation becomes a collection of fading memories. The total is the same whether we add their squares or first combine them with suitable weights and square the result. The amount available by a deadline differs. [Turning the simultaneous readings](mixer.md) recovers part of the signed phase. More stages can help.
+
+**One short test explains the price.** Play a waveform that begins after noon, then in a separate run play its broadband quarter turn. Can a gain-free rotation of the first record agree with the second? Everything recorded on the second run before noon is missing from the first. Agreement at 99% of the full oriented comparison leaves at most $1-0.99^2=1.99\%$ of the squared norm there. This [timing limit](deadline.md) assumes a common causal receiver that preserves action. On stored waveforms the conventional two-component calculation can use future data. A known repeating tone is a different problem again.
+
 ## The short route from a wave to two readings
 
 **First count the silences.** Suppose the direct reading has the same distribution as the sum of independent readings on equal pieces of the wave. Under repeated subdivision an ordinary pulse behaves statistically like a Poisson number of positive payments. There can be no payment, exactly one, or several. The amount of each payment might still vary.
@@ -116,4 +124,4 @@ There is also a [split-meter argument](split.md) for sharp and noisy receivers i
 2. The [classical routing model](../PhaseRouting/README.md) still permits rescaling and partial transfers at finite duration. The optical reconstruction uses additional statistical and composition assumptions. The pad test also needs a calibrated relation between phase shifts and energy.
 3. The account assumes there are definite records to compare. It leaves open how one stable record forms, how matter interacts and how propagation in spacetime arises.
 
-The [next investigation](../RESEARCH_PLAN.md) returns to the time boundary. It asks which features of the probability geometry follow from joining adjacent minimum-action regions and which have to be supplied separately.
+The [next investigation](../RESEARCH_PLAN.md) separates the signed area from the positive action record. Can a second meter keep the phase information without becoming overly sensitive to long, weak signals?

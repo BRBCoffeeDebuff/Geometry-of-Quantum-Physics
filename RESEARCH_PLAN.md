@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 37W.** Screen a timing price for a near-perfect phase. For a general real causal isometry, does nearly attaining the full orientation by instantaneous contractive mixing force the score at each finite deadline toward zero? Compare 33I–J. Look for a quantitative bound, a constructive family and a timing counterexample on a restricted signal class.
+**Current assignment — Note 37X.** Screen the simpler alternative of accumulating the signed area directly from the field and its primitive, separately from the positive action meter. Check the full integral and any smooth finite gate for a uniform bound in the minimum action norm. Vary the primitive reference, low-frequency cutoff and pulse duration. Compare 33G–J and 37T–W. Ask what this changes for a receiver required to act before the pulse ends.
 
 ## Current assessment
 
 **A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 37R |
+| Criterion | Assessment after 37W |
 |---|---|
-| Proof | The [minimum over a time boundary](OpticalStates/clock.md) weights difference energy by inverse angular frequency. [Silence rates](OpticalStates/joint.md) separate shared payments from coincidences under subdivision. [Two quadratures](OpticalStates/quarter.md) identify the single-event reference in a common probability geometry. [Four angles and a blank](OpticalStates/herald-proof.md) can bound how near a real flagged preparation comes to that reference, provided its comparison vector has norm at most one. [A second wave shape](OpticalStates/orthogonal.md) can expose failure of the norm premise. |
-| Simplicity | Two perpendicular directions explain the squared overlap rule without reconstructing the whole optical state space. The output test needs less information than a full device model. Ordinary quantum optics gives the same predictions for a specified device more directly. |
-| Measurable distinction | The [orthogonal-probe test](OpticalStates/orthogonal-check.md) predicts 0 versus 3.41% joint flag and match rates for two fixed models. An ordinary quantum device can realize the misleading alternative by testing the probe alone. No laboratory observations or departure from quantum mechanics. |
+| Proof | The [minimum over a time boundary](OpticalStates/clock.md) supplies a squared distance. [Moving the cut](OpticalStates/cut.md) gives causal meters for it. [A pair of signals](OpticalStates/deadline-proof.md) constrains the phase that those same records can represent. The [conditional single-event rule](OpticalStates/quarter.md) still needs a common probability geometry and a source. [Testing a second wave shape](OpticalStates/orthogonal.md) can expose a false identification of that source. |
+| Simplicity | A right triangle explains the timing bound. The sheet and the filter bank explain different features of the distance. A single conventional frequency integral is shorter for computing it. Neither picture reduces the independent physical assumptions needed for a detector. |
+| Measurable distinction | In the [deadline design](OpticalStates/deadline-check.md), 99% orientation agreement bounds the early action fraction by 1.99% for a silent first input. Offline analysis assigns 10.33% to the chosen companion and already fails silence on the first input. This separates processing rules. There are no laboratory results or departures from quantum mechanics. |
 | End-to-end explanation | Open. Ideal weak preparation requires ever more launches. It still presupposes a flag, a shared probability geometry and actual records. The universal action scale, irreversible selection, interactions of matter and physical spacetime dynamics remain unexplained. |
 
-**Current limit.** Time-boundary minimization has given a comparison of signals. It leaves open why physical tests should share the resulting probability geometry. No extra direction of physical time, shorter light path or gravitational duality has been established. The next study asks what composing adjacent regions can supply.
+**Current limit.** The holographic filling compares complete histories. Full phase on stored data is compatible with causal propagation. Requiring the same channels to deliver an instantaneous phase and a timely positive action record is restrictive. No extra time direction, faster travel, gravitational duality or fundamental measurement law follows. Next examine a separate signed-area meter.
 
 ## Progress
 
@@ -332,8 +332,9 @@
 | [37T](OpticalStates/turning.md) | Can the dependence across a cut recover the missing phase and the original distance? | Yes conditionally by a known positive-frequency continuation. In physical signal time, real cross terms across gaps leave local terms undetermined. Phase locality plus a fixed spectral orientation removes that ambiguity. |
 | [37U](OpticalStates/cut.md) | Can the collection of all cuts give the optical action directly in real time? | Yes. Odd, centered even and past-only readings each recover the action. Pairing even and odd directly yields only $2/\pi$ of the oriented term. Two causal meters with the same total differ at the deadline. |
 | [37V](OpticalStates/mixer.md) | Is the phase deficit unavoidable in an instantaneous mixture of causal exponential memories? | Yes for a fixed real skew contraction. One-stage memories achieve at best $2/\pi$ uniformly, rising to .79097 with two stages. A mixer tuned to one frequency can do better at that frequency. |
-| [37W](#from-a-wave-to-a-detector-record) | Can causal meters approach a full phase without indefinitely postponing the record? | Next |
-| [37X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [37W](OpticalStates/deadline.md) | Can causal meters approach a full phase without indefinitely postponing the record? | No for a causal isometry with a simultaneous contraction and all real waveforms. A two-input test bounds the early action by one minus the squared score. A family of causal designs approaches unity while postponing the action. |
+| [37X](#from-a-wave-to-a-detector-record) | Can an independent causal signed-area meter avoid the timing price and still be stable at finite deadlines? | Next |
+| [37Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1225,7 +1226,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 37V.** The ellipse and frequency scaling explain the deficit in these devices. Offline complex wave analysis is simpler for calculating the full phase. Additional stages are extra device assumptions.
 
-**Next assignment, 37W.** Screen a timing price for a near-perfect phase. For a general real causal isometry, does nearly attaining the full orientation by instantaneous contractive mixing force the score at each finite deadline toward zero? Compare 33I–J. Look for a quantitative bound, a constructive family and a timing counterexample on a restricted signal class.
+**Two hundred and sixty-second decision, 29 December 2026.** [37W](OpticalStates/deadline.md) shows a time cost for an accurate simultaneous representation of orientation. At any finite cut the output norm of every fixed input tends to zero as all scores tend to one. Cascades approach the limit. Known tones and offline analysis have different premises.
+
+**Simplicity check after 37W.** A projection onto two time intervals gives the useful inequality. A simple silence check already distinguishes the ideal offline reference. The cascade adds a proof of attainability in a limit and complexity as a device. A definite event, the absolute scale and a law of observation remain separate.
+
+**Next assignment, 37X.** Screen the simpler alternative of accumulating the signed area directly from the field and its primitive, separately from the positive action meter. Check the full integral and any smooth finite gate for a uniform bound in the minimum action norm. Vary the primitive reference, low-frequency cutoff and pulse duration. Compare 33G–J and 37T–W. Ask what this changes for a receiver required to act before the pulse ends.
 
 ## Define what light could minimize
 
@@ -1952,6 +1957,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[37U · Two causal meters for one optical distance](OpticalStates/cut.md)** A real computation of the minimum needs only the past. It gives a different time profile from another exact causal method. The natural pairing of even and odd cuts misses part of the phase.
 
 **[37V · The best phase from simultaneous memories](OpticalStates/mixer.md)** A rotation among fading memories guarantees at most 63.66% of the signed area across all frequencies. A second stage raises the guarantee to 79.10% while keeping exactly the same distance.
+
+**[37W · A timing cost for representing phase](OpticalStates/deadline.md)** A causal action-preserving receiver that approaches perfect simultaneous phase rotation on all real inputs must postpone its action beyond every fixed deadline. One pair of waveforms already gives a quantitative test.
 
 ## Decide what survives
 

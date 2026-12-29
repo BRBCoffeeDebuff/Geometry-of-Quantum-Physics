@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What the clock explains and what the detector adds](OpticalStates/chain.md)** · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [The best phase from simultaneous memories](OpticalStates/mixer.md) A rotation among fading memories guarantees at most 63.66% of the signed area across all frequencies. A second stage raises the guarantee to 79.10% while keeping exactly the same distance.
+**Current finding** · [A timing cost for representing phase](OpticalStates/deadline.md) A causal action-preserving receiver that approaches perfect simultaneous phase rotation on all real inputs must postpone its action beyond every fixed deadline. One pair of waveforms already gives a quantitative test.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -82,6 +82,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [37T · Can the dependence across a cut recover the missing phase and the original distance?](OpticalStates/turning.md) | Yes conditionally by a known positive-frequency continuation. In physical signal time, real cross terms across gaps leave local terms undetermined. Phase locality plus a fixed spectral orientation removes that ambiguity. |
 | [37U · Can the collection of all cuts give the optical action directly in real time?](OpticalStates/cut.md) | Yes. Odd, centered even and past-only readings each recover the action. Pairing even and odd directly yields only $2/\pi$ of the oriented term. Two causal meters with the same total differ at the deadline. |
 | [37V · Is the phase deficit unavoidable in an instantaneous mixture of causal exponential memories?](OpticalStates/mixer.md) | Yes for a fixed real skew contraction. One-stage memories achieve at best $2/\pi$ uniformly, rising to .79097 with two stages. A mixer tuned to one frequency can do better at that frequency. |
+| [37W · Can causal meters approach a full phase without indefinitely postponing the record?](OpticalStates/deadline.md) | No for a causal isometry with a simultaneous contraction and all real waveforms. A two-input test bounds the early action by one minus the squared score. A family of causal designs approaches unity while postponing the action. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

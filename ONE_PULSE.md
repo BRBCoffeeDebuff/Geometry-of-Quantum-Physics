@@ -1021,6 +1021,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Try to turn the memories by a quarter cycle](OpticalStates/mixer.md). Their simultaneous readings trace an ellipse. For a given size, a thin ellipse encloses less area than a circle. Doubling the filter stages changes that area while preserving total action. How much can be recovered depends on the memory design.
 
+## 182. A timing cost for representing phase
+
+[Play a signal that starts after the cut, then play its rotated companion](OpticalStates/deadline.md). With a common causal action-preserving receiver and gain-free rotation, agreement at 99% leaves room for at most 1.99% early action on the companion. The full analytic description of a particular pair assigns 10.33% there. It uses the recorded future.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
