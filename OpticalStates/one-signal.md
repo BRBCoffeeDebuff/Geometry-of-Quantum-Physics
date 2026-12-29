@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 40Y in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 40Z in brief.
 
 ## Can a signal divide?
 
@@ -265,6 +265,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## One transfer at minimum energy
 
 [See the calculation](chargecost.md). A double needs a second vacancy lower on the ladder. At a mean of one transfer, mixing doubles with blanks costs more energy than transferring one every time.
+
+## One distinguishable change
+
+[See the calculation](quiet.md). Ask for a signal that can always be distinguished from the undriven filled state. One step suffices. Its direction is set by the drive and can lie partly outside the receivers.
 
 ## Take stock
 

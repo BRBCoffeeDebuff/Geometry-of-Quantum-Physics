@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [One transfer at minimum energy](OpticalStates/chargecost.md) A single filled source and a minimum-energy drive turn a calibrated mean of one into one transfer on every ideal trial. The output direction stays free.
+**Current finding** · [One distinguishable change](OpticalStates/quiet.md) At minimum energy a perfectly distinguishable free-fermion signal moves one particle between orthogonal directions. The two named receivers can still look unchanged in a quarter of trials.
 
 ### What the geometry explains so far
 
@@ -173,6 +173,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [40W · Can the counters stop listening?](OpticalStates/timedpair.md) | An independently timed tapered pulse and two passive filters leave a 17.45% two-counter floor under the octave model. |
 | [40X · Would a grid of charges let a splitter turn freely?](OpticalStates/chargeplane.md) | For two neutral currents in a rank-two lattice algebra, the best unconditional agreement with a 30° turn is 75% even with enhanced symmetry. |
 | [40Y · When does the shortest charged drive deliver one?](OpticalStates/chargecost.md) | At mean transfer one from a single filled ladder, least drive energy forces one transfer. Excess energy bounds errors. A second source breaks certainty. |
+| [40Z · Can distinguishability replace the imposed mean transfer?](OpticalStates/quiet.md) | In a filled ring the cheapest perfectly distinguishable free-fermion signal is one orthogonal transfer. Two receivers can still look unchanged one trial in four. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

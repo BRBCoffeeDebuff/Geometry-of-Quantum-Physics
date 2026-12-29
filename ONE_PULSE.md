@@ -1345,6 +1345,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One transfer at minimum energy](OpticalStates/chargecost.md) · A double needs a second vacancy lower on the ladder. At a mean of one transfer, mixing doubles with blanks costs more energy than transferring one every time.
 
+## 263. One distinguishable change
+
+[One distinguishable change](OpticalStates/quiet.md) · Ask for a signal that can always be distinguished from the undriven filled state. One step suffices. Its direction is set by the drive and can lie partly outside the receivers.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
