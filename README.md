@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · A probability rule for superpositions](OpticalStates/rays.md)** · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Price the precision of a reference](OpticalStates/probe.md) For one optical mode the error exponent of a fixed finite-energy reference must be below one-half. A power-law reference attains the best constant at each allowed exponent for the stated energy weighting.
+**Current finding** · [Test an entire temporal boundary](OpticalStates/boundary.md) The many ways of placing equal energy in a periodic field limit what one reference can establish about an arbitrary device. The best asymptotic precision is logarithmic.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -37,6 +37,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [36A · Does circuit consistency give the optical probability rule for superpositions?](OpticalStates/rays.md) | All finite directions can be tested. Normalized accessible sharp states have squared-overlap probabilities, even across modes and occupation totals. |
 | [36B · What can an untouched reference tell us about a device?](OpticalStates/device.md) | Order and substitution conditions recover a quantum instrument on a dense set. Unchanged marginals allow an explicit nonlinear counterexample. |
 | [36C · How accurately can one finite-energy source test an arbitrary optical process?](OpticalStates/probe.md) | For d optical modes a common power bound is possible exactly below exponent 1/(d+1). The best constant at each admissible exponent is attained by a coherent reference. |
+| [36D · Can a single reference cover a complete harmonic boundary?](OpticalStates/boundary.md) | For a periodic bosonic field the best error at fixed mean energy falls as the inverse logarithm of reference precision. No positive power survives for unrestricted devices. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

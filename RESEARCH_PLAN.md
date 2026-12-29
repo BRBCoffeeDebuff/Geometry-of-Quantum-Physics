@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 36D.** Return to temporal boundary geometry. Screen the extension to a whole field record on a finite periodic time boundary with oscillator frequencies at all positive harmonics. Do equal-energy histories prevent any power guarantee? Try matching upper and lower logarithmic sensitivity using the number of partitions and phase changes. Keep the field Hamiltonian, coherent resources and measurement limits explicit.
+**Current assignment — Note 36E.** Screen the time-boundary problem with devices restricted to linear, stationary, lossless spectral phase shifts. Compare a single coherent wave measured by the minimum history action against arbitrary finite-energy entangled probes. Test whether merely changing the apparatus class restores a power bound and locate its sharp exponent. Keep reference phase and causality explicit.
 
 ## Current assessment
 
@@ -287,8 +287,9 @@
 | [36A](OpticalStates/rays.md) | Does circuit consistency give the optical probability rule for superpositions? | All finite directions can be tested. Normalized accessible sharp states have squared-overlap probabilities, even across modes and occupation totals. |
 | [36B](OpticalStates/device.md) | What can an untouched reference tell us about a device? | Order and substitution conditions recover a quantum instrument on a dense set. Unchanged marginals allow an explicit nonlinear counterexample. |
 | [36C](OpticalStates/probe.md) | How accurately can one finite-energy source test an arbitrary optical process? | For d optical modes a common power bound is possible exactly below exponent 1/(d+1). The best constant at each admissible exponent is attained by a coherent reference. |
-| [36D](#from-a-wave-to-a-detector-record) | Can a single finite-energy reference capture all time harmonics of a boundary field? | Next |
-| [36E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [36D](OpticalStates/boundary.md) | Can a single reference cover a complete harmonic boundary? | For a periodic bosonic field the best error at fixed mean energy falls as the inverse logarithm of reference precision. No positive power survives for unrestricted devices. |
+| [36E](#from-a-wave-to-a-detector-record) | Can one coherent boundary wave constrain the entire action of a passive phase device? | Next |
+| [36F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -999,7 +1000,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 36C.** This is a limit on testing the conventional theory, conditional on its states and channels. It gives an experimental design criterion while adding nothing to the explanation of a single outcome.
 
-**Next assignment, 36D.** Return to temporal boundary geometry. Screen the extension to a whole field record on a finite periodic time boundary with oscillator frequencies at all positive harmonics. Do equal-energy histories prevent any power guarantee? Try matching upper and lower logarithmic sensitivity using the number of partitions and phase changes. Keep the field Hamiltonian, coherent resources and measurement limits explicit.
+**Two hundred and seventeenth decision, 29 December 2026.** [36D](OpticalStates/boundary.md) combines the known partition count on a chiral boundary with an energy-shell sign reversal and a two-cutoff upper bound. The sharp leading constant is fixed by Hardy–Ramanujan growth. Thermal pairs have a slower asymptotic guarantee. This assumes the oscillator spectrum and arbitrary channels.
+
+**Simplicity check after 36D.** This quantifies a limit on information in a boundary test. It does not establish gravity, an action quantum or a minimum path for light. The hardest device in the proof can address a complete occupation pattern, which is far more selective than a linear optical element.
+
+**Next assignment, 36E.** Screen the time-boundary problem with devices restricted to linear, stationary, lossless spectral phase shifts. Compare a single coherent wave measured by the minimum history action against arbitrary finite-energy entangled probes. Test whether merely changing the apparatus class restores a power bound and locate its sharp exponent. Keep reference phase and causality explicit.
 
 ## Define what light could minimize
 
@@ -1632,6 +1637,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[36B · Compare the order of two readings](OpticalStates/device.md)** An untouched reference can constrain the operations on light. The separate readings alone miss a nonlinear change of correlations. Even an ideal reference with support everywhere can be badly conditioned.
 
 **[36C · Price the precision of a reference](OpticalStates/probe.md)** For one optical mode the error exponent of a fixed finite-energy reference must be below one-half. A power-law reference attains the best constant at each allowed exponent for the stated energy weighting.
+
+**[36D · Test an entire temporal boundary](OpticalStates/boundary.md)** The many ways of placing equal energy in a periodic field limit what one reference can establish about an arbitrary device. The best asymptotic precision is logarithmic.
 
 ## Decide what survives
 

@@ -841,6 +841,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Allow bright pulses occasionally](OpticalStates/probe.md). A device could change only what happens on one rare level. We can calculate how often that level must appear for an optical reference to cover it. The result needs coherence as well as the right distribution if it is to detect changes in phase.
 
+## 137. Test an entire temporal boundary
+
+[Count equal-energy patterns](OpticalStates/boundary.md). At energy twelve a periodic field has 77 possible occupation lists. A device can reverse the sign on just one. A dedicated signal can expose what a general reference almost entirely misses. In the unrestricted theory even a very good reference improves only slowly as we increase precision.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

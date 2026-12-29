@@ -40,3 +40,11 @@ Run device.py and device_plot.py as in [Replay](#replay). Deterministic path and
 [Proof](probe-proof.md) compares Caiaffa and Piani Theorem 1 and the earlier weighted Choi bound, Lemma A11 in arXiv:2003.08153. [Design](probe-check.md), [limits](probe-limits.csv), [endpoint](probe-endpoint.csv), [device comparisons](probe-random.csv), [phase failure](probe-flags.csv). [Level-eight flag](probe-test.csv) needs 18,894 launches at .00001 adverse bias and .01 directional risk. Next replace a few modes by a temporal boundary with all harmonics.
 
 Run probe.py and probe_plot.py as in [Replay](#replay), seed 36291. Independent linear programs to $10^{-8}$. Eighteen tables and three figures replayed byte for byte.
+
+## 36D · Can a single reference cover a complete harmonic boundary?
+
+29 December 2026 UTC · [Source 851575c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/851575c26a01592629a278b9a2df010b151a2923) · [Frozen comparison 443b7de](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/443b7ded7a171b29813a8d3cbeb3145276ec1446) · [Closest result and search log](boundary-protocol.md) · [Finding, derivation and test](boundary.md) · [Data](boundary-data.csv) · [Solver](boundary.py) · [Plot](boundary_plot.py)
+
+[Proof](boundary-proof.md) combines the chiral boson count, Eqs. 4.22–4.23 of arXiv:1909.02699, with DLMF 27.14.8. [Check](boundary-check.md), [thermal refinements](boundary-cutoff.csv), [finite bounds](boundary-bounds.csv), [universal examples](boundary-universal.csv), [phase scan](boundary-phase.csv). [Dedicated test](boundary-test.csv) needs 31 triggers at .002 adverse bias and .01 risk. Next restrict to passive spectral phases.
+
+Run boundary.py and boundary_plot.py as in [Replay](#replay). Exact enumeration to 128, thermal product and trace norm comparisons to $10^{-9}$. All 24 tables and four figures replayed byte for byte.
