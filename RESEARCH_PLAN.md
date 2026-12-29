@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 42J.** Screen the free chiral current on two disjoint intervals. Does the joint vacuum relative entropy recover a signed cross term that connected intervals lose? Distinguish the additive algebra from its Haag dual, compare a direct interference measurement and identify the precision needed at large separations.
+**Current assignment — Note 42K.** Screen optimal local Gaussian measurements of the joint displacement and their relation to quantum relative entropy. Seek a directly measurable substitute for the two-window sign comparison, its precision and the physical assumptions required to recover the global distance.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 42I](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 42J](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 42I |
+| Criterion | Assessment after 42J |
 |---|---|
-| Proof | [Connected intervals](OpticalStates/localenergy-proof.md) miss the relative signs that determine the global boundary action in a free chiral current. |
-| Simplicity | The filling clarifies the loss of sign. The ordinary Fourier integral and a reference wave give the shorter prediction. |
-| Measurable distinction | [Recombination](OpticalStates/localenergy-check.md) reveals the lost sign. It agrees with conventional wave interference and coherent photodetection. |
+| Proof | [Joint windows](OpticalStates/twowindows-proof.md) recover the product of signed fields at two regular times from coherent relative entropies. |
+| Simplicity | The joint comparison contains the sign. Direct interference is simpler for a known pair. |
+| Measurable distinction | [Separation test](OpticalStates/twowindows-check.md) matches the ordinary current prediction. The inferred entropy is not a detector count. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The local entropy comparison assumes a quantum current and a reference state. Deriving the action unit and one detector record remains open.
+**Current limit.** This recovery uses the known current covariance, commutator and coherent vacuum. It does not derive the unit of action or stable records.
 
 ## Progress
 
@@ -449,8 +449,9 @@
 | [42G](OpticalStates/fourtimes.md) | Can a chamber image contain a whole pair state? | One labeled scan identifies every rank-two pair density against all states. Orthogonal rank-three mixtures can agree on all occupations. |
 | [42H](OpticalStates/manyrows.md) | How many distinct wave comparisons are needed for more photons? | A common stop needs n−1 rows, independent stops need the ceiling of n/2. With fewer, even every lower occupation can match. |
 | [42I](OpticalStates/localenergy.md) | Do all the local energy comparisons recover the time-boundary distance? | No. All connected-interval vacuum relative entropies can agree while the harmonic action ratio diverges. An upper band edge restores exact uniqueness, with no uniform stability under free dilation. |
-| [42J](#from-a-wave-to-a-detector-record) | Can two separated regions recover the missing sign? | Next |
-| [42K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [42J](OpticalStates/twowindows.md) | Can two separated regions recover the missing sign? | Yes in the free chiral current. A rescaled entropy difference on small disjoint windows recovers the product of signed fields at regular points. |
+| [42K](#from-a-wave-to-a-detector-record) | Can two commuting local probes replace an entire joint entropy calculation? | Next |
+| [42L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1821,7 +1822,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 42I.** The harmonic filling makes the signed history easy to visualize. Frequency weighting is the shortest calculation. Neither fixes an action unit.
 
-**Next assignment, 42J.** Screen the free chiral current on two disjoint intervals. Does the joint vacuum relative entropy recover a signed cross term that connected intervals lose? Distinguish the additive algebra from its Haag dual, compare a direct interference measurement and identify the precision needed at large separations.
+**Three hundred and seventy-ninth decision, 29 December 2026.** [42J](OpticalStates/twowindows.md) derives the inverse-square term and the small-window inverse for locally smooth real profiles. It distinguishes a scalar comparison from the full algebra.
+
+**Simplicity check after 42J.** The product rule recovers the real field up to sign. Delay and interference cost far less for the specified pair.
+
+**Next assignment, 42K.** Screen optimal local Gaussian measurements of the joint displacement and their relation to quantum relative entropy. Seek a directly measurable substitute for the two-window sign comparison, its precision and the physical assumptions required to recover the global distance.
 
 ## Define what light could minimize
 
@@ -2782,6 +2787,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[42H · The lamp that hides its triples](OpticalStates/manyrows.md)** Every setting of one chamber can miss a triple. Independently timed filters reduce the number needed to detect arbitrary higher occupations.
 
 **[42I · The lost sign of a wave](OpticalStates/localenergy.md)** Every connected-interval comparison to vacuum can agree for waves with very different action. A reference exposes the sign.
+
+**[42J · Two windows recover a missing sign](OpticalStates/twowindows.md)** For a free coherent current, comparing two windows together recovers relative signs lost on every connected interval.
 
 ## Decide what survives
 

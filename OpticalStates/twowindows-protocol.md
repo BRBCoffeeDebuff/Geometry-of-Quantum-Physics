@@ -52,3 +52,14 @@ The [42I data](localenergy-proof.md) are scalar vacuum relative entropies for co
 16 site:arxiv.org increasing union relative entropy von Neumann algebras convergence Araki Kosaki Theorem Hiai approximating with finite modes
 16 site:arxiv.org Gaussian field CCR entropy formula covariance quadratic form arctanh operator bounded standard subspaces modular relative entropy resolvent
 ~~~
+
+## Inverse question after the two constant pulses
+
+The scalar contrast calculation suggests an additional implication for smooth fields. Before developing the inverse statement, checked searches for recovery from all small pairs. The nearby [geometry reconstruction proposal](https://arxiv.org/abs/1606.08444) and [gravity lectures](https://arxiv.org/abs/1609.00026) concern different inputs. The current calculation still relies on the specific modular kernel and single-interval formula above. Require pointwise or almost-everywhere regularity to be explicit and distinguish exact determination from stable inversion. This part is exploratory.
+
+~~~text
+17 relative entropy coherent waves reconstruct from every pair of intervals determine current sign field modular Hamiltonian two intervals small intervals vacuum relative entropy tomography reconstruction of quantum field
+17 two point relative entropy comparison observables chiral field recover state all intervals product one point functions separated balls modular Hamiltonian phase
+18 inverse problem reconstructing field expectation values from entanglement entropy mutual information on all small double balls relative entropy modular Hamiltonian operator product entanglement sign holography
+18 small interval disjoint subsystem relative entropy first order correlation product CFT reconstruct density matrix vacuum tomography short interval sign scalar operator chiral U(1)
+~~~

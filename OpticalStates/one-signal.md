@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 42I in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 42J in brief.
 
 For the distinction between a pulse shape and an amount of light, see [What can a recording of light tell us?](shape-and-number.md).
 
@@ -450,6 +450,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## The lost sign of a wave
 
 [See the calculation](localenergy.md). A field can change sign many times with no change in instantaneous power. A signed reference distinguishes these histories even when every connected-interval entropy misses the difference.
+
+## Two windows recover a missing sign
+
+[See the calculation](twowindows.md). Two small windows jointly see the product of signed field values that every connected-interval power summary misses.
 
 ## Take stock
 

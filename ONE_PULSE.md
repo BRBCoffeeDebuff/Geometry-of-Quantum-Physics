@@ -1489,6 +1489,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The lost sign of a wave](OpticalStates/localenergy.md) · A field can change sign many times with no change in instantaneous power. A signed reference distinguishes these histories even when every connected-interval entropy misses the difference.
 
+## 299. Two windows recover a missing sign
+
+[Two windows recover a missing sign](OpticalStates/twowindows.md) · Two small windows jointly see the product of signed field values that every connected-interval power summary misses.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
