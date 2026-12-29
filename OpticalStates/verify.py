@@ -193,7 +193,8 @@ def main():
                        "twoprobes.py", "twoprobes_plot.py",
                        "polarity.py", "polarity_plot.py",
                        "reflection.py", "reflection_plot.py",
-                       "bulknoise.py", "bulknoise_plot.py"):
+                       "bulknoise.py", "bulknoise_plot.py",
+                       "raretails.py", "raretails_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

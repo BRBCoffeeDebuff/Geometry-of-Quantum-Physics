@@ -1509,6 +1509,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Random arrows on the surface](OpticalStates/bulknoise.md) · The noise can pass every covariance check and still give an impossible quantum length when squared readings are compared.
 
+## 304. A bounded test for very rare jumps
+
+[A bounded test for very rare jumps](OpticalStates/raretails.md) · A probe that ignores a constant signal and a steady slope exposes a failure even when squared readings would be unreliable.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
