@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 42M.** Screen reflection positivity and the Gaussian free field. Can one half-plane minimum generate the current vacuum and positive-time dynamics used above? Track exactly where statistics, time orientation, the unit of action and the source are supplied.
+**Current assignment — Note 42N.** Screen random conformal fields constructed from scale-invariant pulses. Does conformal symmetry of all statistics, the exact covariance and clustering justify the assumption that the entire law depends only on the minimum? Test reflection positivity separately.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 42L](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 42M](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 42L |
+| Criterion | Assessment after 42M |
 |---|---|
-| Proof | [Vacuum alignment](OpticalStates/polarity-proof.md) takes order distance to the fourth power in preparations with just two fixed windows. |
-| Simplicity | An array can reduce that cost. Trust in the blank and in synchronization remains essential. |
-| Measurable distinction | [Binary decision](OpticalStates/polarity-check.md) requires 29,087 pairs with .002 bias allowance at separation four. Ordinary Gaussian fluctuations can match this statistic. |
+| Proof | [Derivative reflection](OpticalStates/reflection-proof.md) reconstructs the free current from a radial clustering field and connects the calibrated action divisor to four times the noise coefficient. |
+| Simplicity | The minimum can serve both pulses and probes. A statistical rule for every probe and a positive-energy interpretation are still premises. |
+| Measurable distinction | [Noise shape test](OpticalStates/reflection-check.md) separates two equal-spectrum laws. The reconstructed action calibration agrees with standard transmission-line quantization. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The assumed vacuum does substantial work. What follows from the geometry alone remains open.
+**Current limit.** A ratio between noise and action is fixed. Their common scale, its universality and outcome production remain unexplained.
 
 ## Progress
 
@@ -452,8 +452,9 @@
 | [42J](OpticalStates/twowindows.md) | Can two separated regions recover the missing sign? | Yes in the free chiral current. A rescaled entropy difference on small disjoint windows recovers the product of signed fields at regular points. |
 | [42K](OpticalStates/twoprobes.md) | Can two commuting local probes replace an entire joint entropy calculation? | Yes for signed products with a calibrated blank and repeatable displacement. Two sign bits also suffice for a specified binary test. |
 | [42L](OpticalStates/polarity.md) | Can vacuum fluctuations align the signs of two receivers? | Yes, if the cross covariance is trusted. Any procedure restricted to two fixed windows needs order distance to the fourth power in independent blanks. |
-| [42M](#from-a-wave-to-a-detector-record) | Does the minimum determine the vacuum? | Next |
-| [42N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [42M](OpticalStates/reflection.md) | Can the time-boundary minimum generate the assumed free vacuum? | A law depending on the minimum for every test, plus clustering, forces Gaussian noise. Derivative reflection gives the positive-energy current. Power calibration fixes a ratio only. |
+| [42N](#from-a-wave-to-a-detector-record) | Does ordinary conformal symmetry force the full law? | Next |
+| [42O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1836,7 +1837,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 42L.** Calibration from correlated blanks replaces the pilot with knowledge of the noise law. A pilot can be cheaper.
 
-**Next assignment, 42M.** Screen reflection positivity and the Gaussian free field. Can one half-plane minimum generate the current vacuum and positive-time dynamics used above? Track exactly where statistics, time orientation, the unit of action and the source are supplied.
+**Three hundred and eighty-second decision, 29 December 2026.** [42M](OpticalStates/reflection.md) recovers a free field representation with a free noise scale and retains the equal-covariance failure without clustering.
+
+**Simplicity check after 42M.** One quadratic form covers two calculations. The measured noise strength replaces an input action unit and the physical interpretation requires extra assumptions.
+
+**Next assignment, 42N.** Screen random conformal fields constructed from scale-invariant pulses. Does conformal symmetry of all statistics, the exact covariance and clustering justify the assumption that the entire law depends only on the minimum? Test reflection positivity separately.
 
 ## Define what light could minimize
 
@@ -2803,6 +2808,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[42K · Two bits from two windows](OpticalStates/twoprobes.md)** Two sign bits distinguish the two promised pulses. Paired analogue moments recover field products at Lebesgue points under stable blank calibration.
 
 **[42L · Calibrating two receivers with the source off](OpticalStates/polarity.md)** The blank can align real signs. Two fixed windows require a fourth power in separation. More receivers change the cost.
+
+**[42M · Can a minimum make a vacuum?](OpticalStates/reflection.md)** Two statistical assumptions determine Gaussian noise. Reflection of a derivative recovers the conventional current. The scale remains free.
 
 ## Decide what survives
 

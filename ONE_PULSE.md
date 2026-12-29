@@ -1501,6 +1501,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Calibrating two receivers with the source off](OpticalStates/polarity.md) · Even source-off readings can supply a relative sign. Small unknown backgrounds can erase that information.
 
+## 302. Can a minimum make a vacuum?
+
+[Can a minimum make a vacuum?](OpticalStates/reflection.md) · Turning the drawing upside down as it is reflected produces positive lengths and a way to compute the vacuum. The statistical law is a physical input.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
