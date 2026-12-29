@@ -49,10 +49,23 @@ A conventional physicist can start with states, evolution and measurement operat
 
 Draw a small square in the two reference settings for one mode. [A reversible device that changes the centered blank response](oriented.md) must preserve its area under the measured shift and substitution rules. With a reference it also has to preserve the direction around the square. A reversible magnifier that violates the area rule would restrict every available preparation to ordinary random waves. This argument uses a two-sided inverse on observed distributions. A high return rate by itself cannot supply that inverse.
 
+For a machine mixing several tones, preserving the volume of a box is too weak. Choose any two changes to the settings. Add the signed areas they span in all the cosine and sine planes. [A spare empty input](pairing.md) lets us check that sum. Run the device backward, mix in a little of the spare, then run forward. At zero mixing the detector must stay quiet with certainty. The curve must be level there because a slope would give a probability above 100% on one side. Applying this to circuits using up to three passes and their reversals forces preservation of all these areas under the calibrated rules. This removes the assumed area law in the earlier multimode argument.
+
+Calibrating on familiar waves only requires care. [Add a random reference and subtract its predicted contribution](calibrate.md) to extend the exact shift tests to unfamiliar pulses given interchangeability of the relevant mixtures. The procedure changes the physical experiment. A raw device may still misbehave at exceptional settings. With noisy calibration, [deliberately blurring the readout](blur.md) can give a more reliable comparison at lower resolution.
+
+## Can we check the amount and the recipient?
+
+Suppose a meter reports energies in two arms of the same color. We choose a candidate step size externally. A proposed spacing is something we can test against the display, even if it can give any real value.
+
+1. [Check the total](finite.md). Launch phase-randomized waves at two known brightnesses. Dimming changes the weights of the possible input occupations in a known way. Two averages over the readings give the mean squared discrepancy in the corresponding scores. This replaces an earlier [slope and noise comparison](steps.md).
+2. [Check the names](ports.md). Cross the two displays. The total stays right. Now dim the two arms differently. Half power on the first arm and three eighths on the second give different weights to one step in each arm. Also check the distance from the proposed steps. Without that last check a fractional report on the second display can mimic a full step on the first.
+
+At exact agreement, under the optical assumptions, these tests fix the reported probabilities even for a superposition. In conventional optics we could just assume the usual energy measurement and compute those probabilities. The test asks whether a particular device deserves that description. Real data only give error bounds. Very rare signals could still be reported completely incorrectly.
+
 ## Where the chain breaks
 
-1. The reference calibration is still supplied. The multimode proof also assumes that the drive preserves all the relevant phase pairings. A ratio of areas gives no universal value for the quantum of action.
-2. A probability for each pattern of quiet and click records presupposes such records. A measured amount of energy needs a separate calibration. The [continuous transfer model](../PhaseRouting/README.md) still admits rescaling and finite-duration sharing.
-3. Interacting matter, propagation, spacetime and the origin of a single irreversible outcome need physical explanations beyond these optical tests.
+1. The area test fixes a relation between changes of wave settings. It leaves the absolute action unit free. The distance between histories does not by itself supply the probability of a quiet detector.
+2. A correct energy report still leaves the fate of the light unknown. A meter might read the signal and let it pass. The [classical routing model](../PhaseRouting/README.md) still permits a rescaled signal and partial transfers at finite duration.
+3. The account assumes there are definite records to compare. It leaves open how one stable record forms, how matter interacts and how propagation in spacetime arises.
 
-The [next investigation](../RESEARCH_PLAN.md) asks whether the one-mode area argument extends to a finite device that mixes several modes. Total volume alone cannot constrain all the phase pairings.
+The [next investigation](../RESEARCH_PLAN.md) follows the outgoing light and asks what extra evidence would establish a deposit retained in a particular receiver.

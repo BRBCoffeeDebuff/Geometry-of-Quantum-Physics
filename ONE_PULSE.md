@@ -957,6 +957,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Two bounded averages](OpticalStates/finite.md) can replace a derivative and a variance. Dimming the light reweights the occupations by a known factor. The same factor applied to the reported energy tests the meter. The test loses sensitivity at high readings and cannot reveal which equal-frequency arm supplied the energy.
 
+## 166. Checking the amount and the port
+
+[Two energy displays can be crossed](OpticalStates/ports.md) and still give the right total every time. Turn down each arm by a different amount and compare the new reports with the old ones. The errors reveal a swap. A separate check of the spacing of the readings catches fractional imitations. All these checks concern what the displays say.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

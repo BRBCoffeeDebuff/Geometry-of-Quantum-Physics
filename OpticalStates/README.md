@@ -1,6 +1,6 @@
-# 36 · From wave geometry to optical states
+# 36–37 · From wave geometry to optical states and measurements
 
-**[The current argument and its limits](chain.md)** · [The distance picture](route.md) · [The clock sequence](isolate.md) · [The two-pass experiment](multi.md) · [Six-port experiment](rays.md) · [How the reference detector acquires numbers](../OutcomeGeometry/passive.md) · [Research plan](../RESEARCH_PLAN.md) · [Project index](../README.md)
+**[The current argument and its limits](chain.md)** · [Phase areas](pairing.md) · [Calibration](calibrate.md) · [Energy and destination](ports.md) · [The distance picture](route.md) · [The clock sequence](isolate.md) · [The two-pass experiment](multi.md) · [Six-port experiment](rays.md) · [How the reference detector acquires numbers](../OutcomeGeometry/passive.md) · [Research plan](../RESEARCH_PLAN.md) · [Project index](../README.md)
 
 **[From threshold measurements to an optical state](silent.md)** · [Why the area matters](attenuate.md) · [A weaker source](missing.md) · [Limits of ordinary waves](factors.md) · [Why repetition matters](copies.md) · [Check a clock pulse](ruler.md) · [Local test and proof](screen.md) · [Why the signed-average route needs care](parity.md)
 
@@ -274,3 +274,11 @@ Run steps.py and steps_plot.py as in [Replay](#replay). Deterministic $10^{-9}$ 
 [Finite identity](finite-proof.md), [instrument](finite-check.md), [two colors](finite-colors.csv), [superpositions](finite-rotation.csv), [tail](finite-tail.csv), [simulations](finite-samples.csv). [Primary](finite-test.csv) needs 2,785 launches per setting for ideal versus rounding. Next test the recipient as well as total.
 
 Run finite.py and finite_plot.py as in [Replay](#replay). Seed 3706, absolute target $10^{-9}$. Replay matched 185 tables and 32 figures byte for byte.
+
+## 37G · Can a finite-depth comparison test both recipient and amount?
+
+29 December 2026 UTC · [Source 8fbfd75](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/8fbfd75333dec53359816ef7a3ba8bbf9e9d8499) · [Frozen comparison 455bb73](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/455bb7304c7ef8d3512cedd80a13c790c2ecd16b) · [Closest result and search log](ports-protocol.md) · [Finding, derivation and test](ports.md) · [Data](ports-data.csv) · [Solver](ports.py) · [Plot](ports_plot.py)
+
+[Proof](ports-proof.md), [instrument](ports-check.md), [rotations](ports-sector.csv), [one-excitation precision](ports-scale.csv), [level crowding](ports-tail.csv). [Primary](ports-test.csv) takes 1,605,766 launches per setting. A swap alone takes 5,948 by a direct diagnostic. Next check the outgoing field and receiver.
+
+Run ports.py and ports_plot.py as in [Replay](#replay). Deterministic sums at four cutoffs, tolerance $10^{-9}$ and exact fractions. Replay matched 190 tables and 33 figures byte for byte.

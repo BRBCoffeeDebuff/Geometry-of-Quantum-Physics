@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 37G.** Screen whether a two-setting comparison can certify a joint energy report with the correct destination as well as the total. Try different known attenuations for each port. Check collisions, continuous meter labels, unknown outlets, correlations, numerical conditioning and the resource cost of encoding many occupations. Compare independent local meters with an unrestricted joint meter. Keep the distinction between a displayed result and a physical deposit.
+**Current assignment — Note 37H.** Screen the gap between accurate reports and retained energy. Compare nondestructive measurement, diversion to an unseen outlet and absorption in a named receiver. Test whether monitoring all outgoing modes for silence on a single mixture of full support identifies the output on every input and branch. Audit finite loss and rare errors. Specify what independent energy balance and storage measurement would still be needed.
 
 ## Current assessment
 
-**A boundary minimum compares histories. A separate optical argument constrains possible detector statistics.** [What the clock explains and what the detector adds](OpticalStates/chain.md) gives the complete short route and where it breaks. The [holography program](#holography-as-a-core-geometric-question) separates the mathematical filling, physical memory and gravity.
+**A time history gives a distance. An optical experiment can check who was credited with how much energy. The physical transfer still needs an explanation.** [What the clock explains and what the detector adds](OpticalStates/chain.md) follows one pulse. The [holography program](#holography-as-a-core-geometric-question) separates the minimum filling, physical memory and gravity.
 
-| Criterion | Assessment after 37A |
+| Criterion | Assessment after 37G |
 |---|---|
-| Proof | [The boundary minimum](OpticalStates/clock.md) measures a difference between histories. [Smooth clocks plus a common turn](OpticalStates/isolate-proof.md) generate a waveform stretch in a limit. [One-mode oriented area](OpticalStates/oriented-proof.md) follows for a reversible drive changing the centered blank on the measured domain with an independent reference. [The multimode argument](OpticalStates/multi-proof.md) still assumes symplectic action. Positive common transmission under the joint scan rules gives [states before loss](OpticalStates/latent.md), [dense preparation](OpticalStates/prepare.md) and with countable mixtures and locality, [quantum instruments](OpticalStates/mixing.md). |
-| Simplicity | Reversibility and one reference can replace an assumed area law in one mode. Exact substitution, calibrated readout and repeatability still carry much of the explanation. Conventional quantum optics remains shorter for forward prediction. |
-| Measurable distinction | [Phase conjugation](OpticalStates/oriented-check.md) at gain two and half transmission predicts 86.77% silence with minimum Gaussian noise versus 83.86% for bypass. Perfect local reflection would require 110.94% and is excluded algebraically. This tests optical implementations. No laboratory results or departures from standard quantum optics. |
-| End-to-end explanation | Open. Relative area preservation gives no universal action unit. The argument assumes observation of actual detector records. Interacting matter, propagation and the production of one stable record remain unresolved. |
+| Proof | [Boundary minimization](OpticalStates/clock.md) compares histories. [Clock changes plus a phase turn](OpticalStates/isolate.md) generate a waveform stretch in a limit. Under shift, reversal, reference and substitution rules an active drive must [preserve all signed phase areas](OpticalStates/pairing.md). Under additional preparation and mixture assumptions we obtain [optical states](OpticalStates/latent.md) and [instruments](OpticalStates/mixing.md). [Two calibrated input settings](OpticalStates/ports.md) can identify joint energy reports at exact agreement. |
+| Simplicity | An observable slope at perfect return can replace a geometric axiom about the drive. The energy comparison uses two averages. Strong preparation and instrument assumptions remain. Ordinary quantum optics is shorter for forward predictions. |
+| Measurable distinction | A swapped pair of displays passes the total-energy test. [Separate dimming](OpticalStates/ports-check.md) shifts the first-only rate from 16.14% to 12.11% under that swap. The simple diagnostic needs 5,948 launches for the declared budget. The calculations agree with ordinary quantum optics. No laboratory data. |
+| End-to-end explanation | Open. A calibrated unit of action and recorded outcomes are inputs. The account still lacks a mechanism for a single retained transfer, interacting matter and a derivation of spacetime propagation. |
 
-**Current limit.** The waveform theorem does not guarantee a law for unknown optical preparations. Nearly perfect return can hide arbitrarily large energy in rare events. Keeping the common phase geometry while rescaling classical wave amplitudes still changes the deposited amount.
+**Current limit.** The exact test of the reported probabilities needs a common instrument and independent calibration. Tiny errors on rare inputs can be invisible. A correct report can accompany passage, diversion or absorption of the field.
 
 ## Progress
 
@@ -316,8 +316,9 @@
 | [37D](OpticalStates/blur.md) | Can finite calibration error control predictions on unknown inputs? | For a sufficiently blurred corrected readout, ordinary waves give an exact positive comparison with linear error control. The direct sharp bound can be vacuous even with tiny integrated errors. |
 | [37E](OpticalStates/steps.md) | Can a single noise measurement fix the energy readings? | Given calibrated means and a local slope, equality at one full-support phase-randomized input forces the spectral energy law on the represented modes. An unbiased repeatable meter can round away all odd readings. |
 | [37F](OpticalStates/finite.md) | Can two bounded averages at finite depth certify an energy meter? | Yes under the optical measurement rules and exact source calibration. A likelihood-ratio identity tests every effect. High occupations can be practically invisible. |
-| [37G](#from-a-wave-to-a-detector-record) | Can a finite-depth comparison test both recipient and amount? | Next |
-| [37H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [37G](OpticalStates/ports.md) | Can a finite-depth comparison test both recipient and amount? | Yes for reported occupations under the optical calibration assumptions. Equal filters hide a swap. Unequal filters and a spacing check identify the ideal joint effects at exact agreement. |
+| [37H](#from-a-wave-to-a-detector-record) | Can a correct reading and an empty outgoing field establish a retained deposit? | Next |
+| [37I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1145,7 +1146,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 37F.** This is a shorter test with finite depth. For one specified rounding alternative the parity rule of 37E is more efficient. Exact identification still needs the optical representation and independent scale. A recorded quantity and a retained physical deposit are distinct.
 
-**Next assignment, 37G.** Screen whether a two-setting comparison can certify a joint energy report with the correct destination as well as the total. Try different known attenuations for each port. Check collisions, continuous meter labels, unknown outlets, correlations, numerical conditioning and the resource cost of encoding many occupations. Compare independent local meters with an unrestricted joint meter. Keep the distinction between a displayed result and a physical deposit.
+**Two hundred and forty-sixth decision, 29 December 2026.** [37G](OpticalStates/ports.md) extends the two-setting comparison to joint readings on several named modes. A common filter misses a swap and a single weighted score misses fractional reassignment. Separate attenuation and an explicit spacing check suffice at exact agreement. Finite data give a weaker bound.
+
+**Simplicity check after 37G.** A direct rate check is much cheaper for a specified swap. The joint comparison is valuable for ruling out arbitrary alternative reports at exact equality. It needs distinct controls and an external energy scale. It cannot certify a physical deposit.
+
+**Next assignment, 37H.** Screen the gap between accurate reports and retained energy. Compare nondestructive measurement, diversion to an unseen outlet and absorption in a named receiver. Test whether monitoring all outgoing modes for silence on a single mixture of full support identifies the output on every input and branch. Audit finite loss and rare errors. Specify what independent energy balance and storage measurement would still be needed.
 
 ## Define what light could minimize
 
@@ -1840,6 +1845,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[37E · The amount on one reading](OpticalStates/steps.md)** A local comparison on a phase-randomized pulse can fix an energy meter’s complete probability law under the reconstructed measurement rules. A meter that rounds away odd values can be both unbiased and repeatable.
 
 **[37F · Two averages for an energy meter](OpticalStates/finite.md)** Two bounded averages on a phase-randomized pulse at different brightness settings can certify the ideal total-energy probabilities at exact agreement. This leaves unresolved which equal-frequency port was credited and where the energy was stored.
+
+**[37G · Checking the amount and the port](OpticalStates/ports.md)** Two settings of independently dimmed light can test the joint energy reports of an optical device. Exact agreement fixes its reported probabilities under calibrated optical assumptions. The same reports could come from devices that store the energy in different places.
 
 ## Decide what survives
 

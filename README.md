@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What the clock explains and what the detector adds](OpticalStates/chain.md)** · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Two averages for an energy meter](OpticalStates/finite.md) Two bounded averages on a phase-randomized pulse at different brightness settings can certify the ideal total-energy probabilities at exact agreement. This leaves unresolved which equal-frequency port was credited and where the energy was stored.
+**Current finding** · [Checking the amount and the port](OpticalStates/ports.md) Two settings of independently dimmed light can test the joint energy reports of an optical device. Exact agreement fixes its reported probabilities under calibrated optical assumptions. The same reports could come from devices that store the energy in different places.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -66,6 +66,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [37D · Can finite calibration error control predictions on unknown inputs?](OpticalStates/blur.md) | For a sufficiently blurred corrected readout, ordinary waves give an exact positive comparison with linear error control. The direct sharp bound can be vacuous even with tiny integrated errors. |
 | [37E · Can a single noise measurement fix the energy readings?](OpticalStates/steps.md) | Given calibrated means and a local slope, equality at one full-support phase-randomized input forces the spectral energy law on the represented modes. An unbiased repeatable meter can round away all odd readings. |
 | [37F · Can two bounded averages at finite depth certify an energy meter?](OpticalStates/finite.md) | Yes under the optical measurement rules and exact source calibration. A likelihood-ratio identity tests every effect. High occupations can be practically invisible. |
+| [37G · Can a finite-depth comparison test both recipient and amount?](OpticalStates/ports.md) | Yes for reported occupations under the optical calibration assumptions. Equal filters hide a swap. Unequal filters and a spacing check identify the ideal joint effects at exact agreement. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
