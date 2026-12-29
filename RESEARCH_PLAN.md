@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 42G.** Screen multiphoton temporal and spectral tomography. Can a single continuously retuned chamber recover a whole pair state from its mean and double records? Compare independent settings, find any hidden phases and separate state reconstruction from detecting the presence of a pair.
+**Current assignment — Note 42H.** Screen higher photon correlations and identical filters. Does varying time and pitch still detect the presence of three or more photons in one mode? Seek the minimum number of different rows and a counterexample preserving every lower occupancy.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 42F](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 42G](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 42F |
+| Criterion | Assessment after 42G |
 |---|---|
-| Proof | [Window threshold](OpticalStates/inside-proof.md) for any compact injective pair receiver. Equality still permits escape. |
-| Simplicity | Two bounded fractions can replace unbounded moments in this test. Direct counting needs only one. |
-| Measurable distinction | [Calibration and test](OpticalStates/inside-check.md) include missed trials. Rates assume conventional photons and calibrated counters. |
+| Proof | [Four-time comparison](OpticalStates/fourtimes-proof.md) gives the exact rank threshold for identifying a pair state with one labeled chamber scan. |
+| Simplicity | Three disjoint comparisons explain the first hidden mixture. Two independent rows suffice at a single time. |
+| Measurable distinction | [Two mixtures](OpticalStates/fourtimes-check.md) agree on an entire scan but separate with two filters. This is a quantum-optical prediction. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Seeing the presence of a pair and reconstructing its state are different questions.
+**Current limit.** A wave image has a precise information limit. Two photons per trigger and the counting law were assumed.
 
 ## Progress
 
@@ -446,8 +446,9 @@
 | [42D](OpticalStates/earlychirp.md) | Is the cubic penalty intrinsic to one chamber? | Yes for worst-case simultaneous pair storage in one static resonator. An early chirp defeats every setting to this order even with known pure input. |
 | [42E](OpticalStates/twopoles.md) | What does a second independent chamber buy? | The best guaranteed order for split storage is inverse square. A signed pure wave defeats advance tuning to this order. |
 | [42F](OpticalStates/inside.md) | How much of the wave must be inside two measured windows? | The sharp threshold for uniform detection by a compact injective pair receiver is halfway from one to the optimal single-wave sum. |
-| [42G](#from-a-wave-to-a-detector-record) | Can a chamber image contain a whole pair state? | Next |
-| [42H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [42G](OpticalStates/fourtimes.md) | Can a chamber image contain a whole pair state? | One labeled scan identifies every rank-two pair density against all states. Orthogonal rank-three mixtures can agree on all occupations. |
+| [42H](#from-a-wave-to-a-detector-record) | How many distinct wave comparisons are needed for more photons? | Next |
+| [42I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1805,7 +1806,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 42F.** Two fractions require a known normalization. For direct counting only the time fraction is needed.
 
-**Next assignment, 42G.** Screen multiphoton temporal and spectral tomography. Can a single continuously retuned chamber recover a whole pair state from its mean and double records? Compare independent settings, find any hidden phases and separate state reconstruction from detecting the presence of a pair.
+**Three hundred and seventy-sixth decision, 29 December 2026.** [42G](OpticalStates/fourtimes.md) finds the exact limit using four times and a classical determinant identity. A separate split test reads the missing comparison.
+
+**Simplicity check after 42G.** The four dots picture explains the rank threshold. Independent filters give the simpler complete measurement. The number rule remains an input.
+
+**Next assignment, 42H.** Screen higher photon correlations and identical filters. Does varying time and pitch still detect the presence of three or more photons in one mode? Seek the minimum number of different rows and a counterexample preserving every lower occupancy.
 
 ## Define what light could minimize
 
@@ -2760,6 +2765,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[42E · Split the light before storing it](OpticalStates/twopoles.md)** Two independently tuned chambers improve the worst-case power. Broadband counting remains much simpler if shape is irrelevant.
 
 **[42F · One photon can escape](OpticalStates/inside.md)** Two finite window fractions can replace long-tail moment assumptions. One escaping photon sets a sharp threshold.
+
+**[42G · A pair image with six missing entries](OpticalStates/fourtimes.md)** Four times show why one chamber identifies every mixture of at most two pair waves and can miss a mixture of three.
 
 ## Decide what survives
 

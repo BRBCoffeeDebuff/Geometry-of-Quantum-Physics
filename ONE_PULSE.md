@@ -1477,6 +1477,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One photon can escape](OpticalStates/inside.md) · A late photon can stay in the color band. That sets an exact threshold for what average images can guarantee about a pair.
 
+## 296. A pair image with six missing entries
+
+[A pair image with six missing entries](OpticalStates/fourtimes.md) · Draw four clock marks and compare pairs of times. Three disjoint comparisons remain hidden when the two photons must enter the same chamber.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
