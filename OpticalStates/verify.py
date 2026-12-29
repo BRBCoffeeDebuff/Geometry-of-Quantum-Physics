@@ -196,7 +196,8 @@ def main():
                        "bulknoise.py", "bulknoise_plot.py",
                        "raretails.py", "raretails_plot.py",
                        "chords.py", "chords_plot.py",
-                       "heatports.py", "heatports_plot.py"):
+                       "heatports.py", "heatports_plot.py",
+                       "pairweyl.py", "pairweyl_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

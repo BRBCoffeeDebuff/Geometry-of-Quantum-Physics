@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 42R.** Screen the quantum characteristic-function test. Can the non-Gaussian law of boundary pairs describe actual linear quadrature readings of even one canonical current with the measured vacuum covariance? Seek a finite inequality with explicit robustness to losses and imperfect time windows.
+**Current assignment — Note 42S.** Screen quantum positivity of Gaussian-smoothed jump laws. How much independent Gaussian background would make paired readings possible as canonical current statistics? Compare pure attenuation, added classical fluctuations, genuine quantum noise and a classical mixture of displaced vacuum states.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 42Q](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 42R](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 42Q |
+| Criterion | Assessment after 42R |
 |---|---|
-| Proof | [Heat comparison](OpticalStates/heatports-proof.md) separates a translation mode from a physical channel. A dark mode is invisible even under feedback. |
-| Simplicity | Temperature and contact rank are independent physical inputs. Conventional transport is the shorter calculation. |
-| Measurable distinction | [Mode test](OpticalStates/heatports-check.md) predicts 38.4% versus 30.8% quiet packets. Classical noise with Poisson detection agrees. |
+| Proof | [Opposite turns](OpticalStates/pairweyl-proof.md) exclude the literal paired law for every nonzero Weyl scale at fixed positive jump. |
+| Simplicity | Reflection in auxiliary time and real measurement positivity test different assumptions. The bounded two-setting test makes the distinction visible. |
+| Measurable distinction | [One-mode comparison](OpticalStates/pairweyl-check.md) predicts .773 versus a .711 canonical upper bound at the specified settings. No actual violation has been seen. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The reflected space does not determine which contacts exist or which auxiliary readings represent real quantum measurements.
+**Current limit.** The stochastic boundary law needs another interpretation or additional fluctuations. Actual detection and the physical action scale remain open.
 
 ## Progress
 
@@ -457,8 +457,9 @@
 | [42O](OpticalStates/raretails.md) | Can heavy tails evade the Gaussian selection rule? | No for the specified independent surface noise. Bounded cosines of two probes with different cancellation orders suffice under finite variance. |
 | [42P](OpticalStates/chords.md) | Without independent surface patches, is the real boundary law unique? | No. Invariant opposite endpoint pairs pass reflection and match every separated current moment. The full reflected space has an extra free component. |
 | [42Q](OpticalStates/heatports.md) | Does a second mathematical field imply twice the measured heat? | Only with two equilibrated open contacts and the assumed energy law. Current-only instruments are exactly blind to the extra uncoupled field. |
-| [42R](#from-a-wave-to-a-detector-record) | Can the pair law be read as a physical current? | Next |
-| [42S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [42R](OpticalStates/pairweyl.md) | Can a canonical quantum field give the paired law on all linear readings? | No at any nonzero commutator scale for a fixed positive jump. Two finite smearing functions give a bounded uncertainty violation. |
+| [42S](#from-a-wave-to-a-detector-record) | Can extra noise make the paired law admissible? | Next |
+| [42T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1862,7 +1863,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 42Q.** Standard heat transport gives the answer once coupling is specified. The pair picture supplies no new contact law.
 
-**Next assignment, 42R.** Screen the quantum characteristic-function test. Can the non-Gaussian law of boundary pairs describe actual linear quadrature readings of even one canonical current with the measured vacuum covariance? Seek a finite inequality with explicit robustness to losses and imperfect time windows.
+**Three hundred and eighty-seventh decision, 29 December 2026.** [42R](OpticalStates/pairweyl.md) separates the auxiliary reflection rule from the Weyl measurement rule even after changing the action calibration.
+
+**Simplicity check after 42R.** A two-setting calculation suffices. It exposes the error of treating an auxiliary noisy boundary as a real linear quantum meter.
+
+**Next assignment, 42S.** Screen quantum positivity of Gaussian-smoothed jump laws. How much independent Gaussian background would make paired readings possible as canonical current statistics? Compare pure attenuation, added classical fluctuations, genuine quantum noise and a classical mixture of displaced vacuum states.
 
 ## Define what light could minimize
 
@@ -2839,6 +2844,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[42P · A pair of times changes the answer](OpticalStates/chords.md)** Opposite endpoint pairs pass positive reflection and every separated current test. Their full stochastic law differs. No modified local quantum outcome follows.
 
 **[42Q · Would the extra field carry heat?](OpticalStates/heatports.md)** One or two fully connected modes give different heat. An uncoupled mode evades every test on the visible field alone.
+
+**[42R · A pair of times fails a quantum measurement test](OpticalStates/pairweyl.md)** Two bounded readings exclude the paired law as a canonical current at every nonzero commutator scale. A fixed short measurement can miss this.
 
 ## Decide what survives
 
