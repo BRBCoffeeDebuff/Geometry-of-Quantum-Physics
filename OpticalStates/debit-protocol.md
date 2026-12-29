@@ -41,3 +41,17 @@ n9880  site:arxiv.org "2π/3" "broadband" three pulse composite pulses Vitanov r
 n9881  site:arxiv.org "composite pulses" "120" broadband inversion recursive composite pulses pi phases cubic transition probability 3^N pulses
 n9882  site:arxiv.org quantized field photon cavity angular momentum ring quantum rotor rotating molecule chiral selection rules photon single model ab initio circularly polarized ring 2026
 ~~~
+
+
+## Phase diagnostic added after inspecting the number table
+
+29 December 2026 UTC · [Original frozen test f188c84](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f188c84e1637097fc7425390d7ce3a1661785538). Different phases in the first numerical rows motivate this **exploratory** question. No new confirmatory claim. A constant rotation of the optical clock can mimic one phase difference. Compare the pairs $(1,3)$ and $(3,9)$ as the range parameter $K=3^s$ grows. Test whether one time shift corrects both. Compare recursively tripled pulses with a phase-preserving lowering operator and its freely delayed copy. Check a phase-sensitive superposition at the same time as the rotor record. Verify the recursion by direct two-state multiplication and retain the higher-mode calculation at small $K$.
+
+[Um et al., Appendix A](https://arxiv.org/pdf/1506.07268#page=6) address control phases, and [Aleksandrov and Vitanov, preprint, Fig. 1](https://arxiv.org/pdf/2607.18137#page=3) use interference to evaluate composite gates. Detecting phase error after good population transfer is established. Here ask for the limiting relative phases of this particular repeated sequence, with the Oi et al. target above. These index searches and citation checks are incomplete.
+
+~~~text
+n9883  site:arxiv.org composite rotations phase error point to point inversion variable rotation class B1 relative phases broadband composite quantum gate Vitanov Torosov
+n9884  site:arxiv.org fixed point amplitude amplification recursive Grover pi/3 phase distortion relative phase recurrence transfer filter quantum state phase kickback
+n9885  site:arxiv.org deterministic subtraction oscillator superposition phase distortion phonon subtraction adiabatic dynamic phase suppression superposition coherent number shift addition Um
+n9886  site:arxiv.org coherent phase distortion logarithmic phase recursive composite pulses amplitude tripling fixed point sequences relative phases photon subtraction roots log periodic
+~~~
