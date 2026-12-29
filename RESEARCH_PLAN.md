@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 35D.** Screen a local replacement for the missing tails. Can a scan of ordinary two-port energy versus delay recover the phase of the translated coherent overlap within the observed window? Check sampling, bandwidth, noise, dimensions and the failure of transferring the result to general quantum states.
+**Current assignment — Note 35E.** Screen the limit of weak path-controlled taps from repeated preparations. Can the coherent complex overlap emerge even with definite input numbers? Check the accessible light separately from the retained source, compare equal mean tap counts and look for dependence on independence or a phase reference.
 
 ## Current assessment
 
@@ -261,8 +261,9 @@
 | [35A](OutcomeGeometry/silence.md) | Can a pulse reveal a path and otherwise leave the wave fully recoverable? | Four weak light records can defeat perfect phase correction even without any reports. A stronger pulse permits an exact receiver. |
 | [35B](OutcomeGeometry/delays.md) | Can the same time delays and minimum distances give opposite recovery results? | Yes, even at matched first and second energy moments. Distances for every delay restore the missing phase on a positive-frequency orbit. |
 | [35C](OutcomeGeometry/span.md) | How much phase can escape a whole interval of time distances? | Equal energy leaves a cubic short-delay ambiguity. Two positive spectra differ by 4.28 milliradians at 85% of the window. |
-| [35D](#from-a-wave-to-a-detector-record) | Can two energy readings as a function of delay supply the missing phase? | Next |
-| [35E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [35D](OutcomeGeometry/scan.md) | Can two energy readings as a function of delay supply the missing phase? | Yes for the coherent law. The area of the energy difference works on the observed interval, yet a number state breaks the extrapolation. |
+| [35E](#from-a-wave-to-a-detector-record) | Can many weak transfers generate the light geometry and a readable mark? | Next |
+| [35F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -869,7 +870,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 35C.** Infinitely many perfect distance measurements on a limited interval may still omit one needed phase. The short-delay bound is useful. A proposed experiment costing tens of millions of launches per setting is a reason to change what is measured.
 
-**Next assignment, 35D.** Screen a local replacement for the missing tails. Can a scan of ordinary two-port energy versus delay recover the phase of the translated coherent overlap within the observed window? Check sampling, bandwidth, noise, dimensions and the failure of transferring the result to general quantum states.
+**One hundred and ninety-first decision, 29 December 2026.** [35D](OutcomeGeometry/scan.md) recovers the translation phase by a local energy integral on the coherent family. Identical means give different direct tests on other sources. The missing input is the energy statistics.
+
+**Simplicity check after 35D.** The signed area gives a local procedure and removes the need to extrapolate a distance curve. The shortest prediction for a known energy histogram is still its characteristic function. Coherent preparation or another reason for the compound Poisson law remains essential for the shortcut.
+
+**Next assignment, 35E.** Screen the limit of weak path-controlled taps from repeated preparations. Can the coherent complex overlap emerge even with definite input numbers? Check the accessible light separately from the retained source, compare equal mean tap counts and look for dependence on independence or a phase reference.
 
 ## Define what light could minimize
 
@@ -1450,6 +1455,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[35B · Same sampled distances](OutcomeGeometry/delays.md)** Two clocks agree on all four-label distances and two energy moments. One gives 57.38% in a quarter-turn comparison and the other 50%. The signed phase follows from the full curve under the positive-frequency premise.
 
 **[35C · A whole interval](OutcomeGeometry/span.md)** Even exact distances within a finite time window can miss a phase. Matching mean energy changes the short-delay ambiguity from linear to cubic. The worked effect is too small for a first laboratory test.
+
+**[35D · Energy integrated over delay](OutcomeGeometry/scan.md)** With the coherent energy law an ordinary energy interferogram gives exactly the missing phase. One quantum, a coherent state of mean one and an even mixture of zero and two all pass the same mean scan but give three different control outcomes.
 
 ## Decide what survives
 

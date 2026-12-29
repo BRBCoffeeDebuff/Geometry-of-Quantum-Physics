@@ -737,6 +737,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Two different spectra](OutcomeGeometry/span.md) give the same distances for *every* shift up to one time unit, even with exactly equal mean energy. At .85 the phases differ by 4.28 milliradians. Their plus rates differ by only .076 percentage points. Perfectly limited bandwidth changes the mathematical answer but finite precision makes continuation unreliable. The matching energy limits the short-delay phase error to cubic order. It does not remove it.
 
+## 111. Measure two energies across a delay
+
+[Split the pulse and delay one half](OutcomeGeometry/scan.md). Reunite the halves and plot the difference between the two output energies against delay. Its signed area has units of action. Divide by the action unit and it gives the missing phase of the coherent overlap. The minimum sheet gives the size. Knowing the mean energies alone does not make a source coherent. A definite excitation gives the same mean scan as a coherent wave averaging one, yet a controlled quarter turn yields 100% versus 65.48%.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
