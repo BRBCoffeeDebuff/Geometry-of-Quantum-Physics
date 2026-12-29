@@ -322,3 +322,11 @@ Run split.py and split_plot.py as in [Replay](#replay). Deterministic, tolerance
 [Proof](again-proof.md), [design](again-check.md), [candidate states](again-state.csv), [superpositions](again-super.csv), [error budget](again-precision.csv), [missing records](again-missing.csv). [Primary](again-test.csv) uses 355 pairs in addition to calibration. Next test a boundary clock symmetry across harmonics.
 
 Run again.py and again_plot.py as in [Replay](#replay). Deterministic sums and quadrature at $10^{-9}$. Replay matched 216 tables and 38 figures byte for byte.
+
+## 37M · Can the geometry of a time boundary relate the steps of many colors?
+
+29 December 2026 UTC · [Source f739df8](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f739df8180123884d887cbaec0dc8fca75659e9a) · [Frozen comparison c414489](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c414489945e1185f3650f77274ec52768e275fea) · [Closest result and search log](harmonics-protocol.md) · [Finding, derivation and test](harmonics.md) · [Data](harmonics-data.csv) · [Solver](harmonics.py) · [Plot](harmonics_plot.py)
+
+[Proof](harmonics-proof.md), [comparison](harmonics-check.md), [coverage](harmonics-coverage.csv), [frequency and time grids](harmonics-grid.csv), [shape](harmonics-shape.csv), [hidden direction](harmonics-dark.csv). [Primary](harmonics-test.csv) requires 32,838 launches beyond split calibration. Next remove the optical representation if possible.
+
+Run harmonics.py and harmonics_plot.py as in [Replay](#replay). Deterministic target $10^{-9}$. Replay matched 222 tables and 39 figures byte for byte.

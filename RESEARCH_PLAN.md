@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 37M.** Screen whether the boundary clock symmetry can turn one verified oscillator step into a common action across harmonics. Require splitting of entire histories, compare only independently meaningful controls, and check truncation of the warped fundamental. Separate total action from local assignment and clock invariance from conservation. Compare with 26M and 36H before extending.
+**Current assignment — Note 37N.** Screen a shorter route without an assumed optical state space. Start with the Gaussian comparison of histories and an additive nonnegative report with the same blank law. Under equal splitting ask whether just one nonzero sharp symbol fully accessible to waves forces a fixed amount. Try a renewal bound on positive increments, phase dependence, hidden directions, continuous amounts and a test by ordinary-wave frequencies. Compare 35X–Z and 26M.
 
 ## Current assessment
 
@@ -322,8 +322,9 @@
 | [37J](OpticalStates/forms.md) | Can classical wave energies fix a sharp energy observable? | No. A larger form domain changes sharp readings despite identical coherent means. Full phase symmetry or finite variance on one faithful mixture suffices for a single sharp oscillator. |
 | [37K](OpticalStates/split.md) | Does passive mixing determine energy readings from coherent inputs? | For a sharp one-mode energy, one exponential score preserved under balanced splitting forces equal steps. General meters can pay random amounts per excitation. |
 | [37L](OpticalStates/again.md) | Can repetition and splitting together force a fixed amount without assuming sharpness? | Yes in a single mode with two split scores, a fresh copy and a reproducible nonblank reading. One score can miss biased rounding. |
-| [37M](#from-a-wave-to-a-detector-record) | Can the geometry of a time boundary relate the steps of many colors? | Next |
-| [37N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [37M](OpticalStates/harmonics.md) | Can the geometry of a time boundary relate the steps of many colors? | Under two whole-wave split laws, a single pooled score can test a common action step across a finite band. Equal weighting improves the worst-mode precision. |
+| [37N](#from-a-wave-to-a-detector-record) | Can one visible nonblank symbol turn the distance law into fixed payments without the full optical reconstruction? | Next |
+| [37O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1175,7 +1176,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 37L.** The second score uses the very same split records. Repetition replaces assumed sharpness but requires a trusted system boundary. If both score curves are known exactly one can check the elementary variance directly.
 
-**Next assignment, 37M.** Screen whether the boundary clock symmetry can turn one verified oscillator step into a common action across harmonics. Require splitting of entire histories, compare only independently meaningful controls, and check truncation of the warped fundamental. Separate total action from local assignment and clock invariance from conservation. Compare with 26M and 36H before extending.
+**Two hundred and fifty-second decision, 29 December 2026.** [37M](OpticalStates/harmonics.md) uses a waveform containing every harmonic and several time origins to test the same action step on a finite optical space. The distorted clock is sufficient. Equal shares improve the least favorable precision and show why the particular geometry is unnecessary for this inference.
+
+**Simplicity check after 37M.** The clock shape has pedagogical value. The actual condition is coverage of the modes. 37F needs less calibration when independent phase mixtures are available. This is still a test for a supplied action scale.
+
+**Next assignment, 37N.** Screen a shorter route without an assumed optical state space. Start with the Gaussian comparison of histories and an additive nonnegative report with the same blank law. Under equal splitting ask whether just one nonzero sharp symbol fully accessible to waves forces a fixed amount. Try a renewal bound on positive increments, phase dependence, hidden directions, continuous amounts and a test by ordinary-wave frequencies. Compare 35X–Z and 26M.
 
 ## Define what light could minimize
 
@@ -1882,6 +1887,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[37K · One direct reading or two half-power readings](OpticalStates/split.md)** If a sharp energy observable on one mode passes a bounded score comparison before and after a balanced split for all weak coherent waves, its readings are equally spaced. Noisy meters can still pass with random payments.
 
 **[37L · One reliable nonblank reading](OpticalStates/again.md)** Under two split comparisons on ordinary waves, a single nonzero reading reproducible through the tested oscillator forces a fixed one-mode energy step. A separate memory can fake this test.
+
+**[37M · One pulse and a common action step](OpticalStates/harmonics.md)** After two split calibrations a wave with every harmonic can check a common action step using a single pooled score. A disk retiming supplies such a pulse. Equal weights give better worst-case precision.
 
 ## Decide what survives
 

@@ -981,6 +981,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Try a fresh meter on the same oscillator](OpticalStates/again.md). If even one nonzero amount is perfectly reproducible and two score averages survive splitting, the ordinary single-mode measurement rules require a fixed step. A shared memory can make this inference fail.
 
+## 172. One pulse and a common action step
+
+[Slide the time origin of a six-color pulse](OpticalStates/harmonics.md). Once two scores agree across splits of all weak waveforms, a single average checks whether every color gives the proposed step of action. The warped clock supplies one such pulse. Giving every color an equal share makes the hardest error easier to see.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
