@@ -306,3 +306,11 @@ Run local.py and local_plot.py as in [Replay](#replay). Seeds 3709 and 3710. Det
 [Proof and resolvent](forms-proof.md), [checks](forms-check.md), [finite spectrum](forms-spectrum.csv), [refinement](forms-grid.csv). [Primary](forms-test.csv) uses 3,920 launches under .005 bias. Next examine passive mixing of the energy distributions.
 
 Run forms.py and forms_plot.py as in [Replay](#replay). Deterministic spectral solves, targets $10^{-9}$ for identities and .001 for the infinite bounded score. Replay matched 205 tables and 36 figures byte for byte.
+
+## 37K · Does passive mixing determine energy readings from coherent inputs?
+
+29 December 2026 UTC · [Source 1a5faa6](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1a5faa65107977b14900083dd90785525f260276) · [Frozen comparison df6b50b](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/df6b50b5ba635026cfd119369594da6db8e71ea5) · [Closest result and search log](split-protocol.md) · [Finding, derivation and test](split.md) · [Data](split-data.csv) · [Solver](split.py) · [Plot](split_plot.py)
+
+[Proof](split-proof.md), [comparison](split-check.md), [spectral refinement](split-grid.csv), [operator check](split-operator.csv), [controls](split-controls.csv). [Primary](split-test.csv) uses 32,145 launches per setting. Next check whether repetition replaces sharpness.
+
+Run split.py and split_plot.py as in [Replay](#replay). Deterministic, tolerance $10^{-9}$ for finite identities. Replay matched 210 tables and 37 figures byte for byte.

@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 37K.** Screen whether passive mixing and additivity of measured energy distributions for ordinary waves can replace full phase symmetry or a variance assumption. Compare a sharp oscillator energy with an arbitrary report. Try compound Poisson deposits, direction-dependent jumps and hidden modes. Require an independently calibrated energy standard. Check what this would imply about a common action scale for connected devices and what it leaves open across frequencies.
+**Current assignment — Note 37L.** Screen whether a freshly reset copy reading the output again can remove the sharpness premise. Try a single score and two scores under the split law. Test feedback, re-preparation, approximate agreement, hidden states, continuous labels, missed events and effects of finite calibration. Identify exactly which energy step and physical record would follow.
 
 ## Current assessment
 
@@ -320,8 +320,9 @@
 | [37H](OpticalStates/outgoing.md) | Can a correct reading and an empty outgoing field establish a retained deposit? | No. The optical operation can be fixed even with a spectator, yet three energy-conserving receivers can store the energy in different places. |
 | [37I](OpticalStates/local.md) | Can a clock comparison test the physical energy on each pad? | Conditionally. A randomized two-path phase test compares incoming occupations, labels and local energies in one experiment. It presumes controlled access to each generator. |
 | [37J](OpticalStates/forms.md) | Can classical wave energies fix a sharp energy observable? | No. A larger form domain changes sharp readings despite identical coherent means. Full phase symmetry or finite variance on one faithful mixture suffices for a single sharp oscillator. |
-| [37K](#from-a-wave-to-a-detector-record) | Does passive mixing determine energy readings from coherent inputs? | Next |
-| [37L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [37K](OpticalStates/split.md) | Does passive mixing determine energy readings from coherent inputs? | For a sharp one-mode energy, one exponential score preserved under balanced splitting forces equal steps. General meters can pay random amounts per excitation. |
+| [37L](#from-a-wave-to-a-detector-record) | Can repetition and splitting together force a fixed amount without assuming sharpness? | Next |
+| [37M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1165,7 +1166,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 37J.** The short one-mode derivation assumes sharpness, the classical calibration and phase invariance of the whole energy law. This is less direct than supplying the usual Hamiltonian. The value of the counterexample is identifying precisely which regularity or symmetry the mean alone fails to supply.
 
-**Next assignment, 37K.** Screen whether passive mixing and additivity of measured energy distributions for ordinary waves can replace full phase symmetry or a variance assumption. Compare a sharp oscillator energy with an arbitrary report. Try compound Poisson deposits, direction-dependent jumps and hidden modes. Require an independently calibrated energy standard. Check what this would imply about a common action scale for connected devices and what it leaves open across frequencies.
+**Two hundred and fiftieth decision, 29 December 2026.** [37K](OpticalStates/split.md) specializes the Gaussian fixed point argument to a bounded detector effect. One exponential score invariant under splitting coherent waves fixes a sharp one-mode ladder without assumed phase symmetry or variance. An unsharp meter can pay a random amount per excitation and pass every split test.
+
+**Simplicity check after 37K.** The proof uses an ordinary mixer and the response near blank. Sharpness is still a strong assumption, especially if a larger apparatus does the measuring. Independent meters compared at the same frequency can share a step. The splitter supplies no bridge between colors.
+
+**Next assignment, 37L.** Screen whether a freshly reset copy reading the output again can remove the sharpness premise. Try a single score and two scores under the split law. Test feedback, re-preparation, approximate agreement, hidden states, continuous labels, missed events and effects of finite calibration. Identify exactly which energy step and physical record would follow.
 
 ## Define what light could minimize
 
@@ -1868,6 +1873,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[37I · A clock at each receiver](OpticalStates/local.md)** A clock comparison can check both the named pad and its stored energy under independently calibrated phase controls. A single shared clock cannot detect a swap. The test leaves the origin of the energy open.
 
 **[37J · The same wave energy can hide different readings](OpticalStates/forms.md)** Knowing every coherent wave’s mean energy still allows a different sharp energy observable. A finite variance condition or full phase symmetry restores the one-mode ladder. Its scale in joules remains a calibration.
+
+**[37K · One direct reading or two half-power readings](OpticalStates/split.md)** If a sharp energy observable on one mode passes a bounded score comparison before and after a balanced split for all weak coherent waves, its readings are equally spaced. Noisy meters can still pass with random payments.
 
 ## Decide what survives
 

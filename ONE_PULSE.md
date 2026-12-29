@@ -973,6 +973,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Even a sharp energy measurement](OpticalStates/forms.md) can agree with every familiar wave’s average and still give a different list of readings. The counterexample gives too much weight to rare high energies for its variance to stay finite. A bounded score tells the two mathematical examples apart.
 
+## 170. One direct reading or two half-power readings
+
+[Compare one meter with two copies at half power](OpticalStates/split.md). Score the total before averaging. If splitting never changes that average over a range of weak waves, a sharp one-mode energy has equal steps. Paying zero or two at random also passes, but gives a noisy measurement of the input.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

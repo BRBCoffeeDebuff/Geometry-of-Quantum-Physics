@@ -59,7 +59,8 @@ def main():
                        "ports.py", "ports_plot.py",
                        "outgoing.py", "outgoing_plot.py",
                        "local.py", "local_plot.py",
-                       "forms.py", "forms_plot.py"):
+                       "forms.py", "forms_plot.py",
+                       "split.py", "split_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

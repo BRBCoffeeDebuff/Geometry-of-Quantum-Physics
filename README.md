@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What the clock explains and what the detector adds](OpticalStates/chain.md)** · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [The same wave energy can hide different readings](OpticalStates/forms.md) Knowing every coherent wave’s mean energy still allows a different sharp energy observable. A finite variance condition or full phase symmetry restores the one-mode ladder. Its scale in joules remains a calibration.
+**Current finding** · [One direct reading or two half-power readings](OpticalStates/split.md) If a sharp energy observable on one mode passes a bounded score comparison before and after a balanced split for all weak coherent waves, its readings are equally spaced. Noisy meters can still pass with random payments.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -70,6 +70,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [37H · Can a correct reading and an empty outgoing field establish a retained deposit?](OpticalStates/outgoing.md) | No. The optical operation can be fixed even with a spectator, yet three energy-conserving receivers can store the energy in different places. |
 | [37I · Can a clock comparison test the physical energy on each pad?](OpticalStates/local.md) | Conditionally. A randomized two-path phase test compares incoming occupations, labels and local energies in one experiment. It presumes controlled access to each generator. |
 | [37J · Can classical wave energies fix a sharp energy observable?](OpticalStates/forms.md) | No. A larger form domain changes sharp readings despite identical coherent means. Full phase symmetry or finite variance on one faithful mixture suffices for a single sharp oscillator. |
+| [37K · Does passive mixing determine energy readings from coherent inputs?](OpticalStates/split.md) | For a sharp one-mode energy, one exponential score preserved under balanced splitting forces equal steps. General meters can pay random amounts per excitation. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
