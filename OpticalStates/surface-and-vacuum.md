@@ -32,10 +32,20 @@ Now put a receiver's test shape on the edge instead of the integral of a pulse. 
 
 The third row has a simple check. Make one test broad. Give the narrow one two positive lobes and a negative middle so that it ignores a constant or a steady slope. Compare bounded functions of the readings with their mirror images. In a space with positive lengths an overlap divided by the two lengths cannot exceed one. In a [heavy-tailed example](raretails-check.md) it exceeds fourteen at the first pair of widths. The [proof](raretails-proof.md) shows why rarer and weaker jumps cannot solve the problem in this class. A numerical trap in this example was resolved by direct comparison with 80-digit arithmetic.
 
+## Remove the independent patches
+
+![Two times joined by geodesics, carrying opposite signs, and the resulting noise laws](chords.png)
+
+[A counterexample in 42P](chords.md) changes the conclusion. Draw pairs of times instead of independent arrows. Put an equal positive and negative contribution at the two ends. The geometry supplies a natural density of pairs. Every variance still agrees. The angle-preserving symmetries, long-distance independence and positive reflected lengths all survive. The law is non-Gaussian.
+
+The most striking part is what the model **cannot** change. One pair can touch at most two distinct times. All the correlations of the linear current at mutually distinct times agree with the Gaussian ones. The extra information appears when several factors use the same time. In the mathematical space built from every auxiliary reading, this requires a second set of free modes. Separated current measurements generate only the first set. [The distinction matters](chords-proof.md) before assigning physical energy or detector outputs to those extra modes.
+
+A fixed amount per endpoint looks promising until we try to count. Its magnitude is adjustable. Infinitely many tiny pairs cross the edge of a sharp counting gate. A smooth gate gives finite variance but can assign any fraction to a pair. This construction also fails to supply an individual action unit.
+
 ## How far does that take us toward quantum physics?
 
 Reflect the Gaussian derivative, form positive lengths and continue damped translations to oscillating waves in real time. The [standard reconstruction](reflection-proof.md) gives a free quantum current with its phase rotation and the usual space of any number of excitations. The field also has a real classical Gaussian description for the commuting probes we measured. The physical step is to identify the continued dynamics with the actual system.
 
 In power units the blank variance is $\gamma A$ for a test. If a source shifts this field coherently and its measured energy equals the energy of the reconstructed dynamics, the action unit has to be **four times $\gamma$**. A conventional quantized transmission line gives precisely $\gamma=\hbar/4$. There is one undetermined dimensional constant either way. The geometric derivation makes the connection clear, while ordinary quantum optics gives the shorter calculation.
 
-**What survives.** The sheet unifies two quadratic calculations. The two-window result explains one way that local comparisons lose sign. The positivity result removes a distributional assumption within a specified surface model. The surviving predictions agree with conventional free-field theory. Nothing here derives a universal value of action, a particular detector firing, a permanent record, the interactions of matter or spacetime geometry. The next question is whether the boundary itself imposes the law without independent patches.
+**What survives.** The sheet unifies two quadratic calculations. The two-window result explains one way that local comparisons lose sign. The positivity result removes a distributional assumption within a specified surface model. The surviving predictions agree with conventional free-field theory. Nothing here derives a universal value of action, a particular detector firing, a permanent record, the interactions of matter or spacetime geometry. The next question is whether energy measurements can tell which of the reconstructed modes are physical.

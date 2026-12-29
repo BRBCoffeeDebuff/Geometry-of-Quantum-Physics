@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 42P.** Screen a boundary-only route to the current law. If we drop independent surface noise, do Möbius symmetry, derivative reflection positivity, the measured covariance and clustering force Gaussian statistics? Distinguish a real stochastic field on time from a local chiral quantum field. Identify precisely what locality contributes.
+**Current assignment — Note 42Q.** Screen mode multiplicity, thermodynamics and observable algebras. Would the extra component of the pair construction have to carry measurable energy in a one-direction channel? Compare the cyclic space of separated readings with the full reflected space. Identify which identification of the physical Hamiltonian and of accessible controls is needed before using heat transport as a test.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 42O](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 42P](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 42O |
+| Criterion | Assessment after 42P |
 |---|---|
-| Proof | [Bounded-cosine proof](OpticalStates/raretails-proof.md) selects Gaussian noise with finite variance in the independent local gradient model. |
-| Simplicity | The surface may supply a simple picture. Independence and the quantum interpretation of reflected lengths remain assumptions. |
-| Measurable distinction | [Student control](OpticalStates/raretails-check.md) fails even at moderate resolution. The surviving vacuum prediction is conventional. |
+| Proof | [Invariant pairs](OpticalStates/chords-proof.md) give a non-Gaussian boundary law with the correct covariance, positive reflection and identical separated moments. |
+| Simplicity | The simple surface argument needs independent patches. The pair counterexample separates an auxiliary probability law from the physically observed field. |
+| Measurable distinction | [One gate](OpticalStates/chords-check.md) distinguishes engineered noises. The usual local chiral quantum field still predicts its Gaussian vacuum. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Non-Gaussian noise is excluded only in the specified class. A physical account of the scale, sources and outcomes is open.
+**Current limit.** The boundary geometry leaves open which degrees of freedom are physical. Noise normalization, matter coupling and individual outcomes remain open.
 
 ## Progress
 
@@ -455,8 +455,9 @@
 | [42M](OpticalStates/reflection.md) | Can the time-boundary minimum generate the assumed free vacuum? | A law depending on the minimum for every test, plus clustering, forces Gaussian noise. Derivative reflection gives the positive-energy current. Power calibration fixes a ratio only. |
 | [42N](OpticalStates/bulknoise.md) | Can conformally invariant random arrows on the surface produce the free vacuum? | The construction matches covariance and clusters. It fails reflection positivity at every finite arrow density. Among the stated local slope laws with finite fourth moments only Gaussian noise survives. |
 | [42O](OpticalStates/raretails.md) | Can heavy tails evade the Gaussian selection rule? | No for the specified independent surface noise. Bounded cosines of two probes with different cancellation orders suffice under finite variance. |
-| [42P](#from-a-wave-to-a-detector-record) | Can the boundary alone select the free current? | Next |
-| [42Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [42P](OpticalStates/chords.md) | Without independent surface patches, is the real boundary law unique? | No. Invariant opposite endpoint pairs pass reflection and match every separated current moment. The full reflected space has an extra free component. |
+| [42Q](#from-a-wave-to-a-detector-record) | Must the extra component carry energy? | Next |
+| [42R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -481,7 +482,7 @@ This is the project's “time space” hypothesis. Its strongest form says the g
 | **Gravitational holography** | A boundary information or area constraint fixes an individual transfer of action or determines the probabilities. | [27V audit](WaveHistory/window-proof.md) of the units and hypotheses of [the quantum light-sheet result](https://arxiv.org/abs/1404.5635) and [the communication bound](https://arxiv.org/abs/1611.05821) first. Distinguish conditional bounds on averages from individual readings. [27X](WaveHistory/edges.md) tests one small building block of [holographic codes](https://arxiv.org/abs/1503.06237) against ordinary quantum recovery. |
 | **A boundary image and the amount carried** | Complete receiver comparisons determine how many photons came on each launch. | [41T–42B synthesis](OpticalStates/shape-and-number.md). A shared one-particle image and even all the counts of one tuned chamber at one time can conceal pairs. A calibrated broadband coincidence can expose them. |
 | **What scalar boundary records lose** | Knowing the vacuum relative entropy on every connected interval fixes the action of a wave. | [42C–42I synthesis](OpticalStates/what-the-image-keeps.md). Identical local power hides arbitrarily different actions in the free current. A reference phase distinguishes the examples. Check two separated intervals next. |
-| **The vacuum on the surface** | Independent contributions from the slope of the harmonic filling select a quantum vacuum. | [42J–42O synthesis](OpticalStates/surface-and-vacuum.md). The covariance alone permits random jumps. With derivative reflection positivity and the stated local slope law, only a Gaussian survives. The ratio of action to noise is conventional. Test whether both the slope rule and independent patches are needed. |
+| **The vacuum on the surface** | Independent contributions from the slope of the harmonic filling select a quantum vacuum. | [42J–42P synthesis](OpticalStates/surface-and-vacuum.md). With derivative reflection positivity and the stated independent local slope law, only a Gaussian survives. Opposite contributions at pairs of times evade the conclusion and retain all separated correlations. The action to noise ratio is conventional. |
 | **Possible common explanation** | The same rule for composing adjacent regions predicts a phase, a causal response, a probability and a unit of action. | Write the map in both directions, identify what gets discarded, and exhibit a held-out test. Count all assumptions about the Hilbert space, probability, calibration, state, boundary clock, geometry and constants. Retire any claimed derivation that puts the answer into the encoding. |
 
 A boundary condition can do several distinct jobs here. For a pulse history the boundary is time and the surface minimizes a squared gradient. For a swept transfer the boundary is the starting momentum and a logarithmic average constrains a probability. Both calculations use harmonic analysis. An identification of the two physical inputs would require an independent preparation map. Neither calculation establishes a trajectory through a second time dimension.
@@ -1852,7 +1853,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 42O.** A test of bounded readings replaces products with potentially infinite means. The model still relies on independent patches and a rule for constructing quantum lengths.
 
-**Next assignment, 42P.** Screen a boundary-only route to the current law. If we drop independent surface noise, do Möbius symmetry, derivative reflection positivity, the measured covariance and clustering force Gaussian statistics? Distinguish a real stochastic field on time from a local chiral quantum field. Identify precisely what locality contributes.
+**Three hundred and eighty-fifth decision, 29 December 2026.** [42P](OpticalStates/chords.md) disproves stochastic uniqueness while preserving the ordinary local current comparator and the failure of a sharp endpoint count.
+
+**Simplicity check after 42P.** The boundary formulation alone admits extra information at coincident times. Specifying the local quantum field is a stronger premise.
+
+**Next assignment, 42Q.** Screen mode multiplicity, thermodynamics and observable algebras. Would the extra component of the pair construction have to carry measurable energy in a one-direction channel? Compare the cyclic space of separated readings with the full reflected space. Identify which identification of the physical Hamiltonian and of accessible controls is needed before using heat transport as a test.
 
 ## Define what light could minimize
 
@@ -2825,6 +2830,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[42N · Random arrows on the surface](OpticalStates/bulknoise.md)** The minimum and conformal symmetry allow non-Gaussian noise. Positive reflected lengths exclude it under specified independence, slope and moment assumptions.
 
 **[42O · A bounded test for very rare jumps](OpticalStates/raretails.md)** Even jumps with infinite fourth moment fail positive reflection for the independent local slope model. Finite variance suffices.
+
+**[42P · A pair of times changes the answer](OpticalStates/chords.md)** Opposite endpoint pairs pass positive reflection and every separated current test. Their full stochastic law differs. No modified local quantum outcome follows.
 
 ## Decide what survives
 

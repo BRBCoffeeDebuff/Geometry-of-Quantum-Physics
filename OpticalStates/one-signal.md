@@ -2,7 +2,9 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 42O in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 42P in brief.
+
+[Can the same surface describe a light pulse and an empty channel?](surface-and-vacuum.md) traces the latest result from a missing sign to two possible laws for the same blank power.
 
 For the distinction between a pulse shape and an amount of light, see [What can a recording of light tell us?](shape-and-number.md).
 
@@ -474,6 +476,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## A bounded test for very rare jumps
 
 [See the calculation](raretails.md). A probe that ignores a constant signal and a steady slope exposes a failure even when squared readings would be unreliable.
+
+## A pair of times changes the answer
+
+[See the calculation](chords.md). Two endpoints can carry opposite contributions. The resulting model passes the reflection test but has extra information when readings use the same instant twice.
 
 ## Take stock
 

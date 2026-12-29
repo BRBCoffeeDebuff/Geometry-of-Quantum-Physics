@@ -1513,6 +1513,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A bounded test for very rare jumps](OpticalStates/raretails.md) · A probe that ignores a constant signal and a steady slope exposes a failure even when squared readings would be unreliable.
 
+## 305. A pair of times changes the answer
+
+[A pair of times changes the answer](OpticalStates/chords.md) · Two endpoints can carry opposite contributions. The resulting model passes the reflection test but has extra information when readings use the same instant twice.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
