@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 42I.** Return to the geometric premise. Screen interval relative entropy of a chiral coherent wave against vacuum and its relation to the minimum action of filling a time boundary. Does the full set of interval comparisons recover the action or even bound it above and below? Require a direct wave interference control.
+**Current assignment — Note 42J.** Screen the free chiral current on two disjoint intervals. Does the joint vacuum relative entropy recover a signed cross term that connected intervals lose? Distinguish the additive algebra from its Haag dual, compare a direct interference measurement and identify the precision needed at large separations.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 42H](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 42I](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 42H |
+| Criterion | Assessment after 42I |
 |---|---|
-| Proof | [Distinct filters](OpticalStates/manyrows-proof.md) trade against stop times. One common stop needs n−1 rows to detect every n-photon input. |
-| Simplicity | Direct broadband counting wins the example. Different shaped filters are needed only when that is the receiver under study. |
-| Measurable distinction | [Even and odd lamps](OpticalStates/manyrows-check.md) predict different triple rates on direct counters. No new physical effect is predicted. |
+| Proof | [Connected intervals](OpticalStates/localenergy-proof.md) miss the relative signs that determine the global boundary action in a free chiral current. |
+| Simplicity | The filling clarifies the loss of sign. The ordinary Fourier integral and a reference wave give the shorter prediction. |
+| Measurable distinction | [Recombination](OpticalStates/localenergy-check.md) reveals the lost sign. It agrees with conventional wave interference and coherent photodetection. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** These results concern records of postulated photons. Reconsider the relation between boundary geometry and the action of the wave.
+**Current limit.** The local entropy comparison assumes a quantum current and a reference state. Deriving the action unit and one detector record remains open.
 
 ## Progress
 
@@ -448,8 +448,9 @@
 | [42F](OpticalStates/inside.md) | How much of the wave must be inside two measured windows? | The sharp threshold for uniform detection by a compact injective pair receiver is halfway from one to the optimal single-wave sum. |
 | [42G](OpticalStates/fourtimes.md) | Can a chamber image contain a whole pair state? | One labeled scan identifies every rank-two pair density against all states. Orthogonal rank-three mixtures can agree on all occupations. |
 | [42H](OpticalStates/manyrows.md) | How many distinct wave comparisons are needed for more photons? | A common stop needs n−1 rows, independent stops need the ceiling of n/2. With fewer, even every lower occupation can match. |
-| [42I](#from-a-wave-to-a-detector-record) | Do all the local energy comparisons recover the time-boundary distance? | Next |
-| [42J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [42I](OpticalStates/localenergy.md) | Do all the local energy comparisons recover the time-boundary distance? | No. All connected-interval vacuum relative entropies can agree while the harmonic action ratio diverges. An upper band edge restores exact uniqueness, with no uniform stability under free dilation. |
+| [42J](#from-a-wave-to-a-detector-record) | Can two separated regions recover the missing sign? | Next |
+| [42K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -473,6 +474,7 @@ This is the project's “time space” hypothesis. Its strongest form says the g
 | **Boundary limits on transfer** | A measured response along a band fixes the control cost and the transmitted wave. | [39A](OpticalStates/band-proof.md) bounds integrated strength using an analytic continuation into a half-plane. [39B](OpticalStates/chirp.md) proves the bound is sharp in a long weak limit. The auxiliary coordinate represents damping. Test the missing phase separately. |
 | **Gravitational holography** | A boundary information or area constraint fixes an individual transfer of action or determines the probabilities. | [27V audit](WaveHistory/window-proof.md) of the units and hypotheses of [the quantum light-sheet result](https://arxiv.org/abs/1404.5635) and [the communication bound](https://arxiv.org/abs/1611.05821) first. Distinguish conditional bounds on averages from individual readings. [27X](WaveHistory/edges.md) tests one small building block of [holographic codes](https://arxiv.org/abs/1503.06237) against ordinary quantum recovery. |
 | **A boundary image and the amount carried** | Complete receiver comparisons determine how many photons came on each launch. | [41T–42B synthesis](OpticalStates/shape-and-number.md). A shared one-particle image and even all the counts of one tuned chamber at one time can conceal pairs. A calibrated broadband coincidence can expose them. |
+| **What scalar boundary records lose** | Knowing the vacuum relative entropy on every connected interval fixes the action of a wave. | [42C–42I synthesis](OpticalStates/what-the-image-keeps.md). Identical local power hides arbitrarily different actions in the free current. A reference phase distinguishes the examples. Check two separated intervals next. |
 | **Possible common explanation** | The same rule for composing adjacent regions predicts a phase, a causal response, a probability and a unit of action. | Write the map in both directions, identify what gets discarded, and exhibit a held-out test. Count all assumptions about the Hilbert space, probability, calibration, state, boundary clock, geometry and constants. Retire any claimed derivation that puts the answer into the encoding. |
 
 A boundary condition can do several distinct jobs here. For a pulse history the boundary is time and the surface minimizes a squared gradient. For a swept transfer the boundary is the starting momentum and a logarithmic average constrains a probability. Both calculations use harmonic analysis. An identification of the two physical inputs would require an independent preparation map. Neither calculation establishes a trajectory through a second time dimension.
@@ -1815,7 +1817,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 42H.** Correlations reveal what the apparatus overlooks. The earlier assumed particle ladder has done no less work.
 
-**Next assignment, 42I.** Return to the geometric premise. Screen interval relative entropy of a chiral coherent wave against vacuum and its relation to the minimum action of filling a time boundary. Does the full set of interval comparisons recover the action or even bound it above and below? Require a direct wave interference control.
+**Three hundred and seventy-eighth decision, 29 December 2026.** [42I](OpticalStates/localenergy.md) uses the local chiral current entropy formula and retains the simultaneous failure at every connected interval.
+
+**Simplicity check after 42I.** The harmonic filling makes the signed history easy to visualize. Frequency weighting is the shortest calculation. Neither fixes an action unit.
+
+**Next assignment, 42J.** Screen the free chiral current on two disjoint intervals. Does the joint vacuum relative entropy recover a signed cross term that connected intervals lose? Distinguish the additive algebra from its Haag dual, compare a direct interference measurement and identify the precision needed at large separations.
 
 ## Define what light could minimize
 
@@ -2774,6 +2780,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[42G · A pair image with six missing entries](OpticalStates/fourtimes.md)** Four times show why one chamber identifies every mixture of at most two pair waves and can miss a mixture of three.
 
 **[42H · The lamp that hides its triples](OpticalStates/manyrows.md)** Every setting of one chamber can miss a triple. Independently timed filters reduce the number needed to detect arbitrary higher occupations.
+
+**[42I · The lost sign of a wave](OpticalStates/localenergy.md)** Every connected-interval comparison to vacuum can agree for waves with very different action. A reference exposes the sign.
 
 ## Decide what survives
 

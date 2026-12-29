@@ -43,3 +43,13 @@ Return to the [33G](../ActionScale/boundary-proof.md) minimum for a time boundar
 11 relative entropy vacuum coherent H-1/2 uniformly small for every interval chiral scalar sign negative Sobolev energy photon number bound fidelity instability pulse bandlimited
 11 trace norm global distinguishability local relative entropy all intervals vacuum coherent waves halfline uniform interval weights Lipschitz phase sign
 ~~~
+
+## Form-domain check
+
+[Relative entropy of coherent states on general CCR algebras, Lemma 2.12(i) and Theorem 2.13](https://arxiv.org/pdf/2012.14401#page=7) give the closed positive form and the entropy identification used to pass from smooth tests to finite Sobolev energy. [Further entropy bounds](https://arxiv.org/abs/2401.02345) use related subspace methods. Additional queries follow.
+
+~~~text
+12 closed positive quadratic form entropy standard subspace relative entropy Weyl vectors one particle Longo Ciolli Ruzzi coherent state closed quadratic form core entropy formula
+13 site:arxiv.org relative entropy coherent states general CCR algebras closed quadratic form spectral theorem lemma Bostelmann
+13 site:arxiv.org entropy of a vector standard subspace lower semicontinuous positive quadratic form entropy operator Longo real Hilbert spaces
+~~~

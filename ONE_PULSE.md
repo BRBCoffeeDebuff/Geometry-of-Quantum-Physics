@@ -1485,6 +1485,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The lamp that hides its triples](OpticalStates/manyrows.md) · Three photons can stay invisible as a group at every setting of one chamber. Two different pitches can expose them.
 
+## 298. The lost sign of a wave
+
+[The lost sign of a wave](OpticalStates/localenergy.md) · A field can change sign many times with no change in instantaneous power. A signed reference distinguishes these histories even when every connected-interval entropy misses the difference.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

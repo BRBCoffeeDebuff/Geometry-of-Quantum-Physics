@@ -187,7 +187,8 @@ def main():
                        "twopoles.py", "twopoles_plot.py",
                        "inside.py", "inside_plot.py",
                        "fourtimes.py", "fourtimes_plot.py",
-                       "manyrows.py", "manyrows_plot.py"):
+                       "manyrows.py", "manyrows_plot.py",
+                       "localenergy.py", "localenergy_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))
