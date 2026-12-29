@@ -1,6 +1,6 @@
 # 34 · How much of the quantum state does the clock determine?
 
-[Project index](../README.md) · [Active plan](../RESEARCH_PLAN.md) · [From a light pulse to one energy unit](../ActionScale/route.md)
+[Short guide](route.md) · [Project index](../README.md) · [Active plan](../RESEARCH_PLAN.md) · [From a light pulse to one energy unit](../ActionScale/route.md)
 
 An energy histogram describes one preparation. An interference experiment compares two. What extra information is needed to go from one to the other? We seek an explanation with fewer physical inputs, counting the assumptions independently of numerical agreement.
 

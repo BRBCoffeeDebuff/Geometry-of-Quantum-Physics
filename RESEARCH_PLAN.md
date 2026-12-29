@@ -6,16 +6,16 @@
 
 ## Current assessment
 
-[From a light pulse to one energy unit](ActionScale/route.md) is the short assessment. One boundary construction gives both the [minimum distance between compatible histories](ActionScale/credit.md) and a [mean energy ceiling](ActionScale/height.md) for prepared states. The [holography program](#holography-as-a-core-geometric-question) asks what can be reconstructed from boundaries and what information a receiver can keep.
+[What can a drawing of light explain?](RayGeometry/route.md) is the short version. The [holography program](#holography-as-a-core-geometric-question) distinguishes encoding a wave on a boundary, recovering a history from a real instrument and gravitational duality.
 
-| Criterion | Assessment after 34D |
+| Criterion | Assessment after 34Q |
 |---|---|
-| Proof | [One clock and full local distance control](RayGeometry/clock.md) fix relative phases when every preparation reaches the ceiling. [Energy histogram](ActionScale/spectrum.md) under two speed bounds and equality of a mean. [Joint statistics](ActionScale/ports.md) require extra delay controls. [One-unit tangent](ActionScale/silence.md) for equal-frequency modes. |
-| Simplicity | The same harmonic sheet relates smoothing and energy to probability. Conventional coherent states remain shorter given the source. A [smooth counterexample](ActionScale/bend.md) blocks inference from local distances and symmetry alone. |
-| Measurable distinction | Tests distinguish different calibrated preparations and constraints on retained readings. No departure from quantum mechanics and no physical measurements. |
-| End-to-end explanation | Open. The probability rule, inputs, scale, physical record and composition across separated labs need independent explanations. |
+| Proof | The [harmonic sheet](ActionScale/boundary.md) measures action. A [positive clock, combined energy bound and two saturated preparations](RayGeometry/budget.md) force a coherent overlap for finite-action pulses, even with continuous frequencies. [Checking channels separately](RayGeometry/probe.md) fails. |
+| Simplicity | The sheet explains how time smoothing, energy and distance fit together. Once a coherent source is given, conventional optics is shorter. [A static response alone](RayGeometry/ladder.md) leaves the transfer law undetermined. |
+| Measurable distinction | [Restricted clocks](RayGeometry/energyref.md), [shaped references](RayGeometry/shape.md) and [coherence at fixed totals](RayGeometry/joint.md) give different rates for different apparatus. All are predictions within quantum theory. No laboratory data or demonstrated departure. |
+| End-to-end explanation | Open. We still supply a state space, an action calibration and instrument laws. [Order consistency](RayGeometry/order.md) gives relative weights at the cost of assumptions on joint records. One lasting record, the source of the scale, separated laboratories and interacting matter remain essential questions. |
 
-**Current limit.** [A finite basis](RayGeometry/basis.md) suffices for the first excitation in an exact equal-frequency model. [Finite precision](RayGeometry/window.md) permits a source with a dead zone. The global bound on distances between preparations and the measurement rule are still premises. None of the geometry establishes a deterministic detector record.
+**Current limit.** A calibrated pulse distance predicts the result of an ideal comparison. It does not specify how the field couples to a receiver. The next test asks whether the same energy condition can also fix that exchange. Continue only if it removes an assumption or exposes a way to falsify the proposed explanation.
 
 ## Progress
 

@@ -1,6 +1,6 @@
 # From a light pulse to one energy unit
 
-[Research plan](../RESEARCH_PLAN.md) · [Detailed record](README.md) · [Full reader guide](../ONE_PULSE.md)
+[Latest assessment](../RayGeometry/route.md) · [Research plan](../RESEARCH_PLAN.md) · [Detailed record](README.md) · [Full reader guide](../ONE_PULSE.md)
 
 **The geometry explains a conditional route to the familiar quantum states of light. A complete account of quantum physics is still open.** The strongest connection is between a drawing of a pulse, the energy it can carry and a probability of finding nothing. The gap is between identifying a state mathematically and explaining why a particular detector keeps a record.
 
@@ -30,6 +30,8 @@ The last two steps require controlled output modes. The single-frequency example
 **A shorter route for a whole family.** [Note 34A](../RayGeometry/clock.md) uses one advancing clock and a speed bound on every change of waveform. If every regular input reaches its energy ceiling, even the phase between different inputs follows. This removes the need for a separate common-offset rule to get the coherent overlap. Interpreting specific port meters remains a further physical step.
 
 **What can actually be calibrated?** [One exact ensemble mean](../RayGeometry/ensemble.md) can suffice mathematically, but rare directions can defeat a finite random test. For the weaker one-unit claim, [each basis mode separately](../RayGeometry/basis.md) is enough with a global distance bound and equal frequencies. [A tiny dead zone](../RayGeometry/window.md) erases the limiting direction under imperfect calibration. A bound at intermediate strength remains, conditional on the same distance and detector assumptions.
+
+**A second route through the source.** The [energy bound on all lowering channels](../RayGeometry/budget.md) and equality of the driven minima give the overlap of two pulses without a distance assumption on every input. A [force curve by itself](../RayGeometry/ladder.md) leaves a hidden transition possible. Even an ideal overlap need not be accessible with [a limited clock](../RayGeometry/energyref.md). The [short guide](../RayGeometry/route.md) compares physical receivers for the same shifted pulse.
 
 ## The best attempt to disprove it
 
