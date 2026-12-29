@@ -2,13 +2,13 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 34B.** Screen full-support ensemble calibration, energy-constrained continuity and approximate rigidity. Can equality of one averaged energy replace pointwise saturation? Determine what a finite shortfall can hide at one target input and whether any useful bound survives at finite bandwidth. State sample costs and an explicit failure case.
+**Current assignment — Note 34C.** Screen finite calibration and tangent rigidity. For equal-frequency modes, does energy equality on just the individual basis directions plus the global distance bound force the one-unit tangent for every superposition? Test what fails at finite amplitude and what a herald would measure.
 
 ## Current assessment
 
 [From a light pulse to one energy unit](ActionScale/route.md) is the short assessment. One boundary construction gives both the [minimum distance between compatible histories](ActionScale/credit.md) and a [mean energy ceiling](ActionScale/height.md) for prepared states. The [holography program](#holography-as-a-core-geometric-question) asks what can be reconstructed from boundaries and what information a receiver can keep.
 
-| Criterion | Assessment after 34A |
+| Criterion | Assessment after 34B |
 |---|---|
 | Proof | [One clock and full local distance control](RayGeometry/clock.md) fix relative phases when every preparation reaches the ceiling. [Energy histogram](ActionScale/spectrum.md) under two speed bounds and equality of a mean. [Joint statistics](ActionScale/ports.md) require extra delay controls. [One-unit tangent](ActionScale/silence.md) for equal-frequency modes. |
 | Simplicity | The same harmonic sheet relates smoothing and energy to probability. Conventional coherent states remain shorter given the source. A [smooth counterexample](ActionScale/bend.md) blocks inference from local distances and symmetry alone. |
@@ -231,8 +231,9 @@
 | [33Y](ActionScale/boost.md) | Does observer symmetry explain the time ruler? | It selects the scalar action weighting for a quadratic ruler. Approximate comparisons can miss fine structure. |
 | [33Z](ActionScale/bend.md) | Can a perfectly calibrated local response still bend? | Yes, even with exact Doppler symmetry and a unique ground. It misses the energy ceiling. |
 | [34A](RayGeometry/clock.md) | Does the clock also determine relative phases? | A full distance bound and energy saturation across inputs force the coherent kernel. Individual histories alone fail. |
-| [34B](#from-a-wave-to-a-detector-record) | Can a mean over random preparations replace an entire calibration curve? | Next |
-| [34C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [34B](RayGeometry/ensemble.md) | Can a single ensemble mean suffice? | Yes exactly on a sphere with full support. Small average losses can hide large local failures. |
+| [34C](#from-a-wave-to-a-detector-record) | Can a finite list fix the one-unit directions? | Next |
+| [34D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -727,7 +728,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 34A.** One advancing clock replaces independently adjustable phase controls for reconstructing the state kernel. The cost is a distance bound and energy calibration on a full ball of inputs. Calabi rigidity supplies the last mathematical step. No detector outcome or scale is derived.
 
-**Next assignment, 34B.** Screen full-support ensemble calibration, energy-constrained continuity and approximate rigidity. Can equality of one averaged energy replace pointwise saturation? Determine what a finite shortfall can hide at one target input and whether any useful bound survives at finite bandwidth. State sample costs and an explicit failure case.
+**One hundred and sixty-third decision, 29 December 2026.** [34B](RayGeometry/ensemble.md) pushes exact saturation from a sphere to all interior shapes. A 32-mode clip can miss a million random checks with probability .999534.
+
+**Simplicity check after 34B.** One exact average replaces pointwise equality. Its precision cost rises rapidly with the number of modes, and the full distance premise remains. For a specific failure the direct comparison is shorter.
+
+**Next assignment, 34C.** Screen finite calibration and tangent rigidity. For equal-frequency modes, does energy equality on just the individual basis directions plus the global distance bound force the one-unit tangent for every superposition? Test what fails at finite amplitude and what a herald would measure.
 
 ## Define what light could minimize
 
@@ -1252,6 +1257,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[33Z · A smooth counterexample](ActionScale/bend.md)** A nonlinear preparation can have every infinitesimal distance and affine symmetry right. It still loses energy and changes the vacuum probability.
 
 **[34A · One clock and every shape](RayGeometry/clock.md)** A bound across waveform changes makes phase transport rigid. A phase twist defeats tests confined to one history at a time.
+
+**[34B · One exact average](RayGeometry/ensemble.md)** Smoothing makes the sphere sufficient for a mathematical identity. Rare failures make this an expensive way to check a particular pulse.
 
 ## Decide what survives
 

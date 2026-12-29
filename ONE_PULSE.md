@@ -625,6 +625,10 @@ Distances can stay the same while a triangle's phase changes. Under a particular
 
 [Slide one drawing while changing its shape](RayGeometry/clock.md). At the energy ceiling, a pure time shift already reaches the speed limit. Taking both signs of a small additional change reveals how it lines up with the clock. Smoothing the drawings until both become silence gives a common phase reference. If the speed bound applies across shapes, this fixes the whole interference rule for coherent inputs.
 
+## 83. Aim the test at one pulse
+
+[One exact average](RayGeometry/ensemble.md) can certify a whole family if every direction has a chance and every error has the same sign. In practice a source can cap the first mode while leaving every other mode alone. The chance of finding the cap by random tests falls exponentially. A direct check on the first mode is far more informative about this fault.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

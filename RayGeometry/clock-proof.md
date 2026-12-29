@@ -26,7 +26,7 @@ This is a conditional characterization within ray quantum mechanics. It does not
 
 ## 2. Fix the gauge through smoothing
 
-Take $x\in\operatorname{Dom} A$. Since $S_u x\to0$ in norm and (1) in the assumptions bounds both local speeds by $\|AS_u x\|$, [33U §§1–3](../ActionScale/height-proof.md#3-proof-including-regularity) applies along this orbit. Its proof uses only the spectral identities for $A$, which also hold here. In particular
+Take $x\in\operatorname{Dom} A$. Since $S_u x\to0$ in norm and the distance bound in assumption 1 bounds both local speeds by $\|AS_u x\|$, [33U §§1–3](../ActionScale/height-proof.md#3-proof-including-regularity) applies along this orbit. Its proof uses only the spectral identities for $A$, which also hold here. In particular
 $$
 |\langle\Omega,\psi_x\rangle|^2=e^{-\|x\|^2},\qquad
 \|(H-\langle x,Ax\rangle)\psi_x\|=\|Ax\|.

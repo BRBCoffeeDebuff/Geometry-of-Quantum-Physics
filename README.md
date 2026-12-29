@@ -4,11 +4,12 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Can one clock fix interference?](RayGeometry/clock.md) A calibrated energy equality and a distance bound across different shapes force the coherent overlap. [The short guide](ActionScale/route.md) links the time geometry to energy and a one-unit state.
+**Current finding** · [Can one average fix the whole comparison law?](RayGeometry/ensemble.md) Yes under exact clock and distance conditions, yet a source that loses half the energy for one shape can pass a million random checks. [From a light pulse to one energy unit](ActionScale/route.md) gives the underlying picture.
 
 | Read the clock and ray studies | What to look for |
 |---|---|
 | [34A · Does the clock also determine relative phases?](RayGeometry/clock.md) | A full distance bound and energy saturation across inputs force the coherent kernel. Individual histories alone fail. |
+| [34B · Can a single ensemble mean suffice?](RayGeometry/ensemble.md) | Yes exactly on a sphere with full support. Small average losses can hide large local failures. |
 
 | Read the action scale studies | What to look for |
 |---|---|
