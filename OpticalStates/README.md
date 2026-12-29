@@ -96,3 +96,11 @@ Run emission.py and emission_plot.py as in [Replay](#replay). Absolute tolerance
 [Proof](minimum-proof.md) starts from Aolita et al. Eq. 8 and derives a gain-based bound. [Tests](minimum-check.md), [matrix cutoff](minimum-mesh.csv), [ladder isometry](minimum-ladder.csv), [coherent field check](minimum-field.csv). [Primary count test](minimum-test.csv) uses 13,639 gates at .002 bias and .01 directional risk. Next ask where the common probability geometry comes from.
 
 Run minimum.py and minimum_plot.py as in [Replay](#replay). Absolute tolerance $10^{-9}$ on converged checks. Fifty-seven tables and ten figures replayed byte for byte.
+
+## 36K · Can a physical comparison replace two assumptions about the geometry of probabilities?
+
+29 December 2026 UTC · [Source 3a1fa78](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3a1fa783e2e16fb51914af3311a18507ffb0d28b) · [Frozen comparison 6dc39db](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/6dc39dbc67279a388699cbb090c20cf3306ec4ec) · [Closest result and search log](parity-protocol.md) · [Finding, derivation and test](parity.md) · [Data](parity-data.csv) · [Solver](parity.py) · [Plot](parity_plot.py)
+
+[Proof](parity-proof.md) reverses the setting of the known exchange measurement in Eq. 8 of the [two-copy study](https://arxiv.org/pdf/2211.12992#page=2). [Checks](parity-check.md), [quadrature](parity-mesh.csv), [signed control](parity-signed.csv), [loss and cutoff](parity-counts.csv), [separate readings](parity-cats.csv), [refinement](parity-refine.csv). [Primary comparison](parity-test.csv) uses 189 launches at .002 bias and .01 directional risk. Next test closure under additional circuits.
+
+Run parity.py and parity_plot.py as in [Replay](#replay). Absolute tolerance $10^{-8}$ for converged checks. Sixty-four tables and eleven figures replayed byte for byte.

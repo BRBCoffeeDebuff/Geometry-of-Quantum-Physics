@@ -869,6 +869,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Stretch one quadrature](OpticalStates/minimum.md). Exactly the least noise implies a whole distribution of empty, two-photon and higher even readings. At finite precision the output on a different input can be completely wrong. An independent energy budget matters.
 
+## 144. Can two ordinary histograms force a single geometric map?
+
+[Compare two pulses](OpticalStates/parity.md). One experiment records the distance between their wave readings. The other mixes the pulses and counts. If the histograms agree under a precise calibration then the odd–even averages fit on one geometric map. A dot product can still be negative.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

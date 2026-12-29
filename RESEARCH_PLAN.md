@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 36K.** Return to the shared probability geometry. Screen whether one physical comparison with balanced interference, a signed odd–even count and coherent reference readings can force both a common Gram space and accessibility. Check what count structure that assumes, whether calibration with loss suffices and how finite errors affect the inference.
+**Current assignment — Note 36L.** Screen whether single-output radial calibration, independent sources and passive optical circuits already force positivity of every inferred state without postulating that parity is a match. Try to remove both the signed comparison and the shared map as premises. Test how little calibrated counting and how many auxiliary sources this needs. Keep physical readout distinct from identification of a state.
 
 ## Current assessment
 
@@ -294,8 +294,9 @@
 | [36H](OpticalStates/clock.md) | Does the time boundary select the action distance used in matching? | Independent balanced comparisons plus time shifts and one disk symmetry fix the action law up to scale. General clock changes fail. |
 | [36I](OpticalStates/emission.md) | Can a device physically implement a general clock change without emitting into vacuum? | A frequency reversal forces a mean cost on vacuum in quantum mechanics. Rare gain breaks a universal click-rate inference. |
 | [36J](OpticalStates/minimum.md) | Can approaching the least emission fix the record distribution? | Two gains and minimum emission force a squeezed vacuum. Exact mean fields then fix the device. At every positive tolerance a two-photon test can fail completely. |
-| [36K](#from-a-wave-to-a-detector-record) | Can a physical comparison replace two assumptions about the geometry of probabilities? | Next |
-| [36L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [36K](OpticalStates/parity.md) | Can a physical comparison replace two assumptions about the geometry of probabilities? | A calibrated radial histogram forces signed interference averages onto one map visible to waves. Valid histograms can still give a negative comparison. |
+| [36L](#from-a-wave-to-a-detector-record) | Can ordinary output probabilities force the missing positivity without identifying parity with a match? | Next |
+| [36M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1034,7 +1035,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 36J.** The ladder proof is short. It lives inside a quantum description with supplied field and number operators. The state certificate is useful even when the apparatus is unknown. It widens no claim about the origin of the probability rule.
 
-**Next assignment, 36K.** Return to the shared probability geometry. Screen whether one physical comparison with balanced interference, a signed odd–even count and coherent reference readings can force both a common Gram space and accessibility. Check what count structure that assumes, whether calibration with loss suffices and how finite errors affect the inference.
+**Two hundred and twenty-fourth decision, 29 December 2026.** [36K](OpticalStates/parity.md) obtains the real Gram representation and dense wave span of balanced parity comparisons from a radial gamma mixture law. Signed values can be negative. This exposes the remaining identification of an overlap with an actual match. The inverse from wave readings alone is not uniformly stable.
+
+**Simplicity check after 36K.** The map follows from a testable distributional relation. This spends a count model and a calibration on every pair. Conventional quantum mechanics gives the parity identity by swapping two inputs. The reciprocal argument clarifies assumptions but is longer.
+
+**Next assignment, 36L.** Screen whether single-output radial calibration, independent sources and passive optical circuits already force positivity of every inferred state without postulating that parity is a match. Try to remove both the signed comparison and the shared map as premises. Test how little calibrated counting and how many auxiliary sources this needs. Keep physical readout distinct from identification of a state.
 
 ## Define what light could minimize
 
@@ -1681,6 +1686,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[36I · Change the clock with the source switched off](OpticalStates/emission.md)** A time distortion that mixes opposite phase rotations costs photons even with empty input in a quantum device. Equal field responses can conceal rare, arbitrarily bright bursts.
 
 **[36J · When the least emission fixes the state](OpticalStates/minimum.md)** The two gains and the minimum noise pin down a squeezed vacuum. Testing a whole device is harder. Even an arbitrarily small excess permits complete failure on two photons unless other constraints intervene.
+
+**[36K · Can two ordinary histograms force a single geometric map?](OpticalStates/parity.md)** Yes for the signed comparisons under a specific radial calibration. The map is visible to waves. A negative comparison shows why identifying it with a probability still requires evidence.
 
 ## Decide what survives
 
