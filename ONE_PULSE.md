@@ -1069,6 +1069,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Require the same blank rate on empty trials](OpticalStates/anchor.md). The best worst-case error for the unit arch is 23.52 percentage points with exact access to the mean, and between 27.11 and 28.70 with one quantum measurement. Reinforcing an unseen wave and randomly flipping the total sign exposes the difference.
 
+## 194. Two times on one beam
+
+[Two windows on one field](OpticalStates/windows.md) can be read together and still fluctuate together. Draw their weights on a boundary and fill the interior as smoothly as possible. The boundaries occupied by the weights are disjoint, yet the interior slopes overlap. Their angle predicts a correlation given the usual vacuum normalization.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
