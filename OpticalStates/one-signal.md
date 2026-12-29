@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 40O in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 40P in brief.
 
 ## The shortest route through the latest results
 
@@ -209,6 +209,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## The two edges of the energy map
 
 [See the calculation](fraction.md). Record what escaped on one axis and what stayed on the other. Exact 40% payment is a line of zero area. Complete payment can leave a genuine empty state. A common label for both outputs changes this argument.
+
+## A fixed clock exposes a tradeoff
+
+[See the calculation](pairtime.md). A narrow range of splits blurs the difference of arrival times. Use one stopwatch to see why a shape good for one color can be worse at another.
 
 ## Take stock
 

@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 40P.** Screen a finite test replacing exact probabilities by a tradeoff between the precision of a partial share and closeness in time of the two output signals. Check sharp bounds, positive frequencies, broadband input and all omitted events.
+**Current assignment — Note 40Q.** Screen whether the harmonic filling used in the action geometry also measures the mean absolute separation of these arrivals. Check tails, sharp bounds and finite observation times.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 40O](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 40P](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 40O |
+| Criterion | Assessment after 40P |
 |---|---|
-| Proof | [Exact fractions](OpticalStates/fraction-proof.md) strictly between zero and one have zero mass for separate output energy spaces and an atomless total. Whole transfer to a continuum is possible. |
-| Simplicity | One picture separates a fixed mean from a fixed share in each run. A shared output label changes the result. |
-| Measurable distinction | [Ratio measurements](OpticalStates/fraction-check.md) can reject a specified share. Any finite tolerance can also be met by a sufficiently narrow ordinary wave. No experiment was conducted. |
+| Proof | [Exact bounds](OpticalStates/pairtime-proof.md) distinguish one common amplitude from retuning it across two bands at a fixed clock. |
+| Simplicity | At fixed total frequency, varying the share is what lets the wave localize a relative delay. |
+| Measurable distinction | [A proposed test](OpticalStates/pairtime-check.md) separates 66.86% and 68.82% for ideal waves. A 3% pair loss can hide the gap. No experiment was conducted. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Scale symmetry allows a continuous range of partial deposits. A reason for discreteness, the input action and the formation of a record remain open.
+**Current limit.** The external clock and a particular two-output readout are inputs.
 
 ## Progress
 
@@ -403,8 +403,9 @@
 | [40M](OpticalStates/scaled.md) | Can two histories cancel the wave exactly? | Waiting before or after scaling can give every wave component the same angle. A clock reveals itself only if the routes give it different active durations. |
 | [40N](OpticalStates/charge.md) | Can the free wave’s symmetry survive a fixed payment? | Conserving total energy while scaling only the light rules out a transfer to a fixed detector if the complete operation respects that scale. Equal detector rates alone miss it. |
 | [40O](OpticalStates/fraction.md) | Can every color divide exactly 60 / 40? | With separate energy spaces and no total-energy atoms, only zero and one can carry exact fractions with positive probability. A continuous spread of shares remains allowed. |
-| [40P](#from-a-wave-to-a-detector-record) | How close in time can the two outputs be when their energy ratio is precise? | Next |
-| [40Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [40P](OpticalStates/pairtime.md) | Can two colors share a fast response? | The best common spectrum passes 66.86% of share and timing checks. Separate spectra can pass 68.82% under one fixed clock. |
+| [40Q](#from-a-wave-to-a-detector-record) | Does the best score require unbounded delays? | Next |
+| [40R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1585,7 +1586,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 40O.** A line and two axes explain why sharp partial and whole transfers differ. The familiar quantum tensor product and zero-energy states do essential work.
 
-**Next assignment, 40P.** Screen a finite test replacing exact probabilities by a tradeoff between the precision of a partial share and closeness in time of the two output signals. Check sharp bounds, positive frequencies, broadband input and all omitted events.
+**Three hundred and thirty-third decision, 29 December 2026.** [40P](OpticalStates/pairtime.md) bounds the cost of using one share amplitude at two colors. Rescaling the clock cancels the gap. Ordinary Fourier propagation gives both scores.
+
+**Simplicity check after 40P.** The direction along fixed total frequency gives a simple picture of relative time. Conventional Fourier propagation gives identical scores.
+
+**Next assignment, 40Q.** Screen whether the harmonic filling used in the action geometry also measures the mean absolute separation of these arrivals. Check tails, sharp bounds and finite observation times.
 
 ## Define what light could minimize
 
@@ -2454,6 +2459,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[40N · A fixed payment breaks the light’s scale symmetry](OpticalStates/charge.md)** Two orders can give 70% excitation in both cases while the outgoing light distinguishes every paid run. A separate reservoir can restore the symmetry of the measured rates.
 
 **[40O · The two edges of the energy map](OpticalStates/fraction.md)** An exact interior share is a line of zero area in two continuous energy coordinates. Empty states give the two axes their own probability.
+
+**[40P · A fixed clock exposes a tradeoff](OpticalStates/pairtime.md)** One fixed clock gives a 1.97 percentage point advantage to retuning the wave with color. Rescaling the clock erases the gap.
 
 ## Decide what survives
 

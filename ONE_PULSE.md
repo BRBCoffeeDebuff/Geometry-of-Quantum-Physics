@@ -1305,6 +1305,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The two edges of the energy map](OpticalStates/fraction.md) · Record what escaped on one axis and what stayed on the other. Exact 40% payment is a line of zero area. Complete payment can leave a genuine empty state. A common label for both outputs changes this argument.
 
+## 253. A fixed clock exposes a tradeoff
+
+[A fixed clock exposes a tradeoff](OpticalStates/pairtime.md) · A narrow range of splits blurs the difference of arrival times. Use one stopwatch to see why a shape good for one color can be worse at another.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
