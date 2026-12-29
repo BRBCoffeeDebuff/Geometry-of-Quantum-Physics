@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 42D.** Screen the worst-case response of one resonator over all possible settings. Can a different scan improve the inverse-cube scaling? Test opposite frequencies and separated arrival times together before optimizing the settings.
+**Current assignment — Note 42E.** Screen independent phase space windows and two-chamber photon correlations. Test whether a balanced split and independent static storage can improve the inverse cube to an inverse square. Compare with multimode collection before adding control complexity.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 42C](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 42D](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 42C |
+| Criterion | Assessment after 42D |
 |---|---|
-| Proof | [Explicit lower bound](OpticalStates/spread-proof.md) on double storage from marginal second moments. |
-| Simplicity | A finite scan is possible. Its score floor is far smaller than with a direct broadband splitter. |
-| Measurable distinction | [Binary comparison](OpticalStates/spread-check.md) gives sufficient counts of 233 million versus 282 under strict calibration, within ordinary optics. |
+| Proof | [Sharp inverse cube](OpticalStates/earlychirp-proof.md) for same-mode storage, including a pure positive-frequency example. |
+| Simplicity | Retuning cannot change the worst-case exponent. Active controls during one launch are outside this proof. |
+| Measurable distinction | [Fixed case](OpticalStates/earlychirp-check.md) falls inside calibration error. The bound describes ordinary wave capture. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The bound needs independent limits on missed tails and assumes number sectors. It does not set an action unit.
+**Current limit.** A receiver constraint gives no new propagation law or unit of action.
 
 ## Progress
 
@@ -443,8 +443,9 @@
 | [42A](OpticalStates/pairblind.md) | Do all one-chamber counts certify exactly one excitation? | Only under extra restrictions. A three-shape source of single photons and a source emitting vacuum or pairs can give the same complete stored count laws. A broadband coincidence separates them. |
 | [42B](OpticalStates/randtime.md) | Can a moving deadline expose every hidden pair? | Any finite list can miss pairs. Independently varying time and pitch over intervals suffices for exact exclusion by a zero double rate. The specified finite test fails. |
 | [42C](OpticalStates/spread.md) | Can a measured pulse duration and bandwidth give a usable lower bound on pair detection? | Registered second moments give an explicit floor proportional asymptotically to the inverse cube of their product. The direct splitter gives a much stronger guarantee. |
-| [42D](#from-a-wave-to-a-detector-record) | Is the cubic penalty intrinsic to one chamber? | Next |
-| [42E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [42D](OpticalStates/earlychirp.md) | Is the cubic penalty intrinsic to one chamber? | Yes for worst-case simultaneous pair storage in one static resonator. An early chirp defeats every setting to this order even with known pure input. |
+| [42E](#from-a-wave-to-a-detector-record) | What does a second independent chamber buy? | Next |
+| [42F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1790,7 +1791,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 42C.** A positive integral controls a finite receiver despite interference. Counting the whole pulse needs only the temporal bound here.
 
-**Next assignment, 42D.** Screen the worst-case response of one resonator over all possible settings. Can a different scan improve the inverse-cube scaling? Test opposite frequencies and separated arrival times together before optimizing the settings.
+**Three hundred and seventy-third decision, 29 December 2026.** [42D](OpticalStates/earlychirp.md) matches the lower power by a positive-frequency construction and retains the failed score comparison.
+
+**Simplicity check after 42D.** A timing gap and a pitch sweep suffice. The loss comes from a single static response, even if the incident wave is known.
+
+**Next assignment, 42E.** Screen independent phase space windows and two-chamber photon correlations. Test whether a balanced split and independent static storage can improve the inverse cube to an inverse square. Compare with multimode collection before adding control complexity.
 
 ## Define what light could minimize
 
@@ -2739,6 +2744,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[42B · Why a moving clock can expose a hidden pair](OpticalStates/randtime.md)** Randomizing the actual gate can remove an exact ambiguity. The calibrated broadband test remains simpler for these sources.
 
 **[42C · A floor from duration and bandwidth](OpticalStates/spread.md)** Both second moments give a floor. A direct splitter has much better sensitivity in the promised experiment.
+
+**[42D · A sweep before a steady note](OpticalStates/earlychirp.md)** An early chirp produces a worst-case pair that no single static chamber can capture with better asymptotic power.
 
 ## Decide what survives
 

@@ -1465,6 +1465,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A floor from duration and bandwidth](OpticalStates/spread.md) · A known time window and bandwidth give a detection guarantee. A direct splitter requires far fewer launches for the same decision.
 
+## 293. A sweep before a steady note
+
+[A sweep before a steady note](OpticalStates/earlychirp.md) · The chamber has to remember the early swept note while capturing the later lower note. No static pitch does both efficiently for every input.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

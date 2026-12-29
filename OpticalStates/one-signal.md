@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 42C in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 42D in brief.
 
 For the distinction between a pulse shape and an amount of light, see [What can a recording of light tell us?](shape-and-number.md).
 
@@ -426,6 +426,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## A floor from duration and bandwidth
 
 [See the calculation](spread.md). A known time window and bandwidth give a detection guarantee. A direct splitter requires far fewer launches for the same decision.
+
+## A sweep before a steady note
+
+[See the calculation](earlychirp.md). The chamber has to remember the early swept note while capturing the later lower note. No static pitch does both efficiently for every input.
 
 ## Take stock
 
