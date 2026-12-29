@@ -128,3 +128,11 @@ Run local.py and local_plot.py with weak.py available as in [Replay](#replay). [
 [Proof](ramp-proof.md) uses Ito–Dechant Appendix A to extract the complete scalar law, with a bounded exponential error estimate. One common change permits [invisible correlations](ramp-joint.csv). A box of separate controls suffices. [Comparator](ramp-controls.csv) and [test](ramp-test.csv) use 1,029 attempts, .003 bias and .01 directional risk, conditional on path calibration. Next reduce the number of controls.
 
 Run ramp.py and ramp_plot.py as in [Replay](#replay). Deterministic [step refinement](ramp-steps.csv) and mode cutoff tests to $10^{-9}$, [mean errors](ramp-near.csv) and [plot samples](ramp-curve.csv).
+
+## 35O · How many timed comparisons fix a joint energy law?
+
+29 December 2026 UTC · [Source e83915a](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e83915a9f0c3c059f554e0396ad8d54bd03ccef6) · [Frozen comparison 2689bbb](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/2689bbbd2e4492192e2b293f1643adad02793ca9) · [Closest result and search log](paths-protocol.md) · [Finding, derivation and test](paths.md) · [Data](paths-data.csv) · [Solver](paths.py) · [Plot](paths_plot.py)
+
+[Proof and scope](paths-proof.md) use Tanguy et al. Theorems 1–3 and the quantitative Heppes Proposition 2.3. Distinct laws matching all projections can agree with the full control conditions. [Test](paths-test.csv) uses 35,978 launches, .002 bias and .01 risk. [Resolution](paths-gaps.csv) and [swap counterexamples](paths-swaps.csv). Next remove the supplied unit.
+
+Run paths.py and paths_plot.py with ramp.py available as in [Replay](#replay). Independent displaced modes, cutoffs to 64 and [full tilted responses](paths-tilt.csv). Halving the final derivative step to .000005 gave error below $10^{-9}$.

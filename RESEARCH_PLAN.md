@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 35O.** Screen whether a few weighted smoothing and delay paths through a single operating point can force the full joint energy law without an input count model. Test the minimum number of paths for two and then more receivers. Include rational approximations, line resolution and counterexamples. Compare 33W and 34I.
+**Current assignment — Note 35P.** Screen whether the geometric noise and sensitivity argument can infer an action scale using independently calibrated energy readings and wave changes, with no prespecified unit or generator identification. Seek a scale-free criterion across several frequencies. Distinguish variation along one ray from transverse measurements and conservation from efficiency.
 
 ## Current assessment
 
@@ -272,8 +272,9 @@
 | [35L](OutcomeGeometry/curvature.md) | Can the same time geometry predict both count and energy fluctuations? | Two local upper bounds and mean calibration force equal-unit statistics with interchangeable cells. A clock can miss unequal detector payouts. |
 | [35M](OutcomeGeometry/local.md) | Are interchangeable cells necessary for integer energy readings? | No. Cellwise blank and variance bounds force integer amounts and individual means under fine physical subdivision. Higher correlations remain free. |
 | [35N](OutcomeGeometry/ramp.md) | Can an amplitude path from vacuum reach a sure single unit? | No under the same speed and variance bounds. Saturating one endpoint mean forces a Poisson total and permits at most 36.79% singles. |
-| [35O](#from-a-wave-to-a-detector-record) | How many timed comparisons fix a joint energy law? | Next |
-| [35P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [35O](OutcomeGeometry/paths.md) | How many timed comparisons fix a joint energy law? | For d outputs, d+1 weighted paths suffice and are necessary for these tests on arbitrary nonnegative readings. Finite rational choices can hide correlations. |
+| [35P](#from-a-wave-to-a-detector-record) | Can independent sensitivity and fluctuation measurements determine a common action scale? | Next |
+| [35Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -924,7 +925,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 35N.** The statistics of the readings suffice, without a supplied state vector or integer ladder. The speed and variance ceilings must hold along an entire path. This removes the deterministic launch from the simplest brightness model and leaves the one-event problem open.
 
-**Next assignment, 35O.** Screen whether a few weighted smoothing and delay paths through a single operating point can force the full joint energy law without an input count model. Test the minimum number of paths for two and then more receivers. Include rational approximations, line resolution and counterexamples. Compare 33W and 34I.
+**Two hundred and second decision, 29 December 2026.** [35O](OutcomeGeometry/paths.md) combines distributional speed equality with established projection tomography. Two single-arm controls and one with unequal incommensurate rates fix a two-arm product law. Matching false projections extend along entire paths. Exact separation requires ideal precision.
+
+**Simplicity check after 35O.** The time coordinate reduces the number of paths, but each still requires a continuum of preparations. At finite resolution a direct joint energy histogram is preferable when both meters are available. The inferred product law concerns energies alone.
+
+**Next assignment, 35P.** Screen whether the geometric noise and sensitivity argument can infer an action scale using independently calibrated energy readings and wave changes, with no prespecified unit or generator identification. Seek a scale-free criterion across several frequencies. Distinguish variation along one ray from transverse measurements and conservation from efficiency.
 
 ## Define what light could minimize
 
@@ -1527,6 +1532,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[35M · Remove the symmetry between detectors](OutcomeGeometry/local.md)** Local blank and clock bounds suffice for whole amounts and their means under subdivision. One fixed unit gives one recipient. Three marks can retain hidden correlations.
 
 **[35N · Turn up a pulse from silence](OutcomeGeometry/ramp.md)** A single amplitude change under the two speed and noise limits cannot guarantee one unit. The strongest single rate at saturation is about 37%.
+
+**[35O · Time two controls differently](OutcomeGeometry/paths.md)** Two separate paths and one mixed rate can fix the joint distribution. Equal rates can hide a change even when both single-arm histograms and the total agree.
 
 ## Decide what survives
 

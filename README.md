@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · Can the shape of a pulse explain a detector reading?](OutcomeGeometry/route.md)** · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Turn up a pulse from silence](OutcomeGeometry/ramp.md) A single amplitude change under the two speed and noise limits cannot guarantee one unit. The strongest single rate at saturation is about 37%.
+**Current finding** · [Time two controls differently](OutcomeGeometry/paths.md) Two separate paths and one mixed rate can fix the joint distribution. Equal rates can hide a change even when both single-arm histograms and the total agree.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -22,6 +22,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [35L · Can the same time geometry predict both count and energy fluctuations?](OutcomeGeometry/curvature.md) | Two local upper bounds and mean calibration force equal-unit statistics with interchangeable cells. A clock can miss unequal detector payouts. |
 | [35M · Are interchangeable cells necessary for integer energy readings?](OutcomeGeometry/local.md) | No. Cellwise blank and variance bounds force integer amounts and individual means under fine physical subdivision. Higher correlations remain free. |
 | [35N · Can an amplitude path from vacuum reach a sure single unit?](OutcomeGeometry/ramp.md) | No under the same speed and variance bounds. Saturating one endpoint mean forces a Poisson total and permits at most 36.79% singles. |
+| [35O · How many timed comparisons fix a joint energy law?](OutcomeGeometry/paths.md) | For d outputs, d+1 weighted paths suffice and are necessary for these tests on arbitrary nonnegative readings. Finite rational choices can hide correlations. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

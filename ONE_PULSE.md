@@ -781,6 +781,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Turn up the input from vacuum](OutcomeGeometry/ramp.md) with a calibrated amplitude knob. When the readings reach the wave mean while obeying both geometric limits they follow the ordinary Poisson law. At mean one the chance of one is only 36.79%. The guaranteed input used to explain a single recipient needs an additional preparation procedure.
 
+## 122. Time two controls differently
+
+[Change the two outputs at different rates](OutcomeGeometry/paths.md) to expose a correlation invisible to their individual energy histograms and their sum. An irrational rate ratio separates every pair of whole readings in principle. Finite instruments can only check part of this claim.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
