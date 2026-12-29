@@ -1437,6 +1437,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [What two brightness records can hide](OpticalStates/blind.md) · Two perfectly distinguishable pulses agree in every brightness bin. A receiver that compares phases can reveal the hidden sign.
 
+## 286. One resonator, one deadline
+
+[One resonator, one deadline](OpticalStates/polescan.md) · A ringing chamber tells the two signs apart. Delay both pulses and any measurement of how much has arrived becomes small.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 41W.** Screen passive one-resonance storage and the injectivity of analytic coherent-state measurements. Can a scan of frequency and linewidth at a single deadline recover a whole pulse or mixture without a shaped reference? Test stability and causality separately.
+**Current assignment — Note 41X.** Screen how many linewidths with continuous pitch scans suffice at bounded mixture rank. Compare pure-state phase retrieval on two parallel lines, finite-rank extensions and exact indistinguishable mixtures.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 41V](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 41W](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 41V |
+| Criterion | Assessment after 41W |
 |---|---|
-| Proof | [Exact ambiguity](OpticalStates/blind-proof.md) at maximal trace distance and its repair in the first three Laguerre modes. |
-| Simplicity | Five frequency bins, four time bins and one phase projection suffice for any three-mode mixture. The receiver design still needs the modes. |
-| Measurable distinction | [Quarter-turn comparison](OpticalStates/blind-check.md) separates a pure pulse from a specific mixture at 44 launches under .02 bias. Conventional quantum mechanics agrees. |
+| Proof | [Positive-frequency tomography](OpticalStates/polescan-proof.md) follows from the physical spectrum, totality and analytic diagonal recovery. |
+| Simplicity | One tunable chamber with a clock can replace several shaped comparisons. Exact reconstruction becomes unreliable for late pulses. |
+| Measurable distinction | [Storage proposal](OpticalStates/polescan-check.md) predicts 3.81% versus 37.18% at the chosen setting. Standard one-excitation propagation agrees. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A distinction between two promised sources can take far fewer observations than full reconstruction.
+**Current limit.** A scan is made on many copies. The fixed-deadline reconstruction loses any uniform sensitivity to pulses delayed far enough.
 
 ## Progress
 
@@ -436,8 +436,9 @@
 | [41T](OpticalStates/twinpower.md) | Does spectral intensity determine the preparation cost? | No. Two traveling pulses agree at every frequency but cost .58040 and .33609. A single registered reference projection suffices to resolve the cost through three Laguerre modes. |
 | [41U](OpticalStates/twogates.md) | Do two intensity histograms recover a pulse? | The spectrum and one independently registered early fraction fix the interaction cost through three pure modes. Even the entire time histogram can leave the phase ambiguous. |
 | [41V](OpticalStates/blind.md) | What does a symmetric time window determine for mixtures? | With five frequency bins the window recovers the real matrix. Even both complete histograms hide orthogonal pulses. A quarter-turn projection completes tomography with four time bins. |
-| [41W](#from-a-wave-to-a-detector-record) | Can one passive resonator see the hidden phase? | Next |
-| [41X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [41W](OpticalStates/polescan.md) | Can one passive resonator see the hidden phase? | A resonator separates the pair. An open scan over pitch and decay recovers any positive-frequency state exactly, with no uniform finite precision guarantee. |
+| [41X](#from-a-wave-to-a-detector-record) | Can finitely many linewidths ever replace a continuous scan? | Next |
+| [41Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1754,7 +1755,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 41V.** Two intensity records lose exactly one real coordinate in this family. A phase comparison supplies it.
 
-**Next assignment, 41W.** Screen passive one-resonance storage and the injectivity of analytic coherent-state measurements. Can a scan of frequency and linewidth at a single deadline recover a whole pulse or mixture without a shaped reference? Test stability and causality separately.
+**Three hundred and sixty-sixth decision, 29 December 2026.** [41W](OpticalStates/polescan.md) connects the physical spectrum and analytic diagonal theorem to a single deadline. It exhibits maximal separation hidden under any finite error by delaying both waves.
+
+**Simplicity check after 41W.** One simple resonator can replace a shaped reference in a scan, at the expense of conditioning and repeated preparations.
+
+**Next assignment, 41X.** Screen how many linewidths with continuous pitch scans suffice at bounded mixture rank. Compare pure-state phase retrieval on two parallel lines, finite-rank extensions and exact indistinguishable mixtures.
 
 ## Define what light could minimize
 
@@ -2689,6 +2694,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[41U · A clock can fix the cost](OpticalStates/twogates.md)** An early fraction resolves the cost at a known origin. Opposite phases can still give identical time and spectral intensities.
 
 **[41V · What two brightness records can hide](OpticalStates/blind.md)** An opposite quarter turn can leave both images identical even for orthogonal pulses. One phase comparison completes three-mode tomography.
+
+**[41W · One resonator, one deadline](OpticalStates/polescan.md)** A ringing chamber sees hidden phase. Exact recovery on an open scan has no uniform precision guarantee.
 
 ## Decide what survives
 
