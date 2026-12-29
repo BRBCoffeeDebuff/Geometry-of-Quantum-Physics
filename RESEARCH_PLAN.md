@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 42H.** Screen higher photon correlations and identical filters. Does varying time and pitch still detect the presence of three or more photons in one mode? Seek the minimum number of different rows and a counterexample preserving every lower occupancy.
+**Current assignment — Note 42I.** Return to the geometric premise. Screen interval relative entropy of a chiral coherent wave against vacuum and its relation to the minimum action of filling a time boundary. Does the full set of interval comparisons recover the action or even bound it above and below? Require a direct wave interference control.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 42G](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 42H](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 42G |
+| Criterion | Assessment after 42H |
 |---|---|
-| Proof | [Four-time comparison](OpticalStates/fourtimes-proof.md) gives the exact rank threshold for identifying a pair state with one labeled chamber scan. |
-| Simplicity | Three disjoint comparisons explain the first hidden mixture. Two independent rows suffice at a single time. |
-| Measurable distinction | [Two mixtures](OpticalStates/fourtimes-check.md) agree on an entire scan but separate with two filters. This is a quantum-optical prediction. |
+| Proof | [Distinct filters](OpticalStates/manyrows-proof.md) trade against stop times. One common stop needs n−1 rows to detect every n-photon input. |
+| Simplicity | Direct broadband counting wins the example. Different shaped filters are needed only when that is the receiver under study. |
+| Measurable distinction | [Even and odd lamps](OpticalStates/manyrows-check.md) predict different triple rates on direct counters. No new physical effect is predicted. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A wave image has a precise information limit. Two photons per trigger and the counting law were assumed.
+**Current limit.** These results concern records of postulated photons. Reconsider the relation between boundary geometry and the action of the wave.
 
 ## Progress
 
@@ -447,8 +447,9 @@
 | [42E](OpticalStates/twopoles.md) | What does a second independent chamber buy? | The best guaranteed order for split storage is inverse square. A signed pure wave defeats advance tuning to this order. |
 | [42F](OpticalStates/inside.md) | How much of the wave must be inside two measured windows? | The sharp threshold for uniform detection by a compact injective pair receiver is halfway from one to the optimal single-wave sum. |
 | [42G](OpticalStates/fourtimes.md) | Can a chamber image contain a whole pair state? | One labeled scan identifies every rank-two pair density against all states. Orthogonal rank-three mixtures can agree on all occupations. |
-| [42H](#from-a-wave-to-a-detector-record) | How many distinct wave comparisons are needed for more photons? | Next |
-| [42I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [42H](OpticalStates/manyrows.md) | How many distinct wave comparisons are needed for more photons? | A common stop needs n−1 rows, independent stops need the ceiling of n/2. With fewer, even every lower occupation can match. |
+| [42I](#from-a-wave-to-a-detector-record) | Do all the local energy comparisons recover the time-boundary distance? | Next |
+| [42J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1810,7 +1811,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 42G.** The four dots picture explains the rank threshold. Independent filters give the simpler complete measurement. The number rule remains an input.
 
-**Next assignment, 42H.** Screen higher photon correlations and identical filters. Does varying time and pitch still detect the presence of three or more photons in one mode? Seek the minimum number of different rows and a counterexample preserving every lower occupancy.
+**Three hundred and seventy-seventh decision, 29 December 2026.** [42H](OpticalStates/manyrows.md) derives the trade between stop times and distinct filters. One lamp sends triples while a single chamber sees the same records as a lamp that never does.
+
+**Simplicity check after 42H.** Correlations reveal what the apparatus overlooks. The earlier assumed particle ladder has done no less work.
+
+**Next assignment, 42I.** Return to the geometric premise. Screen interval relative entropy of a chiral coherent wave against vacuum and its relation to the minimum action of filling a time boundary. Does the full set of interval comparisons recover the action or even bound it above and below? Require a direct wave interference control.
 
 ## Define what light could minimize
 
@@ -2767,6 +2772,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[42F · One photon can escape](OpticalStates/inside.md)** Two finite window fractions can replace long-tail moment assumptions. One escaping photon sets a sharp threshold.
 
 **[42G · A pair image with six missing entries](OpticalStates/fourtimes.md)** Four times show why one chamber identifies every mixture of at most two pair waves and can miss a mixture of three.
+
+**[42H · The lamp that hides its triples](OpticalStates/manyrows.md)** Every setting of one chamber can miss a triple. Independently timed filters reduce the number needed to detect arbitrary higher occupations.
 
 ## Decide what survives
 

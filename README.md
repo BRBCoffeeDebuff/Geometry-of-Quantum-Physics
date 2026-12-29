@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A pair image with six missing entries](OpticalStates/fourtimes.md) Four times show why one chamber identifies every mixture of at most two pair waves and can miss a mixture of three.
+**Current finding** · [The lamp that hides its triples](OpticalStates/manyrows.md) Every setting of one chamber can miss a triple. Independently timed filters reduce the number needed to detect arbitrary higher occupations.
 
 [What can a recording of light tell us?](OpticalStates/shape-and-number.md) explains why a complete geometric image of one-particle coherence can still hide photon pairs.
 
@@ -211,6 +211,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [42E · What does a second independent chamber buy?](OpticalStates/twopoles.md) | The best guaranteed order for split storage is inverse square. A signed pure wave defeats advance tuning to this order. |
 | [42F · How much of the wave must be inside two measured windows?](OpticalStates/inside.md) | The sharp threshold for uniform detection by a compact injective pair receiver is halfway from one to the optimal single-wave sum. |
 | [42G · Can a chamber image contain a whole pair state?](OpticalStates/fourtimes.md) | One labeled scan identifies every rank-two pair density against all states. Orthogonal rank-three mixtures can agree on all occupations. |
+| [42H · How many distinct wave comparisons are needed for more photons?](OpticalStates/manyrows.md) | A common stop needs n−1 rows, independent stops need the ceiling of n/2. With fewer, even every lower occupation can match. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

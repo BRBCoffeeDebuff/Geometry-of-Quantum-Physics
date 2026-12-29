@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 42G in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 42H in brief.
 
 For the distinction between a pulse shape and an amount of light, see [What can a recording of light tell us?](shape-and-number.md).
 
@@ -442,6 +442,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## A pair image with six missing entries
 
 [See the calculation](fourtimes.md). Draw four clock marks and compare pairs of times. Three disjoint comparisons remain hidden when the two photons must enter the same chamber.
+
+## The lamp that hides its triples
+
+[See the calculation](manyrows.md). Three photons can stay invisible as a group at every setting of one chamber. Two different pitches can expose them.
 
 ## Take stock
 

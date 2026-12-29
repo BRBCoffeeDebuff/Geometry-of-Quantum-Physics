@@ -1481,6 +1481,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A pair image with six missing entries](OpticalStates/fourtimes.md) · Draw four clock marks and compare pairs of times. Three disjoint comparisons remain hidden when the two photons must enter the same chamber.
 
+## 297. The lamp that hides its triples
+
+[The lamp that hides its triples](OpticalStates/manyrows.md) · Three photons can stay invisible as a group at every setting of one chamber. Two different pitches can expose them.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
