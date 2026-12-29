@@ -10,6 +10,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 |---|---|
 | [35A · Can a pulse reveal a path and otherwise leave the wave fully recoverable?](OutcomeGeometry/silence.md) | Four weak light records can defeat perfect phase correction even without any reports. A stronger pulse permits an exact receiver. |
 | [35B · Can the same time delays and minimum distances give opposite recovery results?](OutcomeGeometry/delays.md) | Yes, even at matched first and second energy moments. Distances for every delay restore the missing phase on a positive-frequency orbit. |
+| [35C · How much phase can escape a whole interval of time distances?](OutcomeGeometry/span.md) | Equal energy leaves a cubic short-delay ambiguity. Two positive spectra differ by 4.28 milliradians at 85% of the window. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

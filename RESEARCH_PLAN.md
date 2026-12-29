@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 35C.** Screen finite intervals of distance data. Can two positive-frequency waves of the same action and energy agree on every distance up to a maximum delay yet differ in measurable phase inside that window? Seek a quantitative bound and a constructive failure case. Separate exact uniqueness and stability.
+**Current assignment — Note 35D.** Screen a local replacement for the missing tails. Can a scan of ordinary two-port energy versus delay recover the phase of the translated coherent overlap within the observed window? Check sampling, bandwidth, noise, dimensions and the failure of transferring the result to general quantum states.
 
 ## Current assessment
 
@@ -260,8 +260,9 @@
 | [34Z](RayGeometry/meter.md) | Can an actual meter support these hidden intermediate shares? | Three priors test reveal-or-silent forecasts without any phase assumption. Pairs alone can miss a shortlist. |
 | [35A](OutcomeGeometry/silence.md) | Can a pulse reveal a path and otherwise leave the wave fully recoverable? | Four weak light records can defeat perfect phase correction even without any reports. A stronger pulse permits an exact receiver. |
 | [35B](OutcomeGeometry/delays.md) | Can the same time delays and minimum distances give opposite recovery results? | Yes, even at matched first and second energy moments. Distances for every delay restore the missing phase on a positive-frequency orbit. |
-| [35C](#from-a-wave-to-a-detector-record) | How much phase can escape a whole interval of time distances? | Next |
-| [35D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [35C](OutcomeGeometry/span.md) | How much phase can escape a whole interval of time distances? | Equal energy leaves a cubic short-delay ambiguity. Two positive spectra differ by 4.28 milliradians at 85% of the window. |
+| [35D](#from-a-wave-to-a-detector-record) | Can two energy readings as a function of delay supply the missing phase? | Next |
+| [35E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -864,7 +865,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 35B.** Matching six sampled costs fails. A single signed comparison or one further distance works on this family. The full distance curve contains infinitely more data, so replacing a phase with that curve would be a poor economy without a physical reason for the curve.
 
-**Next assignment, 35C.** Screen finite intervals of distance data. Can two positive-frequency waves of the same action and energy agree on every distance up to a maximum delay yet differ in measurable phase inside that window? Seek a quantitative bound and a constructive failure case. Separate exact uniqueness and stability.
+**One hundred and ninetieth decision, 29 December 2026.** [35C](OutcomeGeometry/span.md) rules out a general exact finite-window reconstruction even at matching energy. The contrast is too small for a sensible first measurement. Band limits restore exact uniqueness with sensitivity to errors.
+
+**Simplicity check after 35C.** Infinitely many perfect distance measurements on a limited interval may still omit one needed phase. The short-delay bound is useful. A proposed experiment costing tens of millions of launches per setting is a reason to change what is measured.
+
+**Next assignment, 35D.** Screen a local replacement for the missing tails. Can a scan of ordinary two-port energy versus delay recover the phase of the translated coherent overlap within the observed window? Check sampling, bandwidth, noise, dimensions and the failure of transferring the result to general quantum states.
 
 ## Define what light could minimize
 
@@ -1443,6 +1448,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[35A · A silent light pointer](OutcomeGeometry/silence.md)** Combine the minimum action and signed phase from 34J with a wave that records which path controlled it. Perfect phase feedback can cost half the available definite reports. A joint inverse is a different operation.
 
 **[35B · Same sampled distances](OutcomeGeometry/delays.md)** Two clocks agree on all four-label distances and two energy moments. One gives 57.38% in a quarter-turn comparison and the other 50%. The signed phase follows from the full curve under the positive-frequency premise.
+
+**[35C · A whole interval](OutcomeGeometry/span.md)** Even exact distances within a finite time window can miss a phase. Matching mean energy changes the short-delay ambiguity from linear to cubic. The worked effect is too small for a first laboratory test.
 
 ## Decide what survives
 

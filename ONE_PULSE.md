@@ -733,6 +733,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Two periodic waves](OutcomeGeometry/delays.md) have equal action, mean energy and energy variance. Their three copies a third of a period apart are at precisely the same six distances from one another and silence. Yet a quarter-turn interference test gives 57.38% for one and 50% for the other. A chord has no arrow. The signed turns add in one wave and cancel in the other. One extra sample at a quarter period separates these particular clocks. With positive frequencies the distance curve over all shifts fixes the missing phase for translated copies.
 
+## 110. Fill every gap in the measured window
+
+[Two different spectra](OutcomeGeometry/span.md) give the same distances for *every* shift up to one time unit, even with exactly equal mean energy. At .85 the phases differ by 4.28 milliradians. Their plus rates differ by only .076 percentage points. Perfectly limited bandwidth changes the mathematical answer but finite precision makes continuation unreliable. The matching energy limits the short-delay phase error to cubic order. It does not remove it.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
