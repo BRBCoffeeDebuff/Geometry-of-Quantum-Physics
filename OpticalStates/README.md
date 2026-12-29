@@ -88,3 +88,11 @@ Run clock.py and clock_plot.py as in [Replay](#replay). Spectral identities with
 [Proof](emission-proof.md) uses the negative-frequency integral of Dodonov Eqs. 22–25 and projection in Kouznetsov et al. Eqs. 5, 8–9. [Instrument](emission-check.md), [frequency and time grids](emission-mesh.csv), [modes](emission-modes.csv), [rare operation](emission-rare.csv), [separate one-mode solution](emission-verify.csv). [Gate test](emission-test.csv) uses 9,845 launches at .002 bias and .01 directional risk. Next examine saturation.
 
 Run emission.py and emission_plot.py as in [Replay](#replay). Absolute tolerances $10^{-8}$ on converged tests. Fifty-two tables and nine figures replayed byte for byte.
+
+## 36J · Can approaching the least emission fix the record distribution?
+
+29 December 2026 UTC · [Source 79a2246](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/79a2246b505f7d8f0a65e58e8c3c198142f32c6a) · [Frozen comparison 5ea5ff2](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5ea5ff2d427faae76dc5e5714676941878107576) · [Closest result and search log](minimum-protocol.md) · [Finding, derivation and test](minimum.md) · [Data](minimum-data.csv) · [Solver](minimum.py) · [Plot](minimum_plot.py)
+
+[Proof](minimum-proof.md) starts from Aolita et al. Eq. 8 and derives a gain-based bound. [Tests](minimum-check.md), [matrix cutoff](minimum-mesh.csv), [ladder isometry](minimum-ladder.csv), [coherent field check](minimum-field.csv). [Primary count test](minimum-test.csv) uses 13,639 gates at .002 bias and .01 directional risk. Next ask where the common probability geometry comes from.
+
+Run minimum.py and minimum_plot.py as in [Replay](#replay). Absolute tolerance $10^{-9}$ on converged checks. Fifty-seven tables and ten figures replayed byte for byte.

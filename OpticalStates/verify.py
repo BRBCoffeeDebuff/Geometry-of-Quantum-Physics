@@ -32,7 +32,8 @@ def main():
                        "match.py", "match_plot.py",
                        "bypass.py", "bypass_plot.py",
                        "clock.py", "clock_plot.py",
-                       "emission.py", "emission_plot.py"):
+                       "emission.py", "emission_plot.py",
+                       "minimum.py", "minimum_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

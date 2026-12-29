@@ -865,6 +865,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Switch off the light but leave the clock running](OpticalStates/emission.md). A driven quantum apparatus can emit in pairs even on vacuum. Two simple waveform distortions tell us a lower bound on the mean. Rare high gain can put much more light into much fewer launches, so the mean alone gives no click frequency.
 
+## 143. When the least emission fixes the state
+
+[Stretch one quadrature](OpticalStates/minimum.md). Exactly the least noise implies a whole distribution of empty, two-photon and higher even readings. At finite precision the output on a different input can be completely wrong. An independent energy budget matters.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

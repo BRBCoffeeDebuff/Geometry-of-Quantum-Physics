@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · A probability rule for superpositions](OpticalStates/rays.md)** · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Change the clock with the source switched off](OpticalStates/emission.md) A time distortion that mixes opposite phase rotations costs photons even with empty input in a quantum device. Equal field responses can conceal rare, arbitrarily bright bursts.
+**Current finding** · [When the least emission fixes the state](OpticalStates/minimum.md) The two gains and the minimum noise pin down a squeezed vacuum. Testing a whole device is harder. Even an arbitrarily small excess permits complete failure on two photons unless other constraints intervene.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -43,6 +43,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [36G · Can selective use of a bypass make a reference affordable?](OpticalStates/bypass.md) | Random use of balanced paths gives the optimum when each frequency loses its phase separately. A common time shift allows a cheaper example. |
 | [36H · Does the time boundary select the action distance used in matching?](OpticalStates/clock.md) | Independent balanced comparisons plus time shifts and one disk symmetry fix the action law up to scale. General clock changes fail. |
 | [36I · Can a device physically implement a general clock change without emitting into vacuum?](OpticalStates/emission.md) | A frequency reversal forces a mean cost on vacuum in quantum mechanics. Rare gain breaks a universal click-rate inference. |
+| [36J · Can approaching the least emission fix the record distribution?](OpticalStates/minimum.md) | Two gains and minimum emission force a squeezed vacuum. Exact mean fields then fix the device. At every positive tolerance a two-photon test can fail completely. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

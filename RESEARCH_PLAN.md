@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 36J.** Screen whether near equality at the vacuum mean minimum certifies the output state and its click law, without assuming Gaussian dynamics. Try a single squeezed mode, imperfect gain, hidden sectors, and the cost of finite calibration. Distinguish state certification from process identification.
+**Current assignment — Note 36K.** Return to the shared probability geometry. Screen whether one physical comparison with balanced interference, a signed odd–even count and coherent reference readings can force both a common Gram space and accessibility. Check what count structure that assumes, whether calibration with loss suffices and how finite errors affect the inference.
 
 ## Current assessment
 
@@ -293,8 +293,9 @@
 | [36G](OpticalStates/bypass.md) | Can selective use of a bypass make a reference affordable? | Random use of balanced paths gives the optimum when each frequency loses its phase separately. A common time shift allows a cheaper example. |
 | [36H](OpticalStates/clock.md) | Does the time boundary select the action distance used in matching? | Independent balanced comparisons plus time shifts and one disk symmetry fix the action law up to scale. General clock changes fail. |
 | [36I](OpticalStates/emission.md) | Can a device physically implement a general clock change without emitting into vacuum? | A frequency reversal forces a mean cost on vacuum in quantum mechanics. Rare gain breaks a universal click-rate inference. |
-| [36J](#from-a-wave-to-a-detector-record) | Can approaching the least emission fix the record distribution? | Next |
-| [36K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [36J](OpticalStates/minimum.md) | Can approaching the least emission fix the record distribution? | Two gains and minimum emission force a squeezed vacuum. Exact mean fields then fix the device. At every positive tolerance a two-photon test can fail completely. |
+| [36K](#from-a-wave-to-a-detector-record) | Can a physical comparison replace two assumptions about the geometry of probabilities? | Next |
+| [36L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1029,7 +1030,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 36I.** The two real histories make a familiar quantum effect easier to diagnose. Conventional frequency conversion already predicts it. The geometric argument borrows quantum field kinematics and does not determine which individual gate lights.
 
-**Next assignment, 36J.** Screen whether near equality at the vacuum mean minimum certifies the output state and its click law, without assuming Gaussian dynamics. Try a single squeezed mode, imperfect gain, hidden sectors, and the cost of finite calibration. Distinguish state certification from process identification.
+**Two hundred and twenty-third decision, 29 December 2026.** [36J](OpticalStates/minimum.md) uses the known Gaussian fidelity witness with a bound from two transition amplitudes. A ladder induction extends exact equality to every input if all coherent means are known. A four-flag isometry defeats any uniform stability claim without output bounds. Calibrating output occupation restores convergence.
+
+**Simplicity check after 36J.** The ladder proof is short. It lives inside a quantum description with supplied field and number operators. The state certificate is useful even when the apparatus is unknown. It widens no claim about the origin of the probability rule.
+
+**Next assignment, 36K.** Return to the shared probability geometry. Screen whether one physical comparison with balanced interference, a signed odd–even count and coherent reference readings can force both a common Gram space and accessibility. Check what count structure that assumes, whether calibration with loss suffices and how finite errors affect the inference.
 
 ## Define what light could minimize
 
@@ -1674,6 +1679,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[36H · Use one clock change to weigh every harmonic](OpticalStates/clock.md)** A balanced mixer forces a squared distance. Time shifts and a single disk symmetry fix it to the minimum action, up to calibration. An ordinary ripple in the clock breaks that symmetry.
 
 **[36I · Change the clock with the source switched off](OpticalStates/emission.md)** A time distortion that mixes opposite phase rotations costs photons even with empty input in a quantum device. Equal field responses can conceal rare, arbitrarily bright bursts.
+
+**[36J · When the least emission fixes the state](OpticalStates/minimum.md)** The two gains and the minimum noise pin down a squeezed vacuum. Testing a whole device is harder. Even an arbitrarily small excess permits complete failure on two photons unless other constraints intervene.
 
 ## Decide what survives
 
