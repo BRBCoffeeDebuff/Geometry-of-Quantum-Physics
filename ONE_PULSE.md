@@ -1101,6 +1101,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One excited atom](OpticalStates/stopping.md) can certify absorption. An unchanged atom might have handed the energy back to the field. With at most sixteen photons, fifteen carefully timed interrogations settle the question. Without a cutoff, an exact test built from the specified bounded linear matter probes cannot finish on an empty pulse even with feedback.
 
+## 202. A common step from one empty test
+
+[Combine two kinds of pulses](OpticalStates/spacing.md) and require the same clock to tell whether their total is zero. Too many different sums would require more cancellations than a bounded phase range allows. This gives a conditional common spacing. It relies on additivity, exact discrimination on every sum and a hard limit on the range. A finite variance alone fails.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

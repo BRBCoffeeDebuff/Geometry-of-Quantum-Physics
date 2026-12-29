@@ -60,6 +60,8 @@ The sheet picture helps quantify the missing information. Allow an edge weight o
 
 **Let the detector choose when to stop.** [An atom in a cavity](stopping.md) can take one excitation from a nonempty pulse. An unchanged atom may have handed the energy back. Within a specified class of bounded linear interactions, letting some launches run arbitrarily long cannot produce an exact Gaussian blank probability through finite records. This leaves room for exact tests if the photon number has a known cutoff.
 
+**Use the same clock for every sum.** A [bounded range of phase settings](spacing.md) limits how many inputs can make the clock cancel. Perfect recognition of zero under repeated addition forces a common spacing. A pointer with finite variance but no hard bound on its range can evade this result. It does not fix how much energy a detector stores.
+
 ## The short route from a wave to two readings
 
 **First count the silences on complete pulses.** Suppose the direct reading has the same distribution as the sum of independent readings on equal pieces of the wave. Under repeated subdivision an ordinary pulse behaves statistically like a Poisson number of positive payments. There can be no payment, exactly one, or several. The amount of each payment might still vary.
@@ -162,4 +164,4 @@ There is also a [split-meter argument](split.md) for sharp and noisy receivers i
 2. The [classical routing model](../PhaseRouting/README.md) still permits rescaling and partial transfers at finite duration. The optical reconstruction uses additional statistical and composition assumptions. The pad test also needs a calibrated relation between phase shifts and energy.
 3. The account assumes there are definite records to compare. It leaves open how one stable record forms, how matter interacts and how propagation in spacetime arises.
 
-The [next investigation](../RESEARCH_PLAN.md) asks whether the generator of phase rotations offers a simpler route to a physical measurement.
+The [next investigation](../RESEARCH_PLAN.md) asks whether a physical rotor can make the required phase comparison with finite kinetic energy and a directed transfer of angular momentum.

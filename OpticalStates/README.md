@@ -2,7 +2,7 @@
 
 **[What one signal tells us through 38P](one-signal.md)** · [The current argument and its limits](chain.md) · [Phase areas](pairing.md) · [Calibration](calibrate.md) · [Energy and destination](ports.md) · [What exits](outgoing.md) · [What is stored](local.md) · [The energy counterexample](forms.md) · [The distance picture](route.md) · [The clock sequence](isolate.md) · [The two-pass experiment](multi.md) · [Six-port experiment](rays.md) · [How the reference detector acquires numbers](../OutcomeGeometry/passive.md) · [Research plan](../RESEARCH_PLAN.md) · [Project index](../README.md)
 
-**[A finite blank record](stopping.md)** · [Two states and many pushes](pulses.md) · [A fixed action level](level.md) · [A histogram test](ceiling.md) · [A bit and a payment](payment.md) · [An early reading](meter.md) · [An independent clock](ticks.md) · [Two times on one beam](windows.md) · [When vacuum calibration matters](anchor.md) · [The optimum binary response](binary.md) · [A gate and a memory](memory.md) · [The energy limit](budget.md) · [The cost of two templates](filters.md) · [The blank probability fails](blank.md) · [A finite-energy test pair](partner.md) · [The sharp early limit](earliest.md) · [Two visible readings](spiral.md) · [Limits of finite memory](poles.md)
+**[A shared step](spacing.md)** · [A finite blank record](stopping.md) · [Two states and many pushes](pulses.md) · [A fixed action level](level.md) · [A histogram test](ceiling.md) · [A bit and a payment](payment.md) · [An early reading](meter.md) · [An independent clock](ticks.md) · [Two times on one beam](windows.md) · [When vacuum calibration matters](anchor.md) · [The optimum binary response](binary.md) · [A gate and a memory](memory.md) · [The energy limit](budget.md) · [The cost of two templates](filters.md) · [The blank probability fails](blank.md) · [A finite-energy test pair](partner.md) · [The sharp early limit](earliest.md) · [Two visible readings](spiral.md) · [Limits of finite memory](poles.md)
 
 **[Four sides of a square](gated.md)** · [The timing price of a full phase](deadline.md) · [Turning simultaneous memories](mixer.md) · [A moving cut](cut.md) · [Recovering phase from separated pulses](turning.md) · [Joining two parts of the sheet](seam.md)
 
@@ -568,3 +568,11 @@ Run pulses.py and pulses_plot.py as in [Replay](#replay). Deterministic checks t
 [Adaptive proof](stopping-proof.md), [optimal cutoff](stopping-atoms.md), [experiment](stopping-test.md), [checks](stopping-check.md), [areas](stopping-recipe.csv), [costs](stopping-cost.csv), [number controls](stopping-number.csv), [timing](stopping-trace.csv), [grids](stopping-grid.csv), [scores](stopping-scores.csv), [sample size](stopping-test.csv). Next compare phase pointers and a full mode swap.
 
 Run stopping.py and stopping_plot.py as in [Replay](#replay). Deterministic checks to $10^{-9}$ on resolved probabilities. Replay matched 392 tables and 68 figures byte for byte.
+
+## 38Q · Can a clock reading optical phase turns give an exact vacuum record?
+
+29 December 2026 UTC · [Source 935f62a](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/935f62afa164722a6d52d0c2c6295b2d75251408) · [Frozen comparison 32b6a18](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/32b6a186b32470ccb587174be9655b19a7e6fc3f) · [Closest result and search log](spacing-protocol.md) · [Finding, derivation and test](spacing.md) · [Data](spacing-data.csv) · [Solver](spacing.py) · [Plot](spacing_plot.py)
+
+[Proof and comparisons](spacing-proof.md), [experiment](spacing-test.md), [checks](spacing-check.md), [sums](spacing-sums.csv), [phase grid](spacing-grid.csv), [control](spacing-control.csv), [input weights](spacing-weights.csv), [optimized pointer](spacing-fit.csv), [traces](spacing-curve.csv), [sample size](spacing-test.csv). Next examine physical rotation and cost.
+
+Run spacing.py and spacing_plot.py as in [Replay](#replay). Deterministic checks to $10^{-9}$ on resolved identities. Replay matched 400 tables and 69 figures byte for byte.

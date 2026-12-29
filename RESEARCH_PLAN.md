@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 38Q.** Screen a clock coupled to the generator of optical phase turns instead of a linear wave amplitude. Compare a complete oscillator swap, a phase pointer and repeated finite probes for a vacuum record. Require finite resources, count the final projection and stored action, and isolate which assumptions already insert the number spectrum.
+**Current assignment — Note 38R.** Screen whether a physical rotor can realize the uniform clock while retaining finite kinetic energy during the whole interaction. Compare winding, folding and smooth potentials. Track directed angular momentum, resolved values, mean work, phase information and the final projection independently.
 
 ## Current assessment
 
 **A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the two-minute summary through 38P](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 38P |
+| Criterion | Assessment after 38Q |
 |---|---|
-| Proof | A nonzero Gaussian blank probability on a coherent scan [excludes finite blank records](OpticalStates/stopping-proof.md) from the stated bounded linear matter probes even with feedback. An exact [finite cutoff schedule](OpticalStates/stopping-atoms.md) is optimal for successive resonant atoms. |
-| Simplicity | A rotation explains how an excited atom can certify absorption while an unchanged atom cannot in general certify emptiness. The model assumes the field ladder and measured atoms. |
-| Measurable distinction | [Weighted blanks and the accumulated drive](OpticalStates/stopping-test.md) give an unconditional test against an ideal return within budget. This distinguishes receiver models inside quantum mechanics. No laboratory evidence. |
+| Proof | A [common spacing](OpticalStates/spacing-proof.md) follows if one bounded phase pointer perfectly detects zero on all sums. The minimum span is one turn divided by the largest shared divisor. Finite variance is insufficient. |
+| Simplicity | Counting cancellations explains the restriction without postulating a period. It still requires exact additivity and a ready-state projection. The generator can be rescaled. |
+| Measurable distinction | [Thirteen inputs](OpticalStates/spacing-test.md) give a conservative 0.31% false-blank floor for a one-turn static pointer. This distinguishes devices within conventional physics. No data. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A direct field projection or an unbounded oscillator can evade the linear probe theorem. Next check whether measuring the generator of phase rotations supplies a less demanding explanation.
+**Current limit.** A common spacing of a generator need not mean a fixed deposit in a receiver. Next examine the kinetic cost and direction of motion of a physical rotor.
 
 ## Progress
 
@@ -352,8 +352,9 @@
 | [38N](OpticalStates/level.md) | Can the detector itself store exactly one fixed unit on every signal? | No for a pure translation probe with the calibrated Gaussian return and finite degeneracy. One state can hold at most 66.97% of signals. A nonlinear rotation evades this restriction. |
 | [38O](OpticalStates/pulses.md) | Can finite linear control of a two-state probe reproduce the return law? | Any finite strength misses the Gaussian on every open interval. Twelve rotations come within a few parts per million over a chosen range, then repeat. |
 | [38P](OpticalStates/stopping.md) | Can rare long runs or feedback give the exact Gaussian return? | No finite blank completion survives an exact Gaussian coherent scan for bounded linear drives on each branch. With at most 16 incoming photons, 15 sequential resonant probes suffice and are necessary in the stated class. |
-| [38Q](#from-a-wave-to-a-detector-record) | Can a clock reading optical phase turns give an exact vacuum record? | Next |
-| [38R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [38Q](OpticalStates/spacing.md) | Can a clock reading optical phase turns give an exact vacuum record? | One bounded phase pointer tests zero perfectly on every positive sum only for contributions on a common lattice. This fixes no absolute scale. A two-sided law with finite variance and unbounded support defeats the converse without the span assumption. |
+| [38R](#from-a-wave-to-a-detector-record) | Can the clock record a full turn at finite kinetic cost? | Next |
+| [38S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1325,7 +1326,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 38P.** The angle proportional to the square root of the photon number explains repeated misses and saves redundant interactions. A direct vacuum projection is shorter, but assumes the measurement. The exchange model already contains the energy ladder, conservation and individual readouts.
 
-**Next assignment, 38Q.** Screen a clock coupled to the generator of optical phase turns instead of a linear wave amplitude. Compare a complete oscillator swap, a phase pointer and repeated finite probes for a vacuum record. Require finite resources, count the final projection and stored action, and isolate which assumptions already insert the number spectrum.
+**Two hundred and eighty-second decision, 29 December 2026.** [38Q](OpticalStates/spacing.md) reverses the integer-clock argument. Requiring exact cancellation on every sum forces a common spacing. The minimum span is one full turn divided by the largest divisor. A finite false-blank test does not establish commensurability, and a known unbounded filter handles any gapped input. Swapping, reading phase and exchanging one excitation have different energy balances.
+
+**Simplicity check after 38Q.** The arrows give a concise explanation of the arithmetic. A projection supplied directly in quantum mechanics is simpler as a detector model. The converse explains what a restricted universal test would demand of the inputs. No apparatus, energy scale or unique record is derived.
+
+**Next assignment, 38R.** Screen whether a physical rotor can realize the uniform clock while retaining finite kinetic energy during the whole interaction. Compare winding, folding and smooth potentials. Track directed angular momentum, resolved values, mean work, phase information and the final projection independently.
 
 ## Define what light could minimize
 
@@ -2092,6 +2097,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[38O · Twelve pushes and a repeat](OpticalStates/pulses.md)** Two states and a programmed series of linear rotations imitate the Gaussian return to about two parts per million on the sampled interval. The same control returns the detector to ready far outside it. No finite strength gives the exact law on an open interval.
 
 **[38P · Knowing that a pulse was empty](OpticalStates/stopping.md)** With linear coupling to bounded matter probes, feedback cannot deliver an exact Gaussian blank law through finite records. An atom can still absorb a single excitation. If the input holds at most sixteen photons, a carefully timed list of fifteen atoms tests emptiness exactly in the resonant model.
+
+**[38Q · A common step from one empty test](OpticalStates/spacing.md)** A single bounded phase pointer that sees zero perfectly for all sums forces the contributions onto a common lattice. An unbounded pointer with finite variance evades the result. The proof gives no physical value for the step.
 
 ## Decide what survives
 
