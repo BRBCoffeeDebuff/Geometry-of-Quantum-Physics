@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 36G.** Screen a total-energy comparison without an external phase reference. Try independent random use of balanced two-path tests and prove or break optimality under independent phase rotations at each frequency. Relax this to one common time shift. Seek a finite counterexample before drawing a conclusion about a universal cost.
+**Current assignment — Note 36H.** Return to the origin of the wave distance. Screen whether independent binary matches, passive mixing of two arbitrary histories and symmetry under a single nonuniform change of the time coordinate force the Gaussian of the sheet minimum. Try a circle Möbius transformation of the primitive, challenge covariance under general clock changes and quantify the apparatus cost. Keep distinct a symmetry of the description and a physical operation.
 
 ## Current assessment
 
@@ -290,8 +290,9 @@
 | [36D](OpticalStates/boundary.md) | Can a single reference cover a complete harmonic boundary? | For a periodic bosonic field the best error at fixed mean energy falls as the inverse logarithm of reference precision. No positive power survives for unrestricted devices. |
 | [36E](OpticalStates/phase.md) | Can one wave constrain an entire passive phase device? | The least sheet action of a waveform difference bounds every signal under a mean-energy limit. The optimal energy allocation gives any exponent below one-half in distance. |
 | [36F](OpticalStates/match.md) | Which preparation is best when only one binary match is read? | Exact constants differ for a coherent wave and a product of empty and single-excitation superpositions. The latter is optimal when charging only sent energy. |
-| [36G](#from-a-wave-to-a-detector-record) | Can selective use of the bypass make a reference affordable? | Next |
-| [36H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [36G](OpticalStates/bypass.md) | Can selective use of a bypass make a reference affordable? | Random use of balanced paths gives the optimum when each frequency loses its phase separately. A common time shift allows a cheaper example. |
+| [36H](#from-a-wave-to-a-detector-record) | Does the time boundary itself select the action distance used in matching? | Next |
+| [36I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1014,7 +1015,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 36F.** The known odd-even phase rule explains the preferred input. The precise allocation depends on which energy costs we count. There is no inference about how a detector acquires its first unit.
 
-**Next assignment, 36G.** Screen a total-energy comparison without an external phase reference. Try independent random use of balanced two-path tests and prove or break optimality under independent phase rotations at each frequency. Relax this to one common time shift. Seek a finite counterexample before drawing a conclusion about a universal cost.
+**Two hundred and twentieth decision, 29 December 2026.** [36G](OpticalStates/bypass.md) counts total optical energy, with random activation keeping the mean finite. Independent frequency averaging forces a sharp cost. Three equal-energy alternatives beat it if only time translation is averaged and coherent frequency conversion is available. The best cost for the latter case remains open.
+
+**Simplicity check after 36G.** One clock rule gives a memorable explanation for the protected interference. The energy saving is small and requires extra control of frequency conversion. The calculation is still conventional quantum mechanics.
+
+**Next assignment, 36H.** Return to the origin of the wave distance. Screen whether independent binary matches, passive mixing of two arbitrary histories and symmetry under a single nonuniform change of the time coordinate force the Gaussian of the sheet minimum. Try a circle Möbius transformation of the primitive, challenge covariance under general clock changes and quantify the apparatus cost. Keep distinct a symmetry of the description and a physical operation.
 
 ## Define what light could minimize
 
@@ -1653,6 +1658,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[36E · Use the minimum of a wave history](OpticalStates/phase.md)** For linear lossless phase devices, one boundary distance limits the change in every event probability at bounded mean energy. The result depends strongly on the apparatus class.
 
 **[36F · Optimize a single warning](OpticalStates/match.md)** A binary test optimized for all frequencies favors vacuum and one excitation per mode in superposition. Charging the rest of the apparatus can change the comparison.
+
+**[36G · Tell one clock from many phase references](OpticalStates/bypass.md)** A common time shift preserves interference between different harmonic patterns of equal energy. A concrete example uses that distinction to lower the optical energy needed for a comparison.
 
 ## Decide what survives
 

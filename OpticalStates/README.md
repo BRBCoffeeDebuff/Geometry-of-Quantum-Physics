@@ -64,3 +64,11 @@ Run phase.py and phase_plot.py as in [Replay](#replay). Independent Fourier, dis
 [Proof](match-proof.md) applies the known single-reversal resource from Nair et al., Corollary 1, to the simultaneous comparison. [Design](match-check.md), [costs](match-cutoff.csv), [failure curve](match-curve.csv), [tensor checks](match-checks.csv). [Primary contrast](match-test.csv) needs 5,958 launches per setting at .002 adverse bias and .01 directional risk. Next count the reference energy.
 
 Run match.py and match_plot.py as in [Replay](#replay). Deterministic tensor and oscillator checks to $10^{-9}$. Thirty-five tables and six figures through 36F.
+
+## 36G · Can selective use of a bypass make a reference affordable?
+
+29 December 2026 UTC · [Source ed97669](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ed976691f5bbda887aa0150b1baa409c201ef62c) · [Frozen comparison 1e36c8f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1e36c8f6e2e03ad4978924db7186d5242474505d) · [Closest result and search log](bypass-protocol.md) · [Finding, derivation and test](bypass.md) · [Data](bypass-data.csv) · [Solver](bypass.py) · [Plot](bypass_plot.py)
+
+[Derivation](bypass-proof.md) applies independent rotation averaging as in Bartlett et al. §II A and distinguishes coherence within equal-energy sectors. [Check](bypass-check.md), [subsets](bypass-subsets.csv), [rotation averages](bypass-twirl.csv), [joint phase grid](bypass-grid.csv). [Primary classifications](bypass-test.csv) need 77 launches per setting at .002 bias and .01 family risk. Next examine the source of the temporal metric.
+
+Run bypass.py and bypass_plot.py as in [Replay](#replay). Finite occupation enumeration and unitary controls within $10^{-9}$. Forty tables and seven figures replayed byte for byte.

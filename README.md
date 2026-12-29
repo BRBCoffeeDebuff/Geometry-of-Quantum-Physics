@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · A probability rule for superpositions](OpticalStates/rays.md)** · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Optimize a single warning](OpticalStates/match.md) A binary test optimized for all frequencies favors vacuum and one excitation per mode in superposition. Charging the rest of the apparatus can change the comparison.
+**Current finding** · [Tell one clock from many phase references](OpticalStates/bypass.md) A common time shift preserves interference between different harmonic patterns of equal energy. A concrete example uses that distinction to lower the optical energy needed for a comparison.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -40,6 +40,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [36D · Can a single reference cover a complete harmonic boundary?](OpticalStates/boundary.md) | For a periodic bosonic field the best error at fixed mean energy falls as the inverse logarithm of reference precision. No positive power survives for unrestricted devices. |
 | [36E · Can one wave constrain an entire passive phase device?](OpticalStates/phase.md) | The least sheet action of a waveform difference bounds every signal under a mean-energy limit. The optimal energy allocation gives any exponent below one-half in distance. |
 | [36F · Which preparation is best when only one binary match is read?](OpticalStates/match.md) | Exact constants differ for a coherent wave and a product of empty and single-excitation superpositions. The latter is optimal when charging only sent energy. |
+| [36G · Can selective use of a bypass make a reference affordable?](OpticalStates/bypass.md) | Random use of balanced paths gives the optimum when each frequency loses its phase separately. A common time shift allows a cheaper example. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

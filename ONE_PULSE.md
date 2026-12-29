@@ -853,6 +853,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Optimize one binary match](OpticalStates/match.md). An empty component in superposition with a single excitation makes a strong test of phase reversal. But a bypass supplying one excitation at each frequency can cost much more energy than the sample receives. The score changes when we charge for the whole device.
 
+## 140. Tell one clock from many phase references
+
+[Forget the time origin](OpticalStates/bypass.md). A pair at harmonics one and two rotates just as much as a single excitation at harmonic three. This can preserve a comparison that is erased if each frequency gets an independent random phase. The difference changes which references are useful.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
