@@ -27,7 +27,8 @@ def main():
         for script in ("silence.py", "silence_plot.py",
                        "delays.py", "delays_plot.py",
                        "span.py", "span_plot.py",
-                       "scan.py", "scan_plot.py"):
+                       "scan.py", "scan_plot.py",
+                       "weak.py", "weak_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

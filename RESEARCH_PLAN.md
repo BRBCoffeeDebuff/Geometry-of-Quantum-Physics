@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 35E.** Screen the limit of weak path-controlled taps from repeated preparations. Can the coherent complex overlap emerge even with definite input numbers? Check the accessible light separately from the retained source, compare equal mean tap counts and look for dependence on independence or a phase reference.
+**Current assignment — Note 35F.** Screen partial access to the retained beam. Compute the best phase correction on a vacuum-setting and one outer path, and the best identification of two outer labels. Can the full four-path service of 35A survive any lost fraction? Distinguish exact impossibility from finite losses too small to see.
 
 ## Current assessment
 
@@ -262,8 +262,9 @@
 | [35B](OutcomeGeometry/delays.md) | Can the same time delays and minimum distances give opposite recovery results? | Yes, even at matched first and second energy moments. Distances for every delay restore the missing phase on a positive-frequency orbit. |
 | [35C](OutcomeGeometry/span.md) | How much phase can escape a whole interval of time distances? | Equal energy leaves a cubic short-delay ambiguity. Two positive spectra differ by 4.28 milliradians at 85% of the window. |
 | [35D](OutcomeGeometry/scan.md) | Can two energy readings as a function of delay supply the missing phase? | Yes for the coherent law. The area of the energy difference works on the observed interval, yet a number state breaks the extrapolation. |
-| [35E](#from-a-wave-to-a-detector-record) | Can many weak transfers generate the light geometry and a readable mark? | Next |
-| [35F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [35E](OutcomeGeometry/weak.md) | Can many weak transfers generate the light geometry and a readable mark? | Concentrated incident number gives the full overlap limit. The tapped light can still contain no readable relative phase. |
+| [35F](#from-a-wave-to-a-detector-record) | What fraction of the retained beam does the reader need? | Next |
+| [35G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -874,7 +875,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 35D.** The signed area gives a local procedure and removes the need to extrapolate a distance curve. The shortest prediction for a known energy histogram is still its characteristic function. Coherent preparation or another reason for the compound Poisson law remains essential for the shortcut.
 
-**Next assignment, 35E.** Screen the limit of weak path-controlled taps from repeated preparations. Can the coherent complex overlap emerge even with definite input numbers? Check the accessible light separately from the retained source, compare equal mean tap counts and look for dependence on independence or a phase reference.
+**One hundred and ninety-second decision, 29 December 2026.** [35E](OutcomeGeometry/weak.md) reduces the specific overlap input to weak passive coupling and number concentration in a limit that costs growing energy. The two output modes together matter. Marginal counts do not certify access to a record.
+
+**Simplicity check after 35E.** Many weak transfers explain one complex kernel without demanding a pure coherent source. They also require quantum number states, calibrated passive rotations, number concentration and growing energy. They do not explain where the quantum came from.
+
+**Next assignment, 35F.** Screen partial access to the retained beam. Compute the best phase correction on a vacuum-setting and one outer path, and the best identification of two outer labels. Can the full four-path service of 35A survive any lost fraction? Distinguish exact impossibility from finite losses too small to see.
 
 ## Define what light could minimize
 
@@ -1457,6 +1462,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[35C · A whole interval](OutcomeGeometry/span.md)** Even exact distances within a finite time window can miss a phase. Matching mean energy changes the short-delay ambiguity from linear to cubic. The worked effect is too small for a first laboratory test.
 
 **[35D · Energy integrated over delay](OutcomeGeometry/scan.md)** With the coherent energy law an ordinary energy interferogram gives exactly the missing phase. One quantum, a coherent state of mean one and an even mixture of zero and two all pass the same mean scan but give three different control outcomes.
+
+**[35E · Read the weak tap](OutcomeGeometry/weak.md)** A strong number source can give a coherent path overlap in the weak limit and no phase information in the tap itself. Shared brightness and forgotten phase have distinct effects.
 
 ## Decide what survives
 

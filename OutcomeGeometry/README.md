@@ -48,3 +48,11 @@ Run span.py and span_plot.py as in [Replay](#replay). [Spectral quadrature](span
 [Proof](scan-proof.md) specializes the phase derivative (Yang et al. Eqs. 3–4) by a direct Fourier interferogram (Naylor et al. Eq. 1). Integrating the output energy difference gives the coherent overlap phase for the same translation. Equal mean scans also occur with definite number one or zero and two with different quantum control scores. The [primary test](scan-test.csv) predicts 100% versus 65.48% with 175 launches per source, .01 bias and .01 risk. The law needs an energy histogram premise. Next ask whether weak taps generate it.
 
 Run scan.py and scan_plot.py after the earlier scripts as in [Replay](#replay). [Power](scan-power.csv) · [Controlled delay](scan-curve.csv) · [Finite sums](scan-grid.csv) · [Continuous spectra](scan-band.csv) to $10^{-7}$ · [Alias](scan-alias.csv) · [Synthetic shot noise](scan-sampled.csv), seed 350041.
+
+## 35E · Can many weak transfers generate a coherent mark?
+
+29 December 2026 UTC · [Source 88757cb](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/88757cb1cbe30809e20c761a83202a6247558a39) · [Frozen comparison 07d599f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/07d599fcda1b5b53c71390ac03d0c053a8052a20) · [Closest result and search log](weak-protocol.md) · [Finding, derivation and test](weak.md) · [Data](weak-data.csv) · [Solver](weak.py) · [Plot](weak_plot.py)
+
+[Proof](weak-proof.md) uses the beam-splitter overlaps of Nair Eqs. 11–17 and the known coherent limit of weak rotations. Concentration of total input number suffices for the limiting complex path kernel. Shared fluctuations can defeat it. The tap alone can be phase blind even with exact agreement of count laws and unread path statistics. [Homodyne comparison](weak-homodyne.csv) at fixed number versus coherent preparation gives 50% versus 80.676% in the programmed pair test. [225 attempts per source](weak-test.csv) at .01 total bias and .01 risk. Next return part of the retained beam.
+
+Run weak.py and weak_plot.py with silence.py available as in [Replay](#replay). Independent number recurrences to $10^{-10}$ and [quadrature densities](weak-curve.csv) integrated to $10^{-11}$. Deterministic.

@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What can a drawing of light explain?](RayGeometry/route.md)** · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A practical phase ruler](OutcomeGeometry/scan.md) Integrate the two-port energy difference over delay to obtain the missing phase for a coherent wave. Three preparations with identical mean scans expose the assumption about the source.
+**Current finding** · [A weak tap can hide the phase](OutcomeGeometry/weak.md) Diverting light from a number source approaches the coherent interference pattern. The diverted light alone can still give no information about the selected phase.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -12,6 +12,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [35B · Can the same time delays and minimum distances give opposite recovery results?](OutcomeGeometry/delays.md) | Yes, even at matched first and second energy moments. Distances for every delay restore the missing phase on a positive-frequency orbit. |
 | [35C · How much phase can escape a whole interval of time distances?](OutcomeGeometry/span.md) | Equal energy leaves a cubic short-delay ambiguity. Two positive spectra differ by 4.28 milliradians at 85% of the window. |
 | [35D · Can two energy readings as a function of delay supply the missing phase?](OutcomeGeometry/scan.md) | Yes for the coherent law. The area of the energy difference works on the observed interval, yet a number state breaks the extrapolation. |
+| [35E · Can many weak transfers generate the light geometry and a readable mark?](OutcomeGeometry/weak.md) | Concentrated incident number gives the full overlap limit. The tapped light can still contain no readable relative phase. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

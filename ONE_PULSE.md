@@ -741,6 +741,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Split the pulse and delay one half](OutcomeGeometry/scan.md). Reunite the halves and plot the difference between the two output energies against delay. Its signed area has units of action. Divide by the action unit and it gives the missing phase of the coherent overlap. The minimum sheet gives the size. Knowing the mean energies alone does not make a source coherent. A definite excitation gives the same mean scan as a coherent wave averaging one, yet a controlled quarter turn yields 100% versus 65.48%.
 
+## 112. Keep track of the light left behind
+
+[Divert one photon in 256 on average](OutcomeGeometry/weak.md) from an exact 64-photon source. The small output has nearly Poisson counts. Interference on the controlling paths is close to the coherent calculation. Yet the tap cannot distinguish two phase settings at all. The retained beam carries a perfect record of how many photons the tap got, making the phase visible only in their relation. A coherent input lets a reader with a reference distinguish the same settings with 80.68% accuracy by a simple sign test.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
