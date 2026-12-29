@@ -330,3 +330,11 @@ Run again.py and again_plot.py as in [Replay](#replay). Deterministic sums and q
 [Proof](harmonics-proof.md), [comparison](harmonics-check.md), [coverage](harmonics-coverage.csv), [frequency and time grids](harmonics-grid.csv), [shape](harmonics-shape.csv), [hidden direction](harmonics-dark.csv). [Primary](harmonics-test.csv) requires 32,838 launches beyond split calibration. Next remove the optical representation if possible.
 
 Run harmonics.py and harmonics_plot.py as in [Replay](#replay). Deterministic target $10^{-9}$. Replay matched 222 tables and 39 figures byte for byte.
+
+## 37N · Can one visible nonblank symbol turn the distance law into fixed payments without the full optical reconstruction?
+
+29 December 2026 UTC · [Source 939af0e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/939af0eea6253a63c1b016dd45716ecee611eb30) · [Frozen comparison cb9fd42](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/cb9fd42781374989df8df40355d45fa3c343a818) · [Closest result and search log](symbol-protocol.md) · [Finding, derivation and test](symbol.md) · [Data](symbol-data.csv) · [Solver](symbol.py) · [Plot](symbol_plot.py)
+
+[Proof](symbol-proof.md), [checks](symbol-check.md), [geometry](symbol-geometry.csv), [counterexamples](symbol-controls.csv), [stability](symbol-stability.csv). [Primary](symbol-test.csv) needs 291 launches for two prescribed laws. Next examine colors and destinations.
+
+Run symbol.py and symbol_plot.py as in [Replay](#replay). Deterministic tolerance $10^{-9}$. Replay matched 227 tables and 40 figures byte for byte.

@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 37N.** Screen a shorter route without an assumed optical state space. Start with the Gaussian comparison of histories and an additive nonnegative report with the same blank law. Under equal splitting ask whether just one nonzero sharp symbol fully accessible to waves forces a fixed amount. Try a renewal bound on positive increments, phase dependence, hidden directions, continuous amounts and a test by ordinary-wave frequencies. Compare 35X–Z and 26M.
+**Current assignment — Note 37O.** Screen a test across colors and destinations without a quantum instrument. Can one time profile and a bounded score fix the joint action law of ordinary waves? Derive what independence and strength calibration are needed. Compare a continuous scan of strengths with a single power, equal and clock-generated weights, dependent meters and the one-event routing law. Check whether this resolves any of the original single-deposit problem.
 
 ## Current assessment
 
@@ -323,8 +323,9 @@
 | [37K](OpticalStates/split.md) | Does passive mixing determine energy readings from coherent inputs? | For a sharp one-mode energy, one exponential score preserved under balanced splitting forces equal steps. General meters can pay random amounts per excitation. |
 | [37L](OpticalStates/again.md) | Can repetition and splitting together force a fixed amount without assuming sharpness? | Yes in a single mode with two split scores, a fresh copy and a reproducible nonblank reading. One score can miss biased rounding. |
 | [37M](OpticalStates/harmonics.md) | Can the geometry of a time boundary relate the steps of many colors? | Under two whole-wave split laws, a single pooled score can test a common action step across a finite band. Equal weighting improves the worst-mode precision. |
-| [37N](#from-a-wave-to-a-detector-record) | Can one visible nonblank symbol turn the distance law into fixed payments without the full optical reconstruction? | Next |
-| [37O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [37N](OpticalStates/symbol.md) | Can one visible nonblank symbol turn the distance law into fixed payments without the full optical reconstruction? | Yes for ordinary waves with independent equal subdivision and a phase-insensitive, fully visible unit reference. An interval can imitate the entire one-step curve. |
+| [37O](#from-a-wave-to-a-detector-record) | Can one time profile test both the step and its destination on ordinary waves? | Next |
+| [37P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1180,7 +1181,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 37M.** The clock shape has pedagogical value. The actual condition is coverage of the modes. 37F needs less calibration when independent phase mixtures are available. This is still a test for a supplied action scale.
 
-**Next assignment, 37N.** Screen a shorter route without an assumed optical state space. Start with the Gaussian comparison of histories and an additive nonnegative report with the same blank law. Under equal splitting ask whether just one nonzero sharp symbol fully accessible to waves forces a fixed amount. Try a renewal bound on positive increments, phase dependence, hidden directions, continuous amounts and a test by ordinary-wave frequencies. Compare 35X–Z and 26M.
+**Two hundred and fifty-third decision, 29 December 2026.** [37N](OpticalStates/symbol.md) proves a fixed-step Poisson law for ordinary waves from a blank, subdivision and one phase-insensitive reference contained in the wave span. Its amount may be a multiple of the step. A separate single-probability criterion uses only the weak response at zero. Phase dependence and finite resolution give exact failures.
+
+**Simplicity check after 37N.** The ruler argument avoids an assumed quantum state space for the receiver. The exact amount and visibility requirements are substantial. A weak-response limit plus an extreme probability also suffices without the geometric reference. Coherent counting remains shorter as a prediction.
+
+**Next assignment, 37O.** Screen a test across colors and destinations without a quantum instrument. Can one time profile and a bounded score fix the joint action law of ordinary waves? Derive what independence and strength calibration are needed. Compare a continuous scan of strengths with a single power, equal and clock-generated weights, dependent meters and the one-event routing law. Check whether this resolves any of the original single-deposit problem.
 
 ## Define what light could minimize
 
@@ -1889,6 +1894,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[37L · One reliable nonblank reading](OpticalStates/again.md)** Under two split comparisons on ordinary waves, a single nonzero reading reproducible through the tested oscillator forces a fixed one-mode energy step. A separate memory can fake this test.
 
 **[37M · One pulse and a common action step](OpticalStates/harmonics.md)** After two split calibrations a wave with every harmonic can check a common action step using a single pooled score. A disk retiming supplies such a pulse. Equal weights give better worst-case precision.
+
+**[37N · A detector that knows one amount](OpticalStates/symbol.md)** Positive increments can hit the same exact amount only once. One phase-insensitive reference fully described by wave comparisons then fixes the step up to an integer divisor. A finite window can conceal a continuum.
 
 ## Decide what survives
 

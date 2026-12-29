@@ -985,6 +985,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Slide the time origin of a six-color pulse](OpticalStates/harmonics.md). Once two scores agree across splits of all weak waveforms, a single average checks whether every color gives the proposed step of action. The warped clock supplies one such pulse. Giving every color an equal share makes the hardest error easier to see.
 
+## 173. A detector that knows one amount
+
+[Imagine a ruler and positive additions](OpticalStates/symbol.md). The sum can hit an exact mark only once. With independent subdivision and an exact blank law this gives a short route from one well-defined wave comparison to a ladder of amounts. A finite-width window can give the same curve with continuously varying increments.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

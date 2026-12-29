@@ -1,0 +1,32 @@
+"""Why a high probability forces a fixed jump and a window still misses it."""
+import numpy as np
+from matplotlib import pyplot as plt
+from common import ROOT,style,blue,orange,green,gray
+style(plt)
+fig,(a,b)=plt.subplots(1,2,figsize=(11.9,5.1))
+fig.subplots_adjust(left=.088,right=.967,top=.73,bottom=.217,wspace=.32)
+fig.text(.048,.91,"What can a single nonzero reading tell us?",size=17,weight="bold")
+fig.text(.048,.836,"The blank rate fixes the horizontal axis. The probability of one exact amount constrains the other readings.",size=11)
+x=np.linspace(0,4.5,451)
+for y,label,c in [(x,'One unit each time',blue),(.5*x,'One or two with equal odds',orange),(.5*x*x,'Half a unit each time',green)]:
+    a.plot(x,y*np.exp(-x),label=label,color=c,lw=2.3)
+a.axvline(1,ymin=0,ymax=.89,color=gray,ls=':',lw=1)
+a.scatter([1],[np.exp(-1)],s=35,color=blue)
+a.text(1.2,.376,'1/e',color=blue)
+a.set_xlim(0,4.5)
+a.set_ylim(0,.42)
+a.set_xlabel("Strength from the blank rate")
+a.set_ylabel("Probability of exactly one unit")
+a.legend(loc='upper right',frameon=False,fontsize=9)
+a.set_title("Three possible laws",loc='left',size=12)
+w=np.linspace(0,.055,201)
+b.plot(w,np.exp(-1)*np.ones(len(w)),lw=2.3,label="Exactly one per increment",color=blue)
+b.plot(w,np.exp(-1)*np.minimum(1,w/.02),lw=2.3,ls='--',label="Uniform from 0.98 to 1.02",color=orange)
+b.set_xlim(0,.055)
+b.set_ylim(0,.42)
+b.set_xlabel("Half-width of the window around one")
+b.set_ylabel("Probability inside the window")
+b.set_title("A continuous law can imitate a step",loc='left',size=12)
+b.legend(loc='lower right',frameon=False,fontsize=9.5)
+fig.text(.048,.044,"At strength one, a window of radius 0.02 gives identical probabilities. Shrinking the window to zero separates the two ideal models.",color=gray,size=10)
+fig.savefig(ROOT/'symbol.png',dpi=180)

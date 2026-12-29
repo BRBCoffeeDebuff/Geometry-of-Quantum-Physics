@@ -62,7 +62,8 @@ def main():
                        "forms.py", "forms_plot.py",
                        "split.py", "split_plot.py",
                        "again.py", "again_plot.py",
-                       "harmonics.py", "harmonics_plot.py"):
+                       "harmonics.py", "harmonics_plot.py",
+                       "symbol.py", "symbol_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

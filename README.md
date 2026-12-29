@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What the clock explains and what the detector adds](OpticalStates/chain.md)** · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [One pulse and a common action step](OpticalStates/harmonics.md) After two split calibrations a wave with every harmonic can check a common action step using a single pooled score. A disk retiming supplies such a pulse. Equal weights give better worst-case precision.
+**Current finding** · [A detector that knows one amount](OpticalStates/symbol.md) Positive increments can hit the same exact amount only once. One phase-insensitive reference fully described by wave comparisons then fixes the step up to an integer divisor. A finite window can conceal a continuum.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -73,6 +73,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [37K · Does passive mixing determine energy readings from coherent inputs?](OpticalStates/split.md) | For a sharp one-mode energy, one exponential score preserved under balanced splitting forces equal steps. General meters can pay random amounts per excitation. |
 | [37L · Can repetition and splitting together force a fixed amount without assuming sharpness?](OpticalStates/again.md) | Yes in a single mode with two split scores, a fresh copy and a reproducible nonblank reading. One score can miss biased rounding. |
 | [37M · Can the geometry of a time boundary relate the steps of many colors?](OpticalStates/harmonics.md) | Under two whole-wave split laws, a single pooled score can test a common action step across a finite band. Equal weighting improves the worst-mode precision. |
+| [37N · Can one visible nonblank symbol turn the distance law into fixed payments without the full optical reconstruction?](OpticalStates/symbol.md) | Yes for ordinary waves with independent equal subdivision and a phase-insensitive, fully visible unit reference. An interval can imitate the entire one-step curve. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
