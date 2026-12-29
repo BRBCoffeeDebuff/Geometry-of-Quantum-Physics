@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 39Y.** Screen the best ratio of blank to photon signals as the conditional field approaches vacuum. Keep exactly the same two accessible quadratures. Seek a limit for all instruments, try to reach it with an explicit operation and check whether it sacrifices the success law.
+**Current assignment — Note 39Z.** Screen whether the relative blank floor survives arbitrary access within the same pulse window. Keep the incident cubic photon fixed. Compare reshaping the second component and adding more independent components, using the interval field and its partner modes. Check locality, success, boundedness and energy costs. Preserve the exact obstruction.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 39X](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 39Y](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 39X |
+| Criterion | Assessment after 39Y |
 |---|---|
-| Proof | [A sharp single-pair bound](OpticalStates/undo-proof.md) relates signal probability to the conditional chance that light remains on a photon trial. Its leading coefficient depends only on the normalized oriented area. |
-| Simplicity | The accessible coordinate and a single partner suffice for the calculation. Full control of a canonical mode is a stronger assumption than two fixed probes. |
-| Measurable distinction | [Two finite filters](OpticalStates/undo-check.md) have different predicted joint records. No departure from ordinary quantum optics or physical test. |
+| Proof | [A sharp relative blank limit](OpticalStates/alarms-proof.md) accompanies the leading signal probability on a fixed pair. A bounded sequence of finite-dimensional filters attains both leading limits. |
+| Simplicity | One normalized area predicts both limits. The distinction between a pair of components and all access in a time interval matters. |
+| Measurable distinction | [A blank trial test](OpticalStates/alarms-check.md) separates two instruments within conventional quantum optics. No experiment run. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The initial family of near-perfect reversals eventually signals more often on blanks. A good detector must distinguish its inputs.
+**Current limit.** The detector still assumes access to arbitrary operations on a canonical mode. We have no reason yet to assign its relative blank limit to the whole pulse interval.
 
 ## Progress
 
@@ -386,8 +386,9 @@
 | [39V](OpticalStates/remains.md) | When this meter signals, what remains in the outgoing light? | No readout of this pointer can certify that the incoming mode is empty. On a hit it contains at least one photon on average. A different question is whether any photons remain on a particular trial. |
 | [39W](OpticalStates/twoaxis.md) | Can a second meter help remove the photon? | A coherent choice of two readings lowers the mean left on selected trials to 0.105. For this photon no strictly local operation can guarantee empty output on a nonzero fraction of launches. |
 | [39X](OpticalStates/undo.md) | How often can a local pair leave almost perfect vacuum? | For a fixed noncommuting pair the best signal rate falls inversely with the logarithm of the required error suppression. The first construction eventually favors blanks. |
-| [39Y](#from-a-wave-to-a-detector-record) | How rare can blank signals be at nearly perfect removal? | Next |
-| [39Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [39Y](OpticalStates/alarms.md) | How rare can blank signals be at nearly perfect removal? | One normalized area gives a sharp limiting blank-to-photon signal ratio. For the cubic pair it is 0.0707242. A revised inverse reaches this limit and the earlier success law together. |
+| [39Z](#from-a-wave-to-a-detector-record) | Is the blank ratio a property of the gate or of a particular pair? | Next |
+| [40A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1500,7 +1501,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 39X.** A single angle controls a geometric sequence of weights and the limiting success law. The allowed operations have become more general. No physical implementation cost or individual payment follows.
 
-**Next assignment, 39Y.** Screen the best ratio of blank to photon signals as the conditional field approaches vacuum. Keep exactly the same two accessible quadratures. Seek a limit for all instruments, try to reach it with an explicit operation and check whether it sacrifices the success law.
+**Three hundred and sixteenth decision, 29 December 2026.** [39Y](OpticalStates/alarms.md) proves the minimum relative blank response as the selected field tends to vacuum. For normalized area below one over the square root of seven a sufficiently clean signal must favor a blank. The new inverse attains both optimal leading limits.
+
+**Simplicity check after 39Y.** Two performance limits follow from one phase-plane area. Quantization, state preparation and the mode operation are still assumed. The area belongs to the chosen pair. The full gate may contain more useful components.
+
+**Next assignment, 39Z.** Screen whether the relative blank floor survives arbitrary access within the same pulse window. Keep the incident cubic photon fixed. Compare reshaping the second component and adding more independent components, using the interval field and its partner modes. Check locality, success, boundedness and energy costs. Preserve the exact obstruction.
 
 ## Define what light could minimize
 
@@ -2335,6 +2340,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[39W · Two components can select nearly empty output](OpticalStates/twoaxis.md)** At the primary setting, a coherent two-meter signal leaves vacuum with probability 94.77% on selected photon launches. No strictly local operation can make it exactly 100% for this input at nonzero success.
 
 **[39X · The price of an empty line](OpticalStates/undo.md)** The angle between the two sampled components fixes how often any instrument on that pair can restore near vacuum on a photon launch. A filter can reach the leading rate and still signal more often on blanks.
+
+**[39Y · What a nearly empty output tells us](OpticalStates/alarms.md)** One oriented area predicts both the leading success rate and the smallest limiting blank ratio on a pair. For the cubic pulse a redesigned filter signals much less often on blanks while keeping the leading rate.
 
 ## Decide what survives
 

@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 39X in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 39Y in brief.
 
 ## Draw one picture
 
@@ -133,6 +133,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## Count how often this can work
 
 [An ideal filter](undo.md) could undo the photon excitation on the most common levels in a correlated pair. Higher accuracy forces it to signal less frequently. At sufficiently small error, doubling the number of decimal places of suppression halves the best signal rate. One construction eventually signals more often on blank inputs. We need a separate test of the information carried by a signal.
+
+## Decide what a signal means
+
+[Measure blank trials too](alarms.md). A different choice of the inverse can keep the leading photon signal rate and improve the blank rate dramatically. For the cubic pair, with equal numbers of the two inputs, the best limiting result is about one blank signal per 14.14 photon signals as the conditional field approaches vacuum. What if we can listen to more than two components during the same interval?
 
 ## Take stock
 

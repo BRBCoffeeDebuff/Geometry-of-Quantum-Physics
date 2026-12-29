@@ -1237,6 +1237,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Count how often a nearly empty wave can be selected](OpticalStates/undo.md). One pair of wave components is correlated with a hidden partner even on blank trials. More accurate reversal on the photon comes at a cost in signal rate. It may also favor blanks.
 
+## 236. What a nearly empty output tells us
+
+[Count the signals on a blank line](OpticalStates/alarms.md). The same normalized area predicts how informative a near-perfect removal can be. A better choice of operation reduces the four-level blank rate from 15.94% to 3.42% at essentially unchanged photon signal rate.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
