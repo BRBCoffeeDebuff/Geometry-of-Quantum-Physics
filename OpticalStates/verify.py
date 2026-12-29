@@ -174,7 +174,8 @@ def main():
                        "fourlinks.py", "fourlinks_plot.py",
                        "lastterm.py", "lastterm_plot.py",
                        "twinpower.py", "twinpower_plot.py",
-                       "twogates.py", "twogates_plot.py"):
+                       "twogates.py", "twogates_plot.py",
+                       "blind.py", "blind_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

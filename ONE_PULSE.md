@@ -1433,6 +1433,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A clock can fix the cost](OpticalStates/twogates.md) · A clock can resolve the cost for two otherwise identical spectra. Other pairs fool both instruments.
 
+## 285. What two brightness records can hide
+
+[What two brightness records can hide](OpticalStates/blind.md) · Two perfectly distinguishable pulses agree in every brightness bin. A receiver that compares phases can reveal the hidden sign.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

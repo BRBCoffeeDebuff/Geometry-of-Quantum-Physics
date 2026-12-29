@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 41U in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 41V in brief.
 
 For the recent source results, [Which distance does a wave minimize?](which-distance.md) compares the boundary calculation, the nearest state and the fastest preparation.
 
@@ -392,6 +392,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## A clock can fix the cost
 
 [See the calculation](twogates.md). A clock can resolve the cost for two otherwise identical spectra. Other pairs fool both instruments.
+
+## What two brightness records can hide
+
+[See the calculation](blind.md). Two perfectly distinguishable pulses agree in every brightness bin. A receiver that compares phases can reveal the hidden sign.
 
 ## Take stock
 
