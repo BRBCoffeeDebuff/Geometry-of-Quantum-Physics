@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 41D.** Screen whether abandoning minimum stretching permits a deterministic single neutral wave. Compare a resolved wave packet with all other modes unobserved, the full one-wave sector and a charge-sensitive receiver. Start with one observed current mode and the smallest Slater counterexample.
+**Current assignment — Note 41E.** Screen whether a finite bank of modes can have deterministic total one despite each mode's uncertainty. Seek the smallest counterexample and compare correlations with unobserved channels.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 41C](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 41D](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 41C |
+| Criterion | Assessment after 41D |
 |---|---|
-| Proof | [A uniform stability estimate](OpticalStates/almost-proof.md) keeps the exactly-one rate below 69.3% for three channels and two preparation errors at most one part in a million. |
-| Simplicity | The sheet still predicts the minimum. Conventional fermion algebra is needed to show that an imperfect pulse remains close to it. |
-| Measurable distinction | [A conditional test](OpticalStates/almost-check.md) can separate the .70 and .95 rates in 175 trials, but even one preparation check may require millions of independent trials. |
+| Proof | [A single-mode obstruction](OpticalStates/resolved-proof.md) applies at any drive energy for smooth time-local mixing on a filled free sea. |
+| Simplicity | One analytic circle uses all the normalization. The argument still needs fermionic antisymmetry and the quantum oscillator. |
+| Measurable distinction | [An example](OpticalStates/resolved-check.md) gives a third singles versus certainty in a prepared one-quantum state. This tests one source, with no uniform error rate for every mixer. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The ceiling concerns linear density readout of near-optimal free fermion drives. General sources, charge-sensitive instruments, the origin of the action unit and one enduring record remain open.
+**Current limit.** The exact obstruction concerns one smooth density mode. Collective readout, arbitrary sources, the origin of an action unit and one lasting record are open.
 
 ## Progress
 
@@ -417,8 +417,9 @@
 | [41A](OpticalStates/onepole.md) | Can a surface replace the fixed clock? | Least stretching for a distinct signal selects a shared Lorentzian clock on a filled line. No nonconstant optimal drive can switch off exactly. |
 | [41B](OpticalStates/wavecount.md) | Can one charge guarantee one neutral wave? | A 68.394% upper bound on singles for the specified linear readouts of a minimum pulse, with a 64.19% optimum for stationary two-channel filtering. |
 | [41C](OpticalStates/almost.md) | Can tiny pulse errors defeat the ceiling? | For three channels and two defects below one part per million the unconditional one-wave probability stays below 69.3%. Calibrating the defects is costly. |
-| [41D](#from-a-wave-to-a-detector-record) | Can a freely chosen drive put exactly one quantum in a specified neutral mode? | Next |
-| [41E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [41D](OpticalStates/resolved.md) | Can an arbitrary time-local mixer guarantee one quantum in a selected mode? | Exact single counts are impossible in any one smooth density mode of this free model. An energy-selective swap evades the restriction. |
+| [41E](#from-a-wave-to-a-detector-record) | Can a counter accepting several modes always see one? | Next |
+| [41F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1659,7 +1660,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Current reproduction checkpoint, 40V–41C.** The [updated eight-study guide](OpticalStates/one-signal.md#does-one-transfer-mean-one-count) connects the [minimum pulse](OpticalStates/onepole.md), [single-wave ceiling](OpticalStates/wavecount.md) and [stability estimate](OpticalStates/almost.md). Run `python3 -B OpticalStates/verify_counts.py` from the repository root with the versions in the [check record](OpticalStates/almost-check.md). All 54 tables and eight figures reproduced byte for byte. The proof applies to a pure free fermion mixer of determinant one, followed by linear readout of diagonal density waves with vacuum auxiliary modes. The global charge, the number of waves and the permanent detector record are different observables.
 
-**Next assignment, 41D.** Screen whether abandoning minimum stretching permits a deterministic single neutral wave. Compare a resolved wave packet with all other modes unobserved, the full one-wave sector and a charge-sensitive receiver. Start with one observed current mode and the smallest Slater counterexample.
+**Three hundred and forty-seventh decision, 29 December 2026.** [41D](OpticalStates/resolved.md) excludes perfect preparation in one fixed density mode even at unrestricted drive energy. A two-step example gives one on a third of trials, with zero probability of exactly two.
+
+**Simplicity check after 41D.** The disk turns one replacement into a circle condition and counts the available winding. The sea, current algebra and measurement remain quantum inputs.
+
+**Next assignment, 41E.** Screen whether a finite bank of modes can have deterministic total one despite each mode's uncertainty. Seek the smallest counterexample and compare correlations with unobserved channels.
 
 ## Define what light could minimize
 
@@ -2556,6 +2561,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[41B · One charge and one wave](OpticalStates/wavecount.md)** The cleanest charged pulse cannot guarantee one neutral wave quantum. Linear filtering gives a sharp supremum of 68.39% under the stated assumptions.
 
 **[41C · The effect of small pulse errors](OpticalStates/almost.md)** The upper bound on single-wave counts survives small defects. In three channels the explicit bound requires careful independent calibration of the source.
+
+**[41D · Why empty trials matter](OpticalStates/resolved.md)** Even unrestricted time-local mixing cannot guarantee one quantum in a chosen density wave. A selective swap of two energy levels can do so.
 
 ## Decide what survives
 

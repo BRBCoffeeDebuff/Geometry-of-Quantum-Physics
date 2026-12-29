@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 41C in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 41D in brief.
 
 ## Does one transfer mean one count?
 
@@ -298,6 +298,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## The effect of small pulse errors
 
 [See the calculation](almost.md). Changing the time origin and width is essential. A nearly clean signal stays close to some ideal pulse, and the ceiling on one counted wave changes continuously. Calibrating how clean it is can take millions of trials.
+
+## Why empty trials matter
+
+[See the calculation](resolved.md). A balanced one-step drive gives no multiples but half the trials are blank. A selective change of two energy levels makes one quantum for certain. That operation needs more than an instantaneous rotation of the streams.
 
 ## Take stock
 

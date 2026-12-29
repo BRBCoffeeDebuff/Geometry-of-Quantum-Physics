@@ -1361,6 +1361,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The effect of small pulse errors](OpticalStates/almost.md) · Changing the time origin and width is essential. A nearly clean signal stays close to some ideal pulse, and the ceiling on one counted wave changes continuously. Calibrating how clean it is can take millions of trials.
 
+## 267. Why empty trials matter
+
+[Why empty trials matter](OpticalStates/resolved.md) · A balanced one-step drive gives no multiples but half the trials are blank. A selective change of two energy levels makes one quantum for certain. That operation needs more than an instantaneous rotation of the streams.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
