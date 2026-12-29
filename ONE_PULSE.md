@@ -893,6 +893,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Straight lines and a curve](OpticalStates/factors.md). With a strict ceiling on signal size, ordinary reference waves can check every direction. Without one the same apparatus can miss a failure even if we add as many ordinary ports as we like. A single extra input carrying four excitations can expose it.
 
+## 150. Repeating a test with more light
+
+[Repeat the preparation](OpticalStates/copies.md). Two independent mixtures give odd difference counts a quarter of the time. Tell both sources to make the same random choice, and all odd counts disappear. Even a perfect parity comparison can miss a broken independence assumption.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

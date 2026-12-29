@@ -146,3 +146,11 @@ Run attenuate.py and attenuate_plot.py as in [Replay](#replay). Deterministic co
 [Proof](factors-proof.md), [instrument](factors-check.md), [tap limits](factors-taps.csv), [omitted tails](factors-tail.csv), [uniform gap and extension failure](factors-gap.csv). [Primary](factors-test.csv) needs 1,161,001 launches at ideal resolution. Next allow multiple copies.
 
 Run factors.py and factors_plot.py as in [Replay](#replay). Deterministic with $10^{-8}$ absolute target. Ninety-three tables and sixteen figures replayed byte for byte.
+
+## 36Q · Can identical copies supply the missing test?
+
+29 December 2026 UTC · [Source 222feb4](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/222feb442780a094e28ec7c5cf4a44b470ac097b) · [Frozen comparison 24759d2](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/24759d20b0b802d2c51b2e6e3237c600c6262e75) · [Closest result and search log](copies-protocol.md) · [Finding, derivation and test](copies.md) · [Data](copies-data.csv) · [Solver](copies.py) · [Plot](copies_plot.py)
+
+[Fixed-ceiling theorem](copies-proof.md) and [check](copies-check.md). [All searches](copies-starts.csv), [optimal rows found](copies-rows.csv), [rotation](copies-mix.csv), [parity histograms](copies-parity.csv). [Primary](copies-test.csv) uses 175 independent launches. Next test unrestricted repetition.
+
+Run copies.py and copies_plot.py as in [Replay](#replay). Seed 362901, $10^{-8}$ normalized threshold. Ninety-nine tables and seventeen figures replayed byte for byte.
