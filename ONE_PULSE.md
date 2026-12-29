@@ -905,6 +905,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Move the reference at random](OpticalStates/ruler.md). The pulse that stays quiet most often depends on the whole distribution of reference positions. Under Gaussian shifts it is exactly the pulse predicted for an ideal stretch. Two fixed positions with the same spread pick a different pulse.
 
+## 153. A perfect return can hide different light
+
+[Exchange preparation and detection](OpticalStates/reverse.md). An empty input can return perfectly whether or not the forward drive produced a squeezed pulse. Move a wave probe from after the drive to before the reverse drive. Equal peak-normalized rates at one nonzero setting force the ideal pulse under exact shift and mixture controls.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

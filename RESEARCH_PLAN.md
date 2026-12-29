@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 36T.** Screen whether reversible action on a wave and its phase reference can predict the optimal quiet score without assuming it. Start with a single stretch and weak wave probes. Challenge the result with a device that knows the input, hidden coordinates and an independently added random displacement. Require an explicit distinction between a coordinate change, a physically driven operation and a device preserving optical comparisons. Keep the unrestricted-copy question of 36Q open.
+**Current assignment — Note 36U.** Screen repeated reversible stretches and rotations with common displacement calibration. Classify any remaining freedom in output covariances and on other available inputs. Decide whether the constant loss in 36T exhausts that freedom. Challenge the classification with correlations, hidden coordinates and a loop of settings with identity net action on mean waves.
 
 ## Current assessment
 
@@ -303,8 +303,9 @@
 | [36Q](OpticalStates/copies.md) | Can identical copies supply the missing test? | No fixed ceiling works for all tables. A counterexample may depend on that ceiling. Unlimited composition is open. |
 | [36R](OpticalStates/missing.md) | Which one-mode pulse supplies the missing test? | An absent first term with some light suffices. Every pure pulse other than an ordinary coherent wave qualifies after displacement. Loss can spoil it. |
 | [36S](OpticalStates/ruler.md) | Can a noisy reference select the pulse of a specified stretch? | One quiet rate certifies a centered squeezed pulse at its optimum. Two independent copies eliminate a constant offset. Saturation is a physical assumption. |
-| [36T](#from-a-wave-to-a-detector-record) | Can physical reversibility explain the optimal pulse? | Next |
-| [36U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [36T](OpticalStates/reverse.md) | Does physical reversibility alone explain the stretched pulse? | No. Substitution and undoing constrain two scans to be Gaussian. One reciprocal ratio then forces the ideal pulse. |
+| [36U](#from-a-wave-to-a-detector-record) | Is fixed loss the only remaining freedom? | Next |
+| [36V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1080,7 +1081,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 36S.** The kernel comes from the single-mode comparison geometry. The chosen distribution of settings encodes the intended gain. One bit suffices for a useful diagnostic, while standard optical thermal decomposition gives the shorter proof. The optimizer still needs a physical preparation mechanism.
 
-**Next assignment, 36T.** Screen whether reversible action on a wave and its phase reference can predict the optimal quiet score without assuming it. Start with a single stretch and weak wave probes. Challenge the result with a device that knows the input, hidden coordinates and an independently added random displacement. Require an explicit distinction between a coordinate change, a physically driven operation and a device preserving optical comparisons. Keep the unrestricted-copy question of 36Q open.
+**Two hundred and thirty-third decision, 29 December 2026.** [36T](OpticalStates/reverse.md) exchanges equal randomized scans to get a normal convolution. One peak-normalized comparison at a nonzero offset fixes both empty-output states. Exact inversion without reciprocity admits a continuous family with fixed final loss. The primary uses 114 launches per arm for two ideal alternatives.
+
+**Simplicity check after 36T.** The wave comparison now predicts the 36S optimum from a different calibration. The Gaussian form follows from classical probability. Reversibility on available inputs alone fails because readout efficiency can remain hidden. The unitary forward calculation is still shorter.
+
+**Next assignment, 36U.** Screen repeated reversible stretches and rotations with common displacement calibration. Classify any remaining freedom in output covariances and on other available inputs. Decide whether the constant loss in 36T exhausts that freedom. Challenge the classification with correlations, hidden coordinates and a loop of settings with identity net action on mean waves.
 
 ## Define what light could minimize
 
@@ -1749,6 +1754,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[36R · A pulse with a missing first term](OpticalStates/missing.md)** Squeezed light can supply the reference needed to reconstruct multimode states. Randomizing its phase still works. This tells us what the instrument needs and leaves the physical origin of the pulse open.
 
 **[36S · A noisy ruler for a stretched wave](OpticalStates/ruler.md)** Randomly shifting a reference along one axis selects a unique pulse at the largest possible quiet probability. For a gain of two the maximum is 40%. Independent mixtures of ordinary waves stop at 34.30%.
+
+**[36T · A perfect return can hide different light](OpticalStates/reverse.md)** Randomized preparations constrain the shape of the empty-input pulse. Exchanging the wave probe with the receiver tests an extra symmetry that can select the ideal stretch.
 
 ## Decide what survives
 

@@ -170,3 +170,11 @@ Run missing.py and missing_plot.py as in [Replay](#replay). Deterministic at $10
 [Kernel proof and two-copy bound](ruler-proof.md), [measurement and error budget](ruler-check.md), [mesh](ruler-mesh.csv), [gain](ruler-curve.csv), [loss](ruler-loss.csv), [pairs](ruler-pairs.csv), [shared control](ruler-shared.csv). [Primary](ruler-test.csv) needs 3,279 launches. Next ask what would require optimality.
 
 Run ruler.py and ruler_plot.py as in [Replay](#replay). Seed 360519 only for the two-copy stress cases. Absolute target $10^{-8}$. One hundred and thirteen tables and nineteen figures replayed byte for byte.
+
+## 36T · Does physical reversibility alone explain the stretched pulse?
+
+29 December 2026 UTC · [Source ac35760](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ac35760eb1d23fb105d40e4756ee0d38856f2a2a) · [Frozen comparison 98ad728](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/98ad728982748903aced73fd5d50fa2eb1ab9ed3) · [Closest result and search log](reverse-protocol.md) · [Finding, derivation and test](reverse.md) · [Data](reverse-data.csv) · [Solver](reverse.py) · [Plot](reverse_plot.py)
+
+[Proof and countermodel](reverse-proof.md), [instrument](reverse-check.md), [quadrature](reverse-mesh.csv), [loss](reverse-sweep.csv), [fresh noise](reverse-noise.csv), [correlated stress cases](reverse-stress.csv). [Primary](reverse-test.csv) needs 114 launches per arm. Next classify reversible families under composition.
+
+Run reverse.py and reverse_plot.py as in [Replay](#replay). Deterministic with $10^{-8}$ absolute target. One hundred and nineteen tables and twenty figures replayed byte for byte.
