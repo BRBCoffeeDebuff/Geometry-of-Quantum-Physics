@@ -2,7 +2,7 @@
 
 **[The current argument and its limits](chain.md)** · [Phase areas](pairing.md) · [Calibration](calibrate.md) · [Energy and destination](ports.md) · [What exits](outgoing.md) · [What is stored](local.md) · [The energy counterexample](forms.md) · [The distance picture](route.md) · [The clock sequence](isolate.md) · [The two-pass experiment](multi.md) · [Six-port experiment](rays.md) · [How the reference detector acquires numbers](../OutcomeGeometry/passive.md) · [Research plan](../RESEARCH_PLAN.md) · [Project index](../README.md)
 
-**[The optimum binary response](binary.md)** · [A gate and a memory](memory.md) · [The energy limit](budget.md) · [The cost of two templates](filters.md) · [The blank probability fails](blank.md) · [A finite-energy test pair](partner.md) · [The sharp early limit](earliest.md) · [Two visible readings](spiral.md) · [Limits of finite memory](poles.md)
+**[When vacuum calibration matters](anchor.md)** · [The optimum binary response](binary.md) · [A gate and a memory](memory.md) · [The energy limit](budget.md) · [The cost of two templates](filters.md) · [The blank probability fails](blank.md) · [A finite-energy test pair](partner.md) · [The sharp early limit](earliest.md) · [Two visible readings](spiral.md) · [Limits of finite memory](poles.md)
 
 **[Four sides of a square](gated.md)** · [The timing price of a full phase](deadline.md) · [Turning simultaneous memories](mixer.md) · [A moving cut](cut.md) · [Recovering phase from separated pulses](turning.md) · [Joining two parts of the sheet](seam.md)
 
@@ -496,3 +496,11 @@ Run memory.py and memory_plot.py as in [Replay](#replay). Deterministic absolute
 [Proof](binary-proof.md), [experiment](binary-check.md), [parameter sweep](binary-sweep.csv), [grids](binary-grid.csv), [noise integration](binary-noise.csv), [local skew](binary-skew.csv), [broken calibration](binary-broken.csv), [sample size](binary-test.csv). Next hold the vacuum calibration fixed.
 
 Run binary.py and binary_plot.py as in [Replay](#replay). Deterministic resolved identities to $10^{-8}$ with separate numerical estimates of the pair geometry. Replay matched 334 tables and 59 figures byte for byte.
+
+## 38H · Does keeping the vacuum calibration break the equality with a noiseless processor?
+
+29 December 2026 UTC · [Source a36a025](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a36a0258a3ed25e6be2329af1b8b7e4b5abb2132) · [Frozen comparison 31392b8](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/31392b8ced9cc7e2db23612afaf6e44e283a4078) · [Closest result and search log](anchor-protocol.md) · [Finding, derivation and test](anchor.md) · [Data](anchor-data.csv) · [Solver](anchor.py) · [Plot](anchor_plot.py)
+
+[Proof](anchor-proof.md), [experiment](anchor-check.md), [number basis](anchor-fock.csv), [curves](anchor-curve.csv), [thresholds](anchor-accept.csv), [refinement](anchor-grid.csv), [sample size](anchor-test.csv). [Supplemental protocol c0ed4b7](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c0ed4b760a4c8ec9a9a90bd576c42d2a5340886d). Next examine two separated registrations on one field.
+
+Run anchor.py and anchor_plot.py as in [Replay](#replay). Deterministic resolved identities to $10^{-8}$. Replay matched 340 tables and 60 figures byte for byte.

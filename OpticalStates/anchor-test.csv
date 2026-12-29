@@ -1,0 +1,2 @@
+probe,target,classical_error,ceiling,quantum_floor,threshold,signal_bias,launches,signal_risk,calibration_half_width,vacuum_bias,vacuum_launches,certification_risk
+0.04,0.3863748946514,0.2351911873098,0.6215660819612,0.6529006676408,0.637233374801,0.002,12925,0.007997326355132,0.0006,0.0002,2398527,0.00199999503797

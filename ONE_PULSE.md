@@ -1065,6 +1065,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Compare a noisy receiver with an ideal recorder](OpticalStates/binary.md). With one pulse template and an adjustable response to vacuum, one field quadrature and a bounded rule for accepting blanks reach the best possible probability error. The most ambiguous inputs contain a signal in the recorded window.
 
+## 193. When vacuum calibration matters
+
+[Require the same blank rate on empty trials](OpticalStates/anchor.md). The best worst-case error for the unit arch is 23.52 percentage points with exact access to the mean, and between 27.11 and 28.70 with one quantum measurement. Reinforcing an unseen wave and randomly flipping the total sign exposes the difference.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

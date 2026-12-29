@@ -42,6 +42,8 @@ The sheet picture helps quantify the missing information. Allow an edge weight o
 
 **Does quantum measurement noise make the memory problem worse?** [One exact comparison](binary.md) says that with one shape, the answer depends on what we ask for. Allow the fresh receiver to change its vacuum rate. A noisy quadrature and a bounded rule for accepting a blank can then match the smallest worst-case probability error achievable with an exact description of the mean field on that interval. This does not give access to the mean field on any individual launch.
 
+**Keep the response to empty trials fixed.** A [random sign test](anchor.md) breaks the equality between a quantum detector and an exact field processor. A faint visible wave can reinforce a large hidden wave. Reversing both signs preserves this reinforcement, but the average response of any fixed quantum detector changes only quadratically in the faint amplitude near vacuum.
+
 ## The short route from a wave to two readings
 
 **First count the silences on complete pulses.** Suppose the direct reading has the same distribution as the sum of independent readings on equal pieces of the wave. Under repeated subdivision an ordinary pulse behaves statistically like a Poisson number of positive payments. There can be no payment, exactly one, or several. The amount of each payment might still vary.
@@ -144,4 +146,4 @@ There is also a [split-meter argument](split.md) for sharp and noisy receivers i
 2. The [classical routing model](../PhaseRouting/README.md) still permits rescaling and partial transfers at finite duration. The optical reconstruction uses additional statistical and composition assumptions. The pad test also needs a calibrated relation between phase shifts and energy.
 3. The account assumes there are definite records to compare. It leaves open how one stable record forms, how matter interacts and how propagation in spacetime arises.
 
-The [next investigation](../RESEARCH_PLAN.md) asks what happens if the fresh receiver must keep the original vacuum calibration.
+The [next investigation](../RESEARCH_PLAN.md) asks whether separate windows on one traveling field can provide independent registrations.
