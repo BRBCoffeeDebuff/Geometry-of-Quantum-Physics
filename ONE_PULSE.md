@@ -1085,6 +1085,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Keep the bit probabilities and change a phase](OpticalStates/payment.md). The least costly wave update need not be unique. Reversing the sign across a zero of the signal amplitude turns an even output into an odd one. The chance of exactly one matched excitation on signals rises from zero to 96.60% without changing the mean occupation.
 
+## 198. Too many large readings
+
+[The tail alone rules out perfect preparation](OpticalStates/ceiling.md) if the unconditional vacuum histogram survives. A one-excitation wave gives extra large readings. At any fixed positive signal rate the signals alone exceed the entire allowed tail far enough out. No choice of blank wave can undo those trials.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

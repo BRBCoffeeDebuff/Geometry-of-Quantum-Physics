@@ -2,7 +2,7 @@
 
 **[The current argument and its limits](chain.md)** · [Phase areas](pairing.md) · [Calibration](calibrate.md) · [Energy and destination](ports.md) · [What exits](outgoing.md) · [What is stored](local.md) · [The energy counterexample](forms.md) · [The distance picture](route.md) · [The clock sequence](isolate.md) · [The two-pass experiment](multi.md) · [Six-port experiment](rays.md) · [How the reference detector acquires numbers](../OutcomeGeometry/passive.md) · [Research plan](../RESEARCH_PLAN.md) · [Project index](../README.md)
 
-**[A bit and a payment](payment.md)** · [An early reading](meter.md) · [An independent clock](ticks.md) · [Two times on one beam](windows.md) · [When vacuum calibration matters](anchor.md) · [The optimum binary response](binary.md) · [A gate and a memory](memory.md) · [The energy limit](budget.md) · [The cost of two templates](filters.md) · [The blank probability fails](blank.md) · [A finite-energy test pair](partner.md) · [The sharp early limit](earliest.md) · [Two visible readings](spiral.md) · [Limits of finite memory](poles.md)
+**[A histogram test](ceiling.md)** · [A bit and a payment](payment.md) · [An early reading](meter.md) · [An independent clock](ticks.md) · [Two times on one beam](windows.md) · [When vacuum calibration matters](anchor.md) · [The optimum binary response](binary.md) · [A gate and a memory](memory.md) · [The energy limit](budget.md) · [The cost of two templates](filters.md) · [The blank probability fails](blank.md) · [A finite-energy test pair](partner.md) · [The sharp early limit](earliest.md) · [Two visible readings](spiral.md) · [Limits of finite memory](poles.md)
 
 **[Four sides of a square](gated.md)** · [The timing price of a full phase](deadline.md) · [Turning simultaneous memories](mixer.md) · [A moving cut](cut.md) · [Recovering phase from separated pulses](turning.md) · [Joining two parts of the sheet](seam.md)
 
@@ -536,3 +536,11 @@ Run meter.py and meter_plot.py as in [Replay](#replay). Resolved endpoint checks
 [Proof](payment-proof.md), [experiment](payment-check.md), [bounds](payment-bounds.csv), [phase](payment-phase.csv), [truncation](payment-grid.csv), [alternatives](payment-alternatives.csv), [registered counts](payment-observed.csv), [sample size](payment-test.csv). Next release the calibration.
 
 Run payment.py and payment_plot.py as in [Replay](#replay). Resolved probabilities within $10^{-9}$, separate occupation tail errors. Replay matched 367 tables and 64 figures byte for byte.
+
+## 38M · Could a different calibration give exactly one outgoing excitation per signal?
+
+29 December 2026 UTC · [Source 71241b6](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/71241b6c310655febe1ba2074c3779cd71801b92) · [Frozen comparison 33898ea](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/33898ea08fbb12d2cdefc81f3e2d6c5d58c8ade2) · [Closest result and search log](ceiling-protocol.md) · [Finding, derivation and test](ceiling.md) · [Data](ceiling-data.csv) · [Solver](ceiling.py) · [Plot](ceiling_plot.py)
+
+[Sharp probability proof](ceiling-proof.md), [logarithmic cost](ceiling-cost.md), [test](ceiling-check.md), [independent histogram](ceiling-hist.csv), [finite-cost sequence](ceiling-ramp.csv), [rates](ceiling-curve.csv), [tail sampling](ceiling-test.csv). Next examine a deposit in the probe itself.
+
+Run ceiling.py and ceiling_plot.py as in [Replay](#replay). Resolved identities within $10^{-9}$ with separate quadrature, tail and transition-width controls. Replay matched 372 tables and 65 figures byte for byte.

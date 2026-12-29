@@ -52,6 +52,8 @@ The sheet picture helps quantify the missing information. Allow an edge weight o
 
 **Keep the bit, change the outgoing wave.** Two [minimum-cost updates](payment.md) agree on every reporting probability and disagree on parity. A phase choice at a zero changes the chance of one excitation without changing the mean cost. No unique payment follows.
 
+**Drop the signal law.** If every signal leaves one matched excitation, [the signals alone overfill the tails](ceiling.md) of an unchanged vacuum histogram. At the reference rate even the best free response cannot reach 98%. The occupation cost of approaching the optimum diverges on the blank branch.
+
 ## The short route from a wave to two readings
 
 **First count the silences on complete pulses.** Suppose the direct reading has the same distribution as the sum of independent readings on equal pieces of the wave. Under repeated subdivision an ordinary pulse behaves statistically like a Poisson number of positive payments. There can be no payment, exactly one, or several. The amount of each payment might still vary.
@@ -154,4 +156,4 @@ There is also a [split-meter argument](split.md) for sharp and noisy receivers i
 2. The [classical routing model](../PhaseRouting/README.md) still permits rescaling and partial transfers at finite duration. The optical reconstruction uses additional statistical and composition assumptions. The pad test also needs a calibrated relation between phase shifts and energy.
 3. The account assumes there are definite records to compare. It leaves open how one stable record forms, how matter interacts and how propagation in spacetime arises.
 
-The [next investigation](../RESEARCH_PLAN.md) asks whether changing the signal law can restore one outgoing excitation on every signal.
+The [next investigation](../RESEARCH_PLAN.md) turns from the outgoing wave to the amount stored in the detector.

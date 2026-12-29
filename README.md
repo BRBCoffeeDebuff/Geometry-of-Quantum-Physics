@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What the clock explains and what the detector adds](OpticalStates/chain.md)** · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A bit does not fix a payment](OpticalStates/payment.md) Two instruments with identical reporting rates on every input and the same minimum mean outgoing occupation can leave opposite parities on signals. Even the optimal one-excitation fraction is below one for the prescribed response with a preserved quadrature.
+**Current finding** · [Too many large readings](OpticalStates/ceiling.md) Perfect single-excitation signals would force more large field readings than an unchanged vacuum histogram allows, even with arbitrary blank states. This restricts outgoing waves. Energy stored inside a detector is a separate question.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -98,6 +98,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [38J · Can a clock sample independent readings by keeping the past?](OpticalStates/ticks.md) | Yes for an ideal family of quadratures. Exact independence at each tick excludes exponentially short memory in the stated norm. The lowest mean frequency is approached, never reached. |
 | [38K · Can an actual meter release the independent readings at each tick?](OpticalStates/meter.md) | A controlled line and separate probes give the desired finite list as a limit. The signed area measures probe disturbance. An ideal ground test supplies the binary decision. |
 | [38L · Does the calibrated bit require a single outgoing excitation or even fix the mean cost?](OpticalStates/payment.md) | No. Preserving the measured quadrature limits the one-excitation fraction on signals to 96.60%. Two equally cheap phase choices reach this ceiling and zero respectively. |
+| [38M · Could a different calibration give exactly one outgoing excitation per signal?](OpticalStates/ceiling.md) | No at any positive rate if a single unconditional vacuum quadrature histogram is preserved in the tested mode. At 29.29% the ceiling is 97.78%, attainable only at infinite mean occupation. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

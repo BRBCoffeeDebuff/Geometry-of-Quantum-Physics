@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 38M.** Screen whether changing the entire binary calibration can make exactly one excitation certain on signals while preserving the quadrature. Fix the vacuum signal rate. Find the sharp one-excitation fraction and examine its energetic attainability. Check approximate preservation and identify a test using actual quadrature data.
+**Current assignment — Note 38N.** Screen the amount inside the probe itself. Keep a pure initial pointer, the calibrated Gaussian return law and translation coupling. Can all signals enter a fixed action level with finite degeneracy? Quantify the least leakage and ask what changes if the pointer, coupling law or number of storage modes is changed. Compare with a direct oscillator readout.
 
 ## Current assessment
 
 **A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 38L |
+| Criterion | Assessment after 38M |
 |---|---|
-| Proof | [A line probe](OpticalStates/meter-proof.md) realizes a calibrated bit in a limit. Preserving the measured quadrature gives a sharp [96.60% ceiling](OpticalStates/payment-proof.md) on one matched excitation given a signal for that calibration. |
-| Simplicity | The speed of a pair of amplitudes fixes a least mean occupation. Their relative phase across a zero still changes the number statistics. Ordinary measurement theory gives the same result. |
-| Measurable distinction | For [one calibrated count model](OpticalStates/payment-check.md), signal plus multiple counts occurs on 6.21% of all launches versus .0234% for an imposed replacement. These are different instruments within quantum mechanics. No new lab data. |
+| Proof | [One vacuum histogram](OpticalStates/ceiling-proof.md) rules out exactly one matched outgoing excitation on every signal at any positive rate. Approaching the optimum requires [logarithmically growing mean occupation](OpticalStates/ceiling-cost.md). |
+| Simplicity | Signals alone would overfill the vacuum tail. No detailed detector response is required. The standard one-excitation wavefunction supplies the input to the proof. |
+| Measurable distinction | At the reference rate, 80% efficient [quadrature readout](OpticalStates/ceiling-check.md) predicts at least 6.35% in a specified tail for perfect signals versus 4.50% on vacuum. These are incompatible output requirements within ordinary physics. No lab observations. |
 | End-to-end explanation | Open. Ideal weak preparation requires ever more launches. It still presupposes a flag, a shared probability geometry and actual records. The universal action scale, irreversible selection, interactions of matter and physical spacetime dynamics remain unexplained. |
 
-**Current limit.** A common reporting law and even a common minimum cost do not select an individual outgoing action. Next relax the reporting law. A fixed deposit inside a detector would still need a separate account.
+**Current limit.** Bounds on a wave leaving the apparatus cannot settle the energy stored in the detector. Next examine a fixed action level of the probe itself.
 
 ## Progress
 
@@ -348,8 +348,9 @@
 | [38J](OpticalStates/ticks.md) | Can a clock sample independent readings by keeping the past? | Yes for an ideal family of quadratures. Exact independence at each tick excludes exponentially short memory in the stated norm. The lowest mean frequency is approached, never reached. |
 | [38K](OpticalStates/meter.md) | Can an actual meter release the independent readings at each tick? | A controlled line and separate probes give the desired finite list as a limit. The signed area measures probe disturbance. An ideal ground test supplies the binary decision. |
 | [38L](OpticalStates/payment.md) | Does the calibrated bit require a single outgoing excitation or even fix the mean cost? | No. Preserving the measured quadrature limits the one-excitation fraction on signals to 96.60%. Two equally cheap phase choices reach this ceiling and zero respectively. |
-| [38M](#from-a-wave-to-a-detector-record) | Could a different calibration give exactly one outgoing excitation per signal? | Next |
-| [38N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [38M](OpticalStates/ceiling.md) | Could a different calibration give exactly one outgoing excitation per signal? | No at any positive rate if a single unconditional vacuum quadrature histogram is preserved in the tested mode. At 29.29% the ceiling is 97.78%, attainable only at infinite mean occupation. |
+| [38N](#from-a-wave-to-a-detector-record) | Can the detector itself store exactly one fixed unit on every signal? | Next |
+| [38O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1305,7 +1306,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 38L.** The speed of a two-component amplitude gives a minimum occupation. It leaves a phase undetermined at a zero. Conventional quantum instruments make the ambiguity explicit. The action in the outgoing mode and an irreversible deposit inside the detector are distinct observables.
 
-**Next assignment, 38M.** Screen whether changing the entire binary calibration can make exactly one excitation certain on signals while preserving the quadrature. Fix the vacuum signal rate. Find the sharp one-excitation fraction and examine its energetic attainability. Check approximate preservation and identify a test using actual quadrature data.
+**Two hundred and seventy-eighth decision, 29 December 2026.** [38M](OpticalStates/ceiling.md) drops the entire signal law. Even one undisturbed vacuum histogram bounds the probability of one excitation given a signal. The best amplitude is capped and its complement makes the minimum mean cost grow logarithmically with inverse error. A tail counting all releases gives a simple test.
+
+**Simplicity check after 38M.** One histogram and a rate replace process tomography for this exclusion. The explanation is the usual oscillator wavefunction and nonnegative probabilities. It does not address what the detector stores or where the quantum of action comes from.
+
+**Next assignment, 38N.** Screen the amount inside the probe itself. Keep a pure initial pointer, the calibrated Gaussian return law and translation coupling. Can all signals enter a fixed action level with finite degeneracy? Quantify the least leakage and ask what changes if the pointer, coupling law or number of storage modes is changed. Compare with a direct oscillator readout.
 
 ## Define what light could minimize
 
@@ -2064,6 +2069,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[38K · An early reading while another probe listens](OpticalStates/meter.md)** An area on the time boundary measures the motion one probe transmits to another. A different overlap in the harmonic interior gives their shared fluctuations. Separate probes can read an ideal finite clock list in the endpoint limit. The controls pay for a disturbance even on vacuum.
 
 **[38L · A bit does not fix a payment](OpticalStates/payment.md)** Two instruments with identical reporting rates on every input and the same minimum mean outgoing occupation can leave opposite parities on signals. Even the optimal one-excitation fraction is below one for the prescribed response with a preserved quadrature.
+
+**[38M · Too many large readings](OpticalStates/ceiling.md)** Perfect single-excitation signals would force more large field readings than an unchanged vacuum histogram allows, even with arbitrary blank states. This restricts outgoing waves. Energy stored inside a detector is a separate question.
 
 ## Decide what survives
 
