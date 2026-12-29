@@ -829,6 +829,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Tune a dark port](OutcomeGeometry/passive.md) so the ways to pass an optical test cancel on empty input. A little light spoils the cancellation. Several such tests together can expose a negative probability hidden by a response curve that looks harmless on ordinary waves. The argument needs repeatable optical devices that can serve as sources as well as receivers.
 
+## 134. Test a superposition
+
+[A six-port comparison](OpticalStates/rays.md) tests a sum of three alternatives with different totals. A quarter-turn of one wave can extinguish the event. The same construction, generalized by earlier optical work, can probe any finite direction in a space of amplitudes. Requiring a legal result each time enforces the usual quantum probabilities on sharp, fully accessible preparations.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 36A.** Screen extending passive consistency to phase-sensitive sharp states. Can finite optical networks test every direction of an arbitrary finite occupation space using the extracted single level? Start with polynomial factorization in one mode. Break it on several modes and look for a constructive replacement. Separate a probability formula on supplied states from proving which states exist.
+**Current assignment — Note 36B.** Screen the extension from preparations to transformations. Can an independently processed entangled pair plus local ordering and physically interchangeable preparations force the completely positive instrument rule without assuming linear dynamics? Try a transpose and a nonlinear counterexample. Keep all outcomes, include infinite occupation and quantify the limits of finite reference energy.
 
 ## Current assessment
 
-**The strongest result is a conditional reconstruction of passive optical counting.** [The dark port](OutcomeGeometry/passive.md) gives the physical picture. [How much arrives and where?](OutcomeGeometry/action.md) takes a different route from dividing light. The [holography program](#holography-as-a-core-geometric-question) distinguishes boundary encoding, physical readout and gravitational duality.
+**The strongest result is a conditional reconstruction of quantum probabilities for optical superpositions.** [A six-port experiment](OpticalStates/rays.md) introduces the result. [The first unit](OutcomeGeometry/passive.md) explains the required optical resources. The [holography program](#holography-as-a-core-geometric-question) distinguishes boundary encoding, physical readout and gravitational duality.
 
-| Criterion | Assessment after 35Z |
+| Criterion | Assessment after 36A |
 |---|---|
-| Proof | Given a [minimum on time histories](ActionScale/boundary.md), a calibrated Gaussian match rule, a [shared probability geometry](OutcomeGeometry/gram.md), sharp phase-blind tests completely accessible to wave probes, a dark symbol and independent passive optical circuits, [35Z](OutcomeGeometry/passive-proof.md) forces the Poisson numbering. The earlier [agreement condition](OutcomeGeometry/labels-proof.md) and [thermal comparison](OutcomeGeometry/receiver-proof.md) are unnecessary on this route. |
-| Simplicity | An interference zero and division among several tests explain why negative coefficients cannot survive. The conventional calculation using Hilbert amplitudes is shorter. The extra cost has moved into the assumptions about preparation and readout. |
-| Measurable distinction | [The proposed optical test](OutcomeGeometry/passive-check.md) gives a 1.83 percentage point contrast against a phase-erased comparison. [A hidden label](OutcomeGeometry/receiver.md) illustrates a separate failure of complete wave access. No experiments or measured departure from standard physics. |
-| End-to-end explanation | Open. The action constant, a repeatable record and a calibrated wave law enter as inputs. The physical reasons for single irreversible outcomes and general dynamics of interacting matter remain unresolved. |
+| Proof | Start with a [minimum on time histories](ActionScale/boundary.md), calibrated Gaussian matching, [shared probability geometry](OutcomeGeometry/gram.md), a [reference detector and independent circuits](OutcomeGeometry/passive-proof.md). [36A](OpticalStates/rays-proof.md) forces a density operator for the wave-visible component of any count-normalized preparation. Perfect self-matching and full wave access give squared projections between rays. |
+| Simplicity | A dark port isolates the first level. Known optical synthesis lets us test every finite superposition. Ordinary quantum mechanics gives the probability directly once amplitudes and signals are specified. The reconstruction takes more assumptions and work. |
+| Measurable distinction | [Quarter-turn contrast](OpticalStates/rays-check.md) of 0.251 percentage points against a phase-erased signal. [Hidden information](OutcomeGeometry/receiver.md) breaks a stronger inference. No experiments or measured departure from standard physics. |
+| End-to-end explanation | Open. Supplied comparison geometry, action scale and sharp records still do substantial work. General physical dynamics, the occurrence of a single permanent record and interacting matter remain unresolved. |
 
-**Current limit.** A [highly selective filter](OutcomeGeometry/passive-leak.csv) loses almost all trials. Positivity of ideal rates constrains the theory. It cannot guarantee practical accuracy. Next test whether the same method can recover arbitrary phase-sensitive probabilities.
+**Current limit.** The result uses the consistency of every finite circuit. Individual events can be exceptionally rare. The [six-port test](OpticalStates/rays-test.csv) illustrates that cost. Next test a local process against an independent reference.
 
 ## Progress
 
@@ -284,8 +284,9 @@
 | [35X](OutcomeGeometry/labels.md) | Can the wave-history distance generate the geometry of individual records? | Gaussian wave comparisons and a saturated record agreement test force Poisson labels. A shared geometry then gives ordinary passive optical counting. Energy needs calibration. |
 | [35Y](OutcomeGeometry/receiver.md) | Can a second receiver give a symbol its number? | Quiet groups and a reciprocal test turn each symbol into a mixture of counts. Sharp accessibility or single-use discrimination then forces one count per symbol. |
 | [35Z](OutcomeGeometry/passive.md) | Can ordinary passive division supply the missing positivity? | An accessible dark symbol and consistent joint tests in passive circuits force the Poisson numbering. The agreement and thermal comparisons can both be dropped. |
-| [36A](#from-a-wave-to-a-detector-record) | Does the same circuit argument force the full probability rule for optical superpositions? | Next |
-| [36B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [36A](OpticalStates/rays.md) | Does circuit consistency give the optical probability rule for superpositions? | All finite directions can be tested. Normalized accessible sharp states have squared-overlap probabilities, even across modes and occupation totals. |
+| [36B](#from-a-wave-to-a-detector-record) | Can a local device acquire the quantum instrument law from consistency with a remote reference? | Next |
+| [36C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -984,7 +985,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 35Z.** Two earlier comparisons are gone. The cost has moved to composition, full wave access and arbitrarily precise filtering. Quantum amplitudes remain a shorter calculation when already available. The interference zero is a known optical effect.
 
-**Next assignment, 36A.** Screen extending passive consistency to phase-sensitive sharp states. Can finite optical networks test every direction of an arbitrary finite occupation space using the extracted single level? Start with polynomial factorization in one mode. Break it on several modes and look for a constructive replacement. Separate a probability formula on supplied states from proving which states exist.
+**Two hundred and fourteenth decision, 29 December 2026.** [36A](OpticalStates/rays.md) uses the polynomial identity of Aralov et al. in reverse. In the existing Gram representation the available joint tests force the accessible part of any normalized preparation to be a quantum density operator. Full accessibility and sharpness give a single ray. Product tests alone miss a swap witness.
+
+**Simplicity check after 36A.** The negative-count argument has become a general consistency test. The apparatus is much more complex than the conventional one-line probability rule. It is a conditional reconstruction, with no observed disagreement.
+
+**Next assignment, 36B.** Screen the extension from preparations to transformations. Can an independently processed entangled pair plus local ordering and physically interchangeable preparations force the completely positive instrument rule without assuming linear dynamics? Try a transpose and a nonlinear counterexample. Keep all outcomes, include infinite occupation and quantify the limits of finite reference energy.
 
 ## Define what light could minimize
 
@@ -1611,6 +1616,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[35Y · Test the meaning of a detector symbol](OutcomeGeometry/receiver.md)** Two distinguishable symbols can look identical to every wave. Quiet tests on divided light give an alternative conditional reconstruction and a finite check of how much one symbol can hide.
 
 **[35Z · Use a dark port to identify the first unit](OutcomeGeometry/passive.md)** One accessible symbol that never occurs on vacuum can suffice for a conditional reconstruction of counting by interference. The rule requires calibrated waves, independent matched tests and a common geometry.
+
+**[36A · Test a superposition](OpticalStates/rays.md)** The same wave geometry and optical apparatus constrain phase-sensitive preparations to use quantum probabilities, including entangled directions. Preparation, normalization and the geometry itself remain assumptions.
 
 ## Decide what survives
 
