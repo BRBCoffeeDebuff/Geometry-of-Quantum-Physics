@@ -1409,6 +1409,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The nearest start takes longer](OpticalStates/detour.md) · A start with one promoted particle beats a closer free state because the latter needs a transfer with no direct connection.
 
+## 279. Can hidden orbitals help the source?
+
+[Can hidden orbitals help the source?](OpticalStates/helpers.md) · Additional fermion orbitals cannot shorten this preparation with a free start and a full energy budget, even if we ignore their final state.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

@@ -168,7 +168,8 @@ def main():
                        "nearshape.py", "nearshape_plot.py",
                        "six.py", "six_plot.py",
                        "totals.py", "totals_plot.py",
-                       "detour.py", "detour_plot.py"):
+                       "detour.py", "detour_plot.py",
+                       "helpers.py", "helpers_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 41P.** Screen the effect of extra fermion modes and partial observation on the time bound. Allow a global free preparation delocalized over the device and its auxiliaries. Require the target locally and do not fix the final auxiliary state.
+**Current assignment — Note 41Q.** Screen a nonuniform wave across three orbital pairs. Seek a formula in terms of the largest singular amplitude, including when the initial determinant can involve hidden modes. Test vanishing amplitudes and phases.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 41O](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 41P](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 41O |
+| Criterion | Assessment after 41P |
 |---|---|
-| Proof | [Sharp bound](OpticalStates/detour-proof.md) for an arbitrary free start under one- and two-body controls in six orbitals. The fastest starts with one particle promoted. |
-| Simplicity | A forbidden direct transfer changes the optimum. Projective angle alone misses the physical restriction. |
-| Measurable distinction | [At equal cost](OpticalStates/detour-check.md) the closest start is limited to 97.72% while another free input reaches certainty. Ordinary quantum theory predicts both. |
+| Proof | [Same optimal cost](OpticalStates/helpers-proof.md) with arbitrarily many finite auxiliary orbitals, free global input and only the local target fixed. |
+| Simplicity | A parity calculation shows why hidden modes cannot shorten the route. The cost still covers the whole apparatus. |
+| Measurable distinction | [Local test](OpticalStates/helpers-check.md) at the shorter unrestricted budget, with a .9963613 pairwise ceiling versus certainty. Independent calibration is demanding. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The result takes the energy range, action scale, free initial choice and measurement law as premises.
+**Current limit.** Auxiliary modes may be ignored at readout. Their energy and any initially correlated resource still matter.
 
 ## Progress
 
@@ -429,8 +429,9 @@
 | [41M](OpticalStates/six.md) | Can six measured orbitals challenge a free source? | A free source can match a promoted particle to its vacancy in at most half the trials across four calibrated frames. Discarding trials lets a free control match perfectly. |
 | [41N](OpticalStates/totals.md) | Can we replace six occupation flags by two totals? | Three settings suffice. The sharp free bound extends the spin criterion to every occupation pattern. Two of three settings can give a false positive. |
 | [41O](OpticalStates/detour.md) | Is the closest free start the fastest? | No. A single promotion reaches the three-pair wave at the exact minimum cost 0.95532. The nearest free state needs at least 1.16357 with one- and two-body controls. |
-| [41P](#from-a-wave-to-a-detector-record) | Can unobserved auxiliary orbitals shorten the optimal route? | Next |
-| [41Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [41P](OpticalStates/helpers.md) | Can hidden orbitals shorten the optimal route? | The same exact minimum holds for a local target with any finite number of hidden modes. The budget must include their full energy range. |
+| [41Q](#from-a-wave-to-a-detector-record) | Does one singular amplitude set the optimal pairwise cost for unequal weights? | Next |
+| [41R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1719,7 +1720,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 41O.** One forbidden matrix element explains why the closest state loses. A graph of allowed transfers selects a different optimal start from unrestricted ray distance.
 
-**Next assignment, 41P.** Screen the effect of extra fermion modes and partial observation on the time bound. Allow a global free preparation delocalized over the device and its auxiliaries. Require the target locally and do not fix the final auxiliary state.
+**Three hundred and fifty-ninth decision, 29 December 2026.** [41P](OpticalStates/helpers.md) removes isolation and a prescribed final auxiliary state from the three-pair speed bound. A global free start and a whole-system spectral budget remain necessary assumptions of the proof.
+
+**Simplicity check after 41P.** A count of three visible particles replaces control of the final auxiliary state. The price is a budget on the whole apparatus.
+
+**Next assignment, 41Q.** Screen a nonuniform wave across three orbital pairs. Seek a formula in terms of the largest singular amplitude, including when the initial determinant can involve hidden modes. Test vanishing amplitudes and phases.
 
 ## Define what light could minimize
 
@@ -2640,6 +2645,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[41N · A test with two counters](OpticalStates/totals.md)** Three settings suffice. A free source can produce strong interference after mixing, but only at the cost of direct count fluctuations.
 
 **[41O · The nearest start takes longer](OpticalStates/detour.md)** The fastest pairwise route starts with one promoted particle. In the closest starting frame the target includes a configuration differing in all three occupations. This extra transfer costs time.
+
+**[41P · Can hidden orbitals help the source?](OpticalStates/helpers.md)** Extra fermion orbitals cannot buy a shorter route when the budget covers all of them. The local target can be tested with no condition on the other outputs.
 
 ## Decide what survives
 

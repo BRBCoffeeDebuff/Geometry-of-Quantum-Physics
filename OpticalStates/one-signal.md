@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 41O in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 41P in brief.
 
 ## The shortest way to see the difference
 
@@ -366,6 +366,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## The nearest start takes longer
 
 [See the calculation](detour.md). A start with one promoted particle beats a closer free state because the latter needs a transfer with no direct connection.
+
+## Can hidden orbitals help the source?
+
+[See the calculation](helpers.md). Additional fermion orbitals cannot shorten this preparation with a free start and a full energy budget, even if we ignore their final state.
 
 ## Take stock
 

@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [The nearest start takes longer](OpticalStates/detour.md) The fastest pairwise route starts with one promoted particle. In the closest starting frame the target includes a configuration differing in all three occupations. This extra transfer costs time.
+**Current finding** · [Can hidden orbitals help the source?](OpticalStates/helpers.md) Extra fermion orbitals cannot buy a shorter route when the budget covers all of them. The local target can be tested with no condition on the other outputs.
 
 ### What the geometry explains so far
 
@@ -189,6 +189,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [41M · Can six measured orbitals challenge a free source?](OpticalStates/six.md) | A free source can match a promoted particle to its vacancy in at most half the trials across four calibrated frames. Discarding trials lets a free control match perfectly. |
 | [41N · Can we replace six occupation flags by two totals?](OpticalStates/totals.md) | Three settings suffice. The sharp free bound extends the spin criterion to every occupation pattern. Two of three settings can give a false positive. |
 | [41O · Is the closest free start the fastest?](OpticalStates/detour.md) | No. A single promotion reaches the three-pair wave at the exact minimum cost 0.95532. The nearest free state needs at least 1.16357 with one- and two-body controls. |
+| [41P · Can hidden orbitals shorten the optimal route?](OpticalStates/helpers.md) | The same exact minimum holds for a local target with any finite number of hidden modes. The budget must include their full energy range. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
