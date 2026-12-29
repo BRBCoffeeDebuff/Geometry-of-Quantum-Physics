@@ -641,6 +641,10 @@ Distances can stay the same while a triangle's phase changes. Under a particular
 
 A stretched spring has energy to spare if you suddenly reverse the pull. Suppose an excited source must carry at least one extra energy unit. An average surplus of 0.01 allows at most one excitation per hundred runs. [Measure the force curve and the energy step](RayGeometry/force.md) to bound how far two prepared states can move apart. A spring alone gives the surplus. The step still needs an explanation.
 
+## 87. Count the zeros
+
+Build the cheapest state at each force. In one source, the connected levels run 0, 1, 2, 3 and up. In another, they run 0, 1, 2, 1, 2, 3 and up. The repeated numbers belong to different states. [One downward step](RayGeometry/ladder.md) lets two turns cancel while their magnitudes still multiply. Every average work reading agrees. With the same unit force, one source gives about 37 zeros per hundred releases and the other gives 30.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

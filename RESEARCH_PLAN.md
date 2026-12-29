@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 34F.** Screen exact affine force laws and inverse oscillator problems. Does exact quadratic response and a rotating force imply coherent overlap without the driven gap assumption? Start with a single frequency, allow degeneracy and identify any cyclicity needed.
+**Current assignment — Note 34G.** Screen spectroscopic sum rules and quantum metric saturation. Can a response measurement restricted to transitions coupled by the force determine the geometry, without a gap requirement for invisible states? Test the repeated ladder and quantify sensitivity to weak low frequencies.
 
 ## Current assessment
 
@@ -237,8 +237,9 @@
 | [34C](RayGeometry/basis.md) | Can separate basis checks fix a shared direction? | A linear one-unit tangent follows at equal frequency. Strong superpositions can still fail. |
 | [34D](RayGeometry/window.md) | Can finite error erase the tangent? | Yes. A usable finite-amplitude fidelity bound remains, with a severe calibration cost. |
 | [34E](RayGeometry/force.md) | Can a spring bound state distance? | Linear control, static response and a known gap can replace a distance assumption. |
-| [34F](#from-a-wave-to-a-detector-record) | Is a lower bound on the driven gap really needed? | Next |
-| [34G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [34F](RayGeometry/ladder.md) | Does an exact spring response fix the source? | Yes for a simple ladder. A repeated level can hide a change from 37% to 30% vacuum. |
+| [34G](#from-a-wave-to-a-detector-record) | What must the force be able to excite? | Next |
+| [34H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -749,7 +750,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 34E.** Work after a switch can be easier to measure than a pair of interfering states. Completing the square stays shorter for a known oscillator. The work test assumes controlled linear coupling and a suitable gap, and it does not give the action scale.
 
-**Next assignment, 34F.** Screen exact affine force laws and inverse oscillator problems. Does exact quadratic response and a rotating force imply coherent overlap without the driven gap assumption? Start with a single frequency, allow degeneracy and identify any cyclicity needed.
+**One hundred and sixty-seventh decision, 29 December 2026.** [34F](RayGeometry/ladder.md) fixes all scalar links from equilibrium response, then breaks uniqueness with repeated levels. Even mean switch work at every pair misses the difference.
+
+**Simplicity check after 34F.** One extra link direction separates the static energy problem from the overlap problem. Conventional oscillator calculus still gives the shorter forward prediction. The inverse result identifies a previously hidden assumption about level multiplicity.
+
+**Next assignment, 34G.** Screen spectroscopic sum rules and quantum metric saturation. Can a response measurement restricted to transitions coupled by the force determine the geometry, without a gap requirement for invisible states? Test the repeated ladder and quantify sensitivity to weak low frequencies.
 
 ## Define what light could minimize
 
@@ -1282,6 +1287,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[34D · Imperfect calibration](RayGeometry/window.md)** A dead zone can remove the derivative. A common approximate one-unit frame still exists at an intermediate strength under stated errors, with no microscopic explanation of the flag.
 
 **[34E · Force reversal](RayGeometry/force.md)** uses a static force curve and an excitation gap to bound a finite state change. The mean and chord follow together in the calibrated case.
+
+**[34F · One downward step](RayGeometry/ladder.md)** preserves a perfect static force curve and free time evolution while changing vacuum probability, phase and distance. Simple levels exclude this example and force the standard links.
 
 ## Decide what survives
 
