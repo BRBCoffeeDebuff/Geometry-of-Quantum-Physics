@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What the clock explains and what the detector adds](OpticalStates/chain.md)** · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Borrow a reference, then return it](OpticalStates/calibrate.md) Random displacement and compensation recover a rule for unknown inputs from ordinary-wave calibration and exact exchangeability. A discrete grid can hide a point exception. The error of direct inversion can be large.
+**Current finding** · [What the pairing of settings buys](OpticalStates/blur.md) A known distribution of reference settings gives a stable comparison for a deliberately blurred measurement. The sharp guarantee can be too weak to use. The predictions agree with standard quantum optics.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -63,6 +63,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [37A · Can reversibility force the geometry of phase space?](OpticalStates/oriented.md) | For one mode, if the centered blank response changes. A reversible area change would force all available scans to be ordinary wave mixtures. An independent reference excludes reversed orientation. |
 | [37B · Does a reversible optical device preserve every phase pairing?](OpticalStates/pairing.md) | Yes for any finite number of modes with measured displacement covariance, substitution, a changed blank and joint control beside one spare. Slopes of silence for up to three forward uses and their reverses force the full form. |
 | [37C · Can tests on ordinary waves supply the displacement law?](OpticalStates/calibrate.md) | Yes with exact wave calibration, substitution and a compensated continuous random offset. One order of wave return then gives both inverses on unknown inputs. Exceptional labels can evade the bare inference. |
+| [37D · Can finite calibration error control predictions on unknown inputs?](OpticalStates/blur.md) | For a sufficiently blurred corrected readout, ordinary waves give an exact positive comparison with linear error control. The direct sharp bound can be vacuous even with tiny integrated errors. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

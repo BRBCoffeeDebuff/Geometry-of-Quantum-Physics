@@ -250,3 +250,11 @@ Run pairing.py and pairing_plot.py as in [Replay](#replay). Seed 3702 and $10^{-
 [Proof and restricted counterexample](calibrate-proof.md), [apparatus](calibrate-check.md), [number cutoff](calibrate-cut.csv), [null settings](calibrate-null.csv), [smoothing](calibrate-blur.csv). [Primary](calibrate-test.csv) compares two controllers at half transmission. Next test finite-error stability.
 
 Run calibrate.py and calibrate_plot.py as in [Replay](#replay). Deterministic $10^{-8}$ absolute tolerance on the optical comparisons. Replay matched 167 tables and 29 figures byte for byte.
+
+## 37D · Can finite calibration error control predictions on unknown inputs?
+
+29 December 2026 UTC · [Source b21fc40](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b21fc409448b22b60406db1f6d95395109a9920e) · [Frozen comparison b1ca59d](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b1ca59d6b6291c21317527fbd709dfbb70edf55d) · [Closest result and search log](blur-protocol.md) · [Finding, derivation and test](blur.md) · [Data](blur-data.csv) · [Solver](blur.py) · [Plot](blur_plot.py)
+
+[Positive recipe and stability bound](blur-proof.md), [readout and cost](blur-check.md), [covariance](blur-cov.csv), [scalar failure](blur-witness.csv), [sharp bound](blur-stability.csv), [reference budget](blur-budget.csv). [Primary](blur-test.csv) distinguishes matched from independent controls. Next return to the energy meter.
+
+Run blur.py and blur_plot.py as in [Replay](#replay). Deterministic $10^{-8}$ optical tolerance. The clean replay matched 173 tables and 30 figures.

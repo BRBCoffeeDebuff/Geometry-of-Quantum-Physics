@@ -945,6 +945,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Add a small random wave and subtract its calibrated contribution](OpticalStates/calibrate.md). With exact mixture rules this can replace an assumption about how a machine treats every unknown pulse. A finite displacement grid can still hit or miss a special setting.
 
+## 163. What the pairing of settings buys
+
+[Pair the input and output settings](OpticalStates/blur.md) when comparing a pulse with ordinary waves. This gives a stable prediction if the detector setting has sufficient deliberate spread. Shuffling the same settings gives a different answer.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

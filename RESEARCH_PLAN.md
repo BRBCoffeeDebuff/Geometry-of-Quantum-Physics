@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 37D.** Screen the stability of the recovered displacement law. Try a broad but finite random reference and a deliberately smoothed readout to control finite calibration errors without unstable deconvolution. Seek a bound or failure for the actual quiet probability. Distinguish known offsets, hidden control error and assumptions already implied by the one-mode scan. Test against a high-frequency adversary and ordinary quantum sensitivity.
+**Current assignment — Note 37E.** Return to the amount recorded on one trial. Screen whether the reconstructed optical instrument theory, an independent mean energy calibration on wave labels and the noise of one phase-randomized pulse force a meter to read whole energy steps. Try an unbiased repeatable counterexample before imposing a variance condition. Treat loss, several modes, degeneracy and the difference between meter labels and energy actually transferred separately. Compare the assumptions with 35P and 35S.
 
 ## Current assessment
 
@@ -313,8 +313,9 @@
 | [37A](OpticalStates/oriented.md) | Can reversibility force the geometry of phase space? | For one mode, if the centered blank response changes. A reversible area change would force all available scans to be ordinary wave mixtures. An independent reference excludes reversed orientation. |
 | [37B](OpticalStates/pairing.md) | Does a reversible optical device preserve every phase pairing? | Yes for any finite number of modes with measured displacement covariance, substitution, a changed blank and joint control beside one spare. Slopes of silence for up to three forward uses and their reverses force the full form. |
 | [37C](OpticalStates/calibrate.md) | Can tests on ordinary waves supply the displacement law? | Yes with exact wave calibration, substitution and a compensated continuous random offset. One order of wave return then gives both inverses on unknown inputs. Exceptional labels can evade the bare inference. |
-| [37D](#from-a-wave-to-a-detector-record) | Can finite calibration error control predictions on unknown inputs? | Next |
-| [37E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [37D](OpticalStates/blur.md) | Can finite calibration error control predictions on unknown inputs? | For a sufficiently blurred corrected readout, ordinary waves give an exact positive comparison with linear error control. The direct sharp bound can be vacuous even with tiny integrated errors. |
+| [37E](#from-a-wave-to-a-detector-record) | Can a single noise measurement fix the energy readings? | Next |
+| [37F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1130,7 +1131,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 37C.** Exact calibration on ordinary waves and one direction of return can replace stronger assumptions on all unknown inputs for the compensated setup. The remaining requirement of exact continuous calibration makes the stability question central.
 
-**Next assignment, 37D.** Screen the stability of the recovered displacement law. Try a broad but finite random reference and a deliberately smoothed readout to control finite calibration errors without unstable deconvolution. Seek a bound or failure for the actual quiet probability. Distinguish known offsets, hidden control error and assumptions already implied by the one-mode scan. Test against a high-frequency adversary and ordinary quantum sensitivity.
+**Two hundred and forty-third decision, 29 December 2026.** [37D](OpticalStates/blur.md) finds the threshold covariance for a universal positive averaging recipe. Matched Gaussian settings reproduce a blurred detector probability. Shuffling preserves both marginals but changes the answer by 11.65 percentage points. Sharp recovery with the one-mode regularity bound remains poorly conditioned.
+
+**Simplicity check after 37D.** A positive average makes one blurred comparison simpler. It leaves the original sharp probability poorly controlled and does not explain why a detector records one energy. The next test returns to individual readings using the reconstructed domain.
+
+**Next assignment, 37E.** Return to the amount recorded on one trial. Screen whether the reconstructed optical instrument theory, an independent mean energy calibration on wave labels and the noise of one phase-randomized pulse force a meter to read whole energy steps. Try an unbiased repeatable counterexample before imposing a variance condition. Treat loss, several modes, degeneracy and the difference between meter labels and energy actually transferred separately. Compare the assumptions with 35P and 35S.
 
 ## Define what light could minimize
 
@@ -1819,6 +1824,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[37B · What a spare mode can tell us](OpticalStates/pairing.md)** A maximum of silence cannot have a slope. Using that fact beside one spare mode forces a reversible device with a changed blank to preserve every phase pairing under explicit scan laws. Total volume alone misses the restriction.
 
 **[37C · Borrow a reference, then return it](OpticalStates/calibrate.md)** Random displacement and compensation recover a rule for unknown inputs from ordinary-wave calibration and exact exchangeability. A discrete grid can hide a point exception. The error of direct inversion can be large.
+
+**[37D · What the pairing of settings buys](OpticalStates/blur.md)** A known distribution of reference settings gives a stable comparison for a deliberately blurred measurement. The sharp guarantee can be too weak to use. The predictions agree with standard quantum optics.
 
 ## Decide what survives
 
