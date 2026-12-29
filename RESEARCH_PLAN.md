@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 39V.** Screen a conditional energy test. For the single cubic coupling, find what leaves the line when the pointer reports a hit. Keep the unconditional balance as a check. Compare the actual incident mode, its orthogonal complement and total outgoing energy. Can an arbitrary final pointer effect make a yes record certify that a photon was removed? Include vacuum false alarms and the costs of controlling the pointer. Test position tails and the better finite decision before adding any new interaction.
+**Current assignment — Note 39W.** Screen which premise prevents this meter from removing a photon. Keep fixed-momentum probes but allow a second field weight. Compare commuting and conjugate components, a complete optical mode and compact gate weights. Seek a counterexample to the mean bound with two probes or a wider obstruction. Distinguish changes of mean, exact vacuum and a stored payment.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 39U](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 39V](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 39U |
+| Criterion | Assessment after 39V |
 |---|---|
-| Proof | [One curve](OpticalStates/matched.md) nearly optimizes amplitude sensing. [A separate bound](OpticalStates/recognize-proof.md) for every measurement of that fixed pointer gives only about 1,218 hits per million photon trials at 100 false alarms per million blanks. |
-| Simplicity | The time sheet and the slope of its boundary price a sensitive reading. One overlap explains a histogram when the quantum state and pointer noise are specified. A yes record needs an additional decision rule. |
-| Measurable distinction | [A test with photon and vacuum trials](OpticalStates/recognize-check.md) compares a finite pointer to an ideal quadrature. The predictions use ordinary quantum physics. No experiment run. |
+| Proof | [One measured quadrature](OpticalStates/remains-proof.md) leaves at least one excitation in the original mode on average on every selected one-photon ensemble. [An all-orders bound](OpticalStates/remains-empty.md) limits the empty-mode probability to 56.973% for the cubic. |
+| Simplicity | One squared slope prices the added mean number. A mode angle says how this divides between output shapes. The optical state and measurement rule are supplied. |
+| Measurable distinction | [An independent output monitor](OpticalStates/remains-check.md) distinguishes the meter from an empty-output assumption. This is a prediction within conventional physics. No experiment run. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The pointer adds the same mean energy to the outgoing field on vacuum and photon inputs. This unconditional statement leaves open what happens on trials when the detector signals.
+**Current limit.** The pointer result supplies evidence about the input. It cannot certify that the original mode is empty. The single-component assumption is the next test.
 
 ## Progress
 
@@ -383,8 +383,9 @@
 | [39S](OpticalStates/replycost.md) | How much meter energy does the actual reply require? | A five-bit reply works at 195 units where the old precision cost over 2,010. Including signal energy selects eighteen preparations for a Gaussian position reading. |
 | [39T](OpticalStates/matched.md) | Can the same geometry select the source pulse and the reading? | Use the same antisymmetric curve to send and read a signed amplitude. Maximum free action never gives the best timed pulse. A simple cubic achieves over 99.45% of the best information in the main example. |
 | [39U](OpticalStates/recognize.md) | What can the same timed meter tell us about a single photon? | At 100 false alarms per million blanks, position gives about 1,151 hits per million photon trials. Any measurement of the same pointer is limited to about 1,218. The interaction adds energy to the line. |
-| [39V](#from-a-wave-to-a-detector-record) | When this meter signals, what remains in the outgoing light? | Next |
-| [39W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [39V](OpticalStates/remains.md) | When this meter signals, what remains in the outgoing light? | No readout of this pointer can certify that the incoming mode is empty. On a hit it contains at least one photon on average. A different question is whether any photons remain on a particular trial. |
+| [39W](#from-a-wave-to-a-detector-record) | Can a second field component let the meter remove a photon? | Next |
+| [39X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1485,7 +1486,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 39U.** One weighted field component and a noisy pointer suffice to explain the histogram. The standard quantum calculation already gives this distribution. The boundary geometry fixes an overlap, and photon preparation, the final decision and energy transfer remain separate.
 
-**Next assignment, 39V.** Screen a conditional energy test. For the single cubic coupling, find what leaves the line when the pointer reports a hit. Keep the unconditional balance as a check. Compare the actual incident mode, its orthogonal complement and total outgoing energy. Can an arbitrary final pointer effect make a yes record certify that a photon was removed? Include vacuum false alarms and the costs of controlling the pointer. Test position tails and the better finite decision before adding any new interaction.
+**Three hundred and thirteenth decision, 29 December 2026.** [39V](OpticalStates/remains.md) proves a conditional mean identity on one-photon inputs and a sharp ceiling of 56.973% for emptying the original mode by selecting a pointer result in the cubic example. The finite decision of 39U actually leaves that mode empty on just 0.2934% of hits.
+
+**Simplicity check after 39V.** One mode overlap allocates a positive gradient cost between the incoming shape and the other modes. The mean number identity simplifies the count. Energy retains a frequency cross term. A universal payment still requires a new physical argument.
+
+**Next assignment, 39W.** Screen which premise prevents this meter from removing a photon. Keep fixed-momentum probes but allow a second field weight. Compare commuting and conjugate components, a complete optical mode and compact gate weights. Seek a counterexample to the mean bound with two probes or a wider obstruction. Distinguish changes of mean, exact vacuum and a stored payment.
 
 ## Define what light could minimize
 
@@ -2314,6 +2319,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[39T · One curve for source and meter](OpticalStates/matched.md)** The pulse with greatest total action never gives the clearest timed reading in this model. The best shape to transmit is also the best weight to listen with. A simple cubic captures over 99.45% of the available information in the worked example.
 
 **[39U · Recognizing one photon](OpticalStates/recognize.md)** A nearly optimal amplitude meter misses over 99.8% of single photons at the chosen false-alarm cap. Changing the final measurement helps a little. A positive report alone cannot establish absorption.
+
+**[39V · What leaves after a signal](OpticalStates/remains.md)** On any selected trials of the one-photon input, the original mode still holds at least one excitation on average for this single coupling. Even the best possible choice of rare events leaves it empty at most 56.973% of the time.
 
 ## Decide what survives
 

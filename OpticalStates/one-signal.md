@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 39U in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 39V in brief.
 
 ## Draw one picture
 
@@ -119,6 +119,12 @@ Here the sheet helps with a design choice. Find one curve that makes the sheet e
 [Put one photon in that same optical mode](recognize.md). A photon can push the pointer either way. Some vacuum readings are just as large. If we allow 100 false alarms per million blank trials, the most informative yes or no measurement of this pointer recognizes only about 1,218 photons per million photon trials.
 
 Even a yes leaves a question. Did the detector take a photon from the wave? The interaction actually adds the same average energy to the line with or without a photon. We need to look at the outgoing field on the particular trials that led to a yes.
+
+## Is a signal a receipt for a photon?
+
+[Look at the light again after a yes](remains.md). With this meter, the original optical mode still holds at least one photon on average. Sometimes it is empty. Even if we accepted the most unusual reports, we could make it empty on at most 56.973% of the selected trials for this pulse.
+
+The apparatus sends a wave back into the line. The angle between the mode it hears and the mode we sent determines where the extra mean number goes. Counting what comes out does not say whether any particular photon stayed or was replaced.
 
 ## Take stock
 
