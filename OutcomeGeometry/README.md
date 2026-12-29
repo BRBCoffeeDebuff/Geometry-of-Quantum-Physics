@@ -72,3 +72,11 @@ Run slice.py and slice_plot.py with silence.py available as in [Replay](#replay)
 [Proof](floor-proof.md) starts with the fixed-mean convexity argument in Nair Eqs. 49–52. A complex extension gives a sharp pair coefficient. The [preselected comparison](floor-test.csv) uses 20,970 calibration shots, .001 bias and .01 risk. The exploratory optimal threshold .72179375417845 for the six-pair score at mean 64 has an [integer certificate](floor_certificate.py) with [endpoints](floor-certificate.csv). Next remove the mean.
 
 Run floor.py, floor_certificate.py and floor_plot.py as in [Replay](#replay). [Linear programs](floor-lp.csv) · [Number propagation](floor-propagate.csv) to $10^{-9}$ · [Two-count mixtures](floor-pairs.csv) · [Scaling](floor-asymptotic.csv). Deterministic.
+
+## 35H · Can two quiet fractions replace calibration of the mean?
+
+29 December 2026 UTC · [Source 896d591](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/896d59137e1e660f3942e69c50828e8c67334bfa) · [Frozen comparison 12222a7](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/12222a7e8b43db25e503b0b34ec112ad5e8330ca) · [Closest result and search log](pair-protocol.md) · [Finding, derivation and test](pair.md) · [Data](pair-data.csv) · [Solver](pair.py) · [Plot](pair_plot.py)
+
+[Proof](pair-proof.md) specializes the general linear-program comparison on p. 6 of [Fundamental limits](https://arxiv.org/pdf/2503.17480#page=6). A change of weights gives both a tangent score and the sharp infimum over all photon distributions. A single threshold without a mean fails. [Calibration design](pair-test.csv) uses 153,118 independent paired readings, .001 bias and .01 risk. [Losses](pair-fake.csv) can invalidate it. Next test whether splitting laws justify a count model.
+
+Run pair.py and pair_plot.py with floor.py available as in [Replay](#replay). Deterministic [optical propagation](pair-optical.csv) to $10^{-10}$, [linear programs](pair-opt.csv) to $10^{-8}$ at the largest cutoff, [far-tail solutions](pair-tail.csv) including failed attempts.

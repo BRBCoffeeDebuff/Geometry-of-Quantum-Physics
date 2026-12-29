@@ -753,6 +753,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Count the blank trials](OutcomeGeometry/floor.md) in an independent calibration. In a particular passive device known to receive 64 photons on average, fewer than 72.179% blank trials force a separate interference score above 75%. Change the mean and the identical blank rate can allow a score below 75%. The calculation checks a consequence of the photon model. It assumes the very unit we still need to explain.
 
+## 115. Predict a fringe at unknown brightness
+
+[An extra quiet reading](OutcomeGeometry/pair.md) replaces the known mean for one interference comparison. For the reference pulse the first detector is silent 68.679% of the time and both are silent 47.168% of the time. Under the specified optics that forces a plus rate above 75%. Lose about half the arriving light to inefficient detectors and a brighter input can mimic both readings while giving only 74.436%.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 35H.** Screen two dark probabilities without a mean calibration or upper cutoff. Ask what they can certify about complex path interference and which statistics, action scales or gates remain undetermined. Include high-number contamination, unknown detector efficiency and finite experimental precision.
+**Current assignment — Note 35I.** Screen whether consistent silence probabilities across arbitrary divisions of a beam force integer counts without an input photon model. Compare physical splitting with attenuation alone. Test finite resolution and ask what fixes the energy carried by a count.
 
 ## Current assessment
 
@@ -265,8 +265,9 @@
 | [35E](OutcomeGeometry/weak.md) | Can many weak transfers generate the light geometry and a readable mark? | Concentrated incident number gives the full overlap limit. The tapped light can still contain no readable relative phase. |
 | [35F](OutcomeGeometry/slice.md) | What fraction of the retained beam does the reader need? | A growing number in a vanishing fraction can suffice in the limit. At any finite number, some lost light forbids the full perfect service. |
 | [35G](OutcomeGeometry/floor.md) | Can a single quiet fraction certify the limiting path geometry? | With a known mean and common rotations, one dark probability controls the complex path matrix. Removing the mean breaks the test. |
-| [35H](#from-a-wave-to-a-detector-record) | Can two quiet fractions replace calibration of the mean? | Next |
-| [35I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [35H](OutcomeGeometry/pair.md) | Can two quiet fractions replace calibration of the mean? | Yes for a specified interference bound. Losses in the taps can fake both readings. |
+| [35I](#from-a-wave-to-a-detector-record) | Can splitting a beam into many ports force an integer count? | Next |
+| [35J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -889,7 +890,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 35G.** A single real calibration can constrain a whole interference pattern. It uses a known mean, a common calibrated rotation and number statistics. It cannot explain the origin of one quantum or a readable mark.
 
-**Next assignment, 35H.** Screen two dark probabilities without a mean calibration or upper cutoff. Ask what they can certify about complex path interference and which statistics, action scales or gates remain undetermined. Include high-number contamination, unknown detector efficiency and finite experimental precision.
+**One hundred and ninety-fifth decision, 29 December 2026.** [35H](OutcomeGeometry/pair.md) uses two nested dark flags to predict a lower bound on a different interference measurement without input mean or upper cutoff. A second flag detects the earlier false match. Losses or reversal of the path phases defeat the inference.
+
+**Simplicity check after 35H.** The joint readings remove a source calibration for one fixed observable. The passive response and photon law still do most of the explanatory work. The smooth inequality also holds for continuously varying exponents under the same analytic formula.
+
+**Next assignment, 35I.** Screen whether consistent silence probabilities across arbitrary divisions of a beam force integer counts without an input photon model. Compare physical splitting with attenuation alone. Test finite resolution and ask what fixes the energy carried by a count.
 
 ## Define what light could minimize
 
@@ -1478,6 +1483,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[35F · Give the reader part of the retained beam](OutcomeGeometry/slice.md)** A passive mixer and phase feedback attain the pair optimum. One returned photon on average helps substantially. Exact correction of every silent message with four labels is much stricter.
 
 **[35G · Check a complex pattern with a quiet port](OutcomeGeometry/floor.md)** A known mean and one empty-port rate can certify an interference bound despite arbitrary number fluctuations. A different mean can reverse the result.
+
+**[35H · Predict a fringe at unknown brightness](OutcomeGeometry/pair.md)** With two calibrated taps we can bound an interference score even when the average brightness is unknown. The calculation assumes how photons split.
 
 ## Decide what survives
 

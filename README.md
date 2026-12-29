@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What can a drawing of light explain?](RayGeometry/route.md)** · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Check a complex pattern with a quiet port](OutcomeGeometry/floor.md) A known mean and one empty-port rate can certify an interference bound despite arbitrary number fluctuations. A different mean can reverse the result.
+**Current finding** · [Predict a fringe at unknown brightness](OutcomeGeometry/pair.md) With two calibrated taps we can bound an interference score even when the average brightness is unknown. The calculation assumes how photons split.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -15,6 +15,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [35E · Can many weak transfers generate the light geometry and a readable mark?](OutcomeGeometry/weak.md) | Concentrated incident number gives the full overlap limit. The tapped light can still contain no readable relative phase. |
 | [35F · What fraction of the retained beam does the reader need?](OutcomeGeometry/slice.md) | A growing number in a vanishing fraction can suffice in the limit. At any finite number, some lost light forbids the full perfect service. |
 | [35G · Can a single quiet fraction certify the limiting path geometry?](OutcomeGeometry/floor.md) | With a known mean and common rotations, one dark probability controls the complex path matrix. Removing the mean breaks the test. |
+| [35H · Can two quiet fractions replace calibration of the mean?](OutcomeGeometry/pair.md) | Yes for a specified interference bound. Losses in the taps can fake both readings. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
