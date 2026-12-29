@@ -94,6 +94,8 @@ The sheet picture helps quantify the missing information. Allow an edge weight o
 
 **Let the receiver be unknown.** [Compare four rates](reference.md) using a laser and a blank. Even the best fixed receiver cannot make an ordinary mixture of laser pulses score above 8.12 points. One photon and the calculated sweep give 17.46. Keep a separate bright warning and scramble the phase.
 
+**Compare different pairs.** [Two readings chosen from six stations](pairs.md) can test whether one list of potential answers suffices, without a number monitor. A common list with no double clicks has at most one yes. For the predicted single-station rate, such lists would need at least 3.15% doubles. A photon gives zero in the model. A tag on either route can fake the effect.
+
 ## The short route from a wave to two readings
 
 **First count the silences on complete pulses.** Suppose the direct reading has the same distribution as the sum of independent readings on equal pieces of the wave. Under repeated subdivision an ordinary pulse behaves statistically like a Poisson number of positive payments. There can be no payment, exactly one, or several. The amount of each payment might still vary.
@@ -196,4 +198,4 @@ There is also a [split-meter argument](split.md) for sharp and noisy receivers i
 2. The [classical routing model](../PhaseRouting/README.md) still permits rescaling and partial transfers at finite duration. The optical reconstruction uses additional statistical and composition assumptions. The pad test also needs a calibrated relation between phase shifts and energy.
 3. The account assumes there are definite records to compare. It leaves open how one stable record forms, how matter interacts and how propagation in spacetime arises.
 
-The [next investigation](../RESEARCH_PLAN.md) asks if sending the two halves to a randomly chosen pair of detectors can replace the bright warning and both references.
+The [next investigation](../RESEARCH_PLAN.md) returns to the time boundary and asks whether giving it an integer winding can coexist with balanced mixing.

@@ -1169,6 +1169,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Replace two photon calibrations](OpticalStates/reference.md) by running the receiver with a laser and a blank. Scramble the phase so that the receiver cannot tell which input it got from the direction of the wave. The test still needs a separate instrument to warn about bright pulses.
 
+## 219. Two readings from six stations
+
+[Choose two of six stations](OpticalStates/pairs.md) for each launch. If each had an answer ready for its own half-pulse and two yeses never occur together, the six answers could include at most one yes. A single photon at the model receiver violates that limit. Marking which port a pulse used could counterfeit the results.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

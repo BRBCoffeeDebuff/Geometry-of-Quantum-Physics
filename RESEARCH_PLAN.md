@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 39H.** Screen a randomized pair test with a balanced optical splitter. Drop the number monitor, vacuum and laser scores. Allow different arbitrary binary receivers. Derive when one shared distribution of hypothetical clicks exists and try to break its physical premises with switch-dependent modes or shared electronics.
+**Current assignment — Note 39I.** Return to the time boundary. Screen the proposal that making its integrated waveform an angle supplies the missing integer. Require a physical balanced mixer on two independent histories, including one turn and a blank. Compare deterministic, fluctuating and zero-winding responses at the same energy. Identify whether the integer affects any ordinary optical observation.
 
 ## Current assessment
 
 **A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 39E](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 39G |
+| Criterion | Assessment after 39H |
 |---|---|
-| Proof | [A sharp bound](OpticalStates/reference-proof.md) permits any fixed binary receiver. A vacuum run, a laser and a bright warning limit coherent light to 8.12 points. |
-| Simplicity | Two reference pulses replace difficult number-input calibrations. The separate monitor and the phase control are still physical assumptions. |
-| Measurable distinction | [The predicted photon score](OpticalStates/reference-check.md) is 17.46 points. Leaving the phase fixed can let a coherent pulse score 44.31. This is a conditional source test within conventional optics, with no data taken. |
+| Proof | [A common list of detector responses](OpticalStates/pairs-proof.md) constrains both single and double clicks. Every list mixture can be approached with suitably chosen coherent light and local effects. |
+| Simplicity | A polygon explains which pair frequencies fit any common list. A matched pair is cheaper if matching is known. |
+| Measurable distinction | [The six-station design](OpticalStates/pairs-check.md) tests a source and its delivery. Its photon prediction is standard. A hidden port tag can fake it. No data taken. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The bright monitor still needs a trusted number threshold. Next test whether comparing different pairs of binary detectors removes that premise.
+**Current limit.** Excluding common lists still leaves a global choice among the active receivers. Return to the boundary and test whether a winding number can supply a fixed action while the same waves can be mixed.
 
 ## Progress
 
@@ -369,8 +369,9 @@
 | [39E](OpticalStates/bright.md) | Can rare bright pulses defeat the classical exclusion at fixed mean energy? | Some bright pulses succeed. A known mean of one bounds classical hits by 24.24%, versus 49.10% with one photon. Randomized energy monitoring can replace the mean premise. |
 | [39F](OpticalStates/poisson.md) | Does the monitor also separate one photon from mixtures of coherent light at a quantized receiver? | A laser exceeds the earlier 25-point cut. With calibrated responses the bound becomes 38.13 points, below the photon prediction of 49.10. A direct one-count test is cheaper. |
 | [39G](OpticalStates/reference.md) | Can we test the source with an unknown receiver and two simple references? | A blank and laser replace two calibrated photon inputs. The sharp 8.12-point coherent limit lies below a one-photon score of 17.46. Removing phase randomization can fake 44.31. |
-| [39H](#from-a-wave-to-a-detector-record) | Can two clicks on randomly paired detectors exclude a coherent mixture without calibrating their responses? | Next |
-| [39I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [39H](OpticalStates/pairs.md) | Can two clicks on randomly paired detectors exclude a coherent mixture without calibrating their responses? | For six possible stations, 24.55% clicks per selected station require at least 3.15% coincidences on a common list. One photon predicts zero. Switching must hide port and partner. |
+| [39I](#from-a-wave-to-a-detector-record) | Can compact time histories supply an integer while still letting light split? | Next |
+| [39J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1413,7 +1414,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 39G.** One maximum over the allowed responses replaces a model of the receiver for bounding the classical source. A bright flag and controlled reference remain. The direct one-count experiment still wins on sample size.
 
-**Next assignment, 39H.** Screen a randomized pair test with a balanced optical splitter. Drop the number monitor, vacuum and laser scores. Allow different arbitrary binary receivers. Derive when one shared distribution of hypothetical clicks exists and try to break its physical premises with switch-dependent modes or shared electronics.
+**Two hundred and ninety-ninth decision, 29 December 2026.** [39H](OpticalStates/pairs.md) derives a joint-list limit for randomly chosen pairs of distinct receivers. Arbitrary coherent light and unrestricted local effects can approach every extendible table. A port tag can fake the photon table when delivery depends on the switch.
+
+**Simplicity check after 39H.** Counting marks explains the geometry of the coincidence limit. An ordinary matched pair needs fewer trials. Extra switches trade response calibration for harder tests of delivery. The result does not explain why a photon gives just one mark.
+
+**Next assignment, 39I.** Return to the time boundary. Screen the proposal that making its integrated waveform an angle supplies the missing integer. Require a physical balanced mixer on two independent histories, including one turn and a blank. Compare deterministic, fluctuating and zero-winding responses at the same energy. Identify whether the integer affects any ordinary optical observation.
 
 ## Define what light could minimize
 
@@ -2214,6 +2219,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[39F · What the receiver can imitate](OpticalStates/poisson.md)** A laser with mean photon number one gives a contrast of 31.51 points in the quantum receiver. The earlier test against continuous receiver motion cannot identify nonclassical light. With calibrated number responses the contrast can still separate the models.
 
 **[39G · Replace hard receiver calibrations](OpticalStates/reference.md)** A laser and vacuum suffice to bound a four-rate score for any fixed receiver. The ceiling is 8.12 points versus a prediction of 17.46 with one photon. The source test still needs a high-count monitor and phase control.
+
+**[39H · Two readings from six stations](OpticalStates/pairs.md)** A coherent mixture with separate receivers gives a common list of possible responses. Its pair frequencies fill a polygon in the limit of unrestricted energies and effects. The predicted photon lies outside from five stations onward. A port tag can imitate it.
 
 ## Decide what survives
 
