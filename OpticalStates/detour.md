@@ -11,6 +11,8 @@ We may start with **any** independent preparation. Which one gets there fastest 
 
 **The second preparation is optimal over all possible independent starts.** Here cost measures time in units set by the available energy range. If the maximum energy difference is $2\hbar\Omega$, divide the cost by $\Omega$ to get a lower bound in seconds. The second route reaches its bound with a constant interaction. Preparing the initial configuration is outside this budget.
 
+![A single promotion reaches certainty while the closest initial state is still bounded below 98 percent](detour.png)
+
 ## Why the shorter distance loses
 
 For any three occupied orbitals there are three orthogonal ones left over. Compare the initial configuration with its complete opposite, where all three particles have moved. An interaction involving only two particles has no direct connection between these configurations.

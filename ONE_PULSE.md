@@ -1405,6 +1405,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A test with two counters](OpticalStates/totals.md) · The number lifted by the source and the fluctuations after mixing constrain each other. We can test free preparation with two totals if we keep every trial.
 
+## 278. The nearest start takes longer
+
+[The nearest start takes longer](OpticalStates/detour.md) · A start with one promoted particle beats a closer free state because the latter needs a transfer with no direct connection.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 41O.** Screen the minimum interaction cost for making the three-pair wave. Compare shortest projective motion to a generator limited to one- and two-body terms. Allow arbitrary starting determinants and look for a genuine gap.
+**Current assignment — Note 41P.** Screen the effect of extra fermion modes and partial observation on the time bound. Allow a global free preparation delocalized over the device and its auxiliaries. Require the target locally and do not fix the final auxiliary state.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 41N](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 41O](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 41N |
+| Criterion | Assessment after 41O |
 |---|---|
-| Proof | [Bound](OpticalStates/totals-proof.md) on the interference signal of a free fermion source, even with arbitrary hidden orbitals. A high score bounds the local wave fraction. |
-| Simplicity | Two totals in three settings suffice. The proposed conservative comparison needs more trials than measuring six occupations. |
-| Measurable distinction | [Proposed test](OpticalStates/totals-check.md) uses 625 independent launches with .05 absolute score bias for a free limit of zero versus a predicted 1.8. No new laboratory data. |
+| Proof | [Sharp bound](OpticalStates/detour-proof.md) for an arbitrary free start under one- and two-body controls in six orbitals. The fastest starts with one particle promoted. |
+| Simplicity | A forbidden direct transfer changes the optimum. Projective angle alone misses the physical restriction. |
+| Measurable distinction | [At equal cost](OpticalStates/detour-check.md) the closest start is limited to 97.72% while another free input reaches certainty. Ordinary quantum theory predicts both. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The model explains a relation between counts given fermion quantum mechanics. The origin of a count remains open.
+**Current limit.** The result takes the energy range, action scale, free initial choice and measurement law as premises.
 
 ## Progress
 
@@ -428,8 +428,9 @@
 | [41L](OpticalStates/nearshape.md) | Does near-perfect preparation still select a pulse family? | At 99% global fidelity the target matches some pulse by at least 97%. The loss factor three is sharp. A narrow conditional frequency window can be arbitrarily misleading. |
 | [41M](OpticalStates/six.md) | Can six measured orbitals challenge a free source? | A free source can match a promoted particle to its vacancy in at most half the trials across four calibrated frames. Discarding trials lets a free control match perfectly. |
 | [41N](OpticalStates/totals.md) | Can we replace six occupation flags by two totals? | Three settings suffice. The sharp free bound extends the spin criterion to every occupation pattern. Two of three settings can give a false positive. |
-| [41O](#from-a-wave-to-a-detector-record) | Can pairwise interactions follow the shortest route from a free source? | Next |
-| [41P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [41O](OpticalStates/detour.md) | Is the closest free start the fastest? | No. A single promotion reaches the three-pair wave at the exact minimum cost 0.95532. The nearest free state needs at least 1.16357 with one- and two-body controls. |
+| [41P](#from-a-wave-to-a-detector-record) | Can unobserved auxiliary orbitals shorten the optimal route? | Next |
+| [41Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1714,7 +1715,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 41N.** Two total counts and three common settings replace six separate flags. The conservative comparison costs more launches. It still assumes quantum statistics.
 
-**Next assignment, 41O.** Screen the minimum interaction cost for making the three-pair wave. Compare shortest projective motion to a generator limited to one- and two-body terms. Allow arbitrary starting determinants and look for a genuine gap.
+**Three hundred and fifty-eighth decision, 29 December 2026.** [41O](OpticalStates/detour.md) proves the fastest pairwise route to the three-pair wave in six orbitals. The closest independent start has too much amplitude to transfer across a forbidden direct link.
+
+**Simplicity check after 41O.** One forbidden matrix element explains why the closest state loses. A graph of allowed transfers selects a different optimal start from unrestricted ray distance.
+
+**Next assignment, 41P.** Screen the effect of extra fermion modes and partial observation on the time bound. Allow a global free preparation delocalized over the device and its auxiliaries. Require the target locally and do not fix the final auxiliary state.
 
 ## Define what light could minimize
 
@@ -2633,6 +2638,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[41M · A missing particle and its partner](OpticalStates/six.md)** In four equally likely frames, independent fermions can match a particle to its vacancy in at most half of all trials. A free source matches perfectly if five ninths of launches are discarded.
 
 **[41N · A test with two counters](OpticalStates/totals.md)** Three settings suffice. A free source can produce strong interference after mixing, but only at the cost of direct count fluctuations.
+
+**[41O · The nearest start takes longer](OpticalStates/detour.md)** The fastest pairwise route starts with one promoted particle. In the closest starting frame the target includes a configuration differing in all three occupations. This extra transfer costs time.
 
 ## Decide what survives
 
