@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 40H.** Screen the optimal cost of an approximate random-angle push when the allowed error shrinks with the push. Test for a transition in the required accuracy by bounding distinguishability on superpositions and constructing a conserving approximation. Separate a cost in the controller from a payment to a detector.
+**Current assignment — Note 40I.** Screen the converse of the stock calculation. Can observed phase transfer force equally spaced output energies without assuming a number ladder? Start with one known clock gap, a stationary controller and a random-angle displacement on two input states. Test coherent supplies, unresolved extra levels, weak calibration and the need for an energy reference.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 40G](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 40H](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 40G |
+| Criterion | Assessment after 40H |
 |---|---|
-| Proof | [Phase-sensitive cost](OpticalStates/anglecost-proof.md) is sharp for a random-angle push on a two-state input. A sizeable exact cost near zero disappears if the permissible error is held fixed. |
-| Simplicity | [The loop](OpticalStates/paircost-loop.png) explains a cancellation of blank noise. Equal changes of number explain why the light can retain relative phase despite a random drive angle. |
-| Measurable distinction | [An interference and count test](OpticalStates/anglecost-check.md) bounds a controller’s starting supply. No experiment or departure from conventional quantum optics. |
+| Proof | [The accuracy law](OpticalStates/accuracy-proof.md) determines the minimum mean reserve in a joint limit of weak pushes and improving accuracy. |
+| Simplicity | Interference at a nearly dark port measures the failure of two no-change amplitudes to agree. This avoids resolving the entire controller. |
+| Measurable distinction | [Three types of launch](OpticalStates/accuracy-check.md) can reject an inadequate starting supply. No experiment or departure from standard quantum mechanics. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** These bounds presuppose the integer action scale. The exact channel cost is sensitive to tolerances and supplies no account of why a single permanent record forms.
+**Current limit.** The reserve calculation still assumes an integer action ladder. It does not identify the payment to a detector or the source of an individual outcome.
 
 ## Progress
 
@@ -395,8 +395,9 @@
 | [40E](OpticalStates/paircost.md) | Can one loop describe a whole bank of probes? | Two real time weights give the sharp weak limit. Stretching minus twice signed area gives the leading blank rate of their interference measurement. |
 | [40F](OpticalStates/reserve.md) | What supply can pay for the push? | Even the number histograms require a reserve growing as the square root of the input range. The signed mean change stays fixed. |
 | [40G](OpticalStates/anglecost.md) | Does a random push erase the cost of preserving phase? | After averaging the push angle, matching interference still costs more than matching counts. Exact initial stock has a jump at zero push that disappears at fixed tolerance. |
-| [40H](#from-a-wave-to-a-detector-record) | How accurately must the light be measured to see the extra supply? | Next |
-| [40I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [40H](OpticalStates/accuracy.md) | How much precision makes the supply visible? | When the tolerated error falls as the square of the average push, a single dark-port comparison gives the sharp limiting cost. Fixed tolerance removes the jump. |
+| [40I](#from-a-wave-to-a-detector-record) | Does the surviving interference itself require an energy ladder? | Next |
+| [40J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1545,7 +1546,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 40G.** Losing the drive angle can still preserve the relative phase of two paths. One test of that phase distinguishes operations whose number histograms agree. The action ladder, a coherent preparation and the readout law still enter as assumptions.
 
-**Next assignment, 40H.** Screen the optimal cost of an approximate random-angle push when the allowed error shrinks with the push. Test for a transition in the required accuracy by bounding distinguishability on superpositions and constructing a conserving approximation. Separate a cost in the controller from a payment to a detector.
+**Three hundred and twenty-fifth decision, 29 December 2026.** [40H](OpticalStates/accuracy.md) gives the full limiting reserve as a function of the error divided by squared gain. The dark probability is a distance between two no-change amplitudes. A construction keeps every number histogram exact without preserving every phase.
+
+**Simplicity check after 40H.** One squared distance between the two alternatives that leave the number unchanged gives the limiting cost. A direct reference-arm measurement checks it. Both accounts use the assumed action scale.
+
+**Next assignment, 40I.** Screen the converse of the stock calculation. Can observed phase transfer force equally spaced output energies without assuming a number ladder? Start with one known clock gap, a stationary controller and a random-angle displacement on two input states. Test coherent supplies, unresolved extra levels, weak calibration and the need for an energy reference.
 
 ## Define what light could minimize
 
@@ -2398,6 +2403,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[40F · The stock behind a push](OpticalStates/reserve.md)** A unit displacement adds one quantum on average. Matching number histograms for every input through sixteen needs 3.27935 quanta ready on average. No fixed supply matches all inputs.
 
 **[40G · The phase that survives a random push](OpticalStates/anglecost.md)** On vacuum and one photon the unit push needs 1.368 quanta ready on average for counts alone and 1.552 to preserve the entire random-angle operation. Both use the same average gain of one.
+
+**[40H · The accuracy needed to see the supply](OpticalStates/accuracy.md)** To preserve the same limiting requirement on the controller, a tenfold reduction in mean photon gain requires a hundredfold reduction in the allowed probability error.
 
 ## Decide what survives
 

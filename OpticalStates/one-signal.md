@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 40G in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 40H in brief.
 
 ## Draw one picture
 
@@ -169,6 +169,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## The phase that survives a random push
 
 [See the calculation](anglecost.md). Split one photon between two paths. If two alternatives gain the same number in one arm, they pick up the same random phase. Their relative phase survives, and preserving it requires more stock than reproducing the separate counts.
+
+## The accuracy needed to see the supply
+
+[See the calculation](accuracy.md). Two alternatives that leave the photon number unchanged can leave different traces in the controller. Their squared distance makes a dark port brighter. Pricing that loss of interference explains the accuracy law.
 
 ## Take stock
 

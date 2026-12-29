@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [The phase that survives a random push](OpticalStates/anglecost.md) On vacuum and one photon the unit push needs 1.368 quanta ready on average for counts alone and 1.552 to preserve the entire random-angle operation. Both use the same average gain of one.
+**Current finding** · [The accuracy needed to see the supply](OpticalStates/accuracy.md) To preserve the same limiting requirement on the controller, a tenfold reduction in mean photon gain requires a hundredfold reduction in the allowed probability error.
 
 ### What the geometry explains so far
 
@@ -155,6 +155,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [40E · Can one loop describe a whole bank of probes?](OpticalStates/paircost.md) | Two real time weights give the sharp weak limit. Stretching minus twice signed area gives the leading blank rate of their interference measurement. |
 | [40F · What supply can pay for the push?](OpticalStates/reserve.md) | Even the number histograms require a reserve growing as the square root of the input range. The signed mean change stays fixed. |
 | [40G · Does a random push erase the cost of preserving phase?](OpticalStates/anglecost.md) | After averaging the push angle, matching interference still costs more than matching counts. Exact initial stock has a jump at zero push that disappears at fixed tolerance. |
+| [40H · How much precision makes the supply visible?](OpticalStates/accuracy.md) | When the tolerated error falls as the square of the average push, a single dark-port comparison gives the sharp limiting cost. Fixed tolerance removes the jump. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

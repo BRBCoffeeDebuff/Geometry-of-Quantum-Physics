@@ -1273,6 +1273,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The phase that survives a random push](OpticalStates/anglecost.md) · Split one photon between two paths. If two alternatives gain the same number in one arm, they pick up the same random phase. Their relative phase survives, and preserving it requires more stock than reproducing the separate counts.
 
+## 245. The accuracy needed to see the supply
+
+[The accuracy needed to see the supply](OpticalStates/accuracy.md) · Two alternatives that leave the photon number unchanged can leave different traces in the controller. Their squared distance makes a dark port brighter. Pricing that loss of interference explains the accuracy law.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
