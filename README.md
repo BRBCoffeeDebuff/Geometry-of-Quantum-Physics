@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [How the quiet time helps](OpticalStates/gatecost.md) A detector confined to the step reversal needs fifteen coherent preparations for the stated mean accuracy. Access from arbitrarily early times through the end of the pulse brings that down to twelve. A later answer can benefit from measuring on both sides.
+**Current finding** · [The push from the meter](OpticalStates/effort.md) For a bank of pointers at the end of a transmission line, one Gaussian pointer attains the best precision for a given mean energy sent back. Adding one signal or listening earlier sharply reduces the required energy near the precision limit.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -129,6 +129,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [39O · How many distinct messages suffice at the time boundary?](OpticalStates/message.md) | At the chosen price and tolerance, 18 distinct replies are necessary and 32 suffice. The exact fixed message length is five bits. |
 | [39P · Can one unknown optical pulse supply the required information?](OpticalStates/pilot.md) | With a known shape, unknown signed strength and an ideal phase standard, ten unit-brightness coherent preparations fail the chosen mean-cost target. Eleven suffice. |
 | [39Q · Does a deadline raise the number of coherent signals needed?](OpticalStates/gatecost.md) | The exact pulse interval requires 15. With arbitrary earlier access and no later access, 12 suffice and 11 still fail. Centering maximizes information at fixed length for this reversal. |
+| [39R · How much energy does a timed reading cost the detector?](OpticalStates/effort.md) | For the prescribed precision a single Gaussian pointer is optimal in the coupled bank. The cost in line energy drops by more than fiftyfold from 15 to 16 signals. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

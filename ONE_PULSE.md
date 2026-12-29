@@ -1209,6 +1209,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Restrict the recording to the pulse](OpticalStates/gatecost.md). About 72% of the information about this reversal remains. The best weighted reading uses the same geometry as finding the shortest signal consistent with the accessible times. At the target mean cost the preparation count goes up from eleven to fifteen. Even starting indefinitely early can only get down to twelve without waiting past the pulse.
 
+## 229. The push from the meter
+
+[Account for the meter](OpticalStates/effort.md). It sends a wave back into the line even when the input is blank. With fifteen preparations the chosen precision costs over 2,010 units of mean line energy. At sixteen, 38.1 units suffice. This proves a resource limit for the chosen apparatus and precision.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

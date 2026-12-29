@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 39Q in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 39R in brief.
 
 ## Draw one picture
 
@@ -95,6 +95,12 @@ For our chosen average cost, ten identical preparations still leave too much unc
 [Listen only while the pulse is there](gatecost.md) and the count rises from eleven to fifteen. The vacuum fluctuations in the quiet parts of a recording are correlated with those in the middle. Including quiet time can make one weighted reading more accurate. Starting early can bring the count down to twelve. To reach eleven in this model the decision must wait until after the pulse.
 
 The geometry gives a simple rule. Draw every possible continuation of the part of the wave that was recorded. Find the one with the smallest action on the sheet. Its squared length tells us how much information about amplitude is available to that detector. The other continuations are a mathematical comparison. They do not tell the earlier detector anything about an actual future choice.
+
+## What does the measurement send back?
+
+[Put a pointer at the end of the line](effort.md). The wave pushes the pointer and the pointer pushes back. Preparing it to start in a very precise position leaves its momentum uncertain. That adds a wave to the outgoing field even on a blank. The best measurement now has to pay for the slope of the measuring weight along the edge of the same sheet.
+
+At the selected precision, adding a sixteenth signal cuts the required meter energy by more than a factor of fifty. This is an energy calculation for a detector that we specified. It depends on quantum uncertainty. We still have to ask whether the decision actually needs all that precision.
 
 ## Take stock
 

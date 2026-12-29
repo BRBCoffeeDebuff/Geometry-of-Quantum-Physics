@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 39R.** Screen the cost of making the timed measurement with a physical pointer. Start with the endpoint coupling of 38K. Challenge the zero-noise reading by charging the energy radiated back into the line and allowing arbitrary time weights. Compare fifteen preparations with an extra preparation and an earlier gate. Distinguish a limit of this device from a universal limit. Keep the classical decision and timing assumptions explicit.
+**Current assignment — Note 39S.** Screen and test the premise that the power needed to reach a sufficient precision is necessary for the reply task. Keep the pulse, mean excess objective and finite controller. Allow a new calibrated decoder, seek a reproducible counterexample to that premise and bound the energy for all admissible controllers. Compare a Gaussian position decision and arbitrary probe readouts. Separate sample count from energy per signal.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 39Q](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 39R](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 39Q |
+| Criterion | Assessment after 39R |
 |---|---|
-| Proof | [One finite recording](OpticalStates/gatecost-proof.md) retains $1/(2\log 2)$ of the amplitude information in the full mode. [Decision bounds](OpticalStates/gatecost-count.md) prove a rise from eleven to fifteen required preparations. |
-| Simplicity | Find the least-action wave that agrees with the measured field during the recording. It gives the information available to the local detector, conditional on the coherent state model. |
-| Measurable distinction | [A test with opposite pulse signs](OpticalStates/gatecost-check.md) predicts 80.21% correct for the specified local quadrature and 84.13% for the full mode. A classical correlated noise model agrees. No experiment run. |
+| Proof | [An exact information limit](OpticalStates/effort-proof.md) for any finite bank with commuting conserved momenta is attained by one Gaussian pointer. [Independent bounds](OpticalStates/effort-bounds.md) include all possible time weights. |
+| Simplicity | Add the squared boundary slope to the cost of the time sheet. The coefficient measures a limited energy budget. This uses a specified detector and its quantum uncertainty. |
+| Measurable distinction | [The blank test](OpticalStates/effort-check.md) predicts pointer noise and separately measurable radiation. A classical model with the same noise agrees. No experiment run. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A finite weight defines which field observable to read. The cost of coupling to it, resolving the pointer and producing one lasting record remains a physical question.
+**Current limit.** The chosen precision is sufficient for the return. Whether its sharp rise in cost with fewer signals survives optimizing the actual decision is open.
 
 ## Progress
 
@@ -379,8 +379,9 @@
 | [39O](OpticalStates/message.md) | How many distinct messages suffice at the time boundary? | At the chosen price and tolerance, 18 distinct replies are necessary and 32 suffice. The exact fixed message length is five bits. |
 | [39P](OpticalStates/pilot.md) | Can one unknown optical pulse supply the required information? | With a known shape, unknown signed strength and an ideal phase standard, ten unit-brightness coherent preparations fail the chosen mean-cost target. Eleven suffice. |
 | [39Q](OpticalStates/gatecost.md) | Does a deadline raise the number of coherent signals needed? | The exact pulse interval requires 15. With arbitrary earlier access and no later access, 12 suffice and 11 still fail. Centering maximizes information at fixed length for this reversal. |
-| [39R](#from-a-wave-to-a-detector-record) | How much energy does a timed reading cost the detector? | Next |
-| [39S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [39R](OpticalStates/effort.md) | How much energy does a timed reading cost the detector? | For the prescribed precision a single Gaussian pointer is optimal in the coupled bank. The cost in line energy drops by more than fiftyfold from 15 to 16 signals. |
+| [39S](#from-a-wave-to-a-detector-record) | How much meter energy does the actual reply require? | Next |
+| [39T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1464,7 +1465,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 39Q.** The geometry determines an optimal recording window and the shape of one measurement. A conventional Gaussian field with the same correlations gives the same single reading. The quantum probability law and the power and precision of the detector are still separate assumptions.
 
-**Next assignment, 39R.** Screen the cost of making the timed measurement with a physical pointer. Start with the endpoint coupling of 38K. Challenge the zero-noise reading by charging the energy radiated back into the line and allowing arbitrary time weights. Compare fifteen preparations with an extra preparation and an earlier gate. Distinguish a limit of this device from a universal limit. Keep the classical decision and timing assumptions explicit.
+**Three hundred and ninth decision, 29 December 2026.** [39R](OpticalStates/effort.md) proves the exact Fisher information per energy budget for a bank of conserved-momentum probes. The energy required at the specified precision lies between 2,010 and 2,044 units for fifteen preparations. Starting a quarter duration early brings it below 11.63. This is apparatus work, distinct from a fundamental action step.
+
+**Simplicity check after 39R.** One boundary slope cost accounts for the extra noise in a whole bank of probes. The interaction, the uncertainty relation and an ideal measurement of the pointer are still supplied. An instrument can be unnecessarily precise for the actual task.
+
+**Next assignment, 39S.** Screen and test the premise that the power needed to reach a sufficient precision is necessary for the reply task. Keep the pulse, mean excess objective and finite controller. Allow a new calibrated decoder, seek a reproducible counterexample to that premise and bound the energy for all admissible controllers. Compare a Gaussian position decision and arbitrary probe readouts. Separate sample count from energy per signal.
 
 ## Define what light could minimize
 
@@ -2285,6 +2290,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[39P · Eleven preparations for one unknown strength](OpticalStates/pilot.md)** Take a known waveform of unknown signed amplitude. At one mean photon per full-strength signal, ten identical preparations fail a specified mean-cost test, even with arbitrary joint measurement. Eleven suffice with a perfect reference and access to the complete mode.
 
 **[39Q · How the quiet time helps](OpticalStates/gatecost.md)** A detector confined to the step reversal needs fifteen coherent preparations for the stated mean accuracy. Access from arbitrarily early times through the end of the pulse brings that down to twelve. A later answer can benefit from measuring on both sides.
+
+**[39R · The push from the meter](OpticalStates/effort.md)** For a bank of pointers at the end of a transmission line, one Gaussian pointer attains the best precision for a given mean energy sent back. Adding one signal or listening earlier sharply reduces the required energy near the precision limit.
 
 ## Decide what survives
 
