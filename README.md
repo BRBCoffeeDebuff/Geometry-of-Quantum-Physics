@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What the clock explains and what the detector adds](OpticalStates/chain.md)** · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A slow square tests finite memory](OpticalStates/poles.md) Even memories that persist forever cannot fix the instability with a finite number of linear states and an instantaneous bilinear readout. A simple leaky receiver loses most of the square when the drawing slows down.
+**Current finding** · [Two outputs from a rotating memory](OpticalStates/spiral.md) Two real readings of a distributed history give the exact distance and a scaled signed area. With the same orientation accuracy, one test pulse gives 17.53% early action versus 1.96% for a cascade.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -85,6 +85,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [37W · Can causal meters approach a full phase without indefinitely postponing the record?](OpticalStates/deadline.md) | No for a causal isometry with a simultaneous contraction and all real waveforms. A two-input test bounds the early action by one minus the squared score. A family of causal designs approaches unity while postponing the action. |
 | [37X · Can an independent causal signed-area meter avoid the timing price and still be stable at finite deadlines?](OpticalStates/gated.md) | With gain and unbounded memory, yes. A simpler origin-based meter is exact on a whole pulse but unstable in a gate. Continuous readings of bounded temporal span cannot add up correctly on arbitrary pulses. |
 | [37Y · Does stable accumulation of the optical area need infinitely many linear memory variables?](OpticalStates/poles.md) | Yes for constant-coefficient linear dynamics with instantaneous bilinear output and all durations. After removing invisible poles, gate stability forces slow inputs to give vanishing area. |
+| [37Z · Can just two real readings encode both the optical distance and a calibrated signed area?](OpticalStates/spiral.md) | Yes with distributed memory. Rotate the inverse square-root weight through the same angle per doubling of age. A single factor restores the area. No finite state or exact gain-free turn follows. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

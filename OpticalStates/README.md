@@ -430,3 +430,11 @@ Run gated.py and gated_plot.py as in [Replay](#replay). Deterministic identities
 [Proof](poles-proof.md), [measurement](poles-check.md), [frequency test](poles-band.csv), [integration](poles-grid.csv), [pole controls](poles-tail.csv). [Design](poles-test.csv) gives 64 optional binary readings for the two fixed rules. Next test whether two outputs of a distributed filter suffice.
 
 Run poles.py and poles_plot.py as in [Replay](#replay). Deterministic checks to $10^{-9}$. Replay matched 287 tables and 51 figures byte for byte.
+
+## 37Z · Can just two real readings encode both the optical distance and a calibrated signed area?
+
+29 December 2026 UTC · [Source 71de84a](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/71de84a45557b3f56fd26a3c8d5a88efc42c50bd) · [Frozen comparison ddd3337](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ddd3337fcf74b442e1c6c7ca3d440ff45482428d) · [Closest result and search log](spiral-protocol.md) · [Finding, derivation and test](spiral.md) · [Data](spiral-data.csv) · [Solver](spiral.py) · [Plot](spiral_plot.py)
+
+[Proof](spiral-proof.md), [measurement](spiral-check.md), [matched score](spiral-match.csv), [sampling](spiral-grid.csv), [memory cutoffs](spiral-age.csv). [Design](spiral-test.csv) uses 435 optional randomized readings. Next test whether this time profile is extremal.
+
+Regenerate deadline.py, then run spiral.py and spiral_plot.py as in [Replay](#replay). Deterministic identities to $10^{-9}$. Replay matched 292 tables and 52 figures byte for byte.

@@ -1033,6 +1033,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Slow down the square](OpticalStates/poles.md). A leak that barely shows up on fast oscillations can lose most of the signed area. Within a broad family of finite linear meters the problem persists at sufficiently low frequency even if hidden growing terms are arranged to cancel.
 
+## 185. Two outputs from a rotating memory
+
+[Let the weight turn as each sample ages](OpticalStates/spiral.md). Two readings now preserve the whole distance and a known fraction of the phase. Dividing the signed comparison by that fraction restores the area. Changing the winding changes the timing. The exact construction requires a history of unbounded length.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
