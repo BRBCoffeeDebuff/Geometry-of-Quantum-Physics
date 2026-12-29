@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 40H in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 40I in brief.
 
 ## Draw one picture
 
@@ -173,6 +173,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## The accuracy needed to see the supply
 
 [See the calculation](accuracy.md). Two alternatives that leave the photon number unchanged can leave different traces in the controller. Their squared distance makes a dark port brighter. Pricing that loss of interference explains the accuracy law.
+
+## When two steps join
+
+[See the calculation](tower.md). Two transitions can have the same interval without joining. Passing a phase around four copies checks the join. If the device has its own clock, it can fake the interval.
 
 ## Take stock
 

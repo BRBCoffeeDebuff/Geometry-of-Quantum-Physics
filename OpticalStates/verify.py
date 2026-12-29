@@ -135,7 +135,8 @@ def main():
                        "paircost.py", "paircost_plot.py",
                        "reserve.py", "reserve_plot.py",
                        "anglecost.py", "anglecost_plot.py",
-                       "accuracy.py", "accuracy_plot.py"):
+                       "accuracy.py", "accuracy_plot.py",
+                       "tower.py", "tower_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

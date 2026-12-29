@@ -1277,6 +1277,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The accuracy needed to see the supply](OpticalStates/accuracy.md) · Two alternatives that leave the photon number unchanged can leave different traces in the controller. Their squared distance makes a dark port brighter. Pricing that loss of interference explains the accuracy law.
 
+## 246. When two steps join
+
+[When two steps join](OpticalStates/tower.md) · Two transitions can have the same interval without joining. Passing a phase around four copies checks the join. If the device has its own clock, it can fake the interval.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
