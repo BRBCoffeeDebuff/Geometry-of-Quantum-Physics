@@ -1057,6 +1057,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Give the pulse an energy budget](OpticalStates/budget.md). The quarter-turned wave must lose some overlap inside a finite gate. To reduce that loss, put fast oscillations near the center. The energy cost rises roughly in proportion to the number of zeros added after the decimal point in the vacuum response probability.
 
+## 191. What the detector remembers
+
+[Finish the pulse before the detector opens](OpticalStates/memory.md). A fresh receiver cannot see the earlier coherent displacement in this model. A receiver reading the integrated history can. A template with equal positive and negative area cancels much of the error from forgetting the past.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
@@ -1095,6 +1099,8 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 | Can we derive the numbering of the records? | [Compare agreement on faint pulses](OutcomeGeometry/labels.md) | The exponential wave match law, calibrated action, sharp records and a precise condition on their agreement rate |
 | Can the detector ignore an arm? | [Test equal scans through half-power loss](OpticalStates/attenuate.md) | Complete mode control, conditioning, substitution under attenuation and eventual reset |
 | What extra pulse supplies the optical test? | [Compare a small tap with main silence](OpticalStates/missing.md) | A missing slope, nonzero chance of light and independent repetition. [Fixed copy limits](OpticalStates/copies.md) alone do not suffice. |
+| Does the minimum give a probability of silence by a deadline? | [Four phases](OpticalStates/blank.md) exclude one universal conversion in the quantum model | A specific response law and independent vacuum calibration |
+| What must the receiver remember? | [End the pulse before it opens](OpticalStates/memory.md) and compare with vacuum | A clock, a specified coupling and control of stored signals and earlier field access |
 | When is the result permanent? | Attempt to erase the record and recover interference | Which systems are accessible and what physically prevents reversal |
 
 **Verdict.** Geometry simplifies the description of interference and the limits on recording. The [local race](TemporalPaths/minimum.md) and [brightest final pad](Receivers/fan.md) each fail a specified comparison. The calculations still use quantum or classical wave laws, and the detector model adds assumptions. There is no end-to-end derivation or measured departure from quantum physics here. The [research plan](RESEARCH_PLAN.md) tracks which additional physical premises each proposed explanation needs.

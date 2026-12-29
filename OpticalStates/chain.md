@@ -34,6 +34,12 @@ Now make a stronger guess. Suppose each additional unit of this early action mul
 
 [Limiting the pulse energy](budget.md) closes that loophole. In the stretched clock coordinate, fast oscillations cost the least near the middle of the interval. This gives a design rule for wave comparisons. It presupposes the action unit and the detector's response to a match.
 
+## Can the detector really start at noon?
+
+[Finish a pulse just before noon](memory.md). By design the raw mean field thereafter is zero. A fresh detector sees the same local statistics as on vacuum. A detector already following the wave's history can still respond. The two-shape example predicts a 12.79 percentage point difference in blank rates. Testing this requires comparing a complete earlier pulse to vacuum and accounting for any field that leaks into the gate.
+
+The sheet picture helps quantify the missing information. Allow an edge weight only where the recorder was on. Its best match comes from minimizing the slope cost inside. Extend the recording into the past and repeat. The difference gives the squared error from forgetting. For a balanced shape with equal positive and negative area, a distant offset mostly cancels. This sharply reduces the memory needed for a signed wave comparison.
+
 ## The short route from a wave to two readings
 
 **First count the silences on complete pulses.** Suppose the direct reading has the same distribution as the sum of independent readings on equal pieces of the wave. Under repeated subdivision an ordinary pulse behaves statistically like a Poisson number of positive payments. There can be no payment, exactly one, or several. The amount of each payment might still vary.
@@ -136,4 +142,4 @@ There is also a [split-meter argument](split.md) for sharp and noisy receivers i
 2. The [classical routing model](../PhaseRouting/README.md) still permits rescaling and partial transfers at finite duration. The optical reconstruction uses additional statistical and composition assumptions. The pad test also needs a calibrated relation between phase shifts and energy.
 3. The account assumes there are definite records to compare. It leaves open how one stable record forms, how matter interacts and how propagation in spacetime arises.
 
-The [next investigation](../RESEARCH_PLAN.md) asks how much earlier field history a receiver needs. A finite gate on an integrated signal can include traces of events long before the gate opened.
+The [next investigation](../RESEARCH_PLAN.md) asks how well a finite recording can approximate a binary detector probability. A noiseless comparison of wave traces and a quantum measurement on one input are different resources.

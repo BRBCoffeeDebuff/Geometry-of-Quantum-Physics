@@ -2,7 +2,7 @@
 
 **[The current argument and its limits](chain.md)** · [Phase areas](pairing.md) · [Calibration](calibrate.md) · [Energy and destination](ports.md) · [What exits](outgoing.md) · [What is stored](local.md) · [The energy counterexample](forms.md) · [The distance picture](route.md) · [The clock sequence](isolate.md) · [The two-pass experiment](multi.md) · [Six-port experiment](rays.md) · [How the reference detector acquires numbers](../OutcomeGeometry/passive.md) · [Research plan](../RESEARCH_PLAN.md) · [Project index](../README.md)
 
-**[The energy limit](budget.md)** · [The cost of two templates](filters.md) · [The blank probability fails](blank.md) · [A finite-energy test pair](partner.md) · [The sharp early limit](earliest.md) · [Two visible readings](spiral.md) · [Limits of finite memory](poles.md)
+**[A gate and a memory](memory.md)** · [The energy limit](budget.md) · [The cost of two templates](filters.md) · [The blank probability fails](blank.md) · [A finite-energy test pair](partner.md) · [The sharp early limit](earliest.md) · [Two visible readings](spiral.md) · [Limits of finite memory](poles.md)
 
 **[Four sides of a square](gated.md)** · [The timing price of a full phase](deadline.md) · [Turning simultaneous memories](mixer.md) · [A moving cut](cut.md) · [Recovering phase from separated pulses](turning.md) · [Joining two parts of the sheet](seam.md)
 
@@ -480,3 +480,11 @@ Run filters.py and filters_plot.py as in [Replay](#replay). Deterministic exact 
 [Proof](budget-proof.md), [checks](budget-check.md), [spectral grid](budget-grid.csv), [pair designs](budget-pairs.csv), [clock check](budget-clock.csv), [added extrapolation](budget-extrapolated.csv), [curve](budget-curve.csv), [conditional test](budget-test.csv). Next measure the dependence on physical wave history before the gate.
 
 Run budget.py and budget_plot.py as in [Replay](#replay). Deterministic order-one identity checks to $10^{-8}$, small probabilities in logarithms. Replay matched 322 tables and 57 figures byte for byte.
+
+## 38F · How much earlier field history does a two-template receiver actually need?
+
+29 December 2026 UTC · [Source 3cc1235](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3cc1235d2164f692d5deb78b778955d89fece406) · [Frozen comparison e36b77f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e36b77f9a6509d2604419b64ff27cd9284371969) · [Closest result and search log](memory-protocol.md) · [Finding, derivation and test](memory.md) · [Data](memory-data.csv) · [Solver](memory.py) · [Plot](memory_plot.py)
+
+[Proof](memory-proof.md), [instrument](memory-check.md), [pulse control](memory-pulse.csv), [projection series](memory-series.csv), [raw and corrected grids](memory-grid.csv), [sample size](memory-test.csv). Next separate the signed comparison error from the best possible binary measurement.
+
+Run memory.py and memory_plot.py as in [Replay](#replay). Deterministic absolute squared-error checks to $10^{-7}$. Replay matched 327 tables and 58 figures byte for byte.
