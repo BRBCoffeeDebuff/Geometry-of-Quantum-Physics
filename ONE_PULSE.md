@@ -1337,6 +1337,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A finite listening time](OpticalStates/timedpair.md) · A clock matters. Slide the pulse far enough and both counters can miss it even though the power at every frequency stays the same.
 
+## 261. A grid of charges
+
+[A grid of charges](OpticalStates/chargeplane.md) · A square grid allows quarter turns. A triangular one allows sixth turns. Neither allows 30°. Two observed waves can nevertheless turn by 30° if they are special combinations of twelve underlying waves.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

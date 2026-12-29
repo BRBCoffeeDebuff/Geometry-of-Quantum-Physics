@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 40X.** Screen compact charge lattices on the light line. Determine how imposing discrete charges affects continuously adjustable current mixing, including enhanced symmetries and extra modes.
+**Current assignment — Note 40Y.** Screen charged rather than neutral current excitations. Check whether they admit exact mixing and an integer transfer. Compare the cost and statistics of repeated excitation in a specified temporal mode.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 40W](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 40X](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 40W |
+| Criterion | Assessment after 40X |
 |---|---|
-| Proof | [A finite-window calculation](OpticalStates/timedpair-proof.md) guarantees a 17.45% coincidence floor for the specified pulse, filters and octave junction. |
-| Simplicity | The frequency derivative controls missed counts. A delayed whole pulse with identical spectral power can miss the gate almost entirely. |
-| Measurable distinction | [A proposed test](OpticalStates/timedpair-check.md) needs 341 calibrated launches under the stated error budget. It distinguishes two conventional quantum models. |
+| Proof | [A sharp bound](OpticalStates/chargeplane-proof.md) limits the two-current reference test at 30° to 75% in any rank-two even lattice algebra with the stated symmetry. |
+| Simplicity | A rotation of graph paper misses most grid points. In two dimensions the same restriction even limits leakage through degenerate charged states. |
+| Measurable distinction | [Reference test](OpticalStates/chargeplane-check.md) compares two conventional field models. Extra axes evade it and separate powers can be misleading. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A causal filter and an ideal time observable still leave microscopic detection open.
+**Current limit.** Compact charges are added structure. They still leave the action unit and the physical readout open.
 
 ## Progress
 
@@ -411,8 +411,9 @@
 | [40U](OpticalStates/octaves.md) | Does exact doubling suffice for whole transfer? | Even exact doubling on the whole local current model allows extra excitations. Two independent exact ratios would restore the continuous symmetry. |
 | [40V](OpticalStates/visible.md) | Can both counters see the split? | A spectral energy sum and a bound on single high-frequency remnants give at least 66.77% of trials with two visible quanta at a 2% cutoff. |
 | [40W](OpticalStates/timedpair.md) | Can the counters stop listening? | An independently timed tapered pulse and two passive filters leave a 17.45% two-counter floor under the octave model. |
-| [40X](#from-a-wave-to-a-detector-record) | Can quantized charges coexist with continuous mixing of two currents? | Next |
-| [40Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [40X](OpticalStates/chargeplane.md) | Would a grid of charges let a splitter turn freely? | For two neutral currents in a rank-two lattice algebra, the best unconditional agreement with a 30° turn is 75% even with enhanced symmetry. |
+| [40Y](#from-a-wave-to-a-detector-record) | Can two charged signals mix freely and still behave like ordinary light? | Next |
+| [40Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1625,7 +1626,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 40W.** A clock and a tapered pulse suffice to bound time loss.
 
-**Next assignment, 40X.** Screen compact charge lattices on the light line. Determine how imposing discrete charges affects continuously adjustable current mixing, including enhanced symmetries and extra modes.
+**Three hundred and forty-first decision, 29 December 2026.** [40X](OpticalStates/chargeplane.md) bounds neutral current rotation when the full rank-two charge lattice must be respected. A twelve-mode cycle breaks the conclusion with extra axes.
+
+**Simplicity check after 40X.** The grid rule adds a charge lattice, calibrated axes and a full algebra symmetry.
+
+**Next assignment, 40Y.** Screen charged rather than neutral current excitations. Check whether they admit exact mixing and an integer transfer. Compare the cost and statistics of repeated excitation in a specified temporal mode.
 
 ## Define what light could minimize
 
@@ -2510,6 +2515,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[40V · Two clicks above a finite cutoff](OpticalStates/visible.md)** A mean squared chord predicts where the energy goes. Its geometry bounds two-click events even with low frequencies missing.
 
 **[40W · A finite listening time](OpticalStates/timedpair.md)** One derivative bound controls lost coincidences. A delayed pulse defeats a test based on spectral intensities alone.
+
+**[40X · A grid of charges](OpticalStates/chargeplane.md)** A compact two-current model has a sharp 75% ceiling for a 30° rotation test. A permutation of twelve hidden axes can imitate the target exactly.
 
 ## Decide what survives
 
