@@ -1,4 +1,4 @@
-"""Replay just Notes 41L through 41Q and check their tracked outputs."""
+"""Replay just Notes 41L through 41R and check their tracked outputs."""
 import os
 from pathlib import Path
 import shutil
@@ -10,7 +10,7 @@ from verify import ROOT, hashes
 
 
 def main():
-    studies = ("nearshape", "six", "totals", "detour", "helpers", "oneangle")
+    studies = ("nearshape", "six", "totals", "detour", "helpers", "oneangle", "fourlinks")
     expected = {k: v for k, v in hashes(ROOT).items() if Path(k).stem.split("-")[0] in studies}
     with tempfile.TemporaryDirectory(prefix="shapes-replay-") as scratch:
         dest = Path(scratch) / "OpticalStates"

@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 41Q in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 41R in brief.
 
 ## The shortest way to see the difference
 
@@ -374,6 +374,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## The angle selected by a wave
 
 [See the calculation](oneangle.md). The best single move sets an exact angle for up to three matched pairs. One wave needs a 36-degree turn. A closer independent preparation need not be faster.
+
+## A fourth pair changes the answer
+
+[See the calculation](fourlinks.md). A fourth active pair breaks the simple angle rule. The same three links are stronger when two particles are lifted, even if the chosen signal lifts only one.
 
 ## Take stock
 

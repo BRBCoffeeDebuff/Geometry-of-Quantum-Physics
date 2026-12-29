@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 41R.** Screen the first four-pair case. Check the spectral cost of a central exchange in the two-promotion sector. Seek a counterexample to the three-pair angle rule under arbitrary time-dependent pairwise drivers.
+**Current assignment — Note 41S.** Screen whether the obstructed four-pair spectrum can arise from a single traveling density wave. Require an explicit normalized kernel and a test against distinct numerical decompositions. Avoid treating an arbitrary amplitude matrix as a traveling wave.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 41Q](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 41R](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 41Q |
+| Criterion | Assessment after 41R |
 |---|---|
-| Proof | [Exact angle](OpticalStates/oneangle-proof.md) for every normalized three-by-three particle-vacancy amplitude, with arbitrary finite auxiliary modes. |
-| Simplicity | One singular value determines the answer. A different overlap problem gives a misleadingly short distance near equal sharing. |
-| Measurable distinction | [Proposed 94-launch test](OpticalStates/oneangle-check.md) compares 65.45% with 98.91% under different allowed preparations. Ordinary theory predicts both. |
+| Proof | [Counterexample](OpticalStates/fourlinks-proof.md) for four pairs, with exact leading small-angle cost and a quantitative gap for arbitrary free starting states. |
+| Simplicity | The same three exchange links are stronger when two particles are lifted. The full energy budget must cover both inputs. |
+| Measurable distinction | [Two energy splittings](OpticalStates/fourlinks-check.md) differ by a factor of 1.1547 in a proposed simulator. The direct fidelity test needs much greater precision. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A time profile can constrain a preparation cost. The action scale, accessible controls and probability law remain premises.
+**Current limit.** The full-sector budget is a physical premise. The exact finite-angle optimum and the realization as a traveling wave are open.
 
 ## Progress
 
@@ -431,8 +431,9 @@
 | [41O](OpticalStates/detour.md) | Is the closest free start the fastest? | No. A single promotion reaches the three-pair wave at the exact minimum cost 0.95532. The nearest free state needs at least 1.16357 with one- and two-body controls. |
 | [41P](OpticalStates/helpers.md) | Can hidden orbitals shorten the optimal route? | The same exact minimum holds for a local target with any finite number of hidden modes. The budget must include their full energy range. |
 | [41Q](OpticalStates/oneangle.md) | Does a single amplitude set the cost? | Yes for up to three matched pairs. The optimal cost is the angle to the strongest single promotion, even if partial rotations start closer. One traveling pulse gives 36 degrees. |
-| [41R](#from-a-wave-to-a-detector-record) | Does the angle rule survive four active pairs? | Next |
-| [41S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [41R](OpticalStates/fourlinks.md) | Does a fourth pair change the answer? | Yes. The full energy range includes two promotions. At four pairs a small symmetric turn costs asymptotically 15.47% more than the angle. |
+| [41S](#from-a-wave-to-a-detector-record) | Can a traveling wave realize the spectrum that breaks the angle rule? | Next |
+| [41T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1729,7 +1730,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 41Q.** The largest singular amplitude of one wave sets the exact normalized cost. Interactions, the energy budget and the action unit are still inputs.
 
-**Next assignment, 41R.** Screen the first four-pair case. Check the spectral cost of a central exchange in the two-promotion sector. Seek a counterexample to the three-pair angle rule under arbitrary time-dependent pairwise drivers.
+**Three hundred and sixty-first decision, 29 December 2026.** [41R](OpticalStates/fourlinks.md) breaks the angle rule for four active pairs. Collective exchange enhancement limits arbitrary pairwise controls. A simple star attains the leading small-angle cost even with auxiliaries allowed.
+
+**Simplicity check after 41R.** The energy range prices configurations a chosen trajectory may leave empty. A single angular distance ceases to be the answer. Ordinary quantum mechanics also gives this result.
+
+**Next assignment, 41S.** Screen whether the obstructed four-pair spectrum can arise from a single traveling density wave. Require an explicit normalized kernel and a test against distinct numerical decompositions. Avoid treating an arbitrary amplitude matrix as a traveling wave.
 
 ## Define what light could minimize
 
@@ -2654,6 +2659,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[41P · Can hidden orbitals help the source?](OpticalStates/helpers.md)** Extra fermion orbitals cannot buy a shorter route when the budget covers all of them. The local target can be tested with no condition on the other outputs.
 
 **[41Q · The angle selected by a wave](OpticalStates/oneangle.md)** For one through three matched pairs, the least cost is the angle to the strongest single move. A pulse mixing the first and third shapes gives exactly 36 degrees.
+
+**[41R · A fourth pair changes the answer](OpticalStates/fourlinks.md)** In four pairs the same exchange links are stronger with two promotions than with one. Even a different time-dependent pairwise control cannot attain the small-angle prediction.
 
 ## Decide what survives
 

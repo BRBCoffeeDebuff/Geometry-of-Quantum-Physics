@@ -1417,6 +1417,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The angle selected by a wave](OpticalStates/oneangle.md) · The best single move sets an exact angle for up to three matched pairs. One wave needs a 36-degree turn. A closer independent preparation need not be faster.
 
+## 281. A fourth pair changes the answer
+
+[A fourth pair changes the answer](OpticalStates/fourlinks.md) · A fourth active pair breaks the simple angle rule. The same three links are stronger when two particles are lifted, even if the chosen signal lifts only one.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
