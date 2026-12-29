@@ -965,6 +965,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Checking the exits](OpticalStates/outgoing.md) can establish that no light remains in the monitored modes. A second receiver or a hidden store can still take all the energy, with the very same reports and the very same exiting light. The receiving pad and the time of inspection matter.
 
+## 168. A clock at each receiver
+
+[A clock at each receiver](OpticalStates/local.md) compares the incoming signal, the displayed amount and what each pad holds. A common clock can miss a complete swap. The comparison works only if the local clock really feels the pad energy, and a battery could still pay the pad.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

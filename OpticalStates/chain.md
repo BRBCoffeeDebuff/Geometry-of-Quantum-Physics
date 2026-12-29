@@ -2,7 +2,7 @@
 
 [Project index](../README.md) · [The distance picture](route.md) · [Proofs, data and code](README.md) · [Live research plan](../RESEARCH_PLAN.md)
 
-**We have a geometric comparison of light signals and a conditional reconstruction of optical quantum mechanics. We still lack a physical explanation of why one detector takes one fixed amount of action.** The difference is easiest to see with two questions about a pulse.
+**We have a geometric comparison of light signals and a conditional reconstruction of optical quantum mechanics. We still lack a physical explanation of why one detector takes one fixed amount of action.** Follow one pulse from its wave shape to a pair of receivers.
 
 ## What is the distance between two versions of the pulse?
 
@@ -62,10 +62,18 @@ Suppose a meter reports energies in two arms of the same color. We choose a cand
 
 At exact agreement, under the optical assumptions, these tests fix the reported probabilities even for a superposition. In conventional optics we could just assume the usual energy measurement and compute those probabilities. The test asks whether a particular device deserves that description. Real data only give error bounds. Very rare signals could still be reported completely incorrectly.
 
+## How far into the receiver can we follow the energy?
+
+First, [watch all the optical exits](outgoing.md). Suppose each mode is watched with positive efficiency. Exact silence above background for the brighter calibration mixture would imply an empty monitored field on every input under the fixed optical rules. Every occupation pattern in the input has some weight. Their probabilities of leaving light behind cannot cancel. But three devices can give the same reports and empty exits while storing the energy on the named pad, the opposite pad or in a hidden chamber.
+
+Next, [give each pad its own clock setting](local.md). Compare the phase caused by the input to the phase caused by the stored energy. Use the report to undo the expected shift on each side. Choose the shifts independently. If all three quantities agree, the two paths of a reference probe line up. With a common shift a swap is invisible. With independent shifts the first two devices in the example give zero and 26.71% failures on the calibration mixture.
+
+This is a standard interference technique. It replaces a local conservation assumption with a demanding control. The phase must respond to the actual pad energy, even when the display is wrong. A battery could pay the correct pad while the light goes into a hidden chamber. The test checks how much was stored at the time of inspection. To identify its source we need a complete physical balance.
+
 ## Where the chain breaks
 
 1. The area test fixes a relation between changes of wave settings. It leaves the absolute action unit free. The distance between histories does not by itself supply the probability of a quiet detector.
-2. A correct energy report still leaves the fate of the light unknown. A meter might read the signal and let it pass. The [classical routing model](../PhaseRouting/README.md) still permits a rescaled signal and partial transfers at finite duration.
+2. The [classical routing model](../PhaseRouting/README.md) still permits rescaling and partial transfers at finite duration. The optical reconstruction uses additional statistical and composition assumptions. The pad test also needs a calibrated relation between phase shifts and energy.
 3. The account assumes there are definite records to compare. It leaves open how one stable record forms, how matter interacts and how propagation in spacetime arises.
 
-The [next investigation](../RESEARCH_PLAN.md) follows the outgoing light and asks what extra evidence would establish a deposit retained in a particular receiver.
+The [next investigation](../RESEARCH_PLAN.md) asks how much the energy of familiar waves can tell us about the energy observable for other preparations.

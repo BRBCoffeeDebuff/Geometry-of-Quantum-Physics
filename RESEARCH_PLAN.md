@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 37I.** Screen controlled clock comparisons of incident light, reported energy and the local generator of each pad. Test whether one randomized interference experiment on a faithful mixture can certify matching energies and labels, including continuous spectra, without assuming direct pad energy readout. Try aliasing, hidden stores, decoherence, phase conventions and the cost of coherently controlling a macroscopic receiver. Keep the action standard and source of the record explicit.
+**Current assignment — Note 37J.** Screen whether the mean classical energy of every calibrated coherent wave fixes the stored-energy observable itself on the reconstructed optical space. Separate a sharp positive Hamiltonian from an arbitrary meter, an optical input space from a larger receiver, and a local quadratic form from its self-adjoint extensions. Look for a rigorous domain argument or counterexample. Track the action scale and the physical identification of energy with a generator.
 
 ## Current assessment
 
-**A time history gives a distance. An optical experiment can check who was credited with how much energy. The physical transfer still needs an explanation.** [What the clock explains and what the detector adds](OpticalStates/chain.md) follows one pulse. The [holography program](#holography-as-a-core-geometric-question) separates the minimum filling, physical memory and gravity.
+**A minimum compares wave histories. Local phase shifts can test which receiver holds the energy.** [What the clock explains and what the detector adds](OpticalStates/chain.md) traces the assumptions from light to a record. The [holography program](#holography-as-a-core-geometric-question) distinguishes the minimum filling, physical memory and gravity.
 
-| Criterion | Assessment after 37G |
+| Criterion | Assessment after 37I |
 |---|---|
-| Proof | [Boundary minimization](OpticalStates/clock.md) compares histories. [Clock changes plus a phase turn](OpticalStates/isolate.md) generate a waveform stretch in a limit. Under shift, reversal, reference and substitution rules an active drive must [preserve all signed phase areas](OpticalStates/pairing.md). Under additional preparation and mixture assumptions we obtain [optical states](OpticalStates/latent.md) and [instruments](OpticalStates/mixing.md). [Two calibrated input settings](OpticalStates/ports.md) can identify joint energy reports at exact agreement. |
-| Simplicity | An observable slope at perfect return can replace a geometric axiom about the drive. The energy comparison uses two averages. Strong preparation and instrument assumptions remain. Ordinary quantum optics is shorter for forward predictions. |
-| Measurable distinction | A swapped pair of displays passes the total-energy test. [Separate dimming](OpticalStates/ports-check.md) shifts the first-only rate from 16.14% to 12.11% under that swap. The simple diagnostic needs 5,948 launches for the declared budget. The calculations agree with ordinary quantum optics. No laboratory data. |
-| End-to-end explanation | Open. A calibrated unit of action and recorded outcomes are inputs. The account still lacks a mechanism for a single retained transfer, interacting matter and a derivation of spacetime propagation. |
+| Proof | [Boundary minimization](OpticalStates/clock.md) compares histories. [Clock changes plus a phase turn](OpticalStates/isolate.md) generate a waveform stretch in a limit. Under shift, reversal, reference and substitution rules an active drive must [preserve all signed phase areas](OpticalStates/pairing.md). Under additional preparation and mixture assumptions we obtain [optical states](OpticalStates/latent.md) and [instruments](OpticalStates/mixing.md). [Two calibrated input settings](OpticalStates/ports.md) can identify joint energy reports at exact agreement. [A local clock comparison](OpticalStates/local-proof.md) can test label and pad agreement on every represented input at exact zero failure. |
+| Simplicity | The signed-area argument and the clock comparison have short geometric explanations. The clock comparison needs trusted coherent controls on the pads. Independent energy readings may be easier. Ordinary quantum mechanics remains shorter for predictions. |
+| Measurable distinction | With half an excitation per arm on average, a complete pad swap gives [26.71% failures](OpticalStates/local-check.md) with separate controls and zero with common shifts. These are calculated rates, consistent with quantum theory. No physical data. |
+| End-to-end explanation | Open. The energy standard, control of the generator and existence of a record are assumptions. The theory still lacks an origin for a single permanent outcome, a universal action unit and a general account of interacting matter and spacetime propagation. |
 
-**Current limit.** The exact test of the reported probabilities needs a common instrument and independent calibration. Tiny errors on rare inputs can be invisible. A correct report can accompany passage, diversion or absorption of the field.
+**Current limit.** [Optically identical receivers](OpticalStates/outgoing.md) can keep the energy in different places. Direct phase control helps locate it. A battery can still supply the pad while the light goes elsewhere. Energy provenance needs an independent physical balance.
 
 ## Progress
 
@@ -318,8 +318,9 @@
 | [37F](OpticalStates/finite.md) | Can two bounded averages at finite depth certify an energy meter? | Yes under the optical measurement rules and exact source calibration. A likelihood-ratio identity tests every effect. High occupations can be practically invisible. |
 | [37G](OpticalStates/ports.md) | Can a finite-depth comparison test both recipient and amount? | Yes for reported occupations under the optical calibration assumptions. Equal filters hide a swap. Unequal filters and a spacing check identify the ideal joint effects at exact agreement. |
 | [37H](OpticalStates/outgoing.md) | Can a correct reading and an empty outgoing field establish a retained deposit? | No. The optical operation can be fixed even with a spectator, yet three energy-conserving receivers can store the energy in different places. |
-| [37I](#from-a-wave-to-a-detector-record) | Can a clock comparison test the physical energy on each pad? | Next |
-| [37J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [37I](OpticalStates/local.md) | Can a clock comparison test the physical energy on each pad? | Conditionally. A randomized two-path phase test compares incoming occupations, labels and local energies in one experiment. It presumes controlled access to each generator. |
+| [37J](#from-a-wave-to-a-detector-record) | Can classical wave energies fix a sharp energy observable? | Next |
+| [37K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1155,7 +1156,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 37H.** Positivity makes the emptiness test short. The energy claim requires a separate physical boundary and local balance, or measurement on the pad. Optical predictions still coincide with quantum theory.
 
-**Next assignment, 37I.** Screen controlled clock comparisons of incident light, reported energy and the local generator of each pad. Test whether one randomized interference experiment on a faithful mixture can certify matching energies and labels, including continuous spectra, without assuming direct pad energy readout. Try aliasing, hidden stores, decoherence, phase conventions and the cost of coherently controlling a macroscopic receiver. Keep the action standard and source of the record explicit.
+**Two hundred and forty-eighth decision, 29 December 2026.** [37I](OpticalStates/local.md) combines a Ramsey energy comparison with local randomized phase shifts and report-dependent corrections. Exact zero failure identifies the joint pad and report effects on the represented inputs. A common phase misses redistribution. Eight equally spaced settings can miss eight extra steps. A battery can still supply the stored energy.
+
+**Simplicity check after 37I.** One test uses one optical input distribution but four independent angle controls for two arms and a trusted coherent probe. Calorimetry may be easier. The geometric explanation becomes shorter for the comparison while the physical premise about the energy generator remains strong.
+
+**Next assignment, 37J.** Screen whether the mean classical energy of every calibrated coherent wave fixes the stored-energy observable itself on the reconstructed optical space. Separate a sharp positive Hamiltonian from an arbitrary meter, an optical input space from a larger receiver, and a local quadratic form from its self-adjoint extensions. Look for a rigorous domain argument or counterexample. Track the action scale and the physical identification of energy with a generator.
 
 ## Define what light could minimize
 
@@ -1854,6 +1859,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[37G · Checking the amount and the port](OpticalStates/ports.md)** Two settings of independently dimmed light can test the joint energy reports of an optical device. Exact agreement fixes its reported probabilities under calibrated optical assumptions. The same reports could come from devices that store the energy in different places.
 
 **[37H · A quiet exit and three possible stores](OpticalStates/outgoing.md)** Perfect joint reports and a quiet optical exit can identify the entire measured optical operation. Three energy-conserving devices can still put the energy on the named pad, on its neighbor or in a hidden store.
+
+**[37I · A clock at each receiver](OpticalStates/local.md)** A clock comparison can check both the named pad and its stored energy under independently calibrated phase controls. A single shared clock cannot detect a swap. The test leaves the origin of the energy open.
 
 ## Decide what survives
 

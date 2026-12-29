@@ -1,6 +1,6 @@
 # 36–37 · From wave geometry to optical states and measurements
 
-**[The current argument and its limits](chain.md)** · [Phase areas](pairing.md) · [Calibration](calibrate.md) · [Energy and destination](ports.md) · [The distance picture](route.md) · [The clock sequence](isolate.md) · [The two-pass experiment](multi.md) · [Six-port experiment](rays.md) · [How the reference detector acquires numbers](../OutcomeGeometry/passive.md) · [Research plan](../RESEARCH_PLAN.md) · [Project index](../README.md)
+**[The current argument and its limits](chain.md)** · [Phase areas](pairing.md) · [Calibration](calibrate.md) · [Energy and destination](ports.md) · [What exits](outgoing.md) · [What is stored](local.md) · [The distance picture](route.md) · [The clock sequence](isolate.md) · [The two-pass experiment](multi.md) · [Six-port experiment](rays.md) · [How the reference detector acquires numbers](../OutcomeGeometry/passive.md) · [Research plan](../RESEARCH_PLAN.md) · [Project index](../README.md)
 
 **[From threshold measurements to an optical state](silent.md)** · [Why the area matters](attenuate.md) · [A weaker source](missing.md) · [Limits of ordinary waves](factors.md) · [Why repetition matters](copies.md) · [Check a clock pulse](ruler.md) · [Local test and proof](screen.md) · [Why the signed-average route needs care](parity.md)
 
@@ -290,3 +290,11 @@ Run ports.py and ports_plot.py as in [Replay](#replay). Deterministic sums at fo
 [Proof](outgoing-proof.md), [experiment](outgoing-check.md), [reference](outgoing-reference.csv), [stores](outgoing-balance.csv), [phase control](outgoing-phase.csv), [rare bursts](outgoing-tail.csv). The [primary monitor test](outgoing-test.csv) needs 13,091 launches. Next examine direct control of the local energy generator.
 
 Run outgoing.py and outgoing_plot.py as in [Replay](#replay). Deterministic sums and trace norms, tolerance $10^{-9}$. Replay matched 196 tables and 34 figures byte for byte.
+
+## 37I · Can a clock comparison test the physical energy on each pad?
+
+29 December 2026 UTC · [Source ccdef15](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ccdef15b7fa81abacb13f6c45863a842db10351b) · [Frozen comparison 85424ac](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/85424ac5c87bac3693ff9fd0228c8cb2a8c31b4b) · [Closest result and search log](local-protocol.md) · [Finding, derivation and test](local.md) · [Data](local-data.csv) · [Solver](local.py) · [Plot](local_plot.py)
+
+[Proof](local-proof.md), [assumptions](local-check.md), [angle grids](local-angles.csv), [simulations](local-samples.csv), [rotations](local-rotate.csv). [Primary](local-test.csv) requires 140 launches for a full swap with .005 bias. Next test whether the coherent wave calibration fixes the energy observable.
+
+Run local.py and local_plot.py as in [Replay](#replay). Seeds 3709 and 3710. Deterministic target $10^{-9}$ and simultaneous Hoeffding margins on 48 simulated runs. Replay matched 201 tables and 35 figures byte for byte.
