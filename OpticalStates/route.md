@@ -69,6 +69,12 @@ A device can pass every test on isolated pure signals in a proposed nonlinear mo
 | It must reproduce a specified change of clock on unknown signals | In quantum mechanics, [the two real wave shapes](emission.md) bound spontaneous light from an empty input. The drive supplies the energy. Very rare bursts can defeat an inference about the number of launches with light. |
 | It also emits the minimum allowed by both measured gains in one squeeze mode | [The empty-input state](minimum.md) and all its count probabilities are then fixed. A tiny excess can coexist with complete failure on two incoming photons if the available energy is unbounded. |
 
+### A one-bit check that joins the clock and detector questions
+
+Set a device to double one wave component and halve the other. Switch off the incoming light. Shift the reference along the doubled axis by a fresh random amount on each trial. With [a particular Gaussian choice](ruler.md) a detector can stay quiet on at most 40% of launches. The unique maximizing pulse is the stretched vacuum predicted by the ideal driven model. Ordinary coherent waves and independent random mixtures of them reach at most 34.30%. Changing the noise law while keeping the same variance can change the winner.
+
+The real-line kernel used in [the proof](ruler-proof.md) comes from comparing time histories. The reference variance comes from the chosen gain. The maximum supplies a way to check whether the drive makes the required optical resource. Merely drawing a new clock on the boundary does not make the device reach the maximum.
+
 ## 5. What remains to be explained?
 
 A real test of simplification counts assumptions, including the instruments needed to interpret the geometry.
@@ -79,6 +85,7 @@ A real test of simplification counts assumptions, including the instruments need
 | Infer the state from silence | One bit per detector, a complex reference setting per mode, passive optics, independence and [calibrated discard](attenuate.md). In several modes also [an appropriate source](missing.md) or [finite support](factors.md) | A unique positive quantum state for the map and the calibrated threshold probabilities |
 | Infer a common map from two histograms | Two real coordinates per optical mode per reference reading, integer count, a radial calibration for every pair | Signed comparison geometry and full wave access. A match interpretation still needs support |
 | Recover sharp optical probabilities from the map | Accessible sharp labels, independent products, passive mixing with known complex coefficients, exhaustiveness and consistency of finite circuits | A count basis and probabilities for all accessible sharp optical superpositions within the hypotheses |
+| Identify a stretched pulse by its quiet score | One-mode optical calibration, measured gain and angle, independent random displacement and a detector observing the specified mode | [One probability](ruler-check.md) bounds overlap with the target without assuming a Gaussian pulse |
 | Predict one squeezed output | One specified mode, two complex gain coefficients, mean vacuum occupation, bosonic channel rules | A bound on every event and a complete count law at equality |
 
 Conventional quantum mechanics gives the predictions more directly once states, dynamics and measurements are specified. The geometric approach has been most useful for identifying a minimum, finding where information is lost and exposing hidden assumptions. So far no calibrated experiment in this record separates it from conventional quantum mechanics. A universal action scale, the origin of one lasting outcome, the dynamics of interacting matter and a geometric account of the full range of quantum phenomena remain open.

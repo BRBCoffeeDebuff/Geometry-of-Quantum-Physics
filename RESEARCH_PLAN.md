@@ -8,14 +8,14 @@
 
 **The geometry of wave histories gives a distance. Optical measurements supply additional rules.** [A clock, a wave and a detector](OpticalStates/route.md) traces the shortest current argument and its failure cases. The [holography program](#holography-as-a-core-geometric-question) keeps the mathematical filling, physical memory and gravitational claims separate.
 
-| Criterion | Assessment after 36R |
+| Criterion | Assessment after 36S |
 |---|---|
-| Proof | [Mixing and a disk symmetry](OpticalStates/clock.md) select the exponential of the minimum action up to calibration. Identifying this with an optical quiet response is an extra premise. [One attenuator](OpticalStates/attenuate-proof.md) under exact substitution and reset can enforce the discard integral. [Threshold signs](OpticalStates/silent-proof.md) then give a positive quantum state for the measured modes with a [repeatable source missing one term](OpticalStates/missing-proof.md), or with [known finite support](OpticalStates/factors-proof.md). |
+| Proof | [Mixing and a disk symmetry](OpticalStates/clock.md) select the exponential of the minimum action up to calibration. Identifying this with an optical quiet response is an extra premise. [One attenuator](OpticalStates/attenuate-proof.md) under exact substitution and reset can enforce the discard integral. [Threshold signs](OpticalStates/silent-proof.md) then give a positive quantum state for the measured modes with a [repeatable source missing one term](OpticalStates/missing-proof.md), or with [known finite support](OpticalStates/factors-proof.md). [A single quiet rate](OpticalStates/ruler-proof.md) can certify that source at its maximum. |
 | Simplicity | One-bit measurements and ordinary wave references suffice for one mode. For many modes the limiting filter can use even a mixture of pairs and vacuum. Preparation, displacements, independent composition, access to arbitrarily large finite networks and exact calibration still carry substantial physical assumptions. Forward quantum optics is shorter. |
-| Measurable distinction | [Two matched pulses](OpticalStates/missing-check.md) predict 0.915% and 4.211% tap events. Randomizing the phase of the squeezed pulse leaves that prediction unchanged. A [hidden mode](OpticalStates/attenuate.md) can spoil discard calibration. Conventional quantum optics gives the same comparisons. No experimental data or observed discrepancy. |
+| Measurable distinction | [Gaussian reference shifts](OpticalStates/ruler-check.md) at gain two predict 40% silence for ideal stretched vacuum versus at most 34.30% for independent ordinary wave mixtures. [Two discrete settings](OpticalStates/ruler.md) with equal variance reverse the preferred pulse. Standard quantum optics agrees. No experimental data or observed discrepancy. |
 | End-to-end explanation | Open. These results assume real detector records. They leave the universal action scale, the physical origin of the reference, propagation and interacting matter, and the formation of one lasting outcome unresolved. |
 
-**Current limit.** With ordinary reference waves alone, [no fixed ceiling on combined independent copies](OpticalStates/copies-proof.md) enforces state positivity for every input by valid pattern frequencies alone. The required counterexample may change with the ceiling. Unlimited composition remains open.
+**Current limit.** The optimum identifies the intended pulse but supplies no reason for a driven device to prepare it. [Ordinary reference waves and any fixed ceiling on combined independent copies](OpticalStates/copies-proof.md) leave a gap. The counterexample may change with the ceiling. Unlimited composition remains open.
 
 ## Progress
 
