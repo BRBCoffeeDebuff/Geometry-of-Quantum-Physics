@@ -769,6 +769,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Four equal cells](OutcomeGeometry/refine.md) give two tests using quiet regions and fluctuations in energy. Suppose we can keep subdividing, every relabeling of equal cells is harmless and adding readings always agrees with building a coarser detector. Then exact zeros in both tests force the same energy statistics as equal, independently allocated units. Smoothly spreading each amount within the smallest tested cell fools every test to that depth. Only a finer measurement can reveal the difference.
 
+## 119. Use the same action ruler twice
+
+[Divert a tiny fraction, then compare opposite time shifts](OutcomeGeometry/curvature.md) on fresh pulses. If both changes of the preparation are bounded by the action of the changed wave, the calibrated mean leaves no room for unequal energy amounts. The conditions include interchangeable additive cells and a clock that probes the fluctuation of the measured energy. A power supply hidden inside the reader can defeat the comparison.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

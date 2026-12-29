@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 35L.** Screen whether the minimum action for time-shifted waves can supply the energy tests in 35K. Compare mean energy, curvature of delay interference and the first change of blank probability at a weak tap. Avoid importing the full photon distribution. Look for counterexamples when the clock generator and the deposited energy differ. Check 26M, 33U–W and 34A before extending the argument.
+**Current assignment — Note 35M.** Screen whether measuring a delay on each small cell and comparing it with a blank can replace permutation symmetry. Seek a finite bound on deviations from integer energies. Try correlated locations with identical mean and covariance and check what they do to the path probabilities.
 
 ## Current assessment
 
@@ -269,8 +269,9 @@
 | [35I](OutcomeGeometry/divide.md) | Can splitting a beam into many ports force an integer count? | A common quiet probability for every grouping gives the established count representation. A single unequal split tests a fractional rule. |
 | [35J](OutcomeGeometry/portion.md) | Can one finite splitter check the amount per mark without counting them? | Two means test a common unit for independently routed amounts. Locked pairs pass and bright pulses can hide a large discrepancy. |
 | [35K](OutcomeGeometry/refine.md) | Can regrouping energy meters replace independently routed marks? | Yes in distribution. Additive interchangeable cells and two zero means force equal units at every resolution. The symmetry must persist under further subdivision. |
-| [35L](#from-a-wave-to-a-detector-record) | Can the same time geometry predict both count and energy fluctuations? | Next |
-| [35M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [35L](OutcomeGeometry/curvature.md) | Can the same time geometry predict both count and energy fluctuations? | Two local upper bounds and mean calibration force equal-unit statistics with interchangeable cells. A clock can miss unequal detector payouts. |
+| [35M](#from-a-wave-to-a-detector-record) | Are interchangeable cells necessary for integer energy readings? | Next |
+| [35N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -909,7 +910,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 35K.** Interchangeable energy readings replace an input list of particles. The price is a hierarchy of physical comparisons and two exact fluctuation laws. Ordinary quantum optics needs fewer assumptions to predict this particular detector distribution once a photon state is specified.
 
-**Next assignment, 35L.** Screen whether the minimum action for time-shifted waves can supply the energy tests in 35K. Compare mean energy, curvature of delay interference and the first change of blank probability at a weak tap. Avoid importing the full photon distribution. Look for counterexamples when the clock generator and the deposited energy differ. Check 26M, 33U–W and 34A before extending the argument.
+**One hundred and ninety-ninth decision, 29 December 2026.** [35L](OutcomeGeometry/curvature.md) bounds the rate of nonempty weak cells and the curvature of opposite delays by the action of the same single-frequency wave. Under a clock-to-energy calibration and interchangeable additive subdivisions, equal amounts follow. A hidden battery breaks the inference.
+
+**Simplicity check after 35L.** The result reduces the source geometry to two local changes and an overall mean. The same ruler now constrains counts and energy statistics. The classical variance argument is short. Establishing that a physical meter obeys both the ruler and clock identification is harder.
+
+**Next assignment, 35M.** Screen whether measuring a delay on each small cell and comparing it with a blank can replace permutation symmetry. Seek a finite bound on deviations from integer energies. Try correlated locations with identical mean and covariance and check what they do to the path probabilities.
 
 ## Define what light could minimize
 
@@ -1506,6 +1511,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[35J · Check the amount per mark](OutcomeGeometry/portion.md)** Empty arms and energy imbalance test whether each independently moving part carries the proposed unit. Halves that never separate can pass as whole units.
 
 **[35K · Divide the detector one more time](OutcomeGeometry/refine.md)** Two four-cell checks force equal-unit statistics if every refinement stays interchangeable and additive. A smooth spread can copy all tested readings and fail at the next split.
+
+**[35L · Use the same action ruler twice](OutcomeGeometry/curvature.md)** Small pieces make a weak tap respond more. Large pieces make opposite delays easier to detect. With the specified calibrations, both bounds fit only equal amounts.
 
 ## Decide what survives
 

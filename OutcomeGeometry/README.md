@@ -104,3 +104,11 @@ Run portion.py and portion_plot.py as in [Replay](#replay). Deterministic [subse
 [Proof and finite bound](refine-proof.md) specialize Kallenberg's representation of processes with interchangeable increments, 1973, using a collision argument. Conditional on the symmetry, two observed means determine unit sizes without an input photon distribution. [Design](refine-test.csv) uses 27,868 attempts, .002 total bias per mean and .01 family risk for [two specified controls](refine-controls.csv). [A smear inside each cell](refine-hidden.csv) defeats any finite hierarchy. Next seek a dynamical reason for the equalities.
 
 Run refine.py and refine_plot.py as in [Replay](#replay). Deterministic enumeration to $10^{-9}$ through 16 cells and [finite discrepancies](refine-depth.csv) through 131,072 cells.
+
+## 35L · Can the same time geometry predict both count and energy fluctuations?
+
+29 December 2026 UTC · [Source 36884d7](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/36884d7f79548029757c4623aa67f61c4e214f52) · [Frozen comparison ff41601](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ff41601a9c719aa779fda15bfb7cd30a22a700bc) · [Closest result and search log](curvature-protocol.md) · [Finding, derivation and test](curvature.md) · [Data](curvature-data.csv) · [Solver](curvature.py) · [Plot](curvature_plot.py)
+
+[Proof](curvature-proof.md) combines the established energy-variance speed relation and partition noise comparison of Takeoka et al. Eqs. 1–3 with the 35K hierarchy. No supplied count law or Poisson preparation. Interchangeable arrays and calibrated spectral response remain. [Test](curvature-test.csv) uses 1,932 and 308 independent launches, bias .003 and .01 family risk. A hidden power source preserves the phase and changes the absorbed energy imbalance. Next drop interchangeability.
+
+Run curvature.py and curvature_plot.py with weak.py available as in [Replay](#replay). Deterministic [array enumeration](curvature-cells.csv) and [creation amplitudes](curvature-number.csv) to $10^{-9}$. [Phase and tap steps](curvature-curve.csv).
