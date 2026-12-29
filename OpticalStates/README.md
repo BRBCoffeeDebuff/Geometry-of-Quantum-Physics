@@ -1033,7 +1033,7 @@ Run octaves.py and octaves_plot.py per [Replay](#replay). The [combined verifier
 
 ## 40V · Can both counters see the split?
 
-29 December 2026 UTC · [Source c389997](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c38999766384ec0df2f42daee57adacd7385234e) · [Frozen comparison 42a37bf](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/42a37bf66be469c5acc182f60e850012f2ed1e9f) · [Closest result and search log](visible-protocol.md) · [Finding, derivation and test](visible.md) · [Data](visible-data.csv) · [Solver](visible.py) · [Plot](visible_plot.py)
+29 December 2026 UTC · [Source c389997](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c38999766384ec0df2f42daee57adacd7385234e) · [Frozen comparison 42a37bf](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/42a37bf66be469c5acc182f60e850012f2ed1e9f) · [Closest result and search log](visible-protocol.md) · [Finding, derivation and test](visible.md) · [Data](visible-bound.csv) · [Solver](visible.py) · [Plot](visible_plot.py)
 
 [Proof](visible-proof.md), [test](visible-check.md), [bounds](visible-bound.csv), [finite states](visible-finite.csv), [occupation probabilities](visible-events.csv), [convergence](visible-grid.csv), [curves](visible-curve.csv), [spectrum](visible-spectrum.csv), [clicks](visible-clicks.csv), [cut](visible-test.csv). Next check a finite observation window.
 
