@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 41K.** Screen whether the pulse shape itself was an extra premise. Characterize exact single neutral waves reachable by arbitrary number-preserving one-body operations on a filled line. Compare the best one-pair approximation with general Slater preparations and mark where time locality is lost.
+**Current assignment — Note 41L.** Screen the stability of shape selection under imperfect global fidelity. Begin with the top singular vector of the symmetric current kernel, test its geometric-sequence concentration in a freely chosen clock, then compare a finite bandwidth measurement with a full-state guarantee.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 41J](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 41K](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 41J |
+| Criterion | Assessment after 41K |
 |---|---|
-| Proof | [Two different delay laws](OpticalStates/linewait-proof.md) distinguish the physical ring and an open line. The optimal long-delay error for this pulse has order width divided by span. |
-| Simplicity | A continuous pulse includes arbitrarily close frequencies. The same angle bound rules out a finite span for exact alignment. |
-| Measurable distinction | [The matched-wave design](OpticalStates/linewait-check.md) compares spans of four and nearly 128 pulse widths. Verifying all spectator modes is a substantial unresolved experimental demand. |
+| Proof | [A shape converse](OpticalStates/whichwave-proof.md) selects the matched family from a pure single-wave requirement without imposing minimum cost. It uses free number-preserving fermions. |
+| Simplicity | Only an exponential in frequency can factor into independent particle and vacancy amplitudes while depending only on the sum. The width and center remain open. |
+| Measurable distinction | [The third shape](OpticalStates/whichwave-check.md) distinguishes one replacement from several partial rotations in an ideal six-orbital simulator. A single click is insufficient. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The source and complete reference projection remain assumptions. The shortest arc does not derive the amount of action, a lasting detector outcome or physical spacetime.
+**Current limit.** An exact state condition has replaced the minimum-cost premise. A realistic test needs stability and control of the unobserved modes. The action scale, probability law and an enduring outcome are still assumptions.
 
 ## Progress
 
@@ -424,8 +424,9 @@
 | [41H](OpticalStates/burst.md) | Can the source hide its pairs in arbitrarily rare bursts? | A positive multiple floor survives without a grade cap. For two first-harmonic modes at 90% singles it is only 3.34 per million. |
 | [41I](OpticalStates/halftime.md) | How long a delay can create one neutral wave? | Half a period is necessary and sufficient for the ideal adjacent pair. At a quarter period a specified stream reaches at most 72.86%. |
 | [41J](OpticalStates/linewait.md) | Does the half-period result survive continuous frequencies? | No finite span suffices on the line. For the Lorentzian pair, the smallest achievable error has order pulse width divided by delay span. |
-| [41K](#from-a-wave-to-a-detector-record) | Can the requirement of one neutral wave select the pulse shape? | Next |
-| [41L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [41K](OpticalStates/whichwave.md) | Can one exact neutral wave select its own shape? | Free one-body preparation selects a single-stream exponential orbital family. Several partial rotations can beat one replacement only at fidelity at or below half. |
+| [41L](#from-a-wave-to-a-detector-record) | If preparation is nearly perfect, must the wave be close to a member of the matched family? | Next |
+| [41M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1694,7 +1695,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 41J.** The same quarter turn explains both the finite threshold on a ring and its failure on a continuous line. The matching upper error order needs filter theory. The geometric description simplifies the obstruction without changing the quantum prediction.
 
-**Next assignment, 41K.** Screen whether the pulse shape itself was an extra premise. Characterize exact single neutral waves reachable by arbitrary number-preserving one-body operations on a filled line. Compare the best one-pair approximation with general Slater preparations and mark where time locality is lost.
+**Three hundred and fifty-fourth decision, 29 December 2026.** [41K](OpticalStates/whichwave.md) recovers the matched family without a cost minimum. Exact purity and fermionic independence suffice. The known three-term example beats a single replacement at low fidelity.
+
+**Simplicity check after 41K.** The shortest argument is that independent amplitudes depending only on their summed frequency must be exponentials. This removes a cost premise but replaces it with an exact quantum state condition. The geometry and quantum treatment have equal predictive content here.
+
+**Next assignment, 41L.** Screen the stability of shape selection under imperfect global fidelity. Begin with the top singular vector of the symmetric current kernel, test its geometric-sequence concentration in a freely chosen clock, then compare a finite bandwidth measurement with a full-state guarantee.
 
 ## Define what light could minimize
 
@@ -2605,6 +2610,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[41I · A half-period delay makes one wave](OpticalStates/halftime.md)** In the periodic model the shortest route is an arc in channel space. A physical path difference of half a period can align the vacancy with the particle and produce one density quantum every time.
 
 **[41J · The ring and the traveling pulse](OpticalStates/linewait.md)** Half a period works on the ring. On an open line no finite delay span converts this charged pair into a single neutral wave with certainty. Longer filters can approach it.
+
+**[41K · Which wave can be made exactly?](OpticalStates/whichwave.md)** With unrestricted free orbital control, an exact single neutral wave and quiet background force the same pulse family as the earlier geometric minimum. Width, time, stream and the action unit remain free.
 
 ## Decide what survives
 

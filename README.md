@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [The ring and the traveling pulse](OpticalStates/linewait.md) Half a period works on the ring. On an open line no finite delay span converts this charged pair into a single neutral wave with certainty. Longer filters can approach it.
+**Current finding** · [Which wave can be made exactly?](OpticalStates/whichwave.md) With unrestricted free orbital control, an exact single neutral wave and quiet background force the same pulse family as the earlier geometric minimum. Width, time, stream and the action unit remain free.
 
 ### What the geometry explains so far
 
@@ -184,6 +184,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [41H · Can the source hide its pairs in arbitrarily rare bursts?](OpticalStates/burst.md) | A positive multiple floor survives without a grade cap. For two first-harmonic modes at 90% singles it is only 3.34 per million. |
 | [41I · How long a delay can create one neutral wave?](OpticalStates/halftime.md) | Half a period is necessary and sufficient for the ideal adjacent pair. At a quarter period a specified stream reaches at most 72.86%. |
 | [41J · Does the half-period result survive continuous frequencies?](OpticalStates/linewait.md) | No finite span suffices on the line. For the Lorentzian pair, the smallest achievable error has order pulse width divided by delay span. |
+| [41K · Can one exact neutral wave select its own shape?](OpticalStates/whichwave.md) | Free one-body preparation selects a single-stream exponential orbital family. Several partial rotations can beat one replacement only at fidelity at or below half. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

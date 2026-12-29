@@ -1389,6 +1389,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The ring and the traveling pulse](OpticalStates/linewait.md) · A disk chart puts the time history on a circle without changing its spectrum. Only a real gap lets a half-period delay turn this pair into a single wave with certainty.
 
+## 274. Which wave can be made exactly?
+
+[Which wave can be made exactly?](OpticalStates/whichwave.md) · The same pulse family follows by a second route. An exact density wave must weight every division of energy equally, while a free single pair has independent orbital amplitudes. Both requirements force exponential orbitals.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 41J in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 41K in brief.
 
 ## The shortest way to see the difference
 
@@ -19,6 +19,10 @@ These statements use different readouts. The first leaves the rest of the system
 The boundary picture is useful twice. The [smoothest filling](onepole.md) of a time history picks a family of cheap transfers. A shortest arc then bounds the physical delay needed to align two directions. **A clock drawn as a circle does not make a traveling pulse periodic.** The measured spacing of the spectrum determines which calculation applies.
 
 The initial sea, the normalization of a quantum, the ability to perform a mode swap and the rule for assigning probabilities are still premises. The exercise predicts what an ideal instrument would report under those premises. There is no experimental evidence here of a departure from quantum mechanics.
+
+## Why this pulse?
+
+The [same family appears again](whichwave.md) when we drop the minimum cost. Suppose one neutral wave and nothing else really is the entire output. Its amplitude depends only on how much energy the particle and vacancy have together. A free source preparing exactly one pair requires separate amplitudes for the two orbitals. The factorization rule forces an exponential in frequency, hence a Lorentzian orbital intensity in time. That is a conditional explanation of the shape. It gives no value for the duration or the unit of action.
 
 ## Does one transfer mean one count?
 
@@ -342,6 +346,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## The ring and the traveling pulse
 
 [See the calculation](linewait.md). A disk chart puts the time history on a circle without changing its spectrum. Only a real gap lets a half-period delay turn this pair into a single wave with certainty.
+
+## Which wave can be made exactly?
+
+[See the calculation](whichwave.md). The same pulse family follows by a second route. An exact density wave must weight every division of energy equally, while a free single pair has independent orbital amplitudes. Both requirements force exponential orbitals.
 
 ## Take stock
 
