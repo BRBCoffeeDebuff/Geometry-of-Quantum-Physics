@@ -717,6 +717,10 @@ If high and low tones have identical location probabilities, the site gives the 
 
 Let the two fractions of light wander fairly until one reaches zero. A path that starts with 70% wins 70% of the time. Keep the same dynamics when equivalent labels are combined. For continuous diffusion that demand fixes the rate of wandering apart from one time unit. Now [recombine the paths early](RayGeometry/diffusion.md). Two mixtures with identical input statistics for a single path qubit give **60.48% and 68.81%** at one output if the fractions are the instantaneous intensities and the phases remain aligned. A very weak path usually dies too soon. Even changing the phases cannot preserve both the ordinary mixture rule and continuous coherence at the start. A hidden apparatus variable need never be a recombinable beam.
 
+## 106. Divide a path and reunite it
+
+[Divide one arm in two](RayGeometry/jumps.md). If its proportions change, the inverse splitter leaves some light in an unused port. This can only reduce the interference with the other arm when phases remain aligned. If regrouping labels leaves the share law unchanged and mixtures keep their usual meaning, that reduction must average to zero for every split. The shares either stay put or go entirely to one path. Random changes of phase can conceal partial transfers. The next question is what an observer could infer from a record.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
