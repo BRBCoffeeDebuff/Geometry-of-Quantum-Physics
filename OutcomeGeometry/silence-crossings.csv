@@ -1,0 +1,4 @@
+condition,low,high,root
+old_cut_one,0.25,0.5,0.4202353999378
+recoverable,0.5,0.6,0.5463422247685
+meet_reporting_limit,0.6,0.75,0.6634707821585

@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 35A.** Screen a light pulse carrying a path record. Use the boundary action and phase to compute the best rate of unambiguous reports with the same efficiency on every path. Require in addition that on every silent trial the unknown wave could be fully recovered by reading and correcting phases. Look for a separating example at the smallest possible dimension.
+**Current assignment — Note 35B.** Screen identical temporal distances and different readout costs. Generate the three outer pointers as time translations of a single wave. Keep the time grid, all six minimum sheet costs and mean energy fixed between two designs. Check what changes with the oriented phase and what an ordinary interference experiment can decide.
 
 ## Current assessment
 
@@ -258,8 +258,9 @@
 | [34X](RayGeometry/diffusion.md) | Can wandering shares explain the choice? | Neutral diffusion selects a port, but using its shares in an ordinary wave fails an interference test. |
 | [34Y](RayGeometry/jumps.md) | Does an abrupt choice escape the interference obstruction? | Preserving phases, regrouping and mixture equality permits only no change or one complete selection. |
 | [34Z](RayGeometry/meter.md) | Can an actual meter support these hidden intermediate shares? | Three priors test reveal-or-silent forecasts without any phase assumption. Pairs alone can miss a shortlist. |
-| [35A](#from-a-wave-to-a-detector-record) | Can a pulse reveal a path and otherwise leave the wave fully recoverable? | Next |
-| [35B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [35A](OutcomeGeometry/silence.md) | Can a pulse reveal a path and otherwise leave the wave fully recoverable? | Four weak light records can defeat perfect phase correction even without any reports. A stronger pulse permits an exact receiver. |
+| [35B](#from-a-wave-to-a-detector-record) | Can the same time delays and minimum distances give opposite recovery results? | Next |
+| [35C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -854,7 +855,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 34Z.** Three forecast errors replace a family of latent histories. Ordinary Bayesian conditioning is the simplest explanation for the measured numbers. The square-root geometry in 34Y explains the wave effect. The data of a path meter alone do not require it.
 
-**Next assignment, 35A.** Screen a light pulse carrying a path record. Use the boundary action and phase to compute the best rate of unambiguous reports with the same efficiency on every path. Require in addition that on every silent trial the unknown wave could be fully recovered by reading and correcting phases. Look for a separating example at the smallest possible dimension.
+**One hundred and eighty-eighth decision, 29 December 2026.** [35A](OutcomeGeometry/silence.md) separates the best equal reporting rate from the best rate with full recovery on silence. A triangle of coherent pointers with vacuum gives an explicit correction scheme or an impossibility witness. This is quantum geometry with an externally driven meter.
+
+**Simplicity check after 35A.** Two shape parameters and an angle relate a coherence loss to a measurement cost. A direct overlap matrix calculation remains the conventional prediction. The geometry makes the obstruction visible and supplies a constructive limit, but the controlled field, calibrated unit and measurement law are still given.
+
+**Next assignment, 35B.** Screen identical temporal distances and different readout costs. Generate the three outer pointers as time translations of a single wave. Keep the time grid, all six minimum sheet costs and mean energy fixed between two designs. Check what changes with the oriented phase and what an ordinary interference experiment can decide.
 
 ## Define what light could minimize
 
@@ -1429,6 +1434,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[34Y · Undo the split](RayGeometry/jumps.md)** A squared distance between internal amplitude directions is exactly the loss in the interference test. Positivity rules out partial changes under exact grouping and phase preservation. Approximate measurements and arbitrary phases expose the limitations.
 
 **[34Z · Read a complete report](RayGeometry/meter.md)** Fixed calibrated forecasts constrain histories even when arbitrary phase changes conceal them. Distinguish evidence in the available messages from information in unobserved matter or light.
+
+**[35A · A silent light pointer](OutcomeGeometry/silence.md)** Combine the minimum action and signed phase from 34J with a wave that records which path controlled it. Perfect phase feedback can cost half the available definite reports. A joint inverse is a different operation.
 
 ## Decide what survives
 

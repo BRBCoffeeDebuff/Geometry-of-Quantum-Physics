@@ -1,0 +1,26 @@
+# 35 · How does light become a record?
+
+[Project index](../README.md) · [Research plan](../RESEARCH_PLAN.md) · [From a pulse to a clock and an outcome](../RayGeometry/route.md)
+
+A detector may acquire information about a path and thereby reduce interference. Follow the information into the waves that leave it. How much can they tell a reader? If they carry no useful path answer, can we restore the original wave? Keep both questions separate from what gives a single fact its existence.
+
+## Replay
+
+From the repository root with Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 and Matplotlib 3.10.8 run
+
+~~~sh
+python3 -m venv /tmp/outcome-env
+. /tmp/outcome-env/bin/activate
+python3 -m pip install -r Absorption/requirements.txt
+python3 -B OutcomeGeometry/verify.py
+~~~
+
+The [verifier](verify.py) copies scripts to a disposable local directory and compares every CSV table and PNG figure byte for byte. Font and dependency versions matter. Individual scripts write next to their source. Prior inputs are documented in [the preceding record](../RayGeometry/README.md).
+
+## 35A · Can a silent light meter always restore the wave?
+
+29 December 2026 UTC · [Source f18e8af](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f18e8af3c8dd41470f324c80f270e946d9495a62) · [Frozen comparison 7bac8e0](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/7bac8e04f5c36919c12bb643c9261ffc17140baf) · [Closest result and search log](silence-protocol.md) · [Finding, derivation and test](silence.md) · [Data](silence-data.csv) · [Solver](silence.py) · [Plot](silence_plot.py)
+
+[Direct proof](silence-proof.md) specializes the equal-efficiency Gram bound (Eldar Eq. 33), phase-mixture criterion and four-phase cut (Sinjorgo et al. Eq. 57). [Further screen](silence-search.md) found McBee's broader membership test. At action .25 recovery by field measurement and phase feedback fails even without path reports. At .60 it lowers the ideal report rate from 2.213% to 1.269%. These are controlled light probes with a phase reference, not a new prediction beyond quantum optics. [One six-pair score](silence-test.csv) gives 75.7535% versus a phase ceiling of 75% at .25, 300,647 launches with .001 total bias and .01 directional risk. Next hold distances and mean energy fixed while changing the time spectrum.
+
+Run silence.py and silence_plot.py as in [Replay](#replay). [Receiver](silence-reader.csv) · [Scan](silence-curve.csv) · [Crossings](silence-crossings.csv) · [Number cutoff](silence-grid.csv) · [Independent membership](silence-independent.csv) · [Search](silence-search.csv) · [Controls](silence-controls.csv). Seed 350011. Matrix checks to $10^{-10}$.

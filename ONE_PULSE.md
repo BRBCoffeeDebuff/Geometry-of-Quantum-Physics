@@ -725,6 +725,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Two meters](RayGeometry/meter.md) remove half our squared prediction error on a balanced pair. One gives a certain answer half the time. The other is wrong on 14.64% of all trials. Change the input to 90/10 and the noisy meter leaves 73.53% of the error, while the occasional certain answer still leaves half. Use three initial mixtures. One sign-definite difference detects messages carrying partial knowledge. For more paths compare each with a mixture of all the rest. This check needs a full record and calibrated conditional probabilities. It never explains why a message exists.
 
+## 108. Find out what silence costs
+
+[Mark four paths with light](OutcomeGeometry/silence.md). One leaves the field empty. The others make the same pulse one third of a turn apart. A reader can sometimes give a certain path answer. We want instructions for restoring the original wave by adjusting phases whenever the reader stays silent. At .60 units of pulse action this extra service reduces the best definite answer rate from 2.21% to 1.27%. At .25 units it is impossible even if we ask for no answers at all. The signed phase around the triangle and the distance to the vacuum must be tested together. Bringing the light back for a coherent inverse would change the test.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

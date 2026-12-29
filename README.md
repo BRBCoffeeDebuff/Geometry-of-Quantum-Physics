@@ -2,9 +2,13 @@
 
 Can a shortest-distance rule explain why quantum outcome frequencies scale with squared amplitudes? This project tests that idea with mathematical models, simulations, and independent quantum calculations.
 
-**[Start here · What can a drawing of light explain?](RayGeometry/route.md)** · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
+**[Start here · What can a drawing of light explain?](RayGeometry/route.md)** · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [How much does the meter really tell us?](RayGeometry/meter.md) Three input proportions separate occasional certain answers from a noisy answer every time, under calibrated conditions. Geometry has yet to explain why a single report is made.
+**Current finding** · [When a light meter stays silent](OutcomeGeometry/silence.md) A record with no path answer need not allow full recovery. For four coherent records we derive the exact cost of restoring the wave by reading and adjusting phases.
+
+| Read the light and record studies | What to look for |
+|---|---|
+| [35A · Can a pulse reveal a path and otherwise leave the wave fully recoverable?](OutcomeGeometry/silence.md) | Four weak light records can defeat perfect phase correction even without any reports. A stronger pulse permits an exact receiver. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
