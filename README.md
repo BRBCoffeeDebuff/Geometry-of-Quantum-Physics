@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Turn a weak probe both ways](RayGeometry/dark.md) · A rotating force can reveal the hidden levels that a perfect spring curve misses. An exact absence of all lowering transitions at one nonzero setting fixes the oscillator built from the vacuum, under a specific clock law.
+**Current finding** · [What an imperfect null can tell us](RayGeometry/counts.md) · A bound on absorption and an independent energy calibration can constrain the whole energy distribution at the tested force. A weak hidden link defeats extrapolation.
 
 | Read the clock and ray studies | What to look for |
 |---|---|
@@ -15,6 +15,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [34E · Can a spring bound state distance?](RayGeometry/force.md) | Linear control, static response and a known gap can replace a distance assumption. |
 | [34F · Does an exact spring response fix the source?](RayGeometry/ladder.md) | Yes for a simple ladder. A repeated level can hide a change from 37% to 30% vacuum. |
 | [34G · Can one dark rotation fix a source?](RayGeometry/dark.md) | At one nonzero force, zero lowering strength across all frequencies forces the ordinary vacuum ladder. |
+| [34H · What if the rotating probe is only nearly dark?](RayGeometry/counts.md) | A calibrated residual bounds the entire released histogram at that bias. Extrapolation fails. |
 
 | Read the action scale studies | What to look for |
 |---|---|

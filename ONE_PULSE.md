@@ -649,6 +649,10 @@ Build the cheapest state at each force. In one source, the connected levels run 
 
 Set a steady force. Add a faint circular wobble. The usual oscillator absorbs resonantly for just one direction. The [source with the downward step](RayGeometry/dark.md) can absorb for both. Change speed as well as direction. A test at the familiar frequency alone would miss the extra lines. With a precisely rotating drive an exact absence of all the downward lines at one nonzero setting fixes every link reached from the vacuum. A finite scan cannot establish that ideal zero.
 
+## 89. Use a ceiling on the missing signal
+
+An instrument gives an upper limit on silence. At the [tested force](RayGeometry/counts.md), that limit bounds the errors in a rule connecting neighboring energy bars. The whole histogram can be checked. Increasing the force may make a different internal arrangement cheaper. A source that passed the first test extremely well can fail the next one sharply.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

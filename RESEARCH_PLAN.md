@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 34H.** Screen quantitative Poisson approximation and noisy coherent-state certification. Can a small integrated lowering strength predict the full released energy histogram at the tested setting without a global excitation gap? Keep the strength uncertainty and any required energy or slope calibration explicit. Try to break extrapolation to other settings.
+**Current assignment — Note 34I.** Screen multimode annihilation eigenstates, spectrum generating algebras, resonances and rationally independent clock flows. Can one biased preparation and zero response for each lowering component fix a multimode coherent family without prior particle labels, products or independent clocks? Check what a common frequency hides.
 
 ## Current assessment
 
@@ -239,8 +239,9 @@
 | [34E](RayGeometry/force.md) | Can a spring bound state distance? | Linear control, static response and a known gap can replace a distance assumption. |
 | [34F](RayGeometry/ladder.md) | Does an exact spring response fix the source? | Yes for a simple ladder. A repeated level can hide a change from 37% to 30% vacuum. |
 | [34G](RayGeometry/dark.md) | Can one dark rotation fix a source? | At one nonzero force, zero lowering strength across all frequencies forces the ordinary vacuum ladder. |
-| [34H](#from-a-wave-to-a-detector-record) | What can a nearly dark rotation certify? | Next |
-| [34I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [34H](RayGeometry/counts.md) | What if the rotating probe is only nearly dark? | A calibrated residual bounds the entire released histogram at that bias. Extrapolation fails. |
+| [34I](#from-a-wave-to-a-detector-record) | Does one clock distinguish several modes? | Next |
+| [34J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -759,7 +760,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 34G.** A single spectral null replaces several exact functions but demands an entire spectrum at a calibrated setting. It makes the inverse claim simpler and leaves the usual oscillator calculation shortest for the forward experiment. The quantum and clock assumptions remain.
 
-**Next assignment, 34H.** Screen quantitative Poisson approximation and noisy coherent-state certification. Can a small integrated lowering strength predict the full released energy histogram at the tested setting without a global excitation gap? Keep the strength uncertainty and any required energy or slope calibration explicit. Try to break extrapolation to other settings.
+**One hundred and sixty-ninth decision, 29 December 2026.** [34H](RayGeometry/counts.md) gives a finite error bound for every event at one force and a two-chain counterexample to extrapolation.
+
+**Simplicity check after 34H.** The exact-null result has a useful but local quantitative successor. Static responses and a spectral integral can constrain a histogram without assuming a coherent source. A calibrated ordinary oscillator still has a much shorter forward calculation. Separate controls remain necessary for a real receiver.
+
+**Next assignment, 34I.** Screen multimode annihilation eigenstates, spectrum generating algebras, resonances and rationally independent clock flows. Can one biased preparation and zero response for each lowering component fix a multimode coherent family without prior particle labels, products or independent clocks? Check what a common frequency hides.
 
 ## Define what light could minimize
 
@@ -1296,6 +1301,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[34F · One downward step](RayGeometry/ladder.md)** preserves a perfect static force curve and free time evolution while changing vacuum probability, phase and distance. Simple levels exclude this example and force the standard links.
 
 **[34G · Rotating probe](RayGeometry/dark.md)** fixes the full accessible oscillator from one exact null. Both the null and the free rotation law cover more than a single measured line.
+
+**[34H · Nearly dark](RayGeometry/counts.md)** bounds the full released energy law using the lowering signal and mean or slope information. Changing the bias can invalidate arbitrarily precise tests.
 
 ## Decide what survives
 
