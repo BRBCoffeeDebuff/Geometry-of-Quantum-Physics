@@ -113,7 +113,8 @@ def main():
                        "turns.py", "turns_plot.py",
                        "prefix.py", "prefix_plot.py",
                        "finish.py", "finish_plot.py",
-                       "ending.py", "ending_plot.py"):
+                       "ending.py", "ending_plot.py",
+                       "afford.py", "afford_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

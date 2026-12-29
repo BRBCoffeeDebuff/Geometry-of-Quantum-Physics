@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [The last possible time for the wave](OpticalStates/ending.md) A change of clock gives the least possible action of a pulse that must finish by a deadline. For the unit pulse a 64-step return saves 14.85% in action but costs nearly twice the energy of a flat return. The exact lower limit would require infinite energy.
+**Current finding** · [Two levels and one switch](OpticalStates/afford.md) For the same pulse energy, the strong return first gives 0.80489 action units and the strong return last gives 0.97457. An independent continuum bound puts the better order within 0.01757 of the best possible waveform.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -124,6 +124,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [39J · Can a live mixer preserve integer turns while treating all ordinary pulses correctly?](OpticalStates/prefix.md) | On the specified histories a late reversal gives an early reading of 0.750 versus a limit of 0.530. A quarter-period delay suffices if the steady output may unwind. Keeping a whole turn requires three quarters. |
 | [39K · Can the early waveform alone test closure using only a mean energy budget?](OpticalStates/finish.md) | The nearest possible finish costs at least 2.515 energy units on the target trace. Under a mean budget of one, a causal device can imitate it on at most 39.77% of launches, a sharp limit. |
 | [39L · How much action must a pulse have when its compensating tail has a deadline?](OpticalStates/ending.md) | A change of clock gives the sharp lower limit. A unit box with unit return time can approach 0.748328 but cannot reach it with finite energy. Both ends of the tail must be checked. |
+| [39M · Can a simpler return keep the action advantage at a fixed energy budget?](OpticalStates/afford.md) | With energy 2.25, two levels give action 0.80489, at most 0.01757 above the best waveform. Reversing the same levels raises action to 0.97457. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

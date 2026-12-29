@@ -1189,6 +1189,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Specify when the wave must end](OpticalStates/ending.md). Stretch the last available instant to infinity on a new clock. The old geometric minimum then bounds the action of the entire pulse. Extending the deadline helps for every nonzero past. A finite-power source generally cannot attain the ideal shape.
 
+## 224. Two levels and one switch
+
+[Give the competing returns the same energy](OpticalStates/afford.md). After one positive pulse, start with a strong negative return for one quarter of a pulse and then ease off. The order matters. At fixed energy it is almost as good as the best possible waveform. A bound on what the grid could miss makes that claim checkable.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

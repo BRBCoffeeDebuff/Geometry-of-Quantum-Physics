@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 39K in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 39M in brief.
 
 ## Draw one picture
 
@@ -71,6 +71,12 @@ Now [ask for the same wave back](focus.md). In one worked example, out of a hund
 Drive the hand with the signed waveform. On the original pulses it always comes back by exactly as much as it advanced. There is no net turn at any brightness. Suppose we introduce a steady input that makes [one whole turn](turns.md). The balanced mixer calls for about 0.707 turns at each output. If the outputs must also make whole turns, even matching those two averages needs at least 41.42% extra energy.
 
 [Decide late](prefix.md) whether to keep going or reverse. A live device must first respond to both starts in the same way. Draw the two measured movements as a point. To finish on a whole number of turns each, it must reach a point with two integer coordinates. The [nearest such point](finish.md) gives a lower bound on energy. That simplifies a proposed waveform test. It supplies no reason why light should have such a dial.
+
+## Put the wave on an energy budget
+
+A pulse has pushed in one direction. Give it one pulse width to cancel that signed area. [Stretch the remaining time](ending.md) so the last instant moves to infinity, and use the earlier geometric minimum on that clock. This gives a lower limit on the whole pulse's action. For a positive box, reaching the limit would take infinite energy.
+
+[Limit the energy](afford.md) and there is a best waveform. A very simple return comes close. Push back strongly for the first quarter and more gently during the last three quarters. With our chosen energy the total action is 0.805. Reverse those two pieces and it rises to 0.975. Energy and signed area stay fixed. Opposite pushes close together largely cancel for the slow components that count most in the action. Changing the initial pulse can reverse the preference. The price of doing the calculation is a specified past waveform, a deadline and an energy budget.
 
 ## Take stock
 

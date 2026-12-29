@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 39M.** Screen and derive an energy-limited version of the finite optical completion. Fix the same unit past and unit return time. Impose an independent total energy ceiling, compare a physically simple return with the continuum optimum and bound the discretization gap. Test whether the action advantage survives at the same energy budget.
+**Current assignment — Note 39N.** Screen whether the optimal finite return encodes the whole past. Fix a positive energy penalty to make the return unique, and test if a receiver storing only a finite list of continuous numbers could generate it for every signal. Compare exact identifiability with stability at finite measurement accuracy. Relate this to what a physical boundary must store.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 39K](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 39M](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 39L |
+| Criterion | Assessment after 39M |
 |---|---|
-| Proof | [A finite last time](OpticalStates/ending-proof.md) raises the optical action bound. Two weighted areas decide whether a finite-energy waveform attains it. |
-| Simplicity | One geometric change of clock and a square integral explain how much a deadline costs. A separate energy premise is needed for realizable designs. |
-| Measurable distinction | [A 64-step return](OpticalStates/ending-check.md) saves 0.13105 action units and almost doubles energy against a steady return. Ordinary wave analysis agrees. No data taken. |
+| Proof | [With a fixed energy allowance](OpticalStates/afford-proof.md) the minimizing pulse exists and is unique. The best action at energy 2.25 lies between 0.787323750 and 0.787458143. |
+| Simplicity | A strong return followed by a weaker one comes within 0.01757 of the best possible shape. The near cancellation of opposite pushes explains why order matters. |
+| Measurable distinction | [Two programs](OpticalStates/afford-check.md) of identical energy give actions 0.80489 and 0.97457. Standard Fourier optics agrees. No data taken. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The ideal least-action shape can require infinite energy. Next compare feasible signals under an independent energy limit.
+**Current limit.** A boundary calculation gives a controller a useful target. It does not show how a physical device could remember the necessary features of an arbitrary wave.
 
 ## Progress
 
@@ -374,8 +374,9 @@
 | [39J](OpticalStates/prefix.md) | Can a live mixer preserve integer turns while treating all ordinary pulses correctly? | On the specified histories a late reversal gives an early reading of 0.750 versus a limit of 0.530. A quarter-period delay suffices if the steady output may unwind. Keeping a whole turn requires three quarters. |
 | [39K](OpticalStates/finish.md) | Can the early waveform alone test closure using only a mean energy budget? | The nearest possible finish costs at least 2.515 energy units on the target trace. Under a mean budget of one, a causal device can imitate it on at most 39.77% of launches, a sharp limit. |
 | [39L](OpticalStates/ending.md) | How much action must a pulse have when its compensating tail has a deadline? | A change of clock gives the sharp lower limit. A unit box with unit return time can approach 0.748328 but cannot reach it with finite energy. Both ends of the tail must be checked. |
-| [39M](#from-a-wave-to-a-detector-record) | Can a simpler return keep the action advantage at a fixed energy budget? | Next |
-| [39N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [39M](OpticalStates/afford.md) | Can a simpler return keep the action advantage at a fixed energy budget? | With energy 2.25, two levels give action 0.80489, at most 0.01757 above the best waveform. Reversing the same levels raises action to 0.97457. |
+| [39N](#from-a-wave-to-a-detector-record) | How much of the past can a minimum-cost ending encode? | Next |
+| [39O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1438,7 +1439,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 39L.** A change of clock and two signed areas replace a search over all possible endings. The original optical action geometry does something useful. An action minimum alone can demand infinite energy, so it cannot generally determine a physical pulse.
 
-**Next assignment, 39M.** Screen and derive an energy-limited version of the finite optical completion. Fix the same unit past and unit return time. Impose an independent total energy ceiling, compare a physically simple return with the continuum optimum and bound the discretization gap. Test whether the action advantage survives at the same energy budget.
+**Three hundred and fourth decision, 29 December 2026.** [39M](OpticalStates/afford.md) proves existence and uniqueness after adding an energy ceiling. With 2.25 units available the continuum optimum lies in [0.787323750, 0.787458143]. One switch gives 0.804889, passing the declared 0.03 tolerance even with measurement error. Reversing the order gives 0.974566.
+
+**Simplicity check after 39M.** Pairing nearby opposite pushes explains why the order matters. The energy cap makes the minimum attainable. A single switch nearly matches it. Ordinary Fourier theory makes the same prediction and does not require a principle of action minimization.
+
+**Next assignment, 39N.** Screen whether the optimal finite return encodes the whole past. Fix a positive energy penalty to make the return unique, and test if a receiver storing only a finite list of continuous numbers could generate it for every signal. Compare exact identifiability with stability at finite measurement accuracy. Relate this to what a physical boundary must store.
 
 ## Define what light could minimize
 
@@ -2249,6 +2254,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[39K · The least cost of finishing](OpticalStates/finish.md)** A nearest point on the integer lattice bounds energy from just two early readings. The old per-trial bound fails under a mean budget. A new bounded score is optimal for the ideal reference. The assumed winding still lacks a physical basis for light.
 
 **[39L · The last possible time for the wave](OpticalStates/ending.md)** A change of clock gives the least possible action of a pulse that must finish by a deadline. For the unit pulse a 64-step return saves 14.85% in action but costs nearly twice the energy of a flat return. The exact lower limit would require infinite energy.
+
+**[39M · Two levels and one switch](OpticalStates/afford.md)** For the same pulse energy, the strong return first gives 0.80489 action units and the strong return last gives 0.97457. An independent continuum bound puts the better order within 0.01757 of the best possible waveform.
 
 ## Decide what survives
 
