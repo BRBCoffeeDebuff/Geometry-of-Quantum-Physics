@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Which colors help a clock compare two pulses?](RayGeometry/shape.md) · At the same energy, a shaped reference lowers false matches from 59.45% to 58.41% for one specified time shift. An ordinary copy wins at twice the shift.
+**Current finding** · [What two photons can tell a clock](RayGeometry/joint.md) · Equal total energy and count can conceal different frequency patterns. Testing that difference coherently could catch 48 more shifts in 10,000 with the same reference copy.
 
 | Read the clock and ray studies | What to look for |
 |---|---|
@@ -24,6 +24,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [34N · What phase reference does the pulse test need?](RayGeometry/reference.md) | A coherent reference costs inverse accuracy in mean number. A number superposition can achieve inverse square error in its size. |
 | [34O · Can a discrete clock recognize a continuous pulse?](RayGeometry/energyref.md) | Vacuum coherence is inaccessible in this stationary test. The sharp acceptance floor is 58.61%. |
 | [34P · Where should a passive receiver spend its reference energy?](RayGeometry/shape.md) | Tuning the reference spectrum helps for a known shift, hurts at twice the shift. |
+| [34Q · Does conserving each color cost more than conserving two totals?](RayGeometry/joint.md) | Yes for this pulse. An extra coherent comparison begins with two photons and improves the overall rate by 0.48 percentage points. |
 
 | Read the action scale studies | What to look for |
 |---|---|

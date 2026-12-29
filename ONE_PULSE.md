@@ -685,6 +685,10 @@ An empty pulse leaves only the clock's energy. If the clock has sharp lines, the
 
 An exact copy lets a beam splitter cancel a known input at one exit. A shift spoils the cancellation. Some colors barely change while others almost reverse. With the same energy to spend, give more to the useful colors and adjust the mixing so the original still cancels. In [a passive comparison](RayGeometry/shape.md) that brings false matches from 59.45% to 58.41%. Double the time shift and the copy wins. A dark exit, a precise phase reference and a vacuum counter all enter the prediction.
 
+## 98. Ask how two photons share four energy units
+
+Two photons can have two units each or one and three. A time shift changes these amplitudes differently. A receiver allowed to interfere the alternatives can detect a change even after the ordinary dark-exit test missed it. The [exact improvement](RayGeometry/joint.md) over using an ordinary copy is about 48 in 10,000 shifted trials. Letting the surroundings keep one bit about the division erases most of the two-photon contribution. Measuring the individual colors and adding the numbers afterward cannot recover the discarded interference.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
