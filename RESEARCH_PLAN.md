@@ -6,16 +6,16 @@
 
 ## Current assessment
 
-**The geometry of wave histories gives a distance. Optical measurements supply additional rules.** [A clock, a wave and a detector](OpticalStates/route.md) traces the shortest current argument and its failure cases. The [holography program](#holography-as-a-core-geometric-question) keeps the mathematical filling, physical memory and gravitational claims separate.
+**A boundary minimum compares histories. A separate optical argument constrains possible detector statistics.** [What the clock explains and what the detector adds](OpticalStates/chain.md) gives the complete short route and where it breaks. The [holography program](#holography-as-a-core-geometric-question) separates the mathematical filling, physical memory and gravity.
 
-| Criterion | Assessment after 36S |
+| Criterion | Assessment after 36Z |
 |---|---|
-| Proof | [Mixing and a disk symmetry](OpticalStates/clock.md) select the exponential of the minimum action up to calibration. Identifying this with an optical quiet response is an extra premise. [One attenuator](OpticalStates/attenuate-proof.md) under exact substitution and reset can enforce the discard integral. [Threshold signs](OpticalStates/silent-proof.md) then give a positive quantum state for the measured modes with a [repeatable source missing one term](OpticalStates/missing-proof.md), or with [known finite support](OpticalStates/factors-proof.md). [A single quiet rate](OpticalStates/ruler-proof.md) can certify that source at its maximum. |
-| Simplicity | One-bit measurements and ordinary wave references suffice for one mode. For many modes the limiting filter can use even a mixture of pairs and vacuum. Preparation, displacements, independent composition, access to arbitrarily large finite networks and exact calibration still carry substantial physical assumptions. Forward quantum optics is shorter. |
-| Measurable distinction | [Gaussian reference shifts](OpticalStates/ruler-check.md) at gain two predict 40% silence for ideal stretched vacuum versus at most 34.30% for independent ordinary wave mixtures. [Two discrete settings](OpticalStates/ruler.md) with equal variance reverse the preferred pulse. Standard quantum optics agrees. No experimental data or observed discrepancy. |
-| End-to-end explanation | Open. These results assume real detector records. They leave the universal action scale, the physical origin of the reference, propagation and interacting matter, and the formation of one lasting outcome unresolved. |
+| Proof | [Clock symmetry](OpticalStates/clock.md) selects a relative weighting of frequencies. [Clock control plus a phase turn](OpticalStates/isolate-proof.md) isolates a stretch in a waveform limit. Independently, [one exact blank return](OpticalStates/multi-proof.md) for a finite active device with passive access and full shift and substitution rules gives one effective transmission. Positive transmission and joint tests give [states before loss](OpticalStates/latent.md), [dense conditional preparations](OpticalStates/prepare.md) and, with countable mixtures and locality, [quantum instruments](OpticalStates/mixing.md). |
+| Simplicity | The optical proof no longer needs a special auxiliary source or an isolated drive as independent inputs when the full controlled circuit is available. It uses stronger readout, randomization and control assumptions. Ordinary quantum mechanics remains shorter for prediction. |
+| Measurable distinction | The eight-cycle waveform test predicts first cosine 1.99935 for the common turn versus 1.26660 for a delay. [Fourteen launches](OpticalStates/multi-check.md) after calibration distinguish two specified return-noise levels with at least 95% power. These comparisons test apparatus models. They give no measured or predicted discrepancy with standard quantum optics. |
+| End-to-end explanation | Open. The optical analysis assumes detector outcomes, calibrated action and a symplectic drive. It leaves the physical origin of the quantum of action, the production of one stable outcome, propagation and interacting matter unresolved. |
 
-**Current limit.** The optimum identifies the intended pulse but supplies no reason for a driven device to prepare it. [Ordinary reference waves and any fixed ceiling on combined independent copies](OpticalStates/copies-proof.md) leave a gap. The counterexample may change with the ceiling. Unlimited composition remains open.
+**Current limit.** The waveform theorem does not guarantee a law for unknown optical preparations. Nearly perfect return can hide arbitrarily large energy in rare events. Keeping the common phase geometry while rescaling classical wave amplitudes still changes the deposited amount.
 
 ## Progress
 

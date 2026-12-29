@@ -1,6 +1,6 @@
 # A clock, a wave and a detector
 
-[Research plan](../RESEARCH_PLAN.md) · [Proof and simulation index](README.md) · [One pulse through the project](../ONE_PULSE.md) · [Earlier route from a wave to a mark](../OutcomeGeometry/route.md)
+[Current optical argument](chain.md) · [Research plan](../RESEARCH_PLAN.md) · [Proof and simulation index](README.md) · [One pulse through the project](../ONE_PULSE.md) · [Earlier route from a wave to a mark](../OutcomeGeometry/route.md)
 
 **How far can geometry take us?** A boundary minimum can select the distance between waves. A separate argument starting from which detectors stay quiet can recover the quantum state describing the measured light. We can identify where each argument needs information about a real apparatus. We still lack an end-to-end geometric explanation of quantum physics.
 
@@ -90,4 +90,4 @@ A real test of simplification counts assumptions, including the instruments need
 
 Conventional quantum mechanics gives the predictions more directly once states, dynamics and measurements are specified. The geometric approach has been most useful for identifying a minimum, finding where information is lost and exposing hidden assumptions. So far no calibrated experiment in this record separates it from conventional quantum mechanics. A universal action scale, the origin of one lasting outcome, the dynamics of interacting matter and a geometric account of the full range of quantum phenomena remain open.
 
-**The next question** is whether the missing resource can follow from the way independent signals combine or from a physically calibrated operation on time histories. The [current assignment](../RESEARCH_PLAN.md) tracks the live question. The [index](README.md) links proofs, prior work, counterexamples and replay commands.
+**A later result** obtains the reference from a repeatable [powered drive](latent.md) at positive effective transmission. A [smooth clock sequence](isolate.md) supplies its action on waveforms. The [measured response of a multimode drive](multi.md) requires further assumptions. [See how the pieces fit](chain.md). The [current assignment](../RESEARCH_PLAN.md) tracks the live question. The [index](README.md) links proofs, prior work, counterexamples and replay commands.
