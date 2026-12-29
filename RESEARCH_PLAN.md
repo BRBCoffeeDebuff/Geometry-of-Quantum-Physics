@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 37F.** Screen a finite-depth energy test. Compare two phase-randomized probes using bounded exponential functions of reported energy and the likelihood ratio for harmonic attenuation. Check whether a zero discrepancy fixes all energy effects without any derivative or tail moment. Seek an operational finite-precision bound, address dark events and resolution, and keep the physical transfer question separate.
+**Current assignment — Note 37G.** Screen whether a two-setting comparison can certify a joint energy report with the correct destination as well as the total. Try different known attenuations for each port. Check collisions, continuous meter labels, unknown outlets, correlations, numerical conditioning and the resource cost of encoding many occupations. Compare independent local meters with an unrestricted joint meter. Keep the distinction between a displayed result and a physical deposit.
 
 ## Current assessment
 
@@ -315,8 +315,9 @@
 | [37C](OpticalStates/calibrate.md) | Can tests on ordinary waves supply the displacement law? | Yes with exact wave calibration, substitution and a compensated continuous random offset. One order of wave return then gives both inverses on unknown inputs. Exceptional labels can evade the bare inference. |
 | [37D](OpticalStates/blur.md) | Can finite calibration error control predictions on unknown inputs? | For a sufficiently blurred corrected readout, ordinary waves give an exact positive comparison with linear error control. The direct sharp bound can be vacuous even with tiny integrated errors. |
 | [37E](OpticalStates/steps.md) | Can a single noise measurement fix the energy readings? | Given calibrated means and a local slope, equality at one full-support phase-randomized input forces the spectral energy law on the represented modes. An unbiased repeatable meter can round away all odd readings. |
-| [37F](#from-a-wave-to-a-detector-record) | Can two bounded averages at finite depth certify an energy meter? | Next |
-| [37G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [37F](OpticalStates/finite.md) | Can two bounded averages at finite depth certify an energy meter? | Yes under the optical measurement rules and exact source calibration. A likelihood-ratio identity tests every effect. High occupations can be practically invisible. |
+| [37G](#from-a-wave-to-a-detector-record) | Can a finite-depth comparison test both recipient and amount? | Next |
+| [37H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1140,7 +1141,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 37E.** This uses one local setting and a derivative in place of the trajectory or recursive splitting of 35P and 35S. It imports optical states and effects and a calibrated scale. It does not explain absorption or permanent storage of that energy.
 
-**Next assignment, 37F.** Screen a finite-depth energy test. Compare two phase-randomized probes using bounded exponential functions of reported energy and the likelihood ratio for harmonic attenuation. Check whether a zero discrepancy fixes all energy effects without any derivative or tail moment. Seek an operational finite-precision bound, address dark events and resolution, and keep the physical transfer question separate.
+**Two hundred and forty-fifth decision, 29 December 2026.** [37F](OpticalStates/finite.md) uses standard least-squares density-ratio estimation to replace the derivative in 37E by two bounded averages at fixed settings. Exact equality identifies the full total-energy probability measure, including on superpositions. A wrong report at level eight can change the test by only one part in ten trillion.
+
+**Simplicity check after 37F.** This is a shorter test with finite depth. For one specified rounding alternative the parity rule of 37E is more efficient. Exact identification still needs the optical representation and independent scale. A recorded quantity and a retained physical deposit are distinct.
+
+**Next assignment, 37G.** Screen whether a two-setting comparison can certify a joint energy report with the correct destination as well as the total. Try different known attenuations for each port. Check collisions, continuous meter labels, unknown outlets, correlations, numerical conditioning and the resource cost of encoding many occupations. Compare independent local meters with an unrestricted joint meter. Keep the distinction between a displayed result and a physical deposit.
 
 ## Define what light could minimize
 
@@ -1833,6 +1838,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[37D · What the pairing of settings buys](OpticalStates/blur.md)** A known distribution of reference settings gives a stable comparison for a deliberately blurred measurement. The sharp guarantee can be too weak to use. The predictions agree with standard quantum optics.
 
 **[37E · The amount on one reading](OpticalStates/steps.md)** A local comparison on a phase-randomized pulse can fix an energy meter’s complete probability law under the reconstructed measurement rules. A meter that rounds away odd values can be both unbiased and repeatable.
+
+**[37F · Two averages for an energy meter](OpticalStates/finite.md)** Two bounded averages on a phase-randomized pulse at different brightness settings can certify the ideal total-energy probabilities at exact agreement. This leaves unresolved which equal-frequency port was credited and where the energy was stored.
 
 ## Decide what survives
 

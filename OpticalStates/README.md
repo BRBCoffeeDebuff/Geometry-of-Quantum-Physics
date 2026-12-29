@@ -266,3 +266,11 @@ Run blur.py and blur_plot.py as in [Replay](#replay). Deterministic $10^{-8}$ op
 [Proof and error intervals](steps-proof.md), [instrument and audit](steps-check.md), [finite spacing](steps-depth.csv), [loss](steps-loss.csv), [phase control](steps-dark.csv), [rare levels](steps-tail.csv). [Primary](steps-test.csv) tests rounding only. Next seek a comparison at fixed finite depth.
 
 Run steps.py and steps_plot.py as in [Replay](#replay). Deterministic $10^{-9}$ moment and $10^{-5}$ slope goals. A first failed slope step is retained. Replay matched 179 tables and 31 figures.
+
+## 37F · Can two bounded averages at finite depth certify an energy meter?
+
+29 December 2026 UTC · [Source c5d4d93](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c5d4d937f5814c3709124bb68ee200851c44f235) · [Frozen comparison ced4ca0](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ced4ca07bb207ed2867b80de95cda1a7dc3d5577) · [Closest result and search log](finite-protocol.md) · [Finding, derivation and test](finite.md) · [Data](finite-data.csv) · [Solver](finite.py) · [Plot](finite_plot.py)
+
+[Finite identity](finite-proof.md), [instrument](finite-check.md), [two colors](finite-colors.csv), [superpositions](finite-rotation.csv), [tail](finite-tail.csv), [simulations](finite-samples.csv). [Primary](finite-test.csv) needs 2,785 launches per setting for ideal versus rounding. Next test the recipient as well as total.
+
+Run finite.py and finite_plot.py as in [Replay](#replay). Seed 3706, absolute target $10^{-9}$. Replay matched 185 tables and 32 figures byte for byte.

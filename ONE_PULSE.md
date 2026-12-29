@@ -953,6 +953,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A meter can report every odd input as an even result](OpticalStates/steps.md) without changing the average. The depth slope predicted by the harmonic filling supplies a noise comparison. Exact equality fixes all the energy effects in the reconstructed optical domain, while rare levels are hard to check.
 
+## 165. Two averages for an energy meter
+
+[Two bounded averages](OpticalStates/finite.md) can replace a derivative and a variance. Dimming the light reweights the occupations by a known factor. The same factor applied to the reported energy tests the meter. The test loses sensitivity at high readings and cannot reveal which equal-frequency arm supplied the energy.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
