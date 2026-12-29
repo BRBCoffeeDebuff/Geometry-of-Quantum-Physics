@@ -1133,6 +1133,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Draw a circle](OpticalStates/simplex.md) through the three ways that one receiver can advance. As the interaction changes, two advances together with one backward step can join that circle. The costs agree but the paths into the configurations differ. The shortest distance here is in the measured energy metric of receiver states.
 
+## 210. A shared conductor gives the optimal cost
+
+[Connect equal capacitors](OpticalStates/network.md) from each receiver to a neutral conductor and from it to ground. The branch energies count each individual charge squared. The last capacitor counts the sum squared. A simple circuit therefore produces the shared energy law, although the discrete charges still have to come from elsewhere.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

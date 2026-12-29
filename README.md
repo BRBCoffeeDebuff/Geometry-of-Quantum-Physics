@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [When three receivers admit a fourth answer](OpticalStates/simplex.md) A shortest-distance rule identifies minimum energy. All pairs can pass their tests while an extra signed deposit costs exactly one unit. The pulse still almost never reaches it.
+**Current finding** · [A shared conductor gives the optimal cost](OpticalStates/network.md) A neutral conductor and equal capacitors give the largest gap to unintended deposits. A connected passive network excludes the three-site tie under single-step calibration. Continuous classical charge still breaks the argument.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -110,6 +110,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [38V · Can a hologram of the outgoing wave expose the phase cost of a step?](OpticalStates/fringe.md) | Two coherent brightnesses reveal a 10.85° difference immune to common delay. Hidden memory can fool even a complete scan of first moments. |
 | [38W · Can energy matching select both the receiver and one step?](OpticalStates/rings.md) | Independent rings allow two simultaneous steps. A shared cross term suppresses the second, while a total-only cost lets opposite motions go free. Calibrated couplings still set the location law. |
 | [38X · Can a shortest-distance rule identify the possible deposits and can testing every pair certify the whole receiver?](OpticalStates/simplex.md) | A distance identifies minimum energy. Pair checks alone miss a three-ring tie. At weak coupling the extra state has probability asymptotic to $g^2/3$ in the example. |
+| [38Y · Does ordinary passive coupling protect one receiver step?](OpticalStates/network.md) | Yes for connected terminals after ground removal and matched single steps. A neutral conductor and equal capacitors realize the largest gap. Integer charge is still assumed. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

@@ -76,6 +76,8 @@ The sheet picture helps quantify the missing information. Allow an edge weight o
 
 **An energy circle.** [Three intended marks](simplex.md) can share their energy with a fourth, even when each pair passes. The energy test has a minimum-distance interpretation. A different argument is needed to find how often the extra answer appears.
 
+**A physical cost.** [One neutral conductor](network.md) links all the terminals. Individual capacitors store the energy of each charge. A capacitor to ground stores the energy of the sum. Choosing equal capacitances maximizes the gap to unwanted integer marks. Continuously variable charges break that argument.
+
 ## The short route from a wave to two readings
 
 **First count the silences on complete pulses.** Suppose the direct reading has the same distribution as the sum of independent readings on equal pieces of the wave. Under repeated subdivision an ordinary pulse behaves statistically like a Poisson number of positive payments. There can be no payment, exactly one, or several. The amount of each payment might still vary.
@@ -178,4 +180,4 @@ There is also a [split-meter argument](split.md) for sharp and noisy receivers i
 2. The [classical routing model](../PhaseRouting/README.md) still permits rescaling and partial transfers at finite duration. The optical reconstruction uses additional statistical and composition assumptions. The pad test also needs a calibrated relation between phase shifts and energy.
 3. The account assumes there are definite records to compare. It leaves open how one stable record forms, how matter interacts and how propagation in spacetime arises.
 
-The [next investigation](../RESEARCH_PLAN.md) asks which of these energy laws a passive network can realize.
+The [next investigation](../RESEARCH_PLAN.md) asks what the periodic coupling can do on its own when the initial momentum is continuous.

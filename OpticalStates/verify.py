@@ -99,7 +99,8 @@ def main():
                        "debit.py", "debit_plot.py",
                        "fringe.py", "fringe_plot.py",
                        "rings.py", "rings_plot.py",
-                       "simplex.py", "simplex_plot.py"):
+                       "simplex.py", "simplex_plot.py",
+                       "network.py", "network_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

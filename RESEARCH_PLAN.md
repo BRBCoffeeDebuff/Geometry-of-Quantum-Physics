@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 38Y.** Screen passive capacitance networks as a source of the common receiver energy. Decide which topologies, calibrations and hidden nodes forbid a multi-site resonance. Can a passive device realize the three-ring counterexample? Compare exact circuit reduction with the abstract kinetic matrix and separate response from energy.
+**Current assignment — Note 38Z.** Screen an unwrapped phase coordinate with continuous initial momentum and the same periodic exchange as the compact ring. Determine whether the step, the transfer probability or both survive. Bound the cost in phase extent of approaching the compact response. Compare an ordinary unknown offset on a compact receiver and a fixed preparation on the line.
 
 ## Current assessment
 
 **A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 38V](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 38X |
+| Criterion | Assessment after 38Y |
 |---|---|
-| Proof | A [minimum-distance comparison](OpticalStates/simplex-proof.md) identifies energy minima. The half-shared cost uniquely maximizes the gap. Every two-site test can pass while a three-site state ties. |
-| Simplicity | A circle explains the extra resonance. It does not choose a winner. The distance uses the installed energy law, with no derivation from the time history of the light. |
-| Measurable distinction | [Proposed spectroscopy](OpticalStates/simplex-check.md) separates costs differing by one unit. At the tie, the weak pulse reaches the extra state with probability asymptotic to $g^2/3$. No experimental data or difference from quantum mechanics. |
+| Proof | [A neutral conductor and equal capacitors](OpticalStates/network-proof.md) give the maximum-gap kinetic law. For passive networks with matched integer steps, terminal connectivity after removing ground certifies the whole array. |
+| Simplicity | One physical connection replaces an arbitrary matrix of interactions. Classical electrostatics gives its energy. The integer spectrum remains separate. |
+| Measurable distinction | At two given cross coefficients the [passive lower bound](OpticalStates/network-check.md) on the third is 4/9. The earlier extra resonance requires 1/3. No hardware realization or new physics claimed. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** An arbitrary positive energy matrix can admit a hidden extra resonance. Next test whether a simple passive network permits that matrix.
+**Current limit.** The passive argument requires integer charge increments. Next separate the periodicity of the coupling from a compact phase space and a discrete initial charge.
 
 ## Progress
 
@@ -360,8 +360,9 @@
 | [38V](OpticalStates/fringe.md) | Can a hologram of the outgoing wave expose the phase cost of a step? | Two coherent brightnesses reveal a 10.85° difference immune to common delay. Hidden memory can fool even a complete scan of first moments. |
 | [38W](OpticalStates/rings.md) | Can energy matching select both the receiver and one step? | Independent rings allow two simultaneous steps. A shared cross term suppresses the second, while a total-only cost lets opposite motions go free. Calibrated couplings still set the location law. |
 | [38X](OpticalStates/simplex.md) | Can a shortest-distance rule identify the possible deposits and can testing every pair certify the whole receiver? | A distance identifies minimum energy. Pair checks alone miss a three-ring tie. At weak coupling the extra state has probability asymptotic to $g^2/3$ in the example. |
-| [38Y](#from-a-wave-to-a-detector-record) | Does ordinary passive coupling protect one receiver step? | Next |
-| [38Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [38Y](OpticalStates/network.md) | Does ordinary passive coupling protect one receiver step? | Yes for connected terminals after ground removal and matched single steps. A neutral conductor and equal capacitors realize the largest gap. Integer charge is still assumed. |
+| [38Z](#from-a-wave-to-a-detector-record) | Does an unwrapped phase still give a step, and what does a reliable hit cost? | Next |
+| [39A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1365,7 +1366,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 38X.** Geometry identifies a sharp design margin. Dynamics still decides which configurations can be reached, and an assumed measurement rule supplies probabilities. This useful distance is independent of the distance previously found between light histories.
 
-**Next assignment, 38Y.** Screen passive capacitance networks as a source of the common receiver energy. Decide which topologies, calibrations and hidden nodes forbid a multi-site resonance. Can a passive device realize the three-ring counterexample? Compare exact circuit reduction with the abstract kinetic matrix and separate response from energy.
+**Two hundred and ninetieth decision, 29 December 2026.** [38Y](OpticalStates/network.md) derives the half-shared cost from a neutral conductor. The tree and two-forest identities force nonnegative integer mismatches and turn terminal connectivity into an exact criterion. The three-site tie of 38X would require a negative reduced capacitance. The result concerns passive static energy only.
+
+**Simplicity check after 38Y.** One uncharged conductor replaces a list of cross interactions. The static derivation uses standard electrostatics. The proof of exclusion relies on integer subtotals and a matched frequency. It gives neither a reason for integer charge nor a transition law.
+
+**Next assignment, 38Z.** Screen an unwrapped phase coordinate with continuous initial momentum and the same periodic exchange as the compact ring. Determine whether the step, the transfer probability or both survive. Bound the cost in phase extent of approaching the compact response. Compare an ordinary unknown offset on a compact receiver and a fixed preparation on the line.
 
 ## Define what light could minimize
 
@@ -2148,6 +2153,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[38W · One step on each ring can still mean two steps](OpticalStates/rings.md)** Two independent rings both advance on 81.28% of two-excitation launches in the calculation. Sharing half the energy cost nearly eliminates double steps. The light history is the same. A total-only energy lets opposite motions cancel.
 
 **[38X · When three receivers admit a fourth answer](OpticalStates/simplex.md)** A shortest-distance rule identifies minimum energy. All pairs can pass their tests while an extra signed deposit costs exactly one unit. The pulse still almost never reaches it.
+
+**[38Y · A shared conductor gives the optimal cost](OpticalStates/network.md)** A neutral conductor and equal capacitors give the largest gap to unintended deposits. A connected passive network excludes the three-site tie under single-step calibration. Continuous classical charge still breaks the argument.
 
 ## Decide what survives
 
