@@ -1449,6 +1449,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [How much is one known total worth?](OpticalStates/rankrow.md) · Knowing the total input lets a chamber exclude mixtures that might otherwise imitate a single pulse. A wrong choice of rates can lose that ability.
 
+## 289. The only pair of rates that works for every pure pulse
+
+[The only pair of rates that works for every pure pulse](OpticalStates/tworates.md) · One chamber should ring twice as long as the other to test all pure shapes with known input norm. Other ratios admit counterexamples.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

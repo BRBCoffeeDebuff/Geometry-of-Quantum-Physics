@@ -1,0 +1,3 @@
+case,ideal,adverse,n,cut,risk,synthetic
+mixture,0,0.01,10,6,0.008213304003449,0
+pure,1,0.99,10,6,0.008213304003449,0

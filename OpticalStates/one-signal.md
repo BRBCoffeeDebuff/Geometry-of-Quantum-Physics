@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 41Y in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 41Z in brief.
 
 For the recent source results, [Which distance does a wave minimize?](which-distance.md) compares the boundary calculation, the nearest state and the fastest preparation.
 
@@ -408,6 +408,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## How much is one known total worth?
 
 [See the calculation](rankrow.md). Knowing the total input lets a chamber exclude mixtures that might otherwise imitate a single pulse. A wrong choice of rates can lose that ability.
+
+## The only pair of rates that works for every pure pulse
+
+[See the calculation](tworates.md). One chamber should ring twice as long as the other to test all pure shapes with known input norm. Other ratios admit counterexamples.
 
 ## Take stock
 

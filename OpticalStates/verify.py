@@ -178,7 +178,8 @@ def main():
                        "blind.py", "blind_plot.py",
                        "polescan.py", "polescan_plot.py",
                        "widths.py", "widths_plot.py",
-                       "rankrow.py", "rankrow_plot.py"):
+                       "rankrow.py", "rankrow_plot.py",
+                       "tworates.py", "tworates_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))
