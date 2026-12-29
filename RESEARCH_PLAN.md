@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 35Z.** Screen deriving the receiver constraint from ordinary optical composition. Within the joint geometry use vacuum preparations and calibrated passive division. Try an array of weakly responsive, individually matched tests with a vacuum guard. Derive or break coefficient positivity without postulating a thermal comparison or equality of agreement rates. Try to remove individual weak-response assumptions and quantify finite resolution.
+**Current assignment — Note 36A.** Screen extending passive consistency to phase-sensitive sharp states. Can finite optical networks test every direction of an arbitrary finite occupation space using the extracted single level? Start with polynomial factorization in one mode. Break it on several modes and look for a constructive replacement. Separate a probability formula on supplied states from proving which states exist.
 
 ## Current assessment
 
-**The strongest result is a conditional reconstruction of passive optical counting.** [Can the geometry of light tell us what to count?](OutcomeGeometry/labels.md) gives the short explanation. [The proof](OutcomeGeometry/labels-proof.md) keeps the physical inputs visible. [How much arrives and where?](OutcomeGeometry/action.md) gives an independent argument based on dividing light repeatedly. The [holography program](#holography-as-a-core-geometric-question) separates a boundary encoding, its physical readout and gravitational duality.
+**The strongest result is a conditional reconstruction of passive optical counting.** [The dark port](OutcomeGeometry/passive.md) gives the physical picture. [How much arrives and where?](OutcomeGeometry/action.md) takes a different route from dividing light. The [holography program](#holography-as-a-core-geometric-question) distinguishes boundary encoding, physical readout and gravitational duality.
 
-| Criterion | Assessment after 35X |
+| Criterion | Assessment after 35Z |
 |---|---|
-| Proof | A [minimum on time histories](ActionScale/boundary.md) gives the wave action. Assume an exponential rule for matched wave tests, a [common Euclidean geometry of matched preparations](OutcomeGeometry/gram.md) and a [saturated agreement test](OutcomeGeometry/labels-proof.md) on an ideal low-brightness sequence. Then initially unnumbered record labels acquire Poisson weights. The sharp probabilities between calibrated mode bases include the single-input squared-gain law and ordinary multiphoton interference. Independently calibrated means and definite energy per record fix its energy. |
-| Simplicity | The sheet explains the frequency weighting. [One chord](OutcomeGeometry/retap.md) explains a single allocation, and [comparing two averages](OutcomeGeometry/scramble.md) explains two-photon coalescence. The full converse takes more assumptions and more work than the usual calculation given a quantum state and detector. |
-| Measurable distinction | [Three outputs](OutcomeGeometry/reverse.md) can hide a joint difference from all individual histograms. [A rotated detector](OutcomeGeometry/labels-check.md) passes every equal-power check yet changes paired agreement from 17.42% to 14.93% at the chosen unequal powers. These are differences among specified preparations, models and receivers. No laboratory data or demonstrated departure from quantum theory. |
-| End-to-end explanation | Open. The action constant calibrates the wave metric at the start. A repeatable record is supplied. The physical reasons for saturation, irreversible selection, the full composition of separated systems and dynamics of interacting matter remain unresolved. |
+| Proof | Given a [minimum on time histories](ActionScale/boundary.md), a calibrated Gaussian match rule, a [shared probability geometry](OutcomeGeometry/gram.md), sharp phase-blind tests completely accessible to wave probes, a dark symbol and independent passive optical circuits, [35Z](OutcomeGeometry/passive-proof.md) forces the Poisson numbering. The earlier [agreement condition](OutcomeGeometry/labels-proof.md) and [thermal comparison](OutcomeGeometry/receiver-proof.md) are unnecessary on this route. |
+| Simplicity | An interference zero and division among several tests explain why negative coefficients cannot survive. The conventional calculation using Hilbert amplitudes is shorter. The extra cost has moved into the assumptions about preparation and readout. |
+| Measurable distinction | [The proposed optical test](OutcomeGeometry/passive-check.md) gives a 1.83 percentage point contrast against a phase-erased comparison. [A hidden label](OutcomeGeometry/receiver.md) illustrates a separate failure of complete wave access. No experiments or measured departure from standard physics. |
+| End-to-end explanation | Open. The action constant, a repeatable record and a calibrated wave law enter as inputs. The physical reasons for single irreversible outcomes and general dynamics of interacting matter remain unresolved. |
 
-**Current limit.** Exact low-brightness agreement is much stronger than finite precision. [Rotating two high record levels](OutcomeGeometry/labels-low.csv) can change a sharp preparation's chance of one outcome by half and remain almost invisible on weak pulses. Even a shared geometry is a real assumption. [Every triangle can fit separately](OutcomeGeometry/gram-check.md) while the complete map fails. Next test which independent properties of a physical receiver could imply the agreement condition. Preserve failures and point out any premise that simply renames it.
+**Current limit.** A [highly selective filter](OutcomeGeometry/passive-leak.csv) loses almost all trials. Positivity of ideal rates constrains the theory. It cannot guarantee practical accuracy. Next test whether the same method can recover arbitrary phase-sensitive probabilities.
 
 ## Progress
 
@@ -283,8 +283,9 @@
 | [35W](OutcomeGeometry/gram.md) | Can a distance condition supply the missing link between phase and joint outcomes? | A common Euclidean map of matched probabilities forces the phase equivalence with calibrated one-input trials. Every triangle can pass while the map fails. |
 | [35X](OutcomeGeometry/labels.md) | Can the wave-history distance generate the geometry of individual records? | Gaussian wave comparisons and a saturated record agreement test force Poisson labels. A shared geometry then gives ordinary passive optical counting. Energy needs calibration. |
 | [35Y](OutcomeGeometry/receiver.md) | Can a second receiver give a symbol its number? | Quiet groups and a reciprocal test turn each symbol into a mixture of counts. Sharp accessibility or single-use discrimination then forces one count per symbol. |
-| [35Z](#from-a-wave-to-a-detector-record) | Can ordinary passive division alone supply the missing positivity? | Next |
-| [36A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [35Z](OutcomeGeometry/passive.md) | Can ordinary passive division supply the missing positivity? | An accessible dark symbol and consistent joint tests in passive circuits force the Poisson numbering. The agreement and thermal comparisons can both be dropped. |
+| [36A](#from-a-wave-to-a-detector-record) | Does the same circuit argument force the full probability rule for optical superpositions? | Next |
+| [36B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -979,7 +980,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 35Y.** The two-way test clarifies which measurement matters, but a separate sharp source, arbitrary subdivisions and reciprocity are expensive premises. The usual quantum calculation is shorter. No departure from it follows.
 
-**Next assignment, 35Z.** Screen deriving the receiver constraint from ordinary optical composition. Within the joint geometry use vacuum preparations and calibrated passive division. Try an array of weakly responsive, individually matched tests with a vacuum guard. Derive or break coefficient positivity without postulating a thermal comparison or equality of agreement rates. Try to remove individual weak-response assumptions and quantify finite resolution.
+**Two hundred and thirteenth decision, 29 December 2026.** [35Z](OutcomeGeometry/passive.md) uses a vacuum filter and an interference zero to isolate a first-order test even from a higher-order dark symbol. Nonnegative joint rates enforce nonnegative coefficients for every level. Complete wave access, a joint probability geometry and independent copies are strong physical requirements.
+
+**Simplicity check after 35Z.** Two earlier comparisons are gone. The cost has moved to composition, full wave access and arbitrarily precise filtering. Quantum amplitudes remain a shorter calculation when already available. The interference zero is a known optical effect.
+
+**Next assignment, 36A.** Screen extending passive consistency to phase-sensitive sharp states. Can finite optical networks test every direction of an arbitrary finite occupation space using the extracted single level? Start with polynomial factorization in one mode. Break it on several modes and look for a constructive replacement. Separate a probability formula on supplied states from proving which states exist.
 
 ## Define what light could minimize
 
@@ -1604,6 +1609,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[35X · Give detector symbols numbers](OutcomeGeometry/labels.md)** Gaussian wave matching and an agreement condition force the Poisson numbering of unnumbered records. A shared geometry recovers ordinary optical counting. The action constant and actual occurrence of a record remain inputs.
 
 **[35Y · Test the meaning of a detector symbol](OutcomeGeometry/receiver.md)** Two distinguishable symbols can look identical to every wave. Quiet tests on divided light give an alternative conditional reconstruction and a finite check of how much one symbol can hide.
+
+**[35Z · Use a dark port to identify the first unit](OutcomeGeometry/passive.md)** One accessible symbol that never occurs on vacuum can suffice for a conditional reconstruction of counting by interference. The rule requires calibrated waves, independent matched tests and a common geometry.
 
 ## Decide what survives
 

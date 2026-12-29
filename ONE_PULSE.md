@@ -825,6 +825,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Try a receiver that only checks for silence](OutcomeGeometry/receiver.md). The maker prepares an input matched to a symbol. Send half of it to that receiver. One unit gives silence half the time. A hidden equal mixture of one and two gives silence three times in eight. Many such divisions, together with an independent comparison to waves, can force a numbering of the symbols. A hidden distinction between symbols remains possible unless we can actually resolve it.
 
+## 133. Use a dark port to identify the first unit
+
+[Tune a dark port](OutcomeGeometry/passive.md) so the ways to pass an optical test cancel on empty input. A little light spoils the cancellation. Several such tests together can expose a negative probability hidden by a response curve that looks harmless on ordinary waves. The argument needs repeatable optical devices that can serve as sources as well as receivers.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

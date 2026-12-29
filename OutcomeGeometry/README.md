@@ -1,6 +1,6 @@
 # 35 · How does light become a record?
 
-**[Start here · From waves to records](labels.md)** · [Amount and recipient](action.md) · [Light, time and energy units](route.md) · [Project index](../README.md) · [Research plan](../RESEARCH_PLAN.md) · [From a pulse to a clock and an outcome](../RayGeometry/route.md)
+**[Start here · The first number](passive.md)** · [Amount and recipient](action.md) · [Light, time and energy units](route.md) · [Project index](../README.md) · [Research plan](../RESEARCH_PLAN.md) · [From a pulse to a clock and an outcome](../RayGeometry/route.md)
 
 A detector may acquire information about a path and thereby reduce interference. Follow the information into the waves that leave it. How much can they tell a reader? If they carry no useful path answer, can we restore the original wave? Keep both questions separate from what gives a single fact its existence.
 
@@ -216,3 +216,11 @@ Run labels.py and labels_plot.py with reverse.py, ramp.py and weak.py available 
 [Proof](receiver-proof.md) combines the grouping theorem in 35I and the optical identities of Zambra et al. Eq. 1 and Grygar et al. Eqs. 3–5. [Hidden and ordinary responses](receiver-wave.csv), [signed failure](receiver-signed.csv), [cell resolution](receiver-cells.csv), [finite bounds](receiver-bounds.csv), [separate numerical refinements](receiver-refine.csv). [Quiet test](receiver-test.csv) requires 630 launches at .002 adverse bias and .01 directional risk. Next try passive composition without the thermal comparison.
 
 Run receiver.py with ramp.py available and receiver_plot.py as in [Replay](#replay). Deterministic, $10^{-9}$ tolerance. All 152 tables and 25 figures through 35Y replayed byte for byte.
+
+## 35Z · Can ordinary passive division supply the missing positivity?
+
+29 December 2026 UTC · [Source 49fd109](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/49fd109a489f19c8dcc2de3e9c6a6d37e879037b) · [Frozen comparison f357209](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f35720948eacd3aac9be441b4bf67474ec18a0a3) · [Closest result and search log](passive-protocol.md) · [Finding, derivation and test](passive.md) · [Data](passive-data.csv) · [Solver](passive.py) · [Plot](passive_plot.py)
+
+[Proof](passive-proof.md) uses the known Laguerre filter, Eqs. 4–5 of arXiv:1512.08844, and full bunching, Spagnolo et al. Eqs. 4–5. [Checks](passive-check.md), [phase scan](passive-phase.csv), [cutoff](passive-cutoff.csv), [joint successes](passive-fusion.csv), [noise](passive-leak.csv), [negative prediction](passive-signed.csv). [Primary contrast](passive-test.csv) needs 68,971 launches per setting at .0005 adverse bias and .01 risk. Next try phase-sensitive comparisons.
+
+Run passive.py and passive_plot.py as in [Replay](#replay). Independent creation paths and polynomial tests to $10^{-9}$. All 159 tables and 26 figures through 35Z reproduced byte for byte.
