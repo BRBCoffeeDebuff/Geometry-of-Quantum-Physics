@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the shortest route through the evidence up to 38T.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the shortest route through the evidence up to 38U.
 
 ## Draw one picture
 
@@ -36,8 +36,14 @@ A clock with a bounded range of phase turns can [recognize zero perfectly](spaci
 
 Put that clock on a ring. A [phase ramp](fold.md) can give the right yes or no even when its mean push is zero. Let the ring [move during the push](moving.md) and it can end up turning forward. Two excitations can make it miss. [Shift the middle of three pushes](onehit.md) by a quarter cycle and the miss moves to four. We can keep moving it outward by taking longer. All the while, the light keeps every excitation. A powered indicator and an absorber can show the same mark.
 
+## Now let the light pay
+
+[Couple the light to the ring directly](debit.md). One forward step takes one excitation from the light. The ring stores energy in proportion to the square of the number of steps. The light pays in proportion to that number. Draw the two curves. They cross at zero and one. Those two possibilities match in energy. Slow controlled exchanges can therefore move the ring one step while the light loses one excitation.
+
+This uses a discrete spectrum on both sides. And success on a number input can still hide damage to the outgoing wave. [Two interference tests](debit-phase.md) reveal an angle that cannot be corrected simply by changing the reading time. The next test asks how much of that angle we can see by recording the light against a reference, as in a hologram.
+
 ## What could change our minds?
 
 For a first laboratory check of the time geometry, [overlap two probe windows](meter-check.md) and record every first reading. In the ideal endpoint model the first blank rate changes from 70.71% to 67.20%. The proposed comparison needs 21,799 independent launches per setting and systematic error under 0.003 in the difference. A later probe switched on after the first has finished must leave the first rate alone. This tests a calibrated interaction within conventional physics. No experiment has been run.
 
-Next, follow the light itself. Can a moving ring acquire its step from the incident light while the switches supply negligible work? A solution that assumes an integer spectrum still has to explain that spectrum.
+A complete geometric explanation would need to derive the shared step and its coupling, account for one enduring outcome and extend beyond these optical models. The most economical surviving pictures so far explain specific features of calculations within quantum mechanics.

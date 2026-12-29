@@ -1,6 +1,6 @@
 # What the clock explains and what the detector adds
 
-[Two-minute version through 38T](one-signal.md) · [Project index](../README.md) · [The distance picture](route.md) · [Proofs, data and code](README.md) · [Live research plan](../RESEARCH_PLAN.md)
+[Short guide through 38U](one-signal.md) · [Project index](../README.md) · [The distance picture](route.md) · [Proofs, data and code](README.md) · [Live research plan](../RESEARCH_PLAN.md)
 
 **We have a geometric comparison of light signals and a conditional reconstruction of optical quantum mechanics. We still lack a physical explanation of why one detector takes one fixed amount of action.** Follow one pulse from its wave shape to a pair of receivers.
 
@@ -67,6 +67,8 @@ The sheet picture helps quantify the missing information. Allow an edge weight o
 **Let the rotor move.** A [weak traveling potential](moving.md) produces a forward transfer on 99.23% of one-unit inputs at the two-revolution setting. It returns to ready for 94.12% of two-unit inputs. The full calculation accounts for both torque and the work done by the drive.
 
 **When the ring moves.** [Three pushes](onehit.md) with the middle one shifted by a quarter cycle nearly cover one, two and three. Four is still missed. More pushes move the miss farther away at the cost of time. The light supplies the strength setting and keeps its energy.
+
+**An absorber.** In the [exchange calculation](debit.md), the energy of the ring grows quadratically and the energy available from light grows linearly. Only zero and one step balance. A long sequence can favor the first step with vanishing switch work. A [residual angle](debit-phase.md) in the surviving light distinguishes it from simple coherent subtraction.
 
 ## The short route from a wave to two readings
 
@@ -170,4 +172,4 @@ There is also a [split-meter argument](split.md) for sharp and noisy receivers i
 2. The [classical routing model](../PhaseRouting/README.md) still permits rescaling and partial transfers at finite duration. The optical reconstruction uses additional statistical and composition assumptions. The pad test also needs a calibrated relation between phase shifts and energy.
 3. The account assumes there are definite records to compare. It leaves open how one stable record forms, how matter interacts and how propagation in spacetime arises.
 
-The [next investigation](../RESEARCH_PLAN.md) asks whether the light can itself pay for the rotor step with negligible work from the switches.
+The [next investigation](../RESEARCH_PLAN.md) asks whether a hologram of the surviving light can reveal the residual phase with ordinary incident waves.

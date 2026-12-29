@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 38U.** Screen direct exchange of a light excitation for rotor momentum. Can one rotor absorb a single unit on any occupied input with one final reading, while suppressing vacuum events and accounting for the switch work? Compare controlled photon subtraction, an atom and a single fixed phase. Expose any assumed quantization.
+**Current assignment — Note 38V.** Screen a simpler optical holography test for the phase left after exchange. Can coherent illumination, rotor counts and interference with a reference identify the change of phase without preparing number superpositions? Compare process tomography, look for hidden matter states giving the same mean wave and quantify the stability of any finite inference.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the two-minute summary through 38T](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 38U](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 38T |
+| Criterion | Assessment after 38U |
 |---|---|
-| Proof | The [shaped rotor sequence](OpticalStates/onehit-proof.md) approaches a one-step indication on every fixed nonempty preparation. The time grows without bound. With finite mean number the mean kinetic gain approaches the nonempty fraction in rotor units. |
-| Simplicity | Three rotations explain how the first missed input moves from two to four. The phase sequence assumes discrete inputs, a quantum rotor and an external actuator. |
-| Measurable distinction | At matched duration the [one-input success rate](OpticalStates/onehit-check.md) changes from 50.01% to 99.99785%. Two alone cannot identify the phase effect. Simulated within standard quantum mechanics. |
+| Proof | [Direct exchange](OpticalStates/debit-proof.md) gives one step for each fixed occupied input in a limit of increasing duration with vanishing mean switch cost. A [phase difference](OpticalStates/debit-phase.md) survives every common time shift. |
+| Simplicity | A parabola crossing a line explains the two resonant momenta. Standard quantum mechanics supplies the spectra, rotation and probabilities. The ring calculation also accounts for backward steps. |
+| Measurable distinction | [Predicted one-input exchange](OpticalStates/debit-check.md) changes from 49.99% to 99.77% at matched duration. The outgoing light tests phase separately. No laboratory data or difference from quantum mechanics. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The light keeps every excitation. Next test whether it can supply exactly one unit while the actuator does vanishing work.
+**Current limit.** The absorber assumes matched energy steps and leaves a phase in the surviving light. Next see whether optical holography with ordinary incident waves can measure it.
 
 ## Progress
 
@@ -356,8 +356,9 @@
 | [38R](OpticalStates/fold.md) | Can the clock record a full turn at finite kinetic cost? | A continuous phase that climbs then returns can keep the blank law exactly with finite mean kinetic energy. Its signed mean momentum vanishes. Concentrating one positive momentum costs energy inversely proportional to the miss probability. |
 | [38S](OpticalStates/moving.md) | Does letting the rotor move give a directed record at finite work? | A resonant traveling wave approaches one positive step at finite work but growing duration. It sends input two back toward the blank. No finite square pulse of this form gives perfect directed transfer. |
 | [38T](OpticalStates/onehit.md) | Can one rotor register exactly one step for any nonempty input in a controlled limit? | Yes on each fixed preparation. Three pushes cover inputs one through three but almost miss four. A growing sequence has bounded mean work at finite mean number and diverging duration. |
-| [38U](#from-a-wave-to-a-detector-record) | Can the light itself pay for the step? | Next |
-| [38V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [38U](OpticalStates/debit.md) | Can the light itself pay for the step? | Yes in a resonant exchange model. The control work vanishes in a long-duration limit. A residual phase survives that cannot be removed by changing the time origin. |
+| [38V](#from-a-wave-to-a-detector-record) | Can a hologram of the outgoing wave expose the phase cost of a step? | Next |
+| [38W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1345,7 +1346,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 38T.** Two resonant states explain the phase choice. Keeping all momenta matters for work and accuracy. Modular measurements are known. The physical cost of one mark can be paid by a separate drive even when the light remains intact.
 
-**Next assignment, 38U.** Screen direct exchange of a light excitation for rotor momentum. Can one rotor absorb a single unit on any occupied input with one final reading, while suppressing vacuum events and accounting for the switch work? Compare controlled photon subtraction, an atom and a single fixed phase. Expose any assumed quantization.
+**Two hundred and eighty-sixth decision, 29 December 2026.** [38U](OpticalStates/debit.md) replaces the pushed ring by direct exchange. A parabola and a line explain why only the first forward step is resonant. The all-momentum estimate covers vacuum and bounds switch work. High fidelity on number states leaves a relative phase that survives any one timing correction. The ladder and matching remain inputs.
+
+**Simplicity check after 38U.** The intersection of two energy curves explains why a resonant pair works. The usual atomic calculation already gives the pulse law. Keeping the rotor gives a cost for every leak. The extra controls take time and leave a measurable change of phase. No new law of motion or quantum of action follows.
+
+**Next assignment, 38V.** Screen a simpler optical holography test for the phase left after exchange. Can coherent illumination, rotor counts and interference with a reference identify the change of phase without preparing number superpositions? Compare process tomography, look for hidden matter states giving the same mean wave and quantify the stability of any finite inference.
 
 ## Define what light could minimize
 
@@ -2120,6 +2125,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[38S · A good first hit can hide a bad second one](OpticalStates/moving.md)** A moving wave puts the rotor in the first positive momentum state on 99.23% of one-unit inputs. Two inputs make it return to zero 94.12% of the time. The travel and switching of the drive supply the work.
 
 **[38T · The detector that misses four](OpticalStates/onehit.md)** A quarter-cycle change in the middle of three pushes brings the first three occupied inputs to almost the same mark. Input four nearly always misses. We can move the blind spot outward by waiting longer. The wave drive pays for the signal.
+
+**[38U · The light can pay for the step](OpticalStates/debit.md)** A rotor can absorb one light excitation with vanishing switch work in a limit of increasing duration. Two interference tests reveal a phase left in the light that no choice of time origin removes. Both ladders and their matching were assumed.
 
 ## Decide what survives
 

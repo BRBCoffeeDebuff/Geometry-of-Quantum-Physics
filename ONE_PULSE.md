@@ -1117,6 +1117,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Three pushes](OpticalStates/onehit.md) with a quarter-cycle change on the middle push give the rotor almost the same step on one, two and three excitations. Four brings it back near rest. Extending the sequence works for every fixed input in a limit of growing duration. The rotor takes its energy from the drive. The light keeps its number.
 
+## 206. The light can pay for the step
+
+[A ring coupled to the light](OpticalStates/debit.md) stores energy like the square of the number of steps. The wave pays in proportion to that number. Their curves meet at zero and one. A weak resonant exchange can give just one step on nonempty pulses in a long-duration limit. A [phase shift](OpticalStates/debit-phase.md) remains in the wave. The calculation used a quantum of light and a quantum of rotor momentum from the start.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
