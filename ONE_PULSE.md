@@ -1,6 +1,6 @@
 # One pulse, two possible times, one detector record
 
-[Short guide](RayGeometry/route.md) · [Research plan](RESEARCH_PLAN.md) · [All studies](README.md) · [Phase and energy](LoopPhase/README.md) · [Absorption](Absorption/README.md) · [What the pad kept](Retention/README.md) · [Receiver tests](Receivers/README.md)
+[Short guide to amount and recipient](OutcomeGeometry/action.md) · [Wave guide](RayGeometry/route.md) · [Research plan](RESEARCH_PLAN.md) · [All studies](README.md) · [Phase and energy](LoopPhase/README.md) · [Absorption](Absorption/README.md) · [What the pad kept](Retention/README.md) · [Receiver tests](Receivers/README.md)
 
 Imagine a pulse that can reach an apparatus early or late. A recording surface may keep a trace of its arrival. A controlled delay then brings the two alternatives together. One detector lights up when the waves reinforce each other, the other when their relative sign is reversed.
 
@@ -833,6 +833,8 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 | Can six time distances predict recovery? | [Two spectra with the same six lengths](OutcomeGeometry/delays.md) give different results | Orientation of the phase and an actual source law |
 | Does a quiet arm imply a definite number? | [Keep a random group of cells](OutcomeGeometry/divide.md) to recover a count distribution | Consistent physical regrouping, including every small detector |
 | What would force equal amounts? | [Compare which regions stay empty and how unevenly energy divides](OutcomeGeometry/refine.md) | A candidate unit, additive exchangeable energy readings at every scale and two precise means |
+| Can a common geometry constrain amount and recipient? | [Match two routes and repeat the split](OutcomeGeometry/action.md) | A calibrated ordered response, genuine energy readings, conservation, repeatability on smaller pulses and one populated input |
+| Can different light sources share the same minimum? | [Compare weak and strong detection](OutcomeGeometry/compare.md) | The weak response gives a mean. Full detection needs the source statistics and meter efficiency. |
 | When is the result permanent? | Attempt to erase the record and recover interference | Which systems are accessible and what physically prevents reversal |
 
 **Verdict.** Geometry simplifies the description of interference and the limits on recording. The [local race](TemporalPaths/minimum.md) and [brightest final pad](Receivers/fan.md) each fail a specified comparison. The calculations still use quantum or classical wave laws, and the detector model adds assumptions. There is no end-to-end derivation or measured departure from quantum physics here. The [research plan](RESEARCH_PLAN.md) tracks which additional physical premises each proposed explanation needs.

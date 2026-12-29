@@ -1,6 +1,6 @@
 # 35 · How does light become a record?
 
-**[Short guide · Light, time and energy units](route.md)** · [Project index](../README.md) · [Research plan](../RESEARCH_PLAN.md) · [From a pulse to a clock and an outcome](../RayGeometry/route.md)
+**[Start here · Amount and recipient](action.md)** · [Light, time and energy units](route.md) · [Project index](../README.md) · [Research plan](../RESEARCH_PLAN.md) · [From a pulse to a clock and an outcome](../RayGeometry/route.md)
 
 A detector may acquire information about a path and thereby reduce interference. Follow the information into the waves that leave it. How much can they tell a reader? If they carry no useful path answer, can we restore the original wave? Keep both questions separate from what gives a single fact its existence.
 

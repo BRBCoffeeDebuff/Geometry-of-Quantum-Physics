@@ -1,6 +1,6 @@
 # Can the shape of a pulse explain a detector reading?
 
-29 December 2026 · [Research plan](../RESEARCH_PLAN.md) · [Technical record and replay](README.md) · [Earlier picture of light](../RayGeometry/route.md)
+29 December 2026 · [Next · Amount and recipient](action.md) · [Research plan](../RESEARCH_PLAN.md) · [Technical record and replay](README.md) · [Earlier picture of light](../RayGeometry/route.md)
 
 **We can explain a distance between light histories and give a conditional account of equal energy units. We cannot yet derive both from one principle.** A smooth wave can have the right geometry while a detector gives different records. Conversely, many devices that count the same way carry different phases. Here are two experiments that make the gap visible.
 
@@ -56,4 +56,6 @@ If a photon number and ideal apparatus are supplied, ordinary quantum optics pre
 * **When a phase becomes accessible.** [A weak transfer](weak.md) can reproduce the full path pattern and leave the tapped light phase blind. [Returning part of the beam](slice.md) changes that. [One empty-port rate](floor.md) with a known mean or [two without the mean](pair.md) can constrain an interference comparison within the specified model.
 * **Where a number enters.** [Symmetric quiet readings](divide.md), [the two-meter check](portion.md) and [the four-cell converse](refine-proof.md).
 
-**Next question.** Can the same measured time geometry that predicts a fringe also predict the fluctuation checks? The [current plan](../RESEARCH_PLAN.md) starts with delay curvature, the response of a very weak tap and a separate energy calibration. A clock that rotates by the expected angle while the detector draws energy from a different store is a necessary control.
+**Follow the connection to actual energy.** [Local tap and delay bounds](curvature.md) can replace one of the symmetry assumptions. [Local energy readings](local.md) can even have unequal budgets. [Changing the brightness](ramp.md) explains why a coherent pulse never becomes a sure single. [Timed comparisons](paths.md) expose some hidden correlations. [Two measured action scales](meter.md) agree on coherent pulses and disagree for an attenuated single. [Watching the rejected arm](quiet.md), [splitting again](retap.md) and [checking each smaller pulse](order.md) constrain both allocation and amount. [A final weak test](compare.md) compares the step size with the minimum on the sheet.
+
+**[Read the short account of what follows and where the explanation stops.](action.md)**
