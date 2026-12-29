@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What can a drawing of light explain?](RayGeometry/route.md)** · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A drawing of a pulse can tell a memory how to collect it](RayGeometry/collect.md) · The same harmonic smoothing that measures a distance coordinates the transfer of different colors into empty oscillators. One model stores both excitations on 100% versus 78.57% of trials with the same total rotation angles.
+**Current finding** · [All the energy can arrive in the wrong state](RayGeometry/relay.md) · In a two-frequency model every unit of energy arrives, but any direct write matches the intended pair at most 75% of the time. A calibrated intermediate memory restores complete transfer.
 
 | Read the clock and ray studies | What to look for |
 |---|---|
@@ -27,6 +27,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [34Q · Does conserving each color cost more than conserving two totals?](RayGeometry/joint.md) | Yes for this pulse. An extra coherent comparison begins with two photons and improves the overall rate by 0.48 percentage points. |
 | [34R · Does the source geometry determine what is stored?](RayGeometry/exchange.md) | Equal resonant links protect transfer. One extra state changes unequal transfer despite identical saturated preparations. |
 | [34S · Can the minimum sheet prescribe the transfer of several colors?](RayGeometry/collect.md) | A common smoothing depth protects the whole path for a saturated input and known storage oscillators. A low frequency cutoff determines the time cost. |
+| [34T · Can the receiver obey the same weak law as the source?](RayGeometry/relay.md) | A counterexample transfers all the energy but cannot exceed 75% pair match. An ordinary auxiliary bank fixes the mismatch. |
 
 | Read the action scale studies | What to look for |
 |---|---|
