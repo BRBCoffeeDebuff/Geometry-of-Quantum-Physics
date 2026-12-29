@@ -1255,7 +1255,7 @@ Run twogates.py and twogates_plot.py per [Replay](#replay). Eight tables and one
 
 ## 41V · What does a symmetric time window determine for mixtures?
 
-29 December 2026 UTC · [Source aa9f29e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/aa9f29e4ef7a7754e46f8561aa9e9e0ea7158ae3) · [Frozen comparison 936c910](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/936c9108cdc9dfab06d8a957516c48ed190d6b3f) · [Closest result and search log](blind-protocol.md) · [Finding, derivation and test](blind.md) · [Data](blind-data.csv) · [Solver](blind.py) · [Plot](blind_plot.py)
+29 December 2026 UTC · [Source aa9f29e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/aa9f29e4ef7a7754e46f8561aa9e9e0ea7158ae3) · [Frozen comparison 936c910](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/936c9108cdc9dfab06d8a957516c48ed190d6b3f) · [Closest result and search log](blind-protocol.md) · [Finding, derivation and test](blind.md) · [Data](blind-pair.csv) · [Solver](blind.py) · [Plot](blind_plot.py)
 
 [Proof](blind-proof.md), [test](blind-check.md), [bins](blind-pair.csv), [rank](blind-rank.csv), [reconstruction](blind-inverse.csv), [finite errors](blind-sampling.csv), [phase](blind-phase.csv), [primary](blind-test.csv). Next try replacing the shaped reference with a passive resonator.
 
