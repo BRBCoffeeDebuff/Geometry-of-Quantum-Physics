@@ -40,3 +40,18 @@ Keep the cubic photon, time window, unconditional energy units and readout of [4
 9 site:arxiv.org 'Particle-field duality in QFT measurements' 2026 detector response photons measurements later local optimization
 9 site:arxiv.org 2026 quantum field detector energy measurements localized single photon finite time probability Falcone Conti dark counts
 ~~~
+
+
+## Geometric interpretation to check before adding a picture
+
+The area term in the two-weight calculation suggests the [existing harmonic filling](windows-proof.md#2-one-real-shape-in-each-gate). Is the leading false rate the part of the filling that violates the oriented Cauchy–Riemann equations? Treat the mathematics as standard. [Makhlin and Mirlin, Eqs. (15)–(19)](https://arxiv.org/pdf/cond-mat/0105414#page=3) already link counting noise to a harmonic surface and its area in adiabatic charge pumps. [Circle-valued maps, Eq. (16)](https://arxiv.org/pdf/2405.18037) give the Fourier degree identity. See [36H prior results](clock-protocol.md) and the [fermion example](../Receivers/leviton-proof.md) for the degree constraint. Here the curve of weights need not lie on a circle and the observable is the vacuum norm of a selected transition. No topological quantization is implied.
+
+Check both orientations at the primary setting using an independent conformal change to the disk, refining the number of angular samples separately from the choice of weights. Require absolute agreement within $10^{-7}$ with the log kernel. A factor or sign error would invalidate the picture. Check a line traced twice as a zero-area control. These manuscript searches supplement the original screen.
+~~~text
+10 site:arxiv.org signed area Dirichlet energy harmonic map conformal defect Cauchy Riemann equations disk boundary Fourier coefficients Douglas identity area
+10 site:arxiv.org half harmonic maps Dirichlet energy degree holomorphic harmonic extension Fourier coefficients energy identity circle area Brezis
+11 site:arxiv.org holomorphic curve energy identity symplectic area antiholomorphic derivative Cauchy Riemann Dirichlet norm squared Lemma
+11 site:arxiv.org analytic signals negative frequency loop signed area detector response Cauchy Riemann vacuum noise pulse optimization minimal excitations lorentzian
+12 site:arxiv.org levitons minimal excitation Lorentzian pulses analytic in half plane negative frequency particle hole excitation loop phase area excess noise optimization
+12 site:arxiv.org quantum pumps harmonic extension dissipative area noise optimal minimal holes adiabatic pumping conformal driven charge Makhlin Mirlin
+~~~
