@@ -2,7 +2,7 @@
 
 **[The current argument and its limits](chain.md)** · [Phase areas](pairing.md) · [Calibration](calibrate.md) · [Energy and destination](ports.md) · [What exits](outgoing.md) · [What is stored](local.md) · [The energy counterexample](forms.md) · [The distance picture](route.md) · [The clock sequence](isolate.md) · [The two-pass experiment](multi.md) · [Six-port experiment](rays.md) · [How the reference detector acquires numbers](../OutcomeGeometry/passive.md) · [Research plan](../RESEARCH_PLAN.md) · [Project index](../README.md)
 
-**[The blank probability fails](blank.md)** · [A finite-energy test pair](partner.md) · [The sharp early limit](earliest.md) · [Two visible readings](spiral.md) · [Limits of finite memory](poles.md)
+**[The cost of two templates](filters.md)** · [The blank probability fails](blank.md) · [A finite-energy test pair](partner.md) · [The sharp early limit](earliest.md) · [Two visible readings](spiral.md) · [Limits of finite memory](poles.md)
 
 **[Four sides of a square](gated.md)** · [The timing price of a full phase](deadline.md) · [Turning simultaneous memories](mixer.md) · [A moving cut](cut.md) · [Recovering phase from separated pulses](turning.md) · [Joining two parts of the sheet](seam.md)
 
@@ -464,3 +464,11 @@ Run partner.py and partner_plot.py as in [Replay](#replay). Deterministic exact 
 [Proof](blank-proof.md), [test design](blank-check.md), [number-basis calculation](blank-fock.csv), [grid](blank-grid.csv), [controls](blank-controls.csv), [phase calibration](blank-score.csv), [sample size](blank-test.csv). Next consider a few calibrated pulse shapes with explicit vacuum noise.
 
 Run blank.py and blank_plot.py as in [Replay](#replay). Deterministic exact checks to $10^{-9}$. Replay matched 309 tables and 55 figures byte for byte.
+
+## 38D · What does vacuum noise cost for a detector comparing a few pulse shapes?
+
+29 December 2026 UTC · [Source 07065fc](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/07065fc2f028867613e008d7647109e9c235e209) · [Frozen comparison edd786b](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/edd786b7fc4f3d028f93a0c80d89303e5804e312) · [Closest result and search log](filters-protocol.md) · [Finding, derivation and test](filters.md) · [Data](filters-data.csv) · [Solver](filters.py) · [Plot](filters_plot.py)
+
+[Proof](filters-proof.md), [instrument](filters-check.md), [grid](filters-grid.csv), [number sums](filters-number.csv), [controls](filters-controls.csv), [window scan](filters-window.csv) and [sample size](filters-test.csv). Next constrain pulse energy as well as duration.
+
+Run filters.py and filters_plot.py as in [Replay](#replay). Deterministic exact checks to $10^{-9}$. Replay matched 315 tables and 56 figures byte for byte.

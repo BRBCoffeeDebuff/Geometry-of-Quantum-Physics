@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What the clock explains and what the detector adds](OpticalStates/chain.md)** · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A distance that fails as a detector probability](OpticalStates/blank.md) At a calibrated deadline the proposed blank rule predicts at least 6.59 percentage points of phase contrast. Any single quantum measurement with the same vacuum constraint allows at most 3.30. This is a mathematical disproof of the rule in that model. No laboratory result is claimed.
+**Current finding** · [How much of a quarter turn fits?](OpticalStates/filters.md) For two chosen wave shapes, half the missing quarter-turn overlap is the least vacuum response at unit exponential sensitivity. Faster oscillations can lower it at fixed duration. This is a geometric form of the standard noisy-oscillator calculation.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -89,6 +89,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [38A · Which causal receiver delivers the most action by every deadline at fixed phase calibration?](OpticalStates/earliest.md) | The rotating memory attains a sharp minimum over two continuations for every pulse and deadline. This requires the same oriented fraction on all pairs. The receiver can be time dependent. |
 | [38B · Can real finite-energy test pulses attain the deadline inequality?](OpticalStates/partner.md) | Yes if the early complex reading ends at zero. A quadratic drive works. No nonzero pair can also end in finite time. A balanced approximation converges and the proposed binary comparison lacks precision. |
 | [38C · Could the causal minimum itself set the probability of a blank detector record?](OpticalStates/blank.md) | No for one fixed quantum detector on all coherent waves. At the chosen calibration a four-phase contrast exceeds even a bound for measurements on the complete wave. |
+| [38D · What does vacuum noise cost for a detector comparing a few pulse shapes?](OpticalStates/filters.md) | For two shapes and unit sensitivity, the smallest vacuum response is half the missing quarter-turn overlap. A fixed duration alone imposes no positive floor. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

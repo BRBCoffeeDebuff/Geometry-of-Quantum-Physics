@@ -1049,6 +1049,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Give the detector a deadline](OpticalStates/blank.md). If doubling every pulse duration at fixed action leaves its output probability unchanged and future signals have no influence, a fixed detector in this coherent model cannot distinguish any inputs. Even on four chosen phases, the proposed probability from the minimum fails the vacuum test.
 
+## 189. How much of a quarter turn fits?
+
+[Choose two templates](OpticalStates/filters.md). A full quarter-turn pair can distinguish the vacuum perfectly from the presence of excitations in its mode. If part of the turned template lies elsewhere, the best receiver with the specified exponential response must sometimes report something even on vacuum. One overlap fixes the rate.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
