@@ -19,6 +19,10 @@ With fixed channel and free generator, repeat the cycle using independent waits 
 
 Uniform delays on $[0,S]$, angular reference 1, target $t=0.5$ from 40I with exactly matched frequencies. Use the 40J tag readout. For a continuum test flat densities of width $2\pi/10$, a band much narrower than the observation resolution, and multiple bands with orthogonal inputs. Primary $S=100$ with independently bounded maximum spectral probability density $10/(2\pi)$ for each basis input, alternative effective envelope width 10. Hold out $S=75,150$ and nonmatching basis waveforms. Try to break any uniform rate with changing source and long tails. Estimate one primary cut with 600,000 independent blocks, 0.0005 absolute readout budget and 1% size. Compare a time-domain calculation with independent spectral quadrature and direct block propagation where feasible. Require $10^{-8}$ absolute agreement after refining both integrations. Test finite recurrence, unresolved features and phase drift. Charge time, calibration and repeated uses separately. Ordinary unitary quantum mechanics on the same inputs is the comparator.
 
+## Additional screen for the leakage comparison
+
+The [POVM Landau–Pollak extension, Theorems 1 and 2](https://arxiv.org/pdf/1406.3537#page=3) uses probability angles to express overlap uncertainty. Treat angle bounds and translation-covariant time observables as existing tools. Check the averaged overlap with an arbitrary output vector for a translating gate of width 10, without assuming a strictly supported positive-frequency photon. For a diagnostic alternative require both initial gates to miss at most 0.002 in probability, with separate basis launches. Include a simple gate-only control. Keep the density comparison as the primary numerical design.
+
 ## Queries
 
 ~~~text
@@ -56,4 +60,11 @@ Uniform delays on $[0,S]$, angular reference 1, target $t=0.5$ from 40I with exa
 16 site:arxiv.org Bhatia positive block matrices off diagonal Schatten Holder norm inequality contraction factorization theory operator inequalities
 17 site:arxiv.org conditional expectation time averaged translated pulses time frequency concentration shift powers product projections time band limiting frequency bands comb Szego sharp asymptotic bound Schatten Norm
 17 site:arxiv.org spectral lines comb time limited kernel compressed shift multiplication projection discontinuous symbols trace asymptotic time frequency Widom
+
+18 site:arxiv.org quantum speed limit two projections Landau Pollak uncertainty generalized POVM concentration time localisation overlap fidelity measurement maximal probability Mixtures
+18 site:arxiv.org covariant time observable clock translation invariant POVM time duration localization Landau Pollak bounds probability leakage window detection time energy joint uncertainty
+19 site:arxiv.org time averaged states fidelity bound leakage local probability operator norm clock translation localization survival dwell time purity average state quantum speed limit measurement projection duration
+19 site:arxiv.org time average state maximum eigenvalue fidelity clock precision concentration temporal POVM bound time energy distribution distinguishability effective dimension
+20 site:arxiv.org generalized Landau Pollak uncertainty relation POVM fidelity angle Bosyk 2014
+20 site:arxiv.org time translation covariant positive operator measure quantum time of occurrence arrival time observables Holevo
 ~~~

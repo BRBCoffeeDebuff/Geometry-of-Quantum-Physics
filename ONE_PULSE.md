@@ -1285,6 +1285,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Waiting after the drive](OpticalStates/wait.md) · Give four copies separate waits after removing the drive. Only intervals close to the reference keep their alignment reliably. A fine band of frequencies can look like a line.
 
+## 248. What remains after a long wait
+
+[What remains after a long wait](OpticalStates/persist.md) · Four copies have three relative delays. With a density limit the strongest allowed contrast falls as the inverse cube of the waiting window. A line in a detector memory can remain.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

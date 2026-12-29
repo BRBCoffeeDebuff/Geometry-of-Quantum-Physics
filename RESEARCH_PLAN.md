@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 40K.** Screen persistent interference at increasing wait times. Can it force discrete frequencies for an arbitrary source? Compare a freely translating pulse of finite duration, a cavity mode and a continuum with long memory. Seek the weakest quantitative requirement that makes a finite test possible.
+**Current assignment — Note 40L.** Screen the effect of physical boosts on the persistence question. Can bounded response to a change of observer give a finite time limit for a free light signal, including very low frequencies and a vacuum component? Separate internal clocks, boundaries and the free field.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 40J](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 40K](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 40J |
+| Criterion | Assessment after 40K |
 |---|---|
-| Proof | [Separate waits](OpticalStates/wait-proof.md) force successive frequency intervals within a stated tolerance under controlled free evolution. A continuum can match the signal exactly. |
-| Simplicity | The apparatus can carry its own phase. We have exchanged its symmetry assumption for independent timing and isolated outputs. |
-| Measurable distinction | [A four-copy comparison](OpticalStates/wait-check.md) can rule out missing spectral intervals under calibration assumptions. It agrees with ordinary wave amplitudes and quantum mechanics. No experimental data. |
+| Proof | [Persistent contrast](OpticalStates/persist-proof.md) forces connected point levels at infinite time. The finite cubic upper bound for bounded frequency density has optimal leading constant. |
+| Simplicity | Four freely shifted copies have three relative delays. Their overlap gives a sharp power law. Testing translation alone is much simpler. |
+| Measurable distinction | [Finite tests](OpticalStates/persist-check.md) can reject a density cap or a translating gate model. Quantum mechanics agrees. No data were collected. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A bounded clock window cannot certify discrete levels in this model. The origin of the action unit and single records remains open.
+**Current limit.** Sharp lines in a memory can survive even when the incoming light has none. Neither action quantization nor an irreversible record follows.
 
 ## Progress
 
@@ -398,8 +398,9 @@
 | [40H](OpticalStates/accuracy.md) | How much precision makes the supply visible? | When the tolerated error falls as the square of the average push, a single dark-port comparison gives the sharp limiting cost. Fixed tolerance removes the jump. |
 | [40I](OpticalStates/tower.md) | Can the transferred phase force a ladder? | When the apparatus has no independent clock, an interference measurement on four uses can require three equally spaced levels. A coherent controller can imitate that signal. |
 | [40J](OpticalStates/wait.md) | Can we remove the hidden clock? | Independent free waits after the drive reveal two successive frequency gaps within a chosen tolerance. A continuous spectrum can reproduce the measured probability exactly. |
-| [40K](#from-a-wave-to-a-detector-record) | Can growing wait times separate a true line from an arbitrarily narrow band? | Next |
-| [40L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [40K](OpticalStates/persist.md) | Does interference persist as the clock window grows? | A fixed source can sustain the signal indefinitely only through connected point levels. For bounded frequency density, the four-copy contrast has a sharp cubic upper bound. |
+| [40L](#from-a-wave-to-a-detector-record) | Can geometry under a change of observer do the job of the density assumption? | Next |
+| [40M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1560,7 +1561,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 40J.** Four hands turn for different times against one reference. A previously required symmetry of the entire device becomes a narrower assumption about free evolution after the drive.
 
-**Next assignment, 40K.** Screen persistent interference at increasing wait times. Can it force discrete frequencies for an arbitrary source? Compare a freely translating pulse of finite duration, a cavity mode and a continuum with long memory. Seek the weakest quantitative requirement that makes a finite test possible.
+**Three hundred and twenty-eighth decision, 29 December 2026.** [40K](OpticalStates/persist.md) separates a true line from a traveling band in the infinite-time limit. Finite tests require more information. A timing gate with leakage or a spectral density limit gives a quantitative bound. A finite frequency grid creates a spurious plateau.
+
+**Simplicity check after 40K.** Overlap of four pulses suggests the cubic power. One delayed gate is enough to test translation alone. A cyclic comparison adds information about connected intervals.
+
+**Next assignment, 40L.** Screen the effect of physical boosts on the persistence question. Can bounded response to a change of observer give a finite time limit for a free light signal, including very low frequencies and a vacuum component? Separate internal clocks, boundaries and the free field.
 
 ## Define what light could minimize
 
@@ -2419,6 +2424,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[40I · When two steps join](OpticalStates/tower.md)** A single extra clock can imitate two joined steps. The test works if we can exclude that clock independently.
 
 **[40J · Waiting after the drive](OpticalStates/wait.md)** A hidden clock can be excluded from the free evolution by design. Separate waits reveal two nearby intervals. A continuum can still imitate sharp lines.
+
+**[40K · What remains after a long wait](OpticalStates/persist.md)** With a bound on spectral density, doubling the time window divides the allowed four-copy contrast by eight. Without a quantitative condition a continuum can fade arbitrarily slowly.
 
 ## Decide what survives
 
