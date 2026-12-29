@@ -58,4 +58,4 @@ If a photon number and ideal apparatus are supplied, ordinary quantum optics pre
 
 **Follow the connection to actual energy.** [Local tap and delay bounds](curvature.md) can replace one of the symmetry assumptions. [Local energy readings](local.md) can even have unequal budgets. [Changing the brightness](ramp.md) explains why a coherent pulse never becomes a sure single. [Timed comparisons](paths.md) expose some hidden correlations. [Two measured action scales](meter.md) agree on coherent pulses and disagree for an attenuated single. [Watching the rejected arm](quiet.md), [splitting again](retap.md) and [checking each smaller pulse](order.md) constrain both allocation and amount. [A final weak test](compare.md) compares the step size with the minimum on the sheet.
 
-**[Read the short account of what follows and where the explanation stops.](action.md)**
+**[Read the short account of the splitting argument](action.md)** or follow [a second route from the wave comparison to the labels themselves](labels.md).

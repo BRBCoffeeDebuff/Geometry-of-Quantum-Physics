@@ -1,6 +1,6 @@
 # Can the same geometry explain how much arrives and where?
 
-29 December 2026 · [Current research plan](../RESEARCH_PLAN.md) · [Wave picture](route.md) · [Calculations, prior work and replay](README.md)
+29 December 2026 · [Current research plan](../RESEARCH_PLAN.md) · [Wave picture](route.md) · [From wave comparisons to record labels](labels.md) · [Calculations, prior work and replay](README.md)
 
 **There is a conditional route from a time drawing to whole energy transfers and their probabilities.** The useful part of the geometry is a way to compare signals. The strongest additional assumption concerns the measuring apparatus. It must give the same response to the same energy arriving by different routes. We have no general explanation for why a particular detector gives the one lasting answer on any one launch.
 
@@ -54,6 +54,14 @@ Can that same action be measured without preparing huge multiples? [Compare ligh
 
 The plot on the right is the most informative failure of a simple explanation. Four sources have the same mean spectrum and the same rise in detection probability at **every** delay. Yet at the illustrated delay, monitoring all the light gives positive readings between half and all the time. To describe a number state, the sheet here uses an energy-matched wave. The [mean field alone](compare-proof.md) can vanish. The time minimum does not determine the state.
 
+## 5. What changes when light comes from both sides?
+
+For one unit in each of two inputs, independent coins predict a split half the time at balance. Identical photons leave together. [Reversing the preparation](reverse.md) explains the two-port probabilities under an added symmetry. It also exposes a limit. With three detectors there are two proposed rules with identical individual histograms but different triples of readings.
+
+[Scrambling the relative phase](scramble.md) can fix the missing information if a divided pulse then behaves like a mixture of definite input amounts. [Putting the preparations on a common map](gram.md) explains this equivalence through the balance points of two weighted groups. The distance between preparations is the square root of one minus their match probability. A list of 24 preparations shows why fitting each triangle separately is insufficient.
+
+There is now a second route to the result. [Give the detector marks no numbers to start with](labels.md). Assume that the wave match probability is the exponential of minus the sheet action of the wave difference in reference units. At successively lower brightnesses, compare how often independent records agree with how often independently phase-randomized waves pass each other's matched tests. If the rates agree in a common geometry, the labels can be numbered and the ordinary optical probabilities follow. This replaces the earlier ordered-filter assumptions with a strong new comparison. It does not derive the scale or produce a detector.
+
 ## What have we earned?
 
 | Question | Simplest useful conclusion | Cost or counterexample |
@@ -65,4 +73,4 @@ The plot on the right is the most informative failure of a simple explanation. F
 | Can a quiet trial settle the allocation? | [No](quiet.md). A detector can pass both quiet checks and still pay fractional amounts on 4.89% of trials. | Collect both sides, including launches where neither is quiet. |
 | Is a time-space model simpler? | It unifies the distance, smoothing and energy weighting in one drawing. | For a specified quantum state the ordinary splitter expansion predicts the same probabilities with less apparatus reasoning. |
 
-All new examples here are theorems, counterexamples or simulations. No departure from quantum theory has been measured. The open problems include the source of the action scale, generation of a single durable record, interference of independently supplied inputs, separated measurements and interacting matter. The [living plan](../RESEARCH_PLAN.md) gives the next experiment or mathematical test.
+All new examples here are theorems, counterexamples or simulations. No departure from quantum theory has been measured. The open problems include the source of the action scale, generation of a single durable record, the physical basis for combining independent preparations, separated measurements and interacting matter. The [living plan](../RESEARCH_PLAN.md) gives the next experiment or mathematical test.
