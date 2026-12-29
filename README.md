@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A moving pulse](ActionScale/pulse.md) can pass every weak fixed-shape comparison with a unique lowest state and still violate the quadratic probability law at finite strength. The one-tone argument needs another physical premise.
+**Current finding** · [The energy ceiling of a pulse](ActionScale/height.md) ties a minimum surface in the time history to a probability. Given two local response bounds, reaching the wave energy fixes the chance of matching silence. No action unit or detector event has been derived.
 
 | Read the action scale studies | What to look for |
 |---|---|
@@ -28,6 +28,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [33R · Can probabilities fix the metric?](ActionScale/divide.md) | Common offsets and equal division imply a quadratic distance. Absolute errors can mask a wrong weak response. |
 | [33S · Can a clock explain equal division?](ActionScale/ground.md) | Yes on a rotating plane with a unique ground and common offsets. Extra stationary states can defeat it. |
 | [33T · Can the one-tone argument explain a pulse?](ActionScale/pulse.md) | No. A nonlinear pulse can pass every fixed-shape weak calibration with a unique ground. |
+| [33U · What does reaching the wave energy imply?](ActionScale/height.md) | Two local speed bounds and a saturated mean fix the vacuum probability along a smoothed pulse family. |
 
 | Read the receiver studies | What to look for |
 |---|---|

@@ -597,6 +597,10 @@ Distances can stay the same while a triangle's phase changes. Under a particular
 
 [A pulse on a line](ActionScale/pulse.md) never needs to come back around. Encode part of its height as a point on a small circle at each time. Two nearby heights have nearly the same distance around the rim and across the chord. Large changes expose the bend. These traces can move with a unique lowest-energy state even though the probability law has changed. We must check how much energy the new traces carry.
 
+## 76. Spend the entire energy allowance
+
+[Slide the same drawing in two directions](ActionScale/height.md). Along the edge of the sheet it advances in time. Across the sheet it smooths out. These motions change the waveform equally fast. Suppose each limits how fast the corresponding prepared state can change. If the pulse carries as much mean energy as those limits allow, it has to lose energy as fast as possible at every depth to reach silence. The chance of matching silence then follows from the area calculation. A bent preparation with the same local speeds has less energy to lose.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

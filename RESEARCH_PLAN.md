@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 33U.** Screen energy from survival amplitudes, positive spectra and harmonic extension. Can an independent equality of mean energy to classical wave energy restore a quadratic probability law? Distinguish general pure rays from coherent embeddings, verify constants and zero conditions, and identify a calibrated test.
+**Current assignment — Note 33V.** Screen normalized imaginary-time survival laws, coherent energy statistics and infinite divisibility. Does reaching the geometry's energy ceiling fix the full spectral law of a pulse from its boundary waveform? Distinguish an energy measurement, a number record, degeneracies, the scale problem and a finite calibration.
 
 ## Current assessment
 
@@ -224,8 +224,9 @@ The most useful minimum is over [histories compatible with what has already arri
 | [33R](ActionScale/divide.md) | Can probabilities fix the metric? | Common offsets and equal division imply a quadratic distance. Absolute errors can mask a wrong weak response. |
 | [33S](ActionScale/ground.md) | Can a clock explain equal division? | Yes on a rotating plane with a unique ground and common offsets. Extra stationary states can defeat it. |
 | [33T](ActionScale/pulse.md) | Can the one-tone argument explain a pulse? | No. A nonlinear pulse can pass every fixed-shape weak calibration with a unique ground. |
-| [33U](#from-a-wave-to-a-detector-record) | Can energy fix the probability cost? | Next |
-| [33V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [33U](ActionScale/height.md) | What does reaching the wave energy imply? | Two local speed bounds and a saturated mean fix the vacuum probability along a smoothed pulse family. |
+| [33V](#from-a-wave-to-a-detector-record) | Does one mean determine a full energy distribution? | Next |
+| [33W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -692,7 +693,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 33T.** The three-trace construction adds two channels and a curvature. It earns its place as a counterexample. For calibrated linear sources the conventional quantum calculation stays shorter.
 
-**Next assignment, 33U.** Screen energy from survival amplitudes, positive spectra and harmonic extension. Can an independent equality of mean energy to classical wave energy restore a quadratic probability law? Distinguish general pure rays from coherent embeddings, verify constants and zero conditions, and identify a calibrated test.
+**One hundred and fifty-sixth decision, 29 December 2026.** [33U](ActionScale/height.md) uses the harmonic sheet to bound the physical clock energy. Saturation forces normalized imaginary-time descent and the vacuum overlap. The circular encoding loses 15.25% of the energy despite matching local speeds.
+
+**Simplicity check after 33U.** The same harmonic sheet now connects action, energy and the chance of a vacuum match. It uses one real time history, a calibrated action unit, a clock and two local speed bounds along an entire smoothing path. Conventional coherent states predict the same means and probabilities more directly. The explanatory gain is a sufficient condition independent of the coherent ansatz.
+
+**Next assignment, 33V.** Screen normalized imaginary-time survival laws, coherent energy statistics and infinite divisibility. Does reaching the geometry's energy ceiling fix the full spectral law of a pulse from its boundary waveform? Distinguish an energy measurement, a number record, degeneracies, the scale problem and a finite calibration.
 
 ## Define what light could minimize
 
@@ -1203,6 +1208,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[33S · One tone](ActionScale/ground.md)** The angular average of a log probability is fixed by a simple ground near the vacuum. A second stationary record changes it.
 
 **[33T · Moving pulses](ActionScale/pulse.md)** Full time translations permit bending that a rotating plane forbids. An exact weak calibration along every fixed shape still misses it.
+
+**[33U · A second use for the harmonic sheet](ActionScale/height.md)** At the energy ceiling the state must track the full descent toward silence. This explains a vacuum probability under two local speed conditions.
 
 ## Decide what survives
 
