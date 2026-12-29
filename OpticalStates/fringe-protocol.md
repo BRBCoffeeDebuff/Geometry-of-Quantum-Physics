@@ -32,3 +32,16 @@ n9895  site:arxiv.org conditional loss quantum process tomography optical cohere
 n9896  site:arxiv.org optical coherent state tomography finite samples estimation photon number expectation measurement bounds decoy sources 2025 2026 Fock
 n9897  site:arxiv.org time delay invariant holography phase intensity changes mean phase Kerr medium transmission phase reference Susskind Glogower photon subtraction two intensities measurement
 ~~~
+
+
+## Completion check following the numerical examples
+
+29 December 2026 UTC. After testing hidden memory and before classifying exact identification, checked equivalence to positive semidefinite matrix completion on a path. See [Dreyer, manuscript, Theorems 5.1–5.2](https://arxiv.org/pdf/2112.03758#page=10) for Schur complements and one constructive completion. The uniqueness of a determinant maximizer concerns an extra optimization choice. Here ask when **every** compatible set of ancillary states gives the same optical map. Treat the path argument as elementary matrix completion.
+
+~~~text
+n9898  positive semidefinite completion uniqueness chordal graph path partial correlation matrix rank singular adjacent saturation unique completion clique separators Barrett Johnson
+n9899  site:arxiv.org unique positive semidefinite completion partial matrix chordal graph uniqueness rank separator clique PSD path graph correlation
+n9900  site:arxiv.org decoy quantum process tomography interpolation finite Poisson moments truncated unbounded input nonuniqueness Vandermonde coefficients extrapolation
+n9901  "unique positive semidefinite completion" "chordal" Laurent Varvitsiotis stress matrix graph path zero correlation determinant unique PSD completion every edge
+n9902  "unique semidefinite completion" chordal PSD graph sufficient condition clique rank minimal separators positive semidefinite completion framework
+~~~
