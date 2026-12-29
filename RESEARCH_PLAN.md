@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 38J.** Screen whether unbounded past access restores exact independent quadrature readings at clock ticks. Keep positive frequencies and causality. Determine the cost in temporal localization and test finite truncations against ideal designs. Separate observable compatibility from a realizable sequential detector.
+**Current assignment — Note 38K.** Screen how to measure the independent tick quadratures in time order with a local coupling. Track probe back-action during overlapping histories, readout deadlines, storage, energy and finite preparation errors. Compare a time-ordered meter and its control with the abstract commuting effects. Distinguish exact implementation, approximation and a postulated conversion to counts.
 
 ## Current assessment
 
 **A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 38I |
+| Criterion | Assessment after 38J |
 |---|---|
-| Proof | [A boundary overlap](OpticalStates/windows-proof.md) determines correlations of disjoint field readings. Positive energy and locality obstruct independent repetition of a fixed local event on a single chiral vacuum. [Joint processing](OpticalStates/windows-joint.md) is a separate resource. |
-| Simplicity | Two smoothest fillings overlap even when their time windows do not. Ordinary field covariance gives the same calculation. An [earlier count argument](OpticalStates/joint-proof.md) still requires independent copies. |
-| Measurable distinction | [Reversing one pulse](OpticalStates/windows-check.md) changes the predicted two-blank rate by 2.30 percentage points. Classical correlated Gaussian noise agrees. No new laboratory results or departures from quantum mechanics. |
+| Proof | [Disjoint windows](OpticalStates/windows-proof.md) can share fluctuations. [One causal filter](OpticalStates/ticks-proof.md) gives independent samples on a clock grid. [Exponential forgetting](OpticalStates/ticks-tail.md) obstructs that result under a finite-energy condition. |
+| Simplicity | Uniform fractional turns explain the cancellation. The geometry of past support fixes a constraint on phase. Standard sampling theory is just as short. A [count argument](OpticalStates/joint-proof.md) still requires independent copies. |
+| Measurable distinction | An [exponential control](OpticalStates/ticks-check.md) gives a 2.42 percentage point drop in blanks for a matched drive. A short receiver can miss the drive completely. This is a design diagnostic compatible with ordinary optics. No new lab data. |
 | End-to-end explanation | Open. Ideal weak preparation requires ever more launches. It still presupposes a flag, a shared probability geometry and actual records. The universal action scale, irreversible selection, interactions of matter and physical spacetime dynamics remain unexplained. |
 
-**Current limit.** A local measurement can miss part of a wave history and retain correlations with distant measurements. The next question is how much memory exact independent sampling would require.
+**Current limit.** A mathematical family of independent quadratures need not come with a physical means of reading each one on time. Next test the disturbances and resources of a sequential measurement.
 
 ## Progress
 
@@ -345,8 +345,9 @@
 | [38G](OpticalStates/binary.md) | Can a fresh quantum receiver approximate the history-dependent binary response as well as a processor given the mean field? | Yes for one real shape with permission to retune its vacuum rate. One angle gives the exact best error. Finite lists agree to leading order as the recording grows. |
 | [38H](OpticalStates/anchor.md) | Does keeping the vacuum calibration break the equality with a noiseless processor? | Yes for the unit arch. With the vacuum rate fixed, the best worst-case error rises from 23.52 points for a noiseless processor to between 27.11 and 28.70 for a quantum receiver. |
 | [38I](OpticalStates/windows.md) | Can two disjoint times supply independent registrations on a single field? | Sometimes for one chosen delay. At unbounded delays, exact independence on vacuum forces a fixed bounded local meter to be uninformative under the specified chiral assumptions. |
-| [38J](#from-a-wave-to-a-detector-record) | Can a clock sample independent readings by keeping the past? | Next |
-| [38K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [38J](OpticalStates/ticks.md) | Can a clock sample independent readings by keeping the past? | Yes for an ideal family of quadratures. Exact independence at each tick excludes exponentially short memory in the stated norm. The lowest mean frequency is approached, never reached. |
+| [38K](#from-a-wave-to-a-detector-record) | Can an actual meter release the independent readings at each tick? | Next |
+| [38L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1290,7 +1291,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 38I.** One inner product explains why the independent trial shortcut fails. Standard field theory gives the same answer. Independent physical copies remain an input to the count argument. Neither the vacuum law, the action unit nor the generation of a definite bit follows from the construction.
 
-**Next assignment, 38J.** Screen whether unbounded past access restores exact independent quadrature readings at clock ticks. Keep positive frequencies and causality. Determine the cost in temporal localization and test finite truncations against ideal designs. Separate observable compatibility from a realizable sequential detector.
+**Two hundred and seventy-fifth decision, 29 December 2026.** [38J](OpticalStates/ticks.md) uses a uniform distribution of fractional phase turns per tick to make commuting independent readings on coherent states. A half-plane spectral factor keeps the filter in the past. The price is a tail that cannot be dropped exponentially fast. A fixed mean frequency cannot buy independence by itself.
+
+**Simplicity check after 38J.** The fractional-turn rule explains a standard sampling identity in one picture. The causal factor adds real information about the apparatus. Both the quantum and classical Gaussian descriptions use the same filter calculation. Neither selects a definite outcome or fixes an action unit.
+
+**Next assignment, 38K.** Screen how to measure the independent tick quadratures in time order with a local coupling. Track probe back-action during overlapping histories, readout deadlines, storage, energy and finite preparation errors. Compare a time-ordered meter and its control with the abstract commuting effects. Distinguish exact implementation, approximation and a postulated conversion to counts.
 
 ## Define what light could minimize
 
@@ -2043,6 +2048,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[38H · When vacuum calibration matters](OpticalStates/anchor.md)** For a fixed response to empty trials, the unit arch gives a strict gap between a noiseless processor and any fresh quantum receiver. Both have the same recording window. A two-threshold decision on one field component comes within 1.59 percentage points of the quantum lower bound.
 
 **[38I · Two times on one beam](OpticalStates/windows.md)** A fresh detector and a fresh field are separate requirements. For two disjoint windows, reversing one pulse changes the predicted chance of two blanks by 2.30 percentage points without changing either individual rate. The effect also occurs in ordinary correlated Gaussian noise.
+
+**[38J · How much past does an independent clock need?](OpticalStates/ticks.md)** One ideal filter gives independent readings of a coherent wave at clock ticks. Its memory has to reach into the distant past. An exponentially fading meter with the same mean mode frequency fails the clock test. Turning the ideal observables into a working detector remains open.
 
 ## Decide what survives
 

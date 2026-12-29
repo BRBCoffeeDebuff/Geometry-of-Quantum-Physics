@@ -2,7 +2,7 @@
 
 **[The current argument and its limits](chain.md)** · [Phase areas](pairing.md) · [Calibration](calibrate.md) · [Energy and destination](ports.md) · [What exits](outgoing.md) · [What is stored](local.md) · [The energy counterexample](forms.md) · [The distance picture](route.md) · [The clock sequence](isolate.md) · [The two-pass experiment](multi.md) · [Six-port experiment](rays.md) · [How the reference detector acquires numbers](../OutcomeGeometry/passive.md) · [Research plan](../RESEARCH_PLAN.md) · [Project index](../README.md)
 
-**[Two times on one beam](windows.md)** · [When vacuum calibration matters](anchor.md) · [The optimum binary response](binary.md) · [A gate and a memory](memory.md) · [The energy limit](budget.md) · [The cost of two templates](filters.md) · [The blank probability fails](blank.md) · [A finite-energy test pair](partner.md) · [The sharp early limit](earliest.md) · [Two visible readings](spiral.md) · [Limits of finite memory](poles.md)
+**[An independent clock](ticks.md)** · [Two times on one beam](windows.md) · [When vacuum calibration matters](anchor.md) · [The optimum binary response](binary.md) · [A gate and a memory](memory.md) · [The energy limit](budget.md) · [The cost of two templates](filters.md) · [The blank probability fails](blank.md) · [A finite-energy test pair](partner.md) · [The sharp early limit](earliest.md) · [Two visible readings](spiral.md) · [Limits of finite memory](poles.md)
 
 **[Four sides of a square](gated.md)** · [The timing price of a full phase](deadline.md) · [Turning simultaneous memories](mixer.md) · [A moving cut](cut.md) · [Recovering phase from separated pulses](turning.md) · [Joining two parts of the sheet](seam.md)
 
@@ -512,3 +512,11 @@ Run anchor.py and anchor_plot.py as in [Replay](#replay). Deterministic resolved
 [Bounded-event theorem and field calculation](windows-proof.md), [all joint devices](windows-joint.md), [experimental design](windows-check.md), [lag scan](windows-lags.csv), [kernel refinement](windows-grid.csv), [positivity](windows-joint.csv), [curves](windows-curve.csv), [sample size](windows-test.csv). Next test an unlimited past.
 
 Run windows.py and windows_plot.py as in [Replay](#replay). Deterministic resolved checks to $10^{-8}$. Replay matched 346 tables and 61 figures byte for byte.
+
+## 38J · Can a clock sample independent readings by keeping the past?
+
+29 December 2026 UTC · [Source d440e1a](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d440e1a047c4b8b4613ff86b0e346a04ab8b8062) · [Frozen comparison 356defa](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/356defae5ad606b3acacb0f5572a5f5f4118143d) · [Closest result and search log](ticks-protocol.md) · [Finding, derivation and test](ticks.md) · [Data](ticks-data.csv) · [Solver](ticks.py) · [Plot](ticks_plot.py)
+
+[Proof](ticks-proof.md), [memory theorem](ticks-tail.md), [experiment](ticks-check.md), [folding](ticks-fold.csv), [phase and time grids](ticks-grid.csv), [finite memory](ticks-cut.csv), [direct drive](ticks-drive.csv), [waveforms](ticks-wave.csv), [sample size](ticks-test.csv). Next screen time-ordered measurement of overlapping histories.
+
+Run ticks.py and ticks_plot.py as in [Replay](#replay). Resolved spectral identities within $10^{-8}$, with separate errors on finite grids. Replay matched 353 tables and 62 figures byte for byte.

@@ -1073,6 +1073,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Two windows on one field](OpticalStates/windows.md) can be read together and still fluctuate together. Draw their weights on a boundary and fill the interior as smoothly as possible. The boundaries occupied by the weights are disjoint, yet the interior slopes overlap. Their angle predicts a correlation given the usual vacuum normalization.
 
+## 195. How much past does an independent clock need?
+
+[Spread the fractional phase turns uniformly](OpticalStates/ticks.md) and a fixed past weight can sample independent coherent fluctuations at every tick. A second choice with identical strengths uses the future. Both the phase and the duration of memory matter. The mean frequency can approach half a cycle per tick, but cannot reach it.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
