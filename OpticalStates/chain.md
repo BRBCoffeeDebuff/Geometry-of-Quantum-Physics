@@ -106,6 +106,8 @@ The sheet picture helps quantify the missing information. Allow an edge weight o
 
 **Limit the available energy.** [Two levels](afford.md) are enough to get within 0.01757 action units of the best possible ending at energy 2.25. Starting the return strongly puts opposite pushes close together. Reversing their order, at the same energy, raises the action from 0.80489 to 0.97457.
 
+**How much must the surface remember?** [The ideal response at a fixed energy price](encode.md) determines the whole past even when its signed area already vanishes. Recovery is unstable. To approach the best cost on every allowed signal, a controller needs just two changing readings plus fixed templates. One continuous number fails the stated accuracy.
+
 ## The short route from a wave to two readings
 
 **First count the silences on complete pulses.** Suppose the direct reading has the same distribution as the sum of independent readings on equal pieces of the wave. Under repeated subdivision an ordinary pulse behaves statistically like a Poisson number of positive payments. There can be no payment, exactly one, or several. The amount of each payment might still vary.
@@ -208,4 +210,4 @@ There is also a [split-meter argument](split.md) for sharp and noisy receivers i
 2. The [classical routing model](../PhaseRouting/README.md) still permits rescaling and partial transfers at finite duration. The optical reconstruction uses additional statistical and composition assumptions. The pad test also needs a calibrated relation between phase shifts and energy.
 3. The account assumes there are definite records to compare. It leaves open how one stable record forms, how matter interacts and how propagation in spacetime arises.
 
-The [next investigation](../RESEARCH_PLAN.md) asks how much information about the past a physical device needs in order to apply this geometric rule.
+The [next investigation](../RESEARCH_PLAN.md) counts finite messages instead of treating each stored number as infinitely precise.

@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 39N.** Screen whether the optimal finite return encodes the whole past. Fix a positive energy penalty to make the return unique, and test if a receiver storing only a finite list of continuous numbers could generate it for every signal. Compare exact identifiability with stability at finite measurement accuracy. Relate this to what a physical boundary must store.
+**Current assignment — Note 39O.** Screen a finite information version of the controller test. Replace real coordinates by a finite set of distinguishable messages at the cut. Relate the number of required messages to the geometry of the allowed returns. Find explicit upper and lower bounds at the same tolerance and distinguish stored bits from fixed apparatus.
 
 ## Current assessment
 
 **A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 39M](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 39M |
+| Criterion | Assessment after 39N |
 |---|---|
-| Proof | [With a fixed energy allowance](OpticalStates/afford-proof.md) the minimizing pulse exists and is unique. The best action at energy 2.25 lies between 0.787323750 and 0.787458143. |
-| Simplicity | A strong return followed by a weaker one comes within 0.01757 of the best possible shape. The near cancellation of opposite pushes explains why order matters. |
-| Measurable distinction | [Two programs](OpticalStates/afford-check.md) of identical energy give actions 0.80489 and 0.97457. Standard Fourier optics agrees. No data taken. |
+| Proof | [A complete optimal ending](OpticalStates/encode-proof.md) determines its zero-area past at a fixed energy price. Inversion is unstable. [Independent bounds](OpticalStates/encode-bounds.md) prove a one-reading failure and two-reading success. |
+| Simplicity | Two stored measurements and fixed response shapes suffice to approach the best control. A single continuous reading cannot achieve this accuracy. |
+| Measurable distinction | [A controlled wave test](OpticalStates/encode-check.md) uses signed integrals and a calibrated source. The result agrees with conventional signal theory. No data taken. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A boundary calculation gives a controller a useful target. It does not show how a physical device could remember the necessary features of an arbitrary wave.
+**Current limit.** Continuous coordinates are not bits. A physical storage claim needs a count of distinguishable messages and an explicit noise model.
 
 ## Progress
 
@@ -375,8 +375,9 @@
 | [39K](OpticalStates/finish.md) | Can the early waveform alone test closure using only a mean energy budget? | The nearest possible finish costs at least 2.515 energy units on the target trace. Under a mean budget of one, a causal device can imitate it on at most 39.77% of launches, a sharp limit. |
 | [39L](OpticalStates/ending.md) | How much action must a pulse have when its compensating tail has a deadline? | A change of clock gives the sharp lower limit. A unit box with unit return time can approach 0.748328 but cannot reach it with finite energy. Both ends of the tail must be checked. |
 | [39M](OpticalStates/afford.md) | Can a simpler return keep the action advantage at a fixed energy budget? | With energy 2.25, two levels give action 0.80489, at most 0.01757 above the best waveform. Reversing the same levels raises action to 0.97457. |
-| [39N](#from-a-wave-to-a-detector-record) | How much of the past can a minimum-cost ending encode? | Next |
-| [39O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [39N](OpticalStates/encode.md) | How much of the past can a minimum-cost ending encode? | The exact ending determines the whole past, with an unstable inverse. At the fixed energy price two continuous readings attain the target for all allowed signals. One cannot. |
+| [39O](#from-a-wave-to-a-detector-record) | How many distinct messages suffice at the time boundary? | Next |
+| [39P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1443,7 +1444,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 39M.** Pairing nearby opposite pushes explains why the order matters. The energy cap makes the minimum attainable. A single switch nearly matches it. Ordinary Fourier theory makes the same prediction and does not require a principle of action minimization.
 
-**Next assignment, 39N.** Screen whether the optimal finite return encodes the whole past. Fix a positive energy penalty to make the return unique, and test if a receiver storing only a finite list of continuous numbers could generate it for every signal. Compare exact identifiability with stability at finite measurement accuracy. Relate this to what a physical boundary must store.
+**Three hundred and fifth decision, 29 December 2026.** [39N](OpticalStates/encode.md) proves that the optimal return encodes the entire zero-area past, but the inverse is unstable. At price one eighth, a continuous one-number controller exceeds the declared tolerance on some signals. Two specified measurements attain it even with bounded reading error.
+
+**Simplicity check after 39N.** Two real coordinates replace a waveform for this control task. Exact recovery needs much more. The reduction still uses a clock and fixed calibrated templates. Neither the variational principle nor an optical action step has been derived.
+
+**Next assignment, 39O.** Screen a finite information version of the controller test. Replace real coordinates by a finite set of distinguishable messages at the cut. Relate the number of required messages to the geometry of the allowed returns. Find explicit upper and lower bounds at the same tolerance and distinguish stored bits from fixed apparatus.
 
 ## Define what light could minimize
 
@@ -2256,6 +2261,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[39L · The last possible time for the wave](OpticalStates/ending.md)** A change of clock gives the least possible action of a pulse that must finish by a deadline. For the unit pulse a 64-step return saves 14.85% in action but costs nearly twice the energy of a flat return. The exact lower limit would require infinite energy.
 
 **[39M · Two levels and one switch](OpticalStates/afford.md)** For the same pulse energy, the strong return first gives 0.80489 action units and the strong return last gives 0.97457. An independent continuum bound puts the better order within 0.01757 of the best possible waveform.
+
+**[39N · The exact ending remembers the past](OpticalStates/encode.md)** At a fixed energy price the entire past can be identified from an exact optimal ending. Inversion is unstable. One continuous reading fails the prescribed cost accuracy, and two suffice for all allowed pasts. This is a result about a specified processor.
 
 ## Decide what survives
 

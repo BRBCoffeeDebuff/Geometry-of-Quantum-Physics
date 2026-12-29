@@ -1193,6 +1193,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Give the competing returns the same energy](OpticalStates/afford.md). After one positive pulse, start with a strong negative return for one quarter of a pulse and then ease off. The order matters. At fixed energy it is almost as good as the best possible waveform. A bound on what the grid could miss makes that claim checkable.
 
+## 225. The exact ending remembers the past
+
+[Let the ending encode the past](OpticalStates/encode.md). Under a fixed energy price and real zero-area histories, a perfect record of the optimal return determines the entire input. Even the sign can be lost at finite precision. Two changing readings suffice for a controller to get within 0.0001 of optimal cost. A single continuous reading cannot do it.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
