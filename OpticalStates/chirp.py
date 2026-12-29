@@ -39,7 +39,7 @@ def local_steps(left,dt,rate,g,M,order):
     return total
 
 
-def sweep(label,g,q,M=6,cfl=1.9,order=26,drive=True):
+def sweep(label,g,q,M=6,cfl=1.9,order=26,drive=True,amplitudes=False):
     """Use the same fundamental solution for all time-translated sweeps."""
     q=np.array(q)
     c,width=spec(label,g)
@@ -70,6 +70,8 @@ def sweep(label,g,q,M=6,cfl=1.9,order=26,drive=True):
     z=(V[hi]@V[lo,1,:].conj()[:,:,None])[:,:,0]
     p=abs(z)**2
     assert np.max(abs(p.sum(axis=1)-1))<1.e-9
+    if amplitudes:
+        return z*np.exp(-1j*T*M*(M-1)/2),len(steps)
     return p,len(steps)
 
 

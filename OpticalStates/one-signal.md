@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 39B in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 39C in brief.
 
 ## Draw one picture
 
@@ -53,6 +53,8 @@ Now [straighten the ring into a long tape](unwrapped.md) with the same marks rep
 Try changing the pitch during the pulse. [A second boundary calculation](band.md) limits how many starting momenta can respond on average. This time the horizontal axis is starting momentum. A mathematical continuation upward damps states with light left over. By looking far up, we learn how much squared strength the pulse used. A weighted average back on the axis limits transfer.
 
 [A straight sweep of pitch](chirp.md) approaches that limit as the pulse gets longer. A receiver at the edge only sees half a crossing. At a budget giving 50% in the interior, the edge gets just 14.64%. Sweep a little beyond both ends to give every receiver the full passage. This is useful for designing a pulse. The boundary calculation starts with a specified quantum interaction.
+
+Now [ask for the same wave back](focus.md). In one worked example, out of a hundred launches about 48 give the right momentum change. After a simple shift fewer than one in a hundred gives the right shape as well. Allowing a calibrated period of free motion before a shift recovers about 47. A phase comparison of opposite starting momenta also reveals a small effect from a state the receiver almost never ends up in.
 
 ## Take stock
 

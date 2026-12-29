@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A straight sweep approaches the ceiling](OpticalStates/chirp.md) A linear sweep approaches the best possible mean transfer with fixed integrated squared strength. For a 50% optimum the two exact endpoints approach only 14.64%. Extending the sweep slightly restores the limit everywhere at the cost of time.
+**Current finding** · [The phase left by a sweep](OpticalStates/focus.md) At strength 1/64 the predicted transfer rate is 48.31%. A second instrument looking for the original shape accepts 0.64% after the central shift and 47.43% after a quadratic phase correction. A small remaining angle reveals the next state.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -114,6 +114,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [38Z · Does an unwrapped phase still give a step, and what does a reliable hit cost?](OpticalStates/unwrapped.md) | A single harmonic fixes the change even on the line. A fixed packet misses in the weak rectangular pulse limit. Randomly shifted rings exactly imitate its periodic records. |
 | [39A · Can a shaped pulse cover a whole band of starting momenta at little cost?](OpticalStates/band.md) | With one common pulse, mean transfer is bounded by one minus an exponential in squared strength integrated over time divided by bandwidth. Offset information bypasses the bound. |
 | [39B · Can a linear sweep approach the best possible average over the whole band?](OpticalStates/chirp.md) | Yes in a long weak limit. The edges can stay far below the mean. Slightly widening the sweep gives the same optimum uniformly. Every finite pulse falls strictly short on average. |
+| [39C · Does an efficient sweep also preserve the shape of a coherent packet?](OpticalStates/focus.md) | No translation suffices in the long weak limit. Free evolution and a shift restore most of the mode. Opposite offsets expose a residual phase invisible to the resonant pair. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

@@ -1149,6 +1149,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Sweep the pitch in a straight line](OpticalStates/chirp.md). A receiver in the interior experiences a whole resonance crossing. One at the edge sees half. Starting a little earlier and stopping a little later makes the response approach the same optimum for every pitch. Halving the strength quadruples the required time in this construction.
 
+## 214. The phase left by a sweep
+
+[Reassemble the shifted wave](OpticalStates/focus.md). The sweep spends a different time at each momentum before making the transfer. Sliding the output along the receiver coordinate eventually fails completely. An extra period of free motion and a calibrated shift recover nearly all the shape. A residual angle can reveal an extra state even when almost no receivers finish there.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

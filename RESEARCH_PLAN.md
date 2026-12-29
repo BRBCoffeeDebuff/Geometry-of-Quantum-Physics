@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 39C.** Screen the phase of a coherent wavepacket after the linear sweep. Does the optimal transfer probability preserve the incident waveform up to a common phase and a translation? Compare a measured phase correction with the best translation, and specify the extra reference needed. Keep the whole photon ladder.
+**Current assignment — Note 39D.** Screen the corresponding classical wave and receiver under the same pitch sweep as 39B. Let both actions vary continuously with the same initial totals. Test whether a one-unit transfer is dynamically accessible. Seek an all-phase bound using control work, an honest readout comparison and a counterexample when the sweep changes.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 39B](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 39C](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 39B |
+| Criterion | Assessment after 39C |
 |---|---|
-| Proof | [A linear frequency sweep](OpticalStates/chirp-proof.md) approaches the common-pulse bound on average. Slightly widening it gives the same optimum even in the worst case. No finite pulse reaches the ceiling for the mean. |
-| Simplicity | One line in pitch versus time suffices. Standard two-state resonance formulas give the limits after checking infinitely many other levels. |
-| Measurable distinction | [At strength 1/32](OpticalStates/chirp-check.md), sweep and fixed pitch give 46.47% and 8.75% with equal integrated squared strength. The shortest tested pulse reverses the ranking. Both results use conventional quantum mechanics. |
+| Proof | [Comparing the ends of a sweep](OpticalStates/focus-proof.md) gives its phase across the band. The transfer probability can approach the optimum while overlap after every translation vanishes. |
+| Simplicity | The quadratic phase is familiar free propagation. Opposite momenta isolate a remaining angle from a level that almost never appears in the final records. |
+| Measurable distinction | [The shape test](OpticalStates/focus-check.md) gives 0.64% after a shift and 47.43% after a quadratic correction. Both use calibrated quantum evolution. No experiment was performed. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The optimal average costs arbitrarily long pulses. Equal probabilities could still hide a distortion in the phase of the output wave.
+**Current limit.** We have a useful geometry of a prescribed transfer. Its unit is built into the exchange. Next release that assumption in a classical comparison.
 
 ## Progress
 
@@ -364,8 +364,9 @@
 | [38Z](OpticalStates/unwrapped.md) | Does an unwrapped phase still give a step, and what does a reliable hit cost? | A single harmonic fixes the change even on the line. A fixed packet misses in the weak rectangular pulse limit. Randomly shifted rings exactly imitate its periodic records. |
 | [39A](OpticalStates/band.md) | Can a shaped pulse cover a whole band of starting momenta at little cost? | With one common pulse, mean transfer is bounded by one minus an exponential in squared strength integrated over time divided by bandwidth. Offset information bypasses the bound. |
 | [39B](OpticalStates/chirp.md) | Can a linear sweep approach the best possible average over the whole band? | Yes in a long weak limit. The edges can stay far below the mean. Slightly widening the sweep gives the same optimum uniformly. Every finite pulse falls strictly short on average. |
-| [39C](#from-a-wave-to-a-detector-record) | Does an efficient sweep also preserve the shape of a coherent packet? | Next |
-| [39D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [39C](OpticalStates/focus.md) | Does an efficient sweep also preserve the shape of a coherent packet? | No translation suffices in the long weak limit. Free evolution and a shift restore most of the mode. Opposite offsets expose a residual phase invisible to the resonant pair. |
+| [39D](#from-a-wave-to-a-detector-record) | Can a continuous classical exchange traverse the same step under the same sweep? | Next |
+| [39E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1388,7 +1389,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 39B.** One straight line reaches a limit previously covering all possible pulse shapes. Its cost in duration diverges. The two-state Landau–Zener formula gives the number directly once the separation from other states has been justified. An individual record and the phase left behind remain distinct questions.
 
-**Next assignment, 39C.** Screen the phase of a coherent wavepacket after the linear sweep. Does the optimal transfer probability preserve the incident waveform up to a common phase and a translation? Compare a measured phase correction with the best translation, and specify the extra reference needed. Keep the whole photon ladder.
+**Two hundred and ninety-fourth decision, 29 December 2026.** [39C](OpticalStates/focus.md) derives the phase from the two ends of a sweep. Even the best translation loses the coherent mode in the long limit. A free propagation and shift undo the main curvature. A logarithmic phase from virtual backward motion survives. The extra correction can lose at finite time.
+
+**Simplicity check after 39C.** Comparing the two ends of the sweep removes a complicated crossing from the phase calculation. Free propagation explains most of the distortion. The next state matters to phase even though two levels suffice for the limiting population. The standard quantum exchange still supplies every discrete step.
+
+**Next assignment, 39D.** Screen the corresponding classical wave and receiver under the same pitch sweep as 39B. Let both actions vary continuously with the same initial totals. Test whether a one-unit transfer is dynamically accessible. Seek an all-phase bound using control work, an honest readout comparison and a counterexample when the sweep changes.
 
 ## Define what light could minimize
 
@@ -2179,6 +2184,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[39A · A common pulse has a coverage limit](OpticalStates/band.md)** A frequency scan raises predicted transfer from 12.44% to 24.02%. At the same budget a single pulse cannot exceed 26.54% averaged over the chosen band. A controller told the offset reaches 99.93%.
 
 **[39B · A straight sweep approaches the ceiling](OpticalStates/chirp.md)** A linear sweep approaches the best possible mean transfer with fixed integrated squared strength. For a 50% optimum the two exact endpoints approach only 14.64%. Extending the sweep slightly restores the limit everywhere at the cost of time.
+
+**[39C · The phase left by a sweep](OpticalStates/focus.md)** At strength 1/64 the predicted transfer rate is 48.31%. A second instrument looking for the original shape accepts 0.64% after the central shift and 47.43% after a quadratic phase correction. A small remaining angle reveals the next state.
 
 ## Decide what survives
 
