@@ -845,6 +845,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Count equal-energy patterns](OpticalStates/boundary.md). At energy twelve a periodic field has 77 possible occupation lists. A device can reverse the sign on just one. A dedicated signal can expose what a general reference almost entirely misses. In the unrestricted theory even a very good reference improves only slowly as we increase precision.
 
+## 138. Use the minimum of a wave history
+
+[Draw the difference of two wave histories](OpticalStates/phase.md). The minimum squared slope of a sheet spanning that difference limits the change on any signal sent through two lossless phase devices. This is a useful sense in which time geometry simplifies a quantum calculation. It uses the ordinary quantum action of a phase shift on repeated excitations.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

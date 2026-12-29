@@ -48,3 +48,11 @@ Run probe.py and probe_plot.py as in [Replay](#replay), seed 36291. Independent 
 [Proof](boundary-proof.md) combines the chiral boson count, Eqs. 4.22–4.23 of arXiv:1909.02699, with DLMF 27.14.8. [Check](boundary-check.md), [thermal refinements](boundary-cutoff.csv), [finite bounds](boundary-bounds.csv), [universal examples](boundary-universal.csv), [phase scan](boundary-phase.csv). [Dedicated test](boundary-test.csv) needs 31 triggers at .002 adverse bias and .01 risk. Next restrict to passive spectral phases.
 
 Run boundary.py and boundary_plot.py as in [Replay](#replay). Exact enumeration to 128, thermal product and trace norm comparisons to $10^{-9}$. All 24 tables and four figures replayed byte for byte.
+
+## 36E · Can one wave constrain an entire passive phase device?
+
+29 December 2026 UTC · [Source 32f7c5e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/32f7c5edc83560853b23dfd3a2903fc5465d9902) · [Frozen comparison 147381b](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/147381b358f512945fc10d9a7fc8aeed8e513b78) · [Closest result and search log](phase-protocol.md) · [Finding, derivation and test](phase.md) · [Data](phase-data.csv) · [Solver](phase.py) · [Plot](phase_plot.py)
+
+[Proof](phase-proof.md) uses the temporal minimum of 33G and the unitary discrimination formula in Becker et al. Theorem 1. [Checks](phase-check.md), [lattice convergence](phase-sheet.csv), [Fock cutoff](phase-oscillator.csv), [causal resonator](phase-resonance.csv), [multiple harmonics](phase-two.csv). [Detection design](phase-test.csv) needs 10,911 gates at .0001 adverse bias and .01 risk. Next optimize a binary matched reading.
+
+Run phase.py and phase_plot.py as in [Replay](#replay). Independent Fourier, displacement and matrix calculations, absolute tolerance $10^{-9}$ on exact comparisons. Thirty tables and five figures replayed byte for byte.
