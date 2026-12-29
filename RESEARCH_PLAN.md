@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 35U.** Screen the extension from a single occupied input to two independently occupied inputs. Determine what repeated tapping, fixed totals, reversibility of the mixing device and operational equivalence of ensembles can force about two-particle interference. Compare independent classical allocations, exchange statistics, and the first larger case where a proposed inference fails. State what new premise any success costs.
+**Current assignment — Note 35V.** Screen whether randomizing phases in a divided single-input preparation makes it operationally equivalent to mixing the sharply occupied inputs. Use the classical wave map and the earlier one-input split rule. Test the missing three-port direction first, derive any general implication, and seek the least extra information needed or a counterexample with residual labels.
 
 ## Current assessment
 
@@ -278,8 +278,9 @@
 | [35R](OutcomeGeometry/retap.md) | Can splitting a second time force whole payments and their destination? | Yes given conditional blank responses, route equivalence and additive energy. Twice the upper count bound in settings suffices. The test can be poorly conditioned. |
 | [35S](OutcomeGeometry/order.md) | Do ordered quiet rates and route equivalence already force equal payments? | At one frequency, recursive division turns strictly ordered rates into equally spaced energies. All multiples with a shared response force one action. Bounded sets leave gaps. |
 | [35T](OutcomeGeometry/compare.md) | Do the time drawing and energy steps agree? | The initial probability slope at the difference port checks a common action with calibrated losses. Matching every delay still permits 50% versus 100% at full strength. |
-| [35U](#from-a-wave-to-a-detector-record) | Can the same splitting rule predict what happens when both inputs carry light? | Next |
-| [35V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [35U](OutcomeGeometry/reverse.md) | Can the same splitting rule predict what happens when both inputs carry light? | With reciprocal transitions and random removal consistency it fixes every binary distribution. Joint correlations escape at three ports. |
+| [35V](#from-a-wave-to-a-detector-record) | Can scrambling phases explain the joint probabilities missing at three ports? | Next |
+| [35W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -954,7 +955,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 35T.** The sheet explains the division by angular frequency. Ordinary Fourier spectroscopy is shorter for calculating the measured slope. The count response requires independent calibration. The minimum alone has not gained predictive power over quantum theory.
 
-**Next assignment, 35U.** Screen the extension from a single occupied input to two independently occupied inputs. Determine what repeated tapping, fixed totals, reversibility of the mixing device and operational equivalence of ensembles can force about two-particle interference. Compare independent classical allocations, exchange statistics, and the first larger case where a proposed inference fails. State what new premise any success costs.
+**Two hundred and eighth decision, 29 December 2026.** [35U](OutcomeGeometry/reverse.md) recovers known bosonic single-port histograms at all input numbers from consistent removal and reciprocal all-to-one transitions. Full reciprocity, uniform occupation preservation and all lower levels still leave joint alternatives at three ports with three units and four ports with two.
+
+**Simplicity check after 35U.** Two photons need only a short reversal argument. Reciprocity across occupation lists is a strong physical premise and the proof still relies on repeatable preparations. The usual quantum amplitude rule is more predictive at three ports.
+
+**Next assignment, 35V.** Screen whether randomizing phases in a divided single-input preparation makes it operationally equivalent to mixing the sharply occupied inputs. Use the classical wave map and the earlier one-input split rule. Test the missing three-port direction first, derive any general implication, and seek the least extra information needed or a counterexample with residual labels.
 
 ## Define what light could minimize
 
@@ -1569,6 +1574,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[35S · Recheck the smaller pulses](OutcomeGeometry/order.md)** Repeated splitting can turn an ordered response into equal payments. Comparing multiples across colors can force a common action scale. The comparison needs a reproducible relation between energy and the monitor.
 
 **[35T · Compare the drawing with the deposits](OutcomeGeometry/compare.md)** The rise in detection probability at a weak tap can measure the sheet action in common units. It cannot distinguish four sources with very different outcomes at full strength.
+
+**[35U · Reverse the preparation](OutcomeGeometry/reverse.md)** With two outputs the reversed experiment and deleting one unit fix the joint distribution. Add a third output and even complete single-detector histograms can miss a change.
 
 ## Decide what survives
 

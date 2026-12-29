@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · How much arrives and where?](OutcomeGeometry/action.md)** · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Compare the drawing with the deposits](OutcomeGeometry/compare.md) The rise in detection probability at a weak tap can measure the sheet action in common units. It cannot distinguish four sources with very different outcomes at full strength.
+**Current finding** · [Reverse the preparation](OutcomeGeometry/reverse.md) With two outputs the reversed experiment and deleting one unit fix the joint distribution. Add a third output and even complete single-detector histograms can miss a change.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -28,6 +28,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [35R · Can splitting a second time force whole payments and their destination?](OutcomeGeometry/retap.md) | Yes given conditional blank responses, route equivalence and additive energy. Twice the upper count bound in settings suffices. The test can be poorly conditioned. |
 | [35S · Do ordered quiet rates and route equivalence already force equal payments?](OutcomeGeometry/order.md) | At one frequency, recursive division turns strictly ordered rates into equally spaced energies. All multiples with a shared response force one action. Bounded sets leave gaps. |
 | [35T · Do the time drawing and energy steps agree?](OutcomeGeometry/compare.md) | The initial probability slope at the difference port checks a common action with calibrated losses. Matching every delay still permits 50% versus 100% at full strength. |
+| [35U · Can the same splitting rule predict what happens when both inputs carry light?](OutcomeGeometry/reverse.md) | With reciprocal transitions and random removal consistency it fixes every binary distribution. Joint correlations escape at three ports. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

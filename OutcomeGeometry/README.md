@@ -176,3 +176,11 @@ Run order.py and order_plot.py with weak.py available as in [Replay](#replay). E
 [Proof](compare-proof.md) uses existing Fourier spectroscopy, including Eq. 2 in the screen. [Controls](compare-controls.csv) break the inference by a shared threshold. Loss can exactly imitate a different step. [Finite-tap design](compare-test.csv) requires a third factorial moment bound, 39,240 launches, .02 slope bias and .01 risk. Next test two occupied inputs.
 
 Run compare.py and compare_plot.py with weak.py available as in [Replay](#replay). [Harmonic solver](compare-sheet.csv) within $10^{-4}$ relative error, [occupation support](compare-cutoff.csv) to $10^{-9}$ absolute error and separate [tap refinement](compare-steps.csv).
+
+## 35U · Can the same splitting rule predict what happens when both inputs carry light?
+
+29 December 2026 UTC · [Source f565c90](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f565c907465e9b8d15d88784c66674e5946e0d55) · [Frozen comparison f651d94](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f651d942fcec80426d32f41c63a23aaf24c0ac0b) · [Closest result and search log](reverse-protocol.md) · [Finding, derivation and test](reverse.md) · [Data](reverse-data.csv) · [Solver](reverse.py) · [Plot](reverse_plot.py)
+
+[Proof](reverse-proof.md) contrasts Karczewski et al. Eq. 6, PRA 100 Eq. 14 and the quantum factorial moments. [Binary failure](reverse-binary.csv), [three-port](reverse-joint3.csv) and [four-port](reverse-joint4.csv) comparisons. [Joint design](reverse-check.md) requires [1,774 launches](reverse-test.csv), .002 bias and .01 risk. Next compare phase-randomized preparations.
+
+Run reverse.py and reverse_plot.py as in [Replay](#replay). Number-state propagation through eight units, exact small permanents, probability tolerance $10^{-9}$.

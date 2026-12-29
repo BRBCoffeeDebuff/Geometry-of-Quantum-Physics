@@ -805,6 +805,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Subtract a delayed copy and tap the difference](OutcomeGeometry/compare.md). The rise in detection probability at very weak coupling measures the minimum action in units of a common step, under a calibrated readout. The same slope can go with a full detection probability of one or one half.
 
+## 128. Reverse the preparation
+
+[Reverse the preparation](OutcomeGeometry/reverse.md). Two photons arriving separately go together at an ideal balanced device if each whole transition is as likely as its reverse. With three outputs, even every individual histogram can hide a change in the joint readings.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
