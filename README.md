@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · How much arrives and where?](OutcomeGeometry/action.md)** · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Reverse the preparation](OutcomeGeometry/reverse.md) With two outputs the reversed experiment and deleting one unit fix the joint distribution. Add a third output and even complete single-detector histograms can miss a change.
+**Current finding** · [Scramble a phase](OutcomeGeometry/scramble.md) Comparing a divided pulse with a mixture of definite inputs can fix the joint statistics. An unequal 78.87/21.13 division best exposes the three-port failure.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -29,6 +29,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [35S · Do ordered quiet rates and route equivalence already force equal payments?](OutcomeGeometry/order.md) | At one frequency, recursive division turns strictly ordered rates into equally spaced energies. All multiples with a shared response force one action. Bounded sets leave gaps. |
 | [35T · Do the time drawing and energy steps agree?](OutcomeGeometry/compare.md) | The initial probability slope at the difference port checks a common action with calibrated losses. Matching every delay still permits 50% versus 100% at full strength. |
 | [35U · Can the same splitting rule predict what happens when both inputs carry light?](OutcomeGeometry/reverse.md) | With reciprocal transitions and random removal consistency it fixes every binary distribution. Joint correlations escape at three ports. |
+| [35V · Can scrambling phases explain the joint probabilities missing at three ports?](OutcomeGeometry/scramble.md) | Yes given equivalence to a mixture of sharp occupations. One additional unequal split suffices for the missing three-port direction. The full family gives ordinary boson counting. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

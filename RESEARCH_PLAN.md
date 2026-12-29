@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 35V.** Screen whether randomizing phases in a divided single-input preparation makes it operationally equivalent to mixing the sharply occupied inputs. Use the classical wave map and the earlier one-input split rule. Test the missing three-port direction first, derive any general implication, and seek the least extra information needed or a counterexample with residual labels.
+**Current assignment — Note 35W.** Screen whether geometry of the transition probabilities alone can replace assumed equivalence of phase-scrambled ensembles. Use single-input tests with arbitrary reversible mode changes. Check positive Gram matrices or negative type for the squared distances between preparations. Try to bound the missing joint law without assuming tomography or quantum states, and find a finite failure test.
 
 ## Current assessment
 
@@ -279,8 +279,9 @@
 | [35S](OutcomeGeometry/order.md) | Do ordered quiet rates and route equivalence already force equal payments? | At one frequency, recursive division turns strictly ordered rates into equally spaced energies. All multiples with a shared response force one action. Bounded sets leave gaps. |
 | [35T](OutcomeGeometry/compare.md) | Do the time drawing and energy steps agree? | The initial probability slope at the difference port checks a common action with calibrated losses. Matching every delay still permits 50% versus 100% at full strength. |
 | [35U](OutcomeGeometry/reverse.md) | Can the same splitting rule predict what happens when both inputs carry light? | With reciprocal transitions and random removal consistency it fixes every binary distribution. Joint correlations escape at three ports. |
-| [35V](#from-a-wave-to-a-detector-record) | Can scrambling phases explain the joint probabilities missing at three ports? | Next |
-| [35W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [35V](OutcomeGeometry/scramble.md) | Can scrambling phases explain the joint probabilities missing at three ports? | Yes given equivalence to a mixture of sharp occupations. One additional unequal split suffices for the missing three-port direction. The full family gives ordinary boson counting. |
+| [35W](#from-a-wave-to-a-detector-record) | Can a distance condition supply the missing connection between phase and joint outcomes? | Next |
+| [35X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -959,7 +960,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 35U.** Two photons need only a short reversal argument. Reciprocity across occupation lists is a strong physical premise and the proof still relies on repeatable preparations. The usual quantum amplitude rule is more predictive at three ports.
 
-**Next assignment, 35V.** Screen whether randomizing phases in a divided single-input preparation makes it operationally equivalent to mixing the sharply occupied inputs. Use the classical wave map and the earlier one-input split rule. Test the missing three-port direction first, derive any general implication, and seek the least extra information needed or a counterexample with residual labels.
+**Two hundred and ninth decision, 29 December 2026.** [35V](OutcomeGeometry/scramble.md) uses a known phase mixture idea on a fixed total. After the earlier deletion and reciprocity tests, the remaining linear dimension gives the minimum number of independent power vectors. A fixed input can be left dark. A hidden distinguishing label breaks equivalence.
+
+**Simplicity check after 35V.** For two units the mean wave calculation is short and explanatory. For many, the phase mixture derivation requires a separate assumption about indistinguishable preparations. Quantum mechanics already gives that equivalence and the complex amplitudes for other measurements.
+
+**Next assignment, 35W.** Screen whether geometry of the transition probabilities alone can replace assumed equivalence of phase-scrambled ensembles. Use single-input tests with arbitrary reversible mode changes. Check positive Gram matrices or negative type for the squared distances between preparations. Try to bound the missing joint law without assuming tomography or quantum states, and find a finite failure test.
 
 ## Define what light could minimize
 
@@ -1576,6 +1581,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[35T · Compare the drawing with the deposits](OutcomeGeometry/compare.md)** The rise in detection probability at a weak tap can measure the sheet action in common units. It cannot distinguish four sources with very different outcomes at full strength.
 
 **[35U · Reverse the preparation](OutcomeGeometry/reverse.md)** With two outputs the reversed experiment and deleting one unit fix the joint distribution. Add a third output and even complete single-detector histograms can miss a change.
+
+**[35V · Scramble a phase](OutcomeGeometry/scramble.md)** Comparing a divided pulse with a mixture of definite inputs can fix the joint statistics. An unequal 78.87/21.13 division best exposes the three-port failure.
 
 ## Decide what survives
 

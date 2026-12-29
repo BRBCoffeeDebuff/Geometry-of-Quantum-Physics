@@ -809,6 +809,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Reverse the preparation](OutcomeGeometry/reverse.md). Two photons arriving separately go together at an ideal balanced device if each whole transition is as likely as its reverse. With three outputs, even every individual histogram can hide a change in the joint readings.
 
+## 129. Scramble a phase
+
+[Scramble a relative phase](OutcomeGeometry/scramble.md). Three definite input occupations mixed in known proportions can reproduce averaging a divided pulse over phases. With this extra equivalence, ordinary two-photon coalescence follows from one quarter minus one quarter. The full version recovers the usual many-particle counting law.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

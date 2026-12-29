@@ -184,3 +184,11 @@ Run compare.py and compare_plot.py with weak.py available as in [Replay](#replay
 [Proof](reverse-proof.md) contrasts Karczewski et al. Eq. 6, PRA 100 Eq. 14 and the quantum factorial moments. [Binary failure](reverse-binary.csv), [three-port](reverse-joint3.csv) and [four-port](reverse-joint4.csv) comparisons. [Joint design](reverse-check.md) requires [1,774 launches](reverse-test.csv), .002 bias and .01 risk. Next compare phase-randomized preparations.
 
 Run reverse.py and reverse_plot.py as in [Replay](#replay). Number-state propagation through eight units, exact small permanents, probability tolerance $10^{-9}$.
+
+## 35V · Can scrambling phases explain the joint probabilities missing at three ports?
+
+29 December 2026 UTC · [Source 709456e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/709456eb1df29a4bedb83283ba1fa6b1457b4fa3) · [Frozen comparison 025d944](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/025d944f58e623e30f4cc35ea552bff54251ba87) · [Closest result and search log](scramble-protocol.md) · [Finding, derivation and test](scramble.md) · [Data](scramble-data.csv) · [Solver](scramble.py) · [Plot](scramble_plot.py)
+
+[Proof](scramble-proof.md) uses the established mixture equations and phase quadrature. [Rank](scramble-rank.csv), [phase](scramble-phases.csv), [power-grid](scramble-grid.csv) and [hidden-label](scramble-label.csv) controls. [Design](scramble-check.md) requires [60,960 launches in each group](scramble-test.csv), .002 bias in each and .01 directional risk. Next test a geometric alternative to assuming preparation equivalence.
+
+Run scramble.py and scramble_plot.py with reverse.py available as in [Replay](#replay). Independent wave and number calculations agree within $10^{-9}$.
