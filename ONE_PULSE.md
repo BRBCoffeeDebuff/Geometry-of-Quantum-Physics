@@ -1425,6 +1425,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A traveling wave that breaks the angle rule](OpticalStates/lastterm.md) · A small correction to the last pulse coefficient makes the three weaker orbital moves equally strong. The four-pair obstruction therefore occurs for a single traveling density wave.
 
+## 283. Same spectrum, different preparation costs
+
+[Same spectrum, different preparation costs](OpticalStates/twinpower.md) · A spectrometer cannot separate two pulses that cost different amounts of interaction. One additional mode comparison does the job for three pulse shapes.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
