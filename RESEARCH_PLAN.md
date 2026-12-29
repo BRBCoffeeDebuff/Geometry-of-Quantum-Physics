@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 35X.** Screen whether the Gaussian similarities of time histories can supply the fixed-number probability geometry. Phase average a calibrated family of pulses, compare its mean similarities with the probabilities of an otherwise unspecified complete list of distinct records, and test whether any equality between the two forces a Poisson ladder. Separate geometric labels from energy measurements.
+**Current assignment — Note 35Y.** Screen whether the agreement hypothesis can follow from independent detector properties. Keep the Gaussian wave comparison. Try phase invariance of the matched label tests, accessibility of the sharp preparations by wave probes, and normalization without assuming diagonal purity equality. Look for hidden record refinements and a finite counterexample first. Require a physical test of any replacement premise and bound what finite brightness data can establish about the first labels.
 
 ## Current assessment
 
@@ -281,8 +281,9 @@
 | [35U](OutcomeGeometry/reverse.md) | Can the same splitting rule predict what happens when both inputs carry light? | With reciprocal transitions and random removal consistency it fixes every binary distribution. Joint correlations escape at three ports. |
 | [35V](OutcomeGeometry/scramble.md) | Can scrambling phases explain the joint probabilities missing at three ports? | Yes given equivalence to a mixture of sharp occupations. One additional unequal split suffices for the missing three-port direction. The full family gives ordinary boson counting. |
 | [35W](OutcomeGeometry/gram.md) | Can a distance condition supply the missing link between phase and joint outcomes? | A common Euclidean map of matched probabilities forces the phase equivalence with calibrated one-input trials. Every triangle can pass while the map fails. |
-| [35X](#from-a-wave-to-a-detector-record) | Can the wave-history distance generate the geometry of individual records? | Next |
-| [35Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [35X](OutcomeGeometry/labels.md) | Can the wave-history distance generate the geometry of individual records? | Gaussian wave comparisons and a saturated record agreement test force Poisson labels. A shared geometry then gives ordinary passive optical counting. Energy needs calibration. |
+| [35Y](#from-a-wave-to-a-detector-record) | Can an ordinary property of the receiver explain why record agreement retains the wave comparison? | Next |
+| [35Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -969,7 +970,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 35W.** The centroid argument is shorter than occupation tomography for the equality step. A common Euclidean fit already constrains joint probabilities. No physical law tying this map to the minimum on wave histories has yet been established.
 
-**Next assignment, 35X.** Screen whether the Gaussian similarities of time histories can supply the fixed-number probability geometry. Phase average a calibrated family of pulses, compare its mean similarities with the probabilities of an otherwise unspecified complete list of distinct records, and test whether any equality between the two forces a Poisson ladder. Separate geometric labels from energy measurements.
+**Two hundred and eleventh decision, 29 December 2026.** [35X](OutcomeGeometry/labels.md) compares the known phase-averaged purity with the probability of identical records. Pairwise agreement alone forces a Poisson numbering by a limit at low brightness. A common probability Gram condition reduces calibration to a diagonal sequence and yields all sharp occupation transitions. Definite energy and calibrated means are separate.
+
+**Simplicity check after 35X.** The wave and label pictures now join conditionally. Symbols need no value initially. However the hypothesis of matching rates over an infinite sequence with calibrated phase averaging is substantial. Ordinary quantum optics derives that agreement as well as the counting law. There is no simplification yet for predicting general experiments.
+
+**Next assignment, 35Y.** Screen whether the agreement hypothesis can follow from independent detector properties. Keep the Gaussian wave comparison. Try phase invariance of the matched label tests, accessibility of the sharp preparations by wave probes, and normalization without assuming diagonal purity equality. Look for hidden record refinements and a finite counterexample first. Require a physical test of any replacement premise and bound what finite brightness data can establish about the first labels.
 
 ## Define what light could minimize
 
@@ -1590,6 +1595,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[35V · Scramble a phase](OutcomeGeometry/scramble.md)** Comparing a divided pulse with a mixture of definite inputs can fix the joint statistics. An unequal 78.87/21.13 division best exposes the three-port failure.
 
 **[35W · Balance two ensembles](OutcomeGeometry/gram.md)** A common Euclidean map of matched tests recovers many-input counting under single-source assumptions. Every triangle can fit even when the whole map fails.
+
+**[35X · Give detector symbols numbers](OutcomeGeometry/labels.md)** Gaussian wave matching and an agreement condition force the Poisson numbering of unnumbered records. A shared geometry recovers ordinary optical counting. The action constant and actual occurrence of a record remain inputs.
 
 ## Decide what survives
 

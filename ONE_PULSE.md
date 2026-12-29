@@ -817,6 +817,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Compare two balance points](OutcomeGeometry/gram.md). Draw each preparation as a point with distance given by the square root of one minus a matched probability. The sharp and phase-scrambled ensembles have equal balance points if one map works for all the preparations. Every separate triangle can fit even though the full map is impossible.
 
+## 131. Give detector symbols numbers
+
+[Give the detector symbols numbers](OutcomeGeometry/labels.md). When independent readings agree as often as independent phase-randomized waves pass each other's matched tests, the low-brightness comparisons can identify record labels with whole numbers. A common map of the tests then gives the standard probabilities for passive optics. A label gets a definite energy only under additional measurement assumptions.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

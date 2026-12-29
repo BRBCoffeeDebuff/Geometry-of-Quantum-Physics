@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · How much arrives and where?](OutcomeGeometry/action.md)** · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Balance two ensembles](OutcomeGeometry/gram.md) A common Euclidean map of matched tests recovers many-input counting under single-source assumptions. Every triangle can fit even when the whole map fails.
+**Current finding** · [Give detector symbols numbers](OutcomeGeometry/labels.md) Gaussian wave matching and an agreement condition force the Poisson numbering of unnumbered records. A shared geometry recovers ordinary optical counting. The action constant and actual occurrence of a record remain inputs.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -31,6 +31,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [35U · Can the same splitting rule predict what happens when both inputs carry light?](OutcomeGeometry/reverse.md) | With reciprocal transitions and random removal consistency it fixes every binary distribution. Joint correlations escape at three ports. |
 | [35V · Can scrambling phases explain the joint probabilities missing at three ports?](OutcomeGeometry/scramble.md) | Yes given equivalence to a mixture of sharp occupations. One additional unequal split suffices for the missing three-port direction. The full family gives ordinary boson counting. |
 | [35W · Can a distance condition supply the missing link between phase and joint outcomes?](OutcomeGeometry/gram.md) | A common Euclidean map of matched probabilities forces the phase equivalence with calibrated one-input trials. Every triangle can pass while the map fails. |
+| [35X · Can the wave-history distance generate the geometry of individual records?](OutcomeGeometry/labels.md) | Gaussian wave comparisons and a saturated record agreement test force Poisson labels. A shared geometry then gives ordinary passive optical counting. Energy needs calibration. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

@@ -200,3 +200,11 @@ Run scramble.py and scramble_plot.py with reverse.py available as in [Replay](#r
 [Proof](gram-proof.md) combines the classical Euclidean criterion, Gretton et al. Lemma 6 and calibrated wave comparisons. [Checks](gram-check.md), [24 labels](gram-pairs.csv), [weights](gram-weights.csv) and [quadratic comparison](gram-line.csv). [Test](gram-test.csv) needs over 10 billion launches at .01 directional risk under severe bias control. Prefer the narrower joint observation for that particular rival. Next relate this distance to the time sheet.
 
 Run gram.py and gram_plot.py with reverse.py and scramble.py available as in [Replay](#replay). Independent creation amplitudes and eigenvalue checks, $10^{-9}$ tolerance.
+
+## 35X · Can the wave-history distance generate the geometry of individual records?
+
+29 December 2026 UTC · [Source 02b454b](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/02b454b40e582cf6b314352212b81ee76da202d4) · [Frozen comparison 3a96983](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3a9698376fd1807e19255999da34cc3eb030de75) · [Closest result and search log](labels-protocol.md) · [Finding, derivation and test](labels.md) · [Data](labels-data.csv) · [Solver](labels.py) · [Plot](labels_plot.py)
+
+[Proof](labels-proof.md) starts from the known phase-averaged Bessel formula of Allevi et al. Eqs. 1–4. Independent low-brightness comparisons identify a fixed labeling. [Balanced false pass](labels-mix.csv), [restricted positive range](labels-away.csv), [binary imitation](labels-binary.csv), [high levels](labels-low.csv) and [rotated bases](labels-rotation.csv). [Design](labels-check.md) uses [21,099 pairs](labels-test.csv), .002 bias and .01 risk. Next test the physical need for saturation.
+
+Run labels.py and labels_plot.py with reverse.py, ramp.py and weak.py available as in [Replay](#replay). Separate [cutoff](labels-cutoff.csv) and [phase quadrature](labels-angles.csv) checks to $10^{-9}$. All studies through 35X reproduced 145 tables and 24 figures byte for byte.
