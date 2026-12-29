@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 34L.** Screen null monitoring, attenuation, Laplace inversion and statistical reconstructions of quantum probabilities. Can conditional harmonic smoothing and independent wave-energy calibration determine the released energy probabilities without assuming the spectral probability rule? Isolate where detector response enters, give an alternative law and a finite test.
+**Current assignment — Note 34M.** Screen probability reconstructions using compatible filter order, sequential composition and calibrated branch amplitudes. Can a reversible two-output splitter and nondisturbance of compatible sharp records determine the survival rule and the squared probabilities, including in two dimensions, without an assumed mean function? Break one premise at a time.
 
 ## Current assessment
 
@@ -243,8 +243,9 @@
 | [34I](RayGeometry/tones.md) | Can one clock separate every color? | Exact nonresonance resolves the prepared family. One fast unit can otherwise hide among two slow ones. |
 | [34J](RayGeometry/budget.md) | Can two energy minima fix a pulse overlap? | Yes with an operator energy bound and one clock. This works for continuous frequencies. |
 | [34K](RayGeometry/probe.md) | Can a stability test justify the channel bound? | A family of exchange probes gives an equivalent condition. Independent probes alone miss a joint failure. |
-| [34L](#from-a-wave-to-a-detector-record) | Can silence and smoothing determine a probability law? | Next |
-| [34M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [34L](RayGeometry/quiet.md) | Do silent transmissions fix the energy histogram? | A conditional mean curve and a joint filter law suffice. Finite checks leave exact ambiguity. |
+| [34M](#from-a-wave-to-a-detector-record) | Can we derive the filter law from the order of measurements? | Next |
+| [34N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -779,7 +780,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 34K.** The exchange probe supplies an operational failure condition. A proof of the entire budget would still require unrestricted probes. This is no shorter route to a fundamental law. The next study tests whether the observed probability rule needs to be supplied independently.
 
-**Next assignment, 34L.** Screen null monitoring, attenuation, Laplace inversion and statistical reconstructions of quantum probabilities. Can conditional harmonic smoothing and independent wave-energy calibration determine the released energy probabilities without assuming the spectral probability rule? Isolate where detector response enters, give an alternative law and a finite test.
+**One hundred and seventy-third decision, 29 December 2026.** [34L](RayGeometry/quiet.md) recovers energy probabilities from conditional mean readings and calibrated exponential selection. This transfers assumptions to the instrument. Even joint mean and silence at any finite list can be fooled.
+
+**Simplicity check after 34L.** The derivative of the silence curve is an economical explanation of the filter experiment. Supplying every conditional mean can encode the very probability rule being sought. Keep this as a consistency check and test the instrument assumptions directly.
+
+**Next assignment, 34M.** Screen probability reconstructions using compatible filter order, sequential composition and calibrated branch amplitudes. Can a reversible two-output splitter and nondisturbance of compatible sharp records determine the survival rule and the squared probabilities, including in two dimensions, without an assumed mean function? Break one premise at a time.
 
 ## Define what light could minimize
 
@@ -1324,6 +1329,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[34J · Energy and the boundary](RayGeometry/budget.md)** relates two minimum costs to the harmonic sheet for the difference of two pulses without requiring nonresonant frequencies or assuming a kernel.
 
 **[34K · A small exchange probe](RayGeometry/probe.md)** can uncover a failure of the energy bound even when classical forces and individual probes pass. The energy gained by lowering the reference level cannot be harvested without further work.
+
+**[34L · Silent filters](RayGeometry/quiet.md)** recovers one energy law from a family of selective means and a specified instrument. No finite menu determines an unrestricted histogram.
 
 ## Decide what survives
 

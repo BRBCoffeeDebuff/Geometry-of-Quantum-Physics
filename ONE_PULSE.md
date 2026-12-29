@@ -665,6 +665,10 @@ Slide a pulse by one time unit, subtract the two drawings and integrate along th
 
 A classical force can miss the extra energy channel. [Couple a small probe](RayGeometry/probe.md) that can remember what was left behind. The two sources with identical equilibrium curves now give opposite signs for a measured level relative to the empty system. The interaction changes the energy. Turning it off again costs work.
 
+## 93. Keep a record of silence
+
+Tap the wave and measure the energy that passes through. If the tap is quiet, large energies can be underrepresented. The [mean in this group](RayGeometry/quiet.md) tells us how fast the chance of silence changes as we increase the tap. With a specified filter rule the whole mean curve fixes the histogram. Two different histograms can still agree at every setting on a finite checklist.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
