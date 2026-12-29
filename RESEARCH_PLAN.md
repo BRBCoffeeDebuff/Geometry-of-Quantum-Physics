@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 36I.** Screen what a fixed apparatus must emit when asked to retime unknown waves. Compare newly prepared coherent histories with a deterministic device reproducing just their first moments. Test a vacuum noise floor against spontaneous radiation from frequency mixing and identify any quantum assumptions imported.
+**Current assignment — Note 36J.** Screen whether near equality at the vacuum mean minimum certifies the output state and its click law, without assuming Gaussian dynamics. Try a single squeezed mode, imperfect gain, hidden sectors, and the cost of finite calibration. Distinguish state certification from process identification.
 
 ## Current assessment
 
@@ -292,8 +292,9 @@
 | [36F](OpticalStates/match.md) | Which preparation is best when only one binary match is read? | Exact constants differ for a coherent wave and a product of empty and single-excitation superpositions. The latter is optimal when charging only sent energy. |
 | [36G](OpticalStates/bypass.md) | Can selective use of a bypass make a reference affordable? | Random use of balanced paths gives the optimum when each frequency loses its phase separately. A common time shift allows a cheaper example. |
 | [36H](OpticalStates/clock.md) | Does the time boundary select the action distance used in matching? | Independent balanced comparisons plus time shifts and one disk symmetry fix the action law up to scale. General clock changes fail. |
-| [36I](#from-a-wave-to-a-detector-record) | Can a device physically implement a general clock change without emitting into vacuum? | Next |
-| [36J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [36I](OpticalStates/emission.md) | Can a device physically implement a general clock change without emitting into vacuum? | A frequency reversal forces a mean cost on vacuum in quantum mechanics. Rare gain breaks a universal click-rate inference. |
+| [36J](#from-a-wave-to-a-detector-record) | Can approaching the least emission fix the record distribution? | Next |
+| [36K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1024,7 +1025,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 36H.** The same disk now explains a distance and identifies a symmetry sufficient to select it. The symmetry is an added premise. The empty fraction is immediate from conventional coherent counting, which still needs the detector response.
 
-**Next assignment, 36I.** Screen what a fixed apparatus must emit when asked to retime unknown waves. Compare newly prepared coherent histories with a deterministic device reproducing just their first moments. Test a vacuum noise floor against spontaneous radiation from frequency mixing and identify any quantum assumptions imported.
+**Two hundred and twenty-second decision, 29 December 2026.** [36I](OpticalStates/emission.md) uses established amplifier and moving-cavity results to relate the measured cost of two real shapes to spontaneous number. Every smooth non-disk clock needs positive mean emission. A countable mixture can match the entire field response and hardly ever light up. A one-excitation calibration gives a finite repair.
+
+**Simplicity check after 36I.** The two real histories make a familiar quantum effect easier to diagnose. Conventional frequency conversion already predicts it. The geometric argument borrows quantum field kinematics and does not determine which individual gate lights.
+
+**Next assignment, 36J.** Screen whether near equality at the vacuum mean minimum certifies the output state and its click law, without assuming Gaussian dynamics. Try a single squeezed mode, imperfect gain, hidden sectors, and the cost of finite calibration. Distinguish state certification from process identification.
 
 ## Define what light could minimize
 
@@ -1667,6 +1672,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[36G · Tell one clock from many phase references](OpticalStates/bypass.md)** A common time shift preserves interference between different harmonic patterns of equal energy. A concrete example uses that distinction to lower the optical energy needed for a comparison.
 
 **[36H · Use one clock change to weigh every harmonic](OpticalStates/clock.md)** A balanced mixer forces a squared distance. Time shifts and a single disk symmetry fix it to the minimum action, up to calibration. An ordinary ripple in the clock breaks that symmetry.
+
+**[36I · Change the clock with the source switched off](OpticalStates/emission.md)** A time distortion that mixes opposite phase rotations costs photons even with empty input in a quantum device. Equal field responses can conceal rare, arbitrarily bright bursts.
 
 ## Decide what survives
 

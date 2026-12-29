@@ -80,3 +80,11 @@ Run bypass.py and bypass_plot.py as in [Replay](#replay). Finite occupation enum
 [Derivation](clock-proof.md) uses parallelogram polarization and coefficient comparison in the setting of Arazy and Fisher, Theorem 1. [Check](clock-check.md), [mesh](clock-mesh.csv), [band limits](clock-cutoff.csv), [broken controls](clock-control.csv), [conditioning](clock-cross.csv). [Primary classification](clock-test.csv) needs 155 launches at .002 bias and .01 directional risk. The source link in the frozen protocol had a mistyped hash suffix, corrected with the results. Next distinguish re-preparation from a single physical operation.
 
 Run clock.py and clock_plot.py as in [Replay](#replay). Spectral identities within $10^{-9}$ absolute error. Separate lattice bias. Forty-six tables and eight figures replayed byte for byte.
+
+## 36I · Can a device physically implement a general clock change without emitting into vacuum?
+
+29 December 2026 UTC · [Source 3d532f4](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3d532f49b8578a56ca6dad128815eab8a2b89c23) · [Frozen comparison a13770e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a13770e310f9d8386d4501c253d3556e1a76d685) · [Closest result and search log](emission-protocol.md) · [Finding, derivation and test](emission.md) · [Data](emission-data.csv) · [Solver](emission.py) · [Plot](emission_plot.py)
+
+[Proof](emission-proof.md) uses the negative-frequency integral of Dodonov Eqs. 22–25 and projection in Kouznetsov et al. Eqs. 5, 8–9. [Instrument](emission-check.md), [frequency and time grids](emission-mesh.csv), [modes](emission-modes.csv), [rare operation](emission-rare.csv), [separate one-mode solution](emission-verify.csv). [Gate test](emission-test.csv) uses 9,845 launches at .002 bias and .01 directional risk. Next examine saturation.
+
+Run emission.py and emission_plot.py as in [Replay](#replay). Absolute tolerances $10^{-8}$ on converged tests. Fifty-two tables and nine figures replayed byte for byte.

@@ -861,6 +861,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Change the rate of the clock](OpticalStates/clock.md). A particular distortion of a wave more than doubles its energy while preserving the minimum action. If matching both mixed signals together and this one distortion preserve success, every harmonic gets its action weight. Other clock changes can destroy the match.
 
+## 142. Change the clock with the source switched off
+
+[Switch off the light but leave the clock running](OpticalStates/emission.md). A driven quantum apparatus can emit in pairs even on vacuum. Two simple waveform distortions tell us a lower bound on the mean. Rare high gain can put much more light into much fewer launches, so the mean alone gives no click frequency.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
