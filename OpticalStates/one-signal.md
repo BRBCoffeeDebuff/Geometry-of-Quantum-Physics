@@ -4,6 +4,8 @@
 
 **A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 42B in brief.
 
+For the distinction between a pulse shape and an amount of light, see [What can a recording of light tell us?](shape-and-number.md).
+
 For the recent source results, [Which distance does a wave minimize?](which-distance.md) compares the boundary calculation, the nearest state and the fastest preparation.
 
 ## The shortest way to see the difference

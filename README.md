@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Why a moving clock can expose a hidden pair](OpticalStates/randtime.md) Randomizing the actual gate can remove an exact ambiguity. The calibrated broadband test remains simpler for these sources.
 
+[What can a recording of light tell us?](OpticalStates/shape-and-number.md) explains why a complete geometric image of one-particle coherence can still hide photon pairs.
+
 [Which distance does a wave minimize?](OpticalStates/which-distance.md) follows one example from the boundary description to the fastest available preparation and the fourth pair that breaks the simple rule.
 
 ### What the geometry explains so far

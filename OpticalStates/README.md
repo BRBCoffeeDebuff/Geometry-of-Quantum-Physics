@@ -12,6 +12,8 @@
 
 A wave is a useful probe. There can be other preparations that look very different from waves. Which probability rules can they have if they work in the same optical circuits?
 
+[What can a recording of light tell us?](shape-and-number.md) connects Notes 41T–42B from phase and preparation to the hidden photon pair and the two-detector comparison.
+
 [Which distance does a wave minimize?](which-distance.md) summarizes Notes 41L–41S, their experimental limits and the assumptions still needed.
 
 ## Replay
