@@ -1045,6 +1045,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Bring both readings to zero at the deadline](OpticalStates/partner.md). A quadratic field and a later companion can attain the bound with finite energy. Exact matching takes unlimited time. A short ending that returns each field integral to zero avoids the divergence of abrupt truncation.
 
+## 188. A distance that fails as a detector probability
+
+[Give the detector a deadline](OpticalStates/blank.md). If doubling every pulse duration at fixed action leaves its output probability unchanged and future signals have no influence, a fixed detector in this coherent model cannot distinguish any inputs. Even on four chosen phases, the proposed probability from the minimum fails the vacuum test.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

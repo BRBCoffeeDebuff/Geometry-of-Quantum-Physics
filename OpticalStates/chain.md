@@ -24,9 +24,15 @@ There is also a real-time way to get the whole distance. [Slide the cut along th
 
 **A simpler alternative is to measure the signed area separately.** Imagine the two signals moving a pen horizontally and vertically. Keep its position from the start and add up the triangles it sweeps. This gives the full phase geometry directly. [Four separated sides of a square](gated.md) show why resetting the pen between moves loses the result. Keeping an origin forever can instead give huge partial readings even at fixed total action. A collection of fading memories with an explicit gain can give stable readings if it covers arbitrarily long times.
 
+## Does the least distance tell us whether the detector fires?
+
+Imagine stopping the clock at noon. The part of the wave we have already seen is fixed. Minimize the cost of two waves, one continuing that history and one starting at noon, with a reward for matching their phase. This [minimum](earliest.md) is the most action a receiver of the specified kind can report by noon. A [rotating memory](spiral.md) with just two visible readings attains it using the past alone. Two output numbers can hide a great deal of memory. [A finite collection of ordinary linear oscillators](poles.md) cannot meet the exact stability and area requirements with the specified readout. [A real test pulse](partner.md) can approach the minimum with a controlled finite ending.
+
+Now make a stronger guess. Suppose each additional unit of this early action multiplies the chance of a blank display by the same factor. [Four phases of one pulse](blank.md) disprove that guess for a fixed quantum detector at the chosen calibration. The two pairs of opposite signs should differ in their blank rates by at least 6.59 percentage points according to the guess. The quantum limit with the same vacuum check is 3.30 points. There are no measured data. The minimum can guide a wave comparison without being a detector probability.
+
 ## The short route from a wave to two readings
 
-**First count the silences.** Suppose the direct reading has the same distribution as the sum of independent readings on equal pieces of the wave. Under repeated subdivision an ordinary pulse behaves statistically like a Poisson number of positive payments. There can be no payment, exactly one, or several. The amount of each payment might still vary.
+**First count the silences on complete pulses.** Suppose the direct reading has the same distribution as the sum of independent readings on equal pieces of the wave. Under repeated subdivision an ordinary pulse behaves statistically like a Poisson number of positive payments. There can be no payment, exactly one, or several. The amount of each payment might still vary.
 
 Now suppose each output's silence probability is the exponential of minus its squared distance from silence, and the whole apparatus obeys the same rule. The [activity rates add](joint.md) because the output modes are orthogonal. One shared payment would count twice at the ports and only once overall. That would spoil the addition. Two separate payments in the same gate remain possible.
 
@@ -126,4 +132,4 @@ There is also a [split-meter argument](split.md) for sharp and noisy receivers i
 2. The [classical routing model](../PhaseRouting/README.md) still permits rescaling and partial transfers at finite duration. The optical reconstruction uses additional statistical and composition assumptions. The pad test also needs a calibrated relation between phase shifts and energy.
 3. The account assumes there are definite records to compare. It leaves open how one stable record forms, how matter interacts and how propagation in spacetime arises.
 
-The [next investigation](../RESEARCH_PLAN.md) asks how many memory variables a stable phase meter needs. A single running position can remember a distant past. The number of variables and the length of the memory are separate questions.
+The [next investigation](../RESEARCH_PLAN.md) asks how a detector can respond to a limited set of pulse shapes before noon and how often it must then respond to the vacuum.

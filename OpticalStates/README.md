@@ -2,6 +2,8 @@
 
 **[The current argument and its limits](chain.md)** · [Phase areas](pairing.md) · [Calibration](calibrate.md) · [Energy and destination](ports.md) · [What exits](outgoing.md) · [What is stored](local.md) · [The energy counterexample](forms.md) · [The distance picture](route.md) · [The clock sequence](isolate.md) · [The two-pass experiment](multi.md) · [Six-port experiment](rays.md) · [How the reference detector acquires numbers](../OutcomeGeometry/passive.md) · [Research plan](../RESEARCH_PLAN.md) · [Project index](../README.md)
 
+**[The blank probability fails](blank.md)** · [A finite-energy test pair](partner.md) · [The sharp early limit](earliest.md) · [Two visible readings](spiral.md) · [Limits of finite memory](poles.md)
+
 **[Four sides of a square](gated.md)** · [The timing price of a full phase](deadline.md) · [Turning simultaneous memories](mixer.md) · [A moving cut](cut.md) · [Recovering phase from separated pulses](turning.md) · [Joining two parts of the sheet](seam.md)
 
 **[Testing another wave shape](orthogonal.md)** · [What comes out after a flag](herald.md) · [Ordinary pulses and matched sources](quarter.md) · [Shared payments](joint.md) · [One exact amount](symbol.md) · [Several colors](harmonics.md) · [A fresh meter](again.md) · [Independent splitting](split.md)
@@ -454,3 +456,11 @@ Run earliest.py and earliest_plot.py as in [Replay](#replay). Deterministic iden
 [Proof](partner-proof.md), [experiment](partner-check.md), [drive traces](partner-drives.csv), [inverse check](partner-inverse.csv), [edge cost](partner-edge.csv), [finite closures](partner-grid.csv). [Unresolved binary design](partner-test.csv). Next test whether the minimum supplies a detector probability.
 
 Run partner.py and partner_plot.py as in [Replay](#replay). Deterministic exact checks to $10^{-9}$ and separate finite-resolution diagnostics. Replay matched 303 tables and 54 figures byte for byte.
+
+## 38C · Could the causal minimum itself set the probability of a blank detector record?
+
+29 December 2026 UTC · [Source 051e38e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/051e38eb8eb4a01768cfc9db174adce7b7162d12) · [Frozen comparison 569aab7](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/569aab72aae0d3da31165aef6fcfe929967896cb) · [Closest result and search log](blank-protocol.md) · [Finding, derivation and test](blank.md) · [Data](blank-data.csv) · [Solver](blank.py) · [Plot](blank_plot.py)
+
+[Proof](blank-proof.md), [test design](blank-check.md), [number-basis calculation](blank-fock.csv), [grid](blank-grid.csv), [controls](blank-controls.csv), [phase calibration](blank-score.csv), [sample size](blank-test.csv). Next consider a few calibrated pulse shapes with explicit vacuum noise.
+
+Run blank.py and blank_plot.py as in [Replay](#replay). Deterministic exact checks to $10^{-9}$. Replay matched 309 tables and 55 figures byte for byte.
