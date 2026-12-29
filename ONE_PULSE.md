@@ -677,6 +677,10 @@ Send equal amplitudes along two paths. On path 1 tap half the power. A [path rec
 
 A test that always recognizes the original pulse should reject a shifted one as often as possible. [A finite reference](RayGeometry/reference.md) makes that harder. With an ordinary coherent reference averaging four excitations, the best allowed reader still accepts the shifted pulse about 40.5% of the time. An ideal projection would accept it about 35.3%. This comparison pays for phase but lets the reader select and mix the different colors.
 
+## 96. Look for matching total energies
+
+An empty pulse leaves only the clock's energy. If the clock has sharp lines, the combined energy then lies on those lines. Add a continuously distributed positive pulse energy and the total almost surely misses all of them. [A stationary reader](RayGeometry/energyref.md) cannot combine those two alternatives in a phase comparison. Packing the lines closer together does not remove that obstacle. Real line widths and any additional timing source matter.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

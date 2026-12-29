@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 34O.** Screen energy-conserving one-sided time tests and the role of the spectral type of a receiver. For the pulse of 34J, replace number conservation by actual energy conservation. Can a discrete reference ever close the gap? Compare a continuous reference of the same mean energy and expose any singular limit behind the prediction.
+**Current assignment — Note 34P.** Screen stationary linear optics for pulse comparison with a finite coherent reference. Optimize the reference spectrum under an energy budget and true-match acceptance. Distinguish a physically realizable causal receiver, a frequency-by-frequency idealization and unrestricted joint operations.
 
 ## Current assessment
 
@@ -246,8 +246,9 @@
 | [34L](RayGeometry/quiet.md) | Do silent transmissions fix the energy histogram? | A conditional mean curve and a joint filter law suffice. Finite checks leave exact ambiguity. |
 | [34M](RayGeometry/order.md) | Does reversing a tap and a path test fix probabilities? | Under conditional state geometry and symmetry, yes. Two fixed taps can miss sharp variations at finite precision. |
 | [34N](RayGeometry/reference.md) | What phase reference does the pulse test need? | A coherent reference costs inverse accuracy in mean number. A number superposition can achieve inverse square error in its size. |
-| [34O](#from-a-wave-to-a-detector-record) | Can a clock with discrete energies recognize a continuous pulse? | Next |
-| [34P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [34O](RayGeometry/energyref.md) | Can a discrete clock recognize a continuous pulse? | Vacuum coherence is inaccessible in this stationary test. The sharp acceptance floor is 58.61%. |
+| [34P](#from-a-wave-to-a-detector-record) | Where should a passive receiver spend its reference energy? | Next |
+| [34Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -794,7 +795,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 34N.** The sheet gives the ideal input geometry. Predicting an actual match costs more assumptions about the reference and the receiver. Number conservation constrains the comparison, with ordinary quantum optics supplying both the ideal and the feasible predictions.
 
-**Next assignment, 34O.** Screen energy-conserving one-sided time tests and the role of the spectral type of a receiver. For the pulse of 34J, replace number conservation by actual energy conservation. Can a discrete reference ever close the gap? Compare a continuous reference of the same mean energy and expose any singular limit behind the prediction.
+**One hundred and seventy-sixth decision, 29 December 2026.** [34O](RayGeometry/energyref.md) isolates the vacuum obstruction for singular references under energy conservation and quantifies its persistence for narrow lines. Mixing distinct totals in one numerical bin spuriously improves the reading.
+
+**Simplicity check after 34O.** Separating atomic and continuous energy gives a particularly simple explanation of a reference limit. It improves the interpretation of the pulse test. It depends on quantum probability, the source spectrum and exact energy symmetry of the whole readout. No new law of propagation follows.
+
+**Next assignment, 34P.** Screen stationary linear optics for pulse comparison with a finite coherent reference. Optimize the reference spectrum under an energy budget and true-match acceptance. Distinguish a physically realizable causal receiver, a frequency-by-frequency idealization and unrestricted joint operations.
 
 ## Define what light could minimize
 
@@ -1345,6 +1350,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[34M · Reverse the tap](RayGeometry/order.md)** tests the sharp probability and the instrument response together. A tunable tap can bound one input directly while two fixed taps can fail at finite precision.
 
 **[34N · Finite phase reference](RayGeometry/reference.md)** quantifies the excess acceptance under number conservation. Sine-shaped number amplitudes eventually beat a coherent reference, with a required mean-number lower bound.
+
+**[34O · A discrete clock](RayGeometry/energyref.md)** cannot mix the vacuum with continuous energy under the stated conservation law. Its limiting acceptance is strictly worse than a continuous clock's, even for dense lines.
 
 ## Decide what survives
 

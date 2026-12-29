@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [The cost of a pulse comparison](RayGeometry/reference.md) · A reference averaging four excitations raises the best coherent-reference match probability for a shifted pulse from the ideal 35.35% to 40.49%, under number conservation.
+**Current finding** · [A discrete clock and a continuous wave](RayGeometry/energyref.md) · A stationary receiver that always accepts the original pulse must also accept its time shift at least 58.61% of the time with a discrete clock. The ideal projection gives 35.35%.
 
 | Read the clock and ray studies | What to look for |
 |---|---|
@@ -22,6 +22,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [34L · Do silent transmissions fix the energy histogram?](RayGeometry/quiet.md) | A conditional mean curve and a joint filter law suffice. Finite checks leave exact ambiguity. |
 | [34M · Does reversing a tap and a path test fix probabilities?](RayGeometry/order.md) | Under conditional state geometry and symmetry, yes. Two fixed taps can miss sharp variations at finite precision. |
 | [34N · What phase reference does the pulse test need?](RayGeometry/reference.md) | A coherent reference costs inverse accuracy in mean number. A number superposition can achieve inverse square error in its size. |
+| [34O · Can a discrete clock recognize a continuous pulse?](RayGeometry/energyref.md) | Vacuum coherence is inaccessible in this stationary test. The sharp acceptance floor is 58.61%. |
 
 | Read the action scale studies | What to look for |
 |---|---|
