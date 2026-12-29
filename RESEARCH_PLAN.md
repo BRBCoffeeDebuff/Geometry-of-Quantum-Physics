@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 35B.** Screen identical temporal distances and different readout costs. Generate the three outer pointers as time translations of a single wave. Keep the time grid, all six minimum sheet costs and mean energy fixed between two designs. Check what changes with the oriented phase and what an ordinary interference experiment can decide.
+**Current assignment — Note 35C.** Screen finite intervals of distance data. Can two positive-frequency waves of the same action and energy agree on every distance up to a maximum delay yet differ in measurable phase inside that window? Seek a quantitative bound and a constructive failure case. Separate exact uniqueness and stability.
 
 ## Current assessment
 
@@ -259,8 +259,9 @@
 | [34Y](RayGeometry/jumps.md) | Does an abrupt choice escape the interference obstruction? | Preserving phases, regrouping and mixture equality permits only no change or one complete selection. |
 | [34Z](RayGeometry/meter.md) | Can an actual meter support these hidden intermediate shares? | Three priors test reveal-or-silent forecasts without any phase assumption. Pairs alone can miss a shortlist. |
 | [35A](OutcomeGeometry/silence.md) | Can a pulse reveal a path and otherwise leave the wave fully recoverable? | Four weak light records can defeat perfect phase correction even without any reports. A stronger pulse permits an exact receiver. |
-| [35B](#from-a-wave-to-a-detector-record) | Can the same time delays and minimum distances give opposite recovery results? | Next |
-| [35C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [35B](OutcomeGeometry/delays.md) | Can the same time delays and minimum distances give opposite recovery results? | Yes, even at matched first and second energy moments. Distances for every delay restore the missing phase on a positive-frequency orbit. |
+| [35C](#from-a-wave-to-a-detector-record) | How much phase can escape a whole interval of time distances? | Next |
+| [35D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -859,7 +860,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 35A.** Two shape parameters and an angle relate a coherence loss to a measurement cost. A direct overlap matrix calculation remains the conventional prediction. The geometry makes the obstruction visible and supplies a constructive limit, but the controlled field, calibrated unit and measurement law are still given.
 
-**Next assignment, 35B.** Screen identical temporal distances and different readout costs. Generate the three outer pointers as time translations of a single wave. Keep the time grid, all six minimum sheet costs and mean energy fixed between two designs. Check what changes with the oriented phase and what an ordinary interference experiment can decide.
+**One hundred and eighty-ninth decision, 29 December 2026.** [35B](OutcomeGeometry/delays.md) preserves distance geometry for a whole orbit while refuting sufficiency of the selected six costs. A quarter-period comparison distinguishes the worked spectra.
+
+**Simplicity check after 35B.** Matching six sampled costs fails. A single signed comparison or one further distance works on this family. The full distance curve contains infinitely more data, so replacing a phase with that curve would be a poor economy without a physical reason for the curve.
+
+**Next assignment, 35C.** Screen finite intervals of distance data. Can two positive-frequency waves of the same action and energy agree on every distance up to a maximum delay yet differ in measurable phase inside that window? Seek a quantitative bound and a constructive failure case. Separate exact uniqueness and stability.
 
 ## Define what light could minimize
 
@@ -1436,6 +1441,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[34Z · Read a complete report](RayGeometry/meter.md)** Fixed calibrated forecasts constrain histories even when arbitrary phase changes conceal them. Distinguish evidence in the available messages from information in unobserved matter or light.
 
 **[35A · A silent light pointer](OutcomeGeometry/silence.md)** Combine the minimum action and signed phase from 34J with a wave that records which path controlled it. Perfect phase feedback can cost half the available definite reports. A joint inverse is a different operation.
+
+**[35B · Same sampled distances](OutcomeGeometry/delays.md)** Two clocks agree on all four-label distances and two energy moments. One gives 57.38% in a quarter-turn comparison and the other 50%. The signed phase follows from the full curve under the positive-frequency premise.
 
 ## Decide what survives
 

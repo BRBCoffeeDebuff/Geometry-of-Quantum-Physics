@@ -729,6 +729,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Mark four paths with light](OutcomeGeometry/silence.md). One leaves the field empty. The others make the same pulse one third of a turn apart. A reader can sometimes give a certain path answer. We want instructions for restoring the original wave by adjusting phases whenever the reader stays silent. At .60 units of pulse action this extra service reduces the best definite answer rate from 2.21% to 1.27%. At .25 units it is impossible even if we ask for no answers at all. The signed phase around the triangle and the distance to the vacuum must be tested together. Bringing the light back for a coherent inverse would change the test.
 
+## 109. Reverse the apparent turn of a clock
+
+[Two periodic waves](OutcomeGeometry/delays.md) have equal action, mean energy and energy variance. Their three copies a third of a period apart are at precisely the same six distances from one another and silence. Yet a quarter-turn interference test gives 57.38% for one and 50% for the other. A chord has no arrow. The signed turns add in one wave and cancel in the other. One extra sample at a quarter period separates these particular clocks. With positive frequencies the distance curve over all shifts fixes the missing phase for translated copies.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
