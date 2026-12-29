@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 34G.** Screen spectroscopic sum rules and quantum metric saturation. Can a response measurement restricted to transitions coupled by the force determine the geometry, without a gap requirement for invisible states? Test the repeated ladder and quantify sensitivity to weak low frequencies.
+**Current assignment — Note 34H.** Screen quantitative Poisson approximation and noisy coherent-state certification. Can a small integrated lowering strength predict the full released energy histogram at the tested setting without a global excitation gap? Keep the strength uncertainty and any required energy or slope calibration explicit. Try to break extrapolation to other settings.
 
 ## Current assessment
 
@@ -238,8 +238,9 @@
 | [34D](RayGeometry/window.md) | Can finite error erase the tangent? | Yes. A usable finite-amplitude fidelity bound remains, with a severe calibration cost. |
 | [34E](RayGeometry/force.md) | Can a spring bound state distance? | Linear control, static response and a known gap can replace a distance assumption. |
 | [34F](RayGeometry/ladder.md) | Does an exact spring response fix the source? | Yes for a simple ladder. A repeated level can hide a change from 37% to 30% vacuum. |
-| [34G](#from-a-wave-to-a-detector-record) | What must the force be able to excite? | Next |
-| [34H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [34G](RayGeometry/dark.md) | Can one dark rotation fix a source? | At one nonzero force, zero lowering strength across all frequencies forces the ordinary vacuum ladder. |
+| [34H](#from-a-wave-to-a-detector-record) | What can a nearly dark rotation certify? | Next |
+| [34I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -754,7 +755,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 34F.** One extra link direction separates the static energy problem from the overlap problem. Conventional oscillator calculus still gives the shorter forward prediction. The inverse result identifies a previously hidden assumption about level multiplicity.
 
-**Next assignment, 34G.** Screen spectroscopic sum rules and quantum metric saturation. Can a response measurement restricted to transitions coupled by the force determine the geometry, without a gap requirement for invisible states? Test the repeated ladder and quantify sensitivity to weak low frequencies.
+**One hundred and sixty-eighth decision, 29 December 2026.** [34G](RayGeometry/dark.md) replaces an entire static energy curve with an exact spectral null at one bias, given a covariant linear force and vacuum overlap. Hidden sectors and crossings limit extrapolation.
+
+**Simplicity check after 34G.** A single spectral null replaces several exact functions but demands an entire spectrum at a calibrated setting. It makes the inverse claim simpler and leaves the usual oscillator calculation shortest for the forward experiment. The quantum and clock assumptions remain.
+
+**Next assignment, 34H.** Screen quantitative Poisson approximation and noisy coherent-state certification. Can a small integrated lowering strength predict the full released energy histogram at the tested setting without a global excitation gap? Keep the strength uncertainty and any required energy or slope calibration explicit. Try to break extrapolation to other settings.
 
 ## Define what light could minimize
 
@@ -1289,6 +1294,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[34E · Force reversal](RayGeometry/force.md)** uses a static force curve and an excitation gap to bound a finite state change. The mean and chord follow together in the calibrated case.
 
 **[34F · One downward step](RayGeometry/ladder.md)** preserves a perfect static force curve and free time evolution while changing vacuum probability, phase and distance. Simple levels exclude this example and force the standard links.
+
+**[34G · Rotating probe](RayGeometry/dark.md)** fixes the full accessible oscillator from one exact null. Both the null and the free rotation law cover more than a single measured line.
 
 ## Decide what survives
 

@@ -645,6 +645,10 @@ A stretched spring has energy to spare if you suddenly reverse the pull. Suppose
 
 Build the cheapest state at each force. In one source, the connected levels run 0, 1, 2, 3 and up. In another, they run 0, 1, 2, 1, 2, 3 and up. The repeated numbers belong to different states. [One downward step](RayGeometry/ladder.md) lets two turns cancel while their magnitudes still multiply. Every average work reading agrees. With the same unit force, one source gives about 37 zeros per hundred releases and the other gives 30.
 
+## 88. Turn the probe the other way
+
+Set a steady force. Add a faint circular wobble. The usual oscillator absorbs resonantly for just one direction. The [source with the downward step](RayGeometry/dark.md) can absorb for both. Change speed as well as direction. A test at the familiar frequency alone would miss the extra lines. With a precisely rotating drive an exact absence of all the downward lines at one nonzero setting fixes every link reached from the vacuum. A finite scan cannot establish that ideal zero.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

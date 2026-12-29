@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [One downward step](RayGeometry/ladder.md) · Two sources give identical minimum energy at every force. After releasing a unit force one gives about 37% vacuum and the other 30%. Both obey ordinary quantum mechanics.
+**Current finding** · [Turn a weak probe both ways](RayGeometry/dark.md) · A rotating force can reveal the hidden levels that a perfect spring curve misses. An exact absence of all lowering transitions at one nonzero setting fixes the oscillator built from the vacuum, under a specific clock law.
 
 | Read the clock and ray studies | What to look for |
 |---|---|
@@ -14,6 +14,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [34D · Can finite error erase the tangent?](RayGeometry/window.md) | Yes. A usable finite-amplitude fidelity bound remains, with a severe calibration cost. |
 | [34E · Can a spring bound state distance?](RayGeometry/force.md) | Linear control, static response and a known gap can replace a distance assumption. |
 | [34F · Does an exact spring response fix the source?](RayGeometry/ladder.md) | Yes for a simple ladder. A repeated level can hide a change from 37% to 30% vacuum. |
+| [34G · Can one dark rotation fix a source?](RayGeometry/dark.md) | At one nonzero force, zero lowering strength across all frequencies forces the ordinary vacuum ladder. |
 
 | Read the action scale studies | What to look for |
 |---|---|

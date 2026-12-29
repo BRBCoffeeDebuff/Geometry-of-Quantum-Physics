@@ -29,7 +29,8 @@ def main():
                        "basis.py", "basis_plot.py",
                        "window.py", "window_plot.py",
                        "force.py", "force_plot.py",
-                       "ladder.py", "ladder_plot.py"):
+                       "ladder.py", "ladder_plot.py",
+                       "dark.py", "dark_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))
