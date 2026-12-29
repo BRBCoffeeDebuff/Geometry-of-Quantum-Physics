@@ -1353,6 +1353,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The cheapest pulse on an open line](OpticalStates/onepole.md) · Fill the mixer's time history like a temperature map. The stretching cost counts the mean particles lifted from a filled sea. A perfectly clean turn has long tails.
 
+## 265. One charge and one wave
+
+[One charge and one wave](OpticalStates/wavecount.md) · The cleanest possible transfer can excite many density waves. Even an ideal linear filter can get exactly one counted wave in at most about 68.39% of trials here. That upper limit depends on what the receiver can couple to.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

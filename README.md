@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [The cheapest pulse on an open line](OpticalStates/onepole.md) A harmonic surface counts excitations of a filled line. Its minimum selects a common Lorentzian shape for the particle and vacancy with a constant determinant. A physical action unit is still assumed.
+**Current finding** · [One charge and one wave](OpticalStates/wavecount.md) The cleanest charged pulse cannot guarantee one neutral wave quantum. Linear filtering gives a sharp supremum of 68.39% under the stated assumptions.
 
 ### What the geometry explains so far
 
@@ -175,6 +175,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [40Y · When does the shortest charged drive deliver one?](OpticalStates/chargecost.md) | At mean transfer one from a single filled ladder, least drive energy forces one transfer. Excess energy bounds errors. A second source breaks certainty. |
 | [40Z · Can distinguishability replace the imposed mean transfer?](OpticalStates/quiet.md) | In a filled ring the cheapest perfectly distinguishable free-fermion signal is one orthogonal transfer. Two receivers can still look unchanged one trial in four. |
 | [41A · Can a surface replace the fixed clock?](OpticalStates/onepole.md) | Least stretching for a distinct signal selects a shared Lorentzian clock on a filled line. No nonconstant optimal drive can switch off exactly. |
+| [41B · Can one charge guarantee one neutral wave?](OpticalStates/wavecount.md) | At most 68.39% singles for the specified linear readouts of a minimum pulse, with a 64.19% optimum for stationary two-channel filtering. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

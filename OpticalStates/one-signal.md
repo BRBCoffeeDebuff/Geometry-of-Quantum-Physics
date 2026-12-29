@@ -2,7 +2,23 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 41A in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 41B in brief.
+
+## Does one transfer mean one count?
+
+It depends on what we count. The clearest way to see this is to follow one proposed source from the time history of its controls to the last meter. The first two rows below concern a different junction and establish what a finite counter can check. The remaining five test a candidate for making one signal in the first place.
+
+| Question | What survived | What defeated a stronger claim |
+|---|---|---|
+| [Can two counters see a split?](visible.md) | In the octave junction example a finite frequency range suffices. | Mean energy alone cannot predict how often both counters fire. |
+| [Can they stop listening?](timedpair.md) | A specified pulse and clock retain a 17.45% coincidence floor. | Delay the pulse and the spectral intensities stay the same while the gate misses it. |
+| [Can discrete charges rotate like waves?](chargeplane.md) | For neutral ripples a two-direction grid restricts rotations. | Twelve hidden directions can fake a 30° turn. |
+| [What if the signals carry charge?](chargecost.md) | The least energy at mean transfer one forces one transfer from a single filled source. | Two sources can give blanks and doubles at the same cost. |
+| [Must the mean be imposed?](quiet.md) | Requiring a distinguishable signal at minimum energy also picks one transfer. | The direction need not point to the chosen receiver. |
+| [Can we remove the ring's fixed clock?](onepole.md) | The smoothest filling of the mixer history counts disturbances on an open line. The optimum fixes a common shape. | Exact switch-off spoils the optimum. A variable overall phase permits different clocks. |
+| [Does this produce a single wave?](wavecount.md) | Geometry limits how much of the signal can appear as one neutral oscillation. | The other part gives fluctuating counts even with perfect linear readout. |
+
+The [single-wave calculation](wavecount-proof.md) needs two perpendicular complex channel directions, a pulse width and center, and a specified measurement basis and filter. With two channels and a common threshold, a mixing angle, a dimensionless cutoff and a calibrated efficiency predict the blank, one and multiple probabilities, of which two are independent. No parameters were fitted to data. The diagram of the boundary simplifies the pulse classification. For the count distribution the conventional quantum derivation is already shorter. The geometry has yet to improve its predictions.
 
 ## Can a signal divide?
 
@@ -273,6 +289,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## The cheapest pulse on an open line
 
 [See the calculation](onepole.md). Fill the mixer's time history like a temperature map. The stretching cost counts the mean particles lifted from a filled sea. A perfectly clean turn has long tails.
+
+## One charge and one wave
+
+[See the calculation](wavecount.md). The cleanest possible transfer can excite many density waves. Even an ideal linear filter can get exactly one counted wave in at most about 68.39% of trials here. That upper limit depends on what the receiver can couple to.
 
 ## Take stock
 
