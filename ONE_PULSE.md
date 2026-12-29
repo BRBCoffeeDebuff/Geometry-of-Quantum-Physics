@@ -637,6 +637,10 @@ Distances can stay the same while a triangle's phase changes. Under a particular
 
 [A tiny unresponsive range](RayGeometry/window.md) near silence can fit even very small absolute errors. Making the pulse still weaker can remove the useful signal. Choose an intermediate strength and the measured energy bounds still constrain the one-unit direction. A separate instrument must preserve that direction while flagging it.
 
+## 86. Reverse the force
+
+A stretched spring has energy to spare if you suddenly reverse the pull. Suppose an excited source must carry at least one extra energy unit. An average surplus of 0.01 allows at most one excitation per hundred runs. [Measure the force curve and the energy step](RayGeometry/force.md) to bound how far two prepared states can move apart. A spring alone gives the surplus. The step still needs an explanation.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

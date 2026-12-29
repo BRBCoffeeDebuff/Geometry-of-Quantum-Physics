@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [What the time geometry explains](ActionScale/route.md) · The same surface links a pulse to its energy distribution and a one-unit direction. [Finite calibration](RayGeometry/window.md) can erase that direction at silence while preserving a useful bound at finite strength.
+**Current finding** · [Force and distance](RayGeometry/force.md) · The cost of changing a force bounds how often the source leaves its new ground state. This gives a physical route to the earlier distance assumption for a calibrated gapped source.
 
 | Read the clock and ray studies | What to look for |
 |---|---|
@@ -12,6 +12,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [34B · Can a single ensemble mean suffice?](RayGeometry/ensemble.md) | Yes exactly on a sphere with full support. Small average losses can hide large local failures. |
 | [34C · Can separate basis checks fix a shared direction?](RayGeometry/basis.md) | A linear one-unit tangent follows at equal frequency. Strong superpositions can still fail. |
 | [34D · Can finite error erase the tangent?](RayGeometry/window.md) | Yes. A usable finite-amplitude fidelity bound remains, with a severe calibration cost. |
+| [34E · Can a spring bound state distance?](RayGeometry/force.md) | Linear control, static response and a known gap can replace a distance assumption. |
 
 | Read the action scale studies | What to look for |
 |---|---|

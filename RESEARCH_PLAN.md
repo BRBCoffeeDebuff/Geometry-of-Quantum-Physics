@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 34E.** Screen physical sources of distance contraction, passive responses, data processing and field preparation. Can nonexpansion of the ray map follow from independent physical assumptions without presupposing coherent inputs or their overlap? Try clock-covariant energy-preserving encodings as counterexamples. Identify a directly measurable upper bound and its minimal calibration.
+**Current assignment — Note 34F.** Screen exact affine force laws and inverse oscillator problems. Does exact quadratic response and a rotating force imply coherent overlap without the driven gap assumption? Start with a single frequency, allow degeneracy and identify any cyclicity needed.
 
 ## Current assessment
 
@@ -236,8 +236,9 @@
 | [34B](RayGeometry/ensemble.md) | Can a single ensemble mean suffice? | Yes exactly on a sphere with full support. Small average losses can hide large local failures. |
 | [34C](RayGeometry/basis.md) | Can separate basis checks fix a shared direction? | A linear one-unit tangent follows at equal frequency. Strong superpositions can still fail. |
 | [34D](RayGeometry/window.md) | Can finite error erase the tangent? | Yes. A usable finite-amplitude fidelity bound remains, with a severe calibration cost. |
-| [34E](#from-a-wave-to-a-detector-record) | Where does the global distance bound come from? | Next |
-| [34F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [34E](RayGeometry/force.md) | Can a spring bound state distance? | Linear control, static response and a known gap can replace a distance assumption. |
+| [34F](#from-a-wave-to-a-detector-record) | Is a lower bound on the driven gap really needed? | Next |
+| [34G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -744,7 +745,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 34D.** The exact limiting theorem is fragile. A finite estimate trades precision against the rate of genuine flags. The remaining all-input distance bound is a large independent assumption whose physical basis deserves a direct test.
 
-**Next assignment, 34E.** Screen physical sources of distance contraction, passive responses, data processing and field preparation. Can nonexpansion of the ray map follow from independent physical assumptions without presupposing coherent inputs or their overlap? Try clock-covariant energy-preserving encodings as counterexamples. Identify a directly measurable upper bound and its minimal calibration.
+**One hundred and sixty-sixth decision, 29 December 2026.** [34E](RayGeometry/force.md) derives the distance and mean from a specific calibrated source. A gap estimate at rest fails for general response.
+
+**Simplicity check after 34E.** Work after a switch can be easier to measure than a pair of interfering states. Completing the square stays shorter for a known oscillator. The work test assumes controlled linear coupling and a suitable gap, and it does not give the action scale.
+
+**Next assignment, 34F.** Screen exact affine force laws and inverse oscillator problems. Does exact quadratic response and a rotating force imply coherent overlap without the driven gap assumption? Start with a single frequency, allow degeneracy and identify any cyclicity needed.
 
 ## Define what light could minimize
 
@@ -1275,6 +1280,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[34C · A finite basis](RayGeometry/basis.md)** Axis calibrations plus an all-input bound fix weak superpositions. Bright mixtures can still lose energy in a way invisible on every axis.
 
 **[34D · Imperfect calibration](RayGeometry/window.md)** A dead zone can remove the derivative. A common approximate one-unit frame still exists at an intermediate strength under stated errors, with no microscopic explanation of the flag.
+
+**[34E · Force reversal](RayGeometry/force.md)** uses a static force curve and an excitation gap to bound a finite state change. The mean and chord follow together in the calibrated case.
 
 ## Decide what survives
 
