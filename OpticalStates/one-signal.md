@@ -2,9 +2,23 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 40S in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 40T in brief.
 
-## The shortest route through the latest results
+## Can a signal divide?
+
+Imagine one excitation arriving at a junction. [Two continuous energy meters](fraction.md) cannot report the same exact interior fraction on every shot under the stated spectral assumptions. This leaves a spread of partial payments wide open. [Timing](pairtime.md) gives a second check. A narrow range of shares makes simultaneous arrival harder. [The same sheet](sheettime.md) that compares light pulses also computes a family of timing scores, this time with a pair amplitude on its edge.
+
+Three routes go further. Each adds a different physical premise.
+
+| What we add | What follows | What can go wrong |
+|---|---|---|
+| [A finite list of correlated wave patterns](chirplimit.md) for two phases of the input | No continuous partial pair for that input spectrum | A single line has room for infinitely many temporal modes. Finite accuracy does not imply finite exact rank. |
+| [No early energy deficit](earlyshare.md) for every incoming pulse down to zero frequency | The ideal converter cannot send positive energy to both arms in one pair | An initially powered device or different local energy accounting changes the bound. |
+| [A reversible local junction](lightline.md) on the full free current field with no preferred time or scale | Just a real rotation or reflection of the currents, hence one excitation stays one | This begins with a quantum field and requires exact symmetry at every scale. |
+
+**The third route explains the most within its model.** It still assumes the single excitation. If the same matrix mixes classical waves, they share energy continuously. If we start with a quantum superposition, we still have to explain the record that singles out one alternative. All six studies can be [replayed together](lightline-check.md#reproduction).
+
+## Earlier tests of the source and the detector
 
 Start with [two units of light and a detector that takes one](charge.md). Raising the frequency before or after the payment changes the leftover light. Recording only the detector misses the difference. A reservoir that pays the detector itself can erase the whole effect.
 
@@ -225,6 +239,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## How early is too early?
 
 [See the calculation](earlyshare.md). The energy that has left a box by noon may be limited by what entered by noon. Imposing that rule on every possible pulse can prohibit pair conversion. We need to justify the rule from a physical model.
+
+## A local junction on a light ray
+
+[See the calculation](lightline.md). Move a switch after the reading. A mathematical device can pass every one-photon test and still let that switch affect the past. The ideal local current junction cannot do that.
 
 ## Take stock
 

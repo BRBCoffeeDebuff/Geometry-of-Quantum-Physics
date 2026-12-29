@@ -1321,6 +1321,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [How early is too early?](OpticalStates/earlyshare.md) · The energy that has left a box by noon may be limited by what entered by noon. Imposing that rule on every possible pulse can prohibit pair conversion. We need to justify the rule from a physical model.
 
+## 257. A local junction on a light ray
+
+[A local junction on a light ray](OpticalStates/lightline.md) · Move a switch after the reading. A mathematical device can pass every one-photon test and still let that switch affect the past. The ideal local current junction cannot do that.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

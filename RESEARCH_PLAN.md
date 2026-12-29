@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 40T.** Screen whether genuine locality on the light ray and exact scale symmetry imply whole routing for an ideal field converter. Check standard results on half-line algebras before proposing any new construction.
+**Current assignment — Note 40U.** Screen known particle-producing endomorphisms of the free current. Remove continuous scale covariance and test how much a discrete set of rescaled pulses can hide. Compare a locally allowed conversion with a mere delay.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 40S](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 40T](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 40S |
+| Criterion | Assessment after 40T |
 |---|---|
-| Proof | [A bound on early readings](OpticalStates/earlyshare-proof.md) excludes simultaneous positive outputs in the specified model with unrestricted positive input frequencies. |
-| Simplicity | Keeping a ledger at every cutoff is stronger than balancing a final total. The physical ledger remains to be justified. |
-| Measurable distinction | [The proposed timing test](OpticalStates/earlyshare-check.md) compares a 23.41% first-port early-window rate with 14.58% in a reference. There is no demonstrated signal advance. |
+| Proof | [Established field theory](OpticalStates/lightline-proof.md) confines a reversible local junction respecting every time scale to real orthogonal mixing in the specified free current model. |
+| Simplicity | The same sheet that compares pulses shows why removing an instant leaves these local measurements recoverable. This uses an ideal continuum. |
+| Measurable distinction | [A late switch](OpticalStates/lightline-check.md) catches a nonlocal phase rule that agrees with identity on all one-photon inputs. This is a simulated inconsistency, with no physical signal into the past. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A causal experimental intervention is a different question from a difference of cumulative arrival curves.
+**Current limit.** The field model already assumes quantum states, a vacuum and the commutator. It neither sets the action unit nor records an individual outcome.
 
 ## Progress
 
@@ -407,8 +407,9 @@
 | [40Q](OpticalStates/sheettime.md) | Can a clock detect a mark that nobody reads? | Integrating the harmonic filling at one depth gives an exponential timing score. Total stretch is the scaled mean absolute delay. The ideal 40P optimum has infinite mean. |
 | [40R](OpticalStates/chirplimit.md) | Could two incident phases force whole transfer? | If the joint pure wave has finite Schmidt rank for two distinct chirps, a fixed conversion preserving total frequency cannot feed two continuous positive outputs at once. |
 | [40S](OpticalStates/earlyshare.md) | Can a clock enforce whole transfer? | A uniform bound by the incident past excludes positive energies on both arms for a source reaching zero frequency. Timing probabilities and energy give different comparisons. |
-| [40T](#from-a-wave-to-a-detector-record) | What survives when locality refers to observable fields instead of ordered clock probabilities? | Next |
-| [40U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [40T](OpticalStates/lightline.md) | What can a local junction do without a time scale? | In a fixed free current theory, a vacuum-preserving reversible local junction respecting translations and all dilations can only rotate or reflect the currents. |
+| [40U](#from-a-wave-to-a-detector-record) | Can a local junction pass an octave test while changing the number of excitations? | Next |
+| [40V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1605,7 +1606,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 40S.** Low frequencies can cancel a waveform on its past without paying for a high-energy spectator. This picture needs an unusually strong time comparison.
 
-**Next assignment, 40T.** Screen whether genuine locality on the light ray and exact scale symmetry imply whole routing for an ideal field converter. Check standard results on half-line algebras before proposing any new construction.
+**Three hundred and thirty-seventh decision, 29 December 2026.** [40T](OpticalStates/lightline.md) uses established field theorems and the minimum-stretch construction to exclude particle production. A global phase rule passes one-photon tests but fails a late-choice check.
+
+**Simplicity check after 40T.** The sheet explains how to remove a point in the current geometry. The classification needs known quantum field theory. A conventional beam splitter calculation is shorter when the junction is given.
+
+**Next assignment, 40U.** Screen known particle-producing endomorphisms of the free current. Remove continuous scale covariance and test how much a discrete set of rescaled pulses can hide. Compare a locally allowed conversion with a mere delay.
 
 ## Define what light could minimize
 
@@ -2482,6 +2487,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[40R · Two versions of one light pulse](OpticalStates/chirplimit.md)** A quadratic phase adds a cross term to the two outputs. Finite lists of product waves cannot describe both chirps if both outputs receive energy in a continuous pair.
 
 **[40S · How early is too early?](OpticalStates/earlyshare.md)** A box that can never borrow energy is more restricted than one that merely balances at the end. With the specified readings the stronger law rules out a pair for unrestricted inputs.
+
+**[40T · A local junction on a light ray](OpticalStates/lightline.md)** In an ideal free field, locality and exact scale symmetry reduce reversible routing to a rotation or reflection. The mixing angle and the quantum source remain inputs.
 
 ## Decide what survives
 
