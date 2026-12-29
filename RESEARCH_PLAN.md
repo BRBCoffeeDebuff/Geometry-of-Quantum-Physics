@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 39J.** Screen a real-time escape from the winding obstruction. Demand ordinary balanced mixing on zero-integral pulses, yet allow any closed outputs on the one-turn input. Compare two pulses identical up to a deadline. Bound the necessary energy or delay without assuming a linear receiver or physical access to the whole history.
+**Current assignment — Note 39K.** Screen the weakest useful energy premise for the delayed-choice comparison. Keep the same input histories and use only their common early portion. Allow rare high-energy steady outputs, requiring just a mean budget. Test whether a bounded statistic of accessible waveforms gives a sharp decision, then reassess relevance to optical experiments.
 
 ## Current assessment
 
 **A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 39E](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 39I |
+| Criterion | Assessment after 39J |
 |---|---|
-| Proof | [A whole turn](OpticalStates/turns-proof.md) needs at least 41.42% extra energy to reproduce the signed means of a balanced mixer using closed outputs. On the original histories the winding is zero. |
-| Simplicity | The time boundary still gives an action distance. Forcing it onto a circle makes a one-turn filling singular. Allowing a radial coordinate changes the model. |
-| Measurable distinction | [An analogue](OpticalStates/turns-check.md) could distinguish signed whole turns from real waveform mixing. This adds a steady signal outside the original optical experiment. No data taken. |
+| Proof | [A sharp delay threshold](OpticalStates/prefix-proof.md) separates whole-record processing from a live response. At energy budget three the mixer needs a quarter period, or three quarters if the steady output must retain a turn. |
+| Simplicity | The signed areas and a quadratic energy budget suffice. Ordinary linear mixing needs no winding rule or waiting time. |
+| Measurable distinction | [The controlled waveform proposal](OpticalStates/prefix-check.md) gives early readings 0.750 versus at most 0.530 on the specified trials. This conditional comparison has no photon data. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A full-history mixer can keep the turn fixed and mix the oscillations. Next check whether a causal device can do the same job.
+**Current limit.** The projection test assumes a bound on each steady output. Next allow large rare pulses and only an average energy limit.
 
 ## Progress
 
@@ -371,8 +371,9 @@
 | [39G](OpticalStates/reference.md) | Can we test the source with an unknown receiver and two simple references? | A blank and laser replace two calibrated photon inputs. The sharp 8.12-point coherent limit lies below a one-photon score of 17.46. Removing phase randomization can fake 44.31. |
 | [39H](OpticalStates/pairs.md) | Can two clicks on randomly paired detectors exclude a coherent mixture without calibrating their responses? | For six possible stations, 24.55% clicks per selected station require at least 3.15% coincidences on a common list. One photon predicts zero. Switching must hide port and partner. |
 | [39I](OpticalStates/turns.md) | Can compact time histories supply an integer while still letting light split? | Zero-mean pulses have no net turns. With one turn a balanced mean split of closed signals costs 41.42% extra energy. A filled disk confined to a circle has divergent cost. |
-| [39J](#from-a-wave-to-a-detector-record) | Can a live mixer preserve integer turns while treating all ordinary pulses correctly? | Next |
-| [39K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [39J](OpticalStates/prefix.md) | Can a live mixer preserve integer turns while treating all ordinary pulses correctly? | On the specified histories a late reversal gives an early reading of 0.750 versus a limit of 0.530. A quarter-period delay suffices if the steady output may unwind. Keeping a whole turn requires three quarters. |
+| [39K](#from-a-wave-to-a-detector-record) | Can the early waveform alone test closure using only a mean energy budget? | Next |
+| [39L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1423,7 +1424,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 39I.** The ordinary time boundary gives a useful action distance. Compactifying the integrated waveform adds a scale and a closure condition, leaves the original data unchanged and obstructs a simple mixing law on the new inputs. Retire this proposed derivation of discreteness.
 
-**Next assignment, 39J.** Screen a real-time escape from the winding obstruction. Demand ordinary balanced mixing on zero-integral pulses, yet allow any closed outputs on the one-turn input. Compare two pulses identical up to a deadline. Bound the necessary energy or delay without assuming a linear receiver or physical access to the whole history.
+**Three hundred and first decision, 29 December 2026.** [39J](OpticalStates/prefix.md) shows the full-history escape from 39I has a timing cost. For a specified class of zero-area inputs with energy up to three units plus one steady turn, the least delay is one quarter period if a zero output turn is allowed. Keeping a nonzero winding requires three quarters.
+
+**Simplicity check after 39J.** Two constant-speed segments prove the delay bound without a microscopic model or a postulated future influence. The ordinary mixer is simpler. Closure and precise energy limits are extra physical inputs.
+
+**Next assignment, 39K.** Screen the weakest useful energy premise for the delayed-choice comparison. Keep the same input histories and use only their common early portion. Allow rare high-energy steady outputs, requiring just a mean budget. Test whether a bounded statistic of accessible waveforms gives a sharp decision, then reassess relevance to optical experiments.
 
 ## Define what light could minimize
 
@@ -2228,6 +2233,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[39H · Two readings from six stations](OpticalStates/pairs.md)** A coherent mixture with separate receivers gives a common list of possible responses. Its pair frequencies fill a polygon in the limit of unrestricted energies and effects. The predicted photon lies outside from five stations onward. A port tag can imitate it.
 
 **[39I · One turn cannot split like a wave](OpticalStates/turns.md)** The ordinary optical histories already have zero winding. If we add one turn, reproducing the balanced signed means with closed outputs needs 41.42% extra energy. The finite disk filling uses a radial degree of freedom.
+
+**[39J · How long must the mixer wait?](OpticalStates/prefix.md)** A device allowed to see the entire record can treat net winding separately. A late choice of reversal prevents a live device from doing so at the same energy. A measured delay or extra supplied energy can explain the apparent conflict.
 
 ## Decide what survives
 

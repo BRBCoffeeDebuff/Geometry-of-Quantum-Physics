@@ -98,6 +98,8 @@ The sheet picture helps quantify the missing information. Allow an edge weight o
 
 **Try to make the time boundary count.** [Wrap its integrated signal around a dial](turns.md). Its net turn is zero for all the original pulses. On a steady one-turn input, closed outputs matching both signed means cost at least 41.42% more energy. An interior constrained to the dial has a divergent cost. A shrinking hand removes that divergence by adding a radial degree of freedom.
 
+**Choose the ending late.** [A steady signal and a reversing one](prefix.md) may start the same. A causal device must give both the same early response. For a choice at three quarters, per-record closure and energy limit that response to 0.530 along the balanced direction. The ordinary reversing pulse calls for 0.750. A delay can resolve the conflict.
+
 ## The short route from a wave to two readings
 
 **First count the silences on complete pulses.** Suppose the direct reading has the same distribution as the sum of independent readings on equal pieces of the wave. Under repeated subdivision an ordinary pulse behaves statistically like a Poisson number of positive payments. There can be no payment, exactly one, or several. The amount of each payment might still vary.
@@ -200,4 +202,4 @@ There is also a [split-meter argument](split.md) for sharp and noisy receivers i
 2. The [classical routing model](../PhaseRouting/README.md) still permits rescaling and partial transfers at finite duration. The optical reconstruction uses additional statistical and composition assumptions. The pad test also needs a calibrated relation between phase shifts and energy.
 3. The account assumes there are definite records to compare. It leaves open how one stable record forms, how matter interacts and how propagation in spacetime arises.
 
-The [next investigation](../RESEARCH_PLAN.md) tests whether a device working in real time can mix the oscillations and still preserve integer turns.
+The [next investigation](../RESEARCH_PLAN.md) asks whether the observed early waveform can test closure even when only average energy is bounded.

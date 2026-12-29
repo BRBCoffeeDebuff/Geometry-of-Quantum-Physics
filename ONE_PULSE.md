@@ -1177,6 +1177,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Wrap the integrated signal around a circle](OpticalStates/turns.md). A pulse with zero signed integral takes the dial back exactly as far as it advanced. Give one input a whole turn instead. A balanced mixer asks each hand to make 0.707 turns. Matching those means using only whole turns requires at least 41.42% more energy. The disk picture also pays a cost if the hand is forbidden to shrink.
 
+## 221. How long must the mixer wait?
+
+[Choose how to end the pulse](OpticalStates/prefix.md) three quarters of the way through. A live mixer must already have given the same response whichever ending we choose. Finishing at whole turns on the steady input then forces an energy or timing cost. A quarter-period delay suffices only because we allow the steady output to wind back to zero.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

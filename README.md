@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [One turn cannot split like a wave](OpticalStates/turns.md) The ordinary optical histories already have zero winding. If we add one turn, reproducing the balanced signed means with closed outputs needs 41.42% extra energy. The finite disk filling uses a radial degree of freedom.
+**Current finding** · [How long must the mixer wait?](OpticalStates/prefix.md) A device allowed to see the entire record can treat net winding separately. A late choice of reversal prevents a live device from doing so at the same energy. A measured delay or extra supplied energy can explain the apparent conflict.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -121,6 +121,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [39G · Can we test the source with an unknown receiver and two simple references?](OpticalStates/reference.md) | A blank and laser replace two calibrated photon inputs. The sharp 8.12-point coherent limit lies below a one-photon score of 17.46. Removing phase randomization can fake 44.31. |
 | [39H · Can two clicks on randomly paired detectors exclude a coherent mixture without calibrating their responses?](OpticalStates/pairs.md) | For six possible stations, 24.55% clicks per selected station require at least 3.15% coincidences on a common list. One photon predicts zero. Switching must hide port and partner. |
 | [39I · Can compact time histories supply an integer while still letting light split?](OpticalStates/turns.md) | Zero-mean pulses have no net turns. With one turn a balanced mean split of closed signals costs 41.42% extra energy. A filled disk confined to a circle has divergent cost. |
+| [39J · Can a live mixer preserve integer turns while treating all ordinary pulses correctly?](OpticalStates/prefix.md) | On the specified histories a late reversal gives an early reading of 0.750 versus a limit of 0.530. A quarter-period delay suffices if the steady output may unwind. Keeping a whole turn requires three quarters. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
