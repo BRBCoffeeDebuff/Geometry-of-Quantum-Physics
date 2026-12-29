@@ -2,18 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 34D.** Screen approximate energy and moment constraints on a single frequency. Under the global nonexpansion bound, can finite calibration accuracy fix a one-unit state or only a window of useful strengths? Try a dead zone, track false heralds, and separate mathematical existence from a detector record.
+**Current assignment — Note 34E.** Screen physical sources of distance contraction, passive responses, data processing and field preparation. Can nonexpansion of the ray map follow from independent physical assumptions without presupposing coherent inputs or their overlap? Try clock-covariant energy-preserving encodings as counterexamples. Identify a directly measurable upper bound and its minimal calibration.
 
 ## Current assessment
 
 [From a light pulse to one energy unit](ActionScale/route.md) is the short assessment. One boundary construction gives both the [minimum distance between compatible histories](ActionScale/credit.md) and a [mean energy ceiling](ActionScale/height.md) for prepared states. The [holography program](#holography-as-a-core-geometric-question) asks what can be reconstructed from boundaries and what information a receiver can keep.
 
-| Criterion | Assessment after 34B |
+| Criterion | Assessment after 34D |
 |---|---|
 | Proof | [One clock and full local distance control](RayGeometry/clock.md) fix relative phases when every preparation reaches the ceiling. [Energy histogram](ActionScale/spectrum.md) under two speed bounds and equality of a mean. [Joint statistics](ActionScale/ports.md) require extra delay controls. [One-unit tangent](ActionScale/silence.md) for equal-frequency modes. |
 | Simplicity | The same harmonic sheet relates smoothing and energy to probability. Conventional coherent states remain shorter given the source. A [smooth counterexample](ActionScale/bend.md) blocks inference from local distances and symmetry alone. |
 | Measurable distinction | Tests distinguish different calibrated preparations and constraints on retained readings. No departure from quantum mechanics and no physical measurements. |
 | End-to-end explanation | Open. The probability rule, inputs, scale, physical record and composition across separated labs need independent explanations. |
+
+**Current limit.** [A finite basis](RayGeometry/basis.md) suffices for the first excitation in an exact equal-frequency model. [Finite precision](RayGeometry/window.md) permits a source with a dead zone. The global bound on distances between preparations and the measurement rule are still premises. None of the geometry establishes a deterministic detector record.
 
 ## Progress
 
@@ -233,8 +235,9 @@
 | [34A](RayGeometry/clock.md) | Does the clock also determine relative phases? | A full distance bound and energy saturation across inputs force the coherent kernel. Individual histories alone fail. |
 | [34B](RayGeometry/ensemble.md) | Can a single ensemble mean suffice? | Yes exactly on a sphere with full support. Small average losses can hide large local failures. |
 | [34C](RayGeometry/basis.md) | Can separate basis checks fix a shared direction? | A linear one-unit tangent follows at equal frequency. Strong superpositions can still fail. |
-| [34D](#from-a-wave-to-a-detector-record) | Can a small error erase the one-unit tangent? | Next |
-| [34E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [34D](RayGeometry/window.md) | Can finite error erase the tangent? | Yes. A usable finite-amplitude fidelity bound remains, with a severe calibration cost. |
+| [34E](#from-a-wave-to-a-detector-record) | Where does the global distance bound come from? | Next |
+| [34F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -737,7 +740,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 34C.** At a common frequency only one exact energy measurement law per input basis direction is needed for the tangent, plus upper distance control for all combinations. This is less than a whole coherent family but predicts less. The measurement rule and flag remain physical inputs.
 
-**Next assignment, 34D.** Screen approximate energy and moment constraints on a single frequency. Under the global nonexpansion bound, can finite calibration accuracy fix a one-unit state or only a window of useful strengths? Try a dead zone, track false heralds, and separate mathematical existence from a detector record.
+**One hundred and sixty-fifth decision, 29 December 2026.** [34D](RayGeometry/window.md) breaks the limiting statement at every positive tolerance. Finite-amplitude coherence can still be bounded using two moments, contraction and an independently specified flag.
+
+**Simplicity check after 34D.** The exact limiting theorem is fragile. A finite estimate trades precision against the rate of genuine flags. The remaining all-input distance bound is a large independent assumption whose physical basis deserves a direct test.
+
+**Next assignment, 34E.** Screen physical sources of distance contraction, passive responses, data processing and field preparation. Can nonexpansion of the ray map follow from independent physical assumptions without presupposing coherent inputs or their overlap? Try clock-covariant energy-preserving encodings as counterexamples. Identify a directly measurable upper bound and its minimal calibration.
 
 ## Define what light could minimize
 
@@ -1266,6 +1273,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[34B · One exact average](RayGeometry/ensemble.md)** Smoothing makes the sphere sufficient for a mathematical identity. Rare failures make this an expensive way to check a particular pulse.
 
 **[34C · A finite basis](RayGeometry/basis.md)** Axis calibrations plus an all-input bound fix weak superpositions. Bright mixtures can still lose energy in a way invisible on every axis.
+
+**[34D · Imperfect calibration](RayGeometry/window.md)** A dead zone can remove the derivative. A common approximate one-unit frame still exists at an intermediate strength under stated errors, with no microscopic explanation of the flag.
 
 ## Decide what survives
 

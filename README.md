@@ -4,13 +4,14 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Calibrate the paths separately](RayGeometry/basis.md) to see what follows about weak one-unit superpositions, with a counterexample at higher amplitude. [The short guide](ActionScale/route.md) relates the time surface to individual energy readings.
+**Current finding** · [What the time geometry explains](ActionScale/route.md) · The same surface links a pulse to its energy distribution and a one-unit direction. [Finite calibration](RayGeometry/window.md) can erase that direction at silence while preserving a useful bound at finite strength.
 
 | Read the clock and ray studies | What to look for |
 |---|---|
 | [34A · Does the clock also determine relative phases?](RayGeometry/clock.md) | A full distance bound and energy saturation across inputs force the coherent kernel. Individual histories alone fail. |
 | [34B · Can a single ensemble mean suffice?](RayGeometry/ensemble.md) | Yes exactly on a sphere with full support. Small average losses can hide large local failures. |
 | [34C · Can separate basis checks fix a shared direction?](RayGeometry/basis.md) | A linear one-unit tangent follows at equal frequency. Strong superpositions can still fail. |
+| [34D · Can finite error erase the tangent?](RayGeometry/window.md) | Yes. A usable finite-amplitude fidelity bound remains, with a severe calibration cost. |
 
 | Read the action scale studies | What to look for |
 |---|---|

@@ -633,6 +633,10 @@ Distances can stay the same while a triangle's phase changes. Under a particular
 
 [Two exact path calibrations](RayGeometry/basis.md) can fix a direction shared by both. The distance limit leaves little room to move an interior point of a small triangle whose corners are nearly fixed. In the weak limit the one-unit states add like ordinary wave amplitudes. Strong mixtures can still fail, and an ideal flag becomes rarer as the signal shrinks.
 
+## 85. Check for a dead zone
+
+[A tiny unresponsive range](RayGeometry/window.md) near silence can fit even very small absolute errors. Making the pulse still weaker can remove the useful signal. Choose an intermediate strength and the measured energy bounds still constrain the one-unit direction. A separate instrument must preserve that direction while flagging it.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
