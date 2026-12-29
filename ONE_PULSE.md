@@ -1429,6 +1429,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Same spectrum, different preparation costs](OpticalStates/twinpower.md) · A spectrometer cannot separate two pulses that cost different amounts of interaction. One additional mode comparison does the job for three pulse shapes.
 
+## 284. A clock can fix the cost
+
+[A clock can fix the cost](OpticalStates/twogates.md) · A clock can resolve the cost for two otherwise identical spectra. Other pairs fool both instruments.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
