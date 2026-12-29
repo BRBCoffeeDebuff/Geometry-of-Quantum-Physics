@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 35Q.** Screen whether monitored passive attenuation can replace the statistical efficiency assumption. Compare the energy transmitted on all launches with the subset where the other arm absorbs nothing. Ask what conservation and serial and parallel composition force without photon or ray assumptions. Include sources with fixed energy and classical alternatives.
+**Current assignment — Note 35R.** Screen whether subdividing one physical output and comparing only a quiet group with a direct tap of equal strength can force the full energy law for fixed total. Remove the special source condition. Require clear versions of conditional response after subdivision. Minimize splitter settings, test finite-resolution failures, and compare with 35I and prior thinning theory.
 
 ## Current assessment
 
@@ -274,8 +274,9 @@
 | [35N](OutcomeGeometry/ramp.md) | Can an amplitude path from vacuum reach a sure single unit? | No under the same speed and variance bounds. Saturating one endpoint mean forces a Poisson total and permits at most 36.79% singles. |
 | [35O](OutcomeGeometry/paths.md) | How many timed comparisons fix a joint energy law? | For d outputs, d+1 weighted paths suffice and are necessary for these tests on arbitrary nonnegative readings. Finite rational choices can hide correlations. |
 | [35P](OutcomeGeometry/meter.md) | Can the detector tell us the size of a quantum? | Two measured action scales agree for calibrated coherent pulses. Agreement forces the compound Poisson energy law. A single photon under loss fails it. |
-| [35Q](#from-a-wave-to-a-detector-record) | Can watching the rejected light explain the common action scale? | Next |
-| [35R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [35Q](OutcomeGeometry/quiet.md) | Can watching rejected light reveal a common action scale? | Composition forces an exponential quiet probability given energy. A mean test then fixes total energies. Both quiet curves still miss 4.89% fractional transfers. |
+| [35R](#from-a-wave-to-a-detector-record) | Can splitting a second time force whole payments and their destination? | Next |
+| [35S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -934,7 +935,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 35P.** A bound on histograms needs fewer structural assumptions than a quantum model. Explaining all outcomes now owes us an account of why some preparations reach efficiency and others do not. A common meter gain can change the answer.
 
-**Next assignment, 35Q.** Screen whether monitored passive attenuation can replace the statistical efficiency assumption. Compare the energy transmitted on all launches with the subset where the other arm absorbs nothing. Ask what conservation and serial and parallel composition force without photon or ray assumptions. Include sources with fixed energy and classical alternatives.
+**Two hundred and fourth decision, 29 December 2026.** [35Q](OutcomeGeometry/quiet.md) uses the established zero-photon subtraction method. It gives a physical meaning to the previous exponential tilt under common serial and parallel blank responses. Quiet energy histograms do not determine all retained energies.
+
+**Simplicity check after 35Q.** Composition and quiet-trial means make the tilt understandable. Energy sufficiency, independence of separate filters and accurate identification of zero remain costly. Ordinary beam splitting also predicts when both sides receive something.
+
+**Next assignment, 35R.** Screen whether subdividing one physical output and comparing only a quiet group with a direct tap of equal strength can force the full energy law for fixed total. Remove the special source condition. Require clear versions of conditional response after subdivision. Minimize splitter settings, test finite-resolution failures, and compare with 35I and prior thinning theory.
 
 ## Define what light could minimize
 
@@ -1541,6 +1546,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[35O · Time two controls differently](OutcomeGeometry/paths.md)** Two separate paths and one mixed rate can fix the joint distribution. Equal rates can hide a change even when both single-arm histograms and the total agree.
 
 **[35P · Measure action in two ways](OutcomeGeometry/meter.md)** A changing energy histogram and its fluctuations yield two action estimates. Agreement fixes a coherent pulse law for the calibrated means. Ordinary single photons under loss can separate the estimates.
+
+**[35Q · Weigh both sides of a splitter](OutcomeGeometry/quiet.md)** An energy-dependent blank response that composes across pulses and depths defines an action scale. Matching every quiet histogram still permits fractional payments.
 
 ## Decide what survives
 

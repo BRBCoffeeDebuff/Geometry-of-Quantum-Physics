@@ -144,3 +144,11 @@ Run paths.py and paths_plot.py with ramp.py available as in [Replay](#replay). I
 [Proof](meter-proof.md) integrates the known speed bound of Nicholson et al. Eq. 9. The finite score gives a lower bound on discrepancy at a fixed action. [Test](meter-test.csv) uses 741 trials, .003 bias and .01 directional risk. [Gamma controls](meter-gamma.csv) pass endpoint calibration. Next replace efficiency by observed splitting conditions.
 
 Run meter.py and meter_plot.py with ramp.py available as in [Replay](#replay). Adaptive integration, [support and chord refinement](meter-steps.csv) to $10^{-9}$ and $10^{-4}$ respectively. [Mode calculation](meter-score.csv) agrees within $10^{-9}$.
+
+## 35Q · Can watching rejected light reveal a common action scale?
+
+29 December 2026 UTC · [Source 49574fd](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/49574fd43db27dd6531ed5ff85c0667c7224580e) · [Frozen comparison 3ac48d7](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3ac48d718fad76fd2d9d68aacb19ccfeb78db341) · [Closest result and search log](quiet-protocol.md) · [Finding, derivation and test](quiet.md) · [Data](quiet-data.csv) · [Solver](quiet.py) · [Plot](quiet_plot.py)
+
+[Proof](quiet-proof.md) uses Nunn et al. Eqs. 1–7 and separates the energy response from a source condition. [Curves](quiet-curve.csv) show a false match. [Test](quiet-test.csv) uses 303 launches, .003 bias and .01 directional risk. Next split a second time, retaining all launches.
+
+Run quiet.py and quiet_plot.py with weak.py available as in [Replay](#replay). Independent creation amplitudes and [support checks](quiet-steps.csv) to $10^{-9}$.

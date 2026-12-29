@@ -789,6 +789,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Smooth the incoming wave](OutcomeGeometry/meter.md) and measure two effects in joules and seconds. The change of the energy histogram and its spread give equally sized actions for a coherent pulse. They disagree for a single photon under loss despite identical mean energies. The equality law constrains the preparation.
 
+## 124. Weigh both sides of a splitter
+
+[Watch both outputs](OutcomeGeometry/quiet.md). A quiet reflection leaves a single photon intact. For coherent light it leaves the mean transmitted energy unchanged. The chance of silence can encode a common action scale. Two devices agreeing on every quiet trial can still disagree on how to share energy.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
