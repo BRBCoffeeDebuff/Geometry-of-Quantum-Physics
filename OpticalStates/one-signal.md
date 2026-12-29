@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 42E in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 42F in brief.
 
 For the distinction between a pulse shape and an amount of light, see [What can a recording of light tell us?](shape-and-number.md).
 
@@ -434,6 +434,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## Split the light before storing it
 
 [See the calculation](twopoles.md). Independent tunings help when a pair carries two different notes. A train of sign changes shows why even a known wave can be hard to collect.
+
+## One photon can escape
+
+[See the calculation](inside.md). A late photon can stay in the color band. That sets an exact threshold for what average images can guarantee about a pair.
 
 ## Take stock
 

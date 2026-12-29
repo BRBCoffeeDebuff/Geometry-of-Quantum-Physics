@@ -6,16 +6,16 @@
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 42E](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 42F](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 42E |
+| Criterion | Assessment after 42F |
 |---|---|
-| Proof | [Split storage](OpticalStates/twopoles-proof.md) changes the sharp power from inverse cube to inverse square for the specified receivers. |
-| Simplicity | The extra register, hold and separate settings buy a better worst-case exponent. Direct counting is simpler. |
-| Measurable distinction | [Two-arm comparison](OpticalStates/twopoles-check.md) still requires millions of trials by the conservative bound. No separation from quantum optics. |
+| Proof | [Window threshold](OpticalStates/inside-proof.md) for any compact injective pair receiver. Equality still permits escape. |
+| Simplicity | Two bounded fractions can replace unbounded moments in this test. Direct counting needs only one. |
+| Measurable distinction | [Calibration and test](OpticalStates/inside-check.md) include missed trials. Rates assume conventional photons and calibrated counters. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Neither better filtering nor the sign sequence supplies a rule for how many photons there are.
+**Current limit.** Seeing the presence of a pair and reconstructing its state are different questions.
 
 ## Progress
 
