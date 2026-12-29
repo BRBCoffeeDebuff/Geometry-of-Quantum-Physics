@@ -86,6 +86,8 @@ The sheet picture helps quantify the missing information. Allow an edge weight o
 
 **A transferred wave can lose its shape.** An [interference test](focus.md) recovers the phase after a sweep. A shift alone eventually fails to match the original coherent wave. Extra free evolution restores most of it. A small angle between opposite starting momenta detects an intermediate state invisible in the two-state prediction.
 
+**What if action flows continuously?** [The same energy graph](smooth.md) gives two matching conditions. The quantum exchange connects the ends of a chord. The classical receiver starts on the tangent. The program tuned for the chord can leave it nearly at rest. A different program takes it continuously from zero to one.
+
 ## The short route from a wave to two readings
 
 **First count the silences on complete pulses.** Suppose the direct reading has the same distribution as the sum of independent readings on equal pieces of the wave. Under repeated subdivision an ordinary pulse behaves statistically like a Poisson number of positive payments. There can be no payment, exactly one, or several. The amount of each payment might still vary.
@@ -188,4 +190,4 @@ There is also a [split-meter argument](split.md) for sharp and noisy receivers i
 2. The [classical routing model](../PhaseRouting/README.md) still permits rescaling and partial transfers at finite duration. The optical reconstruction uses additional statistical and composition assumptions. The pad test also needs a calibrated relation between phase shifts and energy.
 3. The account assumes there are definite records to compare. It leaves open how one stable record forms, how matter interacts and how propagation in spacetime arises.
 
-The [next investigation](../RESEARCH_PLAN.md) asks if the continuous classical wave and receiver can make the same step under the same sweep.
+The [next investigation](../RESEARCH_PLAN.md) asks whether a classical ensemble with the same mean but rare bright pulses can evade this exclusion.

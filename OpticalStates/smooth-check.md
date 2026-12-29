@@ -1,0 +1,27 @@
+# 39D · Read the momentum directly
+
+[Reader](smooth.md) · [Proof](smooth-proof.md) · [Frozen comparison and sources](smooth-protocol.md)
+
+## An instrument comparison, using an existing quantum calculation
+
+Use the same oscillator, inertia and phase drive specified in [39B](chirp-check.md). Let the reference action be $s_*$ and $E_0=s_*^2/(2I)$. The classical specification is an initially fixed wave energy $E_0$ with any relative phase and a receiver at rest. The quantum specification uses $s_*=\hbar$, one photon at frequency $E_0/\hbar$ and the receiver in its zero-momentum state. Use $g=1/128$, duration $1807.44684\,s_*/E_0$ and the phase rate $2r$ rising linearly from $-1/2$ to $+1/2$ in model units.
+
+Measure signed receiver momentum with an independently calibrated spectroscopic or mechanical readout and record whether the increase reaches $s_*/2$. Keep the raw values, remaining wave energy, drive and missing or ambiguous records for every launch. A joint measurement that would randomize a required input phase changes the preparation. The classical exclusion covers arbitrary starting phases. In the quantum calculation the conserved sum and initial single excitation allow only $k=1$ above the threshold. Use the existing [center value](chirp-data.csv) 0.490982, computed before this comparison. The classical result zero is analytic.
+
+[One set of 55 independent trials](smooth-test.csv) discriminates these two **specified** responses at threshold 0.25. Challenge the continuous model if at least 14 definite records pass, or the quantum prediction if at most 13 possible records pass. With bias at most 0.02 in each probability the sum of the two one-sided error bounds is at most $2\exp(-2\cdot55d^2)=0.00930$ rounded upward, $d=\min(0.25,0.490982-0.25)-0.02$. Intermediate records may be incompatible with both ideal distributions even if this coarse decision does not show it. All other cases are diagnostic. No data have been taken.
+
+The leading risks are an unverified launch energy, unintended drive harmonics and long-time phase drift. Independently measure the kinetic curve and wave mode frequency, use reference pulses to verify the incident action distribution, and log delivered frequency, coupling and monotonicity. Test momentum bin leakage on prepared standards. Include loss, coherence time, stray forces and any unrecorded launches in the bias check. Use the full bias allowance only if independently supported, including uncertainty from numerical response to calibration errors. A source calibrated only in the mean is outside this particular classical comparison. A different microscopic receiver could defeat the model while following ordinary classical equations. Conversely, reproducing the quantum prediction would give no departure from standard physics.
+
+## Calculations and controls
+
+* [Solver](smooth.py) uses a regular complex amplitude in a moving frame. The wave can reach zero without a polar-coordinate singularity. Independent laboratory integration evolves the two field components, receiver coordinate and momentum without imposing the conserved sum. Both use DOP853 on different equations. The [primary refinement](smooth-rk.csv) retains the failure of relative tolerance $10^{-11}$, which misses the $10^{-13}$ reference by $3.02\times10^{-9}$ or less but more than $10^{-9}$. At $10^{-12}$ the discrepancy is below $2.4\times10^{-10}$. The tight laboratory calculation at three phases matches the final momentum within $1.9\times10^{-11}$, with combined-action drift below $2.1\times10^{-12}$.
+* The [main table](smooth-data.csv) includes work from switching and phase modulation. The largest primary work residual is below $2.1\times10^{-12}$. Diagnostic runs use looser tolerances, worst work residual below $1.4\times10^{-9}$. Among 128 phases and sampled times the [largest absolute excursion](smooth-trace.csv) at rest is about 0.07123 as computed on the fine time grid, with final range from −0.03753 to 0.04535. The trace is downsampled. [Per-phase records](smooth-sample.csv) use at least five time samples per time unit plus endpoints. The analytic exclusion covers all intermediate times.
+* [Phase refinement](smooth-grid.csv) from 8 through 128 starting angles reveals large sensitivity of some diagnostic fractions. At rest and strength 1/32 about 28.9% of the 128 grid points cross the threshold at the end. At strength 1/128 and initial offset 1/4 about 36.7% do. Thus a phase-independent exclusion for all offsets or all strengths would fail. These are deterministic grid fractions. The [uniform offset bound](smooth-average.csv) of 34.54% at the weakest strength applies even with arbitrary offset-dependent phases, compared with 49.16% in 39B. At 1/64 the bound still overlaps the quantum mean.
+* [Change the frequency law](smooth-follow.csv) and the time to $128\,s_*/E_0$. The matched trajectory reaches one with zero net bare work and agrees throughout to $10^{-9}$. [Phase perturbations and zero drive](smooth-control.csv) give the sensitivity to that preparation. The new drive has a different duration, range and integrated squared strength.
+
+From the root with the [pinned environment](README.md#replay), keep the 39B table in place. The quantum column is imported for comparison only. The classical trajectories use no table as a control input. There is no sampling seed.
+
+~~~sh
+OPENBLAS_NUM_THREADS=1 python3 -B OpticalStates/smooth.py
+python3 -B OpticalStates/smooth_plot.py
+~~~

@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 39D.** Screen the corresponding classical wave and receiver under the same pitch sweep as 39B. Let both actions vary continuously with the same initial totals. Test whether a one-unit transfer is dynamically accessible. Seek an all-phase bound using control work, an honest readout comparison and a counterexample when the sweep changes.
+**Current assignment — Note 39E.** Screen rare classical pulses of large action. Keep the same mean incident energy, allow arbitrary classical correlations of action and phase, and bound the probability of crossing half a step in 39D. State how a finite experiment could support the mean constraint, and what happens when it cannot.
 
 ## Current assessment
 
 **A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 39C](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 39C |
+| Criterion | Assessment after 39D |
 |---|---|
-| Proof | [Comparing the ends of a sweep](OpticalStates/focus-proof.md) gives its phase across the band. The transfer probability can approach the optimum while overlap after every translation vanishes. |
-| Simplicity | The quadratic phase is familiar free propagation. Opposite momenta isolate a remaining angle from a level that almost never appears in the final records. |
-| Measurable distinction | [The shape test](OpticalStates/focus-check.md) gives 0.64% after a shift and 47.43% after a quadratic correction. Both use calibrated quantum evolution. No experiment was performed. |
+| Proof | [The control work](OpticalStates/smooth-proof.md) bounds how far a classical receiver can move under the weak sweep for every starting phase. A different sweep produces a continuous path from zero to one. |
+| Simplicity | The same parabola has a tangent at the starting point and a chord to a selected endpoint. The chord needs that endpoint as input. |
+| Measurable distinction | [At rest](OpticalStates/smooth-check.md) the specified classical model gives zero above a half step at strength 1/128. The standard quantum response is 49.10%. No data taken. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** We have a useful geometry of a prescribed transfer. Its unit is built into the exchange. Next release that assumption in a classical comparison.
+**Current limit.** The classical comparison fixes the initial wave action. Next permit arbitrarily bright rare pulses while keeping their mean fixed.
 
 ## Progress
 
@@ -365,8 +365,9 @@
 | [39A](OpticalStates/band.md) | Can a shaped pulse cover a whole band of starting momenta at little cost? | With one common pulse, mean transfer is bounded by one minus an exponential in squared strength integrated over time divided by bandwidth. Offset information bypasses the bound. |
 | [39B](OpticalStates/chirp.md) | Can a linear sweep approach the best possible average over the whole band? | Yes in a long weak limit. The edges can stay far below the mean. Slightly widening the sweep gives the same optimum uniformly. Every finite pulse falls strictly short on average. |
 | [39C](OpticalStates/focus.md) | Does an efficient sweep also preserve the shape of a coherent packet? | No translation suffices in the long weak limit. Free evolution and a shift restore most of the mode. Opposite offsets expose a residual phase invisible to the resonant pair. |
-| [39D](#from-a-wave-to-a-detector-record) | Can a continuous classical exchange traverse the same step under the same sweep? | Next |
-| [39E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [39D](OpticalStates/smooth.md) | Can a continuous classical exchange traverse the same step under the same sweep? | At rest the specified weak sweep confines every phase to less than an eighth of a step. The quantum prediction is 49.10% above half a step. A different pitch law gives a continuous path to one. |
+| [39E](#from-a-wave-to-a-detector-record) | Can rare bright pulses defeat the classical exclusion at fixed mean energy? | Next |
+| [39F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1393,7 +1394,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 39C.** Comparing the two ends of the sweep removes a complicated crossing from the phase calculation. Free propagation explains most of the distortion. The next state matters to phase even though two levels suffice for the limiting population. The standard quantum exchange still supplies every discrete step.
 
-**Next assignment, 39D.** Screen the corresponding classical wave and receiver under the same pitch sweep as 39B. Let both actions vary continuously with the same initial totals. Test whether a one-unit transfer is dynamically accessible. Seek an all-phase bound using control work, an honest readout comparison and a counterexample when the sweep changes.
+**Two hundred and ninety-fifth decision, 29 December 2026.** [39D](OpticalStates/smooth.md) uses the work done by a monotone sweep to bound every continuous classical trajectory. At rest the line joining the two quantum endpoints meets the resonance condition. The tangent at the classical starting point requires a different pitch. A changed frequency law transfers an arbitrary fraction.
+
+**Simplicity check after 39D.** One parabola explains the two matching conditions. The quantum model needs the step supplied in advance. A classical model tuned for continuous motion gives no quantization. The measured difference is between specified classical and quantum models.
+
+**Next assignment, 39E.** Screen rare classical pulses of large action. Keep the same mean incident energy, allow arbitrary classical correlations of action and phase, and bound the probability of crossing half a step in 39D. State how a finite experiment could support the mean constraint, and what happens when it cannot.
 
 ## Define what light could minimize
 
@@ -2186,6 +2191,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[39B · A straight sweep approaches the ceiling](OpticalStates/chirp.md)** A linear sweep approaches the best possible mean transfer with fixed integrated squared strength. For a 50% optimum the two exact endpoints approach only 14.64%. Extending the sweep slightly restores the limit everywhere at the cost of time.
 
 **[39C · The phase left by a sweep](OpticalStates/focus.md)** At strength 1/64 the predicted transfer rate is 48.31%. A second instrument looking for the original shape accepts 0.64% after the central shift and 47.43% after a quadratic phase correction. A small remaining angle reveals the next state.
+
+**[39D · A tangent and a chord](OpticalStates/smooth.md)** At rest the quantum response gives 49.10% above the half-step threshold. The same drive leaves every classical trajectory within an eighth of rest at fixed incident action. A changed drive can give any fraction.
 
 ## Decide what survives
 

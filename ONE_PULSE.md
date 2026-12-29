@@ -1153,6 +1153,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Reassemble the shifted wave](OpticalStates/focus.md). The sweep spends a different time at each momentum before making the transfer. Sliding the output along the receiver coordinate eventually fails completely. An extra period of free motion and a calibrated shift recover nearly all the shape. A residual angle can reveal an extra state even when almost no receivers finish there.
 
+## 215. A tangent and a chord
+
+[Draw a tangent and a chord](OpticalStates/smooth.md) on the receiver's kinetic energy curve. To begin moving continuously from rest, a weak classical wave needs a different pitch from the one connecting zero and one directly. A classical receiver can still take one unit under a changed control, and stopping early gives any fraction.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
