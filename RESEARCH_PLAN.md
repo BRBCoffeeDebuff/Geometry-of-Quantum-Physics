@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 38E.** Screen how mean field energy at fixed action limits the best quarter-turn overlap in a finite interval. Use the physical half-derivative energy of a unit first template and allow any second template in the gate. Seek a lower bound on vacuum response, test the optimal high-energy decay rate, and separate label energy from the physical cost of measuring the second template.
+**Current assignment — Note 38F.** Screen the distinction between a gate on the physical wave and a gate on its causal half integral. Can one detector confined to the physical interval realize the exact template rule on all inputs? Quantify the best finite-memory approximation, include independent early pulses, and check whether the boundary history adds a measurable resource. Compare with 26G and 33K before extending.
 
 ## Current assessment
 
 **A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 38D |
+| Criterion | Assessment after 38E |
 |---|---|
-| Proof | A [minimum over continuations](OpticalStates/earliest.md) is the sharp early action limit for causal receivers preserving total action and a calibrated fraction of phase. A [two-component memory](OpticalStates/spiral.md) reaches it. [One detector](OpticalStates/blank-proof.md) cannot use its exponential as a universal blank probability in the coherent quantum model. [Single-event routing](OpticalStates/quarter.md) still needs extra statistical and source assumptions. |
-| Simplicity | Two readings suffice to compare waves, but [finite linear memory](OpticalStates/poles.md) fails under the stated conditions. For a detector with [two templates](OpticalStates/filters.md), one overlap fixes the best vacuum response. The conventional oscillator derivation explains the noise. |
+| Proof | The [minimum over continuations](OpticalStates/earliest.md) bounds the early signal and is attained by a causal wave receiver. [One detector](OpticalStates/blank-proof.md) cannot use its exponential as a universal blank probability in this coherent quantum model. For a restricted [two-shape rule](OpticalStates/filters.md), [energy and duration](OpticalStates/budget-proof.md) constrain the vacuum response. |
+| Simplicity | A clock stretched near the ends of an interval explains why concentrating oscillations near the center can save energy. One overlap fixes the best vacuum response. The conventional oscillator derivation explains the noise. A [single-event rule](OpticalStates/quarter.md) still requires additional assumptions. |
 | Measurable distinction | A [four-phase check](OpticalStates/blank-check.md) separates one candidate rule from a prediction of the coherent quantum model by at least 3.29 percentage points at the specified calibration. Half efficiency erases the margin over systematic error. There are no laboratory results or demonstrated departures from quantum mechanics. |
 | End-to-end explanation | Open. Ideal weak preparation requires ever more launches. It still presupposes a flag, a shared probability geometry and actual records. The universal action scale, irreversible selection, interactions of matter and physical spacetime dynamics remain unexplained. |
 
-**Current limit.** The interior determined by a wave history is a mathematical form of holography. No physical shortcut through time or gravitational dynamics follow. A fixed window still permits arbitrarily fast oscillations. Next constrain the pulse energy.
+**Current limit.** The interior determined by a wave history is a mathematical form of holography. No physical shortcut through time or gravitational dynamics follow. A finite window on the half integral of the field can still use earlier raw data. Next quantify what that history contributes.
 
 ## Progress
 
@@ -340,8 +340,9 @@
 | [38B](OpticalStates/partner.md) | Can real finite-energy test pulses attain the deadline inequality? | Yes if the early complex reading ends at zero. A quadratic drive works. No nonzero pair can also end in finite time. A balanced approximation converges and the proposed binary comparison lacks precision. |
 | [38C](OpticalStates/blank.md) | Could the causal minimum itself set the probability of a blank detector record? | No for one fixed quantum detector on all coherent waves. At the chosen calibration a four-phase contrast exceeds even a bound for measurements on the complete wave. |
 | [38D](OpticalStates/filters.md) | What does vacuum noise cost for a detector comparing a few pulse shapes? | For two shapes and unit sensitivity, the smallest vacuum response is half the missing quarter-turn overlap. A fixed duration alone imposes no positive floor. |
-| [38E](#from-a-wave-to-a-detector-record) | Can an energy budget restore a limit that duration alone misses? | Next |
-| [38F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [38E](OpticalStates/budget.md) | Can an energy budget restore a limit that duration alone misses? | Yes for a unit first template in the prescribed two-shape model. Duration times mean angular frequency sets a floor. Oscillations near the middle approach the sharp exponential rate. |
+| [38F](#from-a-wave-to-a-detector-record) | How much earlier field history does a two-template receiver actually need? | Next |
+| [38G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -359,7 +360,7 @@ This is the project's “time space” hypothesis. Its strongest form says the g
 |---|---|---|
 | **Optical holography** | A measured boundary interference pattern determines both the field and the energy removed from it. | [27U result](WaveHistory/hologram.md). Compare phase-sensitive reconstruction with cases where the individual beam powers are hidden, then change one splitter setting. Count the reference, retention and reset. |
 | **Temporal boundary data** | The phase on a surface over a finite interval distinguishes a minimum-time route from a coherent sum over arrivals. | [27W proof and instrument](WaveHistory/comb.md). A cap on the length of a delay line can change the answer even with all exits observed. Use the retarded wave equation with a specified incoming field as the baseline. Define aperture, bandwidth, dispersion and boundary conditions. Seek distinct delayed histories with identical accessible data. Include destructive interference, later arrivals and loss. Compare information lost by a minimum with [the two switches](TemporalPaths/minimum.md) and [the finite-delay result](WaveHistory/range.md). |
-| **Filling a wave history** | A minimum for a prescribed time boundary gives both a comparison law and all physical predictions. | [Clock symmetry](OpticalStates/clock.md) selects the distance. [Stationary optics](OpticalStates/phase.md) permits a uniform prediction bound from one distance. [Arbitrary devices](OpticalStates/boundary.md) can evade strong finite-precision guarantees. A smoothing direction alone supplies no detector or gravitational bulk. |
+| **Filling a wave history** | A minimum for a prescribed time boundary gives both a comparison law and all physical predictions. | [Clock symmetry](OpticalStates/clock.md) selects the distance. [Stationary optics](OpticalStates/phase.md) permits a uniform prediction bound from one distance. [Arbitrary devices](OpticalStates/boundary.md) can evade strong finite-precision guarantees. The [deadline minimum](OpticalStates/earliest.md) gives a causal comparison. Its [universal detector interpretation](OpticalStates/blank.md) fails. A smoothing direction alone supplies no detector or gravitational bulk. |
 | **Gravitational holography** | A boundary information or area constraint fixes an individual transfer of action or determines the probabilities. | [27V audit](WaveHistory/window-proof.md) of the units and hypotheses of [the quantum light-sheet result](https://arxiv.org/abs/1404.5635) and [the communication bound](https://arxiv.org/abs/1611.05821) first. Distinguish conditional bounds on averages from individual readings. [27X](WaveHistory/edges.md) tests one small building block of [holographic codes](https://arxiv.org/abs/1503.06237) against ordinary quantum recovery. |
 | **Possible common explanation** | The same rule for composing adjacent regions predicts a phase, a causal response, a probability and a unit of action. | Write the map in both directions, identify what gets discarded, and exhibit a held-out test. Count all assumptions about the Hilbert space, probability, calibration, state, boundary clock, geometry and constants. Retire any claimed derivation that puts the answer into the encoding. |
 
@@ -1265,7 +1266,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 38D.** The templates give a short formula for each mode. Ordinary quantum optics explains it with one thermal oscillator. We still prescribe the shapes, the sensitivity, a quantum action scale and definite outcomes.
 
-**Next assignment, 38E.** Screen how mean field energy at fixed action limits the best quarter-turn overlap in a finite interval. Use the physical half-derivative energy of a unit first template and allow any second template in the gate. Seek a lower bound on vacuum response, test the optimal high-energy decay rate, and separate label energy from the physical cost of measuring the second template.
+**Two hundred and seventieth decision, 29 December 2026.** [38E](OpticalStates/budget.md) bounds the missing quarter turn by the energy of one incident template at fixed duration and action. The sharp leading logarithm is consistent with 26G, whose window and energy describe a different calibration. The two results share a conformal clock. They supply no detector dynamics.
+
+**Simplicity check after 38E.** The stretched clock and one overlap give a useful design rule. This is a consequence of Fourier geometry plus a calibrated quantum measurement. It assumes the action scale, the vacuum, the response law and the existence of individual outcomes. Energy in a calibration pulse and work to read out a detector remain different quantities.
+
+**Next assignment, 38F.** Screen the distinction between a gate on the physical wave and a gate on its causal half integral. Can one detector confined to the physical interval realize the exact template rule on all inputs? Quantify the best finite-memory approximation, include independent early pulses, and check whether the boundary history adds a measurable resource. Compare with 26G and 33K before extending.
 
 ## Define what light could minimize
 
@@ -2008,6 +2013,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[38C · A distance that fails as a detector probability](OpticalStates/blank.md)** At a calibrated deadline the proposed blank rule predicts at least 6.59 percentage points of phase contrast. Any single quantum measurement with the same vacuum constraint allows at most 3.30. This is a mathematical disproof of the rule in that model. No laboratory result is claimed.
 
 **[38D · How much of a quarter turn fits?](OpticalStates/filters.md)** For two chosen wave shapes, half the missing quarter-turn overlap is the least vacuum response at unit exponential sensitivity. Faster oscillations can lower it at fixed duration. This is a geometric form of the standard noisy-oscillator calculation.
+
+**[38E · What a quiet receiver costs in pulse energy](OpticalStates/budget.md)** A finite clock window and the energy of one incoming template bound the vacuum response for the specified two-shape detector. A sharp logarithmic law emerges at low noise. The bound concerns the wave used for calibration and leaves the work of the detector open.
 
 ## Decide what survives
 

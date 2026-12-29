@@ -32,6 +32,8 @@ Now make a stronger guess. Suppose each additional unit of this early action mul
 
 **What if we pick two pulse shapes?** A [more restricted detector rule](filters.md) can work. Turn the first template by a quarter cycle. Compare how much of it lines up with the second. At unit sensitivity every 2% of missing overlap costs at least 1% probability of a nonblank response on vacuum. A full pair describes one oscillator in its ground state. An incomplete pair sees noise. Faster oscillations can make the mismatch arbitrarily small even in a short time window.
 
+[Limiting the pulse energy](budget.md) closes that loophole. In the stretched clock coordinate, fast oscillations cost the least near the middle of the interval. This gives a design rule for wave comparisons. It presupposes the action unit and the detector's response to a match.
+
 ## The short route from a wave to two readings
 
 **First count the silences on complete pulses.** Suppose the direct reading has the same distribution as the sum of independent readings on equal pieces of the wave. Under repeated subdivision an ordinary pulse behaves statistically like a Poisson number of positive payments. There can be no payment, exactly one, or several. The amount of each payment might still vary.
@@ -134,4 +136,4 @@ There is also a [split-meter argument](split.md) for sharp and noisy receivers i
 2. The [classical routing model](../PhaseRouting/README.md) still permits rescaling and partial transfers at finite duration. The optical reconstruction uses additional statistical and composition assumptions. The pad test also needs a calibrated relation between phase shifts and energy.
 3. The account assumes there are definite records to compare. It leaves open how one stable record forms, how matter interacts and how propagation in spacetime arises.
 
-The [next investigation](../RESEARCH_PLAN.md) asks whether a limit on pulse energy as well as duration restores a lower bound on the noise.
+The [next investigation](../RESEARCH_PLAN.md) asks how much earlier field history a receiver needs. A finite gate on an integrated signal can include traces of events long before the gate opened.

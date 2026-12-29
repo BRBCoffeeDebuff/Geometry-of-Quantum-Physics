@@ -1053,6 +1053,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Choose two templates](OpticalStates/filters.md). A full quarter-turn pair can distinguish the vacuum perfectly from the presence of excitations in its mode. If part of the turned template lies elsewhere, the best receiver with the specified exponential response must sometimes report something even on vacuum. One overlap fixes the rate.
 
+## 190. What a quiet receiver costs in pulse energy
+
+[Give the pulse an energy budget](OpticalStates/budget.md). The quarter-turned wave must lose some overlap inside a finite gate. To reduce that loss, put fast oscillations near the center. The energy cost rises roughly in proportion to the number of zeros added after the decimal point in the vacuum response probability.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

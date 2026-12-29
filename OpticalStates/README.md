@@ -2,7 +2,7 @@
 
 **[The current argument and its limits](chain.md)** · [Phase areas](pairing.md) · [Calibration](calibrate.md) · [Energy and destination](ports.md) · [What exits](outgoing.md) · [What is stored](local.md) · [The energy counterexample](forms.md) · [The distance picture](route.md) · [The clock sequence](isolate.md) · [The two-pass experiment](multi.md) · [Six-port experiment](rays.md) · [How the reference detector acquires numbers](../OutcomeGeometry/passive.md) · [Research plan](../RESEARCH_PLAN.md) · [Project index](../README.md)
 
-**[The cost of two templates](filters.md)** · [The blank probability fails](blank.md) · [A finite-energy test pair](partner.md) · [The sharp early limit](earliest.md) · [Two visible readings](spiral.md) · [Limits of finite memory](poles.md)
+**[The energy limit](budget.md)** · [The cost of two templates](filters.md) · [The blank probability fails](blank.md) · [A finite-energy test pair](partner.md) · [The sharp early limit](earliest.md) · [Two visible readings](spiral.md) · [Limits of finite memory](poles.md)
 
 **[Four sides of a square](gated.md)** · [The timing price of a full phase](deadline.md) · [Turning simultaneous memories](mixer.md) · [A moving cut](cut.md) · [Recovering phase from separated pulses](turning.md) · [Joining two parts of the sheet](seam.md)
 
@@ -472,3 +472,11 @@ Run blank.py and blank_plot.py as in [Replay](#replay). Deterministic exact chec
 [Proof](filters-proof.md), [instrument](filters-check.md), [grid](filters-grid.csv), [number sums](filters-number.csv), [controls](filters-controls.csv), [window scan](filters-window.csv) and [sample size](filters-test.csv). Next constrain pulse energy as well as duration.
 
 Run filters.py and filters_plot.py as in [Replay](#replay). Deterministic exact checks to $10^{-9}$. Replay matched 315 tables and 56 figures byte for byte.
+
+## 38E · Can an energy budget restore a limit that duration alone misses?
+
+29 December 2026 UTC · [Source 5b929cd](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5b929cd4cd13e0b07bf05b376869183e1f38376c) · [Frozen comparison ca261e9](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ca261e998c16e4afc9242018ae797dccb9060293) · [Closest result and search log](budget-protocol.md) · [Finding, derivation and test](budget.md) · [Data](budget-data.csv) · [Solver](budget.py) · [Plot](budget_plot.py)
+
+[Proof](budget-proof.md), [checks](budget-check.md), [spectral grid](budget-grid.csv), [pair designs](budget-pairs.csv), [clock check](budget-clock.csv), [added extrapolation](budget-extrapolated.csv), [curve](budget-curve.csv), [conditional test](budget-test.csv). Next measure the dependence on physical wave history before the gate.
+
+Run budget.py and budget_plot.py as in [Replay](#replay). Deterministic order-one identity checks to $10^{-8}$, small probabilities in logarithms. Replay matched 322 tables and 57 figures byte for byte.
