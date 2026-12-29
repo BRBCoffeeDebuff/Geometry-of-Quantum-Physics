@@ -121,7 +121,8 @@ def main():
                        "gatecost.py", "gatecost_plot.py",
                        "effort.py", "effort_plot.py",
                        "replycost.py", "replycost_plot.py",
-                       "matched.py", "matched_plot.py"):
+                       "matched.py", "matched_plot.py",
+                       "recognize.py", "recognize_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

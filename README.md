@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [One curve for source and meter](OpticalStates/matched.md) The pulse with greatest total action never gives the clearest timed reading in this model. The best shape to transmit is also the best weight to listen with. A simple cubic captures over 99.45% of the available information in the worked example.
+**Current finding** · [Recognizing one photon](OpticalStates/recognize.md) A nearly optimal amplitude meter misses over 99.8% of single photons at the chosen false-alarm cap. Changing the final measurement helps a little. A positive report alone cannot establish absorption.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -132,6 +132,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [39R · How much energy does a timed reading cost the detector?](OpticalStates/effort.md) | For the prescribed precision a single Gaussian pointer is optimal in the coupled bank. The cost in line energy drops by more than fiftyfold from 15 to 16 signals. |
 | [39S · How much meter energy does the actual reply require?](OpticalStates/replycost.md) | A five-bit reply works at 195 units where the old precision cost over 2,010. Including signal energy selects eighteen preparations for a Gaussian position reading. |
 | [39T · Can the same geometry select the source pulse and the reading?](OpticalStates/matched.md) | Use the same antisymmetric curve to send and read a signed amplitude. Maximum free action never gives the best timed pulse. A simple cubic achieves over 99.45% of the best information in the main example. |
+| [39U · What can the same timed meter tell us about a single photon?](OpticalStates/recognize.md) | At 100 false alarms per million blanks, position gives about 1,151 hits per million photon trials. Any measurement of the same pointer is limited to about 1,218. The interaction adds energy to the line. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

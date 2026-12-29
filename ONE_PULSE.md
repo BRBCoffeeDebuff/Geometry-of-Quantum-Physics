@@ -1221,6 +1221,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Use the same curve twice](OpticalStates/matched.md). Send a smooth two-sided pulse. Weight the meter by the same curve. This nearly maximizes precision for the chosen energy price. A straight ramp carries more free action yet yields a less precise timed reading. That distinction concerns the information about an amplitude. It leaves the origin of one quantum open.
 
+## 232. Recognizing one photon
+
+[Ask for one photon](OpticalStates/recognize.md). The same pointer that measures an amplitude well misses most photons if we require very few false alarms. Measuring the pointer in a different way helps slightly. We have to measure what exits the line before assigning an energy transfer to a hit.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

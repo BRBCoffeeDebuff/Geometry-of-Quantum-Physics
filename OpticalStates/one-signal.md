@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 39T in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 39U in brief.
 
 ## Draw one picture
 
@@ -113,6 +113,12 @@ Charge for the light as well. The best count for a Gaussian position reading bec
 [Give the sender a choice of shape](matched.md) to communicate the signed number. The best shape for the light and the best curve to weight the reading are the same. A smooth push followed by its opposite comes close. A straight ramp carries more total action than our simple smooth pulse, yet gives a worse reading in time.
 
 Here the sheet helps with a design choice. Find one curve that makes the sheet easy to fill and keeps the curve from changing too fast. We used the usual light and noise laws to set both prices. We still have to ask how that design performs when the incoming field contains a single photon.
+
+## Would this meter see one photon?
+
+[Put one photon in that same optical mode](recognize.md). A photon can push the pointer either way. Some vacuum readings are just as large. If we allow 100 false alarms per million blank trials, the most informative yes or no measurement of this pointer recognizes only about 1,218 photons per million photon trials.
+
+Even a yes leaves a question. Did the detector take a photon from the wave? The interaction actually adds the same average energy to the line with or without a photon. We need to look at the outgoing field on the particular trials that led to a yes.
 
 ## Take stock
 
