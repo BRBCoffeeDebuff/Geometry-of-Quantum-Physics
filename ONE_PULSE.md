@@ -1269,6 +1269,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The stock behind a push](OpticalStates/reserve.md) · Add a fixed arrow to a rotating arrow. Its average change of squared length hides the shortfall on launches that gain the most. Even a meter that reproduces only the count distributions must be ready for those gains.
 
+## 244. The phase that survives a random push
+
+[The phase that survives a random push](OpticalStates/anglecost.md) · Split one photon between two paths. If two alternatives gain the same number in one arm, they pick up the same random phase. Their relative phase survives, and preserving it requires more stock than reproducing the separate counts.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

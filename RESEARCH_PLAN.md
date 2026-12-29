@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 40G.** Screen the cost of reproducing a displacement with uniformly random phase on the vacuum and one-photon span, including superpositions. Test whether preserving the relative phase remaining in the channel raises the minimum reserve above the number-only calculation. Start with radius one and a common conserving controller. Distinguish the phase-averaged channel from an exact unitary and identify an interference test.
+**Current assignment — Note 40H.** Screen the optimal cost of an approximate random-angle push when the allowed error shrinks with the push. Test for a transition in the required accuracy by bounding distinguishability on superpositions and constructing a conserving approximation. Separate a cost in the controller from a payment to a detector.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 40F](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 40G](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 40F |
+| Criterion | Assessment after 40G |
 |---|---|
-| Proof | [A conserving controller](OpticalStates/reserve-proof.md) must cover each upward tail of a count distribution. The minimum mean grows as the square root of the largest permitted input number for an ideal unit displacement. |
-| Simplicity | [The loop](OpticalStates/paircost-loop.png) explains blank suppression. Ordinary arrow addition explains reserve growth. The discrete probabilities still come from quantum mechanics. |
-| Measurable distinction | [Counting outputs above a cap](OpticalStates/reserve-check.md) can reject an inadequate controller. This tests an apparatus and its supplies within standard physics. No experimental data. |
+| Proof | [Phase-sensitive cost](OpticalStates/anglecost-proof.md) is sharp for a random-angle push on a two-state input. A sizeable exact cost near zero disappears if the permissible error is held fixed. |
+| Simplicity | [The loop](OpticalStates/paircost-loop.png) explains a cancellation of blank noise. Equal changes of number explain why the light can retain relative phase despite a random drive angle. |
+| Measurable distinction | [An interference and count test](OpticalStates/anglecost-check.md) bounds a controller’s starting supply. No experiment or departure from conventional quantum optics. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The least expensive construction can erase phase. It reproduces number histograms only. The origin of the action unit and its transfer to a lasting record remain open.
+**Current limit.** These bounds presuppose the integer action scale. The exact channel cost is sensitive to tolerances and supplies no account of why a single permanent record forms.
 
 ## Progress
 
@@ -394,8 +394,9 @@
 | [40D](OpticalStates/faint.md) | How little energy can the meter add? | Under a fixed positive energy cap even a bounded range of controls matches the leading small-blank law. Energy per success still diverges. |
 | [40E](OpticalStates/paircost.md) | Can one loop describe a whole bank of probes? | Two real time weights give the sharp weak limit. Stretching minus twice signed area gives the leading blank rate of their interference measurement. |
 | [40F](OpticalStates/reserve.md) | What supply can pay for the push? | Even the number histograms require a reserve growing as the square root of the input range. The signed mean change stays fixed. |
-| [40G](#from-a-wave-to-a-detector-record) | Does forgetting the drive angle make number histograms sufficient? | Next |
-| [40H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [40G](OpticalStates/anglecost.md) | Does a random push erase the cost of preserving phase? | After averaging the push angle, matching interference still costs more than matching counts. Exact initial stock has a jump at zero push that disappears at fixed tolerance. |
+| [40H](#from-a-wave-to-a-detector-record) | How accurately must the light be measured to see the extra supply? | Next |
+| [40I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1540,7 +1541,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 40F.** Adding two arrows accounts for the square-root growth. The least simultaneous stock is a one-dimensional probability calculation. Both pictures take the starting action scale as given.
 
-**Next assignment, 40G.** Screen the cost of reproducing a displacement with uniformly random phase on the vacuum and one-photon span, including superpositions. Test whether preserving the relative phase remaining in the channel raises the minimum reserve above the number-only calculation. Start with radius one and a common conserving controller. Distinguish the phase-averaged channel from an exact unitary and identify an interference test.
+**Three hundred and twenty-fourth decision, 29 December 2026.** [40G](OpticalStates/anglecost.md) finds the minimum mean reserve to preserve a random-angle displacement on the vacuum and one-photon span. It exceeds the number-only minimum. Exact cost approaches half a quantum at vanishing strength but any fixed positive tolerance removes the jump.
+
+**Simplicity check after 40G.** Losing the drive angle can still preserve the relative phase of two paths. One test of that phase distinguishes operations whose number histograms agree. The action ladder, a coherent preparation and the readout law still enter as assumptions.
+
+**Next assignment, 40H.** Screen the optimal cost of an approximate random-angle push when the allowed error shrinks with the push. Test for a transition in the required accuracy by bounding distinguishability on superpositions and constructing a conserving approximation. Separate a cost in the controller from a payment to a detector.
 
 ## Define what light could minimize
 
@@ -2391,6 +2396,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[40E · A loop that favors photons over blanks](OpticalStates/paircost.md)** Two real weights attain the weak limit of any number of these probes. An ordinary harmonic filling gives the leading blank rate after subtracting twice the loop area.
 
 **[40F · The stock behind a push](OpticalStates/reserve.md)** A unit displacement adds one quantum on average. Matching number histograms for every input through sixteen needs 3.27935 quanta ready on average. No fixed supply matches all inputs.
+
+**[40G · The phase that survives a random push](OpticalStates/anglecost.md)** On vacuum and one photon the unit push needs 1.368 quanta ready on average for counts alone and 1.552 to preserve the entire random-angle operation. Both use the same average gain of one.
 
 ## Decide what survives
 

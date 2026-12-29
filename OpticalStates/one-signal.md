@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 40F in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 40G in brief.
 
 ## Draw one picture
 
@@ -165,6 +165,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## The stock behind a push
 
 [See the calculation](reserve.md). Add a fixed arrow to a rotating arrow. Its average change of squared length hides the shortfall on launches that gain the most. Even a meter that reproduces only the count distributions must be ready for those gains.
+
+## The phase that survives a random push
+
+[See the calculation](anglecost.md). Split one photon between two paths. If two alternatives gain the same number in one arm, they pick up the same random phase. Their relative phase survives, and preserving it requires more stock than reproducing the separate counts.
 
 ## Take stock
 
