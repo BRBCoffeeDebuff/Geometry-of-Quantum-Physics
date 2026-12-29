@@ -1413,6 +1413,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Can hidden orbitals help the source?](OpticalStates/helpers.md) · Additional fermion orbitals cannot shorten this preparation with a free start and a full energy budget, even if we ignore their final state.
 
+## 280. The angle selected by a wave
+
+[The angle selected by a wave](OpticalStates/oneangle.md) · The best single move sets an exact angle for up to three matched pairs. One wave needs a 36-degree turn. A closer independent preparation need not be faster.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

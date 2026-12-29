@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 41P in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 41Q in brief.
 
 ## The shortest way to see the difference
 
@@ -370,6 +370,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## Can hidden orbitals help the source?
 
 [See the calculation](helpers.md). Additional fermion orbitals cannot shorten this preparation with a free start and a full energy budget, even if we ignore their final state.
+
+## The angle selected by a wave
+
+[See the calculation](oneangle.md). The best single move sets an exact angle for up to three matched pairs. One wave needs a 36-degree turn. A closer independent preparation need not be faster.
 
 ## Take stock
 
