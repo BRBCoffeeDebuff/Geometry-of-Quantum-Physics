@@ -1325,6 +1325,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A local junction on a light ray](OpticalStates/lightline.md) · Move a switch after the reading. A mathematical device can pass every one-photon test and still let that switch affect the past. The ideal local current junction cannot do that.
 
+## 258. A trap in testing scale symmetry
+
+[A trap in testing scale symmetry](OpticalStates/octaves.md) · Scale every frequency by two and a whole pattern of resonances moves up one rung. The junction repeats its response while it converts one vibration into several. Doubling alone does not enforce a fixed count.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

@@ -147,7 +147,8 @@ def main():
                        "sheettime.py", "sheettime_plot.py",
                        "chirplimit.py", "chirplimit_plot.py",
                        "earlyshare.py", "earlyshare_plot.py",
-                       "lightline.py", "lightline_plot.py"):
+                       "lightline.py", "lightline_plot.py",
+                       "octaves.py", "octaves_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

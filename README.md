@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A local junction on a light ray](OpticalStates/lightline.md) In an ideal free field, locality and exact scale symmetry reduce reversible routing to a rotation or reflection. The mixing angle and the quantum source remain inputs.
+**Current finding** · [A trap in testing scale symmetry](OpticalStates/octaves.md) A junction can repeat exactly every octave and still create additional excitations. A second exact scale ratio such as three changes the conclusion.
 
 ### What the geometry explains so far
 
@@ -168,6 +168,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [40R · Could two incident phases force whole transfer?](OpticalStates/chirplimit.md) | If the joint pure wave has finite Schmidt rank for two distinct chirps, a fixed conversion preserving total frequency cannot feed two continuous positive outputs at once. |
 | [40S · Can a clock enforce whole transfer?](OpticalStates/earlyshare.md) | A uniform bound by the incident past excludes positive energies on both arms for a source reaching zero frequency. Timing probabilities and energy give different comparisons. |
 | [40T · What can a local junction do without a time scale?](OpticalStates/lightline.md) | In a fixed free current theory, a vacuum-preserving reversible local junction respecting translations and all dilations can only rotate or reflect the currents. |
+| [40U · Does exact doubling suffice for whole transfer?](OpticalStates/octaves.md) | Even exact doubling on the whole local current model allows extra excitations. Two independent exact ratios would restore the continuous symmetry. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

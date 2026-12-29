@@ -41,7 +41,7 @@ python3 -B OpticalStates/lightline_plot.py
 python3 -B OpticalStates/verify_share.py
 ~~~
 
-Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0, Matplotlib 3.10.8. No seed. The first two scripts produce six tables and a figure. The last replays Notes 40O–40T in a disposable directory, matching 40 tables and six figures byte for byte.
+Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0, Matplotlib 3.10.8. No seed. The first two scripts produce six tables and a figure. At the 40T checkpoint the last command reproduced 40 tables and six figures from 40O–40T. It now [includes 40U](octaves-check.md#reproduction-and-failed-controls).
 
 * [Field calibration](lightline-calibration.csv) integrates the difference quotient with exterior contributions included. [Point removal](lightline-capacity.csv) compares the log integral, series and trial sheet bound.
 * [Direct state propagation](lightline-data.csv) applies the phase to two number indices then integrates oscillator wave functions on the positive half-line. The unused early modes trace out at fixed late occupation. The held-out strength 0.25 gives 0.707036. Translation of the late pulse inside its line preserves total occupation exactly, so the second separation is a symmetry control, not a separate numerical propagation in time.

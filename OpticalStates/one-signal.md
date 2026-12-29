@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 40T in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 40U in brief.
 
 ## Can a signal divide?
 
@@ -16,7 +16,9 @@ Three routes go further. Each adds a different physical premise.
 | [No early energy deficit](earlyshare.md) for every incoming pulse down to zero frequency | The ideal converter cannot send positive energy to both arms in one pair | An initially powered device or different local energy accounting changes the bound. |
 | [A reversible local junction](lightline.md) on the full free current field with no preferred time or scale | Just a real rotation or reflection of the currents, hence one excitation stays one | This begins with a quantum field and requires exact symmetry at every scale. |
 
-**The third route explains the most within its model.** It still assumes the single excitation. If the same matrix mixes classical waves, they share energy continuously. If we start with a quantum superposition, we still have to explain the record that singles out one alternative. All six studies can be [replayed together](lightline-check.md#reproduction).
+**The third route explains the most within its model.** It still assumes the single excitation. If the same matrix mixes classical waves, they share energy continuously. If we start with a quantum superposition, we still have to explain the record that singles out one alternative.
+
+[One vibration can become several even when every octave repeats exactly](octaves.md). A device with resonances arranged on a geometric sequence keeps the doubling symmetry but breaks continuous scaling. This exposes a weakness in testing the third route with only octave-spaced copies of a pulse. All seven studies can be [replayed together](octaves-check.md#reproduction-and-failed-controls).
 
 ## Earlier tests of the source and the detector
 
@@ -243,6 +245,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## A local junction on a light ray
 
 [See the calculation](lightline.md). Move a switch after the reading. A mathematical device can pass every one-photon test and still let that switch affect the past. The ideal local current junction cannot do that.
+
+## A trap in testing scale symmetry
+
+[See the calculation](octaves.md). Scale every frequency by two and a whole pattern of resonances moves up one rung. The junction repeats its response while it converts one vibration into several. Doubling alone does not enforce a fixed count.
 
 ## Take stock
 

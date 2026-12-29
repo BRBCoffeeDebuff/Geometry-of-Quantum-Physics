@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 40U.** Screen known particle-producing endomorphisms of the free current. Remove continuous scale covariance and test how much a discrete set of rescaled pulses can hide. Compare a locally allowed conversion with a mere delay.
+**Current assignment — Note 40V.** Screen the detection of extra quanta at a finite low-frequency threshold in the current example. Bound missing weight or find an inclusive readout without invisible soft modes. Keep symmetry tests separate from particle counting.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 40T](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 40U](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 40T |
+| Criterion | Assessment after 40U |
 |---|---|
-| Proof | [Established field theory](OpticalStates/lightline-proof.md) confines a reversible local junction respecting every time scale to real orthogonal mixing in the specified free current model. |
-| Simplicity | The same sheet that compares pulses shows why removing an instant leaves these local measurements recoverable. This uses an ideal continuum. |
-| Measurable distinction | [A late switch](OpticalStates/lightline-check.md) catches a nonlocal phase rule that agrees with identity on all one-photon inputs. This is a simulated inconsistency, with no physical signal into the past. |
+| Proof | [The counterexample](OpticalStates/octaves-proof.md) obeys locality on the light ray and exact doubling but changes particle number. Continuous covariance was essential in 40T. |
+| Simplicity | A geometric series of phase scales explains why checking octaves alone misses the difference. A mean squared chord measures the weight outside one excitation. |
+| Measurable distinction | [Bounds for the reference band](OpticalStates/octaves-check.md) place at least 90.43% of launches outside the one-excitation sector of this model. Low-energy detection remains unresolved. No experiment has been run. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The field model already assumes quantum states, a vacuum and the commutator. It neither sets the action unit nor records an individual outcome.
+**Current limit.** A mathematical field model still assumes a vacuum, an action convention, and quantum probabilities. No microscopic detector or fundamental departure is established.
 
 ## Progress
 
@@ -408,8 +408,9 @@
 | [40R](OpticalStates/chirplimit.md) | Could two incident phases force whole transfer? | If the joint pure wave has finite Schmidt rank for two distinct chirps, a fixed conversion preserving total frequency cannot feed two continuous positive outputs at once. |
 | [40S](OpticalStates/earlyshare.md) | Can a clock enforce whole transfer? | A uniform bound by the incident past excludes positive energies on both arms for a source reaching zero frequency. Timing probabilities and energy give different comparisons. |
 | [40T](OpticalStates/lightline.md) | What can a local junction do without a time scale? | In a fixed free current theory, a vacuum-preserving reversible local junction respecting translations and all dilations can only rotate or reflect the currents. |
-| [40U](#from-a-wave-to-a-detector-record) | Can a local junction pass an octave test while changing the number of excitations? | Next |
-| [40V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [40U](OpticalStates/octaves.md) | Does exact doubling suffice for whole transfer? | Even exact doubling on the whole local current model allows extra excitations. Two independent exact ratios would restore the continuous symmetry. |
+| [40V](#from-a-wave-to-a-detector-record) | Can a finite detector tell that one excitation has become several? | Next |
+| [40W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1610,7 +1611,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 40T.** The sheet explains how to remove a point in the current geometry. The classification needs known quantum field theory. A conventional beam splitter calculation is shorter when the junction is given.
 
-**Next assignment, 40U.** Screen known particle-producing endomorphisms of the free current. Remove continuous scale covariance and test how much a discrete set of rescaled pulses can hide. Compare a locally allowed conversion with a mere delay.
+**Three hundred and thirty-eighth decision, 29 December 2026.** [40U](OpticalStates/octaves.md) constructs a local counterexample using known particle production. The one-excitation loss is at least 90.43% in the reference band and is higher halfway to the next octave.
+
+**Simplicity check after 40U.** Doubling just reindexes a geometric sequence. The mean squared chord gives the fraction leaving one excitation. The field representation itself is assumed.
+
+**Next assignment, 40V.** Screen the detection of extra quanta at a finite low-frequency threshold in the current example. Bound missing weight or find an inclusive readout without invisible soft modes. Keep symmetry tests separate from particle counting.
 
 ## Define what light could minimize
 
@@ -2489,6 +2494,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[40S · How early is too early?](OpticalStates/earlyshare.md)** A box that can never borrow energy is more restricted than one that merely balances at the end. With the specified readings the stronger law rules out a pair for unrestricted inputs.
 
 **[40T · A local junction on a light ray](OpticalStates/lightline.md)** In an ideal free field, locality and exact scale symmetry reduce reversible routing to a rotation or reflection. The mixing angle and the quantum source remain inputs.
+
+**[40U · A trap in testing scale symmetry](OpticalStates/octaves.md)** A junction can repeat exactly every octave and still create additional excitations. A second exact scale ratio such as three changes the conclusion.
 
 ## Decide what survives
 
