@@ -1105,6 +1105,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Combine two kinds of pulses](OpticalStates/spacing.md) and require the same clock to tell whether their total is zero. Too many different sums would require more cancellations than a bounded phase range allows. This gives a conditional common spacing. It relies on additivity, exact discrimination on every sum and a hard limit on the range. A finite variance alone fails.
 
+## 203. An accurate clock can turn both ways
+
+[An accurate clock](OpticalStates/fold.md) can turn both ways. Make the phase climb for nine tenths of the circle, then come down quickly. The rotor yields one positive unit of momentum about 80% of the time. Rarer large reverse changes make the mean zero. Preserving the same empty-test probabilities does not specify a payment.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

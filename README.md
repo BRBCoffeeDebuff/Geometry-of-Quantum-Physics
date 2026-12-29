@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A common step from one empty test](OpticalStates/spacing.md) A single bounded phase pointer that sees zero perfectly for all sums forces the contributions onto a common lattice. An unbounded pointer with finite variance evades the result. The proof gives no physical value for the step.
+**Current finding** · [An accurate clock can turn both ways](OpticalStates/fold.md) A phase imprint can put almost every rotor into one positive momentum state while the mean is zero. The missing events carry large reverse momenta. The cost of high accuracy diverges even when the test of emptiness works perfectly.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -103,6 +103,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [38O · Can finite linear control of a two-state probe reproduce the return law?](OpticalStates/pulses.md) | Any finite strength misses the Gaussian on every open interval. Twelve rotations come within a few parts per million over a chosen range, then repeat. |
 | [38P · Can rare long runs or feedback give the exact Gaussian return?](OpticalStates/stopping.md) | No finite blank completion survives an exact Gaussian coherent scan for bounded linear drives on each branch. With at most 16 incoming photons, 15 sequential resonant probes suffice and are necessary in the stated class. |
 | [38Q · Can a clock reading optical phase turns give an exact vacuum record?](OpticalStates/spacing.md) | One bounded phase pointer tests zero perfectly on every positive sum only for contributions on a common lattice. This fixes no absolute scale. A two-sided law with finite variance and unbounded support defeats the converse without the span assumption. |
+| [38R · Can the clock record a full turn at finite kinetic cost?](OpticalStates/fold.md) | A continuous phase that climbs then returns can keep the blank law exactly with finite mean kinetic energy. Its signed mean momentum vanishes. Concentrating one positive momentum costs energy inversely proportional to the miss probability. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

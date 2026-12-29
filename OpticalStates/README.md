@@ -2,7 +2,7 @@
 
 **[What one signal tells us through 38P](one-signal.md)** · [The current argument and its limits](chain.md) · [Phase areas](pairing.md) · [Calibration](calibrate.md) · [Energy and destination](ports.md) · [What exits](outgoing.md) · [What is stored](local.md) · [The energy counterexample](forms.md) · [The distance picture](route.md) · [The clock sequence](isolate.md) · [The two-pass experiment](multi.md) · [Six-port experiment](rays.md) · [How the reference detector acquires numbers](../OutcomeGeometry/passive.md) · [Research plan](../RESEARCH_PLAN.md) · [Project index](../README.md)
 
-**[A shared step](spacing.md)** · [A finite blank record](stopping.md) · [Two states and many pushes](pulses.md) · [A fixed action level](level.md) · [A histogram test](ceiling.md) · [A bit and a payment](payment.md) · [An early reading](meter.md) · [An independent clock](ticks.md) · [Two times on one beam](windows.md) · [When vacuum calibration matters](anchor.md) · [The optimum binary response](binary.md) · [A gate and a memory](memory.md) · [The energy limit](budget.md) · [The cost of two templates](filters.md) · [The blank probability fails](blank.md) · [A finite-energy test pair](partner.md) · [The sharp early limit](earliest.md) · [Two visible readings](spiral.md) · [Limits of finite memory](poles.md)
+**[A rotor with inertia](fold.md)** · [A shared step](spacing.md) · [A finite blank record](stopping.md) · [Two states and many pushes](pulses.md) · [A fixed action level](level.md) · [A histogram test](ceiling.md) · [A bit and a payment](payment.md) · [An early reading](meter.md) · [An independent clock](ticks.md) · [Two times on one beam](windows.md) · [When vacuum calibration matters](anchor.md) · [The optimum binary response](binary.md) · [A gate and a memory](memory.md) · [The energy limit](budget.md) · [The cost of two templates](filters.md) · [The blank probability fails](blank.md) · [A finite-energy test pair](partner.md) · [The sharp early limit](earliest.md) · [Two visible readings](spiral.md) · [Limits of finite memory](poles.md)
 
 **[Four sides of a square](gated.md)** · [The timing price of a full phase](deadline.md) · [Turning simultaneous memories](mixer.md) · [A moving cut](cut.md) · [Recovering phase from separated pulses](turning.md) · [Joining two parts of the sheet](seam.md)
 
@@ -576,3 +576,11 @@ Run stopping.py and stopping_plot.py as in [Replay](#replay). Deterministic chec
 [Proof and comparisons](spacing-proof.md), [experiment](spacing-test.md), [checks](spacing-check.md), [sums](spacing-sums.csv), [phase grid](spacing-grid.csv), [control](spacing-control.csv), [input weights](spacing-weights.csv), [optimized pointer](spacing-fit.csv), [traces](spacing-curve.csv), [sample size](spacing-test.csv). Next examine physical rotation and cost.
 
 Run spacing.py and spacing_plot.py as in [Replay](#replay). Deterministic checks to $10^{-9}$ on resolved identities. Replay matched 400 tables and 69 figures byte for byte.
+
+## 38R · Can the clock record a full turn at finite kinetic cost?
+
+29 December 2026 UTC · [Source d217651](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d2176512db88eccf02809ca1f083fa45e991725c) · [Frozen comparison 61b6bbe](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/61b6bbe07948ff3662dc686ed30aebcc9104f2e7) · [Closest result and search log](fold-protocol.md) · [Finding, derivation and test](fold.md) · [Data](fold-data.csv) · [Solver](fold.py) · [Plot](fold_plot.py)
+
+[Proof](fold-proof.md), [sharp coefficient](fold-price.md), [experiment and tests](fold-check.md), [grids](fold-grid.csv), [cutoffs](fold-trunc.csv), [orders](fold-orders.csv), [smoothing](fold-smooth.csv), [alternative preparation](fold-ready.csv), [cost](fold-price.csv), [independent calculation](fold-ode.csv), [sample size](fold-test.csv). Next let the rotor move during the interaction.
+
+Run fold.py and fold_plot.py as in [Replay](#replay). Resolved probabilities agree within $10^{-9}$, with the discontinuous amplitude sampling exception and correction recorded. Replay matched 409 tables and 70 figures byte for byte.

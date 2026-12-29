@@ -92,7 +92,8 @@ def main():
                        "level.py", "level_plot.py",
                        "pulses.py", "pulses_plot.py",
                        "stopping.py", "stopping_plot.py",
-                       "spacing.py", "spacing_plot.py"):
+                       "spacing.py", "spacing_plot.py",
+                       "fold.py", "fold_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))
