@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 41A.** Screen whether a harmonic filling can replace the discrete clock cost. Classify the cheapest distinguishable local mixers on a continuous time line and test strict finite duration.
+**Current assignment — Note 41B.** Screen the conversion of the optimal charged signal to one neutral wave quantum. Vary the calibrated channels and threshold and include the unobserved soft modes.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 40Z](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 41A](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 40Z |
+| Criterion | Assessment after 41A |
 |---|---|
-| Proof | [A single transfer](OpticalStates/quiet-proof.md) follows at minimum energy and full global distinction on a filled ring without specifying the charge mean. |
-| Simplicity | A spectral gap and a determinant identity do different jobs. The remaining level spacing, occupation rule and readout are physical inputs. |
-| Measurable distinction | [A local test](OpticalStates/quiet-check.md) can miss up to 25% of perfectly distinguishable changes with one hidden direction. Both calculations are conventional fermion physics. |
+| Proof | [A minimum on the open line](OpticalStates/onepole-proof.md) selects a common time profile up to scale, origin and fixed channels for an ideal free fermion mixer. |
+| Simplicity | The surface counts extra excitations. The prescribed determinant is necessary to match both clocks. Slater statistics and a filled source remain inputs. |
+| Measurable distinction | [One specified finite drive](OpticalStates/onepole-check.md) produces extra excitations on at least 10.2% of ideal trials with no change in net charge. No experimental departure from standard physics. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The finite ring supplies an energy gap. A change of channel basis can hide a transfer from a named receiver.
+**Current limit.** This count is dimensionless. Its relation to optical quanta and the energy left at a detector requires a separate physical coupling.
 
 ## Progress
 
@@ -414,8 +414,9 @@
 | [40X](OpticalStates/chargeplane.md) | Would a grid of charges let a splitter turn freely? | For two neutral currents in a rank-two lattice algebra, the best unconditional agreement with a 30° turn is 75% even with enhanced symmetry. |
 | [40Y](OpticalStates/chargecost.md) | When does the shortest charged drive deliver one? | At mean transfer one from a single filled ladder, least drive energy forces one transfer. Excess energy bounds errors. A second source breaks certainty. |
 | [40Z](OpticalStates/quiet.md) | Can distinguishability replace the imposed mean transfer? | In a filled ring the cheapest perfectly distinguishable free-fermion signal is one orthogonal transfer. Two receivers can still look unchanged one trial in four. |
-| [41A](#from-a-wave-to-a-detector-record) | What does minimum harmonic stretching select without a fixed period? | Next |
-| [41B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [41A](OpticalStates/onepole.md) | Can a surface replace the fixed clock? | Least stretching for a distinct signal selects a shared Lorentzian clock on a filled line. No nonconstant optimal drive can switch off exactly. |
+| [41B](#from-a-wave-to-a-detector-record) | Does the least disturbing charge transfer give one detectable wave quantum? | Next |
+| [41C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1640,7 +1641,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 40Z.** The spectral gap restricts the energy. The filled state and Slater minors fix the directions. The apparatus must still couple to those directions.
 
-**Next assignment, 41A.** Screen whether a harmonic filling can replace the discrete clock cost. Classify the cheapest distinguishable local mixers on a continuous time line and test strict finite duration.
+**Three hundred and forty-fourth decision, 29 December 2026.** [41A](OpticalStates/onepole.md) removes the spectral gap and classifies the least stretching pulse at fixed distinction. Its common clock needs a constant determinant. The charge unit is still input.
+
+**Simplicity check after 41A.** One boundary matrix and an ordinary harmonic extension suffice to predict the disturbance count. The surface does not select a physical charge or a detector.
+
+**Next assignment, 41B.** Screen the conversion of the optimal charged signal to one neutral wave quantum. Vary the calibrated channels and threshold and include the unobserved soft modes.
 
 ## Define what light could minimize
 
@@ -2531,6 +2536,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[40Y · One transfer at minimum energy](OpticalStates/chargecost.md)** A single filled source and a minimum-energy drive turn a calibrated mean of one into one transfer on every ideal trial. The output direction stays free.
 
 **[40Z · One distinguishable change](OpticalStates/quiet.md)** At minimum energy a perfectly distinguishable free-fermion signal moves one particle between orthogonal directions. The two named receivers can still look unchanged in a quarter of trials.
+
+**[41A · The cheapest pulse on an open line](OpticalStates/onepole.md)** A harmonic surface counts excitations of a filled line. Its minimum selects a common Lorentzian shape for the particle and vacancy with a constant determinant. A physical action unit is still assumed.
 
 ## Decide what survives
 

@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 40Z in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 41A in brief.
 
 ## Can a signal divide?
 
@@ -269,6 +269,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## One distinguishable change
 
 [See the calculation](quiet.md). Ask for a signal that can always be distinguished from the undriven filled state. One step suffices. Its direction is set by the drive and can lie partly outside the receivers.
+
+## The cheapest pulse on an open line
+
+[See the calculation](onepole.md). Fill the mixer's time history like a temperature map. The stretching cost counts the mean particles lifted from a filled sea. A perfectly clean turn has long tails.
 
 ## Take stock
 

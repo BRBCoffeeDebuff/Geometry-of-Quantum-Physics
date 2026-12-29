@@ -1349,6 +1349,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One distinguishable change](OpticalStates/quiet.md) · Ask for a signal that can always be distinguished from the undriven filled state. One step suffices. Its direction is set by the drive and can lie partly outside the receivers.
 
+## 264. The cheapest pulse on an open line
+
+[The cheapest pulse on an open line](OpticalStates/onepole.md) · Fill the mixer's time history like a temperature map. The stretching cost counts the mean particles lifted from a filled sea. A perfectly clean turn has long tails.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
