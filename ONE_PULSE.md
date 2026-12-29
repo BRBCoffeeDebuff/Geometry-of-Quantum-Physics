@@ -1241,6 +1241,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Count the signals on a blank line](OpticalStates/alarms.md). The same normalized area predicts how informative a near-perfect removal can be. A better choice of operation reduces the four-level blank rate from 15.94% to 3.42% at essentially unchanged photon signal rate.
 
+## 237. Retuning within the same time window
+
+[Change what the apparatus listens for](OpticalStates/retune.md) without changing the incoming photon or the interval. Both the chance of remaining light and the relative blank rate can fall together. Far into this limit the meter almost never signals. A physical frequency cap prevents the same improvement.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 39Y in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 39Z in brief.
 
 ## Draw one picture
 
@@ -138,10 +138,16 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 
 [Measure blank trials too](alarms.md). A different choice of the inverse can keep the leading photon signal rate and improve the blank rate dramatically. For the cubic pair, with equal numbers of the two inputs, the best limiting result is about one blank signal per 14.14 photon signals as the conditional field approaches vacuum. What if we can listen to more than two components during the same interval?
 
+## Retune the waves inside the window
+
+[Changing both sampled shapes](retune.md) allows a quieter signal on the same input. Draw time as the log of the ratio of elapsed and remaining duration. A Gaussian on that drawing gives two smooth weights in the ordinary lab clock. Increasing the carrier can reduce both relative blank alarms and the conditional chance of remaining light. The signal rate falls sharply and the frequency cost grows.
+
 ## Take stock
 
 | Picture | What it explains | What it uses |
 |---|---|---|
+| A pair of shapes traced against each other | How the measured area limits blank alarms during removal | A fixed incident quadrature, a Gaussian field vacuum and control of one quantum oscillator |
+| The gate drawn on a stretched clock | Why changing the shapes can improve the blank ratio | A family of oscillating weights, increasing physical frequency and declining success |
 | A sheet filled in from its boundary | A distance between histories | A calibrated clock, measured waveforms, and an energy minimization rule |
 | Two energy curves meeting | Why one forward step can resonate | Discrete light and rotor momenta, a matched frequency and an exchange interaction |
 | Two arrows against a reference | A measurable phase change that survives a common clock error | Two brightnesses, a calibrated reference, the one-step record and ordinary optical statistics |
