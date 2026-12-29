@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 40F.** Screen exact implementation of the prescribed pushes by a closed controller with conserved total action in a calibrated optical mode. Compare the full family of number inputs with a finite range, bound the required reservoir and distinguish approximating a number histogram from a coherent detector operation.
+**Current assignment — Note 40G.** Screen the cost of reproducing a displacement with uniformly random phase on the vacuum and one-photon span, including superpositions. Test whether preserving the relative phase remaining in the channel raises the minimum reserve above the number-only calculation. Start with radius one and a common conserving controller. Distinguish the phase-averaged channel from an exact unitary and identify an interference test.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 40E](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 40F](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 40E |
+| Criterion | Assessment after 40F |
 |---|---|
-| Proof | [Two real waveforms](OpticalStates/paircost-proof.md) suffice in the weak limit under matched energy and blank constraints. With ratio 0.01 the best joint probability per energy tends to 0.156455 for the cubic input. |
-| Simplicity | [An oriented loop](OpticalStates/paircost-loop.png) makes the reduction in blank response visible as a cancellation of stretching and twice signed area. The auxiliary filling is determined by the histories. |
-| Measurable distinction | [An all-strength test](OpticalStates/paircost-check.md) can exclude commuting field readings. It agrees with ordinary quantum optics. No experimental data. |
+| Proof | [A conserving controller](OpticalStates/reserve-proof.md) must cover each upward tail of a count distribution. The minimum mean grows as the square root of the largest permitted input number for an ideal unit displacement. |
+| Simplicity | [The loop](OpticalStates/paircost-loop.png) explains blank suppression. Ordinary arrow addition explains reserve growth. The discrete probabilities still come from quantum mechanics. |
+| Measurable distinction | [Counting outputs above a cap](OpticalStates/reserve-check.md) can reject an inadequate controller. This tests an apparatus and its supplies within standard physics. No experimental data. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The controller that powers a displacement is still prescribed. The coefficient concerns disturbance of the wave and does not imply a detector payment.
+**Current limit.** The least expensive construction can erase phase. It reproduces number histograms only. The origin of the action unit and its transfer to a lasting record remain open.
 
 ## Progress
 
@@ -393,8 +393,9 @@
 | [40C](OpticalStates/adjust.md) | What does the pointer restriction cost after retuning? | A finite design reaches 11.08% joint success under an 11.37% ceiling at one blank signal per 10,000. Retuning restores the leading small-blank law. |
 | [40D](OpticalStates/faint.md) | How little energy can the meter add? | Under a fixed positive energy cap even a bounded range of controls matches the leading small-blank law. Energy per success still diverges. |
 | [40E](OpticalStates/paircost.md) | Can one loop describe a whole bank of probes? | Two real time weights give the sharp weak limit. Stretching minus twice signed area gives the leading blank rate of their interference measurement. |
-| [40F](#from-a-wave-to-a-detector-record) | Can a closed controller pay for the prescribed push? | Next |
-| [40G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [40F](OpticalStates/reserve.md) | What supply can pay for the push? | Even the number histograms require a reserve growing as the square root of the input range. The signed mean change stays fixed. |
+| [40G](#from-a-wave-to-a-detector-record) | Does forgetting the drive angle make number histograms sufficient? | Next |
+| [40H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1535,7 +1536,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 40E.** The boundary picture makes the sign of the interference visible. Direct quantum optics gives the same result with one complex amplitude. The two real waveforms replace an arbitrary bank only for this question and limit.
 
-**Next assignment, 40F.** Screen exact implementation of the prescribed pushes by a closed controller with conserved total action in a calibrated optical mode. Compare the full family of number inputs with a finite range, bound the required reservoir and distinguish approximating a number histogram from a coherent detector operation.
+**Three hundred and twenty-third decision, 29 December 2026.** [40F](OpticalStates/reserve.md) gives the exact minimum mean and range of a controller for number histograms on a finite menu. A fixed normalized supply fails on all numbers even if the mean change is independent of the input. The phase-sensitive operation is a stronger demand.
+
+**Simplicity check after 40F.** Adding two arrows accounts for the square-root growth. The least simultaneous stock is a one-dimensional probability calculation. Both pictures take the starting action scale as given.
+
+**Next assignment, 40G.** Screen the cost of reproducing a displacement with uniformly random phase on the vacuum and one-photon span, including superpositions. Test whether preserving the relative phase remaining in the channel raises the minimum reserve above the number-only calculation. Start with radius one and a common conserving controller. Distinguish the phase-averaged channel from an exact unitary and identify an interference test.
 
 ## Define what light could minimize
 
@@ -2384,6 +2389,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[40D · How little energy can the meter add?](OpticalStates/faint.md)** Energy per launch can tend to zero while the leading joint rate survives. The cost of all attempts divided by successes must diverge.
 
 **[40E · A loop that favors photons over blanks](OpticalStates/paircost.md)** Two real weights attain the weak limit of any number of these probes. An ordinary harmonic filling gives the leading blank rate after subtracting twice the loop area.
+
+**[40F · The stock behind a push](OpticalStates/reserve.md)** A unit displacement adds one quantum on average. Matching number histograms for every input through sixteen needs 3.27935 quanta ready on average. No fixed supply matches all inputs.
 
 ## Decide what survives
 

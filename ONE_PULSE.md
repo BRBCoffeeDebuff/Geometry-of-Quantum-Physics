@@ -1265,6 +1265,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A loop that favors photons over blanks](OpticalStates/paircost.md) · Follow two weights as a point around a loop. The stretch of the filling stays fixed under reflection while the signed area changes sign. That can turn a signal that favors the photon into a signal that mostly leaves light behind.
 
+## 243. The stock behind a push
+
+[The stock behind a push](OpticalStates/reserve.md) · Add a fixed arrow to a rotating arrow. Its average change of squared length hides the shortfall on launches that gain the most. Even a meter that reproduces only the count distributions must be ready for those gains.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
