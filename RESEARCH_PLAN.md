@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 35S.** Screen whether strict energy ordering of the quiet response and serial consistency alone can replace independent parallel filters. Try to infer a common action from re-splitting both sides of a monochromatic pulse, allowing a nonlinear depth rate and no preset action. Check sparse or bounded energies, untested frequencies, degeneracy and alternative responses.
+**Current assignment — Note 35T.** Screen whether a weak measurement at a time-history comparator can identify the same action at each color without very high totals or a common ordered receiver across colors. Connect the minimum sheet cost to the split energy under independently testable mean and gain calibrations. Include noncoherent and phase-blind counterexamples and check the necessity of a physical link between the two experiments.
 
 ## Current assessment
 
@@ -276,8 +276,9 @@
 | [35P](OutcomeGeometry/meter.md) | Can the detector tell us the size of a quantum? | Two measured action scales agree for calibrated coherent pulses. Agreement forces the compound Poisson energy law. A single photon under loss fails it. |
 | [35Q](OutcomeGeometry/quiet.md) | Can watching rejected light reveal a common action scale? | Composition forces an exponential quiet probability given energy. A mean test then fixes total energies. Both quiet curves still miss 4.89% fractional transfers. |
 | [35R](OutcomeGeometry/retap.md) | Can splitting a second time force whole payments and their destination? | Yes given conditional blank responses, route equivalence and additive energy. Twice the upper count bound in settings suffices. The test can be poorly conditioned. |
-| [35S](#from-a-wave-to-a-detector-record) | Do ordered quiet rates and route equivalence already force the action scale? | Next |
-| [35T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [35S](OutcomeGeometry/order.md) | Do ordered quiet rates and route equivalence already force equal payments? | At one frequency, recursive division turns strictly ordered rates into equally spaced energies. All multiples with a shared response force one action. Bounded sets leave gaps. |
+| [35T](#from-a-wave-to-a-detector-record) | Can the wave comparison and individual transfers share an action scale without extrapolating to high energies? | Next |
+| [35U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -944,7 +945,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 35R.** A single chord explains the single-unit allocation. The finite converse for many units is longer than the usual binomial expansion. It presumes actual energy records, a common scale, additive collection and strong conditional tests that finite-resolution instruments may struggle to perform.
 
-**Next assignment, 35S.** Screen whether strict energy ordering of the quiet response and serial consistency alone can replace independent parallel filters. Try to infer a common action from re-splitting both sides of a monochromatic pulse, allowing a nonlinear depth rate and no preset action. Check sparse or bounded energies, untested frequencies, degeneracy and alternative responses.
+**Two hundred and sixth decision, 29 December 2026.** [35S](OutcomeGeometry/order.md) drops the multiplicative rule for independent pulses. Counting applies first to rates. Reflected pairs and closure under smaller preparations then force equal steps in joules. Comparing all multiples using the same filter across colors fixes their ratios.
+
+**Simplicity check after 35S.** The reflection argument needs only ordering in place of a guessed proportionality. Ordinary optics remains shorter once the energy ladder and probabilities are given. The proof relies on demanding physical response tests, especially between colors.
+
+**Next assignment, 35T.** Screen whether a weak measurement at a time-history comparator can identify the same action at each color without very high totals or a common ordered receiver across colors. Connect the minimum sheet cost to the split energy under independently testable mean and gain calibrations. Include noncoherent and phase-blind counterexamples and check the necessity of a physical link between the two experiments.
 
 ## Define what light could minimize
 
@@ -1555,6 +1560,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[35Q · Weigh both sides of a splitter](OutcomeGeometry/quiet.md)** An energy-dependent blank response that composes across pulses and depths defines an action scale. Matching every quiet histogram still permits fractional payments.
 
 **[35R · Split one output again](OutcomeGeometry/retap.md)** With a calibrated quiet response and the same statistics along two routes, eight exact tap settings suffice for whole totals up to four and binomial allocation. Some wrong models pass to within billionths.
+
+**[35S · Recheck the smaller pulses](OutcomeGeometry/order.md)** Repeated splitting can turn an ordered response into equal payments. Comparing multiples across colors can force a common action scale. The comparison needs a reproducible relation between energy and the monitor.
 
 ## Decide what survives
 

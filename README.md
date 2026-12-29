@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · Can the shape of a pulse explain a detector reading?](OutcomeGeometry/route.md)** · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Split one output again](OutcomeGeometry/retap.md) With a calibrated quiet response and the same statistics along two routes, eight exact tap settings suffice for whole totals up to four and binomial allocation. Some wrong models pass to within billionths.
+**Current finding** · [Recheck the smaller pulses](OutcomeGeometry/order.md) Repeated splitting can turn an ordered response into equal payments. Comparing multiples across colors can force a common action scale. The comparison needs a reproducible relation between energy and the monitor.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -26,6 +26,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [35P · Can the detector tell us the size of a quantum?](OutcomeGeometry/meter.md) | Two measured action scales agree for calibrated coherent pulses. Agreement forces the compound Poisson energy law. A single photon under loss fails it. |
 | [35Q · Can watching rejected light reveal a common action scale?](OutcomeGeometry/quiet.md) | Composition forces an exponential quiet probability given energy. A mean test then fixes total energies. Both quiet curves still miss 4.89% fractional transfers. |
 | [35R · Can splitting a second time force whole payments and their destination?](OutcomeGeometry/retap.md) | Yes given conditional blank responses, route equivalence and additive energy. Twice the upper count bound in settings suffices. The test can be poorly conditioned. |
+| [35S · Do ordered quiet rates and route equivalence already force equal payments?](OutcomeGeometry/order.md) | At one frequency, recursive division turns strictly ordered rates into equally spaced energies. All multiples with a shared response force one action. Bounded sets leave gaps. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

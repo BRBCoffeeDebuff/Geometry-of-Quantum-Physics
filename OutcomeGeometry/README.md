@@ -160,3 +160,11 @@ Run quiet.py and quiet_plot.py with weak.py available as in [Replay](#replay). I
 [Proof](retap-proof.md) uses the Bernoulli obstruction in Albeverio et al. §4.1 Eq. 9. The [polynomial bound](retap-cert.csv), [missing setting](retap-min.csv) and [hidden totals](retap-mixed.csv) separate exact and finite claims. [Design and controls](retap-check.md) give [30,291 launches](retap-test.csv), .003 bias and .01 risk. Next remove the parallel assumption.
 
 Run retap.py and retap_plot.py with weak.py available as in [Replay](#replay). Optical calculation to $10^{-9}$, decimals to 94 significant digits. [Linear program](retap-grid.csv) retained with failed normalization checks and independently recomputed errors.
+
+## 35S · Do ordered quiet rates and route equivalence already force equal payments?
+
+29 December 2026 UTC · [Source e8b33c9](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e8b33c90768ba2c951eb03426500ba26c69e9886) · [Frozen comparison b6bfabb](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b6bfabbe103678e2848becfe2bbb0aed78cd0e23) · [Closest result and search log](order-protocol.md) · [Finding, derivation and test](order.md) · [Data](order-data.csv) · [Solver](order.py) · [Plot](order_plot.py)
+
+[Proof](order-proof.md) distinguishes the prior affine result of Krühner and Larsson Prop. 5.1. [Pairings](order-pairs.csv) and a [flat-response control](order-flat.csv) test strict order. [Direct design](order-test.csv) uses 16,134 launches, .002 bias and .01 risk. [Rare branches](order-rare.csv) can make recursive testing impractical. Next connect the result to the action scale of a wave comparison.
+
+Run order.py and order_plot.py with weak.py available as in [Replay](#replay). Exact rational order bounds, exhaustive permutations to level 8 and [independent optical modes](order-modes.csv) to $10^{-9}$.

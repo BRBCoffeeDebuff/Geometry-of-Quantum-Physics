@@ -797,6 +797,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Divide one output again](OutcomeGeometry/retap.md) and compare with diverting the same amount of light directly to a monitor. For a single unit, any partial sharing lowers the quiet probability relative to the line joining the two endpoints. Matching that line fixes the all-or-nothing probabilities when the mean is known. A finite extension works for larger totals under explicit calibration and route assumptions.
 
+## 126. Recheck the smaller pulses
+
+[Check the smaller totals](OutcomeGeometry/order.md) as well. A nonlinear response can identify equally spaced rate marks but label them with uneven energies. Dividing every smaller pulse forces the labels into equal steps by energy conservation. Strict ordering shared between colors can tie those steps to frequency.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
