@@ -75,6 +75,18 @@ Set a device to double one wave component and halve the other. Switch off the in
 
 The real-line kernel used in [the proof](ruler-proof.md) comes from comparing time histories. The reference variance comes from the chosen gain. The maximum supplies a way to check whether the drive makes the required optical resource. Merely drawing a new clock on the boundary does not make the device reach the maximum.
 
+### Can the same sheet explain a detector signal?
+
+Imagine a meter that listens with many wave shapes at once. Ask it to signal when one photon enters and the entire wave leaves empty. Give it two limits, one on energy added to the wave and one on false signals when the source is off. Reduce both limits in a fixed ratio. Under the [linear coupling assumptions](paircost-proof.md) the best leading performance needs just **two real time weights**, however many probes the meter contains.
+
+Use the first weight as a horizontal coordinate and the second as a vertical coordinate. The point traces a loop while the meter listens. Fill in each coordinate by the same minimum used earlier for wave histories. For the optimal weak construction the leading false response comes from stretching minus twice the signed area.
+
+![Two loops with the same stretching. Reflecting one changes the direction and increases the false response.](paircost-loop.png)
+
+Reflection changes the sign of the area while preserving both distances. This explains why the two settings can give very different numbers of false signals. In the usual complex notation the remaining noise measures how much of the combined waveform lies on one side of its Fourier spectrum, weighted by frequency. The geometric gain is a way to see the cancellation and to reduce a search over equipment to two functions. Matching the incoming photon still needs its shape. The proof also uses a quantum vacuum, a phase-sensitive readout and the probability rule.
+
+Now ask who pays. A [weak meter](faint.md) can disturb the line very little per attempt and still spend a great deal across all the attempts needed for one success. In a separate [single-mode example](anglecost.md) the mean added to the wave, the stock needed for the counts and the stock needed for interference are all different. The wave leaving empty does not identify what the detector kept.
+
 ## 5. What remains to be explained?
 
 A real test of simplification counts assumptions, including the instruments needed to interpret the geometry.
@@ -86,6 +98,8 @@ A real test of simplification counts assumptions, including the instruments need
 | Infer a common map from two histograms | Two real coordinates per optical mode per reference reading, integer count, a radial calibration for every pair | Signed comparison geometry and full wave access. A match interpretation still needs support |
 | Recover sharp optical probabilities from the map | Accessible sharp labels, independent products, passive mixing with known complex coefficients, exhaustiveness and consistency of finite circuits | A count basis and probabilities for all accessible sharp optical superpositions within the hypotheses |
 | Identify a stretched pulse by its quiet score | One-mode optical calibration, measured gain and angle, independent random displacement and a detector observing the specified mode | [One probability](ruler-check.md) bounds overlap with the target without assuming a Gaussian pulse |
+| Suppress blank signals while removing a known photon | A free field, a local simultaneous displacement, independent probes, an energy budget and a joint readout | [Two time weights and their area](paircost.md) suffice for the optimum in the weak limit |
+| Find the cost of a random-angle push | An optical oscillator with integer occupation, a conserving controller with free memory and a two-level input space | [A sharp minimum supply](anglecost.md) and an interference test that counts alone miss |
 | Predict one squeezed output | One specified mode, two complex gain coefficients, mean vacuum occupation, bosonic channel rules | A bound on every event and a complete count law at equality |
 
 Conventional quantum mechanics gives the predictions more directly once states, dynamics and measurements are specified. The geometric approach has been most useful for identifying a minimum, finding where information is lost and exposing hidden assumptions. So far no calibrated experiment in this record separates it from conventional quantum mechanics. A universal action scale, the origin of one lasting outcome, the dynamics of interacting matter and a geometric account of the full range of quantum phenomena remain open.

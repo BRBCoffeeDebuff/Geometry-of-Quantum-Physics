@@ -6,6 +6,16 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [The phase that survives a random push](OpticalStates/anglecost.md) On vacuum and one photon the unit push needs 1.368 quanta ready on average for counts alone and 1.552 to preserve the entire random-angle operation. Both use the same average gain of one.
 
+### What the geometry explains so far
+
+[Comparing whole histories](OpticalStates/route.md) gives a useful meaning to distance in time. Integrate the difference between the measured waveforms, draw that history on a boundary and calculate the smoothest interior that fits. This is a mathematical form of holography. A shortest flight time alone [misses interference](TemporalPaths/minimum.md).
+
+[Two real histories trace a loop](OpticalStates/paircost.md). The orientation of the loop explains a cancellation of false signals in a class of weak meters. [Counting the required supply](OpticalStates/reserve.md) also shows why an average energy change cannot tell us what a detector holds on any one launch.
+
+**The explanation is incomplete.** These results agree with conventional quantum mechanics. They leave the origin of the action unit, a single lasting record, and the dynamics of matter and spacetime open. The [research plan and decisions](RESEARCH_PLAN.md) track the tests, including failed ideas.
+
+### Research record
+
 | Read the light and record studies | What to look for |
 |---|---|
 | [35A · Can a pulse reveal a path and otherwise leave the wave fully recoverable?](OutcomeGeometry/silence.md) | Four weak light records can defeat perfect phase correction even without any reports. A stronger pulse permits an exact receiver. |
