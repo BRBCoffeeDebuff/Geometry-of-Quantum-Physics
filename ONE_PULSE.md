@@ -1257,6 +1257,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Retune the meter under a blank budget](OpticalStates/adjust.md) · A measurement that ignores more excitations can listen to a stronger part of the wave at the same allowed blank rate. At very low rates this can undo the leading efficiency loss. At practical rates the meter restriction still matters.
 
+## 241. How little energy can the meter add?
+
+[How little energy can the meter add?](OpticalStates/faint.md) · Turn the coupling down while listening to faster variations. In the limit the meter can do as well to leading order as any local meter, although both succeed very rarely. Counting all attempts makes the energy cost per success diverge.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

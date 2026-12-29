@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 40D.** Screen the best joint success under a second constraint on mean energy emitted into the line. Check fixed, shrinking and zero budgets and the cost of rare control settings. Seek a sharp law with bounded or weak deterministic couplings. Separate real energy retained in a record from the prescribed field disturbance.
+**Current assignment — Note 40E.** Screen a sharp coefficient for weak probes when the energy allowance is comparable to the blank rate. Test whether the entire meter can be reduced to the geometry of two real waveforms. Compare this cost with a fixed payment and account for what the meter leaves unexplained.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 40C](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 40D](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 40C |
+| Criterion | Assessment after 40D |
 |---|---|
-| Proof | [Retuning a linear probe](OpticalStates/adjust-proof.md) recovers the leading joint success law at small blank rate. A finite gap survives at the primary setting. |
-| Simplicity | One projection norm and the interval frequency weight bound all single displacement interactions. The fixed-strength construction sends increasing energy into the line. |
-| Measurable distinction | [A three-rate test](OpticalStates/adjust-check.md) can rule out a single controlled push under calibrated assumptions. No deviation from quantum mechanics or experimental data. |
+| Proof | [Two simultaneous limits](OpticalStates/faint-proof.md) give a sharp leading success law for the cubic photon. Added energy per launch may vanish, while cost per success diverges. |
+| Simplicity | Adjusting both wave shape and meter strength separates frequency from line energy. The result uses conventional quantum mechanics. |
+| Measurable distinction | [The finite ceiling](OpticalStates/faint-check.md) tests a restricted coupling with independently calibrated energy. No new empirical data or deviation from standard predictions. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The allowed mean energy of the meter output was unconstrained. The actual source of the action step and a lasting record are still open.
+**Current limit.** With energy allowance comparable to the blank allowance, only the order of the best success probability is known.
 
 ## Progress
 
@@ -391,8 +391,9 @@
 | [40A](OpticalStates/budgetline.md) | How often can a local signal leave vacuum under a blank budget? | For this pulse the leading rate is proportional to d times the eighth power of ln(1/d), where d is the blank cap. At one false signal in 10,000 the finite ceiling is 21.51%. |
 | [40B](OpticalStates/drive.md) | Can the local pointer dynamics implement the removal operation? | One simultaneous displacement implements the exact operator at efficiency at most 1/(2π). Relaxing the requirement on higher levels lets the fixed smooth pair reach 7.41% joint success in a finite design. |
 | [40C](OpticalStates/adjust.md) | What does the pointer restriction cost after retuning? | A finite design reaches 11.08% joint success under an 11.37% ceiling at one blank signal per 10,000. Retuning restores the leading small-blank law. |
-| [40D](#from-a-wave-to-a-detector-record) | Must the work delivered to the wave grow as blank signals fall? | Next |
-| [40E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [40D](OpticalStates/faint.md) | How little energy can the meter add? | Under a fixed positive energy cap even a bounded range of controls matches the leading small-blank law. Energy per success still diverges. |
+| [40E](#from-a-wave-to-a-detector-record) | How much success can a fixed budget per success buy? | Next |
+| [40F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1525,7 +1526,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 40C.** The logarithmic frequency factor explains why a constant loss of efficiency need not change the leading law. The same distinction is visible in ordinary quantum optics.
 
-**Next assignment, 40D.** Screen the best joint success under a second constraint on mean energy emitted into the line. Check fixed, shrinking and zero budgets and the cost of rare control settings. Seek a sharp law with bounded or weak deterministic couplings. Separate real energy retained in a record from the prescribed field disturbance.
+**Three hundred and twenty-first decision, 29 December 2026.** [40D](OpticalStates/faint.md) proves a sharp law when blank signals and radiated energy are both limited. Weak probes can match the unrestricted leading rate, even with diminishing disturbance on every attempt. The mean radiated energy per success then diverges.
+
+**Simplicity check after 40D.** A single inequality for the derivative of a wave bounds backaction at all frequencies. The controls and the selective measurement remain assumptions.
+
+**Next assignment, 40E.** Screen a sharp coefficient for weak probes when the energy allowance is comparable to the blank rate. Test whether the entire meter can be reduced to the geometry of two real waveforms. Compare this cost with a fixed payment and account for what the meter leaves unexplained.
 
 ## Define what light could minimize
 
@@ -2370,6 +2375,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[40B · What two linear probes can remove](OpticalStates/drive.md)** On the fixed smooth wave pair a single interaction reaches 3.31% joint success with an exact scaled removal rule, or 7.41% when it may also signal on higher levels. The earlier ideal instruction gives 20.79%.
 
 **[40C · Retune the meter under a blank budget](OpticalStates/adjust.md)** At one false signal per 10,000 the fixed smooth design reaches 7.41% joint success. Retuning gives 10.79% and changing the exponent gives 11.08%. The upper limit on a single push is 11.37%.
+
+**[40D · How little energy can the meter add?](OpticalStates/faint.md)** Energy per launch can tend to zero while the leading joint rate survives. The cost of all attempts divided by successes must diverge.
 
 ## Decide what survives
 
