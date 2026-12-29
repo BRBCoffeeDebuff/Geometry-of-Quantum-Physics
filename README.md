@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [The exact ending remembers the past](OpticalStates/encode.md) At a fixed energy price the entire past can be identified from an exact optimal ending. Inversion is unstable. One continuous reading fails the prescribed cost accuracy, and two suffice for all allowed pasts. This is a result about a specified processor.
+**Current finding** · [Five bits for a return pulse](OpticalStates/message.md) At fixed penalty and tolerance, an ideal classical processor needs exactly five bits of changing information at the cut. The device still needs calibrated sensing and playback. This is a cost of a specific task.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -126,6 +126,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [39L · How much action must a pulse have when its compensating tail has a deadline?](OpticalStates/ending.md) | A change of clock gives the sharp lower limit. A unit box with unit return time can approach 0.748328 but cannot reach it with finite energy. Both ends of the tail must be checked. |
 | [39M · Can a simpler return keep the action advantage at a fixed energy budget?](OpticalStates/afford.md) | With energy 2.25, two levels give action 0.80489, at most 0.01757 above the best waveform. Reversing the same levels raises action to 0.97457. |
 | [39N · How much of the past can a minimum-cost ending encode?](OpticalStates/encode.md) | The exact ending determines the whole past, with an unstable inverse. At the fixed energy price two continuous readings attain the target for all allowed signals. One cannot. |
+| [39O · How many distinct messages suffice at the time boundary?](OpticalStates/message.md) | At the chosen price and tolerance, 18 distinct replies are necessary and 32 suffice. The exact fixed message length is five bits. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

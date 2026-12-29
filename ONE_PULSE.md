@@ -1197,6 +1197,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Let the ending encode the past](OpticalStates/encode.md). Under a fixed energy price and real zero-area histories, a perfect record of the optimal return determines the entire input. Even the sign can be lost at finite precision. Two changing readings suffice for a controller to get within 0.0001 of optimal cost. A single continuous reading cannot do it.
 
+## 226. Five bits for a return pulse
+
+[Send a five-bit index](OpticalStates/message.md). Two weighted readings select a prepared return. Eighteen possible pasts demand mutually different answers, so four bits always fail somewhere. A library of 32 waveforms meets the cost tolerance for the entire class, including a specified reading error. The bound counts information passed across a cut, excluding the fixed equipment.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

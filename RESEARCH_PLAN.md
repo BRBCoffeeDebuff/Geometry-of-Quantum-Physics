@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 39O.** Screen a finite information version of the controller test. Replace real coordinates by a finite set of distinguishable messages at the cut. Relate the number of required messages to the geometry of the allowed returns. Find explicit upper and lower bounds at the same tolerance and distinguish stored bits from fixed apparatus.
+**Current assignment — Note 39P.** Screen a quantum limit to reading the two coordinates. Replace access to a classical trace by one unknown coherent optical state. Compare the accuracy required by the return task with the distinguishability of incident states. Count independent copies, reference fields and access time. Separate any bound using the entire field from what an instrument can attain by the deadline.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 39M](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 39O](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 39N |
+| Criterion | Assessment after 39O |
 |---|---|
-| Proof | [A complete optimal ending](OpticalStates/encode-proof.md) determines its zero-area past at a fixed energy price. Inversion is unstable. [Independent bounds](OpticalStates/encode-bounds.md) prove a one-reading failure and two-reading success. |
-| Simplicity | Two stored measurements and fixed response shapes suffice to approach the best control. A single continuous reading cannot achieve this accuracy. |
-| Measurable distinction | [A controlled wave test](OpticalStates/encode-check.md) uses signed integrals and a calibrated source. The result agrees with conventional signal theory. No data taken. |
+| Proof | [Eighteen separated histories and a 32-reply cover](OpticalStates/message-proof.md) prove a minimum fixed length of five bits for a specified classical return task. |
+| Simplicity | Two weighted measurements locate a point in an ellipse. Send the closest prepared answer. The fine structure of the signal is bounded separately. |
+| Measurable distinction | [An executable test](OpticalStates/message-check.md) includes one failed control and a reading error budget. Conventional wave analysis gives the same predictions. No laboratory data taken. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Continuous coordinates are not bits. A physical storage claim needs a count of distinguishable messages and an explicit noise model.
+**Current limit.** The processor assumes an accurate measurement of a signed field. The information available from a single optical state must be tested separately.
 
 ## Progress
 
@@ -376,8 +376,9 @@
 | [39L](OpticalStates/ending.md) | How much action must a pulse have when its compensating tail has a deadline? | A change of clock gives the sharp lower limit. A unit box with unit return time can approach 0.748328 but cannot reach it with finite energy. Both ends of the tail must be checked. |
 | [39M](OpticalStates/afford.md) | Can a simpler return keep the action advantage at a fixed energy budget? | With energy 2.25, two levels give action 0.80489, at most 0.01757 above the best waveform. Reversing the same levels raises action to 0.97457. |
 | [39N](OpticalStates/encode.md) | How much of the past can a minimum-cost ending encode? | The exact ending determines the whole past, with an unstable inverse. At the fixed energy price two continuous readings attain the target for all allowed signals. One cannot. |
-| [39O](#from-a-wave-to-a-detector-record) | How many distinct messages suffice at the time boundary? | Next |
-| [39P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [39O](OpticalStates/message.md) | How many distinct messages suffice at the time boundary? | At the chosen price and tolerance, 18 distinct replies are necessary and 32 suffice. The exact fixed message length is five bits. |
+| [39P](#from-a-wave-to-a-detector-record) | Can one unknown optical pulse supply the required information? | Next |
+| [39Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -396,6 +397,7 @@ This is the project's “time space” hypothesis. Its strongest form says the g
 | **Optical holography** | A measured boundary interference pattern determines both the field and the energy removed from it. | [27U result](WaveHistory/hologram.md). [38V](OpticalStates/fringe.md) uses two brightnesses and four reference phases to test the outgoing wave. The signed area cancels a common delay. [Hidden storage](OpticalStates/fringe-proof.md) can evade all first moments. Count the reference, retention and reset. |
 | **Temporal boundary data** | The phase on a surface over a finite interval distinguishes a minimum-time route from a coherent sum over arrivals. | [27W proof and instrument](WaveHistory/comb.md). A cap on the length of a delay line can change the answer even with all exits observed. Use the retarded wave equation with a specified incoming field as the baseline. Define aperture, bandwidth, dispersion and boundary conditions. Seek distinct delayed histories with identical accessible data. Include destructive interference, later arrivals and loss. Compare information lost by a minimum with [the two switches](TemporalPaths/minimum.md) and [the finite-delay result](WaveHistory/range.md). |
 | **Filling a wave history** | A minimum for a prescribed time boundary gives both a comparison law and all physical predictions. | [Clock symmetry](OpticalStates/clock.md) selects the distance. [Stationary optics](OpticalStates/phase.md) permits a uniform prediction bound from one distance. [Arbitrary devices](OpticalStates/boundary.md) can evade strong finite-precision guarantees. The [deadline minimum](OpticalStates/earliest.md) gives a causal comparison. [Restricting the boundary](OpticalStates/memory-proof.md) measures what the receiver forgets. Its [universal detector interpretation](OpticalStates/blank.md) fails. A smoothing direction alone supplies no detector or gravitational bulk. |
+| **Memory across a time cut** | How much about a past field must be retained in order to answer it? | [39N](OpticalStates/encode.md) gives exact but unstable reconstruction from a complete optimal ending. [39O](OpticalStates/message.md) needs five bits to approach optimal cost under the stated assumptions. This does not fix a physical capacity per area. |
 | **Boundary limits on transfer** | A measured response along a band fixes the control cost and the transmitted wave. | [39A](OpticalStates/band-proof.md) bounds integrated strength using an analytic continuation into a half-plane. [39B](OpticalStates/chirp.md) proves the bound is sharp in a long weak limit. The auxiliary coordinate represents damping. Test the missing phase separately. |
 | **Gravitational holography** | A boundary information or area constraint fixes an individual transfer of action or determines the probabilities. | [27V audit](WaveHistory/window-proof.md) of the units and hypotheses of [the quantum light-sheet result](https://arxiv.org/abs/1404.5635) and [the communication bound](https://arxiv.org/abs/1611.05821) first. Distinguish conditional bounds on averages from individual readings. [27X](WaveHistory/edges.md) tests one small building block of [holographic codes](https://arxiv.org/abs/1503.06237) against ordinary quantum recovery. |
 | **Possible common explanation** | The same rule for composing adjacent regions predicts a phase, a causal response, a probability and a unit of action. | Write the map in both directions, identify what gets discarded, and exhibit a held-out test. Count all assumptions about the Hilbert space, probability, calibration, state, boundary clock, geometry and constants. Retire any claimed derivation that puts the answer into the encoding. |
@@ -1448,7 +1450,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 39N.** Two real coordinates replace a waveform for this control task. Exact recovery needs much more. The reduction still uses a clock and fixed calibrated templates. Neither the variational principle nor an optical action step has been derived.
 
-**Next assignment, 39O.** Screen a finite information version of the controller test. Replace real coordinates by a finite set of distinguishable messages at the cut. Relate the number of required messages to the geometry of the allowed returns. Find explicit upper and lower bounds at the same tolerance and distinguish stored bits from fixed apparatus.
+**Three hundred and sixth decision, 29 December 2026.** [39O](OpticalStates/message.md) proves that five bits across a time cut suffice for the classical processor at price one eighth and maximum excess cost 0.0001. Eighteen separated pasts defeat four bits. A 32-message controller works on all allowed inputs even with bounded reading error.
+
+**Simplicity check after 39O.** The question of memory becomes a drawing of an ellipse with dots. We can check every omitted component against a cost allowance. Reading the wave to this precision and powering the return are still external operations.
+
+**Next assignment, 39P.** Screen a quantum limit to reading the two coordinates. Replace access to a classical trace by one unknown coherent optical state. Compare the accuracy required by the return task with the distinguishability of incident states. Count independent copies, reference fields and access time. Separate any bound using the entire field from what an instrument can attain by the deadline.
 
 ## Define what light could minimize
 
@@ -2263,6 +2269,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[39M · Two levels and one switch](OpticalStates/afford.md)** For the same pulse energy, the strong return first gives 0.80489 action units and the strong return last gives 0.97457. An independent continuum bound puts the better order within 0.01757 of the best possible waveform.
 
 **[39N · The exact ending remembers the past](OpticalStates/encode.md)** At a fixed energy price the entire past can be identified from an exact optimal ending. Inversion is unstable. One continuous reading fails the prescribed cost accuracy, and two suffice for all allowed pasts. This is a result about a specified processor.
+
+**[39O · Five bits for a return pulse](OpticalStates/message.md)** At fixed penalty and tolerance, an ideal classical processor needs exactly five bits of changing information at the cut. The device still needs calibrated sensing and playback. This is a cost of a specific task.
 
 ## Decide what survives
 

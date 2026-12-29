@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 39M in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 39O in brief.
 
 ## Draw one picture
 
@@ -77,6 +77,12 @@ Drive the hand with the signed waveform. On the original pulses it always comes 
 A pulse has pushed in one direction. Give it one pulse width to cancel that signed area. [Stretch the remaining time](ending.md) so the last instant moves to infinity, and use the earlier geometric minimum on that clock. This gives a lower limit on the whole pulse's action. For a positive box, reaching the limit would take infinite energy.
 
 [Limit the energy](afford.md) and there is a best waveform. A very simple return comes close. Push back strongly for the first quarter and more gently during the last three quarters. With our chosen energy the total action is 0.805. Reverse those two pieces and it rises to 0.975. Energy and signed area stay fixed. Opposite pushes close together largely cancel for the slow components that count most in the action. Changing the initial pulse can reverse the preference. The price of doing the calculation is a specified past waveform, a deadline and an energy budget.
+
+## How much does the reply have to remember?
+
+Now let the earlier wave have equal positive and negative areas. Charge the same price for each unit of energy spent on the reply. A perfect record of the [best possible reply](encode.md) would reveal the entire earlier wave. The slightest noise could hide a rapidly changing detail, even the difference between a signal and its opposite.
+
+To act nearly as well, [send five bits](message.md). Use two weighted totals of the earlier wave to locate a point on a drawing. Pick the closest of 32 marked spots, each with a prepared reply. Four bits can specify only 16 replies and we have 18 examples that each need their own. This is a limit on a particular task at a chosen accuracy. The instrument still has to read the wave and supply the energy.
 
 ## Take stock
 
