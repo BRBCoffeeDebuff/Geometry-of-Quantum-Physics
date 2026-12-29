@@ -989,6 +989,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Imagine a ruler and positive additions](OpticalStates/symbol.md). The sum can hit an exact mark only once. With independent subdivision and an exact blank law this gives a short route from one well-defined wave comparison to a ladder of amounts. A finite-width window can give the same curve with continuously varying increments.
 
+## 174. Did the whole payment go to one receiver?
+
+[Check which receivers stay silent](OpticalStates/joint.md). If one payment is shared, two receivers count it as activity. The whole apparatus counts it once. In the model a 20% sharing rule preserves both average deposits and the entire total distribution, yet changes the second receiver's chance of silence from 74.08% to 67.03%.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

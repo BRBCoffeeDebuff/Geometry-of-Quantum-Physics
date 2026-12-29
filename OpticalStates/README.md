@@ -338,3 +338,11 @@ Run harmonics.py and harmonics_plot.py as in [Replay](#replay). Deterministic ta
 [Proof](symbol-proof.md), [checks](symbol-check.md), [geometry](symbol-geometry.csv), [counterexamples](symbol-controls.csv), [stability](symbol-stability.csv). [Primary](symbol-test.csv) needs 291 launches for two prescribed laws. Next examine colors and destinations.
 
 Run symbol.py and symbol_plot.py as in [Replay](#replay). Deterministic tolerance $10^{-9}$. Replay matched 227 tables and 40 figures byte for byte.
+
+## 37O · Can one time profile test both the step and its destination on ordinary waves?
+
+29 December 2026 UTC · [Source d29afc5](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d29afc50b9ac88e68e2e706158433c07d1b20c6d) · [Frozen comparison 0234fb7](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/0234fb70b7483b0be84666f3735b8b7e3e51e71b) · [Closest result and search log](joint-protocol.md) · [Finding, derivation and test](joint.md) · [Data](joint-data.csv) · [Solver](joint.py) · [Plot](joint_plot.py)
+
+[Proof](joint-proof.md), [finite bound](joint-finite.md), [instrument](joint-check.md), [refinement](joint-refine.csv), [subdivision](joint-grid.csv), [errors](joint-bias.csv), [profiles](joint-shape.csv). [Primary](joint-test.csv) needs 2,083 launches for two fixed alternatives. Next distinguish an actual one-payment preparation from conditional counting.
+
+Run joint.py and joint_plot.py as in [Replay](#replay). Deterministic tolerance $10^{-9}$. Replay matched 233 tables and 41 figures byte for byte.
