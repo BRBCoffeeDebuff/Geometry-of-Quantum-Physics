@@ -2,7 +2,7 @@
 
 **[The current argument and its limits](chain.md)** · [Phase areas](pairing.md) · [Calibration](calibrate.md) · [Energy and destination](ports.md) · [What exits](outgoing.md) · [What is stored](local.md) · [The energy counterexample](forms.md) · [The distance picture](route.md) · [The clock sequence](isolate.md) · [The two-pass experiment](multi.md) · [Six-port experiment](rays.md) · [How the reference detector acquires numbers](../OutcomeGeometry/passive.md) · [Research plan](../RESEARCH_PLAN.md) · [Project index](../README.md)
 
-**[A fixed action level](level.md)** · [A histogram test](ceiling.md) · [A bit and a payment](payment.md) · [An early reading](meter.md) · [An independent clock](ticks.md) · [Two times on one beam](windows.md) · [When vacuum calibration matters](anchor.md) · [The optimum binary response](binary.md) · [A gate and a memory](memory.md) · [The energy limit](budget.md) · [The cost of two templates](filters.md) · [The blank probability fails](blank.md) · [A finite-energy test pair](partner.md) · [The sharp early limit](earliest.md) · [Two visible readings](spiral.md) · [Limits of finite memory](poles.md)
+**[Two states and many pushes](pulses.md)** · [A fixed action level](level.md) · [A histogram test](ceiling.md) · [A bit and a payment](payment.md) · [An early reading](meter.md) · [An independent clock](ticks.md) · [Two times on one beam](windows.md) · [When vacuum calibration matters](anchor.md) · [The optimum binary response](binary.md) · [A gate and a memory](memory.md) · [The energy limit](budget.md) · [The cost of two templates](filters.md) · [The blank probability fails](blank.md) · [A finite-energy test pair](partner.md) · [The sharp early limit](earliest.md) · [Two visible readings](spiral.md) · [Limits of finite memory](poles.md)
 
 **[Four sides of a square](gated.md)** · [The timing price of a full phase](deadline.md) · [Turning simultaneous memories](mixer.md) · [A moving cut](cut.md) · [Recovering phase from separated pulses](turning.md) · [Joining two parts of the sheet](seam.md)
 
@@ -552,3 +552,11 @@ Run ceiling.py and ceiling_plot.py as in [Replay](#replay). Resolved identities 
 [Proof](level-proof.md), [experiment](level-test.md), [numerical checks](level-check.md), [grids](level-grid.csv), [ordinary basis](level-vector.csv), [ladder](level-ladder.csv), [scores](level-scores.csv), [sample size](level-test.csv). Next examine finite control of a two-state probe.
 
 Run level.py and level_plot.py as in [Replay](#replay). Deterministic resolved probabilities agree within $10^{-9}$. Replay matched 378 tables and 66 figures byte for byte.
+
+## 38O · Can finite linear control of a two-state probe reproduce the return law?
+
+29 December 2026 UTC · [Source d4f23bd](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d4f23bdafce74f44d37da82a7c4c321e68199d46) · [Frozen comparison 959b67d](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/959b67d5f5bc847bd960f166495120a6d5f208b8) · [Closest result and search log](pulses-protocol.md) · [Finding, derivation and test](pulses.md) · [Data](pulses-data.csv) · [Solver](pulses.py) · [Plot](pulses_plot.py)
+
+[Width theorem and construction](pulses-proof.md), [experiment](pulses-test.md), [numerical audit](pulses-check.md), [control settings](pulses-controls.csv), [traces](pulses-trace.csv), [grids](pulses-grid.csv), [tests](pulses-scores.csv), [sample size](pulses-test.csv). Next remove the common width assumption.
+
+Run pulses.py and pulses_plot.py as in [Replay](#replay). Deterministic checks to $10^{-9}$ after refinement. Replay matched 384 tables and 67 figures byte for byte.

@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What the clock explains and what the detector adds](OpticalStates/chain.md)** · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [One light on the panel, many states inside](OpticalStates/level.md) A pure detector moved by translations with the calibrated Gaussian return law needs infinitely many states. At most 66.97% of signals can occupy one specified state and 99.51% can fit into four states with the same action. Two return rates test a weaker claim. A nonlinear control can reproduce the rates with one signal state.
+**Current finding** · [Twelve pushes and a repeat](OpticalStates/pulses.md) Two states and a programmed series of linear rotations imitate the Gaussian return to about two parts per million on the sampled interval. The same control returns the detector to ready far outside it. No finite strength gives the exact law on an open interval.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -100,6 +100,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [38L · Does the calibrated bit require a single outgoing excitation or even fix the mean cost?](OpticalStates/payment.md) | No. Preserving the measured quadrature limits the one-excitation fraction on signals to 96.60%. Two equally cheap phase choices reach this ceiling and zero respectively. |
 | [38M · Could a different calibration give exactly one outgoing excitation per signal?](OpticalStates/ceiling.md) | No at any positive rate if a single unconditional vacuum quadrature histogram is preserved in the tested mode. At 29.29% the ceiling is 97.78%, attainable only at infinite mean occupation. |
 | [38N · Can the detector itself store exactly one fixed unit on every signal?](OpticalStates/level.md) | No for a pure translation probe with the calibrated Gaussian return and finite degeneracy. One state can hold at most 66.97% of signals. A nonlinear rotation evades this restriction. |
+| [38O · Can finite linear control of a two-state probe reproduce the return law?](OpticalStates/pulses.md) | Any finite strength misses the Gaussian on every open interval. Twelve rotations come within a few parts per million over a chosen range, then repeat. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

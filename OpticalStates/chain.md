@@ -56,6 +56,8 @@ The sheet picture helps quantify the missing information. Allow an edge weight o
 
 **Test what the probe stores.** If the wave translates the pointer, comparing two possible pushes is equivalent to applying their difference. With the calibrated blank law, [one state](level.md) can hold at most 66.97% of signals. Four can hold 99.51%. Counting a light on the panel hides this distinction. A specially programmed nonlinear rotation reproduces the blank law with a single signal state. That alternative has to supply the stored action and the rotation.
 
+**Change the axis between pushes.** A [program of twelve rotations](pulses.md) closely imitates the Gaussian reading over a chosen range. At a larger input all twelve rotations complete a turn and the detector returns to ready. Even when no two turns repeat together, the total strength limits how fast the response can vary. The oscillator explains the same calibration more simply.
+
 ## The short route from a wave to two readings
 
 **First count the silences on complete pulses.** Suppose the direct reading has the same distribution as the sum of independent readings on equal pieces of the wave. Under repeated subdivision an ordinary pulse behaves statistically like a Poisson number of positive payments. There can be no payment, exactly one, or several. The amount of each payment might still vary.
@@ -158,4 +160,4 @@ There is also a [split-meter argument](split.md) for sharp and noisy receivers i
 2. The [classical routing model](../PhaseRouting/README.md) still permits rescaling and partial transfers at finite duration. The optical reconstruction uses additional statistical and composition assumptions. The pad test also needs a calibrated relation between phase shifts and energy.
 3. The account assumes there are definite records to compare. It leaves open how one stable record forms, how matter interacts and how propagation in spacetime arises.
 
-The [next investigation](../RESEARCH_PLAN.md) asks how much of that nonlinear rotation could come from a finite sequence of ordinary linear controls.
+The [next investigation](../RESEARCH_PLAN.md) asks whether randomizing the strength or letting a detector decide when to stop removes the limit.

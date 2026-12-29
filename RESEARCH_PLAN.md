@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 38O.** Screen whether a two-state receiver driven by a time sequence of linear couplings to the same real quadrature can produce the Gaussian return. Allow noncommuting controls. Compare exact and approximate agreement at finite integrated strength. Identify an observable finite test, and separate the cost of the control from the action deposited.
+**Current assignment — Note 38P.** Screen whether random strength or adaptive stopping can realize the Gaussian return exactly when there is no common width limit across trials. Count finite records, nontermination and missed events. Seek a finite resource test and check whether it applies to a real clock history.
 
 ## Current assessment
 
 **A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 38N |
+| Criterion | Assessment after 38O |
 |---|---|
-| Proof | For a pure [translation probe](OpticalStates/level-proof.md) the calibrated return law forces leakage outside every finite-dimensional signal level. A nonlinear two-state control supplies a counterexample when translation is dropped. |
-| Simplicity | The blank law fixes the overlap of any two translated states. The usual oscillator density matrix gives the same optimum. Two return rates suffice for a weaker test at the reference gain. |
-| Measurable distinction | [Paired vacuum bits and a broadened input](OpticalStates/level-test.md) give a 0.844 percentage point contrast against a one-state translation readout. This compares apparatus models within quantum mechanics. No lab data. |
+| Proof | [Linear rotation controls](OpticalStates/pulses-proof.md) of finite total strength cannot realize a Gaussian return on any open interval. Upper and lower bounds give the same leading error exponent on growing intervals for the ideal response. |
+| Simplicity | One oscillator explains the Gaussian return more simply. Two states can mimic it closely on a finite range if a stored mode and a program of axes are supplied. |
+| Measurable distinction | A [squeezed input and weighted return bits](OpticalStates/pulses-test.md) test a certified strength limit. This compares receivers within standard physics. There are no experimental data. |
 | End-to-end explanation | Open. Ideal weak preparation requires ever more launches. It still presupposes a flag, a shared probability geometry and actual records. The universal action scale, irreversible selection, interactions of matter and physical spacetime dynamics remain unexplained. |
 
-**Current limit.** A finite number of states at one stored action cannot implement the exact translation model. The bit does not fix the occupied level or its degeneracy. Next test time-dependent control of a two-state probe.
+**Current limit.** The control theorem limits operations on one conserved quadrature. It does not cover all light detectors. Next remove the common resource limit and allow adaptive records.
 
 ## Progress
 
@@ -350,8 +350,9 @@
 | [38L](OpticalStates/payment.md) | Does the calibrated bit require a single outgoing excitation or even fix the mean cost? | No. Preserving the measured quadrature limits the one-excitation fraction on signals to 96.60%. Two equally cheap phase choices reach this ceiling and zero respectively. |
 | [38M](OpticalStates/ceiling.md) | Could a different calibration give exactly one outgoing excitation per signal? | No at any positive rate if a single unconditional vacuum quadrature histogram is preserved in the tested mode. At 29.29% the ceiling is 97.78%, attainable only at infinite mean occupation. |
 | [38N](OpticalStates/level.md) | Can the detector itself store exactly one fixed unit on every signal? | No for a pure translation probe with the calibrated Gaussian return and finite degeneracy. One state can hold at most 66.97% of signals. A nonlinear rotation evades this restriction. |
-| [38O](#from-a-wave-to-a-detector-record) | Can finite linear control of a two-state probe reproduce the return law? | Next |
-| [38P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [38O](OpticalStates/pulses.md) | Can finite linear control of a two-state probe reproduce the return law? | Any finite strength misses the Gaussian on every open interval. Twelve rotations come within a few parts per million over a chosen range, then repeat. |
+| [38P](#from-a-wave-to-a-detector-record) | Can rare long runs or feedback give the exact Gaussian return? | Next |
+| [38Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1315,7 +1316,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 38N.** The translation comparison replaces a particular oscillator by a rule for overlaps. Ordinary projection of the same oscillator is the shorter calculation. The two-width test avoids a full calibration for a weaker exclusion. Degeneracy and the action step still need independent physical justification.
 
-**Next assignment, 38O.** Screen whether a two-state receiver driven by a time sequence of linear couplings to the same real quadrature can produce the Gaussian return. Allow noncommuting controls. Compare exact and approximate agreement at finite integrated strength. Identify an observable finite test, and separate the cost of the control from the action deposited.
+**Two hundred and eightieth decision, 29 December 2026.** [38O](OpticalStates/pulses.md) allows arbitrary changes of rotation axis while reading the same stored quadrature. Finite integrated spectral width bounds the frequencies of the response. A two-state design reaches the leading error exponent over growing ranges. A squeezed-input cosine test challenges a specified strength budget. The first numerical factorization failed at high order and is retained alongside the correction.
+
+**Simplicity check after 38O.** The sphere pictures a programmable detector. The Gaussian oscillator gives the shorter explanation of the blank law. A two-state design supplies a fixed level by assumption and needs a stored wave coordinate, many controls and a readout. This is ordinary quantum signal processing.
+
+**Next assignment, 38P.** Screen whether random strength or adaptive stopping can realize the Gaussian return exactly when there is no common width limit across trials. Count finite records, nontermination and missed events. Seek a finite resource test and check whether it applies to a real clock history.
 
 ## Define what light could minimize
 
@@ -2078,6 +2083,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[38M · Too many large readings](OpticalStates/ceiling.md)** Perfect single-excitation signals would force more large field readings than an unchanged vacuum histogram allows, even with arbitrary blank states. This restricts outgoing waves. Energy stored inside a detector is a separate question.
 
 **[38N · One light on the panel, many states inside](OpticalStates/level.md)** A pure detector moved by translations with the calibrated Gaussian return law needs infinitely many states. At most 66.97% of signals can occupy one specified state and 99.51% can fit into four states with the same action. Two return rates test a weaker claim. A nonlinear control can reproduce the rates with one signal state.
+
+**[38O · Twelve pushes and a repeat](OpticalStates/pulses.md)** Two states and a programmed series of linear rotations imitate the Gaussian return to about two parts per million on the sampled interval. The same control returns the detector to ready far outside it. No finite strength gives the exact law on an open interval.
 
 ## Decide what survives
 

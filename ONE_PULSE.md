@@ -1093,6 +1093,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One fixed detector level](OpticalStates/level.md) can conceal several different states. Under the calibrated translation law even the best single state misses a third of all signals. Four states sharing an action can already hold over 99.5%. A different two-state mechanism matches the blank law by supplying the nonlinear rotation explicitly.
 
+## 200. Twelve pushes and a repeat
+
+[Twelve pushes](OpticalStates/pulses.md) can hide the difference between a two-state detector and a Gaussian pointer for a whole range of light pulses. At a larger input, every rotation completes a turn and the difference is obvious. A bound on the total strength works even without a common repeat. The program of axes and the detector's action step both come from outside.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
