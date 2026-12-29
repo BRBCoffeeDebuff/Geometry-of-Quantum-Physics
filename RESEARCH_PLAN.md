@@ -6,16 +6,16 @@
 
 ## Current assessment
 
-**A distance between histories helps compare waves. The energy of a single event needs further physics.** [The current argument and its limits](OpticalStates/chain.md) tracks one pulse through the optical tests. The [holography program](#holography-as-a-core-geometric-question) distinguishes the mathematical filling, physical memory and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 37J |
+| Criterion | Assessment after 37P |
 |---|---|
-| Proof | [The boundary minimum](OpticalStates/clock.md) weights the energy of the difference between waveforms by inverse angular frequency in each band. A [calibrated reversible drive](OpticalStates/pairing.md) preserves signed phase areas under the scan and substitution rules. Further assumptions give [optical states](OpticalStates/latent.md) and [instruments](OpticalStates/mixing.md). [A sharp one-mode energy](OpticalStates/forms-proof.md) is fixed by all coherent means plus a finite second moment on one full-support diagonal mixture. The means alone fail. |
-| Simplicity | The area and clock arguments give short geometric pictures. The regularity and detector assumptions still do substantial work. Ordinary quantum mechanics remains simpler for forward prediction. |
-| Measurable distinction | The [bounded energy test](OpticalStates/forms-check.md) gives .63212 versus .69060 for two mathematical observables with identical coherent means. A [local phase test](OpticalStates/local-check.md) can detect a complete pad swap missed by common clock shifts. Both are within conventional quantum theory. No laboratory data. |
-| End-to-end explanation | Open. The scale in joules, the relation between energy and controlled phase, and the existence of recorded outcomes remain inputs. A common action, one irreversible outcome, interacting matter and spacetime propagation need independent explanations. |
+| Proof | The [minimum over a time boundary](OpticalStates/clock.md) weights each band's difference energy by inverse angular frequency. [Additive silence rates](OpticalStates/joint.md) and an independent subdivision law separate sharing from coincidence. [One exact amount](OpticalStates/symbol.md) can fix an ordinary-wave step under a visibility assumption. [Two quadratures](OpticalStates/quarter.md) identify an already available matched reference and give squared transition amplitudes under the probability geometry. |
+| Simplicity | The two perpendicular directions explain the squared overlap rule without reconstructing every optical state. Counting silence explains how to diagnose shared payments. The geometry of matched preparations, the blank calibration and the actual meter are substantial premises. Conventional optics remains shorter for predictions. |
+| Measurable distinction | In the [70/30 example](OpticalStates/joint-check.md) two laws give identical means and totals but differ in port silence by 7.05 percentage points. The [phase test](OpticalStates/quarter-check.md) catches a one-quadrature impostor. These compare devices. No new experimental data or departure from ordinary quantum mechanics. |
+| End-to-end explanation | Open. Only 36.79% of ordinary unit-strength launches give one payment under the ideal law. [Identifying a matched preparation](OpticalStates/quarter-proof.md) does not produce it. The scale in joules, stable records, dynamics of matter and spacetime propagation still need physical input. |
 
-**Current limit.** A sharp energy measurement on a receiver can act like an unsharp meter on the incident wave. [Optically identical receivers](OpticalStates/outgoing.md) can store their energy in different places. Even a verified increase on the named pad could be paid by a battery.
+**Current limit.** A detector bin can hide continuous amounts. Disjoint single-payment events require more than local yes rates. Neither the wave comparison nor a correct display determines which reservoir actually paid the receiver.
 
 ## Progress
 

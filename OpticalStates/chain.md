@@ -14,6 +14,24 @@ This is the part of holography we can use directly here. Data on a boundary dete
 
 We can also ask which comparisons would select this particular distance. [Independent comparisons, a balanced mixer and a symmetry of the disk](clock.md) select an exponential of minus the cost divided by a calibrated action. It is an extra hypothesis that this is the chance a real detector stays quiet. Ordinary quantum optics predicts that response for displaced coherent light with the appropriate efficiency.
 
+## The short route from a wave to two readings
+
+**First count the silences.** Suppose the direct reading has the same distribution as the sum of independent readings on equal pieces of the wave. Under repeated subdivision an ordinary pulse behaves statistically like a Poisson number of positive payments. There can be no payment, exactly one, or several. The amount of each payment might still vary.
+
+Now suppose each output's silence probability is the exponential of minus its squared distance from silence, and the whole apparatus obeys the same rule. The [activity rates add](joint.md) because the output modes are orthogonal. One shared payment would count twice at the ports and only once overall. That would spoil the addition. Two separate payments in the same gate remain possible.
+
+**Check the amount separately.** Measure how often an exact mark occurs on a calibrated ruler. A growing sum of positive increments can hit that mark only once. With [one reference fully represented by wave comparisons](symbol.md), this observation can fix the whole payment distribution up to an integer choice of step. A finite bin can hide a continuum. The [alternative with two continuous scores](joint-proof.md) checks a specified step. Neither argument explains why nature should choose a universal action scale.
+
+**An ordinary pulse at strength one** is blank 36.79% of the time. It gives one payment 36.79% of the time and more than one 26.42% of the time. A 70/30 analyzer puts a single payment into the first port with probability .70, conditional on exactly one. Those weights came from the individual silence rates.
+
+## What if the source is meant to supply exactly one?
+
+A different argument uses the [quarter turn](quarter.md). Assume a test for a particular nonblank report and a preparation that passes it with certainty. Require all these matched probabilities to fit the same inner product geometry as the Gaussian wave comparisons. Probe with a faint tone. Among the few nonblank responses, the fraction giving the specified report should tend to one. Repeat after a quarter turn of phase.
+
+The first changes seen at these two phases give perpendicular vectors. Their average has length one. Both measured responses together require the matched preparation to point exactly along this average. Comparing two such averages gives the squared overlap of their wave shapes. For disjoint tests meaning one calibrated amount at a named port and zero elsewhere, the probabilities now add to one on **the reference preparation**. At 70/30 the first probability is .70 on all such launches. There is no selection of successful detector trials.
+
+The shortest quantum calculation begins with one normalized excitation, transforms its amplitudes and squares them. This geometric argument asks when we are entitled to substitute that excitation for an actual preparation. It still assumes we have a source of the matched reference. A successful wave test alone cannot tell if a separate source emits a blank.
+
 ## What happens if the pulse is stretched and then restored?
 
 Resolve one tone into cosine and sine. Double the first and halve the second. A quarter turn swaps their roles. Repeat the same stretch. The original wave is restored apart from the turn. Now try with an empty input. Did the machine make light along the way?
@@ -76,10 +94,12 @@ Imagine that we know the mean energy of every ordinary coherent wave. [Two sharp
 
 For a single sharp oscillator we can recover the usual ladder by requiring finite variance on one phase-randomized coherent pulse of positive brightness, together with the mean calibration on all waves. Another way is to require the whole energy law to be invariant under a phase turn of any input. Neither route tells us how many joules correspond to one step. The calibration still supplies that number. A sharp measurement on a complicated receiver need not act like a sharp measurement on its input.
 
+There is also a [split-meter argument](split.md) for sharp and noisy receivers in the reconstructed optical theory. [Reading again on a fresh meter](again.md) helps exclude some random payments. A [retimed pulse with all the harmonics](harmonics.md) checks one common step across a finite band after additional calibrations. The exact clock shape is unnecessary and equal shares give a more sensitive test of the weakest color.
+
 ## Where the chain breaks
 
 1. The area test fixes a relation between changes of wave settings. It leaves the absolute action unit free. The distance between histories does not by itself supply the probability of a quiet detector.
 2. The [classical routing model](../PhaseRouting/README.md) still permits rescaling and partial transfers at finite duration. The optical reconstruction uses additional statistical and composition assumptions. The pad test also needs a calibrated relation between phase shifts and energy.
 3. The account assumes there are definite records to compare. It leaves open how one stable record forms, how matter interacts and how propagation in spacetime arises.
 
-The [next investigation](../RESEARCH_PLAN.md) asks whether ordinary passive mixing can supply the missing symmetry or regularity of the energy readings.
+The [next investigation](../RESEARCH_PLAN.md) asks what a real source would have to do to supply the one-payment reference without first assuming a single excitation.
