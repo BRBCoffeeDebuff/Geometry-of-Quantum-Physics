@@ -801,6 +801,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Check the smaller totals](OutcomeGeometry/order.md) as well. A nonlinear response can identify equally spaced rate marks but label them with uneven energies. Dividing every smaller pulse forces the labels into equal steps by energy conservation. Strict ordering shared between colors can tie those steps to frequency.
 
+## 127. Compare the drawing with the deposits
+
+[Subtract a delayed copy and tap the difference](OutcomeGeometry/compare.md). The rise in detection probability at very weak coupling measures the minimum action in units of a common step, under a calibrated readout. The same slope can go with a full detection probability of one or one half.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

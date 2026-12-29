@@ -168,3 +168,11 @@ Run retap.py and retap_plot.py with weak.py available as in [Replay](#replay). O
 [Proof](order-proof.md) distinguishes the prior affine result of Krühner and Larsson Prop. 5.1. [Pairings](order-pairs.csv) and a [flat-response control](order-flat.csv) test strict order. [Direct design](order-test.csv) uses 16,134 launches, .002 bias and .01 risk. [Rare branches](order-rare.csv) can make recursive testing impractical. Next connect the result to the action scale of a wave comparison.
 
 Run order.py and order_plot.py with weak.py available as in [Replay](#replay). Exact rational order bounds, exhaustive permutations to level 8 and [independent optical modes](order-modes.csv) to $10^{-9}$.
+
+## 35T · Do the time drawing and energy steps agree?
+
+29 December 2026 UTC · [Source 316b72b](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/316b72bbb3e6ec14c99372d51b2cb12f54a342db) · [Frozen comparison a30aaa2](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a30aaa25b92f11f423b4dd0a8fd37b2dea1ac4b9) · [Closest result and search log](compare-protocol.md) · [Finding, derivation and test](compare.md) · [Data](compare-data.csv) · [Solver](compare.py) · [Plot](compare_plot.py)
+
+[Proof](compare-proof.md) uses existing Fourier spectroscopy, including Eq. 2 in the screen. [Controls](compare-controls.csv) break the inference by a shared threshold. Loss can exactly imitate a different step. [Finite-tap design](compare-test.csv) requires a third factorial moment bound, 39,240 launches, .02 slope bias and .01 risk. Next test two occupied inputs.
+
+Run compare.py and compare_plot.py with weak.py available as in [Replay](#replay). [Harmonic solver](compare-sheet.csv) within $10^{-4}$ relative error, [occupation support](compare-cutoff.csv) to $10^{-9}$ absolute error and separate [tap refinement](compare-steps.csv).

@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 35T.** Screen whether a weak measurement at a time-history comparator can identify the same action at each color without very high totals or a common ordered receiver across colors. Connect the minimum sheet cost to the split energy under independently testable mean and gain calibrations. Include noncoherent and phase-blind counterexamples and check the necessity of a physical link between the two experiments.
+**Current assignment — Note 35U.** Screen the extension from a single occupied input to two independently occupied inputs. Determine what repeated tapping, fixed totals, reversibility of the mixing device and operational equivalence of ensembles can force about two-particle interference. Compare independent classical allocations, exchange statistics, and the first larger case where a proposed inference fails. State what new premise any success costs.
 
 ## Current assessment
 
@@ -277,8 +277,9 @@
 | [35Q](OutcomeGeometry/quiet.md) | Can watching rejected light reveal a common action scale? | Composition forces an exponential quiet probability given energy. A mean test then fixes total energies. Both quiet curves still miss 4.89% fractional transfers. |
 | [35R](OutcomeGeometry/retap.md) | Can splitting a second time force whole payments and their destination? | Yes given conditional blank responses, route equivalence and additive energy. Twice the upper count bound in settings suffices. The test can be poorly conditioned. |
 | [35S](OutcomeGeometry/order.md) | Do ordered quiet rates and route equivalence already force equal payments? | At one frequency, recursive division turns strictly ordered rates into equally spaced energies. All multiples with a shared response force one action. Bounded sets leave gaps. |
-| [35T](#from-a-wave-to-a-detector-record) | Can the wave comparison and individual transfers share an action scale without extrapolating to high energies? | Next |
-| [35U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [35T](OutcomeGeometry/compare.md) | Do the time drawing and energy steps agree? | The initial probability slope at the difference port checks a common action with calibrated losses. Matching every delay still permits 50% versus 100% at full strength. |
+| [35U](#from-a-wave-to-a-detector-record) | Can the same splitting rule predict what happens when both inputs carry light? | Next |
+| [35V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -949,7 +950,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 35S.** The reflection argument needs only ordering in place of a guessed proportionality. Ordinary optics remains shorter once the energy ladder and probabilities are given. The proof relies on demanding physical response tests, especially between colors.
 
-**Next assignment, 35T.** Screen whether a weak measurement at a time-history comparator can identify the same action at each color without very high totals or a common ordered receiver across colors. Connect the minimum sheet cost to the split energy under independently testable mean and gain calibrations. Include noncoherent and phase-blind counterexamples and check the necessity of a physical link between the two experiments.
+**Two hundred and seventh decision, 29 December 2026.** [35T](OutcomeGeometry/compare.md) uses established Fourier spectroscopy to compare a minimum on time histories with conditional energy steps. Independent delays test a common action without relying on high multiples. Frequency-dependent inefficiency can exactly fake a change.
+
+**Simplicity check after 35T.** The sheet explains the division by angular frequency. Ordinary Fourier spectroscopy is shorter for calculating the measured slope. The count response requires independent calibration. The minimum alone has not gained predictive power over quantum theory.
+
+**Next assignment, 35U.** Screen the extension from a single occupied input to two independently occupied inputs. Determine what repeated tapping, fixed totals, reversibility of the mixing device and operational equivalence of ensembles can force about two-particle interference. Compare independent classical allocations, exchange statistics, and the first larger case where a proposed inference fails. State what new premise any success costs.
 
 ## Define what light could minimize
 
@@ -1562,6 +1567,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[35R · Split one output again](OutcomeGeometry/retap.md)** With a calibrated quiet response and the same statistics along two routes, eight exact tap settings suffice for whole totals up to four and binomial allocation. Some wrong models pass to within billionths.
 
 **[35S · Recheck the smaller pulses](OutcomeGeometry/order.md)** Repeated splitting can turn an ordered response into equal payments. Comparing multiples across colors can force a common action scale. The comparison needs a reproducible relation between energy and the monitor.
+
+**[35T · Compare the drawing with the deposits](OutcomeGeometry/compare.md)** The rise in detection probability at a weak tap can measure the sheet action in common units. It cannot distinguish four sources with very different outcomes at full strength.
 
 ## Decide what survives
 
