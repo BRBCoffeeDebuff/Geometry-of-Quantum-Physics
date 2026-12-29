@@ -234,3 +234,11 @@ Run multi.py and multi_plot.py as in [Replay](#replay). Seed 360626 for the inde
 [Proof](oriented-proof.md), [apparatus and error analysis](oriented-check.md), [classical area tests](oriented-area.csv), [magnification failure](oriented-scale.csv). [Decision](oriented-test.csv) compares a noisy conjugator with a bypass after calibration. Next test simultaneous control of several modes.
 
 Run oriented.py and oriented_plot.py as in [Replay](#replay). Deterministic $10^{-9}$ target. All 156 tables and 27 figures reproduced byte for byte.
+
+## 37B · Does a reversible optical device preserve every phase pairing?
+
+29 December 2026 UTC · [Source ed60dae](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ed60dae8a62e6894fb96b54244ddfe6da30ee112) · [Frozen comparison 911615d](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/911615df50255708d3baf7e742069e917d852aa0) · [Closest result and search log](pairing-protocol.md) · [Finding, derivation and test](pairing.md) · [Data](pairing-data.csv) · [Solver](pairing.py) · [Plot](pairing_plot.py)
+
+[Derivation](pairing-proof.md), [apparatus and audit](pairing-check.md), [circuits](pairing-words.csv), [step refinement](pairing-step.csv), [mixed bases](pairing-random.csv), [earlier failure](pairing-tap.csv). [Primary](pairing-test.csv) compares the active circuit with bypass. Next question the shift law on unknown inputs.
+
+Run pairing.py and pairing_plot.py as in [Replay](#replay). Seed 3702 and $10^{-8}$ slope tolerance. Clean replay matched 162 tables and 28 figures byte for byte.

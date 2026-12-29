@@ -50,7 +50,8 @@ def main():
                        "mixing.py", "mixing_plot.py",
                        "isolate.py", "isolate_plot.py",
                        "multi.py", "multi_plot.py",
-                       "oriented.py", "oriented_plot.py"):
+                       "oriented.py", "oriented_plot.py",
+                       "pairing.py", "pairing_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

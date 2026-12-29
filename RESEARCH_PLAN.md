@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 37B.** Screen the finite multimode case without presupposing symplectic action. Ask whether a reversible linear displacement map with a changed centered blank and passive access beside an untouched mode preserves the full symplectic form. Look for a volume-preserving counterexample first. Consider conjugated passive rotations and their generated group. Avoid any closure argument that silently assumes continuity of untested devices. State what fewer accessible modes would change.
+**Current assignment — Note 37C.** Screen whether knowledge of the response to ordinary wave inputs alone can replace the full unknown-input shift law. Exchange independent displacement lotteries, examine injectivity of Gaussian smoothing and challenge pointwise recovery with rare exceptional settings. Include joints, possible continuity costs and the stability of any inference.
 
 ## Current assessment
 
@@ -311,8 +311,9 @@
 | [36Y](OpticalStates/isolate.md) | Can a clock deformation isolate a single-mode stretch? | Clock changes alone fail. Add one common quarter turn and a symmetric sequence converges with inverse-square error across the entire waveform space. |
 | [36Z](OpticalStates/multi.md) | Can one finite multimode device supply the optical drive? | Yes with whole-scan displacement covariance, independent substitution, suitable passive access and an exact blank return. Active directions then share one transmission. Rare noise defeats a uniform inference from an approximate return. |
 | [37A](OpticalStates/oriented.md) | Can reversibility force the geometry of phase space? | For one mode, if the centered blank response changes. A reversible area change would force all available scans to be ordinary wave mixtures. An independent reference excludes reversed orientation. |
-| [37B](#from-a-wave-to-a-detector-record) | Does a reversible optical device preserve every phase pairing? | Next |
-| [37C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [37B](OpticalStates/pairing.md) | Does a reversible optical device preserve every phase pairing? | Yes for any finite number of modes with measured displacement covariance, substitution, a changed blank and joint control beside one spare. Slopes of silence for up to three forward uses and their reverses force the full form. |
+| [37C](#from-a-wave-to-a-detector-record) | Can tests on ordinary waves supply the displacement law? | Next |
+| [37D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1120,7 +1121,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 37A.** The one-mode argument turns a geometric postulate into exact operational requirements. The two-sided inverse and controlled reference have costs. Standard quantum mechanics still gives the admissible optical predictions more directly.
 
-**Next assignment, 37B.** Screen the finite multimode case without presupposing symplectic action. Ask whether a reversible linear displacement map with a changed centered blank and passive access beside an untouched mode preserves the full symplectic form. Look for a volume-preserving counterexample first. Consider conjugated passive rotations and their generated group. Avoid any closure argument that silently assumes continuity of untested devices. State what fewer accessible modes would change.
+**Two hundred and forty-first decision, 29 December 2026.** [37B](OpticalStates/pairing.md) obtains the phase pairing and the common transmission from first variations at perfect return beside a spare mode. A volume-preserving example passes the first two slope tests and fails the third. It also fails a tap test earlier. Halving the response removes that tap failure on the checked inputs and leaves the three-pass contradiction.
+
+**Simplicity check after 37B.** The same operational argument now handles one or many modes. It removes the need to posit a symplectic matrix but presumes exact action on all available displaced inputs. Standard quantum optics is shorter once the commutation relations are given.
+
+**Next assignment, 37C.** Screen whether knowledge of the response to ordinary wave inputs alone can replace the full unknown-input shift law. Exchange independent displacement lotteries, examine injectivity of Gaussian smoothing and challenge pointwise recovery with rare exceptional settings. Include joints, possible continuity costs and the stability of any inference.
 
 ## Define what light could minimize
 
@@ -1805,6 +1810,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[36Z · Two ways to undo a stretch](OpticalStates/multi.md)** Two uses of a finite multimode device can supply a single stretch under explicit rules for measured distributions. An exact blank return then forces a common effective transmission. A near return can hide rare large errors.
 
 **[37A · The size and direction of a loop](OpticalStates/oriented.md)** For one optical mode, exact reversibility on measured distributions and a changed empty response force area preservation. Using the device beside an independent reference also forces the orientation. An ordinary wave relabeling defeats the conclusion without the response condition.
+
+**[37B · What a spare mode can tell us](OpticalStates/pairing.md)** A maximum of silence cannot have a slope. Using that fact beside one spare mode forces a reversible device with a changed blank to preserve every phase pairing under explicit scan laws. Total volume alone misses the restriction.
 
 ## Decide what survives
 

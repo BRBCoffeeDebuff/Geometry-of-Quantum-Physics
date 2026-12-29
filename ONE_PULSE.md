@@ -937,6 +937,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A tiny loop of reference settings](OpticalStates/oriented.md) has an area and a direction. A reversible transformation that changes the empty response must preserve the area under the scan rules. Trying to reverse one arm of a joint experiment predicts 110.94% silence in a finite example. Neither result fixes the absolute scale.
 
+## 161. What a spare mode can tell us
+
+[An empty spare arm](OpticalStates/pairing.md) lets us test the relations between many tones. A slope of silence at a perfect return would require a probability above one on one side. With measured shift and reversal laws this forces preservation of the sum of signed areas even when tones mix.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

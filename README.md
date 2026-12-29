@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What the clock explains and what the detector adds](OpticalStates/chain.md)** · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [The size and direction of a loop](OpticalStates/oriented.md) For one optical mode, exact reversibility on measured distributions and a changed empty response force area preservation. Using the device beside an independent reference also forces the orientation. An ordinary wave relabeling defeats the conclusion without the response condition.
+**Current finding** · [What a spare mode can tell us](OpticalStates/pairing.md) A maximum of silence cannot have a slope. Using that fact beside one spare mode forces a reversible device with a changed blank to preserve every phase pairing under explicit scan laws. Total volume alone misses the restriction.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -61,6 +61,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [36Y · Can a clock deformation isolate a single-mode stretch?](OpticalStates/isolate.md) | Clock changes alone fail. Add one common quarter turn and a symmetric sequence converges with inverse-square error across the entire waveform space. |
 | [36Z · Can one finite multimode device supply the optical drive?](OpticalStates/multi.md) | Yes with whole-scan displacement covariance, independent substitution, suitable passive access and an exact blank return. Active directions then share one transmission. Rare noise defeats a uniform inference from an approximate return. |
 | [37A · Can reversibility force the geometry of phase space?](OpticalStates/oriented.md) | For one mode, if the centered blank response changes. A reversible area change would force all available scans to be ordinary wave mixtures. An independent reference excludes reversed orientation. |
+| [37B · Does a reversible optical device preserve every phase pairing?](OpticalStates/pairing.md) | Yes for any finite number of modes with measured displacement covariance, substitution, a changed blank and joint control beside one spare. Slopes of silence for up to three forward uses and their reverses force the full form. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
