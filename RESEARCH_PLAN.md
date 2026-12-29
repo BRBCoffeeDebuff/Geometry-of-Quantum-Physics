@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 36N.** Examine the remaining integral rule for ignoring a port. Screen whether a common integrated area of the single-mode quiet curve can be forced from displacement symmetry, composition and preparation by remote conditioning. Keep unconditional local probabilities fixed and test failure on a non-Gaussian input. Separate an area calibration from a fundamental action unit.
+**Current assignment — Note 36O.** Screen whether requiring one known passive attenuator to depend continuously on the incident quiet curve is enough to force the integral rule. Test equal curves, pointwise and uniform continuity, broad random displacements and repeated attenuation. Seek a bound on the cost of replacing exact continuity by measured tolerances.
 
 ## Current assessment
 
@@ -297,8 +297,9 @@
 | [36K](OpticalStates/parity.md) | Can a physical comparison replace two assumptions about the geometry of probabilities? | A calibrated radial histogram forces signed interference averages onto one map visible to waves. Valid histograms can still give a negative comparison. |
 | [36L](OpticalStates/screen.md) | Can ordinary output probabilities force the missing positivity without identifying parity with a match? | Yes with a joint rule for blank and first-mark outcomes. Passive circuits then force a positive optical state. One port alone fails. |
 | [36M](OpticalStates/silent.md) | Can silent ports alone generate the local curvature test? | Yes under a calibrated rule for ignoring an output. No photon-number postulate is needed. Several modes use an extra source with a zero in its quiet response. |
-| [36N](#from-a-wave-to-a-detector-record) | Can the calibration for ignoring a port be derived? | Next |
-| [36O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [36N](OpticalStates/area.md) | Can displacement symmetry and remote conditioning force the integral for ignoring a port? | No. An unmatched mode gives .35 by integration and .50 for the actual marginal. With conditioning, the missing law is exactly a common single-port area. |
+| [36O](#from-a-wave-to-a-detector-record) | Can one ordinary attenuator calibrate the area of a whole quiet scan? | Next |
+| [36P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1050,7 +1051,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 36M.** This shortens the list of detector assumptions. No explicit count law, probability map or analyticity is needed. The response of a blank receiver and the integral rule for a discarded arm are still strong premises. The conventional quantum calculation of the tap event is much shorter.
 
-**Next assignment, 36N.** Examine the remaining integral rule for ignoring a port. Screen whether a common integrated area of the single-mode quiet curve can be forced from displacement symmetry, composition and preparation by remote conditioning. Keep unconditional local probabilities fixed and test failure on a non-Gaussian input. Separate an area calibration from a fundamental action unit.
+**Two hundred and twenty-seventh decision, 29 December 2026.** [36N](OpticalStates/area.md) shows how an unresolved part of a pulse defeats unit area even under passive rotations, independent composition and no signalling. For arbitrary mixtures a proposed comparison with randomized waves is equivalent to normalization. It adds no explanation.
+
+**Simplicity check after 36N.** The one-port area is a simpler statement of the calibration, still a premise. A random-wave comparison is exactly equivalent when all mixtures are allowed. The counterexample uses ordinary quantum optics.
+
+**Next assignment, 36O.** Screen whether requiring one known passive attenuator to depend continuously on the incident quiet curve is enough to force the integral rule. Test equal curves, pointwise and uniform continuity, broad random displacements and repeated attenuation. Seek a bound on the cost of replacing exact continuity by measured tolerances.
 
 ## Define what light could minimize
 
@@ -1707,6 +1712,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[36L · Two local meter responses can force a quantum state](OpticalStates/screen.md)** The blank and first-mark rules, extended to independent references and passive circuits, force the ordinary quantum description of a wave reading. An explicit cloud passes every local test and fails after one split.
 
 **[36M · Recover the optical state from silence](OpticalStates/silent.md)** A detector need only distinguish quiet from click. Under a single rule for integrating out a port, weak taps force the curvature tests and the optical state. The proof explains which calibration still carries physical information.
+
+**[36N · What a detector sees beyond its reference](OpticalStates/area.md)** A single unresolved pulse component breaks the inference from integrated joint silence to a local probability. The missing assumption is equivalent to a common area for conditional single-port responses.
 
 ## Decide what survives
 

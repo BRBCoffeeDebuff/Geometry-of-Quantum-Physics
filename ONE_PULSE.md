@@ -881,6 +881,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Use only quiet or click](OpticalStates/silent.md). A weak tap with the main arm quiet detects the first change in the probability of silence. The joint pattern recovers the meter rule and the optical state, provided ignoring a port is equivalent to integrating its reference settings. The amount left at the detector remains unknown.
 
+## 147. What a detector sees beyond its reference
+
+[Ignore one detector](OpticalStates/area.md). A reference can cancel one pulse shape while a meter also sees a second shape. Integrating over all settings of the reference can give 35% even when the local detector is quiet on exactly half of all launches. This is a failure of the calibration, with no change in local records under remote settings.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

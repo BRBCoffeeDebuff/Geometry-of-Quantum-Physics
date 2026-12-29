@@ -36,7 +36,8 @@ def main():
                        "minimum.py", "minimum_plot.py",
                        "parity.py", "parity_plot.py",
                        "screen.py", "screen_plot.py",
-                       "silent.py", "silent_plot.py"):
+                       "silent.py", "silent_plot.py",
+                       "area.py", "area_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

@@ -122,3 +122,11 @@ Run screen.py and screen_plot.py as in [Replay](#replay). Target $10^{-8}$ absol
 [Proof](silent-proof.md) credits Rohde Fig. 4 and the threshold inclusion–exclusion formula. [Checks](silent-check.md), [radial integrals](silent-mesh.csv), [loss](silent-loss.csv), [source preparation](silent-source.csv). [Four-flag benchmark](silent-test.csv) uses 12,454 gates at .0005 additional bias and .01 directional risk. Next examine the integral used for ignoring outputs.
 
 Run silent.py and silent_plot.py as in [Replay](#replay). Absolute target $10^{-8}$ on converged event probabilities. Seventy-six tables and thirteen figures replayed byte for byte.
+
+## 36N · Can displacement symmetry and remote conditioning force the integral for ignoring a port?
+
+29 December 2026 UTC · [Source 015cf95](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/015cf95c0484c703f5d1a3514ee65eddc0755ed4) · [Frozen comparison 86a29a6](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/86a29a6460026d4e85fa13787a2577e1e7413ff9) · [Closest result and search log](area-protocol.md) · [Finding, derivation and test](area.md) · [Data](area-data.csv) · [Solver](area.py) · [Plot](area_plot.py)
+
+[Proof](area-proof.md) compares the normalized covariant observables of Kiukas et al. Eq. 4 with binary scans and the mode-overlap setting of Tiedau et al. Eq. 14. [Instrument](area-check.md), [joint bits](area-remote.csv), [radial scans](area-radial.csv), [random displacement](area-heat.csv), [finite range](area-truncation.csv). [Primary comparison](area-test.csv) needs 906 launches at .002 bias and .01 directional risk. Next examine attenuation.
+
+Run area.py and area_plot.py as in [Replay](#replay). Deterministic integrations with target $10^{-8}$ absolute. Eighty-two tables and fourteen figures reproduced byte for byte.
