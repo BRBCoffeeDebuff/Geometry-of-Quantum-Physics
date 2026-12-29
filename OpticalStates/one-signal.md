@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 38Z in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 39B in brief.
 
 ## Draw one picture
 
@@ -48,6 +48,12 @@ Give each receiver its own ring. Two incoming excitations can now move [two diff
 
 Now [straighten the ring into a long tape](unwrapped.md) with the same marks repeated. A repeating interaction still transfers one unit of momentum when it takes one quantum from the light. A receiver starting between the marks in momentum usually has the wrong energy for a long weak pulse. A ring with a randomly shifted momentum origin can give exactly the same records. The measured step alone cannot tell us the shape of the underlying space.
 
+## Can we reach the whole range?
+
+Try changing the pitch during the pulse. [A second boundary calculation](band.md) limits how many starting momenta can respond on average. This time the horizontal axis is starting momentum. A mathematical continuation upward damps states with light left over. By looking far up, we learn how much squared strength the pulse used. A weighted average back on the axis limits transfer.
+
+[A straight sweep of pitch](chirp.md) approaches that limit as the pulse gets longer. A receiver at the edge only sees half a crossing. At a budget giving 50% in the interior, the edge gets just 14.64%. Sweep a little beyond both ends to give every receiver the full passage. This is useful for designing a pulse. The boundary calculation starts with a specified quantum interaction.
+
 ## Take stock
 
 | Picture | What it explains | What it uses |
@@ -56,6 +62,7 @@ Now [straighten the ring into a long tape](unwrapped.md) with the same marks rep
 | Two energy curves meeting | Why one forward step can resonate | Discrete light and rotor momenta, a matched frequency and an exchange interaction |
 | Two arrows against a reference | A measurable phase change that survives a common clock error | Two brightnesses, a calibrated reference, the one-step record and ordinary optical statistics |
 | One shared capacitor | Why two separate steps can cost too much | A matched photon energy, integer charges and ordinary electrostatics |
+| One line of increasing pitch | How evenly a common pulse can reach a range of starting momenta | An exchange rule, a control budget and time to cross the range |
 
 These pictures answer different questions. We cannot yet deduce the amount of action or a single lasting mark from the distance between light histories.
 

@@ -102,7 +102,8 @@ def main():
                        "simplex.py", "simplex_plot.py",
                        "network.py", "network_plot.py",
                        "unwrapped.py", "unwrapped_plot.py",
-                       "band.py", "band_plot.py"):
+                       "band.py", "band_plot.py",
+                       "chirp.py", "chirp_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

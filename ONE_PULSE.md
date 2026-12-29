@@ -1145,6 +1145,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Change the pitch](OpticalStates/band.md) during a pulse to reach more starting momenta. The price of covering a wider band is set by the time integral of squared strength. The proof recovers a limit on the real responses by examining a mathematical continuation away from the boundary. A different setting for each starting momentum evades this limit.
 
+## 213. A straight sweep approaches the ceiling
+
+[Sweep the pitch in a straight line](OpticalStates/chirp.md). A receiver in the interior experiences a whole resonance crossing. One at the edge sees half. Starting a little earlier and stopping a little later makes the response approach the same optimum for every pitch. Halving the strength quadruples the required time in this construction.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

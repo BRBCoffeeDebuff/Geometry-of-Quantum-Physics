@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 39B.** Screen linear frequency sweeps for the full one-photon ladder. Decide whether a long weak scan attains the common-pulse bound at fixed integrated squared strength. Check band edges, other levels and the trade in duration. Compare a sweep with an offset error and the same pulse with no sweep.
+**Current assignment — Note 39C.** Screen the phase of a coherent wavepacket after the linear sweep. Does the optimal transfer probability preserve the incident waveform up to a common phase and a translation? Compare a measured phase correction with the best translation, and specify the extra reference needed. Keep the whole photon ladder.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 38Z](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 39B](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 39A |
+| Criterion | Assessment after 39B |
 |---|---|
-| Proof | [The photon-number boundary](OpticalStates/band-proof.md) and a log integral give an upper bound on transfer over a band for any common pulse, even with arbitrarily many backward steps. |
-| Simplicity | An auxiliary half-plane gives a pulse budget without simulating every waveform. Two-state magnetic resonance has a known version of this result. |
-| Measurable distinction | [The proposed test](OpticalStates/band-check.md) separates the common ceiling of 26.54% from a controller that knows each offset, at 99.93%. Both are conventional quantum predictions. |
+| Proof | [A linear frequency sweep](OpticalStates/chirp-proof.md) approaches the common-pulse bound on average. Slightly widening it gives the same optimum even in the worst case. No finite pulse reaches the ceiling for the mean. |
+| Simplicity | One line in pitch versus time suffices. Standard two-state resonance formulas give the limits after checking infinitely many other levels. |
+| Measurable distinction | [At strength 1/32](OpticalStates/chirp-check.md), sweep and fixed pitch give 46.47% and 8.75% with equal integrated squared strength. The shortest tested pulse reverses the ranking. Both results use conventional quantum mechanics. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The integral constrains all pulses under the exchange assumptions. It leaves attainment, phase coherence and the origin of the unit open.
+**Current limit.** The optimal average costs arbitrarily long pulses. Equal probabilities could still hide a distortion in the phase of the output wave.
 
 ## Progress
 
@@ -363,8 +363,9 @@
 | [38Y](OpticalStates/network.md) | Does ordinary passive coupling protect one receiver step? | Yes for connected terminals after ground removal and matched single steps. A neutral conductor and equal capacitors realize the largest gap. Integer charge is still assumed. |
 | [38Z](OpticalStates/unwrapped.md) | Does an unwrapped phase still give a step, and what does a reliable hit cost? | A single harmonic fixes the change even on the line. A fixed packet misses in the weak rectangular pulse limit. Randomly shifted rings exactly imitate its periodic records. |
 | [39A](OpticalStates/band.md) | Can a shaped pulse cover a whole band of starting momenta at little cost? | With one common pulse, mean transfer is bounded by one minus an exponential in squared strength integrated over time divided by bandwidth. Offset information bypasses the bound. |
-| [39B](#from-a-wave-to-a-detector-record) | Can a linear sweep approach the best possible average over the whole band? | Next |
-| [39C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [39B](OpticalStates/chirp.md) | Can a linear sweep approach the best possible average over the whole band? | Yes in a long weak limit. The edges can stay far below the mean. Slightly widening the sweep gives the same optimum uniformly. Every finite pulse falls strictly short on average. |
+| [39C](#from-a-wave-to-a-detector-record) | Does an efficient sweep also preserve the shape of a coherent packet? | Next |
+| [39D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -383,8 +384,11 @@ This is the project's “time space” hypothesis. Its strongest form says the g
 | **Optical holography** | A measured boundary interference pattern determines both the field and the energy removed from it. | [27U result](WaveHistory/hologram.md). [38V](OpticalStates/fringe.md) uses two brightnesses and four reference phases to test the outgoing wave. The signed area cancels a common delay. [Hidden storage](OpticalStates/fringe-proof.md) can evade all first moments. Count the reference, retention and reset. |
 | **Temporal boundary data** | The phase on a surface over a finite interval distinguishes a minimum-time route from a coherent sum over arrivals. | [27W proof and instrument](WaveHistory/comb.md). A cap on the length of a delay line can change the answer even with all exits observed. Use the retarded wave equation with a specified incoming field as the baseline. Define aperture, bandwidth, dispersion and boundary conditions. Seek distinct delayed histories with identical accessible data. Include destructive interference, later arrivals and loss. Compare information lost by a minimum with [the two switches](TemporalPaths/minimum.md) and [the finite-delay result](WaveHistory/range.md). |
 | **Filling a wave history** | A minimum for a prescribed time boundary gives both a comparison law and all physical predictions. | [Clock symmetry](OpticalStates/clock.md) selects the distance. [Stationary optics](OpticalStates/phase.md) permits a uniform prediction bound from one distance. [Arbitrary devices](OpticalStates/boundary.md) can evade strong finite-precision guarantees. The [deadline minimum](OpticalStates/earliest.md) gives a causal comparison. [Restricting the boundary](OpticalStates/memory-proof.md) measures what the receiver forgets. Its [universal detector interpretation](OpticalStates/blank.md) fails. A smoothing direction alone supplies no detector or gravitational bulk. |
+| **Boundary limits on transfer** | A measured response along a band fixes the control cost and the transmitted wave. | [39A](OpticalStates/band-proof.md) bounds integrated strength using an analytic continuation into a half-plane. [39B](OpticalStates/chirp.md) proves the bound is sharp in a long weak limit. The auxiliary coordinate represents damping. Test the missing phase separately. |
 | **Gravitational holography** | A boundary information or area constraint fixes an individual transfer of action or determines the probabilities. | [27V audit](WaveHistory/window-proof.md) of the units and hypotheses of [the quantum light-sheet result](https://arxiv.org/abs/1404.5635) and [the communication bound](https://arxiv.org/abs/1611.05821) first. Distinguish conditional bounds on averages from individual readings. [27X](WaveHistory/edges.md) tests one small building block of [holographic codes](https://arxiv.org/abs/1503.06237) against ordinary quantum recovery. |
 | **Possible common explanation** | The same rule for composing adjacent regions predicts a phase, a causal response, a probability and a unit of action. | Write the map in both directions, identify what gets discarded, and exhibit a held-out test. Count all assumptions about the Hilbert space, probability, calibration, state, boundary clock, geometry and constants. Retire any claimed derivation that puts the answer into the encoding. |
+
+A boundary condition can do several distinct jobs here. For a pulse history the boundary is time and the surface minimizes a squared gradient. For a swept transfer the boundary is the starting momentum and a logarithmic average constrains a probability. Both calculations use harmonic analysis. An identification of the two physical inputs would require an independent preparation map. Neither calculation establishes a trajectory through a second time dimension.
 
 The first direction is laboratory wave optics. In gravitational dualities such as [AdS/CFT](https://arxiv.org/abs/hep-th/9711200), a boundary theory can describe a higher-dimensional gravitational system under particular assumptions. [Ryu and Takayanagi, Eq. (1.5)](https://arxiv.org/pdf/hep-th/0603001#page=1) relate a boundary region's entanglement entropy to a minimal bulk surface in a static holographic setting. That surface has a different role from a ray, an optical detector and a wave history. A laboratory hologram by itself does not establish this duality for our spacetime. The scientific reason to compare them is the common question of which interior facts can be recovered from which boundary data.
 
@@ -1380,7 +1384,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 39A.** The familiar magnetic resonance trade survives all the backward steps. A single boundary inequality controls every prescribed pulse. It simplifies a design problem under conventional quantum mechanics and derives no action scale.
 
-**Next assignment, 39B.** Screen linear frequency sweeps for the full one-photon ladder. Decide whether a long weak scan attains the common-pulse bound at fixed integrated squared strength. Check band edges, other levels and the trade in duration. Compare a sweep with an offset error and the same pulse with no sweep.
+**Two hundred and ninety-third decision, 29 December 2026.** [39B](OpticalStates/chirp.md) proves that the integrated-strength limit is sharp for a one-photon band up to width one half. A straight frequency sweep approaches it on average. Going a shrinking distance beyond both ends attains the same limit uniformly. Exact finite saturation fails by analyticity.
+
+**Simplicity check after 39B.** One straight line reaches a limit previously covering all possible pulse shapes. Its cost in duration diverges. The two-state Landau–Zener formula gives the number directly once the separation from other states has been justified. An individual record and the phase left behind remain distinct questions.
+
+**Next assignment, 39C.** Screen the phase of a coherent wavepacket after the linear sweep. Does the optimal transfer probability preserve the incident waveform up to a common phase and a translation? Compare a measured phase correction with the best translation, and specify the extra reference needed. Keep the whole photon ladder.
 
 ## Define what light could minimize
 
@@ -2169,6 +2177,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[38Z · A step without a circle](OpticalStates/unwrapped.md)** A periodic exchange can add one momentum unit on a line. A fixed wavepacket almost always misses a long weak rectangular pulse. A circle with a randomized offset exactly copies the measured statistics.
 
 **[39A · A common pulse has a coverage limit](OpticalStates/band.md)** A frequency scan raises predicted transfer from 12.44% to 24.02%. At the same budget a single pulse cannot exceed 26.54% averaged over the chosen band. A controller told the offset reaches 99.93%.
+
+**[39B · A straight sweep approaches the ceiling](OpticalStates/chirp.md)** A linear sweep approaches the best possible mean transfer with fixed integrated squared strength. For a 50% optimum the two exact endpoints approach only 14.64%. Extending the sweep slightly restores the limit everywhere at the cost of time.
 
 ## Decide what survives
 

@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A common pulse has a coverage limit](OpticalStates/band.md) A frequency scan raises predicted transfer from 12.44% to 24.02%. At the same budget a single pulse cannot exceed 26.54% averaged over the chosen band. A controller told the offset reaches 99.93%.
+**Current finding** · [A straight sweep approaches the ceiling](OpticalStates/chirp.md) A linear sweep approaches the best possible mean transfer with fixed integrated squared strength. For a 50% optimum the two exact endpoints approach only 14.64%. Extending the sweep slightly restores the limit everywhere at the cost of time.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -113,6 +113,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [38Y · Does ordinary passive coupling protect one receiver step?](OpticalStates/network.md) | Yes for connected terminals after ground removal and matched single steps. A neutral conductor and equal capacitors realize the largest gap. Integer charge is still assumed. |
 | [38Z · Does an unwrapped phase still give a step, and what does a reliable hit cost?](OpticalStates/unwrapped.md) | A single harmonic fixes the change even on the line. A fixed packet misses in the weak rectangular pulse limit. Randomly shifted rings exactly imitate its periodic records. |
 | [39A · Can a shaped pulse cover a whole band of starting momenta at little cost?](OpticalStates/band.md) | With one common pulse, mean transfer is bounded by one minus an exponential in squared strength integrated over time divided by bandwidth. Offset information bypasses the bound. |
+| [39B · Can a linear sweep approach the best possible average over the whole band?](OpticalStates/chirp.md) | Yes in a long weak limit. The edges can stay far below the mean. Slightly widening the sweep gives the same optimum uniformly. Every finite pulse falls strictly short on average. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
