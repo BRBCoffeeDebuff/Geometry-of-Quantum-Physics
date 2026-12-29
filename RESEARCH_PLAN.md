@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 39I.** Return to the time boundary. Screen the proposal that making its integrated waveform an angle supplies the missing integer. Require a physical balanced mixer on two independent histories, including one turn and a blank. Compare deterministic, fluctuating and zero-winding responses at the same energy. Identify whether the integer affects any ordinary optical observation.
+**Current assignment — Note 39J.** Screen a real-time escape from the winding obstruction. Demand ordinary balanced mixing on zero-integral pulses, yet allow any closed outputs on the one-turn input. Compare two pulses identical up to a deadline. Bound the necessary energy or delay without assuming a linear receiver or physical access to the whole history.
 
 ## Current assessment
 
 **A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 39E](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 39H |
+| Criterion | Assessment after 39I |
 |---|---|
-| Proof | [A common list of detector responses](OpticalStates/pairs-proof.md) constrains both single and double clicks. Every list mixture can be approached with suitably chosen coherent light and local effects. |
-| Simplicity | A polygon explains which pair frequencies fit any common list. A matched pair is cheaper if matching is known. |
-| Measurable distinction | [The six-station design](OpticalStates/pairs-check.md) tests a source and its delivery. Its photon prediction is standard. A hidden port tag can fake it. No data taken. |
+| Proof | [A whole turn](OpticalStates/turns-proof.md) needs at least 41.42% extra energy to reproduce the signed means of a balanced mixer using closed outputs. On the original histories the winding is zero. |
+| Simplicity | The time boundary still gives an action distance. Forcing it onto a circle makes a one-turn filling singular. Allowing a radial coordinate changes the model. |
+| Measurable distinction | [An analogue](OpticalStates/turns-check.md) could distinguish signed whole turns from real waveform mixing. This adds a steady signal outside the original optical experiment. No data taken. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Excluding common lists still leaves a global choice among the active receivers. Return to the boundary and test whether a winding number can supply a fixed action while the same waves can be mixed.
+**Current limit.** A full-history mixer can keep the turn fixed and mix the oscillations. Next check whether a causal device can do the same job.
 
 ## Progress
 
@@ -370,8 +370,9 @@
 | [39F](OpticalStates/poisson.md) | Does the monitor also separate one photon from mixtures of coherent light at a quantized receiver? | A laser exceeds the earlier 25-point cut. With calibrated responses the bound becomes 38.13 points, below the photon prediction of 49.10. A direct one-count test is cheaper. |
 | [39G](OpticalStates/reference.md) | Can we test the source with an unknown receiver and two simple references? | A blank and laser replace two calibrated photon inputs. The sharp 8.12-point coherent limit lies below a one-photon score of 17.46. Removing phase randomization can fake 44.31. |
 | [39H](OpticalStates/pairs.md) | Can two clicks on randomly paired detectors exclude a coherent mixture without calibrating their responses? | For six possible stations, 24.55% clicks per selected station require at least 3.15% coincidences on a common list. One photon predicts zero. Switching must hide port and partner. |
-| [39I](#from-a-wave-to-a-detector-record) | Can compact time histories supply an integer while still letting light split? | Next |
-| [39J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [39I](OpticalStates/turns.md) | Can compact time histories supply an integer while still letting light split? | Zero-mean pulses have no net turns. With one turn a balanced mean split of closed signals costs 41.42% extra energy. A filled disk confined to a circle has divergent cost. |
+| [39J](#from-a-wave-to-a-detector-record) | Can a live mixer preserve integer turns while treating all ordinary pulses correctly? | Next |
+| [39K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1418,7 +1419,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 39H.** Counting marks explains the geometry of the coincidence limit. An ordinary matched pair needs fewer trials. Extra switches trade response calibration for harder tests of delivery. The result does not explain why a photon gives just one mark.
 
-**Next assignment, 39I.** Return to the time boundary. Screen the proposal that making its integrated waveform an angle supplies the missing integer. Require a physical balanced mixer on two independent histories, including one turn and a blank. Compare deterministic, fluctuating and zero-winding responses at the same energy. Identify whether the integer affects any ordinary optical observation.
+**Three hundredth decision, 29 December 2026.** [39I](OpticalStates/turns.md) rules out obtaining a universal step by wrapping the integrated signal onto a circle. Its winding vanishes for the original optical domain. Mean mixing of a single turn on closed outputs requires at least 41.42% more energy. Mixing only the oscillating part evades this test.
+
+**Simplicity check after 39I.** The ordinary time boundary gives a useful action distance. Compactifying the integrated waveform adds a scale and a closure condition, leaves the original data unchanged and obstructs a simple mixing law on the new inputs. Retire this proposed derivation of discreteness.
+
+**Next assignment, 39J.** Screen a real-time escape from the winding obstruction. Demand ordinary balanced mixing on zero-integral pulses, yet allow any closed outputs on the one-turn input. Compare two pulses identical up to a deadline. Bound the necessary energy or delay without assuming a linear receiver or physical access to the whole history.
 
 ## Define what light could minimize
 
@@ -2221,6 +2226,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[39G · Replace hard receiver calibrations](OpticalStates/reference.md)** A laser and vacuum suffice to bound a four-rate score for any fixed receiver. The ceiling is 8.12 points versus a prediction of 17.46 with one photon. The source test still needs a high-count monitor and phase control.
 
 **[39H · Two readings from six stations](OpticalStates/pairs.md)** A coherent mixture with separate receivers gives a common list of possible responses. Its pair frequencies fill a polygon in the limit of unrestricted energies and effects. The predicted photon lies outside from five stations onward. A port tag can imitate it.
+
+**[39I · One turn cannot split like a wave](OpticalStates/turns.md)** The ordinary optical histories already have zero winding. If we add one turn, reproducing the balanced signed means with closed outputs needs 41.42% extra energy. The finite disk filling uses a radial degree of freedom.
 
 ## Decide what survives
 

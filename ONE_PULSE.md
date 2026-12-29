@@ -1173,6 +1173,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Choose two of six stations](OpticalStates/pairs.md) for each launch. If each had an answer ready for its own half-pulse and two yeses never occur together, the six answers could include at most one yes. A single photon at the model receiver violates that limit. Marking which port a pulse used could counterfeit the results.
 
+## 220. One turn cannot split like a wave
+
+[Wrap the integrated signal around a circle](OpticalStates/turns.md). A pulse with zero signed integral takes the dial back exactly as far as it advanced. Give one input a whole turn instead. A balanced mixer asks each hand to make 0.707 turns. Matching those means using only whole turns requires at least 41.42% more energy. The disk picture also pays a cost if the hand is forbidden to shrink.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
