@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 38P.** Screen whether random strength or adaptive stopping can realize the Gaussian return exactly when there is no common width limit across trials. Count finite records, nontermination and missed events. Seek a finite resource test and check whether it applies to a real clock history.
+**Current assignment — Note 38Q.** Screen a clock coupled to the generator of optical phase turns instead of a linear wave amplitude. Compare a complete oscillator swap, a phase pointer and repeated finite probes for a vacuum record. Require finite resources, count the final projection and stored action, and isolate which assumptions already insert the number spectrum.
 
 ## Current assessment
 
 **A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 38O |
+| Criterion | Assessment after 38P |
 |---|---|
-| Proof | [Linear rotation controls](OpticalStates/pulses-proof.md) of finite total strength cannot realize a Gaussian return on any open interval. Upper and lower bounds give the same leading error exponent on growing intervals for the ideal response. |
-| Simplicity | One oscillator explains the Gaussian return more simply. Two states can mimic it closely on a finite range if a stored mode and a program of axes are supplied. |
-| Measurable distinction | A [squeezed input and weighted return bits](OpticalStates/pulses-test.md) test a certified strength limit. This compares receivers within standard physics. There are no experimental data. |
-| End-to-end explanation | Open. Ideal weak preparation requires ever more launches. It still presupposes a flag, a shared probability geometry and actual records. The universal action scale, irreversible selection, interactions of matter and physical spacetime dynamics remain unexplained. |
+| Proof | A nonzero Gaussian blank probability on a coherent scan [excludes finite blank records](OpticalStates/stopping-proof.md) from the stated bounded linear matter probes even with feedback. An exact [finite cutoff schedule](OpticalStates/stopping-atoms.md) is optimal for successive resonant atoms. |
+| Simplicity | A rotation explains how an excited atom can certify absorption while an unchanged atom cannot in general certify emptiness. The model assumes the field ladder and measured atoms. |
+| Measurable distinction | [Weighted blanks and the accumulated drive](OpticalStates/stopping-test.md) give an unconditional test against an ideal return within budget. This distinguishes receiver models inside quantum mechanics. No laboratory evidence. |
+| End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The control theorem limits operations on one conserved quadrature. It does not cover all light detectors. Next remove the common resource limit and allow adaptive records.
+**Current limit.** A direct field projection or an unbounded oscillator can evade the linear probe theorem. Next check whether measuring the generator of phase rotations supplies a less demanding explanation.
 
 ## Progress
 
@@ -351,8 +351,9 @@
 | [38M](OpticalStates/ceiling.md) | Could a different calibration give exactly one outgoing excitation per signal? | No at any positive rate if a single unconditional vacuum quadrature histogram is preserved in the tested mode. At 29.29% the ceiling is 97.78%, attainable only at infinite mean occupation. |
 | [38N](OpticalStates/level.md) | Can the detector itself store exactly one fixed unit on every signal? | No for a pure translation probe with the calibrated Gaussian return and finite degeneracy. One state can hold at most 66.97% of signals. A nonlinear rotation evades this restriction. |
 | [38O](OpticalStates/pulses.md) | Can finite linear control of a two-state probe reproduce the return law? | Any finite strength misses the Gaussian on every open interval. Twelve rotations come within a few parts per million over a chosen range, then repeat. |
-| [38P](#from-a-wave-to-a-detector-record) | Can rare long runs or feedback give the exact Gaussian return? | Next |
-| [38Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [38P](OpticalStates/stopping.md) | Can rare long runs or feedback give the exact Gaussian return? | No finite blank completion survives an exact Gaussian coherent scan for bounded linear drives on each branch. With at most 16 incoming photons, 15 sequential resonant probes suffice and are necessary in the stated class. |
+| [38Q](#from-a-wave-to-a-detector-record) | Can a clock reading optical phase turns give an exact vacuum record? | Next |
+| [38R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1320,7 +1321,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 38O.** The sphere pictures a programmable detector. The Gaussian oscillator gives the shorter explanation of the blank law. A two-state design supplies a fixed level by assumption and needs a stored wave coordinate, many controls and a readout. This is ordinary quantum signal processing.
 
-**Next assignment, 38P.** Screen whether random strength or adaptive stopping can realize the Gaussian return exactly when there is no common width limit across trials. Count finite records, nontermination and missed events. Seek a finite resource test and check whether it applies to a real clock history.
+**Two hundred and eighty-first decision, 29 December 2026.** [38P](OpticalStates/stopping.md) removes a uniform limit across launches. The contribution of each capped family of terminal blank records is nonnegative and has finite frequency support in coherent amplitude. A Gaussian envelope forces each contribution to vanish. A resonant schedule catches every nonempty number eventually but never finishes on vacuum. An exact cutoff gives a finite optimum.
+
+**Simplicity check after 38P.** The angle proportional to the square root of the photon number explains repeated misses and saves redundant interactions. A direct vacuum projection is shorter, but assumes the measurement. The exchange model already contains the energy ladder, conservation and individual readouts.
+
+**Next assignment, 38Q.** Screen a clock coupled to the generator of optical phase turns instead of a linear wave amplitude. Compare a complete oscillator swap, a phase pointer and repeated finite probes for a vacuum record. Require finite resources, count the final projection and stored action, and isolate which assumptions already insert the number spectrum.
 
 ## Define what light could minimize
 
@@ -2085,6 +2090,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[38N · One light on the panel, many states inside](OpticalStates/level.md)** A pure detector moved by translations with the calibrated Gaussian return law needs infinitely many states. At most 66.97% of signals can occupy one specified state and 99.51% can fit into four states with the same action. Two return rates test a weaker claim. A nonlinear control can reproduce the rates with one signal state.
 
 **[38O · Twelve pushes and a repeat](OpticalStates/pulses.md)** Two states and a programmed series of linear rotations imitate the Gaussian return to about two parts per million on the sampled interval. The same control returns the detector to ready far outside it. No finite strength gives the exact law on an open interval.
+
+**[38P · Knowing that a pulse was empty](OpticalStates/stopping.md)** With linear coupling to bounded matter probes, feedback cannot deliver an exact Gaussian blank law through finite records. An atom can still absorb a single excitation. If the input holds at most sixteen photons, a carefully timed list of fifteen atoms tests emptiness exactly in the resonant model.
 
 ## Decide what survives
 

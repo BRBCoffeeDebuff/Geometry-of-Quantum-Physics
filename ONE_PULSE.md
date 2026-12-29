@@ -1097,6 +1097,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Twelve pushes](OpticalStates/pulses.md) can hide the difference between a two-state detector and a Gaussian pointer for a whole range of light pulses. At a larger input, every rotation completes a turn and the difference is obvious. A bound on the total strength works even without a common repeat. The program of axes and the detector's action step both come from outside.
 
+## 201. Knowing that a pulse was empty
+
+[One excited atom](OpticalStates/stopping.md) can certify absorption. An unchanged atom might have handed the energy back to the field. With at most sixteen photons, fifteen carefully timed interrogations settle the question. Without a cutoff, an exact test built from the specified bounded linear matter probes cannot finish on an empty pulse even with feedback.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What the clock explains and what the detector adds](OpticalStates/chain.md)** · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Twelve pushes and a repeat](OpticalStates/pulses.md) Two states and a programmed series of linear rotations imitate the Gaussian return to about two parts per million on the sampled interval. The same control returns the detector to ready far outside it. No finite strength gives the exact law on an open interval.
+**Current finding** · [Knowing that a pulse was empty](OpticalStates/stopping.md) With linear coupling to bounded matter probes, feedback cannot deliver an exact Gaussian blank law through finite records. An atom can still absorb a single excitation. If the input holds at most sixteen photons, a carefully timed list of fifteen atoms tests emptiness exactly in the resonant model.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -101,6 +101,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [38M · Could a different calibration give exactly one outgoing excitation per signal?](OpticalStates/ceiling.md) | No at any positive rate if a single unconditional vacuum quadrature histogram is preserved in the tested mode. At 29.29% the ceiling is 97.78%, attainable only at infinite mean occupation. |
 | [38N · Can the detector itself store exactly one fixed unit on every signal?](OpticalStates/level.md) | No for a pure translation probe with the calibrated Gaussian return and finite degeneracy. One state can hold at most 66.97% of signals. A nonlinear rotation evades this restriction. |
 | [38O · Can finite linear control of a two-state probe reproduce the return law?](OpticalStates/pulses.md) | Any finite strength misses the Gaussian on every open interval. Twelve rotations come within a few parts per million over a chosen range, then repeat. |
+| [38P · Can rare long runs or feedback give the exact Gaussian return?](OpticalStates/stopping.md) | No finite blank completion survives an exact Gaussian coherent scan for bounded linear drives on each branch. With at most 16 incoming photons, 15 sequential resonant probes suffice and are necessary in the stated class. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
