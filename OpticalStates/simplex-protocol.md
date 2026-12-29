@@ -36,3 +36,14 @@ n9924  "hypermetric cone" equilateral uniform perturbation unit equidistant hype
 n9925  site:arxiv.org perturbation tolerance uniform metric hypermetric cone regular equidistant simplex constant worst perturbations k-gonal inequalities cone inscribed ball
 n9926  site:arxiv.org inverse capacitance charging energy quantum dot arrays discrete charge configuration Coulomb diamond closest vector Voronoi 2026
 ~~~
+
+
+## Exploratory coefficient after the first runs
+
+The simulated probability divided by $g^2$ approached about 0.333 at the triple tie. Check the leading coefficient independently by integrating the off-resonant equations. This is a post-simulation diagnostic. Second-order virtual paths are prior work. Compare [Bravyi, DiVincenzo and Loss, Annals of Physics 2011](https://doi.org/10.1016/j.aop.2011.06.004), [Eq. 3.15](https://arxiv.org/pdf/1105.0675#page=18). Here prove the estimate directly on fixed scaled time and check the photon matrix elements. Do not extrapolate to arbitrarily long observation time.
+
+~~~text
+n9927  site:arxiv.org Schrieffer Wolff transformation degenerate perturbation second order matrix elements effective Hamiltonian virtual transitions projection Bravyi DiVincenzo Loss rigorous
+n9928  site:arxiv.org virtual transition amplitudes three level two photon adiabatic elimination coherent off-resonant interaction spin second order photon blockade single mode trimer g2
+n9929  site:arxiv.org three body resonant tunneling second order pair hopping charge capacitance array correlated exchange virtual state atom effective Rabi resonance degeneracy
+~~~
