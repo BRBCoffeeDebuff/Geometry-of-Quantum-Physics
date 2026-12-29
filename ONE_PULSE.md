@@ -1121,6 +1121,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A ring coupled to the light](OpticalStates/debit.md) stores energy like the square of the number of steps. The wave pays in proportion to that number. Their curves meet at zero and one. A weak resonant exchange can give just one step on nonempty pulses in a long-duration limit. A [phase shift](OpticalStates/debit-phase.md) remains in the wave. The calculation used a quantum of light and a quantum of rotor momentum from the start.
 
+## 207. What two holograms reveal
+
+[Mix what survives with a reference](OpticalStates/fringe.md) at two incident brightnesses. A common delay turns the resulting arrows together. The area they enclose survives the turn. The ring predicts a nonzero area. Even a noiseless brightness scan can overlook hidden matter that preserves neighboring coherences and changes others.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

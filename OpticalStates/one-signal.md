@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the shortest route through the evidence up to 38U.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the shortest route through the evidence up to 38V.
 
 ## Draw one picture
 
@@ -40,7 +40,17 @@ Put that clock on a ring. A [phase ramp](fold.md) can give the right yes or no e
 
 [Couple the light to the ring directly](debit.md). One forward step takes one excitation from the light. The ring stores energy in proportion to the square of the number of steps. The light pays in proportion to that number. Draw the two curves. They cross at zero and one. Those two possibilities match in energy. Slow controlled exchanges can therefore move the ring one step while the light loses one excitation.
 
-This uses a discrete spectrum on both sides. And success on a number input can still hide damage to the outgoing wave. [Two interference tests](debit-phase.md) reveal an angle that cannot be corrected simply by changing the reading time. The next test asks how much of that angle we can see by recording the light against a reference, as in a hologram.
+This uses a discrete spectrum on both sides. And success on a number input can still hide damage to the outgoing wave. [Two interference tests](debit-phase.md) reveal an angle that cannot be corrected simply by changing the reading time. We can also [make two optical holograms](fringe.md). Record the surviving light against a reference at two brightnesses. An error in the time origin rotates both arrows together. Their angle difference survives. In this model it is 10.85°. A hidden memory can still change what happens to the wave without changing any of these mean readings.
+
+## Take stock
+
+| Picture | What it explains | What it uses |
+|---|---|---|
+| A sheet filled in from its boundary | A distance between histories | A calibrated clock, measured waveforms, and an energy minimization rule |
+| Two energy curves meeting | Why one forward step can resonate | Discrete light and rotor momenta, a matched frequency and an exchange interaction |
+| Two arrows against a reference | A measurable phase change that survives a common clock error | Two brightnesses, a calibrated reference, the one-step record and ordinary optical statistics |
+
+These pictures answer different questions. The first does not yet imply the second. We still have to explain how a pulse shared by several receivers gives one particular receiver a mark.
 
 ## What could change our minds?
 

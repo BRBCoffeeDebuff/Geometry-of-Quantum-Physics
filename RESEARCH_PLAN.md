@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 38V.** Screen a simpler optical holography test for the phase left after exchange. Can coherent illumination, rotor counts and interference with a reference identify the change of phase without preparing number superpositions? Compare process tomography, look for hidden matter states giving the same mean wave and quantify the stability of any finite inference.
+**Current assignment — Note 38W.** Reconnect amount to destination. Screen several identical absorbers coupled to one common optical wave with calibrated port amplitudes. Can the resonance that singles out one step also single out one receiver, including on two occupied inputs? Compare independent rings, an atomic bright state and a shared energy cost. Track what supplies exclusivity, the probabilities and the record. Test the role of temporal distance before introducing any new coupling.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 38U](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 38V](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 38U |
+| Criterion | Assessment after 38V |
 |---|---|
-| Proof | [Direct exchange](OpticalStates/debit-proof.md) gives one step for each fixed occupied input in a limit of increasing duration with vanishing mean switch cost. A [phase difference](OpticalStates/debit-phase.md) survives every common time shift. |
-| Simplicity | A parabola crossing a line explains the two resonant momenta. Standard quantum mechanics supplies the spectra, rotation and probabilities. The ring calculation also accounts for backward steps. |
-| Measurable distinction | [Predicted one-input exchange](OpticalStates/debit-check.md) changes from 49.99% to 99.77% at matched duration. The outgoing light tests phase separately. No laboratory data or difference from quantum mechanics. |
+| Proof | [Resonant exchange](OpticalStates/debit-proof.md) can select a step on a single ring. [Optical holography](OpticalStates/fringe-proof.md) detects a phase effect in that model and gives an exact criterion for which successful operations a noiseless mean-field scan identifies. |
+| Simplicity | Two optical arrows and their signed area remove a common clock offset. That geometry simplifies the comparison. Spectra, the coupling, the readout and probability rule are still supplied. |
+| Measurable distinction | [Two brightnesses](OpticalStates/fringe-check.md) give a predicted 10.85° phase difference. A brightness-dependent timing error can imitate it. No laboratory data or deviation from conventional quantum mechanics. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The absorber assumes matched energy steps and leaves a phase in the surviving light. Next see whether optical holography with ordinary incident waves can measure it.
+**Current limit.** The energy comparison works for one enabled receiver. Next test whether it can also explain where the mark appears when several receivers share one wave.
 
 ## Progress
 
@@ -357,8 +357,9 @@
 | [38S](OpticalStates/moving.md) | Does letting the rotor move give a directed record at finite work? | A resonant traveling wave approaches one positive step at finite work but growing duration. It sends input two back toward the blank. No finite square pulse of this form gives perfect directed transfer. |
 | [38T](OpticalStates/onehit.md) | Can one rotor register exactly one step for any nonempty input in a controlled limit? | Yes on each fixed preparation. Three pushes cover inputs one through three but almost miss four. A growing sequence has bounded mean work at finite mean number and diverging duration. |
 | [38U](OpticalStates/debit.md) | Can the light itself pay for the step? | Yes in a resonant exchange model. The control work vanishes in a long-duration limit. A residual phase survives that cannot be removed by changing the time origin. |
-| [38V](#from-a-wave-to-a-detector-record) | Can a hologram of the outgoing wave expose the phase cost of a step? | Next |
-| [38W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [38V](OpticalStates/fringe.md) | Can a hologram of the outgoing wave expose the phase cost of a step? | Two coherent brightnesses reveal a 10.85° difference immune to common delay. Hidden memory can fool even a complete scan of first moments. |
+| [38W](#from-a-wave-to-a-detector-record) | Can energy matching select both the receiver and one step? | Next |
+| [38X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -374,7 +375,7 @@ This is the project's “time space” hypothesis. Its strongest form says the g
 
 | Direction | First claim to try to break | Required comparison |
 |---|---|---|
-| **Optical holography** | A measured boundary interference pattern determines both the field and the energy removed from it. | [27U result](WaveHistory/hologram.md). Compare phase-sensitive reconstruction with cases where the individual beam powers are hidden, then change one splitter setting. Count the reference, retention and reset. |
+| **Optical holography** | A measured boundary interference pattern determines both the field and the energy removed from it. | [27U result](WaveHistory/hologram.md). [38V](OpticalStates/fringe.md) uses two brightnesses and four reference phases to test the outgoing wave. The signed area cancels a common delay. [Hidden storage](OpticalStates/fringe-proof.md) can evade all first moments. Count the reference, retention and reset. |
 | **Temporal boundary data** | The phase on a surface over a finite interval distinguishes a minimum-time route from a coherent sum over arrivals. | [27W proof and instrument](WaveHistory/comb.md). A cap on the length of a delay line can change the answer even with all exits observed. Use the retarded wave equation with a specified incoming field as the baseline. Define aperture, bandwidth, dispersion and boundary conditions. Seek distinct delayed histories with identical accessible data. Include destructive interference, later arrivals and loss. Compare information lost by a minimum with [the two switches](TemporalPaths/minimum.md) and [the finite-delay result](WaveHistory/range.md). |
 | **Filling a wave history** | A minimum for a prescribed time boundary gives both a comparison law and all physical predictions. | [Clock symmetry](OpticalStates/clock.md) selects the distance. [Stationary optics](OpticalStates/phase.md) permits a uniform prediction bound from one distance. [Arbitrary devices](OpticalStates/boundary.md) can evade strong finite-precision guarantees. The [deadline minimum](OpticalStates/earliest.md) gives a causal comparison. [Restricting the boundary](OpticalStates/memory-proof.md) measures what the receiver forgets. Its [universal detector interpretation](OpticalStates/blank.md) fails. A smoothing direction alone supplies no detector or gravitational bulk. |
 | **Gravitational holography** | A boundary information or area constraint fixes an individual transfer of action or determines the probabilities. | [27V audit](WaveHistory/window-proof.md) of the units and hypotheses of [the quantum light-sheet result](https://arxiv.org/abs/1404.5635) and [the communication bound](https://arxiv.org/abs/1611.05821) first. Distinguish conditional bounds on averages from individual readings. [27X](WaveHistory/edges.md) tests one small building block of [holographic codes](https://arxiv.org/abs/1503.06237) against ordinary quantum recovery. |
@@ -1350,7 +1351,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 38U.** The intersection of two energy curves explains why a resonant pair works. The usual atomic calculation already gives the pulse law. Keeping the rotor gives a cost for every leak. The extra controls take time and leave a measurable change of phase. No new law of motion or quantum of action follows.
 
-**Next assignment, 38V.** Screen a simpler optical holography test for the phase left after exchange. Can coherent illumination, rotor counts and interference with a reference identify the change of phase without preparing number superpositions? Compare process tomography, look for hidden matter states giving the same mean wave and quantify the stability of any finite inference.
+**Two hundred and eighty-seventh decision, 29 December 2026.** [38V](OpticalStates/fringe.md) uses optical phase stepping at two incident brightnesses. The signed area rules out a single phase delay in the specified comparison. Two settings can agree for different pure absorbers, and a complete noiseless scan still leaves an ambiguity with hidden storage unless the neighboring overlaps satisfy a completion criterion.
+
+**Simplicity check after 38V.** Two arrows and their signed area remove one timing nuisance. Preparing ordinary waves is simpler than preparing selected number superpositions. The conservative sample budget is larger. The same effect follows from standard optical moments. This is an instrument comparison within quantum mechanics.
+
+**Next assignment, 38W.** Reconnect amount to destination. Screen several identical absorbers coupled to one common optical wave with calibrated port amplitudes. Can the resonance that singles out one step also single out one receiver, including on two occupied inputs? Compare independent rings, an atomic bright state and a shared energy cost. Track what supplies exclusivity, the probabilities and the record. Test the role of temporal distance before introducing any new coupling.
 
 ## Define what light could minimize
 
@@ -2127,6 +2132,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[38T · The detector that misses four](OpticalStates/onehit.md)** A quarter-cycle change in the middle of three pushes brings the first three occupied inputs to almost the same mark. Input four nearly always misses. We can move the blind spot outward by waiting longer. The wave drive pays for the signal.
 
 **[38U · The light can pay for the step](OpticalStates/debit.md)** A rotor can absorb one light excitation with vanishing switch work in a limit of increasing duration. Two interference tests reveal a phase left in the light that no choice of time origin removes. Both ladders and their matching were assumed.
+
+**[38V · What two holograms reveal](OpticalStates/fringe.md)** In the exchange model the surviving light changes phase by 10.85° between two brightnesses. A common clock error cancels. Two holograms can test the phase effect but cannot generally reconstruct the absorber.
 
 ## Decide what survives
 
