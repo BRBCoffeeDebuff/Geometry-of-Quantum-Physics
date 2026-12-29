@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 40A in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 40B in brief.
 
 ## Draw one picture
 
@@ -145,6 +145,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## Count joint successes
 
 [Set a cap of one false signal per 10,000 blanks](budgetline.md). Weight each frequency on the stretched clock by its usefulness for this particular photon. A smooth filter and a conditional quantum operation give 21.37 signals leaving the line empty per 100 photon launches. A mathematical bound gives at most 21.51, even with arbitrary access in the window. This says how useful the filter can be if we can implement its readout. We still need to build that readout into the dynamics.
+
+## Build the removal rule
+
+[Two probes can implement the rule at reduced probability](drive.md). The angle of their push selects the one-level change. The radial weights must also cancel every transition starting above one. Giving up that cancellation can improve the rate for the actual photon. Either design sends energy into the line on average.
 
 ## Take stock
 

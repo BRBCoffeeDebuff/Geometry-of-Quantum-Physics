@@ -1249,6 +1249,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Set the allowable blank rate](OpticalStates/budgetline.md). The elapsed and remaining times give a coordinate where a good filter is easy to describe. For this photon the detector can signal and leave vacuum on 21.37% of launches with one false signal in 10,000 blanks allowed. The operation still assumes a number-sensitive readout.
 
+## 239. What two linear probes can remove
+
+[Build the operator from a pair of linear pushes](OpticalStates/drive.md). Their angle can select changes by one level. Their radial weights decide which starting levels give a signal. Insisting that only the first level can respond reduces success.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

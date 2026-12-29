@@ -128,7 +128,8 @@ def main():
                        "undo.py", "undo_plot.py",
                        "alarms.py", "alarms_plot.py",
                        "retune.py", "retune_plot.py",
-                       "budgetline.py", "budgetline_plot.py"):
+                       "budgetline.py", "budgetline_plot.py",
+                       "drive.py", "drive_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

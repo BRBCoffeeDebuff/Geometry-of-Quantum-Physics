@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 40B.** Screen whether the linear pointer interaction of 38K and 39W can implement the one-to-zero operation assumed in 40A. Compare exact operation synthesis on the whole oscillator with the single vacuum transition on the prescribed input. Quantify achievable joint rate, false alarms, irreversible record assumptions, energy sent to the line and the origin of any action step. Retain the simpler conventional account if the geometry only changes notation.
+**Current assignment — Note 40C.** Screen the best joint signal and global vacuum probability for one controlled displacement when both the measured waves and probe readout can vary at fixed blank budget. Include arbitrary auxiliary states and control banks in the upper bound. Check whether the exact synthesis loss persists in the small-blank limit. Price the physical signal and the energy paid by the controls separately.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 40A](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 40B](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 40A |
+| Criterion | Assessment after 40B |
 |---|---|
-| Proof | [The best joint signal and vacuum probability](OpticalStates/budgetline-proof.md) has a sharp small-blank limit for the cubic. At one blank signal per 10,000, an explicit finite-frequency design gives 21.37% and the all-operations ceiling is 21.51%. |
-| Simplicity | One stretched time coordinate turns the filter choice into a weighted overlap. The ideal operation on the selected oscillator is still an independent assumption. |
-| Measurable distinction | [A finite upper-bound test](OpticalStates/budgetline-check.md) uses every launch and a calibrated whole-field monitor. No departure from ordinary physics or experimental data. |
+| Proof | [One controlled push](OpticalStates/drive-proof.md) can synthesize the one-to-zero operation at a sharp maximum efficiency of 1/(2π). The response to one state alone is a different optimization. |
+| Simplicity | An angular harmonic selects a one-level change. The radial distribution determines which levels can change. The meter still needs an engineered state and a coherent readout. |
+| Measurable distinction | [An independent second-level test](OpticalStates/drive-check.md) separates exact removal from a more efficient response to the calibrated input. No experiment or departure from conventional quantum optics. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The apparatus was granted the ability to recognize and remove one excitation of an oscillator. A physical interaction, an action transfer and a durable record still need separate arguments.
+**Current limit.** Holding the measured wave pair fixed leaves some of the allowed blank rate unused. Energy radiated by the meter and energy retained by a detector are separate.
 
 ## Progress
 
@@ -389,8 +389,9 @@
 | [39Y](OpticalStates/alarms.md) | How rare can blank signals be at nearly perfect removal? | One normalized area gives a sharp limiting blank-to-photon signal ratio. For the cubic pair it is 0.0707242. A revised inverse reaches this limit and the earlier success law together. |
 | [39Z](OpticalStates/retune.md) | Is the blank ratio a property of the gate or of a particular pair? | Any fixed finite bank has a positive relative floor near vacuum. Retuning both weights in the very same gate removes that floor at the cost of rare signals and growing physical frequencies. |
 | [40A](OpticalStates/budgetline.md) | How often can a local signal leave vacuum under a blank budget? | For this pulse the leading rate is proportional to d times the eighth power of ln(1/d), where d is the blank cap. At one false signal in 10,000 the finite ceiling is 21.51%. |
-| [40B](#from-a-wave-to-a-detector-record) | Can the local pointer dynamics actually implement the removal operation? | Next |
-| [40C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [40B](OpticalStates/drive.md) | Can the local pointer dynamics implement the removal operation? | One simultaneous displacement implements the exact operator at efficiency at most 1/(2π). Relaxing the requirement on higher levels lets the fixed smooth pair reach 7.41% joint success in a finite design. |
+| [40C](#from-a-wave-to-a-detector-record) | How much does the pointer restriction cost if the measured waves can change? | Next |
+| [40D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1515,7 +1516,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 40A.** The calculation of a useful filter is simpler in the interval coordinate. Its leading law depends on the pulse shape. It still requires the quantum vacuum, a prepared photon, the probability rule and a controlled action on one oscillator. No mechanism has yet fixed the physical action unit or produced a permanent record from geometry alone.
 
-**Next assignment, 40B.** Screen whether the linear pointer interaction of 38K and 39W can implement the one-to-zero operation assumed in 40A. Compare exact operation synthesis on the whole oscillator with the single vacuum transition on the prescribed input. Quantify achievable joint rate, false alarms, irreversible record assumptions, energy sent to the line and the origin of any action step. Retain the simpler conventional account if the geometry only changes notation.
+**Three hundred and nineteenth decision, 29 December 2026.** [40B](OpticalStates/drive.md) proves the exact one-to-zero operator efficiency ceiling and constructs a saturating pair of probe states. On the 40A smooth pair a different readout reaches 7.41% joint success against an upper bound of 7.68% for any such single push. The apparatus radiates extra energy on average.
+
+**Simplicity check after 40B.** A circle explains the single transition. The exact rule needs radial cancellation as well. Pointer preparation and a coherent joint readout replace the assumed ideal oscillator rule, with a substantial reduction in the success rate on the fixed mode.
+
+**Next assignment, 40C.** Screen the best joint signal and global vacuum probability for one controlled displacement when both the measured waves and probe readout can vary at fixed blank budget. Include arbitrary auxiliary states and control banks in the upper bound. Check whether the exact synthesis loss persists in the small-blank limit. Price the physical signal and the energy paid by the controls separately.
 
 ## Define what light could minimize
 
@@ -2356,6 +2361,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[39Z · Retuning within the same time window](OpticalStates/retune.md)** The vacuum background of a fixed set of readings limits how informative a near-perfect removal can be. Retuning two waves inside the same gate escapes a uniform relative floor. The useful signals become very rare and the required frequencies grow.
 
 **[40A · A nearly optimal local signal](OpticalStates/budgetline.md)** At most one blank signal in 10,000 allows about 21 joint successes in 100 photon launches for this pulse. Shaping the measured components by the interval geometry brings a specific quantum operation close to the upper bound.
+
+**[40B · What two linear probes can remove](OpticalStates/drive.md)** On the fixed smooth wave pair a single interaction reaches 3.31% joint success with an exact scaled removal rule, or 7.41% when it may also signal on higher levels. The earlier ideal instruction gives 20.79%.
 
 ## Decide what survives
 
