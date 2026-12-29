@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 38X.** Screen a general positive quadratic kinetic energy for multiple receivers. Can its resonant deposits be characterized by a minimum-distance construction? Test whether certifying every pair guarantees one step for the whole array. Seek a sharp energy gap and tolerance to calibration errors. Separate energy matching from dynamic accessibility.
+**Current assignment — Note 38Y.** Screen passive capacitance networks as a source of the common receiver energy. Decide which topologies, calibrations and hidden nodes forbid a multi-site resonance. Can a passive device realize the three-ring counterexample? Compare exact circuit reduction with the abstract kinetic matrix and separate response from energy.
 
 ## Current assessment
 
 **A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 38V](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 38W |
+| Criterion | Assessment after 38X |
 |---|---|
-| Proof | [Two receivers](OpticalStates/rings-proof.md) can each take a step from the same mode. A shared energy cost isolates the bright state in a weak coupling limit. A cost based only on total momentum admits counter-rotation. |
-| Simplicity | A table of energy costs explains three outcomes at fixed wave geometry. The ordinary collective atomic calculation is shorter for the first two. Both require a coupling law and quantized states. |
-| Measurable distinction | [Predicted double marks](OpticalStates/rings-check.md) change from 81.28% to 0.015% at matched input and pulse. Both models are conventional quantum mechanics. No measurements yet. |
+| Proof | A [minimum-distance comparison](OpticalStates/simplex-proof.md) identifies energy minima. The half-shared cost uniquely maximizes the gap. Every two-site test can pass while a three-site state ties. |
+| Simplicity | A circle explains the extra resonance. It does not choose a winner. The distance uses the installed energy law, with no derivation from the time history of the light. |
+| Measurable distinction | [Proposed spectroscopy](OpticalStates/simplex-check.md) separates costs differing by one unit. At the tie, the weak pulse reaches the extra state with probability asymptotic to $g^2/3$. No experimental data or difference from quantum mechanics. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The receiver energy is still an independent premise. Next test its interpretation as a minimum distance and whether two-site checks suffice to fix the whole array.
+**Current limit.** An arbitrary positive energy matrix can admit a hidden extra resonance. Next test whether a simple passive network permits that matrix.
 
 ## Progress
 
@@ -359,8 +359,9 @@
 | [38U](OpticalStates/debit.md) | Can the light itself pay for the step? | Yes in a resonant exchange model. The control work vanishes in a long-duration limit. A residual phase survives that cannot be removed by changing the time origin. |
 | [38V](OpticalStates/fringe.md) | Can a hologram of the outgoing wave expose the phase cost of a step? | Two coherent brightnesses reveal a 10.85° difference immune to common delay. Hidden memory can fool even a complete scan of first moments. |
 | [38W](OpticalStates/rings.md) | Can energy matching select both the receiver and one step? | Independent rings allow two simultaneous steps. A shared cross term suppresses the second, while a total-only cost lets opposite motions go free. Calibrated couplings still set the location law. |
-| [38X](#from-a-wave-to-a-detector-record) | Can a shortest-distance rule identify the possible deposits and can testing every pair certify the whole receiver? | Next |
-| [38Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [38X](OpticalStates/simplex.md) | Can a shortest-distance rule identify the possible deposits and can testing every pair certify the whole receiver? | A distance identifies minimum energy. Pair checks alone miss a three-ring tie. At weak coupling the extra state has probability asymptotic to $g^2/3$ in the example. |
+| [38Y](#from-a-wave-to-a-detector-record) | Does ordinary passive coupling protect one receiver step? | Next |
+| [38Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1360,7 +1361,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 38W.** The bright-state calculation already explains the single incident excitation. The ring geometry shows when a shared charge suppresses two marks, at the price of an added interaction. The full model remains more elaborate than the usual atomic approximation.
 
-**Next assignment, 38X.** Screen a general positive quadratic kinetic energy for multiple receivers. Can its resonant deposits be characterized by a minimum-distance construction? Test whether certifying every pair guarantees one step for the whole array. Seek a sharp energy gap and tolerance to calibration errors. Separate energy matching from dynamic accessibility.
+**Two hundred and eighty-ninth decision, 29 December 2026.** [38X](OpticalStates/simplex.md) connects the kinetic energy to an empty sphere. The half-shared matrix uniquely maximizes the signed energy gap. Independent cross errors must shrink with array size. A spectroscopic tie can have vanishing transition probability, and an unreachable one remains on the sphere after removing a link.
+
+**Simplicity check after 38X.** Geometry identifies a sharp design margin. Dynamics still decides which configurations can be reached, and an assumed measurement rule supplies probabilities. This useful distance is independent of the distance previously found between light histories.
+
+**Next assignment, 38Y.** Screen passive capacitance networks as a source of the common receiver energy. Decide which topologies, calibrations and hidden nodes forbid a multi-site resonance. Can a passive device realize the three-ring counterexample? Compare exact circuit reduction with the abstract kinetic matrix and separate response from energy.
 
 ## Define what light could minimize
 
@@ -2141,6 +2146,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[38V · What two holograms reveal](OpticalStates/fringe.md)** In the exchange model the surviving light changes phase by 10.85° between two brightnesses. A common clock error cancels. Two holograms can test the phase effect but cannot generally reconstruct the absorber.
 
 **[38W · One step on each ring can still mean two steps](OpticalStates/rings.md)** Two independent rings both advance on 81.28% of two-excitation launches in the calculation. Sharing half the energy cost nearly eliminates double steps. The light history is the same. A total-only energy lets opposite motions cancel.
+
+**[38X · When three receivers admit a fourth answer](OpticalStates/simplex.md)** A shortest-distance rule identifies minimum energy. All pairs can pass their tests while an extra signed deposit costs exactly one unit. The pulse still almost never reaches it.
 
 ## Decide what survives
 

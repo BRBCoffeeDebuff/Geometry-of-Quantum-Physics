@@ -1129,6 +1129,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Put two rings in the same light](OpticalStates/rings.md). Two incident excitations can pay the first step on each ring. Add an energy cost for moving together and the second step becomes harder. Keep only the total momentum in that cost and the rings can turn opposite ways for free. The light alone does not select among these receiver laws.
 
+## 209. When three receivers admit a fourth answer
+
+[Draw a circle](OpticalStates/simplex.md) through the three ways that one receiver can advance. As the interaction changes, two advances together with one backward step can join that circle. The costs agree but the paths into the configurations differ. The shortest distance here is in the measured energy metric of receiver states.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
