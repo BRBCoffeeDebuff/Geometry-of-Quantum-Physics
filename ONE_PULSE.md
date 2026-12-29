@@ -777,6 +777,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Subdivide each detector](OutcomeGeometry/local.md) until the action in each part is small. Under two local response limits and calibrated total energy the original detector readings have to be integers, with means fixed by the wave shares. A guaranteed total of one then gives the usual 70/30 chances. The theory still owes us that guaranteed total.
 
+## 121. Turn up a pulse from silence
+
+[Turn up the input from vacuum](OutcomeGeometry/ramp.md) with a calibrated amplitude knob. When the readings reach the wave mean while obeying both geometric limits they follow the ordinary Poisson law. At mean one the chance of one is only 36.79%. The guaranteed input used to explain a single recipient needs an additional preparation procedure.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

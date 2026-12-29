@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · Can the shape of a pulse explain a detector reading?](OutcomeGeometry/route.md)** · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Remove the symmetry between detectors](OutcomeGeometry/local.md) Local blank and clock bounds suffice for whole amounts and their means under subdivision. One fixed unit gives one recipient. Three marks can retain hidden correlations.
+**Current finding** · [Turn up a pulse from silence](OutcomeGeometry/ramp.md) A single amplitude change under the two speed and noise limits cannot guarantee one unit. The strongest single rate at saturation is about 37%.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -21,6 +21,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [35K · Can regrouping energy meters replace independently routed marks?](OutcomeGeometry/refine.md) | Yes in distribution. Additive interchangeable cells and two zero means force equal units at every resolution. The symmetry must persist under further subdivision. |
 | [35L · Can the same time geometry predict both count and energy fluctuations?](OutcomeGeometry/curvature.md) | Two local upper bounds and mean calibration force equal-unit statistics with interchangeable cells. A clock can miss unequal detector payouts. |
 | [35M · Are interchangeable cells necessary for integer energy readings?](OutcomeGeometry/local.md) | No. Cellwise blank and variance bounds force integer amounts and individual means under fine physical subdivision. Higher correlations remain free. |
+| [35N · Can an amplitude path from vacuum reach a sure single unit?](OutcomeGeometry/ramp.md) | No under the same speed and variance bounds. Saturating one endpoint mean forces a Poisson total and permits at most 36.79% singles. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

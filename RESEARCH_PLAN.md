@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 35N.** Screen whether the same action ruler can govern both attenuation from vacuum and exact single-unit preparation. Compare the speed of actual energy distributions with the variance bound from the clock. Test shared brightness versus independent output controls, without assuming a coherent field or a photon-number law. Check Lax, statistical efficiency and 33U–W.
+**Current assignment — Note 35O.** Screen whether a few weighted smoothing and delay paths through a single operating point can force the full joint energy law without an input count model. Test the minimum number of paths for two and then more receivers. Include rational approximations, line resolution and counterexamples. Compare 33W and 34I.
 
 ## Current assessment
 
@@ -271,8 +271,9 @@
 | [35K](OutcomeGeometry/refine.md) | Can regrouping energy meters replace independently routed marks? | Yes in distribution. Additive interchangeable cells and two zero means force equal units at every resolution. The symmetry must persist under further subdivision. |
 | [35L](OutcomeGeometry/curvature.md) | Can the same time geometry predict both count and energy fluctuations? | Two local upper bounds and mean calibration force equal-unit statistics with interchangeable cells. A clock can miss unequal detector payouts. |
 | [35M](OutcomeGeometry/local.md) | Are interchangeable cells necessary for integer energy readings? | No. Cellwise blank and variance bounds force integer amounts and individual means under fine physical subdivision. Higher correlations remain free. |
-| [35N](#from-a-wave-to-a-detector-record) | Can an amplitude path from vacuum reach a sure single unit? | Next |
-| [35O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [35N](OutcomeGeometry/ramp.md) | Can an amplitude path from vacuum reach a sure single unit? | No under the same speed and variance bounds. Saturating one endpoint mean forces a Poisson total and permits at most 36.79% singles. |
+| [35O](#from-a-wave-to-a-detector-record) | How many timed comparisons fix a joint energy law? | Next |
+| [35P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -919,7 +920,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 35M.** There is no hidden race in the one-unit proof and no need for equal cells. Individual delays require extra readout control. The step from means to probabilities is elementary at a fixed total of one. It fails for several units without more structure.
 
-**Next assignment, 35N.** Screen whether the same action ruler can govern both attenuation from vacuum and exact single-unit preparation. Compare the speed of actual energy distributions with the variance bound from the clock. Test shared brightness versus independent output controls, without assuming a coherent field or a photon-number law. Check Lax, statistical efficiency and 33U–W.
+**Two hundred and first decision, 29 December 2026.** [35N](OutcomeGeometry/ramp.md) uses the classical speed inequality at the level of actual energy readings. A saturated brightness path yields a Poisson total. A finite mean deficit still bounds an exponential score but can remove all exact single readings. A common brightness change leaves correlations unresolved.
+
+**Simplicity check after 35N.** The statistics of the readings suffice, without a supplied state vector or integer ladder. The speed and variance ceilings must hold along an entire path. This removes the deterministic launch from the simplest brightness model and leaves the one-event problem open.
+
+**Next assignment, 35O.** Screen whether a few weighted smoothing and delay paths through a single operating point can force the full joint energy law without an input count model. Test the minimum number of paths for two and then more receivers. Include rational approximations, line resolution and counterexamples. Compare 33W and 34I.
 
 ## Define what light could minimize
 
@@ -1520,6 +1525,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[35L · Use the same action ruler twice](OutcomeGeometry/curvature.md)** Small pieces make a weak tap respond more. Large pieces make opposite delays easier to detect. With the specified calibrations, both bounds fit only equal amounts.
 
 **[35M · Remove the symmetry between detectors](OutcomeGeometry/local.md)** Local blank and clock bounds suffice for whole amounts and their means under subdivision. One fixed unit gives one recipient. Three marks can retain hidden correlations.
+
+**[35N · Turn up a pulse from silence](OutcomeGeometry/ramp.md)** A single amplitude change under the two speed and noise limits cannot guarantee one unit. The strongest single rate at saturation is about 37%.
 
 ## Decide what survives
 

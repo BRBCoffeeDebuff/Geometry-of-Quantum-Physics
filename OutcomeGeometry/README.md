@@ -120,3 +120,11 @@ Run curvature.py and curvature_plot.py with weak.py available as in [Replay](#re
 [Proof](local-proof.md) uses the elementary second-moment bound and relates it to Daley–Vere-Jones Eq. 9.3.17. The order of the finite rounding error is sharp. Exact one- and two-address statistics need not determine triples, as expected from the prior realizability results. [Design](local-test.csv) uses 44 trials at .02 bias and .01 risk. Next test if a smooth source path can supply a guaranteed single unit.
 
 Run local.py and local_plot.py with weak.py available as in [Replay](#replay). [Resolution controls](local-bounds.csv), [missed small signals](local-threshold.csv) and exact address enumeration with independent optical amplitudes to $10^{-9}$.
+
+## 35N · Can an amplitude path from vacuum reach a sure single unit?
+
+29 December 2026 UTC · [Source 6772277](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/6772277b33a355780e3fb739713978633ae0dfb6) · [Frozen comparison d104b99](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d104b99b9625c799fa73163226bb78d6a2c51415) · [Closest result and search log](ramp-protocol.md) · [Finding, derivation and test](ramp.md) · [Data](ramp-data.csv) · [Solver](ramp.py) · [Plot](ramp_plot.py)
+
+[Proof](ramp-proof.md) uses Ito–Dechant Appendix A to extract the complete scalar law, with a bounded exponential error estimate. One common change permits [invisible correlations](ramp-joint.csv). A box of separate controls suffices. [Comparator](ramp-controls.csv) and [test](ramp-test.csv) use 1,029 attempts, .003 bias and .01 directional risk, conditional on path calibration. Next reduce the number of controls.
+
+Run ramp.py and ramp_plot.py as in [Replay](#replay). Deterministic [step refinement](ramp-steps.csv) and mode cutoff tests to $10^{-9}$, [mean errors](ramp-near.csv) and [plot samples](ramp-curve.csv).
