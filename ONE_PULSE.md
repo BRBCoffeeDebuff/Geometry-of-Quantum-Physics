@@ -793,6 +793,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Watch both outputs](OutcomeGeometry/quiet.md). A quiet reflection leaves a single photon intact. For coherent light it leaves the mean transmitted energy unchanged. The chance of silence can encode a common action scale. Two devices agreeing on every quiet trial can still disagree on how to share energy.
 
+## 125. Split one output again
+
+[Divide one output again](OutcomeGeometry/retap.md) and compare with diverting the same amount of light directly to a monitor. For a single unit, any partial sharing lowers the quiet probability relative to the line joining the two endpoints. Matching that line fixes the all-or-nothing probabilities when the mean is known. A finite extension works for larger totals under explicit calibration and route assumptions.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

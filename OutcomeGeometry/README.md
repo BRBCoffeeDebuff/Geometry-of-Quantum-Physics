@@ -152,3 +152,11 @@ Run meter.py and meter_plot.py with ramp.py available as in [Replay](#replay). A
 [Proof](quiet-proof.md) uses Nunn et al. Eqs. 1–7 and separates the energy response from a source condition. [Curves](quiet-curve.csv) show a false match. [Test](quiet-test.csv) uses 303 launches, .003 bias and .01 directional risk. Next split a second time, retaining all launches.
 
 Run quiet.py and quiet_plot.py with weak.py available as in [Replay](#replay). Independent creation amplitudes and [support checks](quiet-steps.csv) to $10^{-9}$.
+
+## 35R · Can splitting a second time force whole payments and their destination?
+
+29 December 2026 UTC · [Source 8bb7350](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/8bb73506c6a2f6f07ad24cdb31e11920ad2dce6e) · [Frozen comparison cdba7b4](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/cdba7b4f53c91b1692bd56570ef683fe77d23dfb) · [Closest result and search log](retap-protocol.md) · [Finding, derivation and test](retap.md) · [Data](retap-data.csv) · [Solver](retap.py) · [Plot](retap_plot.py)
+
+[Proof](retap-proof.md) uses the Bernoulli obstruction in Albeverio et al. §4.1 Eq. 9. The [polynomial bound](retap-cert.csv), [missing setting](retap-min.csv) and [hidden totals](retap-mixed.csv) separate exact and finite claims. [Design and controls](retap-check.md) give [30,291 launches](retap-test.csv), .003 bias and .01 risk. Next remove the parallel assumption.
+
+Run retap.py and retap_plot.py with weak.py available as in [Replay](#replay). Optical calculation to $10^{-9}$, decimals to 94 significant digits. [Linear program](retap-grid.csv) retained with failed normalization checks and independently recomputed errors.
