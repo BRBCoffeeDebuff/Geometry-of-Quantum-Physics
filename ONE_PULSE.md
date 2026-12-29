@@ -689,6 +689,10 @@ An exact copy lets a beam splitter cancel a known input at one exit. A shift spo
 
 Two photons can have two units each or one and three. A time shift changes these amplitudes differently. A receiver allowed to interfere the alternatives can detect a change even after the ordinary dark-exit test missed it. The [exact improvement](RayGeometry/joint.md) over using an ordinary copy is about 48 in 10,000 shifted trials. Letting the surroundings keep one bit about the division erases most of the two-photon contribution. Measuring the individual colors and adding the numbers afterward cannot recover the discarded interference.
 
+## 99. Let the energy come back
+
+Couple a wave to an empty memory. An excitation that returns can take a path the original steady force never revealed. In [a two-mode example](RayGeometry/exchange.md) every prepared wave and every one-excitation check agrees, yet a pair can transfer with certainty in one model and only 0.62% probability in another. When both links run at the same rate the extra paths cancel exactly. The state geometry constrains a real exchange here, given an oscillator memory and a specified interaction.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

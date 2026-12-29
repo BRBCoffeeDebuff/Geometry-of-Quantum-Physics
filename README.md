@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What can a drawing of light explain?](RayGeometry/route.md)** · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [What two photons can tell a clock](RayGeometry/joint.md) · Equal total energy and count can conceal different frequency patterns. Testing that difference coherently could catch 48 more shifts in 10,000 with the same reference copy.
+**Current finding** · [Two sources look the same until energy comes back](RayGeometry/exchange.md) · Equal couplings protect transfer. One extra internal state can change the probability of storing a pair from certainty to 0.62% with unequal couplings.
 
 | Read the clock and ray studies | What to look for |
 |---|---|
@@ -25,6 +25,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [34O · Can a discrete clock recognize a continuous pulse?](RayGeometry/energyref.md) | Vacuum coherence is inaccessible in this stationary test. The sharp acceptance floor is 58.61%. |
 | [34P · Where should a passive receiver spend its reference energy?](RayGeometry/shape.md) | Tuning the reference spectrum helps for a known shift, hurts at twice the shift. |
 | [34Q · Does conserving each color cost more than conserving two totals?](RayGeometry/joint.md) | Yes for this pulse. An extra coherent comparison begins with two photons and improves the overall rate by 0.48 percentage points. |
+| [34R · Does the source geometry determine what is stored?](RayGeometry/exchange.md) | Equal resonant links protect transfer. One extra state changes unequal transfer despite identical saturated preparations. |
 
 | Read the action scale studies | What to look for |
 |---|---|

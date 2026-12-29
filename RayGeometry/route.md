@@ -36,4 +36,8 @@ For the same shifted signal, these rates are derived or simulated. Each row supp
 
 Ordinary quantum optics gives all these numbers. If the source is already known to be coherent, subtracting its two amplitudes is shorter than deriving the overlap from the source. The sheet earns its place by connecting a boundary measurement, smoothing and energy in one calculation. Its main value is explaining which assumptions work together.
 
-**The next gap is transfer.** The overlap tells us which preparations can be distinguished. A detector also needs an interaction that stores something and a mechanism for retaining one result. Follow the [current assignment](../RESEARCH_PLAN.md) and the [reproducible research record](README.md).
+## What can actually be stored?
+
+[An empty memory with matched links](exchange.md) can collect the prepared state at a single frequency. Let the two links run at different speeds and two sources with identical equilibrium preparations and identical single-excitation behavior can give completely different stored amounts. Energy returning to the source can reach an additional internal state. This helps identify which coupling a detector model must specify. The memory can still be reversed.
+
+[Current assignment](../RESEARCH_PLAN.md) · [Reproducible research record](README.md)

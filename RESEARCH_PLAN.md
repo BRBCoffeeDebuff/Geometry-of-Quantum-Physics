@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 34R.** Return to the physical gap between source geometry and action transfer. Screen whether the saturated family and energy bound of 34J fix resonant exchange with an initially empty memory. Test equal and unequal links, inspect the first hidden sectors, and compare observable stored amounts without assuming how a final outcome is selected.
+**Current assignment — Note 34S.** Screen whether the smoothing rule of the harmonic boundary can set a protected resonant exchange into empty memories across distinct frequencies. Seek a necessary condition over all hidden source extensions. Check the frequency range, duration, resources, controls and residual before claiming broadband capture.
 
 ## Current assessment
 
 [What can a drawing of light explain?](RayGeometry/route.md) is the short version. The [holography program](#holography-as-a-core-geometric-question) distinguishes encoding a wave on a boundary, recovering a history from a real instrument and gravitational duality.
 
-| Criterion | Assessment after 34Q |
+| Criterion | Assessment after 34R |
 |---|---|
 | Proof | The [harmonic sheet](ActionScale/boundary.md) measures action. A [positive clock, combined energy bound and two saturated preparations](RayGeometry/budget.md) force a coherent overlap for finite-action pulses, even with continuous frequencies. [Checking channels separately](RayGeometry/probe.md) fails. |
 | Simplicity | The sheet explains how time smoothing, energy and distance fit together. Once a coherent source is given, conventional optics is shorter. [A static response alone](RayGeometry/ladder.md) leaves the transfer law undetermined. |
 | Measurable distinction | [Restricted clocks](RayGeometry/energyref.md), [shaped references](RayGeometry/shape.md) and [coherence at fixed totals](RayGeometry/joint.md) give different rates for different apparatus. All are predictions within quantum theory. No laboratory data or demonstrated departure. |
 | End-to-end explanation | Open. We still supply a state space, an action calibration and instrument laws. [Order consistency](RayGeometry/order.md) gives relative weights at the cost of assumptions on joint records. One lasting record, the source of the scale, separated laboratories and interacting matter remain essential questions. |
 
-**Current limit.** A calibrated pulse distance predicts the result of an ideal comparison. It does not specify how the field couples to a receiver. The next test asks whether the same energy condition can also fix that exchange. Continue only if it removes an assumption or exposes a way to falsify the proposed explanation.
+**Current limit.** [Matched exchange](RayGeometry/exchange.md) can transfer a state to specified oscillators even when some reverse links remain unknown. The proof assumes a common frequency and a prescribed interaction. An unequal exchange can expose an extra internal state. Coherent transfer leaves the creation of an individual record open.
 
 ## Progress
 
@@ -249,8 +249,9 @@
 | [34O](RayGeometry/energyref.md) | Can a discrete clock recognize a continuous pulse? | Vacuum coherence is inaccessible in this stationary test. The sharp acceptance floor is 58.61%. |
 | [34P](RayGeometry/shape.md) | Where should a passive receiver spend its reference energy? | Tuning the reference spectrum helps for a known shift, hurts at twice the shift. |
 | [34Q](RayGeometry/joint.md) | Does conserving each color cost more than conserving two totals? | Yes for this pulse. An extra coherent comparison begins with two photons and improves the overall rate by 0.48 percentage points. |
-| [34R](#from-a-wave-to-a-detector-record) | Does source geometry also fix the transfer into an empty receiver? | Next |
-| [34S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [34R](RayGeometry/exchange.md) | Does the source geometry determine what is stored? | Equal resonant links protect transfer. One extra state changes unequal transfer despite identical saturated preparations. |
+| [34S](#from-a-wave-to-a-detector-record) | Can the minimum sheet prescribe how an empty memory should collect different colors? | Next |
+| [34T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -809,7 +810,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 34Q.** The difference is a variance inside each fixed total. Ordinary conditional projection explains it briefly. A simpler shaped-reference design already does better at the target shift by changing the auxiliary pulse. Move back to what governs the exchange itself.
 
-**Next assignment, 34R.** Return to the physical gap between source geometry and action transfer. Screen whether the saturated family and energy bound of 34J fix resonant exchange with an initially empty memory. Test equal and unequal links, inspect the first hidden sectors, and compare observable stored amounts without assuming how a final outcome is selected.
+**One hundred and seventy-ninth decision, 29 December 2026.** [34R](RayGeometry/exchange.md) proves matched exchange into an empty oscillator memory on the prepared span, and exhibits a hidden reverse coupling with the same static geometry. Uniform control matters even for a pair of excitations.
+
+**Simplicity check after 34R.** An ordinary beam splitter calculation is still simpler given bosons. The geometric account explains why equal couplings are safe even without an assumption about every reverse link, and supplies a counterexample for unequal couplings.
+
+**Next assignment, 34S.** Screen whether the smoothing rule of the harmonic boundary can set a protected resonant exchange into empty memories across distinct frequencies. Seek a necessary condition over all hidden source extensions. Check the frequency range, duration, resources, controls and residual before claiming broadband capture.
 
 ## Define what light could minimize
 
@@ -1366,6 +1371,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[34P · Passive optics](RayGeometry/shape.md)** A one-unit reference designed for the specified shift brings false matches from 59.45% to 58.41%. A shifted reference of its own can erase the gain.
 
 **[34Q · Two totals](RayGeometry/joint.md)** The frequency pattern inside a fixed total is an additional quantum resource. Even exact energy and count conservation allow an improvement over the copy splitter, with a small effect susceptible to calibration error.
+
+**[34R · Transfer](RayGeometry/exchange.md)** Matched exchange works for all prepared states at one frequency. An unequal reverse path can reduce the probability of storing both from 1 to .0062 without changing any equilibrium coherent state.
 
 ## Decide what survives
 
