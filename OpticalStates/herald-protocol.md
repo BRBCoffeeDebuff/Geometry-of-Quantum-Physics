@@ -35,3 +35,13 @@ n9321  site:arxiv.org phase averaged coherent state photon-added non-vacuum remo
 n9322  site:arxiv.org heralded single photon verification fidelity lower bound vacuum overlap coherent probabilities few measurements quantum detector fidelity one photon
 n9323  site:arxiv.org quantum non demolition polarization photonic qubit herald experiment polarization preserving detection cavity 2021 2024 2025
 ~~~
+
+## Additional screen before evaluating the random-wave control
+
+The natural comparison is a linear combination of vacuum-test probabilities after displacements. [Tight inequalities for nonclassicality of measurement statistics, Eqs. 1–2](https://arxiv.org/pdf/2310.14263#page=1) already gives the convex optimization over coherent labels, including unbalanced homodyne tests. [Experimental certification via phase-space inequalities, Eq. 1 and Fig. 2](https://arxiv.org/pdf/2010.00259#page=3) uses a related nonclassicality test. Treat the method as established. Evaluate a four-angle average minus a vacuum term, bound over arbitrary nonnegative mixtures of labels and contrast it with the geometric distance bound. Diagnostic only, no other primary. Evaluate displacement strengths .05, .25, .5 and 1. Keep the flag in the recorded statistic.
+
+~~~text
+n9324  site:arxiv.org nonclassicality Husimi function partial vacuum no click probabilities four displacements bound classical convex hull phase space single photon
+n9325  site:arxiv.org nonclassicality Q function phase space multipoint inequalities displaced photon counting vacuum probes classical mixture bound 2025
+n9326  site:arxiv.org quantum optical nonclassicality classical bounds displaced no-click probabilities phase space point measurements vacuum projectors convex sets inequality
+~~~
