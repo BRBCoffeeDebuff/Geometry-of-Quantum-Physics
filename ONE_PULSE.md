@@ -653,6 +653,10 @@ Set a steady force. Add a faint circular wobble. The usual oscillator absorbs re
 
 An instrument gives an upper limit on silence. At the [tested force](RayGeometry/counts.md), that limit bounds the errors in a rule connecting neighboring energy bars. The whole histogram can be checked. Increasing the force may make a different internal arrangement cheaper. A source that passed the first test extremely well can fail the next one sharply.
 
+## 90. Ask which colors share a clock reading
+
+Two slow units and one fast unit have the same total energy if the fast frequency is double. [A hidden link](RayGeometry/tones.md) can leave a pair of rotating probes silent at one alignment but change the zero fraction when one phase reverses. If every whole-number combination has a different total and the probes are exactly silent, the prepared states are fixed on their continuous lowest branch. Even then the rest of the apparatus can differ.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [What an imperfect null can tell us](RayGeometry/counts.md) · A bound on absorption and an independent energy calibration can constrain the whole energy distribution at the tested force. A weak hidden link defeats extrapolation.
+**Current finding** · [Can one clock separate the colors?](RayGeometry/tones.md) · A single source test fixes a multimode coherent family under exact frequency separation and rotating couplings. At a 1 to 2 resonance both sources pass that test but predict different vacuum probabilities.
 
 | Read the clock and ray studies | What to look for |
 |---|---|
@@ -16,6 +16,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [34F · Does an exact spring response fix the source?](RayGeometry/ladder.md) | Yes for a simple ladder. A repeated level can hide a change from 37% to 30% vacuum. |
 | [34G · Can one dark rotation fix a source?](RayGeometry/dark.md) | At one nonzero force, zero lowering strength across all frequencies forces the ordinary vacuum ladder. |
 | [34H · What if the rotating probe is only nearly dark?](RayGeometry/counts.md) | A calibrated residual bounds the entire released histogram at that bias. Extrapolation fails. |
+| [34I · Can one clock separate every color?](RayGeometry/tones.md) | Exact nonresonance resolves the prepared family. One fast unit can otherwise hide among two slow ones. |
 
 | Read the action scale studies | What to look for |
 |---|---|
