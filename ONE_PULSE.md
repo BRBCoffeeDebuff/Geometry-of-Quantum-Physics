@@ -1301,6 +1301,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A fixed payment breaks the light’s scale symmetry](OpticalStates/charge.md) · Raise two units by ten percent, then subtract one. That leaves 1.2. Subtract first and raise the remainder instead. That leaves 1.1. A detector that reports one in both cases hides this difference.
 
+## 252. The two edges of the energy map
+
+[The two edges of the energy map](OpticalStates/fraction.md) · Record what escaped on one axis and what stayed on the other. Exact 40% payment is a line of zero area. Complete payment can leave a genuine empty state. A common label for both outputs changes this argument.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

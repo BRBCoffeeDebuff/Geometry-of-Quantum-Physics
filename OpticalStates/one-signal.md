@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 40N in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 40O in brief.
 
 ## The shortest route through the latest results
 
@@ -205,6 +205,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## A fixed payment breaks the light’s scale symmetry
 
 [See the calculation](charge.md). Raise two units by ten percent, then subtract one. That leaves 1.2. Subtract first and raise the remainder instead. That leaves 1.1. A detector that reports one in both cases hides this difference.
+
+## The two edges of the energy map
+
+[See the calculation](fraction.md). Record what escaped on one axis and what stayed on the other. Exact 40% payment is a line of zero area. Complete payment can leave a genuine empty state. A common label for both outputs changes this argument.
 
 ## Take stock
 

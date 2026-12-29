@@ -1,0 +1,25 @@
+# 40O · What a ratio measurement can exclude
+
+[Picture](fraction.md) · [Proof](fraction-proof.md) · [Protocol](fraction-protocol.md) · [Replay](README.md#replay)
+
+## Instrument and competing predictions
+
+In an analogue, use a one-excitation input with flat total-energy density from 1 to 2 in a chosen unit. A stationary lossless converter couples the input sector to two distinguishable output channels with continuous energy labels. Use the receiver channel as a measurable model of stored energy. Read out both channel energies $x,y$ in the same units on every launch and report $y/(x+y)$. Log zero totals separately. This experiment requires energy resolution, not a threshold click. A pair source can emulate the joint spectrum for a readout test. An extra pump or unobserved recoil complicates inference about which system supplied the energy.
+
+Use an acceptance region $[0.39,0.41]$. A classical rule that assigns 40% exactly passes with certainty. So does a single quantum register read twice with appropriate multipliers. In the ordinary two-output comparison of the [proof](fraction-proof.md), take an interior Gaussian **probability density** centered at 0.4 with width parameter 0.02, truncated and normalized on $(0,1)$. The change in its root mean square width from truncation is negligible here. The exact integral gives acceptance 0.382925. A classical ensemble with the same joint law agrees. The width is specified, not derived. Complete storage or complete escape always fails the interior test. Two endpoint probabilities of 0.4 and 0.6 can reproduce the desired mean. Neither an arbitrary quantum model nor an arbitrary classical distribution has a unique forecast.
+
+## One decision
+
+Certify absolute ratio error at most 0.002 on valid readings. Include any excess errors, calibration tails, lost or extra outputs, zero totals, dark events, dead time, source contamination and drift in a separate 0.02 probability budget. Record invalid events and assign them a predetermined independent fair bit for the primary test. Require that their total effect and all other residual biases fit that budget. Check total-energy balance, readout linearity, independent channel response and correlations using reference inputs and both labels interchanged. Hard support is a model constraint. A finite calibration sample alone cannot prove a hard bound. Allocate uncertainty separately if needed.
+
+On 200 independent launches reject exact assignment at **10 or more outside**. The [binomial calculation](fraction-test.csv) gives size below 0.00748. In the example wave the true probability outside even $[0.388,0.412]$ exceeds 0.54850. After both allowances the miss bound is below $1.8\,10^{-50}$. Such high nominal power depends on the assumed wide alternative. A distribution supported in $[0.393,0.407]$ would pass despite having no atom at 0.4. Failure of the exact rule does not prove any particular quantum mechanism. Other settings serve as controls only.
+
+## Independent checks and failures
+
+Run [fraction.py](fraction.py) and [fraction_plot.py](fraction_plot.py) as in the replay with Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 and Matplotlib 3.10.8. All integrations are deterministic. The program constructs the normalized joint wave on the two output axes and integrates its square over the measured wedge using Gauss–Legendre nodes after splitting at the boundaries. A separate one-variable normal cumulative probability uses the total and share description. There is no evolution in laboratory time in this kinematic example.
+
+* [Data](fraction-data.csv) and [curve](fraction-curve.csv) vary measurement tolerance separately from packet width. [Quadrature](fraction-grid.csv) includes dilation by 1.7, fraction 0.63, and a unit-mass check. Four nodes per segment missed the main probability by about $1.6\,10^{-8}$. A width 0.001 with tolerance 0.08 missed by about 0.000235 even at 160 nodes. The original check failed there. Increasing to 320 brought every grid comparison inside $10^{-8}$. Normalization on a coarse grid even exceeded one.
+* [Broken controls](fraction-controls.csv) raise the center by $0.1\log E$ in the chosen input units. The acceptance changes from 0.11887 to 0.001147 after rescaling, while the covariant wave gives 0.382925 in both bands. Reversing the labels requires moving the center to 0.6.
+* [Energy grid](fraction-lattice.csv) uses integer indices $j,k$ for receiver and total with $m\le k<2m$. Exact matches are tested by $5j=2k$. A spurious probability 0.05735 at $m=50$ falls to 0.000865 at $m=3200$. The positive-width probability tends to the continuous integral. The one-label and endpoint columns are exact logical controls. The grid is not a collection of independent experimental trials.
+
+The elementary map of the two energies saves algebra relative to a detailed converter Hamiltonian. It still assumes the quantum composition rule and a calibrated input. Its strongest experimental role is to separate single-event fractions from a mean.

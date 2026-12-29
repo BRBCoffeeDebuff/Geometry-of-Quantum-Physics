@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 40O.** Screen the physically different proposal of a fixed action across colors. Let a light pulse of continuous energy leave a specified fraction in a detector that also scales. Can ordinary independent outgoing sectors realize an exact proportional split with normalizable states? Separate complete absorption into a continuum from partial transfer and quantify the role of bandwidth, finite resolution and a shared mode label.
+**Current assignment — Note 40P.** Screen a finite test replacing exact probabilities by a tradeoff between the precision of a partial share and closeness in time of the two output signals. Check sharp bounds, positive frequencies, broadband input and all omitted events.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 40N](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 40O](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 40N |
+| Criterion | Assessment after 40O |
 |---|---|
-| Proof | [The obstruction](OpticalStates/charge-proof.md) rules out a net payment to an unscaled sector when the whole interaction preserves total energy and respects the light’s dilation. |
-| Simplicity | Changing the order of scaling and subtracting one energy gap gives a direct measurement. The main effect follows from ordinary energy accounting. |
-| Measurable distinction | [Two energy histograms](OpticalStates/charge-check.md) distinguish the order of payment and scaling even at equal detector rates. Both classical and quantum models agree. No data yet. |
+| Proof | [Exact fractions](OpticalStates/fraction-proof.md) strictly between zero and one have zero mass for separate output energy spaces and an atomless total. Whole transfer to a continuum is possible. |
+| Simplicity | One picture separates a fixed mean from a fixed share in each run. A shared output label changes the result. |
+| Measurable distinction | [Ratio measurements](OpticalStates/fraction-check.md) can reject a specified share. Any finite tolerance can also be met by a sufficiently narrow ordinary wave. No experiment was conducted. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The obstruction applies to fixed energy. Fixed action across colors can require different energies. An unscaled source may also pay the detector.
+**Current limit.** Scale symmetry allows a continuous range of partial deposits. A reason for discreteness, the input action and the formation of a record remain open.
 
 ## Progress
 
@@ -402,8 +402,9 @@
 | [40L](OpticalStates/doppler.md) | Can changing observer expose a hidden clock? | Sliding a wave along a logarithmic frequency axis bounds every interval of one relative width. Two scale comparisons limit the four-copy signal even with vacuum and arbitrarily soft frequencies. |
 | [40M](OpticalStates/scaled.md) | Can two histories cancel the wave exactly? | Waiting before or after scaling can give every wave component the same angle. A clock reveals itself only if the routes give it different active durations. |
 | [40N](OpticalStates/charge.md) | Can the free wave’s symmetry survive a fixed payment? | Conserving total energy while scaling only the light rules out a transfer to a fixed detector if the complete operation respects that scale. Equal detector rates alone miss it. |
-| [40O](#from-a-wave-to-a-detector-record) | Can a detector whose own energy scale follows the color take a fixed action, and what must it retain? | Next |
-| [40P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [40O](OpticalStates/fraction.md) | Can every color divide exactly 60 / 40? | With separate energy spaces and no total-energy atoms, only zero and one can carry exact fractions with positive probability. A continuous spread of shares remains allowed. |
+| [40P](#from-a-wave-to-a-detector-record) | How close in time can the two outputs be when their energy ratio is precise? | Next |
+| [40Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1580,7 +1581,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 40N.** Two orders of subtraction and scaling differ by an amount seen in the remaining wave. Classical energy accounting already gives the effect. No coherent circuit or hidden winner is needed.
 
-**Next assignment, 40O.** Screen the physically different proposal of a fixed action across colors. Let a light pulse of continuous energy leave a specified fraction in a detector that also scales. Can ordinary independent outgoing sectors realize an exact proportional split with normalizable states? Separate complete absorption into a continuum from partial transfer and quantify the role of bandwidth, finite resolution and a shared mode label.
+**Three hundred and thirty-second decision, 29 December 2026.** [40O](OpticalStates/fraction.md) classifies the allowed fraction laws for two continua and two empty states. Discrete-only sharing would force whole transfers. Neither discreteness nor the source action is derived.
+
+**Simplicity check after 40O.** A line and two axes explain why sharp partial and whole transfers differ. The familiar quantum tensor product and zero-energy states do essential work.
+
+**Next assignment, 40P.** Screen a finite test replacing exact probabilities by a tradeoff between the precision of a partial share and closeness in time of the two output signals. Check sharp bounds, positive frequencies, broadband input and all omitted events.
 
 ## Define what light could minimize
 
@@ -2447,6 +2452,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[40M · Two routes to the same wave phase](OpticalStates/scaled.md)** A scale change and a compensating wait can erase the wave contribution exactly. A clock running on the table throughout both histories disappears as well.
 
 **[40N · A fixed payment breaks the light’s scale symmetry](OpticalStates/charge.md)** Two orders can give 70% excitation in both cases while the outgoing light distinguishes every paid run. A separate reservoir can restore the symmetry of the measured rates.
+
+**[40O · The two edges of the energy map](OpticalStates/fraction.md)** An exact interior share is a line of zero area in two continuous energy coordinates. Empty states give the two axes their own probability.
 
 ## Decide what survives
 
