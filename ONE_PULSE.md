@@ -837,6 +837,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Keep one half of a pair as a reference](OpticalStates/device.md). A hypothetical device can reverse a correlation while leaving both individual histograms alone. Changing the order exposes it. Requiring the same joint results in both orders and being able to replace an input by an equivalent one leads back to quantum operations.
 
+## 136. Price the precision of a reference
+
+[Allow bright pulses occasionally](OpticalStates/probe.md). A device could change only what happens on one rare level. We can calculate how often that level must appear for an optical reference to cover it. The result needs coherence as well as the right distribution if it is to detect changes in phase.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

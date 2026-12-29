@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · A probability rule for superpositions](OpticalStates/rays.md)** · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Compare the order of two readings](OpticalStates/device.md) An untouched reference can constrain the operations on light. The separate readings alone miss a nonlinear change of correlations. Even an ideal reference with support everywhere can be badly conditioned.
+**Current finding** · [Price the precision of a reference](OpticalStates/probe.md) For one optical mode the error exponent of a fixed finite-energy reference must be below one-half. A power-law reference attains the best constant at each allowed exponent for the stated energy weighting.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -36,6 +36,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [35Z · Can ordinary passive division supply the missing positivity?](OutcomeGeometry/passive.md) | An accessible dark symbol and consistent joint tests in passive circuits force the Poisson numbering. The agreement and thermal comparisons can both be dropped. |
 | [36A · Does circuit consistency give the optical probability rule for superpositions?](OpticalStates/rays.md) | All finite directions can be tested. Normalized accessible sharp states have squared-overlap probabilities, even across modes and occupation totals. |
 | [36B · What can an untouched reference tell us about a device?](OpticalStates/device.md) | Order and substitution conditions recover a quantum instrument on a dense set. Unchanged marginals allow an explicit nonlinear counterexample. |
+| [36C · How accurately can one finite-energy source test an arbitrary optical process?](OpticalStates/probe.md) | For d optical modes a common power bound is possible exactly below exponent 1/(d+1). The best constant at each admissible exponent is attained by a coherent reference. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

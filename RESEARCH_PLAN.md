@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 36C.** Screen the best sensitivity attainable with one fixed finite-energy reference for all mean-bounded optical signals. Compare power-law and geometric weights. Seek matching upper and lower bounds, including a phase change at a rare level, and rule out any unjustified inference from a few measured outcomes to full channel accuracy.
+**Current assignment — Note 36D.** Return to temporal boundary geometry. Screen the extension to a whole field record on a finite periodic time boundary with oscillator frequencies at all positive harmonics. Do equal-energy histories prevent any power guarantee? Try matching upper and lower logarithmic sensitivity using the number of partitions and phase changes. Keep the field Hamiltonian, coherent resources and measurement limits explicit.
 
 ## Current assessment
 
@@ -286,8 +286,9 @@
 | [35Z](OutcomeGeometry/passive.md) | Can ordinary passive division supply the missing positivity? | An accessible dark symbol and consistent joint tests in passive circuits force the Poisson numbering. The agreement and thermal comparisons can both be dropped. |
 | [36A](OpticalStates/rays.md) | Does circuit consistency give the optical probability rule for superpositions? | All finite directions can be tested. Normalized accessible sharp states have squared-overlap probabilities, even across modes and occupation totals. |
 | [36B](OpticalStates/device.md) | What can an untouched reference tell us about a device? | Order and substitution conditions recover a quantum instrument on a dense set. Unchanged marginals allow an explicit nonlinear counterexample. |
-| [36C](#from-a-wave-to-a-detector-record) | How accurately can one finite-energy source test an arbitrary optical process? | Next |
-| [36D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [36C](OpticalStates/probe.md) | How accurately can one finite-energy source test an arbitrary optical process? | For d optical modes a common power bound is possible exactly below exponent 1/(d+1). The best constant at each admissible exponent is attained by a coherent reference. |
+| [36D](#from-a-wave-to-a-detector-record) | Can a single finite-energy reference capture all time harmonics of a boundary field? | Next |
+| [36E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -994,7 +995,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 36B.** Order independence of full records is stronger than absence of a local change. The derivation exposes assumptions needed to use an optical device. The usual channel formula remains shorter for prediction.
 
-**Next assignment, 36C.** Screen the best sensitivity attainable with one fixed finite-energy reference for all mean-bounded optical signals. Compare power-law and geometric weights. Seek matching upper and lower bounds, including a phase change at a rare level, and rule out any unjustified inference from a few measured outcomes to full channel accuracy.
+**Two hundred and sixteenth decision, 29 December 2026.** [36C](OpticalStates/probe.md) gives a sharp bound within standard quantum mechanics. A source chosen before the devices and signals can control all channel differences weighted by one plus mean occupation. Rare flags force the required tail weights. Three-lines interpolation shows that a coherent pair with these weights suffices. A matching random list loses phase sensitivity.
+
+**Simplicity check after 36C.** This is a limit on testing the conventional theory, conditional on its states and channels. It gives an experimental design criterion while adding nothing to the explanation of a single outcome.
+
+**Next assignment, 36D.** Return to temporal boundary geometry. Screen the extension to a whole field record on a finite periodic time boundary with oscillator frequencies at all positive harmonics. Do equal-energy histories prevent any power guarantee? Try matching upper and lower logarithmic sensitivity using the number of partitions and phase changes. Keep the field Hamiltonian, coherent resources and measurement limits explicit.
 
 ## Define what light could minimize
 
@@ -1625,6 +1630,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[36A · Test a superposition](OpticalStates/rays.md)** The same wave geometry and optical apparatus constrain phase-sensitive preparations to use quantum probabilities, including entangled directions. Preparation, normalization and the geometry itself remain assumptions.
 
 **[36B · Compare the order of two readings](OpticalStates/device.md)** An untouched reference can constrain the operations on light. The separate readings alone miss a nonlinear change of correlations. Even an ideal reference with support everywhere can be badly conditioned.
+
+**[36C · Price the precision of a reference](OpticalStates/probe.md)** For one optical mode the error exponent of a fixed finite-energy reference must be below one-half. A power-law reference attains the best constant at each allowed exponent for the stated energy weighting.
 
 ## Decide what survives
 

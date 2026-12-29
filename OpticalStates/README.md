@@ -32,3 +32,11 @@ Run rays.py and rays_plot.py as in [Replay](#replay). Independent optical paths 
 [Proof](device-proof.md) specializes Wilson and Ormrod Theorem 2 and faithful probe duality. [Controls and comparison](device-check.md), [transpose](device-transpose.csv), [loss branches](device-branches.csv), [cutoff](device-cutoff.csv), [high-level reversals](device-flip.csv). [Contrast](device-test.csv) needs 51 triggers at .002 bias and .01 risk for the stated idealized laws. Next assess optimal reference sensitivity.
 
 Run device.py and device_plot.py as in [Replay](#replay). Deterministic path and operator calculations to $10^{-9}$. Twelve tables and two figures replayed byte for byte.
+
+## 36C · How accurately can one finite-energy source test an arbitrary optical process?
+
+29 December 2026 UTC · [Source a082156](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a0821566460c1bf51a09bd97ebda8067f96e68db) · [Frozen comparison 0d7e40b](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/0d7e40b101675c0cf2fae577a94139df0ddf21b4) · [Closest result and search log](probe-protocol.md) · [Finding, derivation and test](probe.md) · [Data](probe-data.csv) · [Solver](probe.py) · [Plot](probe_plot.py)
+
+[Proof](probe-proof.md) compares Caiaffa and Piani Theorem 1 and the earlier weighted Choi bound, Lemma A11 in arXiv:2003.08153. [Design](probe-check.md), [limits](probe-limits.csv), [endpoint](probe-endpoint.csv), [device comparisons](probe-random.csv), [phase failure](probe-flags.csv). [Level-eight flag](probe-test.csv) needs 18,894 launches at .00001 adverse bias and .01 directional risk. Next replace a few modes by a temporal boundary with all harmonics.
+
+Run probe.py and probe_plot.py as in [Replay](#replay), seed 36291. Independent linear programs to $10^{-8}$. Eighteen tables and three figures replayed byte for byte.
