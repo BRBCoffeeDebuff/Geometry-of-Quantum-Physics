@@ -589,6 +589,10 @@ Distances can stay the same while a triangle's phase changes. Under a particular
 
 [Compare two waves](ActionScale/divide.md), then add the same wave to both. Suppose that changes nothing. Suppose also that two independent tests against silence at half power pass together as often as one at full power. Dividing twice gives half the amplitude. In the distance inferred from the probabilities, that places the halfway wave exactly on the straight line joining its neighbors. The scale of this ruler is still unknown. A tiny extra oscillation can even fool a finite-precision test of its scale.
 
+## 74. Turn one arrow all the way around
+
+[Compare two tones](ActionScale/ground.md) as one arrow circles the other at a fixed distance from the origin. A single lowest state and a clock with no energy below it force a simple average near silence. The average cost of comparing the arrows equals the sum of the costs of each against silence. That property picks out squared distance. Add a coordinate that can store amplitude without using any clock energy and the argument breaks.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

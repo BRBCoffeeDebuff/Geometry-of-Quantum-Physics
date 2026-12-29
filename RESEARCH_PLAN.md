@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 33S.** Screen characterizations by clock spectrum and oscillator symmetries. On one rotating plane can a unique ground and common offsets force the Gaussian law without equal division or a displacement representation? Check degeneracy and a finite probability diagnostic.
+**Current assignment — Note 33T.** Screen nonlinear maps of translating pulses, kernels of negative type and coherent ground representations. Test the one-tone conclusion on the full time axis with the same probability symmetry and unique ground. Require a genuine covariant realization and a finite test.
 
 ## Current assessment
 
@@ -222,8 +222,9 @@ The most useful minimum is over [histories compatible with what has already arri
 | [33P](ActionScale/three.md) | Can two physical input settings test the retained record? | Yes. A virtual prefix adds a phase constraint that distances alone miss. A conditional design needs 3.84 million launches. |
 | [33Q](ActionScale/rigid.md) | Can distances and time fix the phase? | An exact Gaussian transition law leaves a skew contraction. A lower-bounded advancing clock fixes the quarter turn on moving modes. |
 | [33R](ActionScale/divide.md) | Can probabilities fix the metric? | Common offsets and equal division imply a quadratic distance. Absolute errors can mask a wrong weak response. |
-| [33S](#from-a-wave-to-a-detector-record) | Does a unique ground replace division? | Next |
-| [33T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [33S](ActionScale/ground.md) | Can a clock explain equal division? | Yes on a rotating plane with a unique ground and common offsets. Extra stationary states can defeat it. |
+| [33T](#from-a-wave-to-a-detector-record) | Does the clock argument extend to pulses? | Next |
+| [33U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -682,7 +683,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 33R.** Two testable probability symmetries explain the Gaussian shape, with the same state coordinates and one unknown quadratic response. The conventional coherent-state calculation remains shorter given its state law. Neither fixes an individual deposit.
 
-**Next assignment, 33S.** Screen characterizations by clock spectrum and oscillator symmetries. On one rotating plane can a unique ground and common offsets force the Gaussian law without equal division or a displacement representation? Check degeneracy and a finite probability diagnostic.
+**One hundred and fifty-fourth decision, 29 December 2026.** [33S](ActionScale/ground.md) forces the overlap of a single tone by a circular average. The gauge, clock orientation and degeneracy each matter. The amplitude scale remains free.
+
+**Simplicity check after 33S.** For one tone two real labels and one scale still suffice. A unique ground replaces equal division with a spectral condition. Deriving the whole kernel is longer than inserting the standard coherent state. The angular average explains one more connection between probability and time.
+
+**Next assignment, 33T.** Screen nonlinear maps of translating pulses, kernels of negative type and coherent ground representations. Test the one-tone conclusion on the full time axis with the same probability symmetry and unique ground. Require a genuine covariant realization and a finite test.
 
 ## Define what light could minimize
 
@@ -1189,6 +1194,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[33Q · Distances plus time](ActionScale/rigid.md)** identifies the orientation of phase as a consequence of lower-bounded continuous evolution under an exact probability geometry. It also identifies what finite clock calibration misses.
 
 **[33R · A straight ruler](ActionScale/divide.md)** Two probability tests suffice for a local quadratic ruler. Its calibration is free and small absolute errors can conceal a factor of two.
+
+**[33S · One tone](ActionScale/ground.md)** The angular average of a log probability is fixed by a simple ground near the vacuum. A second stationary record changes it.
 
 ## Decide what survives
 

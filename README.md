@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · One pulse, two times, one record](ONE_PULSE.md)** · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Two probability tests](ActionScale/divide.md) force a squared distance on weak waves. A tiny error in the tests can still hide a factor of two in the small-signal response.
+**Current finding** · [A clock and a single ground](ActionScale/ground.md) fix both the probability shape and phase for one rotating tone if common offsets preserve comparisons. The scale and the law for a general pulse remain open.
 
 | Read the action scale studies | What to look for |
 |---|---|
@@ -26,6 +26,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [33P · Can two physical input settings test the retained record?](ActionScale/three.md) | Yes. A virtual prefix adds a phase constraint that distances alone miss. A conditional design needs 3.84 million launches. |
 | [33Q · Can distances and time fix the phase?](ActionScale/rigid.md) | An exact Gaussian transition law leaves a skew contraction. A lower-bounded advancing clock fixes the quarter turn on moving modes. |
 | [33R · Can probabilities fix the metric?](ActionScale/divide.md) | Common offsets and equal division imply a quadratic distance. Absolute errors can mask a wrong weak response. |
+| [33S · Can a clock explain equal division?](ActionScale/ground.md) | Yes on a rotating plane with a unique ground and common offsets. Extra stationary states can defeat it. |
 
 | Read the receiver studies | What to look for |
 |---|---|
