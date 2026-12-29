@@ -446,3 +446,11 @@ Regenerate deadline.py, then run spiral.py and spiral_plot.py as in [Replay](#re
 [Theorem](earliest-proof.md), [experimental design](earliest-check.md), [direct time calculation](earliest-time.csv), [future minimization](earliest-grid.csv), [sensitivity](earliest-sensitivity.csv). [Design](earliest-test.csv) uses 192 optional binary trials to compare a filter with its delayed version. Next test the physical costs of saturating the bound.
 
 Run earliest.py and earliest_plot.py as in [Replay](#replay). Deterministic identities to $10^{-9}$. Replay matched 297 tables and 53 figures byte for byte.
+
+## 38B · Can real finite-energy test pulses attain the deadline inequality?
+
+29 December 2026 UTC · [Source 713fc6c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/713fc6c4e8e09b842c9f67da3f031cde73f65c18) · [Frozen comparison 9414b80](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9414b80f0540c9fdf320294733fb33a074e0338d) · [Closest result and search log](partner-protocol.md) · [Finding, derivation and test](partner.md) · [Data](partner-data.csv) · [Solver](partner.py) · [Plot](partner_plot.py)
+
+[Proof](partner-proof.md), [experiment](partner-check.md), [drive traces](partner-drives.csv), [inverse check](partner-inverse.csv), [edge cost](partner-edge.csv), [finite closures](partner-grid.csv). [Unresolved binary design](partner-test.csv). Next test whether the minimum supplies a detector probability.
+
+Run partner.py and partner_plot.py as in [Replay](#replay). Deterministic exact checks to $10^{-9}$ and separate finite-resolution diagnostics. Replay matched 303 tables and 54 figures byte for byte.

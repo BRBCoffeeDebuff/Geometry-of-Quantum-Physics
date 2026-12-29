@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What the clock explains and what the detector adds](OpticalStates/chain.md)** · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [An earliest record from a least-cost continuation](OpticalStates/earliest.md) At fixed phase calibration, the two-output memory maximizes the action available by every deadline. Two hypothetical future signals give the minimum. The receiver itself uses only the past.
+**Current finding** · [A pair that matches with finite energy](OpticalStates/partner.md) One quadratic input allows an exact finite-energy test of the bound over unbounded time. Balancing the two fields gives a controlled finite approximation. The predeclared binary readout fails its bias budget.
 
 | Read the light and record studies | What to look for |
 |---|---|
@@ -87,6 +87,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [37Y · Does stable accumulation of the optical area need infinitely many linear memory variables?](OpticalStates/poles.md) | Yes for constant-coefficient linear dynamics with instantaneous bilinear output and all durations. After removing invisible poles, gate stability forces slow inputs to give vanishing area. |
 | [37Z · Can just two real readings encode both the optical distance and a calibrated signed area?](OpticalStates/spiral.md) | Yes with distributed memory. Rotate the inverse square-root weight through the same angle per doubling of age. A single factor restores the area. No finite state or exact gain-free turn follows. |
 | [38A · Which causal receiver delivers the most action by every deadline at fixed phase calibration?](OpticalStates/earliest.md) | The rotating memory attains a sharp minimum over two continuations for every pulse and deadline. This requires the same oriented fraction on all pairs. The receiver can be time dependent. |
+| [38B · Can real finite-energy test pulses attain the deadline inequality?](OpticalStates/partner.md) | Yes if the early complex reading ends at zero. A quadratic drive works. No nonzero pair can also end in finite time. A balanced approximation converges and the proposed binary comparison lacks precision. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

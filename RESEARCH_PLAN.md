@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 38B.** Screen the experimental cost of a pair attaining the deadline bound. Do the formal continuations require infinite field energy? Seek a simple nonzero pulse that saturates the inequality with finite field energy. Test exact compact support and controlled approximations. Compare 33H and causal fractional calculus before extending the result.
+**Current assignment — Note 38C.** Screen the jump from an early action score to one actual detector outcome. Could a fixed quantum effect on arbitrary coherent inputs give an exponential blank probability from the scale-covariant deadline minimum, with finite background and leakage included? Compare vacuum separation, dilation symmetry, the pair-specific result 33K and known Gaussian readouts. Look for a finite, noise-tolerant disproof. Separate a programmed wave comparator from a single quantum receiver.
 
 ## Current assessment
 
@@ -337,8 +337,9 @@
 | [37Y](OpticalStates/poles.md) | Does stable accumulation of the optical area need infinitely many linear memory variables? | Yes for constant-coefficient linear dynamics with instantaneous bilinear output and all durations. After removing invisible poles, gate stability forces slow inputs to give vanishing area. |
 | [37Z](OpticalStates/spiral.md) | Can just two real readings encode both the optical distance and a calibrated signed area? | Yes with distributed memory. Rotate the inverse square-root weight through the same angle per doubling of age. A single factor restores the area. No finite state or exact gain-free turn follows. |
 | [38A](OpticalStates/earliest.md) | Which causal receiver delivers the most action by every deadline at fixed phase calibration? | The rotating memory attains a sharp minimum over two continuations for every pulse and deadline. This requires the same oriented fraction on all pairs. The receiver can be time dependent. |
-| [38B](#from-a-wave-to-a-detector-record) | Can real finite-energy test pulses attain the deadline inequality? | Next |
-| [38C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [38B](OpticalStates/partner.md) | Can real finite-energy test pulses attain the deadline inequality? | Yes if the early complex reading ends at zero. A quadratic drive works. No nonzero pair can also end in finite time. A balanced approximation converges and the proposed binary comparison lacks precision. |
+| [38C](#from-a-wave-to-a-detector-record) | Could the causal minimum itself set the probability of a blank detector record? | Next |
+| [38D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1250,7 +1251,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 38A.** A single inequality and a filter with a causal inverse replace an optimization over receivers. The reference still needs exact action preservation and a common phase calibration. This offers a simpler timing explanation within ordinary wave theory. It supplies no event rule.
 
-**Next assignment, 38B.** Screen the experimental cost of a pair attaining the deadline bound. Do the formal continuations require infinite field energy? Seek a simple nonzero pulse that saturates the inequality with finite field energy. Test exact compact support and controlled approximations. Compare 33H and causal fractional calculus before extending the result.
+**Two hundred and sixty-seventh decision, 29 December 2026.** [38B](OpticalStates/partner.md) finds a finite-energy pair attaining the earlier bound. A nonzero terminal reading requires infinite continuation energy. Both drives must be balanced in a finite run. The fixed binary test is unresolved because systematic error intervals overlap.
+
+**Simplicity check after 38B.** The zero endpoint is an accessible design principle. An infinite tail, a sensitive calibration and the failed binary test reduce its immediate experimental value. None of these wave measurements supplies the probability of a detector event.
+
+**Next assignment, 38C.** Screen the jump from an early action score to one actual detector outcome. Could a fixed quantum effect on arbitrary coherent inputs give an exponential blank probability from the scale-covariant deadline minimum, with finite background and leakage included? Compare vacuum separation, dilation symmetry, the pair-specific result 33K and known Gaussian readouts. Look for a finite, noise-tolerant disproof. Separate a programmed wave comparator from a single quantum receiver.
 
 ## Define what light could minimize
 
@@ -1987,6 +1992,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[37Z · Two outputs from a rotating memory](OpticalStates/spiral.md)** Two real readings of a distributed history give the exact distance and a scaled signed area. With the same orientation accuracy, one test pulse gives 17.53% early action versus 1.96% for a cascade.
 
 **[38A · An earliest record from a least-cost continuation](OpticalStates/earliest.md)** At fixed phase calibration, the two-output memory maximizes the action available by every deadline. Two hypothetical future signals give the minimum. The receiver itself uses only the past.
+
+**[38B · A pair that matches with finite energy](OpticalStates/partner.md)** One quadratic input allows an exact finite-energy test of the bound over unbounded time. Balancing the two fields gives a controlled finite approximation. The predeclared binary readout fails its bias budget.
 
 ## Decide what survives
 

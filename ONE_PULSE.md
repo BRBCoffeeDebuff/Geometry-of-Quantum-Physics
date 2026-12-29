@@ -1041,6 +1041,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Keep the past fixed](OpticalStates/earliest.md). Add a second signal that starts after the deadline. The first record before the deadline cannot be matched by anything from the second. The smallest unmatched cost over all such continuations is the most the best causal receiver can have tallied. At 95% oriented fraction it gives 30.57% early action on a unit tent.
 
+## 187. A pair that matches with finite energy
+
+[Bring both readings to zero at the deadline](OpticalStates/partner.md). A quadratic field and a later companion can attain the bound with finite energy. Exact matching takes unlimited time. A short ending that returns each field integral to zero avoids the divergence of abrupt truncation.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
