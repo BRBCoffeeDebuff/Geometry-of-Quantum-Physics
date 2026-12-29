@@ -70,10 +70,16 @@ Next, [give each pad its own clock setting](local.md). Compare the phase caused 
 
 This is a standard interference technique. It replaces a local conservation assumption with a demanding control. The phase must respond to the actual pad energy, even when the display is wrong. A battery could pay the correct pad while the light goes into a hidden chamber. The test checks how much was stored at the time of inspection. To identify its source we need a complete physical balance.
 
+## Can the energy scale come from ordinary waves?
+
+Imagine that we know the mean energy of every ordinary coherent wave. [Two sharp energy observables](forms.md) can give all those same means and still yield different readings. The alternative allows a wave with a slowly decaying tail to have finite energy. The price is an infinite variance on a standard calibration mixture. This is a mathematical counterexample to using the mean alone.
+
+For a single sharp oscillator we can recover the usual ladder by requiring finite variance on one phase-randomized coherent pulse of positive brightness, together with the mean calibration on all waves. Another way is to require the whole energy law to be invariant under a phase turn of any input. Neither route tells us how many joules correspond to one step. The calibration still supplies that number. A sharp measurement on a complicated receiver need not act like a sharp measurement on its input.
+
 ## Where the chain breaks
 
 1. The area test fixes a relation between changes of wave settings. It leaves the absolute action unit free. The distance between histories does not by itself supply the probability of a quiet detector.
 2. The [classical routing model](../PhaseRouting/README.md) still permits rescaling and partial transfers at finite duration. The optical reconstruction uses additional statistical and composition assumptions. The pad test also needs a calibrated relation between phase shifts and energy.
 3. The account assumes there are definite records to compare. It leaves open how one stable record forms, how matter interacts and how propagation in spacetime arises.
 
-The [next investigation](../RESEARCH_PLAN.md) asks how much the energy of familiar waves can tell us about the energy observable for other preparations.
+The [next investigation](../RESEARCH_PLAN.md) asks whether ordinary passive mixing can supply the missing symmetry or regularity of the energy readings.

@@ -1,6 +1,6 @@
 # 36–37 · From wave geometry to optical states and measurements
 
-**[The current argument and its limits](chain.md)** · [Phase areas](pairing.md) · [Calibration](calibrate.md) · [Energy and destination](ports.md) · [What exits](outgoing.md) · [What is stored](local.md) · [The distance picture](route.md) · [The clock sequence](isolate.md) · [The two-pass experiment](multi.md) · [Six-port experiment](rays.md) · [How the reference detector acquires numbers](../OutcomeGeometry/passive.md) · [Research plan](../RESEARCH_PLAN.md) · [Project index](../README.md)
+**[The current argument and its limits](chain.md)** · [Phase areas](pairing.md) · [Calibration](calibrate.md) · [Energy and destination](ports.md) · [What exits](outgoing.md) · [What is stored](local.md) · [The energy counterexample](forms.md) · [The distance picture](route.md) · [The clock sequence](isolate.md) · [The two-pass experiment](multi.md) · [Six-port experiment](rays.md) · [How the reference detector acquires numbers](../OutcomeGeometry/passive.md) · [Research plan](../RESEARCH_PLAN.md) · [Project index](../README.md)
 
 **[From threshold measurements to an optical state](silent.md)** · [Why the area matters](attenuate.md) · [A weaker source](missing.md) · [Limits of ordinary waves](factors.md) · [Why repetition matters](copies.md) · [Check a clock pulse](ruler.md) · [Local test and proof](screen.md) · [Why the signed-average route needs care](parity.md)
 
@@ -298,3 +298,11 @@ Run outgoing.py and outgoing_plot.py as in [Replay](#replay). Deterministic sums
 [Proof](local-proof.md), [assumptions](local-check.md), [angle grids](local-angles.csv), [simulations](local-samples.csv), [rotations](local-rotate.csv). [Primary](local-test.csv) requires 140 launches for a full swap with .005 bias. Next test whether the coherent wave calibration fixes the energy observable.
 
 Run local.py and local_plot.py as in [Replay](#replay). Seeds 3709 and 3710. Deterministic target $10^{-9}$ and simultaneous Hoeffding margins on 48 simulated runs. Replay matched 201 tables and 35 figures byte for byte.
+
+## 37J · Can classical wave energies fix a sharp energy observable?
+
+29 December 2026 UTC · [Source 8673a68](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/8673a6841ec520624edebb1fecddba3038715e74) · [Frozen comparison 15f2fe1](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/15f2fe1427c54b000db657e4d7447c3d1d1e95e9) · [Closest result and search log](forms-protocol.md) · [Finding, derivation and test](forms.md) · [Data](forms-data.csv) · [Solver](forms.py) · [Plot](forms_plot.py)
+
+[Proof and resolvent](forms-proof.md), [checks](forms-check.md), [finite spectrum](forms-spectrum.csv), [refinement](forms-grid.csv). [Primary](forms-test.csv) uses 3,920 launches under .005 bias. Next examine passive mixing of the energy distributions.
+
+Run forms.py and forms_plot.py as in [Replay](#replay). Deterministic spectral solves, targets $10^{-9}$ for identities and .001 for the infinite bounded score. Replay matched 205 tables and 36 figures byte for byte.

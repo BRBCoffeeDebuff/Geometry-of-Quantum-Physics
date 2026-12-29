@@ -969,6 +969,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A clock at each receiver](OpticalStates/local.md) compares the incoming signal, the displayed amount and what each pad holds. A common clock can miss a complete swap. The comparison works only if the local clock really feels the pad energy, and a battery could still pay the pad.
 
+## 169. The same wave energy can hide different readings
+
+[Even a sharp energy measurement](OpticalStates/forms.md) can agree with every familiar wave’s average and still give a different list of readings. The counterexample gives too much weight to rare high energies for its variance to stay finite. A bounded score tells the two mathematical examples apart.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

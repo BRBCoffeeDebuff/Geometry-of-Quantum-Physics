@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 37J.** Screen whether the mean classical energy of every calibrated coherent wave fixes the stored-energy observable itself on the reconstructed optical space. Separate a sharp positive Hamiltonian from an arbitrary meter, an optical input space from a larger receiver, and a local quadratic form from its self-adjoint extensions. Look for a rigorous domain argument or counterexample. Track the action scale and the physical identification of energy with a generator.
+**Current assignment — Note 37K.** Screen whether passive mixing and additivity of measured energy distributions for ordinary waves can replace full phase symmetry or a variance assumption. Compare a sharp oscillator energy with an arbitrary report. Try compound Poisson deposits, direction-dependent jumps and hidden modes. Require an independently calibrated energy standard. Check what this would imply about a common action scale for connected devices and what it leaves open across frequencies.
 
 ## Current assessment
 
-**A minimum compares wave histories. Local phase shifts can test which receiver holds the energy.** [What the clock explains and what the detector adds](OpticalStates/chain.md) traces the assumptions from light to a record. The [holography program](#holography-as-a-core-geometric-question) distinguishes the minimum filling, physical memory and gravity.
+**A distance between histories helps compare waves. The energy of a single event needs further physics.** [The current argument and its limits](OpticalStates/chain.md) tracks one pulse through the optical tests. The [holography program](#holography-as-a-core-geometric-question) distinguishes the mathematical filling, physical memory and gravity.
 
-| Criterion | Assessment after 37I |
+| Criterion | Assessment after 37J |
 |---|---|
-| Proof | [Boundary minimization](OpticalStates/clock.md) compares histories. [Clock changes plus a phase turn](OpticalStates/isolate.md) generate a waveform stretch in a limit. Under shift, reversal, reference and substitution rules an active drive must [preserve all signed phase areas](OpticalStates/pairing.md). Under additional preparation and mixture assumptions we obtain [optical states](OpticalStates/latent.md) and [instruments](OpticalStates/mixing.md). [Two calibrated input settings](OpticalStates/ports.md) can identify joint energy reports at exact agreement. [A local clock comparison](OpticalStates/local-proof.md) can test label and pad agreement on every represented input at exact zero failure. |
-| Simplicity | The signed-area argument and the clock comparison have short geometric explanations. The clock comparison needs trusted coherent controls on the pads. Independent energy readings may be easier. Ordinary quantum mechanics remains shorter for predictions. |
-| Measurable distinction | With half an excitation per arm on average, a complete pad swap gives [26.71% failures](OpticalStates/local-check.md) with separate controls and zero with common shifts. These are calculated rates, consistent with quantum theory. No physical data. |
-| End-to-end explanation | Open. The energy standard, control of the generator and existence of a record are assumptions. The theory still lacks an origin for a single permanent outcome, a universal action unit and a general account of interacting matter and spacetime propagation. |
+| Proof | [The boundary minimum](OpticalStates/clock.md) weights the energy of the difference between waveforms by inverse angular frequency in each band. A [calibrated reversible drive](OpticalStates/pairing.md) preserves signed phase areas under the scan and substitution rules. Further assumptions give [optical states](OpticalStates/latent.md) and [instruments](OpticalStates/mixing.md). [A sharp one-mode energy](OpticalStates/forms-proof.md) is fixed by all coherent means plus a finite second moment on one full-support diagonal mixture. The means alone fail. |
+| Simplicity | The area and clock arguments give short geometric pictures. The regularity and detector assumptions still do substantial work. Ordinary quantum mechanics remains simpler for forward prediction. |
+| Measurable distinction | The [bounded energy test](OpticalStates/forms-check.md) gives .63212 versus .69060 for two mathematical observables with identical coherent means. A [local phase test](OpticalStates/local-check.md) can detect a complete pad swap missed by common clock shifts. Both are within conventional quantum theory. No laboratory data. |
+| End-to-end explanation | Open. The scale in joules, the relation between energy and controlled phase, and the existence of recorded outcomes remain inputs. A common action, one irreversible outcome, interacting matter and spacetime propagation need independent explanations. |
 
-**Current limit.** [Optically identical receivers](OpticalStates/outgoing.md) can keep the energy in different places. Direct phase control helps locate it. A battery can still supply the pad while the light goes elsewhere. Energy provenance needs an independent physical balance.
+**Current limit.** A sharp energy measurement on a receiver can act like an unsharp meter on the incident wave. [Optically identical receivers](OpticalStates/outgoing.md) can store their energy in different places. Even a verified increase on the named pad could be paid by a battery.
 
 ## Progress
 
@@ -319,8 +319,9 @@
 | [37G](OpticalStates/ports.md) | Can a finite-depth comparison test both recipient and amount? | Yes for reported occupations under the optical calibration assumptions. Equal filters hide a swap. Unequal filters and a spacing check identify the ideal joint effects at exact agreement. |
 | [37H](OpticalStates/outgoing.md) | Can a correct reading and an empty outgoing field establish a retained deposit? | No. The optical operation can be fixed even with a spectator, yet three energy-conserving receivers can store the energy in different places. |
 | [37I](OpticalStates/local.md) | Can a clock comparison test the physical energy on each pad? | Conditionally. A randomized two-path phase test compares incoming occupations, labels and local energies in one experiment. It presumes controlled access to each generator. |
-| [37J](#from-a-wave-to-a-detector-record) | Can classical wave energies fix a sharp energy observable? | Next |
-| [37K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [37J](OpticalStates/forms.md) | Can classical wave energies fix a sharp energy observable? | No. A larger form domain changes sharp readings despite identical coherent means. Full phase symmetry or finite variance on one faithful mixture suffices for a single sharp oscillator. |
+| [37K](#from-a-wave-to-a-detector-record) | Does passive mixing determine energy readings from coherent inputs? | Next |
+| [37L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1160,7 +1161,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 37I.** One test uses one optical input distribution but four independent angle controls for two arms and a trusted coherent probe. Calorimetry may be easier. The geometric explanation becomes shorter for the comparison while the physical premise about the energy generator remains strong.
 
-**Next assignment, 37J.** Screen whether the mean classical energy of every calibrated coherent wave fixes the stored-energy observable itself on the reconstructed optical space. Separate a sharp positive Hamiltonian from an arbitrary meter, an optical input space from a larger receiver, and a local quadratic form from its self-adjoint extensions. Look for a rigorous domain argument or counterexample. Track the action scale and the physical identification of energy with a generator.
+**Two hundred and forty-ninth decision, 29 December 2026.** [37J](OpticalStates/forms.md) constructs a positive sharp observable with the usual means on every coherent input but different energies. The larger form domain makes the variance infinite on a phase-random pulse. Finite second moment there, or invariance of the full energy law under phase turns, restores the usual one-mode spectrum under the stated sharpness assumption.
+
+**Simplicity check after 37J.** The short one-mode derivation assumes sharpness, the classical calibration and phase invariance of the whole energy law. This is less direct than supplying the usual Hamiltonian. The value of the counterexample is identifying precisely which regularity or symmetry the mean alone fails to supply.
+
+**Next assignment, 37K.** Screen whether passive mixing and additivity of measured energy distributions for ordinary waves can replace full phase symmetry or a variance assumption. Compare a sharp oscillator energy with an arbitrary report. Try compound Poisson deposits, direction-dependent jumps and hidden modes. Require an independently calibrated energy standard. Check what this would imply about a common action scale for connected devices and what it leaves open across frequencies.
 
 ## Define what light could minimize
 
@@ -1861,6 +1866,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[37H · A quiet exit and three possible stores](OpticalStates/outgoing.md)** Perfect joint reports and a quiet optical exit can identify the entire measured optical operation. Three energy-conserving devices can still put the energy on the named pad, on its neighbor or in a hidden store.
 
 **[37I · A clock at each receiver](OpticalStates/local.md)** A clock comparison can check both the named pad and its stored energy under independently calibrated phase controls. A single shared clock cannot detect a swap. The test leaves the origin of the energy open.
+
+**[37J · The same wave energy can hide different readings](OpticalStates/forms.md)** Knowing every coherent wave’s mean energy still allows a different sharp energy observable. A finite variance condition or full phase symmetry restores the one-mode ladder. Its scale in joules remains a calibration.
 
 ## Decide what survives
 
