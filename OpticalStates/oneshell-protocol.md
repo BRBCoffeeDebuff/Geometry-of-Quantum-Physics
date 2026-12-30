@@ -53,3 +53,17 @@ Given the joint pure-scan form of [46E](jointscan-proof.md), constrain the **ref
 30 site:arxiv.org coherent states Husimi Q-function coherent measurements finite photon cut off exponential small stability tomography heterodyne lower bounds Fock high order
 31 site:arxiv.org several variables phase retrieval Segal Bargmann magnitude sphere coherent states STFT in higher dimensions uniqueness complex d
 ~~~
+
+## Additional screen before the trial-cost calculation
+
+[Shcherbatenko et al., opening description of the Kennedy receiver](https://arxiv.org/pdf/1911.08932#page=1) ([PRA](https://doi.org/10.1103/PhysRevA.101.032306)) use a displacement to null a coherent signal. [Controlled sensing for multihypothesis testing, preprint version, Prop. 1, Eq. (6)](https://arxiv.org/pdf/1205.0858#page=4) treats binary error exponents under controlled observations. Use direct finite-record probability affinity bounds here, allowing a zero event and arbitrary reference settings. The specific candidate pair is vacuum plus or minus $N$ excitations of one mode, with every other mode blank. Compare the best adaptive displaced joint-silence procedure with a fixed null, including large $N$. This excludes collective operations and measurements that retain individual nonquiet patterns. Check against direct optimization at $N=3,4,8,12,24$ and hold out $N=32,64$. Keep numerical log errors distinct from trial counts.
+
+~~~text
+32 site:arxiv.org "exponential" lower bounds sample complexity tomography Husimi Q vacuum Fock superposition exponentially sample complexity coherent state measurements heterodyne Gaussian
+33 site:arxiv.org lower bounds learning tomography bosonic quantum states coherent states vacuum plus N photons distinguishability heterodyne exponential cat states intensity measurements Gaussian measurement lower bound
+34 site:arxiv.org coherent receiver orthogonal vacuum N Fock number superposition binary discrimination displacement Kennedy receiver photon on off optimal displacement multiple copies exponent
+35 site:arxiv.org phase retrieval lower bound sample complexity Gabor Husimi coherent state measurements superposition number state heterodyne tomography 2026
+36 "coherent state" "sample complexity" tomography high Fock states superposition heterodyne exponentially hard lower bounds bosonic learning coherent measurement
+37 site:arxiv.org pure binary Chernoff exponent quantum states optimal adaptive measurements fixed local pure states fidelity bound multiple copies Acin
+38 site:arxiv.org tight adaptive classical binary discrimination controlled sensing Chernoff information binary causal actions fixed sample size theorem
+~~~
