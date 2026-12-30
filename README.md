@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Three quarters on every use](OpticalStates/smallerstep.md) A finite reserve can return exactly while a qubit receiver banks three quarters of one field excitation on every use. The intervening field has only vacuum and one-photon components.
 
+[Does a fixed receipt mean a whole packet travelled?](OpticalStates/what-the-receiver-keeps.md) A reusable receiver can keep exactly three quarters of a field unit while a separate field counter sees only zero or one. The local spectrum and shared preparation matter. [Replay Notes 54F–54N](OpticalStates/README.md#replay).
+
 [When do two readings tell the whole story?](OpticalStates/when-two-readings-work.md) Two phase readings can reconstruct a chain. One hidden turn can reverse a prediction, and an ordinary quantum device can reproduce it by keeping one more bit. [Replay Notes 54A–54E](OpticalStates/README.md#replay).
 
 [What has to pass from one part of a light path to the next?](OpticalStates/what-crosses-the-cut.md) A phase angle beats a small list of labels. Positive paths can explain a square and miss a dark port. [Replay Notes 53U–53Z](OpticalStates/README.md#replay).

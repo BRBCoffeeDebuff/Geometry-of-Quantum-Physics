@@ -2,11 +2,13 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 54O.** Screen the smallest unresolved rational qubit receipt, two thirds of the field gap. Seek a lower bound independent of the number of internal states. Compare with deriving a packet scale from a clock alone.
+**Current assignment — Note 54O.** Screen two thirds of the field gap, the unresolved qubit receipt with the smallest denominator. Seek a lower bound independent of the number of internal states. Compare with deriving a packet scale from a clock alone.
 
 ## Current assessment
 
 **A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 54N](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+
+[Does a fixed receipt mean a whole packet travelled?](OpticalStates/what-the-receiver-keeps.md) A reusable receiver can keep exactly three quarters of a field unit while a separate field counter sees only zero or one. The local spectrum and shared preparation matter. [Replay Notes 54F–54N](OpticalStates/README.md#replay).
 
 [When do two readings tell the whole story?](OpticalStates/when-two-readings-work.md) Two phase readings can reconstruct a chain. One hidden turn can reverse a prediction, and an ordinary quantum device can reproduce it by keeping one more bit. [Replay Notes 54A–54E](OpticalStates/README.md#replay).
 
@@ -877,6 +879,7 @@ This is the project's “time space” hypothesis. Its strongest form says the g
 | **Which side of the boundary holds the clock?** | Can a surface measure the colour shift and account for a timed record without a separate clock? | [53K–53T](OpticalStates/what-the-switch-keeps.md) identify a spectral cost. One joint reader recovers timing hidden from the light alone. Keep the drive and its usable energy in the boundary data. |
 | **What must cross a boundary?** | [A square from counting paths](OpticalStates/darkseam.md) fails under a change of analyzer. [Independent phase choices](OpticalStates/freshphase.md) bound what a small list of labels can predict. | Separate the memory cost from a derivation of rotations, then test what fixes the amount received. |
 | **How complete is a boundary record?** | [Two calibrated readings](OpticalStates/tworeadings.md) work given an affine dimension limit. A [conditional reflection](OpticalStates/turnprogram.md) can require one additional bit to survive with a qubit. | Compare returning the mark reversibly with erasing an unknown mark. Record heat and action separately. |
+| **What a reusable receiver keeps** | Exact return excludes an empty receipt. A finer storage ladder can give the same fractional payment every time even with a whole-number field. | [The two local operations](OpticalStates/smallerstep-proof.md) use an assumed spectrum. [Test the joint return](OpticalStates/smallerstep-check.md) independently of the field counter. |
 | **Possible common explanation** | The same rule for composing adjacent regions predicts a phase, a causal response, a probability and a unit of action. | Write the map in both directions, identify what gets discarded, and exhibit a held-out test. Count all assumptions about the Hilbert space, probability, calibration, state, boundary clock, geometry and constants. Retire any claimed derivation that puts the answer into the encoding. |
 
 **Update after 44Z.** A prescribed waveform on a boundary and a table of chances require different data. [Minimizing the surface cost directly on the chances](OpticalStates/freerim.md) fails at 60°. Conversely, the [comb reconstruction](OpticalStates/teeth-proof.md) can determine every power while losing phase and timing information. Preserve a phase-sensitive comparison in any proposed physical encoding. [Distance and delay](OpticalStates/distance-and-delay.md) gives the worked examples.
@@ -3493,7 +3496,7 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 54N.** A cyclic shift of energy remainders returns the reserve. An energy counter along the way fails to determine the receipt.
 
-**Next assignment, 54O.** Screen the smallest unresolved rational qubit receipt, two thirds of the field gap. Seek a lower bound independent of the number of internal states. Compare with deriving a packet scale from a clock alone.
+**Next assignment, 54O.** Screen two thirds of the field gap, the unresolved qubit receipt with the smallest denominator. Seek a lower bound independent of the number of internal states. Compare with deriving a packet scale from a clock alone.
 
 ## Define what light could minimize
 
