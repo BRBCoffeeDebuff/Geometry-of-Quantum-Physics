@@ -2809,6 +2809,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A hidden choice of three sites](OpticalStates/blindtriple.md) · Random equal triples of nine sites give a one-photon lower bound of one minus eighteen times a measured error score, even with unknown local responses and shared quantum memory.
 
+## 629. Randomize the hidden labels
+
+[Randomize the hidden labels](OpticalStates/hiddenmodes.md) · Private mixing over the admitted modes restores the count bound even with prior source and detector correlations. A finite two-polarization menu works up to a specified cutoff.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
