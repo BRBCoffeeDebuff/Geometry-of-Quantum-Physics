@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [One qubit changes the answer](OpticalStates/turnmemory.md) At half a turn one qubit raises the possible return from two thirds to nearly one. The limiting dimension is the denominator of the phase fraction.
 
+[What must a meter remember about a light pulse?](OpticalStates/what-a-meter-remembers.md) links one minimum in time, a hidden record and the qubit that lets three paths interfere again. [Replay Notes 47U–48F](OpticalStates/README.md#replay).
+
 [When can a wave give a definite answer?](OpticalStates/when-a-wave-decides.md) links thermal light, a noisy dial and a test of where an apparent quantum of action comes from. [Replay Notes 47K–47T](OpticalStates/README.md#replay).
 
 [What can light remember about a path?](OpticalStates/what-light-records.md) connects the minimum for a light history to interference, readable records and shared errors. [Replay Notes 47A–47J](OpticalStates/README.md#replay).
