@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 51G.** Screen an inverse test of the source based on delayed sign accuracy.
+**Current assignment — Note 51H.** Screen a single fixed binary monitor with no count resolution.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 51F](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 51G](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What can one photon answer?](OpticalStates/what-one-photon-answers.md) tests the distance between light histories against a different minimum over possible sign records. It separates a finite clock, an ideal clock and a definite count. [Replay Notes 50R–50Z](OpticalStates/README.md#replay).
 
@@ -42,14 +42,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 51F |
+| Criterion | Assessment after 51G |
 |---|---|
-| Proof | [Derivation](OpticalStates/paidcurve-proof.md) and boundary of validity. |
-| Simplicity | The integer price curve comes from strict halving of the semicircle error. A short complex analysis bound settles two photons. |
-| Measurable distinction | [Tests](OpticalStates/paidcurve-check.md) and [results](OpticalStates/paidcurve-data.csv). |
+| Proof | [Derivation](OpticalStates/countback-proof.md) and boundary of validity. |
+| Simplicity | The clipped budget protects against rare bright pulses. Extra counting hardware weakens the experimental case. |
+| Measurable distinction | [Tests](OpticalStates/countback-check.md) and [results](OpticalStates/countback-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** An integer count distribution and a single passage are assumed. High-count global optimality uses preliminary work.
+**Current limit.** The proof assumes count sectors, trusted phase encoding, complete mode coverage and a calibrated response.
 
 ## Progress
 
@@ -714,8 +714,9 @@
 | [51D](OpticalStates/halfprice.md) | What is the smallest mean angular cost of a perfect answer? | The ideal minimum equals the first mixed Steklov–Dirichlet eigenvalue of a disk with one dark semicircle. Its certified value lies between 0.657942328098 and 0.657942328262. |
 | [51E](OpticalStates/softprice.md) | What does a small probability of error buy? | One harmonic energy with a cost for the wrong half recovers the full external-clock optimum. With a fully counted clock the best low-budget advantage instead grows linearly with mean photons. |
 | [51F](OpticalStates/paidcurve.md) | Which mix of photons is best when the clock counts? | Mix adjacent counts. Through two mean photons the proof is independent. Above two, optimality over arbitrary decision sets uses a preliminary circle theorem. |
-| [51G](#from-a-wave-to-a-detector-record) | Can good guesses and a mean energy cap force a definite photon number? | Next |
-| [51H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [51G](OpticalStates/countback.md) | Can a late decision certify an individual photon sector? | A clipped monitor and the delayed score can force substantial single-photon probability. A clean number-resolving monitor can also estimate it directly. |
+| [51H](#from-a-wave-to-a-detector-record) | Does a single blank or click reading make the sign experiment informative? | Next |
+| [51I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3037,7 +3038,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 51F.** The integer price curve comes from strict halving of the semicircle error. A short complex analysis bound settles two photons.
 
-**Next assignment, 51G.** Screen an inverse test of the source based on delayed sign accuracy.
+**Six hundred and tenth decision, 30 December 2026.** [51G](OpticalStates/countback.md) derives the inverse bound and retains the instrumentation objection.
+
+**Simplicity check after 51G.** The clipped budget protects against rare bright pulses. Extra counting hardware weakens the experimental case.
+
+**Next assignment, 51H.** Screen a single fixed binary monitor with no count resolution.
 
 ## Define what light could minimize
 
@@ -4460,6 +4465,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[51E · An entire curve from one boundary problem](OpticalStates/softprice.md)** One harmonic energy with a cost for the wrong half recovers the full external-clock optimum. With a fully counted clock the best low-budget advantage instead grows linearly with mean photons.
 
 **[51F · Paying for the whole pulse](OpticalStates/paidcurve.md)** Mix adjacent counts. Through two mean photons the proof is independent. Above two, optimality over arbitrary decision sets uses a preliminary circle theorem.
+
+**[51G · What a good score implies about counts](OpticalStates/countback.md)** A clipped monitor and the delayed score can force substantial single-photon probability. A clean number-resolving monitor can also estimate it directly.
 
 ## Decide what survives
 

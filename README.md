@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Paying for the whole pulse](OpticalStates/paidcurve.md) Mix adjacent counts. Through two mean photons the proof is independent. Above two, optimality over arbitrary decision sets uses a preliminary circle theorem.
+**Current finding** · [What a good score implies about counts](OpticalStates/countback.md) A clipped monitor and the delayed score can force substantial single-photon probability. A clean number-resolving monitor can also estimate it directly.
 
 [What can one photon answer?](OpticalStates/what-one-photon-answers.md) tests the distance between light histories against a different minimum over possible sign records. It separates a finite clock, an ideal clock and a definite count. [Replay Notes 50R–50Z](OpticalStates/README.md#replay).
 
@@ -496,6 +496,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [51D · What is the smallest mean angular cost of a perfect answer?](OpticalStates/halfprice.md) | The ideal minimum equals the first mixed Steklov–Dirichlet eigenvalue of a disk with one dark semicircle. Its certified value lies between 0.657942328098 and 0.657942328262. |
 | [51E · What does a small probability of error buy?](OpticalStates/softprice.md) | One harmonic energy with a cost for the wrong half recovers the full external-clock optimum. With a fully counted clock the best low-budget advantage instead grows linearly with mean photons. |
 | [51F · Which mix of photons is best when the clock counts?](OpticalStates/paidcurve.md) | Mix adjacent counts. Through two mean photons the proof is independent. Above two, optimality over arbitrary decision sets uses a preliminary circle theorem. |
+| [51G · Can a late decision certify an individual photon sector?](OpticalStates/countback.md) | A clipped monitor and the delayed score can force substantial single-photon probability. A clean number-resolving monitor can also estimate it directly. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

@@ -2413,6 +2413,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Paying for the whole pulse](OpticalStates/paidcurve.md) · Mix adjacent counts. Through two mean photons the proof is independent. Above two, optimality over arbitrary decision sets uses a preliminary circle theorem.
 
+## 530. What a good score implies about counts
+
+[What a good score implies about counts](OpticalStates/countback.md) · A clipped monitor and the delayed score can force substantial single-photon probability. A clean number-resolving monitor can also estimate it directly.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
