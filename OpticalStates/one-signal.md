@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 43C in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 43D in brief.
 
 [Can the same surface describe a light pulse and an empty channel?](surface-and-vacuum.md) traces the latest result from a missing sign to two possible laws for the same blank power.
 
@@ -532,6 +532,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## Two drives can fail to undo each other
 
 [See the calculation](twodrives.md). The same noise geometry can describe either additive waves or rotations in an internal space. Two overlapping operations in different orders probe that distinction.
+
+## Multiply the pulse profiles
+
+[See the calculation](mixedprobe.md). The mixed disturbance costs the least squared slope of a filling of the product. A single nonzero overlap with zero limiting coefficient then rules out an entire family of hidden couplings.
 
 ## Take stock
 

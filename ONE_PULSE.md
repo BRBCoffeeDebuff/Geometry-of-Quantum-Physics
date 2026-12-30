@@ -1569,6 +1569,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Two drives can fail to undo each other](OpticalStates/twodrives.md) · The same noise geometry can describe either additive waves or rotations in an internal space. Two overlapping operations in different orders probe that distinction.
 
+## 319. Multiply the pulse profiles
+
+[Multiply the pulse profiles](OpticalStates/mixedprobe.md) · The mixed disturbance costs the least squared slope of a filling of the product. A single nonzero overlap with zero limiting coefficient then rules out an entire family of hidden couplings.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
