@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 42Z.** Screen whether locality, discrete scaling and a unique positive-energy vacuum can force Gaussian current correlations directly, with no passive-filter invariance, Gaussian premise or assumed canonical commutator. Check chiral current and Jost–Schroer precedents. Keep coincident auxiliary contacts separate from physical Wightman functions. Identify the weakest useful rigorously supported statement or a counterexample.
+**Current assignment — Note 43A.** Screen whether a two-point bound alone can replace the commutator-vector condition on a local positive-energy field. Examine a Jost–Schroer route, positivity of ordered four-point kernels and counterexamples without a conformal group. Keep cases with an additional premise separate.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 42Y](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 42Z](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 42Y |
+| Criterion | Assessment after 42Z |
 |---|---|
-| Proof | [Late response theorem](OpticalStates/echotail-proof.md) needs only one compact pulse and nonzero compact readout for exact rigidity under repeated dilation. Fixed precision loses this conclusion. |
-| Simplicity | The smooth surface predicts both free action and blank variance once the physical premises are supplied. Check next whether Gaussianity itself is forced by locality. |
-| Measurable distinction | [Delay scan](OpticalStates/echotail-check.md) can miss an 80% spectral modulation uniformly at finite precision. A chosen late test gives .0295 versus zero for one calibrated alternative. Ordinary baths explain it. |
+| Proof | [One pulse and its derivative](OpticalStates/shortcomm-proof.md) give a sufficient condition for the ordinary current law without assuming Gaussianity or continuous scaling. |
+| Simplicity | This route removes the passive-filter premise but assumes a positive Hilbert space, operator locality, a unique vacuum and an ultraviolet condition. |
+| Measurable distinction | [Blank test](OpticalStates/shortcomm-check.md) separates two identical variances with mean cosine .135 versus .355. It does not establish the commutator bound. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A conditional local free field survives. The origin of the vacuum, action scale, sources and individual detector records is still open.
+**Current limit.** A local quantum current is characterized conditionally. The quantum state space, physical scale and actual records still need explanations.
 
 ## Progress
 
@@ -465,8 +465,9 @@
 | [42W](OpticalStates/ripple.md) | How large can a repeating boundary ripple be with positive reflection? | At time doubling, 2.620 parts per million at most. A single reconstructed frequency per octave attains the sharp upper bound. |
 | [42X](OpticalStates/samefield.md) | What singles out the smooth free field in real time? | Disjoint-window locality or equality of every auxiliary and physical variance works. Energy balance alone permits frequency gaps. All individual triangular blank tests can agree. |
 | [42Y](OpticalStates/echotail.md) | Can one pulse with an exactly finite response tail certify the smooth field? | Yes under discrete scaling, even with unknown compact instrument memory. No fixed nonzero precision suffices for the full triangular delay family. |
-| [42Z](#from-a-wave-to-a-detector-record) | Can locality and a positive vacuum replace the Gaussian and filter assumptions? | Next |
-| [43A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [42Z](OpticalStates/shortcomm.md) | Can locality and positive energy replace the Gaussian premise? | Yes for one chiral Wightman field with unique vacuum and one short-distance commutator bound. One exact doubling symmetry suffices for the bound. |
+| [43A](#from-a-wave-to-a-detector-record) | Can one short-pulse variance replace a four-point condition? | Next |
+| [43B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1903,7 +1904,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 42Y.** One pulse replaces a requirement on every window, but verifying silence at all late times is impossible at fixed accuracy. The familiar local current remains simpler.
 
-**Next assignment, 42Z.** Screen whether locality, discrete scaling and a unique positive-energy vacuum can force Gaussian current correlations directly, with no passive-filter invariance, Gaussian premise or assumed canonical commutator. Check chiral current and Jost–Schroer precedents. Keep coincident auxiliary contacts separate from physical Wightman functions. Identify the weakest useful rigorously supported statement or a counterexample.
+**Three hundred and ninety-fifth decision, 30 December 2026.** [42Z](OpticalStates/shortcomm.md) derives the Gaussian law and commutator from physical locality, a unique positive-energy vacuum and one short-distance condition.
+
+**Simplicity check after 42Z.** No filter statistics or conformal group enter this argument. It starts from a local quantum field and uses a norm involving four-point functions.
+
+**Next assignment, 43A.** Screen whether a two-point bound alone can replace the commutator-vector condition on a local positive-energy field. Examine a Jost–Schroer route, positivity of ordered four-point kernels and counterexamples without a conformal group. Keep cases with an additional premise separate.
 
 ## Define what light could minimize
 
@@ -2896,6 +2901,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[42X · The blank agrees but the pulse leaves an echo](OpticalStates/samefield.md)** Exact locality selects the familiar smooth spectrum. One drive and a delayed reading separate two channels with identical triangular blank distributions at every width. Energy balance alone misses silent bands.
 
 **[42Y · An exactly silent tail is strong evidence in the ideal model](OpticalStates/echotail.md)** A single compact drive and a nonzero compact readout suffice for exact late-time rigidity. At finite precision every equal-width triangular test can miss an 80% spectral modulation.
+
+**[42Z · A current can be forced to be Gaussian](OpticalStates/shortcomm.md)** The familiar single current follows from chiral locality, a unique positive-energy vacuum and a short-distance bound on one commutator. This still assumes a quantum field.
 
 ## Decide what survives
 

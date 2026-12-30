@@ -1553,6 +1553,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [An exactly silent tail is strong evidence in the ideal model](OpticalStates/echotail.md) · Exact silence at every sufficiently late time is a powerful assumption. Finer spectral patterns can defeat every finite-precision triangular echo comparison.
 
+## 315. A current can be forced to be Gaussian
+
+[A current can be forced to be Gaussian](OpticalStates/shortcomm.md) · The order of two short probes can fix a whole family of correlations. Their mean response alone gives less information.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
