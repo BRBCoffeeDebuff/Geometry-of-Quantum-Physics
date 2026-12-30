@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Transmitting a sequence of arrows](OpticalStates/sendbits.md) The optimal rate under independent preparations and separate questions follows from the record bound and known shared-randomness coding. A faster truncated implementation fails.
+**Current finding** · [What the rim of a hemisphere can tell us](OpticalStates/endbands.md) Nearby angular questions test only the rim. Redistributing the interior saves information and changes the prediction at 60°.
 
 [How do two phase tests constrain the size of a detector reading?](OpticalStates/angles-and-amounts.md) connects light histories and a shared blank event to a conditional derivation of whole amounts. It spells out the phase law that still needs an explanation.
 
@@ -286,6 +286,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [44N · How much information is required when the target probabilities are noisy?](OpticalStates/contrastcost.md) | A matching lower bound and construction cover all isotropic contrasts. At .95 visibility the full sphere requires 1.072465 bits of mutual information. |
 | [44O · Can a finite apparatus witness the information cost?](OpticalStates/fewaxes.md) | With 2,048 directions on each side a finite test guarantees over 1.261 bits of classical information for the ideal qubit table. |
 | [44P · Can we translate the mutual information bound into a communication cost?](OpticalStates/sendbits.md) | The rate for independent pure qubits and separate binary queries is 1.278652 bits per system under the stated classical resources. The simple code has exponential search cost. |
+| [44Q · Does least information predict the missing angles?](OpticalStates/endbands.md) | No. A classical answer rule that agrees on the first and last 15° can cost less and give 70.41% at 60° where a qubit gives 75%. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

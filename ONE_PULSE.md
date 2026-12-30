@@ -1725,6 +1725,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Transmitting a sequence of arrows](OpticalStates/sendbits.md) · A short message can require an enormous search. The theorem charges only the words actually sent.
 
+## 358. What the rim of a hemisphere can tell us
+
+[What the rim of a hemisphere can tell us](OpticalStates/endbands.md) · Calibrating a 15° range at either end leaves the middle undecided. The cheapest radial alternative is detectably different at 60°.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
