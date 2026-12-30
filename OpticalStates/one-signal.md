@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 43M in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 43N in brief.
 
 [Can the same surface describe a light pulse and an empty channel?](surface-and-vacuum.md) traces the latest result from a missing sign to two possible laws for the same blank power.
 
@@ -572,6 +572,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## Why measure energy twice?
 
 [See the calculation](foldenergy.md). Control the energy of a waveform before and after changing its clock. Either reading can miss a concentrated pulse.
+
+## Every distance agrees. A signed detector disagrees.
+
+[See the calculation](signedcurve.md). Two generators give the same return for any two pulses. A fixed signed detector distinguishes them.
 
 ## Take stock
 

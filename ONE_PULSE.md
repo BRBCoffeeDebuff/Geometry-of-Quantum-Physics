@@ -1609,6 +1609,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Why measure energy twice?](OpticalStates/foldenergy.md) · Control the energy of a waveform before and after changing its clock. Either reading can miss a concentrated pulse.
 
+## 329. Every distance agrees. A signed detector disagrees.
+
+[Every distance agrees. A signed detector disagrees.](OpticalStates/signedcurve.md) · Two generators give the same return for any two pulses. A fixed signed detector distinguishes them.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
