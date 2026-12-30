@@ -2057,6 +2057,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Can more energy repair a lost part of a record?](OpticalStates/lostdial.md) · A small coherent pulse in the unused port can reproduce everything the observer receives. That limits even an entangled pointer.
 
+## 441. Which distance survives loss across a light pulse?
+
+[Which distance survives loss across a light pulse?](OpticalStates/lostfield.md) · Which frequencies escape matters. The least costly pulse that simulates the observation through the other ports sets the sharp limit.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
