@@ -2893,6 +2893,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Can the readings themselves align the circles?](OpticalStates/invisibleturn.md) · Allow a different invisible circle for every input. Exact success on a set of positive volume forces one shared turn for all inputs, unique up to sign on a connected network.
 
+## 650. One partner can force a whole circle
+
+[One partner can force a whole circle](OpticalStates/onepartner.md) · With all real two-component path powers known, a second input beyond global sign for every input forces a common phase turn. Many partners almost everywhere do not suffice.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
