@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 54Z.** Screen which port probabilities follow from a single count calibration at independent sites. Derive or disprove a robust version and identify what an empty input adds.
+**Current assignment — Note 55A.** Screen and test whether passive mixing and vacuum calibration can establish a one-excitation incident sector instead of assuming it. Challenge the inference with multiphoton inputs, loss, detector memory and classical waves at fixed action.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 54Y](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 54Z](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Does a fixed receipt mean a whole packet travelled?](OpticalStates/what-the-receiver-keeps.md) A reusable receiver can keep exactly three quarters of a field unit while a separate field counter sees only zero or one. The local spectrum and shared preparation matter. [Replay Notes 54F–54N](OpticalStates/README.md#replay).
 
@@ -60,14 +60,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 54Y |
+| Criterion | Assessment after 54Z |
 |---|---|
-| Proof | [Derivation](OpticalStates/weakarm-proof.md) and boundary of validity. |
-| Simplicity | A single reference second moment controls the full count-error operator under local operations. Relative phases still matter to other questions. |
-| Measurable distinction | [Tests](OpticalStates/weakarm-check.md) and [results](OpticalStates/weakarm-data.csv). |
+| Proof | [Derivation](OpticalStates/vacuumvote-proof.md) and boundary of validity. |
+| Simplicity | One vacuum table and one reference count test replace a device model for these probabilities. Standard quantum preparation and probability remain inputs. |
+| Measurable distinction | [Tests](OpticalStates/vacuumvote-check.md) and [results](OpticalStates/vacuumvote-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A prepared one-excitation subspace, fixed independent local readers, no communication and bounded integer readouts are assumed.
+**Current limit.** No claim of a universal action quantum, a mechanism selecting a single event, or evidence for additional time coordinates.
 
 ## Progress
 
@@ -829,8 +829,9 @@
 | [54W](OpticalStates/armexchange.md) | Can a phase scan expose a hidden exchange of light? | A timing chord and two arm calibrations predict the reserve return, misses and coincidences. With 70/30 incidence, a phase reversal gives 100% or 16% return at identical local rates. |
 | [54X](OpticalStates/thirdport.md) | Can a third populated arm force a simpler channel? | For at least three independent sites, perfect reproduction of one pure single-excitation wave forces transmission mixed with replacement by that wave on the whole subspace. |
 | [54Y](OpticalStates/weakarm.md) | What can imperfect counting on one wave certify about other waves? | With three equal populated paths the chance of any wrong total on any input is bounded by nine times the reference mean squared count error. No reset or pure-output test is required. |
-| [54Z](#from-a-wave-to-a-detector-record) | Can a geometry of observable rates emerge without a coherent return test? | Next |
-| [55A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [54Z](OpticalStates/vacuumvote.md) | What does a vacuum launch tell us about every other port reading? | One full-support single-count calibration at three or more sites and the vacuum table fix every single-excitation report distribution. Keep the vacuum reports and allocate the silent part by the squared amplitudes. |
+| [55A](#from-a-wave-to-a-detector-record) | Can a measured input condition replace the single-excitation assumption? | Next |
+| [55B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3551,7 +3552,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 54Y.** A single reference second moment controls the full count-error operator under local operations. Relative phases still matter to other questions.
 
-**Next assignment, 54Z.** Screen which port probabilities follow from a single count calibration at independent sites. Derive or disprove a robust version and identify what an empty input adds.
+**Seven hundred and seventh decision, 30 December 2026.** [54Z](OpticalStates/vacuumvote.md) deduces the entire report table with a quantitative error bound and separates it from preserving the coherent wave or transferring energy.
+
+**Simplicity check after 54Z.** One vacuum table and one reference count test replace a device model for these probabilities. Standard quantum preparation and probability remain inputs.
+
+**Next assignment, 55A.** Screen and test whether passive mixing and vacuum calibration can establish a one-excitation incident sector instead of assuming it. Challenge the inference with multiphoton inputs, loss, detector memory and classical waves at fixed action.
 
 ## Define what light could minimize
 
@@ -5168,6 +5173,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[54X · What a third path forces](OpticalStates/thirdport.md)** For at least three independent sites, perfect reproduction of one pure single-excitation wave forces transmission mixed with replacement by that wave on the whole subspace.
 
 **[54Y · Counting on one wave tests the others](OpticalStates/weakarm.md)** With three equal populated paths the chance of any wrong total on any input is bounded by nine times the reference mean squared count error. No reset or pure-output test is required.
+
+**[54Z · The lamps with the source off](OpticalStates/vacuumvote.md)** One full-support single-count calibration at three or more sites and the vacuum table fix every single-excitation report distribution. Keep the vacuum reports and allocate the silent part by the squared amplitudes.
 
 ## Decide what survives
 

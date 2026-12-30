@@ -2801,6 +2801,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Counting on one wave tests the others](OpticalStates/weakarm.md) · With three equal populated paths the chance of any wrong total on any input is bounded by nine times the reference mean squared count error. No reset or pure-output test is required.
 
+## 627. The lamps with the source off
+
+[The lamps with the source off](OpticalStates/vacuumvote.md) · One full-support single-count calibration at three or more sites and the vacuum table fix every single-excitation report distribution. Keep the vacuum reports and allocate the silent part by the squared amplitudes.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
