@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [One surface rule for every input direction](OpticalStates/realcircles.md) The least average disk cost on great circles forces real linearity for a centered unit response. At just 0.39% excess a quadratic device can fail every mark test.
 
+[How far can a surface take us from a wave to one mark?](OpticalStates/what-a-circle-selects.md) A centered real wave of unit length that minimizes the average disk cost on all input circles must respond linearly. Even perfect linearity leaves the physical phase planes open. [Replay Notes 55K–55T](OpticalStates/README.md#replay).
+
 [Does one flash mean all the light arrived there?](OpticalStates/what-one-lamp-means.md) A common surface cost selects whole delivery under a calibrated rotation law. Two meters at the minimum still give 25% and 75% on the same half input. [Replay Notes 55A–55J](OpticalStates/README.md#replay).
 
 [What do three lamps tell us about a wave?](OpticalStates/what-three-lamps-test.md) One calibrated count test and a vacuum run constrain all single-excitation records at three or more isolated sites. A stronger coherent test gives a timing prediction. The input excitation remains assumed. [Replay Notes 54O–54Z](OpticalStates/README.md#replay).
