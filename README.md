@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [A switch that must remember one bit](OpticalStates/turnprogram.md) If the unknown input is a trusted qubit, four reader choices force an ideal quantum copy to retain both that qubit and a perfectly distinguishable history bit. A source label defeats the inference.
 
+[When do two readings tell the whole story?](OpticalStates/when-two-readings-work.md) Two phase readings can reconstruct a chain. One hidden turn can reverse a prediction, and an ordinary quantum device can reproduce it by keeping one more bit. [Replay Notes 54A–54E](OpticalStates/README.md#replay).
+
 [What has to pass from one part of a light path to the next?](OpticalStates/what-crosses-the-cut.md) A phase angle beats a small list of labels. Positive paths can explain a square and miss a dark port. [Replay Notes 53U–53Z](OpticalStates/README.md#replay).
 
 [Where does a light pulse keep time?](OpticalStates/what-the-switch-keeps.md) A surface measures how far a switch moves light in frequency. The same pulse can have a timing pattern only a joint reader can see. [Replay Notes 53K–53T](OpticalStates/README.md#replay).

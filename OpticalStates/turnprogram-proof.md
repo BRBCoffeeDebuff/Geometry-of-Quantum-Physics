@@ -49,6 +49,16 @@ At equality all four intertwining errors vanish. The two mixtures can be disting
 
 Fix $h$ and write the enlarged encoder in Kraus operators $K_i$. For the two $b=0$ questions the exact relations give $U_{0j}K_i=K_i S_{h0j}$. Taking adjoints shows each $K_i^\dagger K_k$ commutes with both nonparallel input Pauli directions. It is therefore a scalar multiple of $I$. Diagonalize the positive scalar coefficient matrix by mixing Kraus operators. Each nonzero new Kraus operator is a positive weight square root times an isometry and their ranges are mutually orthogonal. Measure the ranges and apply the corresponding inverse isometry. The resulting channel is exactly the identity, including on half of an entangled input. In particular the boundary must contain at least four orthogonal dimensions, achieved by [the explicit flag construction](paritymark-proof.md).
 
+## Smallest exact comparison among these readers
+
+In the noiseless trusted model keep just $(b,j)=(0,0)$ and $(1,1)$ and the four input directions for both histories. These **16 means** already suffice. The first input observable is at $-15^\circ$. The second is at $75^\circ$ for $h=0$ and $105^\circ$ for $h=1$. The same score argument gives exact intertwining for the two retained readers. The Hermitian receiver operator
+
+$$
+L=(U_{00}U_{11}+U_{11}U_{00})/2
+$$
+
+therefore acts as a scalar on each enlarged output support. The identity $\{R(a),R(b)\}/2=\cos(a-b)I$ gives eigenvalue 0 for history zero and $-1/2$ for history one. Distinct eigenspaces are orthogonal. In either history the two directions are nonparallel, so the scalar-commutant recovery proof still applies. Each reader alone can be simulated by measuring its requested input observable at the encoder and passing only the resulting sign. The average of that sign on the mixed input is zero for either history. Thus two reader choices are necessary within this class of binary questions. This reduction concerns exact identities. The quantitative four-reader test remains the prespecified noisy comparison.
+
 ## Removing assumptions
 
 If $b=1$ is never requested, send the unchanged qubit for either $h$. If $b=0$ is never requested, send $X^h\rho X^h$. In both cases a maximally mixed input conceals the mark perfectly. If the **preparation label** is revealed, send one of two common letters for the two $X$ eigenstates, since conjugation by $X$ leaves them unchanged. For the two $Z$ eigenstates send their sign and $h$, four private letters. The reader can produce every target mean. Half of the maximally mixed test ensemble uses common letters, so $D=1/2$ for the two received distributions. This is impossible for a fixed channel on the trusted qubit because the two orthogonal bases are not a jointly readable label.
