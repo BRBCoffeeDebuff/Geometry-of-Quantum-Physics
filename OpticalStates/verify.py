@@ -528,7 +528,8 @@ def main():
                        "twosteps.py", "twosteps_plot.py",
                        "pinmeter.py", "pinmeter_plot.py",
                        "equalsteps.py", "equalsteps_plot.py",
-                       "lateword.py", "lateword_plot.py"):
+                       "lateword.py", "lateword_plot.py",
+                       "threephases.py", "threephases_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

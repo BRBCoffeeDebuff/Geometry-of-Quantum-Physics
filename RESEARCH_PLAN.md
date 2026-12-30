@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 55L.** Screen a composition law on amplitudes without definite amounts. Test whether a late three-phase word forces the action generators to act like mutually exclusive path projections.
+**Current assignment — Note 55M.** Screen replacing the positive normalized generators with a single mean rotation cost. Allow signed noninteger local orders, and test the role of commuting phase controls.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 55K](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 55L](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Does one flash mean all the light arrived there?](OpticalStates/what-one-lamp-means.md) A common surface cost selects whole delivery under a calibrated rotation law. Two meters at the minimum still give 25% and 75% on the same half input. [Replay Notes 55A–55J](OpticalStates/README.md#replay).
 
@@ -64,14 +64,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 55K |
+| Criterion | Assessment after 55L |
 |---|---|
-| Proof | [Derivation](OpticalStates/lateword-proof.md) and boundary of validity. |
-| Simplicity | The ordinary Fourier calculation is shorter. The geometric price quantifies how much untested sensitivity can change the result. |
-| Measurable distinction | [Tests](OpticalStates/lateword-check.md) and [results](OpticalStates/lateword-data.csv). |
+| Proof | [Derivation](OpticalStates/threephases-proof.md) and boundary of validity. |
+| Simplicity | A short spectral argument and a binary transform replace a prior photon assumption for this instrument. Standard quantum mechanics remains the probability model. |
+| Measurable distinction | [Tests](OpticalStates/threephases-check.md) and [results](OpticalStates/threephases-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The delayed branches must share the same preparation and restoration. A separate wave or unbounded tag can supply more information.
+**Current limit.** An operator normalization, positivity and coherent control phases still enter. The marks have no derived action scale or irreversible record.
 
 ## Progress
 
@@ -845,8 +845,9 @@
 | [55I](OpticalStates/pinmeter.md) | Can the same harmonic surface that prices light select a whole deposit? | Isolated calibration settings let a smooth meter give perfect reports on both whole and split inputs at arbitrarily small harmonic cost. A monotone reading changes the split example. |
 | [55J](OpticalStates/equalsteps.md) | Can repeatable increments give the harmonic surface a role at both ends? | With a calibrated rotation for each increment, the minimum harmonic price of reliable reports forces whole delivery and a cosine overlap. The same evolving wave permits 25% or 75% lamp probability at half input. |
 | [55K](OpticalStates/lateword.md) | Can a nearly whole definite deposit carry a late interference pattern? | A count test and a bound on phase sensitivity limit how much information definite shares can return. Tiny shares with arbitrarily strong extra tags evade any continuous inference from counts alone. |
-| [55L](#from-a-wave-to-a-detector-record) | Can three phase settings reveal whole-arm response without a pre-existing classical fraction or a photon number postulate? | Next |
-| [55M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [55L](OpticalStates/threephases.md) | Can three phase patterns force the single-excitation law? | Positive controls adding to one and perfect reading force the usual three-arm orbit, even without commutativity. A coherent binary test then has one mark. Unseen common phase or signed rates can give two or three. |
+| [55M](#from-a-wave-to-a-detector-record) | Can a budget replace the assumption of one positive total phase response? | Next |
+| [55N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3617,7 +3618,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 55K.** The ordinary Fourier calculation is shorter. The geometric price quantifies how much untested sensitivity can change the result.
 
-**Next assignment, 55L.** Screen a composition law on amplitudes without definite amounts. Test whether a late three-phase word forces the action generators to act like mutually exclusive path projections.
+**Seven hundred and nineteenth decision, 30 December 2026.** [55L](OpticalStates/threephases.md) derives exclusive response and its Fourier probabilities on the tested orbit. A second instrument sees one mark with a finite-error guarantee.
+
+**Simplicity check after 55L.** A short spectral argument and a binary transform replace a prior photon assumption for this instrument. Standard quantum mechanics remains the probability model.
+
+**Next assignment, 55M.** Screen replacing the positive normalized generators with a single mean rotation cost. Allow signed noninteger local orders, and test the role of commuting phase controls.
 
 ## Define what light could minimize
 
@@ -5258,6 +5263,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[55J · One surface for light and a meter](OpticalStates/equalsteps.md)** With a calibrated rotation for each increment, the minimum harmonic price of reliable reports forces whole delivery and a cosine overlap. The same evolving wave permits 25% or 75% lamp probability at half input.
 
 **[55K · Three switches after unwriting](OpticalStates/lateword.md)** A count test and a bound on phase sensitivity limit how much information definite shares can return. Tiny shares with arbitrarily strong extra tags evade any continuous inference from counts alone.
+
+**[55L · Three patterns predict a separate count](OpticalStates/threephases.md)** Positive controls adding to one and perfect reading force the usual three-arm orbit, even without commutativity. A coherent binary test then has one mark. Unseen common phase or signed rates can give two or three.
 
 ## Decide what survives
 

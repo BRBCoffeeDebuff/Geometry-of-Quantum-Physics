@@ -2849,6 +2849,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Three switches after unwriting](OpticalStates/lateword.md) · A count test and a bound on phase sensitivity limit how much information definite shares can return. Tiny shares with arbitrarily strong extra tags evade any continuous inference from counts alone.
 
+## 639. Three patterns predict a separate count
+
+[Three patterns predict a separate count](OpticalStates/threephases.md) · Positive controls adding to one and perfect reading force the usual three-arm orbit, even without commutativity. A coherent binary test then has one mark. Unseen common phase or signed rates can give two or three.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
