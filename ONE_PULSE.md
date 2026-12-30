@@ -2317,6 +2317,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Mixing marked points](OpticalStates/phasepolygon.md) · A polygon suffices for the bound if internal records respect mixing. A label can defeat that premise.
 
+## 506. A probability cannot pass through zero
+
+[A probability cannot pass through zero](OpticalStates/trineforce.md) · Dark answers force level tangents. Those slopes determine the last unknown moment.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

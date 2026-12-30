@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 50I.** Screen whether planar local states and positive joint probabilities alone can derive the target law, including its third moment, by maximizing phase transmission at fixed pair correlation. Compare to the explicit quantum channel.
+**Current assignment — Note 50J.** Screen the role of the assumed marginal laws. Free all 78 moment coefficients, retain averaged pair and transmission scores, and identify which biases and symmetries remain possible at equality.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 50H](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 50I](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Can a surface record the answer before the question?](OpticalStates/before-the-choice.md) distinguishes a fixed source from a boundary that must accept an unknown state. One inequality decides when an earlier classical measurement can reproduce all 27 records in the two-axis experiment. [Replay Notes 49U–49Z](OpticalStates/README.md#replay).
 
@@ -38,14 +38,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 50H |
+| Criterion | Assessment after 50I |
 |---|---|
-| Proof | [Proof](OpticalStates/phasepolygon-proof.md) of the polygon version and a preparation-label escape. |
-| Simplicity | This places a physical question at the surface. Can it retain a recipe for a mixture? |
-| Measurable distinction | [Checks](OpticalStates/phasepolygon-check.md) include an affine change of coordinates. |
+| Proof | [Proof](OpticalStates/trineforce-proof.md) of uniqueness at the calibrated planar optimum. |
+| Simplicity | This recovers the conventional sign probabilities from a short geometric argument within a restricted projection model. |
+| Measurable distinction | [Checks](OpticalStates/trineforce-check.md) against independent quantum propagation and a nonlinear control. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Matching output frequencies does not imply identical internal records.
+**Current limit.** The derivation presupposes binary answers and optimal phase transfer. No universal action follows.
 
 ## Progress
 
@@ -686,8 +686,9 @@
 | [50F](OpticalStates/turncut.md) | Can fixed finite settings close the resource gap? | Two rotations and 48 scored records bound the classical share by 1.8913% in the ideal model. |
 | [50G](OpticalStates/triadtrial.md) | How many launches would a calibrated comparison require? | With a one-degree input cap, 22 counted events or fewer out of 250,000 reject the pointwise null under the isolation conditions. |
 | [50H](OpticalStates/phasepolygon.md) | How much of the memory comparison needs a qubit? | Twenty-four marked points and a mixture premise suffice. Recording the preparation label escapes the conclusion. |
-| [50I](#from-a-wave-to-a-detector-record) | Can geometry predict all eight sign probabilities rather than just constrain their storage? | Next |
-| [50J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [50I](OpticalStates/trineforce.md) | Can geometry force all eight sign rates? | At fixed cosine pair law and optimal contrast, positivity and linear dial responses uniquely give the full quantum sign table. |
+| [50J](#from-a-wave-to-a-detector-record) | Can the individual and pair response laws themselves be derived? | Next |
+| [50K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2910,7 +2911,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 50H.** The finite polygon removes a quantum input premise but needs identical record laws for preparations with the same center.
 
-**Next assignment, 50I.** Screen whether planar local states and positive joint probabilities alone can derive the target law, including its third moment, by maximizing phase transmission at fixed pair correlation. Compare to the explicit quantum channel.
+**Five hundred and eighty-sixth decision, 30 December 2026.** [50I](OpticalStates/trineforce.md) derives the optimum from a trine, proves positivity by a square and reconstructs the third moment without imposing its symmetry.
+
+**Simplicity check after 50I.** A triangle and a square replace a matrix optimization for the planar sign law. Maximal contrast and the marginal laws are still hypotheses.
+
+**Next assignment, 50J.** Screen the role of the assumed marginal laws. Free all 78 moment coefficients, retain averaged pair and transmission scores, and identify which biases and symmetries remain possible at equality.
 
 ## Define what light could minimize
 
@@ -4285,6 +4290,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[50G · Count rare patterns](OpticalStates/triadtrial.md)** The registered comparison has high ideal power but misses and independent calibration are expensive.
 
 **[50H · Mixing marked points](OpticalStates/phasepolygon.md)** The gap survives with affine record laws on a polygon. A classical surface that remembers the recipe evades it.
+
+**[50I · A probability cannot pass through zero](OpticalStates/trineforce.md)** A triangle and a zero slope fix the previously unknown three-way correlation. Nonlinear joint responses evade uniqueness.
 
 ## Decide what survives
 
