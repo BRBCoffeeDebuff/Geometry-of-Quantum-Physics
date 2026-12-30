@@ -1949,6 +1949,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [How much energy must a moving memory have held?](OpticalStates/movingmean.md) · The mean plus the observed relative phases suffice even when the total varies across trials. A drive that lends energy and takes it back before readout defeats that inference.
 
+## 414. The same average can hide different destinations
+
+[The same average can hide different destinations](OpticalStates/anchorpaths.md) · A memory can save energy on middle paths and spend it on the ends. Changing the mixture used to check the mean or giving each path a zero among three patterns can prevent that deception.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

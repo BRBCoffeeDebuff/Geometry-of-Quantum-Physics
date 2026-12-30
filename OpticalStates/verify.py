@@ -303,7 +303,8 @@ def main():
                        "during.py", "during_plot.py",
                        "averageclock.py", "averageclock_plot.py",
                        "selfreference.py", "selfreference_plot.py",
-                       "movingmean.py", "movingmean_plot.py"):
+                       "movingmean.py", "movingmean_plot.py",
+                       "anchorpaths.py", "anchorpaths_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))
