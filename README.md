@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [When interference disappears, who has the record?](OpticalStates/warmstrip.md) A warm field can destroy almost all contrast and carry little usable information. The same harmonic strip with a fixed or free edge distinguishes the tasks.
+**Current finding** · [How much energy does a readable copy cost?](OpticalStates/copyheat.md) Independent receivers need a minimum signal energy to keep some interference. One correlated design improves the signal budget and loses the saving in preparation.
 
 [Can a clock check that light deposited a whole unit?](OpticalStates/what-a-clock-weighs.md) A known mean can suffice with calibrated control. A drive that borrows energy can fool the clock. [Replay Notes 46R–46Z](OpticalStates/README.md#replay).
 
@@ -368,6 +368,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [47B · Can the geometry of a time history turn a finite energy into a durable record?](OpticalStates/softrecord.md) | A balanced finite coherent pulse cannot give perfect path discrimination. Sharp constants and a simple alternating interval spectrum follow from the same boundary distance. |
 | [47C · Does one moving charge attain the best time waveform in every direction?](OpticalStates/onesky.md) | No at fixed charge, energy and duration. A strict gap follows from having one trajectory. A quantitative odd moment test works on a line. |
 | [47D · Does lost interference guarantee that the environment holds a readable record?](OpticalStates/warmstrip.md) | No. The same strip with different upper boundary conditions yields distinct optimal pulses. Thermal displacement costs limit what the accessible field reveals. |
+| [47E · How much energy does a readable copy cost?](OpticalStates/copyheat.md) | Independent thermal receivers have a sharp minimum signal price at fixed visibility. A shared source can change the price at unchanged local temperature. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

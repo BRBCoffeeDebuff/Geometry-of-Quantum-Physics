@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 47E.** Screen thermodynamic costs of redundant records, Gaussian broadcasting and energy-limited discrimination. What is the minimum energy for several receivers to read the same binary answer? Distinguish conditional thermal displacements from unrestricted control and test what changes with shared noise.
+**Current assignment — Note 47F.** Screen correlations of equal-temperature memories and noisy Gaussian receivers. Can weak correlations recover more signal energy than their own preparation costs at fixed fringe contrast? Include all reversible preparation work and separate local from independent records.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 47D](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 47E](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Can a clock check that light deposited a whole unit?](OpticalStates/what-a-clock-weighs.md) A known mean can suffice with calibrated control. A drive that borrows energy can fool the clock. [Replay Notes 46R–46Z](OpticalStates/README.md#replay).
 
@@ -20,14 +20,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 47D |
+| Criterion | Assessment after 47E |
 |---|---|
-| Proof | [The two thermal kernels](OpticalStates/warmstrip-proof.md) have no common nonzero eigenfunction on a finite pulse with the stated moments. |
-| Simplicity | A fixed or free edge computes phase loss or accessible distinguishability respectively. |
-| Measurable distinction | [The thermal test](OpticalStates/warmstrip-check.md) predicts 1.6% remaining visibility but at least 15% error guessing the path from the field alone. |
+| Proof | [Independent thermal receivers](OpticalStates/copyheat-proof.md) have a sharp energy minimum at fixed contrast. |
+| Simplicity | The frequency rule uses convexity and the supplied oscillator factors. |
+| Measurable distinction | [Interference test](OpticalStates/copyheat-check.md) separates two specified noise preparations. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Dephasing and a readable record are distinct. These formulas assume thermal quantum noise, controlled displacements and a probability law.
+**Current limit.** Energy to write displacements does not fix a universal price of records.
 
 ## Progress
 
@@ -586,8 +586,9 @@
 | [47B](OpticalStates/softrecord.md) | Can the geometry of a time history turn a finite energy into a durable record? | A balanced finite coherent pulse cannot give perfect path discrimination. Sharp constants and a simple alternating interval spectrum follow from the same boundary distance. |
 | [47C](OpticalStates/onesky.md) | Does one moving charge attain the best time waveform in every direction? | No at fixed charge, energy and duration. A strict gap follows from having one trajectory. A quantitative odd moment test works on a line. |
 | [47D](OpticalStates/warmstrip.md) | Does lost interference guarantee that the environment holds a readable record? | No. The same strip with different upper boundary conditions yields distinct optimal pulses. Thermal displacement costs limit what the accessible field reveals. |
-| [47E](#from-a-wave-to-a-detector-record) | How much energy does a readable copy cost? | Next |
-| [47F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [47E](OpticalStates/copyheat.md) | How much energy does a readable copy cost? | Independent thermal receivers have a sharp minimum signal price at fixed visibility. A shared source can change the price at unchanged local temperature. |
+| [47F](#from-a-wave-to-a-detector-record) | Can sharing a little noise pay for itself? | Next |
+| [47G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2473,7 +2474,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 47D.** One strip describes both effects once a thermal quantum field is supplied. Keeping its hidden partner changes the record available for measurement.
 
-**Next assignment, 47E.** Screen thermodynamic costs of redundant records, Gaussian broadcasting and energy-limited discrimination. What is the minimum energy for several receivers to read the same binary answer? Distinguish conditional thermal displacements from unrestricted control and test what changes with shared noise.
+**Five hundred and fourth decision, 30 December 2026.** [47E](OpticalStates/copyheat.md) derives the optimum frequency for independent receivers. One correlated preparation saves signal energy but costs more overall.
+
+**Simplicity check after 47E.** One frequency gives the entire independent optimum. Correlations between receivers are an extra physical input.
+
+**Next assignment, 47F.** Screen correlations of equal-temperature memories and noisy Gaussian receivers. Can weak correlations recover more signal energy than their own preparation costs at fixed fringe contrast? Include all reversible preparation work and separate local from independent records.
 
 ## Define what light could minimize
 
@@ -3684,6 +3689,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[47C · One moving charge cannot choose a different wave for every observer](OpticalStates/onesky.md)** A full-sky constraint lowers the maximum coherent record at fixed radiation budget. An odd waveform component exposes the change in time from opposite directions.
 
 **[47D · When interference disappears, who has the record?](OpticalStates/warmstrip.md)** A warm field can destroy almost all contrast and carry little usable information. The same harmonic strip with a fixed or free edge distinguishes the tasks.
+
+**[47E · How much energy does a readable copy cost?](OpticalStates/copyheat.md)** Independent receivers need a minimum signal energy to keep some interference. One correlated design improves the signal budget and loses the saving in preparation.
 
 ## Decide what survives
 

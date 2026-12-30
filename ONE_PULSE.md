@@ -1989,6 +1989,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [When interference disappears, who has the record?](OpticalStates/warmstrip.md) · A field can hide a path even while the interference pattern disappears. The partner of a mixed field matters.
 
+## 424. How much energy does a readable copy cost?
+
+[How much energy does a readable copy cost?](OpticalStates/copyheat.md) · The same local records can accompany very different interference.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
