@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 52I.** Screen the group-theoretic origins of the integer inputs. Remove the premise that a passive mode has a periodic absolute phase.
+**Current assignment — Note 52J.** Screen the return amplitudes of a single occupied path under mixing. Test whether the symmetric wave law follows without assuming a photon space.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 52H](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 52I](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [When does a clock select a ladder of energies?](OpticalStates/what-time-selects.md) A periodic question selects efficient frequencies, even on a continuous spectrum. Two clocks with the same readings can still have different full-wave returns. A six-phase experiment tests what one earlier measurement can tell us. [Replay Notes 51L–51Z](OpticalStates/README.md#replay).
 
@@ -46,14 +46,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 52H |
+| Criterion | Assessment after 52I |
 |---|---|
-| Proof | [Derivation](OpticalStates/pairplates-proof.md) and boundary of validity. |
-| Simplicity | Three two-dimensional drawings replace the gate search. The nonlinear interaction presupposes the pair rule. |
-| Measurable distinction | [Tests](OpticalStates/pairplates-check.md) and [results](OpticalStates/pairplates-data.csv). |
+| Proof | [Derivation](OpticalStates/emptyarm-proof.md) and boundary of validity. |
+| Simplicity | One contractible loop replaces separate periodicity postulates if an empty arm is physically certified. |
+| Measurable distinction | [Tests](OpticalStates/emptyarm-check.md) and [results](OpticalStates/emptyarm-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Real media, action normalization and the existence of an individual detection event remain unaccounted for.
+**Current limit.** Integer phase orders alone do not specify detection probabilities or a dimensionful action unit.
 
 ## Progress
 
@@ -746,8 +746,9 @@
 | [52F](OpticalStates/pairturn.md) | What is the shortest interaction beyond passive mixing that makes every payment whole? | Both optimal encodings cost arccos(1/√3) in integrated half spectral width. One always splits the photons and the other never does. |
 | [52G](OpticalStates/phasewall.md) | Can a single nonlinear phase operation perform the shortest whole-pair readout? | Even an arbitrary diagonal two-photon phase between passive networks leaves a finite gap to the optimal whole answer. |
 | [52H](OpticalStates/pairplates.md) | How many changes of basis between nonlinear phase operations are enough? | Three layers of ordinary delays and ideal self-Kerr phases route the pair exactly. Two layers nearly succeed in simulation and remain unresolved. |
-| [52I](#from-a-wave-to-a-detector-record) | Can an empty path and reversible mixing force integer orders? | Next |
-| [52J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [52I](OpticalStates/emptyarm.md) | Can an empty path and reversible mixing force integer orders? | A contractible relative turn plus an exactly zero arm forces integer phase orders on its passive orbit. Without that calibration a continuous common shift is possible. |
+| [52J](#from-a-wave-to-a-detector-record) | Does one occupied path determine the many-path counting law? | Next |
+| [52K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3185,7 +3186,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 52H.** Three two-dimensional drawings replace the gate search. The nonlinear interaction presupposes the pair rule.
 
-**Next assignment, 52I.** Screen the group-theoretic origins of the integer inputs. Remove the premise that a passive mode has a periodic absolute phase.
+**Six hundred and thirty-eighth decision, 30 December 2026.** [52I](OpticalStates/emptyarm.md) separates compact relative rotations from absolute phase order and gives a robust two-monitor inequality.
+
+**Simplicity check after 52I.** One contractible loop replaces separate periodicity postulates if an empty arm is physically certified.
+
+**Next assignment, 52J.** Screen the return amplitudes of a single occupied path under mixing. Test whether the symmetric wave law follows without assuming a photon space.
 
 ## Define what light could minimize
 
@@ -4664,6 +4669,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[52G · One phase operation falls short](OpticalStates/phasewall.md)** Even an arbitrary diagonal two-photon phase between passive networks leaves a finite gap to the optimal whole answer.
 
 **[52H · Three phase operations suffice](OpticalStates/pairplates.md)** Three layers of ordinary delays and ideal self-Kerr phases route the pair exactly. Two layers nearly succeed in simulation and remain unresolved.
+
+**[52I · An empty path fixes the shared offset](OpticalStates/emptyarm.md)** A contractible relative turn plus an exactly zero arm forces integer phase orders on its passive orbit. Without that calibration a continuous common shift is possible.
 
 ## Decide what survives
 

@@ -2525,6 +2525,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Three phase operations suffice](OpticalStates/pairplates.md) · Three layers of ordinary delays and ideal self-Kerr phases route the pair exactly. Two layers nearly succeed in simulation and remain unresolved.
 
+## 558. An empty path fixes the shared offset
+
+[An empty path fixes the shared offset](OpticalStates/emptyarm.md) · A contractible relative turn plus an exactly zero arm forces integer phase orders on its passive orbit. Without that calibration a continuous common shift is possible.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
