@@ -2477,6 +2477,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Equal bins and a better detector](OpticalStates/anglebins.md) · Among single shift-covariant angles compressed to a finite record, equal bins are optimal. Every finite positive budget permits a strictly better direct measurement for the same number of outcomes.
 
+## 546. Three exits test one hidden angle
+
+[Three exits test one hidden angle](OpticalStates/triplet.md) · A three-mode Fourier reader achieves 11.02% error where any three-symbol compression of one covariant angle at the same mean exceeds 15.4%. A finite test includes all missed and coincident gates.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 51W.** Screen a simple three-mode witness and a finite realistic comparison.
+**Current assignment — Note 51X.** Screen the same separation for an arbitrary hidden orientation or a noncovariant intermediate model.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 51V](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 51W](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [How much light does a reliable answer cost?](OpticalStates/a-semicircle-of-light.md) One disk with half its edge dark gives a sharp geometric minimum. Sending the clock inside the message changes the bound. [Replay Notes 51A–51K](OpticalStates/README.md#replay).
 
@@ -44,14 +44,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 51V |
+| Criterion | Assessment after 51W |
 |---|---|
-| Proof | [Derivation](OpticalStates/anglebins-proof.md) and boundary of validity. |
-| Simplicity | The geometry of interval overlap gives the exact cost of binning and identifies the extra freedom of a coherent measurement. |
-| Measurable distinction | [Tests](OpticalStates/anglebins-check.md) and [results](OpticalStates/anglebins-data.csv). |
+| Proof | [Derivation](OpticalStates/triplet-proof.md) and boundary of validity. |
+| Simplicity | A three-term wave and elementary inequalities expose where information would be discarded. |
+| Measurable distinction | [Tests](OpticalStates/triplet-check.md) and [results](OpticalStates/triplet-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A strict finite gap does not establish a gap in asymptotic rates. Both receiver types are within ordinary quantum theory.
+**Current limit.** This compares receivers within standard physics. Detector counts, generator scale, efficiency and sampling remain assumptions.
 
 ## Progress
 
@@ -732,8 +732,9 @@
 | [51T](OpticalStates/onlyclock.md) | What would exact optimality tell us about the clock and its detector? | Exact efficiency fixes every occupied-order probability and forces a continuous phase measurement on the occupied orbit, up to relabeling and extra uninformative labels. |
 | [51U](OpticalStates/clockbits.md) | How many distinct readings must be saved? | With m possible times, fewer than m records leave a fixed error floor. Exactly m give inverse-energy scaling. Even one more permits exponential improvement, with a strict rate penalty at each finite memory size. |
 | [51V](OpticalStates/anglebins.md) | Is the best direct detector just a compressed phase reading? | Among single shift-covariant angles compressed to a finite record, equal bins are optimal. Every finite positive budget permits a strictly better direct measurement for the same number of outcomes. |
-| [51W](#from-a-wave-to-a-detector-record) | Can three outputs rule out every angle-only binned reader without numerical optimization? | Next |
-| [51X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [51W](OpticalStates/triplet.md) | Can a three-mode detector rule out the single-angle reduction? | A three-mode Fourier reader achieves 11.02% error where any three-symbol compression of one covariant angle at the same mean exceeds 15.4%. A finite test includes all missed and coincident gates. |
+| [51X](#from-a-wave-to-a-detector-record) | How much of the separation survives when the intermediate phase assumption is weakened? | Next |
+| [51Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3121,7 +3122,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 51V.** The geometry of interval overlap gives the exact cost of binning and identifies the extra freedom of a coherent measurement.
 
-**Next assignment, 51W.** Screen a simple three-mode witness and a finite realistic comparison.
+**Six hundred and twenty-sixth decision, 30 December 2026.** [51W](OpticalStates/triplet.md) separates a single-angle reduction from direct interference by a short harmonic inequality and an all-launch protocol.
+
+**Simplicity check after 51W.** A three-term wave and elementary inequalities expose where information would be discarded.
+
+**Next assignment, 51X.** Screen the same separation for an arbitrary hidden orientation or a noncovariant intermediate model.
 
 ## Define what light could minimize
 
@@ -4576,6 +4581,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[51U · The value of one extra reading](OpticalStates/clockbits.md)** With m possible times, fewer than m records leave a fixed error floor. Exactly m give inverse-energy scaling. Even one more permits exponential improvement, with a strict rate penalty at each finite memory size.
 
 **[51V · Equal bins and a better detector](OpticalStates/anglebins.md)** Among single shift-covariant angles compressed to a finite record, equal bins are optimal. Every finite positive budget permits a strictly better direct measurement for the same number of outcomes.
+
+**[51W · Three exits test one hidden angle](OpticalStates/triplet.md)** A three-mode Fourier reader achieves 11.02% error where any three-symbol compression of one covariant angle at the same mean exceeds 15.4%. A finite test includes all missed and coincident gates.
 
 ## Decide what survives
 

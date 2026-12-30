@@ -2,7 +2,7 @@
 
 [How much light does a reliable answer cost?](a-semicircle-of-light.md) · [What can one photon answer?](what-one-photon-answers.md) · [What two chords can tell us about quantum physics](what-two-chords-test.md) · [Can a surface record the answer before the question?](before-the-choice.md) · [Can three readers agree without comparing settings?](one-message.md) · [What a dark spot can tell three readers](three-readers.md) · [One wave, many readers](one-wave-many-readers.md) · [What changes when we keep the time of arrival?](what-the-clock-keeps.md) · [From a shortest wave to a single count](from-a-push-to-a-count.md) · [What must a meter remember about a light pulse?](what-a-meter-remembers.md) · [When can a wave give a definite answer?](when-a-wave-decides.md) · [What can light remember about a path?](what-light-records.md) · [Can a clock check that light deposited a whole unit?](what-a-clock-weighs.md) · [What can returning light tell us about the inside of a detector?](inside-the-meter.md) · [How much of a quantum state can a surface reveal?](from-silence.md) · [Where the geometry of a light pulse works and where it breaks](square-and-record.md) · [What can two counters learn from a wave?](local-light.md) · [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 51V in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 51W in brief.
 
 [Why a dark port can tell us more than a bright one](darkness-and-clicks.md) traces how cancellation constrains single counts, why coincidences need a second argument and what the boundary must explain.
 
@@ -1448,6 +1448,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## Equal bins and a better detector
 
 [See the calculation](anglebins.md). Among single shift-covariant angles compressed to a finite record, equal bins are optimal. Every finite positive budget permits a strictly better direct measurement for the same number of outcomes.
+
+## Three exits test one hidden angle
+
+[See the calculation](triplet.md). A three-mode Fourier reader achieves 11.02% error where any three-symbol compression of one covariant angle at the same mean exceeds 15.4%. A finite test includes all missed and coincident gates.
 
 ## Take stock
 
