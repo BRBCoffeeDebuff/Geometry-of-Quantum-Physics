@@ -1825,6 +1825,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [How losses can conceal a local imitation](OpticalStates/darkpair.md) · A smooth turn-on can have exactly zero response on a whole interval. Analytic turn-ons cannot do that unless they stay silent.
 
+## 383. How far is a half-power wave from the original?
+
+[How far is a half-power wave from the original?](OpticalStates/halfway.md) · A small change to the light history constrains what local counters can do together if the same overlap bound holds for their initial conditions.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

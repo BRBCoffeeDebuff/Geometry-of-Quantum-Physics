@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [How losses can conceal a local imitation](OpticalStates/darkpair.md) At 80% efficiency six common instructions with smooth responses can fake the counts. A first-harmonic restriction instead forces a measurable double rate.
+**Current finding** · [How far is a half-power wave from the original?](OpticalStates/halfway.md) The boundary distance limits simultaneous detector decisions if it bounds the response for each initial condition. A known average alone does not suffice.
 
 [Why a dark port can tell us more than a bright one](OpticalStates/darkness-and-clicks.md) traces how cancellation constrains single counts, why coincidences need a second argument and what the boundary must explain.
 
@@ -317,6 +317,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [45M · Does a finite number of response reversals remove the digit loophole?](OpticalStates/reversals.md) | Yes in the exact continuum. The minimum correlation on fine grids grows with repeated logarithms for a fixed mean budget. A uniform bound is stronger. |
 | [45N · Can finite sensitivity of a local detector prevent perfect exclusion?](OpticalStates/softturn.md) | Yes for independent local residual noise and continuously changing conditional probability angles with bounded mean squared speed. A known logistic mixture attains the exact bound. |
 | [45O · Can analytic local responses hide coincidences behind ordinary losses?](OpticalStates/darkpair.md) | Exact exclusion forces bright rates to sum to at most one. Smooth responses can escape, and unbounded analytic degree destroys finite error margins. |
+| [45P · Can the distance between light histories bound simultaneous reports?](OpticalStates/halfway.md) | Yes if it limits each local response conditionally. At .75 squared overlap and two .8 full rates the sharp minimum of balanced doubles is .08625. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

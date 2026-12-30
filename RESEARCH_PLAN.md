@@ -2,22 +2,22 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 45P.** Screen a direct test using the geometric overlap of a full and an attenuated light history. Ask how much conditional independence plus a calibrated bound on distinguishability alone forces a double, without a harmonic cutoff. Check whether the calibration can be made at the level of the recorded outputs and what ordinary coherent or one-photon inputs predict.
+**Current assignment — Note 45Q.** Screen whether a pair of entangled detector memories can evade the full-to-half overlap argument with local readout and product input waves. Use the actual input overlap, an unmeasured full/full preparation only if justified by locality, and a held-out numerical check. Separate a result about quantum receivers from a derivation of their rules.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 45O](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 45P](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 45O |
+| Criterion | Assessment after 45P |
 |---|---|
-| Proof | [Analytic response theorem](OpticalStates/darkpair-proof.md) and a smooth counterexample isolate what an assumed detector response can buy. |
-| Simplicity | Six instructions suffice at 80% efficiency for a smooth local model. An incident photon still gives the shorter physical account. |
-| Measurable distinction | [Four phase settings](OpticalStates/darkpair-check.md) test the conditional first-harmonic restriction with 2,000 launches in the specified design. |
+| Proof | [Three-setting overlap theorem](OpticalStates/halfway-proof.md) solves a two-station extremum with unlimited classical pre-existing coordination. |
+| Simplicity | The time geometry supplies a useful number once the conditional overlap premise is justified. A single photon and a coherent wave are different inputs. |
+| Measurable distinction | [7,500 launches in a specified design](OpticalStates/halfway-check.md) test a local wave explanation. Matching both single rates can still miss the joint restriction. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Analyticity without a degree bound has no uniform noise margin. The optical geometry still needs an independently grounded detector coupling.
+**Current limit.** The current proof assumes independent decisions once classical records are given. Neither the record nor its action is yet derived.
 
 ## Progress
 
@@ -535,8 +535,9 @@
 | [45M](OpticalStates/reversals.md) | Does a finite number of response reversals remove the digit loophole? | Yes in the exact continuum. The minimum correlation on fine grids grows with repeated logarithms for a fixed mean budget. A uniform bound is stronger. |
 | [45N](OpticalStates/softturn.md) | Can finite sensitivity of a local detector prevent perfect exclusion? | Yes for independent local residual noise and continuously changing conditional probability angles with bounded mean squared speed. A known logistic mixture attains the exact bound. |
 | [45O](OpticalStates/darkpair.md) | Can analytic local responses hide coincidences behind ordinary losses? | Exact exclusion forces bright rates to sum to at most one. Smooth responses can escape, and unbounded analytic degree destroys finite error margins. |
-| [45P](#from-a-wave-to-a-detector-record) | Can the distance between light histories bound simultaneous reports? | Next |
-| [45Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [45P](OpticalStates/halfway.md) | Can the distance between light histories bound simultaneous reports? | Yes if it limits each local response conditionally. At .75 squared overlap and two .8 full rates the sharp minimum of balanced doubles is .08625. |
+| [45Q](#from-a-wave-to-a-detector-record) | Can a shared quantum memory defeat the local wave test? | Next |
+| [45R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2253,7 +2254,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 45O.** Counting harmonics helps only when the apparatus really bounds them. Even smooth local models can imitate the full count table with losses.
 
-**Next assignment, 45P.** Screen a direct test using the geometric overlap of a full and an attenuated light history. Ask how much conditional independence plus a calibrated bound on distinguishability alone forces a double, without a harmonic cutoff. Check whether the calibration can be made at the level of the recorded outputs and what ordinary coherent or one-photon inputs predict.
+**Four hundred and sixty-third decision, 30 December 2026.** [45P](OpticalStates/halfway.md) converts fixed local overlap guarantees into a sharp coincidence bound and finds why measured average overlaps cannot replace them.
+
+**Simplicity check after 45P.** A direct comparison of two waves avoids hidden differentiation and path-order assumptions. It needs a calibrated local overlap and a common-cause model.
+
+**Next assignment, 45Q.** Screen whether a pair of entangled detector memories can evade the full-to-half overlap argument with local readout and product input waves. Use the actual input overlap, an unmeasured full/full preparation only if justified by locality, and a held-out numerical check. Separate a result about quantum receivers from a derivation of their rules.
 
 ## Define what light could minimize
 
@@ -3382,6 +3387,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[45N · How sharp must two independent detectors be?](OpticalStates/softturn.md)** The sensitivity needed by a smooth local imitation is bounded from below by three groups of launch records. A known statistical mixture saturates the ideal curve.
 
 **[45O · How losses can conceal a local imitation](OpticalStates/darkpair.md)** At 80% efficiency six common instructions with smooth responses can fake the counts. A first-harmonic restriction instead forces a measurable double rate.
+
+**[45P · How far is a half-power wave from the original?](OpticalStates/halfway.md)** The boundary distance limits simultaneous detector decisions if it bounds the response for each initial condition. A known average alone does not suffice.
 
 ## Decide what survives
 
