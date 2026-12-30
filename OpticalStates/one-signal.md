@@ -2,7 +2,7 @@
 
 [What can two counters learn from a wave?](local-light.md) · [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 45R in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 45S in brief.
 
 [Why a dark port can tell us more than a bright one](darkness-and-clicks.md) traces how cancellation constrains single counts, why coincidences need a second argument and what the boundary must explain.
 
@@ -808,6 +808,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## What does a quiet detector tell us?
 
 [See the calculation](vacuumtest.md). Keep the idle-arm reading. Exact silence removes a direction from two state vectors. A weak response can instead interfere with the light and change a count rate by much more than the measured background.
+
+## Turn each phase separately
+
+[See the calculation](separate.md). When both phases are independently randomized, two number histograms fix a sharp limit for separate coherent waves. With a common phase the receivers can exploit relative coherence.
 
 ## Take stock
 

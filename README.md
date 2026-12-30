@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [What does a quiet detector tell us?](OpticalStates/vacuumtest.md) A counter silent on the vacuum can see only the part of each probe perpendicular to it. A small dark probability instead permits interference at the amplitude scale.
+**Current finding** · [Turn each phase separately](OpticalStates/separate.md) At normalized action 3.8 the two independent phase controls give a sharp continuous-phase minimum of 15.56% doubles for 80% full readings. A common rotation preserves relative information.
 
 [What can two counters learn from a wave?](OpticalStates/local-light.md) follows the minimum for a light history through a test of two detectors. [Replay seven studies](OpticalStates/README.md#replay).
 
@@ -322,6 +322,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [45P · Can the distance between light histories bound simultaneous reports?](OpticalStates/halfway.md) | Yes if it limits each local response conditionally. At .75 squared overlap and two .8 full rates the sharp minimum of balanced doubles is .08625. |
 | [45Q · Can a shared quantum memory defeat the local wave test?](OpticalStates/quantumready.md) | The sharp 8.625% floor survives arbitrary entangled memories at the specified overlap and rates. The full curve remains open. |
 | [45R · How much can a quiet vacuum add to the two-wave test?](OpticalStates/vacuumtest.md) | Removing the vacuum vector gives the exact quiet limit. At action 3.8, 80% full rates and perfect darkness, the double rate is at least 7.33%. |
+| [45S · Can independent phase randomization simplify the two-receiver test?](OpticalStates/separate.md) | Yes. At action 3.8 and .8 full rates the sharp floor is .155625. A common phase fails. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

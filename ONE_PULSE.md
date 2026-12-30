@@ -1837,6 +1837,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [What does a quiet detector tell us?](OpticalStates/vacuumtest.md) · Keep the idle-arm reading. Exact silence removes a direction from two state vectors. A weak response can instead interfere with the light and change a count rate by much more than the measured background.
 
+## 386. Turn each phase separately
+
+[Turn each phase separately](OpticalStates/separate.md) · When both phases are independently randomized, two number histograms fix a sharp limit for separate coherent waves. With a common phase the receivers can exploit relative coherence.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
