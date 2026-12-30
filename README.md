@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Can a single fringe rule out small groups?](OpticalStates/thinfringe.md) One setting can test entanglement depth with a calibrated displacement and local noise. Shared rare waves disprove the exponential decay inferred from joint Gaussian noise.
+**Current finding** · [Why a square root and why π?](OpticalStates/boxfringe.md) The first standing wave fixes the exact rate of contrast loss with many locally thermal receivers at bounded entanglement depth. The action unit cancels from the leading coefficient in energy units.
 
 [Can a clock check that light deposited a whole unit?](OpticalStates/what-a-clock-weighs.md) A known mean can suffice with calibrated control. A drive that borrows energy can fool the clock. [Replay Notes 46R–46Z](OpticalStates/README.md#replay).
 
@@ -373,6 +373,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [47G · Can many readers keep the interference alive?](OpticalStates/onenote.md) | Yes with collective squeezing and shared errors. The sharp Gaussian contrast limit stays positive with arbitrarily many fixed-temperature receivers. |
 | [47H · How many receivers must share entanglement?](OpticalStates/depth.md) | A sharp noise bound works for arbitrary mixtures. A separable number mixture can fool the shortcut using fringe visibility. |
 | [47I · Can interference alone exclude small groups?](OpticalStates/thinfringe.md) | A calibrated displacement and local noise bound suffice. Shared rare packets change the optimal rate of fringe decay even with exact thermal marginals. |
+| [47J · What fixes the rate at which an interference record fades?](OpticalStates/boxfringe.md) | For fixed entanglement depth and exact single-oscillator thermal states the best log visibility cost grows as the square root of the group count. A confined translation fixes its exact coefficient. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

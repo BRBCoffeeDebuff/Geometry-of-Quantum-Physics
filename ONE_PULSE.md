@@ -2009,6 +2009,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Can a single fringe rule out small groups?](OpticalStates/thinfringe.md) · A calibrated fringe can exclude small groups even when local measurements alone cannot.
 
+## 429. Why a square root and why π?
+
+[Why a square root and why π?](OpticalStates/boxfringe.md) · A finite interval determines the shape that best survives a displacement.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
