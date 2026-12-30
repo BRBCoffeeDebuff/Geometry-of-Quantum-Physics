@@ -1,0 +1,13 @@
+grid,top,n,minimum,active_slack,inactive_slack
+grid,2,80,1,0,0
+grid,2,320,1,0,0
+grid,5,80,1,0,0
+grid,5,320,1,0,0
+grid,20,80,1,0,0
+grid,20,320,1,0,0
+irregular,2,80,1,0,0
+irregular,2,320,1,0,0
+irregular,5,80,1,0,0
+irregular,5,320,1,0,0
+irregular,20,80,1,0,0
+irregular,20,320,1,0,0

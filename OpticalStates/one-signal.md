@@ -2,7 +2,7 @@
 
 [What can returning light tell us about the inside of a detector?](inside-the-meter.md) · [How much of a quantum state can a surface reveal?](from-silence.md) · [Where the geometry of a light pulse works and where it breaks](square-and-record.md) · [What can two counters learn from a wave?](local-light.md) · [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 46R in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 46S in brief.
 
 [Why a dark port can tell us more than a bright one](darkness-and-clicks.md) traces how cancellation constrains single counts, why coincidences need a second argument and what the boundary must explain.
 
@@ -912,6 +912,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## Can a clock tell whether each pulse carried the same energy?
 
 [See the calculation](averageclock.md). Clock phases can wrap, but high energies then need lower ones to preserve a known mean. A shorter delay makes those shortfalls visible.
+
+## The two receivers can check each other
+
+[See the calculation](selfreference.md). The test needs only a mean energy bound across inputs. A hidden record can align with the intended signal so well that substantial fluctuations are very hard to see.
 
 ## Take stock
 

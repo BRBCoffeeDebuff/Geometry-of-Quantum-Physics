@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 46S.** Screen positive energy moment constraints and relative phase certification without a separate clock arm. Can the local delays and optical projections already force whole routing with only a mean bound on total stored energy? Begin with stationary binary receivers, arbitrary common recovery and hidden spill. Seek a quantitative bound and explicit failure cases.
+**Current assignment — Note 46T.** Screen bounds for phase responses of time-ordered positive generators with an invariant, possibly unbounded total energy. Can a mean bound alone force the correct location during motion without a separate reference arm? Start with two local quarter turns. Try to break any scalar inequality on noncommuting rotations, spill and variable total sectors.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 46R](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 46S](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What can returning light tell us about the inside of a detector?](OpticalStates/inside-the-meter.md) Two shortest arcs constrain where energy was held, even during motion. A complete brief exchange can still escape a finite-precision test. [Replay Notes 46I–46Q](OpticalStates/README.md#replay).
 
@@ -18,14 +18,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 46R |
+| Criterion | Assessment after 46S |
 |---|---|
-| Proof | [Stationary energy](OpticalStates/averageclock-proof.md) can be checked sharply with one controlled relative phase and a mean cap. |
-| Simplicity | Invisible excesses require visible shortfalls. The response still needs a calibrated energy zero and a bypass. |
-| Measurable distinction | [162 launches](OpticalStates/averageclock-check.md) compare exact energy with at least 20% mean absolute error under stated calibrations. |
+| Proof | [Two stationary receivers](OpticalStates/selfreference-proof.md) can supply their own phase reference under a joint mean cap. |
+| Simplicity | Two trigonometric bounds cancel the unknown environment term. An added bypass is unnecessary in the ideal test. |
+| Measurable distinction | [An explicit fluctuation](OpticalStates/selfreference-check.md) of 20% needs 14,082 trials for one contrast under the specified bias, versus 256 with the extra control. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The bound checks a preparation. It supplies neither a universal quantum nor invariance during a later drive.
+**Current limit.** A quarter turn is calibrated at a target energy. Stationarity and the quantum probabilities are supplied.
 
 ## Progress
 
@@ -572,8 +572,9 @@
 | [46P](OpticalStates/coherentfault.md) | Can coherent combinations still hide major errors? | Path tests alone can miss an entire exchange. Balanced, separated binary delays control every coherent input at the same asymptotic launch cost. The current constants are impractical. |
 | [46Q](OpticalStates/during.md) | Does the light tell us where the energy was throughout a moving storage process? | Two shortest arcs exhaust a sharp control budget. Exact tests imply whole storage almost everywhere. A brief complete exchange defeats pointwise finite-precision inference. |
 | [46R](OpticalStates/averageclock.md) | Can the same boundary clock justify the sharp energy budget used in the shortest-arc argument? | At preparation, yes with a controlled relative phase, positivity and an independent mean cap. An optimized delay gives a sharp bound on mean absolute deviation even with unbounded tails. |
-| [46S](#from-a-wave-to-a-detector-record) | Can the local phase comparisons supply their own energy reference? | Next |
-| [46T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [46S](OpticalStates/selfreference.md) | Can the local phase comparisons supply their own energy reference? | In stationary storage two quarter turns and an average energy bound force whole routing at exact optical agreement. Hidden responses can mask errors to fourth order. |
+| [46T](#from-a-wave-to-a-detector-record) | Can a mean budget still constrain the location during motion? | Next |
+| [46U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2410,7 +2411,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 46R.** One clock can bound deviations from an independently specified energy. The mean constraint and reference still require physical justification.
 
-**Next assignment, 46S.** Screen positive energy moment constraints and relative phase certification without a separate clock arm. Can the local delays and optical projections already force whole routing with only a mean bound on total stored energy? Begin with stationary binary receivers, arbitrary common recovery and hidden spill. Seek a quantitative bound and explicit failure cases.
+**Four hundred and ninety-second decision, 30 December 2026.** [46S](OpticalStates/selfreference.md) uses cancellation between two occupied paths to remove the separate controlled bypass and the per-launch ceiling for stationary energy. Explicit recovery hides a fluctuation to fourth order.
+
+**Simplicity check after 46S.** Each receiver uses the other input as a phase reference. The complete energy account is still needed.
+
+**Next assignment, 46T.** Screen bounds for phase responses of time-ordered positive generators with an invariant, possibly unbounded total energy. Can a mean bound alone force the correct location during motion without a separate reference arm? Start with two local quarter turns. Try to break any scalar inequality on noncommuting rotations, spill and variable total sectors.
 
 ## Define what light could minimize
 
@@ -3597,6 +3602,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[46Q · Where was the energy while the clock was running?](OpticalStates/during.md)** The two shortest arcs use up the phase budget even when the storage device moves. Finite precision only constrains a time average. A complete brief excursion can hide.
 
 **[46R · Can a clock tell whether each pulse carried the same energy?](OpticalStates/averageclock.md)** Positivity and an independent mean bound make a single calibrated relative phase informative about an unbounded total. A full turn can be blind to a blank pulse.
+
+**[46S · The two receivers can check each other](OpticalStates/selfreference.md)** Two local quarter turns and one mean account force whole stationary deposits at perfect comparison. A deceptive retrieval shows how costly the inference can be.
 
 ## Decide what survives
 

@@ -1941,6 +1941,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Can a clock tell whether each pulse carried the same energy?](OpticalStates/averageclock.md) · Clock phases can wrap, but high energies then need lower ones to preserve a known mean. A shorter delay makes those shortfalls visible.
 
+## 412. The two receivers can check each other
+
+[The two receivers can check each other](OpticalStates/selfreference.md) · The test needs only a mean energy bound across inputs. A hidden record can align with the intended signal so well that substantial fluctuations are very hard to see.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
