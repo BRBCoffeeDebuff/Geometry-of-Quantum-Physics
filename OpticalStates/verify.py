@@ -456,7 +456,8 @@ def main():
                        "returnarm.py", "returnarm_plot.py",
                        "orderbit.py", "orderbit_plot.py",
                        "signedbit.py", "signedbit_plot.py",
-                       "blankscan.py", "blankscan_plot.py"):
+                       "blankscan.py", "blankscan_plot.py",
+                       "spinread.py", "spinread_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

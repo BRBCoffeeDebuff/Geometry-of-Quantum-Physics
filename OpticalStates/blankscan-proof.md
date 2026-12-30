@@ -21,7 +21,7 @@ For higher degrees use 267 by Bernstein. The excess over .267 times the dimensio
 ### Small spins
 
 For indices $0\le a<c\le N$ in the symmetric basis the entry at nominal transmission is
-$$2^{-N}\sqrt{\binom Na/\binom Nc}\ [u^c](\sqrt3-u)^{N-a}(1+\sqrt3u)^a.$$
+$$2^{-N}\sqrt{\binom Na/\binom Nc}\ [u^c]\,(\sqrt3-u)^{N-a}(1+\sqrt3u)^a.$$
 This follows by rotating the two variables in the normalized monomial basis. Its square is rational. The norm of the derivative of a rotated basis vector with index $a$ is $\|J_y|j,j-a\rangle\|=\sqrt{[N(N+2)-(N-2a)^2]/8}$, by the two ladder coefficients. Bound the entry derivative by the **smaller** of the row and column norms, since the generator commutes with the rotation. Angle change is below .00232 radians by the derivative of $2\arccos\sqrt t$.
 
 The [integer check](blankscan.py) rounds square roots up to a multiple of $10^{-12}$, using integer division and integer square root. The [maximum for each dimension](blankscan-data.csv) includes all 41,860 choices with $2\le N<80$ and positive even $c-a$. The largest upper endpoint is below .56137 for $N=8$, indices zero and two. No phase or reference adjustment increases the modulus. This proves the desired strict inequality.

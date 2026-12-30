@@ -2561,6 +2561,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One shared phase checks the blank](OpticalStates/blankscan.md) · Using one continuous phase twice in the same direction restores the sharp pair bound. Any fixed finite menu admits near imitations.
 
+## 567. Reading a relative pair
+
+[Reading a relative pair](OpticalStates/spinread.md) · A weighted random splitter gives an exact relative population from one mean bit. The maximal linear score coefficient is two thirds.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
