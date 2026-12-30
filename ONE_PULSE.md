@@ -1581,6 +1581,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One pulse cannot be applied twice at the ceiling](OpticalStates/repeatline.md) · The same coupling inferred from distant readings controls the ability to prepare a special excitation twice. There is a continuous range of couplings.
 
+## 322. At the ceiling the two controls force a third
+
+[At the ceiling the two controls force a third](OpticalStates/maxpair.md) · At the upper limit three directions close to form the spin algebra. Below the limit, identical fourth moments need not determine a third preparation attempt.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

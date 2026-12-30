@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 43F in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 43G in brief.
 
 [Can the same surface describe a light pulse and an empty channel?](surface-and-vacuum.md) traces the latest result from a missing sign to two possible laws for the same blank power.
 
@@ -544,6 +544,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## One pulse cannot be applied twice at the ceiling
 
 [See the calculation](repeatline.md). The same coupling inferred from distant readings controls the ability to prepare a special excitation twice. There is a continuous range of couplings.
+
+## At the ceiling the two controls force a third
+
+[See the calculation](maxpair.md). At the upper limit three directions close to form the spin algebra. Below the limit, identical fourth moments need not determine a third preparation attempt.
 
 ## Take stock
 

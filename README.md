@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [One pulse cannot be applied twice at the ceiling](OpticalStates/repeatline.md) The same mixed coefficient controls a time-separated correlation and exclusion of a repeated excitation. A different shape allows repeats.
+**Current finding** · [At the ceiling the two controls force a third](OpticalStates/maxpair.md) At maximal coupling the two fields generate a spin current under the four-insertion budget. Two models below it match fourth moments and split at sixth order.
 
 [What can an empty channel tell us about the geometry of light?](OpticalStates/field-and-echo.md) explains how one geometric minimum can describe action and vacuum fluctuations, and why similar boundary costs can hide different physical responses.
 
@@ -242,6 +242,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [43D · Can one mixed probe certify joint Gaussian behavior?](OpticalStates/mixedprobe.md) | One exact weak-response coefficient per pair suffices under the line hypotheses. The shape is the harmonic cost of the product. A finite angle can hide coupling. |
 | [43E · Can separated readings reveal order dependence?](OpticalStates/separated.md) | Yes. With positive weights the connected correlation between squares measures the mixed coefficient. Its size can be very small. |
 | [43F · How large can the mixed response be?](OpticalStates/repeatline.md) | A repeated circular excitation gives a sharp bound. Every intermediate strength occurs. Maximal strength excludes repetition for one special profile. |
+| [43G · Does maximal response determine the whole current algebra?](OpticalStates/maxpair.md) | Yes with the energy budget through four insertions. At lesser strength identical fourth moments can conceal different sixth moments. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

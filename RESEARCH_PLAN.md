@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 43G.** Screen whether equality forces the entire level-one spin current algebra. Test the same energy inequality on longer words, keep track of the shortest domain needed, and try to refute uniqueness near the upper limit.
+**Current assignment — Note 43H.** Screen whether positive energy and a central commutator for each measured component automatically bound longer products, without an extra energy budget. Test shrinking frequency bands and possible zero-frequency terms before extending the closure result.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 43F](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 43G](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 43F |
+| Criterion | Assessment after 43G |
 |---|---|
-| Proof | [Sharp upper bound](OpticalStates/repeatline-proof.md) on the mixed coefficient follows from positivity of a repeated excitation. All intermediate strengths occur. |
-| Simplicity | The correlation and the exclusion share a parameter. An action quantum is still an input. |
-| Measurable distinction | [Repeat test](OpticalStates/repeatline-check.md) compares specified spin and boson preparations. Ordinary quantum mechanics gives both answers. |
+| Proof | [Closure proof](OpticalStates/maxpair-proof.md) forces a level-one spin current at maximal strength with the budget through four insertions. |
+| Simplicity | At a maximum a projection uses the whole available length. Away from it higher moments can differ. |
+| Measurable distinction | [Third attempt](OpticalStates/maxpair-check.md) distinguishes two fourth-order matches. Both are conventional quantum models. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The strongest order sensitivity excludes a specific repetition. Changing the profile can restore it.
+**Current limit.** The endpoint proof uses a longer-word assumption. Finite precision does not establish saturation.
 
 ## Progress
 
@@ -472,8 +472,9 @@
 | [43D](OpticalStates/mixedprobe.md) | Can one mixed probe certify joint Gaussian behavior? | One exact weak-response coefficient per pair suffices under the line hypotheses. The shape is the harmonic cost of the product. A finite angle can hide coupling. |
 | [43E](OpticalStates/separated.md) | Can separated readings reveal order dependence? | Yes. With positive weights the connected correlation between squares measures the mixed coefficient. Its size can be very small. |
 | [43F](OpticalStates/repeatline.md) | How large can the mixed response be? | A repeated circular excitation gives a sharp bound. Every intermediate strength occurs. Maximal strength excludes repetition for one special profile. |
-| [43G](#from-a-wave-to-a-detector-record) | Does maximal response determine the whole current algebra? | Next |
-| [43H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [43G](OpticalStates/maxpair.md) | Does maximal response determine the whole current algebra? | Yes with the energy budget through four insertions. At lesser strength identical fourth moments can conceal different sixth moments. |
+| [43H](#from-a-wave-to-a-detector-record) | Can the extra energy assumption be removed? | Next |
+| [43I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1938,7 +1939,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 43F.** One parameter organizes two phenomena. Exclusion is profile dependent and the measurement still has to be supplied.
 
-**Next assignment, 43G.** Screen whether equality forces the entire level-one spin current algebra. Test the same energy inequality on longer words, keep track of the shortest domain needed, and try to refute uniqueness near the upper limit.
+**Four hundred and second decision, 30 December 2026.** [43G](OpticalStates/maxpair.md) forces the level-one spin algebra at saturation under a longer-word energy bound.
+
+**Simplicity check after 43G.** A fixed projection exhausts the norm bound at the endpoint. Its proof uses a stronger energy premise.
+
+**Next assignment, 43H.** Screen whether positive energy and a central commutator for each measured component automatically bound longer products, without an extra energy budget. Test shrinking frequency bands and possible zero-frequency terms before extending the closure result.
 
 ## Define what light could minimize
 
@@ -2945,6 +2950,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[43E · Two separated readings reveal a coupling](OpticalStates/separated.md)** The mixed coefficient can be read from two disjoint intervals with positive weights. A conventional spin model gives .00827 excess in a normalized fourth moment.
 
 **[43F · One pulse cannot be applied twice at the ceiling](OpticalStates/repeatline.md)** The same mixed coefficient controls a time-separated correlation and exclusion of a repeated excitation. A different shape allows repeats.
+
+**[43G · At the ceiling the two controls force a third](OpticalStates/maxpair.md)** At maximal coupling the two fields generate a spin current under the four-insertion budget. Two models below it match fourth moments and split at sixth order.
 
 ## Decide what survives
 
