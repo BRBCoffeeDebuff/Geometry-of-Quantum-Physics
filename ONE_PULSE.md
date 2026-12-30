@@ -2869,6 +2869,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Why turn one arm backwards?](OpticalStates/steporder.md) · An interference check and ordered pairs in both directions suffice on the prepared wave. Forward pairs alone miss a device with 35% error.
 
+## 644. Can the dial miss a faster wave?
+
+[Can the dial miss a faster wave?](OpticalStates/randomdial.md) · Two averaged checks fix three arms at all times on one input under the law of equal time increments. A smooth change of drive defeats the inference.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

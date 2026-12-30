@@ -533,7 +533,8 @@ def main():
                        "oneorder.py", "oneorder_plot.py",
                        "allstates.py", "allstates_plot.py",
                        "smallturns.py", "smallturns_plot.py",
-                       "steporder.py", "steporder_plot.py"):
+                       "steporder.py", "steporder_plot.py",
+                       "randomdial.py", "randomdial_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

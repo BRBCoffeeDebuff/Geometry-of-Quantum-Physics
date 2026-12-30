@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 55Q.** Screen random time comparisons with a signed phase reference. Test whether phase steps between sampled settings can be inferred without a spectral ceiling.
+**Current assignment — Note 55R.** Screen a randomized final mark using opposite phases at unknown starting points. Try to remove the law of equal time increments and test a discrete dial directly.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 55P](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 55Q](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Does one flash mean all the light arrived there?](OpticalStates/what-one-lamp-means.md) A common surface cost selects whole delivery under a calibrated rotation law. Two meters at the minimum still give 25% and 75% on the same half input. [Replay Notes 55A–55J](OpticalStates/README.md#replay).
 
@@ -64,14 +64,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 55P |
+| Criterion | Assessment after 55Q |
 |---|---|
-| Proof | [Derivation](OpticalStates/steporder-proof.md) and boundary of validity. |
-| Simplicity | No commutation premise remains. The price is reversible steps, a trusted reference and costly precision. |
-| Measurable distinction | [Tests](OpticalStates/steporder-check.md) and [results](OpticalStates/steporder-data.csv). |
+| Proof | [Derivation](OpticalStates/randomdial-proof.md) and boundary of validity. |
+| Simplicity | The clock law and a trusted orientation replace a frequency bound. The true times must cover a continuous interval. |
+| Measurable distinction | [Tests](OpticalStates/randomdial-check.md) and [results](OpticalStates/randomdial-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** No continuous generator, universal record or action scale follows.
+**Current limit.** The reference supplies a phase rate. No absolute action, source or outcome law follows.
 
 ## Progress
 
@@ -850,8 +850,9 @@
 | [55N](OpticalStates/allstates.md) | How broad must a common budget be for interacting controls? | A uniform bound on all accessible states recovers the single signed response even when the controls interact. A five-dimensional reader passes all words with average cost under one and fails the count 37% of the time. |
 | [55O](OpticalStates/smallturns.md) | Can small finite rotations certify the number of later marks? | A multiple-mark check and a destructive interference test on one step bound wrong counts after three steps. Sevenfold phase rates pass identically and disagree between steps. |
 | [55P](OpticalStates/steporder.md) | Can two short marks certify three long ones when the steps interact? | An interference check and ordered pairs in both directions suffice on the prepared wave. Forward pairs alone miss a device with 35% error. |
-| [55Q](#from-a-wave-to-a-detector-record) | Can a continuous random clock close the gap between the tested steps? | Next |
-| [55R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [55Q](OpticalStates/randomdial.md) | Can a random clock determine the motion between ticks? | Two averaged checks fix three arms at all times on one input under the law of equal time increments. A smooth change of drive defeats the inference. |
+| [55R](#from-a-wave-to-a-detector-record) | Can random starting points replace the constant-rate law? | Next |
+| [55S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3642,7 +3643,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 55P.** No commutation premise remains. The price is reversible steps, a trusted reference and costly precision.
 
-**Next assignment, 55Q.** Screen random time comparisons with a signed phase reference. Test whether phase steps between sampled settings can be inferred without a spectral ceiling.
+**Seven hundred and twenty-fourth decision, 30 December 2026.** [55Q](OpticalStates/randomdial.md) uses independent times and an interference reference to prove a fixed-duration estimate with no spectral ceiling, and records why a finite dial fails.
+
+**Simplicity check after 55Q.** The clock law and a trusted orientation replace a frequency bound. The true times must cover a continuous interval.
+
+**Next assignment, 55R.** Screen a randomized final mark using opposite phases at unknown starting points. Try to remove the law of equal time increments and test a discrete dial directly.
 
 ## Define what light could minimize
 
@@ -5293,6 +5298,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[55O · Two shorter tests](OpticalStates/smallturns.md)** A multiple-mark check and a destructive interference test on one step bound wrong counts after three steps. Sevenfold phase rates pass identically and disagree between steps.
 
 **[55P · Why turn one arm backwards?](OpticalStates/steporder.md)** An interference check and ordered pairs in both directions suffice on the prepared wave. Forward pairs alone miss a device with 35% error.
+
+**[55Q · Can the dial miss a faster wave?](OpticalStates/randomdial.md)** Two averaged checks fix three arms at all times on one input under the law of equal time increments. A smooth change of drive defeats the inference.
 
 ## Decide what survives
 
