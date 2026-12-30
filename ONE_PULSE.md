@@ -1529,6 +1529,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [How much Gaussian noise would help?](OpticalStates/noisefloor.md) · A single window isolates the energy cost that the abstract measurement rules leave out.
 
+## 309. Two sources with identical single-frequency readings
+
+[Two sources with identical single-frequency readings](OpticalStates/bandpairs.md) · Sharing one drawing across frequencies has a measurable effect, with a conventional explanation.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

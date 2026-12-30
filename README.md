@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [How much Gaussian noise would help?](OpticalStates/noisefloor.md) An entire vacuum contribution works for the abstract measurement rules. The predicted scale invariance costs too much energy at small scales.
+**Current finding** · [Two sources with identical single-frequency readings](OpticalStates/bandpairs.md) Shared time pairs and independent pairs give distinct two-frequency readings even with every one-frequency test fixed. Both have standard optical realizations.
 
 [Can the same surface describe a light pulse and an empty channel?](OpticalStates/surface-and-vacuum.md) follows a missing sign to a test that rules out independent random jumps on the surface and to a different law that passes it.
 
@@ -227,6 +227,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [42Q · Does a second mathematical field imply twice the measured heat?](OpticalStates/heatports.md) | Only with two equilibrated open contacts and the assumed energy law. Current-only instruments are exactly blind to the extra uncoupled field. |
 | [42R · Can a canonical quantum field give the paired law on all linear readings?](OpticalStates/pairweyl.md) | No at any nonzero commutator scale for a fixed positive jump. Two finite smearing functions give a bounded uncertainty violation. |
 | [42S · Can Gaussian noise make the paired law a quantum field state?](OpticalStates/noisefloor.md) | At unit commutator scale, .445139 vacuum variances are necessary and one suffices abstractly. Every fixed positive jump fails local normality. |
+| [42T · How much power would the paired law cost in one frequency band?](OpticalStates/bandpairs.md) | A band from zero to 10 GHz costs 16.57 fW with the vacuum supplied. Two frequencies carry excess correlations even at identical marginal laws. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
