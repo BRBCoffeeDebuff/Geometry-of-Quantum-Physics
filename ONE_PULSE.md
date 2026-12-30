@@ -2641,6 +2641,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [When the light forgets a loop](OpticalStates/closedmixer.md) · A travelling pulse can see a loop with an identity endpoint. A stored wave can return perfectly for every optical input while a separate bit remembers the loop.
 
+## 587. The price of a pinned switch
+
+[The price of a pinned switch](OpticalStates/cheaploop.md) · A single endpoint permits a vanishing surface price for any fixed redirection below unity. A finite speed limit restores a lower bound governed asymptotically by the turning angle.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [When the light forgets a loop](OpticalStates/closedmixer.md) A travelling pulse can see a loop with an identity endpoint. A stored wave can return perfectly for every optical input while a separate bit remembers the loop.
+**Current finding** · [The price of a pinned switch](OpticalStates/cheaploop.md) A single endpoint permits a vanishing surface price for any fixed redirection below unity. A finite speed limit restores a lower bound governed asymptotically by the turning angle.
 
 [Does a detector rate reveal how light travelled?](OpticalStates/what-one-port-knows.md) Keeping one detector isolated while mixing the other outputs already constrains the probabilities. Different whole waves still give identical path records. [Replay Notes 53A–53J](OpticalStates/README.md#replay).
 
@@ -563,6 +563,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [53I · What do two calibrations and an isolated port already predict?](OpticalStates/isolatedport.md) | A known Gleason argument extends to ordered outputs with fixed biases. Two calibration settings give a sharp square-root error bound under exact isolation. |
 | [53J · What if an isolated output can drift a little?](OpticalStates/almostalone.md) | Averaging three kinds of frames gives a uniform probability bound with calibration errors and misses. An arbitrarily small average drift can hide a 50-point error. |
 | [53K · Does a closed mixer loop leave the record unchanged?](OpticalStates/closedmixer.md) | A travelling pulse can see a loop with an identity endpoint. A stored wave can return perfectly for every optical input while a separate bit remembers the loop. |
+| [53L · How expensive is a large deflection with the switch fixed at one instant?](OpticalStates/cheaploop.md) | A single endpoint permits a vanishing surface price for any fixed redirection below unity. A finite speed limit restores a lower bound governed asymptotically by the turning angle. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
