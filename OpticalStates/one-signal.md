@@ -2,7 +2,7 @@
 
 [What can two counters learn from a wave?](local-light.md) · [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 45W in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 45X in brief.
 
 [Why a dark port can tell us more than a bright one](darkness-and-clicks.md) traces how cancellation constrains single counts, why coincidences need a second argument and what the boundary must explain.
 
@@ -828,6 +828,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## A record with an invisible extra answer
 
 [See the calculation](branchreturn.md). Reading a group of paths and then testing return reveals whether the group kept its internal coherence. Repeating the group label alone misses this.
+
+## One setting can expose an impossible return
+
+[See the calculation](onesign.md). Dimming one path after a sign reversal gives a direct test of the response assumed for an ideal reversible record.
 
 ## Take stock
 

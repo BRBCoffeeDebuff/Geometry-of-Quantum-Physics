@@ -1857,6 +1857,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A record with an invisible extra answer](OpticalStates/branchreturn.md) · Reading a group of paths and then testing return reveals whether the group kept its internal coherence. Repeating the group label alone misses this.
 
+## 391. One setting can expose an impossible return
+
+[One setting can expose an impossible return](OpticalStates/onesign.md) · Dimming one path after a sign reversal gives a direct test of the response assumed for an ideal reversible record.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

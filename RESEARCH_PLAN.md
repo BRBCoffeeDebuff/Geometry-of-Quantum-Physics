@@ -2,24 +2,24 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 45X.** Screen whether signed attenuation of the two record alternatives, reciprocity and positivity suffice for the probability bound without a full Euclidean return space or preserved purity. Check the relation to order derivations, two-slit interference and operational filters. Find the premise that disallows the 45W counterexamples.
+**Current assignment — Note 45Y.** Screen whether successive filters with opposite attenuation can explain the square root in the interference law. Separate symmetry under exchanging arms from the absence of an extra phase. Check sequential product and filter reconstruction results first.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 45W](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 45X](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What can two counters learn from a wave?](OpticalStates/local-light.md) compares separable input waves, shared detector memories and a split photon. [Reproduce Notes 45K–45Q](OpticalStates/README.md#replay).
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 45W |
+| Criterion | Assessment after 45X |
 |---|---|
-| Proof | [Orthogonal record filters](OpticalStates/branchreturn-proof.md) with pure branches imply the probability bound. Three counterexamples isolate the hypotheses. |
-| Simplicity | Trying to undo a preparation tests a hidden assumption of the wave comparison. The abstract geometry still contains strong postulates. |
-| Measurable distinction | [Three-path experiment](OpticalStates/branchreturn-check.md) changes the ideal return probability from .68 to .36 without changing the displayed groups. Ordinary interference predicts it. |
+| Proof | [One signed filter](OpticalStates/onesign-proof.md) bounds a counting score under weaker scalar assumptions. Two repeatable models fail positivity. |
+| Simplicity | The dimmer reveals exactly which operation rules out two alternative models. It remains an extra postulate. |
+| Measurable distinction | [Four-route decision](OpticalStates/onesign-check.md) uses 16,000 launches in a proposed comparison. The filter premise on a reversible record needs independent justification. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** No general derivation yet of the metric, the record filters, a unit of action or the final individual outcome from the time geometry.
+**Current limit.** The time geometry has yet to explain this response law, the action unit or one permanent outcome.
 
 ## Progress
 
@@ -545,8 +545,9 @@
 | [45U](OpticalStates/onewatch.md) | Can one trusted on/off measurement remove the mean budget? | Yes with a calibrated response envelope. A fourth route and two independent phase controls suffice without a brightness budget. |
 | [45V](OpticalStates/matchcost.md) | Can the distance itself specify a four-route comparison without phase randomization? | Yes. The matched difference costs 3 − 2√2 of the incoming action. It sets one monitor efficiency and bounds a joint record even with shared quantum memory. |
 | [45W](OpticalStates/branchreturn.md) | Can geometry of a reversible record explain the binary probability bound? | Orthogonal filters with pure branches suffice. Repeatability and reversible phase alone fail. A return check diagnoses lost information. |
-| [45X](#from-a-wave-to-a-detector-record) | Can one adjustable filter replace the assumed geometry of the whole state space? | Next |
-| [45Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [45X](OpticalStates/onesign.md) | Can one adjustable filter replace the assumed geometry of the whole state space? | Positivity at one setting gives a weaker counting test. Two repeatable models would need negative returns. |
+| [45Y](#from-a-wave-to-a-detector-record) | Why should a reversible filter dim interference by the square root of its power transmission? | Next |
+| [45Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2296,7 +2297,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 45W.** Pythagoras displays the role of preserved purity, at the price of assuming an inner product for states, ideal filters and return tests. Conventional measurement theory supplies these directly.
 
-**Next assignment, 45X.** Screen whether signed attenuation of the two record alternatives, reciprocity and positivity suffice for the probability bound without a full Euclidean return space or preserved purity. Check the relation to order derivations, two-slit interference and operational filters. Find the premise that disallows the 45W counterexamples.
+**Four hundred and seventy-first decision, 30 December 2026.** [45X](OpticalStates/onesign.md) bounds a four-route score from one reversible signed attenuation law and isolates its failure in two earlier models.
+
+**Simplicity check after 45X.** One return law dispenses with the global state geometry for this counting test. Conventional quantum theory already supplies that law, and its stronger test needs fewer shots.
+
+**Next assignment, 45Y.** Screen whether successive filters with opposite attenuation can explain the square root in the interference law. Separate symmetry under exchanging arms from the absence of an extra phase. Check sequential product and filter reconstruction results first.
 
 ## Define what light could minimize
 
@@ -3441,6 +3446,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[45V · Can the drawing tell us how to set a detector?](OpticalStates/matchcost.md)** The squared distance between the hypothetical pair of full waves and the actual pair of half waves sets a monitor efficiency of 3 − 2√2. Neither phase control nor brightness estimation is needed.
 
 **[45W · A record with an invisible extra answer](OpticalStates/branchreturn.md)** Two lamps can preserve their statistics while a hidden path label reduces the chance of a return. Test the lengths of the two record branches separately.
+
+**[45X · One setting can expose an impossible return](OpticalStates/onesign.md)** A half-turn followed by dimming tests two competing explanations of repeatable records. It gives a weaker test without a geometry for every state.
 
 ## Decide what survives
 
