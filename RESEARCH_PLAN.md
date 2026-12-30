@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 49C.** Screen optimal phase distribution, planar separability and cloning tradeoffs. Find the greatest single-receiver contrast a physical distribution of one phase can preserve while every pair of receivers still has an independent planar description. Count the physical carrier and energy requirements.
+**Current assignment — Note 49D.** Screen fully separable phase cloning, circle moment bounds and finite broadcasting. Optimize the contrast under one independent-arrow law for every receiver together, and test whether the bound is physically attainable for arbitrary receiver number.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 49B](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 49C](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What changes when we keep the time of arrival?](OpticalStates/what-the-clock-keeps.md) links the minimum over a light history to a list of angles that explains every beam total and fails on a timed pair. [Replay Notes 48S–48Z](OpticalStates/README.md#replay).
 
@@ -30,14 +30,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 49B |
+| Criterion | Assessment after 49C |
 |---|---|
-| Proof | [Two receivers](OpticalStates/thirdreader-proof.md) force disjoint hidden instructions for mixtures that agree under every physical channel of one input. Arbitrary reuse fails. |
-| Simplicity | The 45° picture accounts for all planar two-receiver readings. The full quantum state also describes imbalance and the effect of another receiver. |
-| Measurable distinction | [Three-output test](OpticalStates/thirdreader-check.md) predicts .540 versus at most .405 for independent arrows at .90 efficiency. A standard correlation bound explains the difference. |
+| Proof | [Three-receiver optimum](OpticalStates/phaseprice-proof.md) gives a sharp 5/8 contrast with pairwise planar rules, attained with separable pair states. |
+| Simplicity | The pair picture succeeds on all pairs and fails on their parent state. The shortest proof uses a four-qubit operator. |
+| Measurable distinction | [Matched single-receiver test](OpticalStates/phaseprice-check.md) gives .5625 versus .6000 at .90 efficiency, conditional on one qubit and no leaked preparation label. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The hidden arrows are a restricted description of a measurement. The extra carriers, phase control and independent quantum of action still have to be supplied.
+**Current limit.** A single-qubit channel with additional carriers was assumed. No fundamental new dynamics or unit of action follows.
 
 ## Progress
 
@@ -646,8 +646,9 @@
 | [48Z](OpticalStates/twoangles.md) | Can every pair be routed by angles below the observed harmonic threshold? | Four choices per real component reproduce all pair records through overlap 1/√2. A rule preserving all source mixtures including single photons reaches only 1/2. |
 | [49A](OpticalStates/sixways.md) | How many ways of preparing the same light must the arrows respect? | Five mixtures of six phases give an exact trade between two hidden differences and the largest fringe. A 65% fringe with identical opposite mixtures requires at least 27.11% variation between the triples. |
 | [49B](OpticalStates/thirdreader.md) | Can a second receiver read the hidden difference? | One fixed channel preserves all five equivalent recipes. Two planar records force a common 45° arrow. Unrestricted reuse on a third receiver contradicts that equivalence. |
-| [49C](#from-a-wave-to-a-detector-record) | What is the price of distributing a phase without detectable pair correlations beyond the arrow model? | Next |
-| [49D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [49C](OpticalStates/phaseprice.md) | What is the price of distributing a phase without detectable pair correlations beyond the arrow model? | Three receivers retain up to 5/8 contrast if all pairs fit. The unrestricted quantum limit is 2/3. The best pair construction still fails on the triple. |
+| [49D](#from-a-wave-to-a-detector-record) | How much phase can be distributed if all the readers must fit together? | Next |
+| [49E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2738,7 +2739,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 49B.** One bit and a 45° turn explain the planar two-output measurements for a chosen phase. A third copy of that instruction would make the preparation recipe readable. The quantum channel needs no such copying rule.
 
-**Next assignment, 49C.** Screen optimal phase distribution, planar separability and cloning tradeoffs. Find the greatest single-receiver contrast a physical distribution of one phase can preserve while every pair of receivers still has an independent planar description. Count the physical carrier and energy requirements.
+**Five hundred and fifty-fourth decision, 30 December 2026.** [49C](OpticalStates/phaseprice.md) optimizes the phase score at fixed pair restriction without assuming symmetry, and attains the optimum with separable two-qubit marginals.
+
+**Simplicity check after 49C.** The dot product gives an operational restriction on the pairs. A quantum channel and extra carriers are still needed to attain the bound and predict the triple.
+
+**Next assignment, 49D.** Screen fully separable phase cloning, circle moment bounds and finite broadcasting. Optimize the contrast under one independent-arrow law for every receiver together, and test whether the bound is physically attainable for arbitrary receiver number.
 
 ## Define what light could minimize
 
@@ -4049,6 +4054,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[49A · Five ways to reach the same center](OpticalStates/sixways.md)** With six source phases the same mixed light has five recipes. Allowing two kinds of hidden differences changes the arrow model’s limit.
 
 **[49B · A third reader changes the explanation](OpticalStates/thirdreader.md)** A single input cannot reveal the mixture recipe. A freely copied hidden arrow would reveal it. A new preparation using the source label is a different experiment.
+
+**[49C · The price of keeping every pair simple](OpticalStates/phaseprice.md)** Three receivers can keep 62.5% contrast with every pair separable. Their triple correlation can still defeat the arrow rule.
 
 ## Decide what survives
 

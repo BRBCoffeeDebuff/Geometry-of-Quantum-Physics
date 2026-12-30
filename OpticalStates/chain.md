@@ -1,6 +1,6 @@
 # What the clock explains and what the detector adds
 
-[What changes when we keep the time of arrival?](what-the-clock-keeps.md) · [From a shortest wave to a single count](from-a-push-to-a-count.md) · [What must a meter remember about a light pulse?](what-a-meter-remembers.md) · [When can a wave give a definite answer?](when-a-wave-decides.md) · [What can light remember about a path?](what-light-records.md) · [Can a clock check that light deposited a whole unit?](what-a-clock-weighs.md) · [What can returning light tell us about the inside of a detector?](inside-the-meter.md) · [How much of a quantum state can a surface reveal?](from-silence.md) · [Where the geometry of a light pulse works and where it breaks](square-and-record.md) · [What can two counters learn from a wave?](local-light.md) · [Short guide through 49B](one-signal.md) · [Project index](../README.md) · [The distance picture](route.md) · [Proofs, data and code](README.md) · [Live research plan](../RESEARCH_PLAN.md)
+[What changes when we keep the time of arrival?](what-the-clock-keeps.md) · [From a shortest wave to a single count](from-a-push-to-a-count.md) · [What must a meter remember about a light pulse?](what-a-meter-remembers.md) · [When can a wave give a definite answer?](when-a-wave-decides.md) · [What can light remember about a path?](what-light-records.md) · [Can a clock check that light deposited a whole unit?](what-a-clock-weighs.md) · [What can returning light tell us about the inside of a detector?](inside-the-meter.md) · [How much of a quantum state can a surface reveal?](from-silence.md) · [Where the geometry of a light pulse works and where it breaks](square-and-record.md) · [What can two counters learn from a wave?](local-light.md) · [Short guide through 49C](one-signal.md) · [Project index](../README.md) · [The distance picture](route.md) · [Proofs, data and code](README.md) · [Live research plan](../RESEARCH_PLAN.md)
 
 **We have a geometric comparison of light signals and a conditional reconstruction of optical quantum mechanics. We still lack a physical explanation of why one detector takes one fixed amount of action.** Follow one pulse from its wave shape to a pair of receivers.
 
@@ -612,6 +612,8 @@ The sheet picture helps quantify the missing information. Allow an edge weight o
 
 **[A third reader changes the explanation](thirdreader.md)** A single input cannot reveal the mixture recipe. A freely copied hidden arrow would reveal it. A new preparation using the source label is a different experiment.
 
+**[The price of keeping every pair simple](phaseprice.md)** Three receivers can keep 62.5% contrast with every pair separable. Their triple correlation can still defeat the arrow rule.
+
 ## The short route from a wave to two readings
 
 **First count the silences on complete pulses.** Suppose the direct reading has the same distribution as the sum of independent readings on equal pieces of the wave. Under repeated subdivision an ordinary pulse behaves statistically like a Poisson number of positive payments. There can be no payment, exactly one, or several. The amount of each payment might still vary.
@@ -718,4 +720,4 @@ The [two shortest arcs](during.md) concern waves obtained by starting a local ph
 2. The [classical routing model](../PhaseRouting/README.md) still permits rescaling and partial transfers at finite duration. The optical reconstruction uses additional statistical and composition assumptions. The pad test also needs a calibrated relation between phase shifts and energy.
 3. The account assumes there are definite records to compare. It leaves open how one stable record forms, how matter interacts and how propagation in spacetime arises.
 
-The [next investigation](../RESEARCH_PLAN.md) follows this question. What is the price of distributing a phase without detectable pair correlations beyond the arrow model?
+The [next investigation](../RESEARCH_PLAN.md) follows this question. How much phase can be distributed if all the readers must fit together?

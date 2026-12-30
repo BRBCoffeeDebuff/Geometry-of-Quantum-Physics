@@ -2189,6 +2189,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A third reader changes the explanation](OpticalStates/thirdreader.md) · The two-receiver arrow picture fits the planar readings exactly. Reusing its arrow at three receivers would let them read a recipe that is absent from the physical input.
 
+## 474. The price of keeping every pair simple
+
+[The price of keeping every pair simple](OpticalStates/phaseprice.md) · Keeping all pair states separable still permits 62.5% contrast. The full three-way record exposes a failure of the pair picture.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
