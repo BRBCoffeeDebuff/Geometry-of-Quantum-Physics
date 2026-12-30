@@ -2245,6 +2245,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Fixing impossible probabilities still leaves a problem](OpticalStates/tangentbox.md) · Changing the impossible entries is insufficient for readers whose sign changes only once. The artificial corner inequality is not a laboratory test.
 
+## 488. Allowing extra sign changes
+
+[Allowing extra sign changes](OpticalStates/extrasigns.md) · A small weight of multiple-switch responses allows a table that looked impossible under a one-switch rule.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
