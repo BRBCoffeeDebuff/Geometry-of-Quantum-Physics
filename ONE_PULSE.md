@@ -2669,6 +2669,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A light wave and its clock can tell time together](OpticalStates/commonclock.md) · One sharp input energy for each part suffices with joint access. A bound on entanglement survives if every off-sector incident is counted.
 
+## 594. Two pulses can keep a common record
+
+[Two pulses can keep a common record](OpticalStates/twopulse.md) · Exact purity ceilings for nine clock widths survive independent tests. Reusing a drive turns a 4.99% coincidence rate into zero with identical single-pulse states.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 53S.** Screen a comparison of two independent outputs without a timing reference. Test whether frequency populations and purity can sharply constrain the clock width and how a reused drive could fool the test.
+**Current assignment — Note 53T.** Screen the operational cost of detecting a common clock. Ask what observations can distinguish independent sources, a random common time origin and a coherent drive if no external phase is available.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 53R](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 53S](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Does a detector rate reveal how light travelled?](OpticalStates/what-one-port-knows.md) Keeping one detector isolated while mixing the other outputs already constrains the probabilities. Different whole waves still give identical path records. [Replay Notes 53A–53J](OpticalStates/README.md#replay).
 
@@ -52,14 +52,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 53R |
+| Criterion | Assessment after 53S |
 |---|---|
-| Proof | [Derivation](OpticalStates/commonclock-proof.md) and boundary of validity. |
-| Simplicity | Timing can reside in the relation alone. A switch and a meter sharing one system answer a different question from a meter examining the outgoing light. |
-| Measurable distinction | [Tests](OpticalStates/commonclock-check.md) and [results](OpticalStates/commonclock-data.csv). |
+| Proof | [Derivation](OpticalStates/twopulse-proof.md) and boundary of validity. |
+| Simplicity | For this spectrum, grouping neighboring colours suffices under independence. Correlations alone can erase the entire signal. |
+| Measurable distinction | [Tests](OpticalStates/twopulse-check.md) and [results](OpticalStates/twopulse-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The inference requires a trusted joint measurement. Neither the quantization premise nor a mechanism of definite outcomes follows.
+**Current limit.** This calculation uses quantum exchange and assumes calibrated sources. It explains neither the scale of action nor the occurrence of each count.
 
 ## Progress
 
@@ -788,8 +788,9 @@
 | [53P](OpticalStates/gateclock.md) | Can identical spectra hide different timing resources? | For one nine-tone target the exact spectrum and first time gate need three initially occupied clock levels with energy-dependent coupling. The usual uniform shift cannot match the gate at finite width. |
 | [53Q](OpticalStates/dualclock.md) | What is the cheapest clock for two gated readings? | The specified spectrum and two gated totals require exactly five consecutive coherent drive levels. A shaped time gate and a spectral score suffice for the exclusion. |
 | [53R](OpticalStates/commonclock.md) | What if the meter uses the same drive? | One sharp input energy for each part suffices with joint access. A bound on entanglement survives if every off-sector incident is counted. |
-| [53S](#from-a-wave-to-a-detector-record) | Can two pulses check the clock without access to the original drive? | Next |
-| [53T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [53S](OpticalStates/twopulse.md) | Can two outgoing pulses reveal the clock without a timed gate? | Exact purity ceilings for nine clock widths survive independent tests. Reusing a drive turns a 4.99% coincidence rate into zero with identical single-pulse states. |
+| [53T](#from-a-wave-to-a-detector-record) | Can any number of outputs reveal whether a shared phase was present before the first observed pulse? | Next |
+| [53U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3374,7 +3375,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 53R.** Timing can reside in the relation alone. A switch and a meter sharing one system answer a different question from a meter examining the outgoing light.
 
-**Next assignment, 53S.** Screen a comparison of two independent outputs without a timing reference. Test whether frequency populations and purity can sharply constrain the clock width and how a reused drive could fool the test.
+**Six hundred and seventy-fourth decision, 30 December 2026.** [53S](OpticalStates/twopulse.md) certifies all nine independent-copy limits for the chosen spectrum and gives a shared-drive counterexample.
+
+**Simplicity check after 53S.** For this spectrum, grouping neighboring colours suffices under independence. Correlations alone can erase the entire signal.
+
+**Next assignment, 53T.** Screen the operational cost of detecting a common clock. Ask what observations can distinguish independent sources, a random common time origin and a coherent drive if no external phase is available.
 
 ## Define what light could minimize
 
@@ -4925,6 +4930,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[53Q · Two timings reveal more of the clock](OpticalStates/dualclock.md)** The specified spectrum and two gated totals require exactly five consecutive coherent drive levels. A shaped time gate and a spectral score suffice for the exclusion.
 
 **[53R · A light wave and its clock can tell time together](OpticalStates/commonclock.md)** One sharp input energy for each part suffices with joint access. A bound on entanglement survives if every off-sector incident is counted.
+
+**[53S · Two pulses can keep a common record](OpticalStates/twopulse.md)** Exact purity ceilings for nine clock widths survive independent tests. Reusing a drive turns a 4.99% coincidence rate into zero with identical single-pulse states.
 
 ## Decide what survives
 
