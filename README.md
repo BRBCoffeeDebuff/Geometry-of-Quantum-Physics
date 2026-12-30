@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [How far four labels carry a wave](OpticalStates/freshphase.md) Ten independent turns of a twelve-position dial yield a sharp score of 0.27743 with four labels between stations. An ordinary wave scores 0.5. The devices can each use a different rule.
 
+[What has to pass from one part of a light path to the next?](OpticalStates/what-crosses-the-cut.md) A phase angle beats a small list of labels. Positive paths can explain a square and miss a dark port. [Replay Notes 53U–53Z](OpticalStates/README.md#replay).
+
 [Where does a light pulse keep time?](OpticalStates/what-the-switch-keeps.md) A surface measures how far a switch moves light in frequency. The same pulse can have a timing pattern only a joint reader can see. [Replay Notes 53K–53T](OpticalStates/README.md#replay).
 
 [Does a detector rate reveal how light travelled?](OpticalStates/what-one-port-knows.md) Keeping one detector isolated while mixing the other outputs already constrains the probabilities. Different whole waves still give identical path records. [Replay Notes 53A–53J](OpticalStates/README.md#replay).
