@@ -6,7 +6,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [What a small error still forces](OpticalStates/softloop.md) A quantitative overlap bound survives leakage. A sufficient mean error below 2.37 parts per million forces a higher speed than the perfect four-output minimum.
 
-[How much light does a reliable answer cost?](OpticalStates/a-semicircle-of-light.md) One disk with half its edge dark gives a sharp geometric minimum. Sending the clock inside the message changes the bound. [Replay Notes 51A–51H](OpticalStates/README.md#replay).
+[How much light does a reliable answer cost?](OpticalStates/a-semicircle-of-light.md) One disk with half its edge dark gives a sharp geometric minimum. Sending the clock inside the message changes the bound. [Replay Notes 51A–51K](OpticalStates/README.md#replay).
 
 [What can one photon answer?](OpticalStates/what-one-photon-answers.md) tests the distance between light histories against a different minimum over possible sign records. It separates a finite clock, an ideal clock and a definite count. [Replay Notes 50R–50Z](OpticalStates/README.md#replay).
 

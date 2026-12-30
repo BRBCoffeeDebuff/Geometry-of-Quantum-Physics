@@ -30,7 +30,7 @@ A wave is a useful probe. There can be other preparations that look very differe
 
 ## Replay
 
-The [51A–51H verifier](verify_semicircle.py) reproduced 26 tables and eight figures byte for byte in a disposable directory. [How much light does a reliable answer cost?](a-semicircle-of-light.md) explains the boundary minimum and the test of a source with one binary monitor.
+The [51A–51K verifier](verify_semicircle.py) reproduced 35 tables and eleven figures byte for byte in a disposable directory. [How much light does a reliable answer cost?](a-semicircle-of-light.md) explains the boundary minimum and the test of a source with one binary monitor.
 
 ~~~sh
 python3 -B OpticalStates/verify_semicircle.py

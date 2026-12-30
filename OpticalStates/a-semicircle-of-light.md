@@ -50,8 +50,18 @@ The [second design](oneblink.md) uses a single fixed on/off monitor on separate 
 * **Simplicity.** One boundary eigenfunction replaces a search over probes, instruments and partitions. Both approaches still require a phase orbit, a quantum norm and a rule converting amplitudes to probabilities. A degree-$k$ boundary has $2k+1$ complex coefficients, or $4k$ real coordinates after normalization and common phase. The conventional calculation has the same count. The ideal primary output is one accuracy per budget. A monitored experiment adds a click rate, calibrated phase error, detector efficiency and loss controls.
 * **Physical difference.** There is no discrepancy with standard quantum mechanics. The scale of a count, the mechanism producing one and the irreversible detector record are still missing. The interior is a mathematical harmonic extension of a boundary history. No result here requires extra spacetime, faster propagation or knowledge of a future choice.
 
+## What is left when we remove photons from the assumptions?
+
+Allow the source to program each angle directly. With [four lamps](raydial.md), the amplitudes can simply be the positive parts of cosine, sine and their negatives. The two endpoints of any line use different lamps. A single lamp label then answers the later question. This finite construction evades the finite harmonic obstruction by changing how the encoder works. Its angular variation includes infinitely many harmonics.
+
+The minimum mean squared change of the ray per radian is one. It would be one quarter with advance knowledge of the line. If there are only [three possible records](hexloop.md), disjoint supports force opposite probability vectors around a hexagon, raising the cost to $9/8$.
+
+![The hexagon of three visible records and a smaller loop with the same winding](hexloop.png)
+
+The smaller loop has the same winding and a lower cost. It also has errors. [An estimate for imperfect records](softloop.md) survives small overlaps but needs extremely low mean error to resolve the difference. Classical probabilities give exactly the same limits in square-root coordinates. These dimensionless costs constrain changes in distinguishability. They do not explain a universal action increment.
+
 ## Resume
 
-The next question is whether the least change of a **ray** under retiming can say anything about absolute action when no photon sectors are assumed. Check invariance under changing the common phase and compare the spread of the generator with its absolute mean. Keep the input action, the comparison clock and the detector record separate.
+The next comparison separates a physical time delay from a phase label set by a controller. Test whether a Hamiltonian bounded below can generate these dark intervals autonomously. Compare a two-sided generator and a switched source and charge any external controls. Keep the input action, the comparison clock and the detector record separate.
 
-Run `python3 -B OpticalStates/verify_semicircle.py` from the repository root in the [pinned environment](README.md#replay). It regenerated 26 tables and eight figures byte for byte in a disposable directory. Notes 51A–51H each link the original comparison, literature screen, source revision, proof, code, data and limitations.
+Run `python3 -B OpticalStates/verify_semicircle.py` from the repository root in the [pinned environment](README.md#replay). It regenerated 35 tables and eleven figures byte for byte in a disposable directory. Notes 51A–51K each link the original comparison, literature screen, source revision, proof, code, data and limitations.
