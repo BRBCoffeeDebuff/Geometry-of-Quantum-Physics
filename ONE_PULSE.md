@@ -2725,6 +2725,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The same reset, different deposits](OpticalStates/blankprice.md) · Two energy-conserving controllers clear the same record at the same minimum control length. One pays one step every time. The other pays zero or two, with the same mean.
 
+## 608. What silence costs a transmitted qubit
+
+[What silence costs a transmitted qubit](OpticalStates/solelight.md) · With sharp source energy and light as the only recoverable output, perfect qubit transfer excludes vacuum. Two modes and minimum mean then give one photon. A coherent source can approach perfect recovery with 50% vacuum.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
