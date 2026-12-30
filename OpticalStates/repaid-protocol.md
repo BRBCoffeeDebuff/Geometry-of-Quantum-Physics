@@ -36,3 +36,15 @@ Compare the end result with ordinary one-photon transport and [the two-gap famil
 15 site:arxiv.org strict exact catalysis energy conserving quantum channels unitary minimal energy payment quantum information shared resource reference state exact return entanglement coherence catalysis no-go support
 16 site:arxiv.org one-shot fixed length exact communication catalytic qubit quantum communication shared entanglement quantum feedback channels catalytic quantum resources noiseless quantum state capacity
 ~~~
+
+### Added precision question before numerical tests
+
+How much joint return error is necessary to accompany an empty receipt? Check a rank constraint inside the lowest receiver energy sector. Use the established largest-weight overlap bound [Bavaresco et al., Eq. (5)](https://arxiv.org/pdf/1709.07344#page=3), [published](https://doi.org/10.1038/s41567-018-0203-z). Test random subspaces and an attaining geometric control separately from physical protocols. The rank bound alone need not be attainable by a conserving protocol.
+
+~~~text
+17 site:arxiv.org entanglement fidelity Schmidt rank largest coefficients overlap arbitrary target pure state approximate catalysis embezzling optimal bound subspace Ky Fan Schmidt vector
+18 site:arxiv.org robust Schmidt number witness fidelity arbitrary pure state sum of largest coefficients quantum dimensionality certification entanglement fidelity
+19 site:arxiv.org approximate catalytic quantum communication rank bound entanglement consumption Schmidt probability subspace fidelity energy conservation local reference frame
+20 site:arxiv.org Bavaresco measurements certify entanglement high dimensions fidelity bound d largest Schmidt coefficients two bases target state
+21 site:arxiv.org k Schmidt witness maximal overlap rank k target state sum of k largest squared Schmidt coefficients fidelity Otfried Guhne
+~~~
