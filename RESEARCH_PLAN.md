@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 53H.** Screen additivity of two disjoint changes on arbitrary representations, dropping the empty-path ray hypothesis and the distance minimum.
+**Current assignment — Note 53I.** Screen whether isolation of each output alone already fixes all path probabilities. Allow different readers and determinant-one controls only.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 53G](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 53H](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Can geometry explain why a single path carries one unit?](OpticalStates/what-marks-a-path.md) A reliable path mark and one budget for every mixer select one signed phase unit. Averaging costs instead can select a different wave. The physical action scale and the occurrence of a record are open. [Replay Notes 52O–52Z](OpticalStates/README.md#replay).
 
@@ -50,14 +50,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 53G |
+| Criterion | Assessment after 53H |
 |---|---|
-| Proof | [Derivation](OpticalStates/whichbypass-proof.md) and boundary of validity. |
-| Simplicity | Adding ordinary paths costs no new reader and yields no new distinction. Additivity of the vector changes is a stronger physical hypothesis. |
-| Measurable distinction | [Tests](OpticalStates/whichbypass-check.md) and [results](OpticalStates/whichbypass-data.csv). |
+| Proof | [Derivation](OpticalStates/disjoint-proof.md) and boundary of validity. |
+| Simplicity | Disjoint changes give a short exact criterion and a longer sharp bound. The whole-wave comparison requires an external control. |
+| Measurable distinction | [Tests](OpticalStates/disjoint-check.md) and [results](OpticalStates/disjoint-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Whole-history superposition and readout need independent justification. A pair of sign reversals can miss every odd degree.
+**Current limit.** The four-path test assumes a shared phase convention. Commuting local controls need not give additive changes, and no action scale follows.
 
 ## Progress
 
@@ -775,8 +775,9 @@
 | [53E](OpticalStates/rankread.md) | Can a ranking and the minimum replace the quantum reader assumption? | Independent strings ordered against one reference force a common power. The geometric minimum and exhaustive labels select the square. A stationary memory breaks the inference. |
 | [53F](OpticalStates/idlepaths.md) | What if stirring unused paths leaves the marked ray alone? | Ray invariance on unused paths and an ordered record suffice without a minimum. Only whole forward and reverse tensor powers realize the complete overlaps. |
 | [53G](OpticalStates/whichbypass.md) | Does adding a path compare the complete waves? | More path mixers leave all signed powers indistinguishable. Separate control of four whole histories can test whether disjoint changes add. |
-| [53H](#from-a-wave-to-a-detector-record) | Can disjoint changes alone select the relative wave at any dimension from four onward? | Next |
-| [53I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [53H](OpticalStates/disjoint.md) | Can two independent changes replace the minimum? | Two disjoint quarter turns give a sharp bound on everything beyond a single signed wave and a scalar. Orthogonal calibration includes the scalar in the same bound. |
+| [53I](#from-a-wave-to-a-detector-record) | How much of the path law survives without a wave model or a ranking? | Next |
+| [53J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3316,7 +3317,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 53G.** Adding ordinary paths costs no new reader and yields no new distinction. Additivity of the vector changes is a stronger physical hypothesis.
 
-**Next assignment, 53H.** Screen additivity of two disjoint changes on arbitrary representations, dropping the empty-path ray hypothesis and the distance minimum.
+**Six hundred and sixty-third decision, 30 December 2026.** [53H](OpticalStates/disjoint.md) proves that additive changes can replace a minimum and identifies what separate control would actually test.
+
+**Simplicity check after 53H.** Disjoint changes give a short exact criterion and a longer sharp bound. The whole-wave comparison requires an external control.
+
+**Next assignment, 53I.** Screen whether isolation of each output alone already fixes all path probabilities. Allow different readers and determinant-one controls only.
 
 ## Define what light could minimize
 
@@ -4845,6 +4850,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[53F · The wave behind the path law](OpticalStates/idlepaths.md)** Ray invariance on unused paths and an ordered record suffice without a minimum. Only whole forward and reverse tensor powers realize the complete overlaps.
 
 **[53G · Two bypasses that can look the same](OpticalStates/whichbypass.md)** More path mixers leave all signed powers indistinguishable. Separate control of four whole histories can test whether disjoint changes add.
+
+**[53H · Two changes that simply add](OpticalStates/disjoint.md)** Two disjoint quarter turns give a sharp bound on everything beyond a single signed wave and a scalar. Orthogonal calibration includes the scalar in the same bound.
 
 ## Decide what survives
 

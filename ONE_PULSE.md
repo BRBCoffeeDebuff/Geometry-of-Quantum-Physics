@@ -2625,6 +2625,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Two bypasses that can look the same](OpticalStates/whichbypass.md) · More path mixers leave all signed powers indistinguishable. Separate control of four whole histories can test whether disjoint changes add.
 
+## 583. Two changes that simply add
+
+[Two changes that simply add](OpticalStates/disjoint.md) · Two disjoint quarter turns give a sharp bound on everything beyond a single signed wave and a scalar. Orthogonal calibration includes the scalar in the same bound.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
