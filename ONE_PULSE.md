@@ -2197,6 +2197,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The shortest wave and the phase we can share](OpticalStates/wholephase.md) · The same eight-point half-sine can represent a pulse or constrain seven receivers. Which physical quantities sit on its eight points matters.
 
+## 476. One dial, three signs and a quarter turn
+
+[One dial, three signs and a quarter turn](OpticalStates/twodials.md) · The ideal score is 17/16 where the arrows permit at most one. The rotated control hides that gap completely.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
