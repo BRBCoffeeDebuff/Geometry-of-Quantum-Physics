@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 45N in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 45O in brief.
 
 [Why a dark port can tell us more than a bright one](darkness-and-clicks.md) traces how cancellation constrains single counts, why coincidences need a second argument and what the boundary must explain.
 
@@ -792,6 +792,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## How sharp must two independent detectors be?
 
 [See the calculation](softturn.md). Independent local noise forces blanks or doubles while the response is changing. A known distribution of hidden shifts makes the tradeoff exact.
+
+## How losses can conceal a local imitation
+
+[See the calculation](darkpair.md). A smooth turn-on can have exactly zero response on a whole interval. Analytic turn-ons cannot do that unless they stay silent.
 
 ## Take stock
 

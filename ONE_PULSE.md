@@ -1821,6 +1821,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [How sharp must two independent detectors be?](OpticalStates/softturn.md) · Independent local noise forces blanks or doubles while the response is changing. A known distribution of hidden shifts makes the tradeoff exact.
 
+## 382. How losses can conceal a local imitation
+
+[How losses can conceal a local imitation](OpticalStates/darkpair.md) · A smooth turn-on can have exactly zero response on a whole interval. Analytic turn-ons cannot do that unless they stay silent.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
