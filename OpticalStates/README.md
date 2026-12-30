@@ -3069,7 +3069,7 @@ Run verify_circles.py per [Replay](#replay). Twenty-three tables and six figures
 
 ## 49U · Can one earlier classical measurement encode the unknown incident qubit?
 
-30 December 2026 UTC · [Source 9b958ef](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9b958ef4ba8fcf4cc1b6be41488ebf76e7e8c13c) · [Frozen comparison 212dccd](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/212dccd47e2f96fd102b45a6e646acbac3dc3a9f) · [Closest result and search log](sixrays-protocol.md) · [Finding, derivation and test](sixrays.md) · [Data](sixrays-data.csv) · [Solver](sixrays.py) · [Plot](sixrays_plot.py)
+30 December 2026 UTC · [Source 9b958ef](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9b958ef4ba8fcf4cc1b6be41488ebf76e7e8c13c) · [Frozen comparison 212dccd](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/212dccd47e2f96fd102b45a6e646acbac3dc3a9f) · [Closest result and search log](sixrays-protocol.md) · [Finding, derivation and test](sixrays.md) · [Data](sixrays-inputs.csv) · [Solver](sixrays.py) · [Plot](sixrays_plot.py)
 
 [Proof](sixrays-proof.md), [experiment](sixrays-check.md), [sharp bound](sixrays-bound.csv). Next test aligned settings.
 
