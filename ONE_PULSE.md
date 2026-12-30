@@ -2109,6 +2109,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The average energy split misses a phase](OpticalStates/latitude.md) · The same average can hide two different memory costs. Projecting an area through the actual initial split predicts the difference.
 
+## 454. One unit on average is a noisy payment
+
+[One unit on average is a noisy payment](OpticalStates/twopay.md) · Two settings make a geometric uncertainty unavoidable. The initially empty receiver still often gets nothing or several units.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
