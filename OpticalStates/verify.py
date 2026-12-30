@@ -281,7 +281,8 @@ def main():
                        "onewatch.py", "onewatch_plot.py",
                        "matchcost.py", "matchcost_plot.py",
                        "branchreturn.py", "branchreturn_plot.py",
-                       "onesign.py", "onesign_plot.py"):
+                       "onesign.py", "onesign_plot.py",
+                       "twodimmers.py", "twodimmers_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

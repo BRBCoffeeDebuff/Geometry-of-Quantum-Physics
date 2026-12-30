@@ -1861,6 +1861,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One setting can expose an impossible return](OpticalStates/onesign.md) · Dimming one path after a sign reversal gives a direct test of the response assumed for an ideal reversible record.
 
+## 392. Why the middle term fades at a different rate
+
+[Why the middle term fades at a different rate](OpticalStates/twodimmers.md) · The square root of transmission follows after two passes if pure preparations have unit length and a reciprocal dimmer can be undone up to loss. A single pass can hide a sign.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

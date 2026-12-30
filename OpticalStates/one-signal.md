@@ -2,7 +2,7 @@
 
 [What can two counters learn from a wave?](local-light.md) · [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 45X in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 45Y in brief.
 
 [Why a dark port can tell us more than a bright one](darkness-and-clicks.md) traces how cancellation constrains single counts, why coincidences need a second argument and what the boundary must explain.
 
@@ -832,6 +832,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## One setting can expose an impossible return
 
 [See the calculation](onesign.md). Dimming one path after a sign reversal gives a direct test of the response assumed for an ideal reversible record.
+
+## Why the middle term fades at a different rate
+
+[See the calculation](twodimmers.md). The square root of transmission follows after two passes if pure preparations have unit length and a reciprocal dimmer can be undone up to loss. A single pass can hide a sign.
 
 ## Take stock
 
