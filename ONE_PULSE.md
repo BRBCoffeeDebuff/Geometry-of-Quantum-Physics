@@ -2577,6 +2577,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [What a dark output saves](OpticalStates/darkclock.md) · Separate relative and common checks reach 97.6% projected power with 15,000 launches under tight calibration. A fresh-query channel bound explains the leading short-turn cost.
 
+## 571. Small turns on many paths
+
+[Small turns on many paths](OpticalStates/manypaths.md) · Stability against weak independent turns in growing arrays forces integer orders with a consistent first path. A direct full turn tests fixed deviations more efficiently.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

@@ -460,7 +460,8 @@ def main():
                        "spinread.py", "spinread_plot.py",
                        "clockwindow.py", "clockwindow_plot.py",
                        "shortclock.py", "shortclock_plot.py",
-                       "darkclock.py", "darkclock_plot.py"):
+                       "darkclock.py", "darkclock_plot.py",
+                       "manypaths.py", "manypaths_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))
