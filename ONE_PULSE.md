@@ -2473,6 +2473,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The value of one extra reading](OpticalStates/clockbits.md) · With m possible times, fewer than m records leave a fixed error floor. Exactly m give inverse-energy scaling. Even one more permits exponential improvement, with a strict rate penalty at each finite memory size.
 
+## 545. Equal bins and a better detector
+
+[Equal bins and a better detector](OpticalStates/anglebins.md) · Among single shift-covariant angles compressed to a finite record, equal bins are optimal. Every finite positive budget permits a strictly better direct measurement for the same number of outcomes.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
