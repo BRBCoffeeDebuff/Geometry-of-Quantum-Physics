@@ -2105,6 +2105,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [What changes when the push has to come from somewhere?](OpticalStates/finitering.md) · A broad uncertainty in how two modes share their energy can hide a large mean transfer.
 
+## 453. The average energy split misses a phase
+
+[The average energy split misses a phase](OpticalStates/latitude.md) · The same average can hide two different memory costs. Projecting an area through the actual initial split predicts the difference.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

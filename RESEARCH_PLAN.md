@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 48H.** Screen large-spin limits, approximate translations and state-dependent dimension bounds. Fix the initial fractional imbalance. Derive or break the area rule for asymptotic correction and test whether a mean imbalance is enough.
+**Current assignment — Note 48I.** Screen work definitions, coherent exchange, energy disturbance and transfer noise. Identify an accessible energy comparator without assuming that an initial number measurement is harmless. Check whether a geometric phase can force a definite payment in this mixer.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 48G](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 48H](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What must a meter remember about a light pulse?](OpticalStates/what-a-meter-remembers.md) links one minimum in time, a hidden record and the qubit that lets three paths interfere again. [Replay Notes 47U–48F](OpticalStates/README.md#replay).
 
@@ -26,14 +26,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 48G |
+| Criterion | Assessment after 48H |
 |---|---|
-| Proof | [Finite store](OpticalStates/finitering-proof.md) · Exact correction needs a full partner for generic mixers. Planar squeezing defeats a universal asymptotic memory cost. |
-| Simplicity | A sphere of occupation differences and relative phase explains why the starting energy balance matters. |
-| Measurable distinction | [Three excitations](OpticalStates/finitering-check.md) · Fewer than two misses in 137 starts challenge the calibrated two-level model. |
+| Proof | [Projected area](OpticalStates/latitude-proof.md) · The full limiting distribution of energy splits controls the best common recovery. The mean can fail. |
+| Simplicity | A projection connects two-mode rotation and one-oscillator geometry. Both descriptions use known quantum mechanics. |
+| Measurable distinction | [Order comparison](OpticalStates/latitude-check.md) · Two or more bright counts in eight starts challenge the all-store prediction with the stated calibration. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The two modes exchange energy but a number ladder and path-controlled mixing are supplied. An average increase does not establish an individual deposit.
+**Current limit.** Macroscopic energy fractions do not establish definite excitation counts. This is not an individual transfer law.
 
 ## Progress
 
@@ -621,8 +621,9 @@
 | [48E](OpticalStates/turnerase.md) | Can one erase histories in both quadratures when the lost field has just one mode? | Any pair can approach perfect recovery. Three alternatives with a half-turn rectangle have a two-thirds ceiling under one classical phase correction. |
 | [48F](OpticalStates/turnmemory.md) | How large a coherent memory is needed to erase three histories? | At a rational phase in turns, its denominator is the least message dimension for asymptotically perfect recovery. A finite test cannot identify an exact denominator. |
 | [48G](OpticalStates/finitering.md) | Does the area rule survive when a finite optical store supplies the kicks? | At finite total excitation, exact correction can require every possible occupation. Near equal sharing, phase adjustments alone can approach perfect return. |
-| [48H](#from-a-wave-to-a-detector-record) | Does a specified energy split determine which coherent message can repair the three histories? | Next |
-| [48I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [48H](OpticalStates/latitude.md) | Does a specified energy split determine which coherent message can repair the three histories? | The limiting area is weighted by the initial fractional imbalance. A 75/25 split needs four states where a tagged mixture with the same mean needs two. |
+| [48I](#from-a-wave-to-a-detector-record) | Can the order phase predict a definite transfer of energy between the two modes? | Next |
+| [48J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2627,7 +2628,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 48G.** Two optical modes replace an external kick, explaining the role of the initial energy split. The action ladder and controls remain assumptions.
 
-**Next assignment, 48H.** Screen large-spin limits, approximate translations and state-dependent dimension bounds. Fix the initial fractional imbalance. Derive or break the area rule for asymptotic correction and test whether a mean imbalance is enough.
+**Five hundred and thirty-third decision, 30 December 2026.** [48H](OpticalStates/latitude.md) reduces the limiting correction at any initial population law to the projected phase problem and refutes substitution of the mean split.
+
+**Simplicity check after 48H.** The local rectangle gives a single formula for the entire sphere. Its denominator refers to an asymptotic correction task.
+
+**Next assignment, 48I.** Screen work definitions, coherent exchange, energy disturbance and transfer noise. Identify an accessible energy comparator without assuming that an initial number measurement is harmless. Check whether a geometric phase can force a definite payment in this mixer.
 
 ## Define what light could minimize
 
@@ -3896,6 +3901,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[48F · One qubit changes the answer](OpticalStates/turnmemory.md)** At half a turn one qubit raises the possible return from two thirds to nearly one. The limiting dimension is the denominator of the phase fraction.
 
 **[48G · What changes when the push has to come from somewhere?](OpticalStates/finitering.md)** Exact correction can need every energy split. Near equal sharing one phase per path can approach perfect return, with an initial spread larger than the mean gain.
+
+**[48H · The average energy split misses a phase](OpticalStates/latitude.md)** At a specified imbalance the limiting area is the projected rectangle. Averaging the split first can give the wrong memory requirement.
 
 ## Decide what survives
 

@@ -1,0 +1,14 @@
+# Test the phase before inferring the memory
+
+[Reader](latitude.md) · [Theorem](latitude-proof.md) · [Comparison](latitude-protocol.md)
+
+With Python 3.12.14 and [pinned packages](README.md#replay), run `python3 -B latitude.py` and `python3 -B latitude_plot.py` here. [Code](latitude.py) uses the spin generators in [48G](finitering.py) and the separate magnetic cell in [48E](turnerase.py). [Plot](latitude_plot.py). Four tables and a figure reproduced byte for byte.
+
+* [Finite propagation](latitude-data.csv) starts all $N$ photons in the same single-particle superposition with real amplitudes $\sqrt{(1+z)/2},\sqrt{(1-z)/2}$. The number split is binomial, its fractional imbalance variance $(1-z^2)/N$. Apply both orders of the two spin rotations by sparse exponential action. Independently compute the overlap by acting on two-component amplitudes and raising that scalar to the $N$th power. Agreement within $10^{-7}$ including negative, irrational, and non-square controls. The three-way return labelled direct cancels just the macroscopic phase and uses no message. Its limit uses **vacuum** in the tangent plane, not the optimized ceiling.
+* [Order scan](latitude-scan.csv) approaches the local cosine curve for the primary controls. At $z=.5$ the bright probability is .60960 at 256 and .52699 at 4096. The limit .5 already misses the 256 result by over ten percentage points. The finite curve need not be even because the chosen superpositions have positive transverse spin. [Gaps](latitude-gap.csv) use a separate diagonalization on the magnetic cell to check the analytic gap. The bar chart denotes minimum coherent dimensions for limiting perfect return. It is not a list of finite-size fits.
+
+## One finite test
+
+Prepare the two modes with 256 excitations and the above calibrated amplitudes. Coherently control the two orders $UV,VU$ with a balanced ancillary path and recombine at zero reference phase. The bright probability equals $(1+\Re\langle VU\psi,UV\psi\rangle)/2$. This is an order test, independent of the optimized three-way experiment. Compare the $75/25$ preparation with an all-store control, or an account which substitutes the all-store result regardless of split. Use calibrated $a=b=\sqrt\pi$. Characterize total number, relative phase, splitting bias, path-dependent loss and control errors on separate starts. Count missing results in an absolute bias budget .005.
+
+In [eight independent starts](latitude-test.csv) at least two bright returns challenge the all-store prediction, fewer challenge the $75/25$ preparation. The nominal probabilities are .000280 and .60960 with worst endpoint risks .000765 and .00791 or less. These small sample sizes assume external calibration. This test cannot certify the asymptotic dimension law, which would need additional preparation constraints and finite-size bounds. No data were taken.
