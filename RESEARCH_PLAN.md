@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 43B.** Screen whether the mean-wave energy inequality alone can replace the short-distance and strong algebra conditions for a local current. Compare integrated mean power with excitation energy on a specified set of states, test gaps, gain errors and unattained equality, and locate the first physical calibration.
+**Current assignment — Note 43C.** Screen whether a shared energy budget and Gaussian noise in every constant polarization force independent fields. Check mixed currents, symmetry, joint probes and conventional comparators.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 43A](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 43B](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 43A |
+| Criterion | Assessment after 43B |
 |---|---|
-| Proof | [One-cut argument](OpticalStates/halfalgebra-proof.md) replaces a fourth-order short-distance bound by one on a variance when the opposite algebra acts on the field domains. |
-| Simplicity | Scale symmetry is recovered on just the needed states. The Hilbert space and local bounded operations are real additional structure. |
-| Measurable distinction | [Two sign probes](OpticalStates/halfalgebra-check.md) predict .419 versus .5 for independent marginals. The same numbers have a classical Gaussian explanation. |
+| Proof | [Energy argument](OpticalStates/meanpower-proof.md) derives one local current from a bound on mean signals in superpositions through two field insertions. |
+| Simplicity | Duration and frequency compensate under compression. Absolute gain still needs calibration. |
+| Measurable distinction | [Mean-wave test](OpticalStates/meanpower-check.md) catches excess gain. Coherent optics and classical aligned pulses agree. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Local quantum structure is still an input. A physical energy inequality may reduce the extra structure needed for this conclusion.
+**Current limit.** The one-field result assumes quantum states and positive energy. Independence of several components is open.
 
 ## Progress
 
@@ -467,8 +467,9 @@
 | [42Y](OpticalStates/echotail.md) | Can one pulse with an exactly finite response tail certify the smooth field? | Yes under discrete scaling, even with unknown compact instrument memory. No fixed nonzero precision suffices for the full triangular delay family. |
 | [42Z](OpticalStates/shortcomm.md) | Can locality and positive energy replace the Gaussian premise? | Yes for one chiral Wightman field with unique vacuum and one short-distance commutator bound. One exact doubling symmetry suffices for the bound. |
 | [43A](OpticalStates/halfalgebra.md) | Can one variance condition replace the fourth-order bound? | Yes if one cut has compatible bounded local operations. A half-line symmetry then scales the vacuum vectors for two successive fields. |
-| [43B](#from-a-wave-to-a-detector-record) | Does an energy budget force the free current? | Next |
-| [43C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [43B](OpticalStates/meanpower.md) | Does an energy budget force the free current? | Yes for one local field on a positive-energy vacuum, given the inequality on all superpositions up to two insertions. Absolute gain remains free. |
+| [43C](#from-a-wave-to-a-detector-record) | Does one power limit force independent polarizations? | Next |
+| [43D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1913,7 +1914,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 43A.** This exchanges one ultraviolet hypothesis for stronger operator locality. A simpler physical input may be a limit on how much energy a mean field can carry.
 
-**Next assignment, 43B.** Screen whether the mean-wave energy inequality alone can replace the short-distance and strong algebra conditions for a local current. Compare integrated mean power with excitation energy on a specified set of states, test gaps, gain errors and unattained equality, and locate the first physical calibration.
+**Three hundred and ninety-seventh decision, 30 December 2026.** [43B](OpticalStates/meanpower.md) derives the current law from the energy in a mean waveform on two-insertion superpositions.
+
+**Simplicity check after 43B.** A measurable energy inequality replaces a formal scale assumption. The class of preparations and quantum state space remain substantial inputs.
+
+**Next assignment, 43C.** Screen whether a shared energy budget and Gaussian noise in every constant polarization force independent fields. Check mixed currents, symmetry, joint probes and conventional comparators.
 
 ## Define what light could minimize
 
@@ -2910,6 +2915,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[42Z · A current can be forced to be Gaussian](OpticalStates/shortcomm.md)** The familiar single current follows from chiral locality, a unique positive-energy vacuum and a short-distance bound on one commutator. This still assumes a quantum field.
 
 **[43A · A variance condition can suffice at one cut](OpticalStates/halfalgebra.md)** A short-pulse variance bound forces Gaussian correlations if the field is compatible with bounded local operations on either side of one cut.
+
+**[43B · The average wave has an energy budget](OpticalStates/meanpower.md)** A bound on the energy of the mean signal yields the short-probe estimate for a single local quantum field.
 
 ## Decide what survives
 

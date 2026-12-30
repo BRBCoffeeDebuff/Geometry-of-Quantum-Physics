@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A variance condition can suffice at one cut](OpticalStates/halfalgebra.md) A short-pulse variance bound forces Gaussian correlations if the field is compatible with bounded local operations on either side of one cut.
+**Current finding** · [The average wave has an energy budget](OpticalStates/meanpower.md) A bound on the energy of the mean signal yields the short-probe estimate for a single local quantum field.
 
 [What can an empty channel tell us about the geometry of light?](OpticalStates/field-and-echo.md) explains how one geometric minimum can describe action and vacuum fluctuations, and why similar boundary costs can hide different physical responses.
 
@@ -237,6 +237,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [42Y · Can one pulse with an exactly finite response tail certify the smooth field?](OpticalStates/echotail.md) | Yes under discrete scaling, even with unknown compact instrument memory. No fixed nonzero precision suffices for the full triangular delay family. |
 | [42Z · Can locality and positive energy replace the Gaussian premise?](OpticalStates/shortcomm.md) | Yes for one chiral Wightman field with unique vacuum and one short-distance commutator bound. One exact doubling symmetry suffices for the bound. |
 | [43A · Can one variance condition replace the fourth-order bound?](OpticalStates/halfalgebra.md) | Yes if one cut has compatible bounded local operations. A half-line symmetry then scales the vacuum vectors for two successive fields. |
+| [43B · Does an energy budget force the free current?](OpticalStates/meanpower.md) | Yes for one local field on a positive-energy vacuum, given the inequality on all superpositions up to two insertions. Absolute gain remains free. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

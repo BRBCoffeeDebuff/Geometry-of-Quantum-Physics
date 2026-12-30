@@ -1561,6 +1561,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A variance condition can suffice at one cut](OpticalStates/halfalgebra.md) · A geometric change of scale comes from a cut, provided the field and opposite bounded operations are compatible.
 
+## 317. The average wave has an energy budget
+
+[The average wave has an energy budget](OpticalStates/meanpower.md) · Shorter probes reach higher frequencies. The available energy grows just fast enough to compensate for their shorter duration. The average wave can exhaust the budget or leave arbitrary slack.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
