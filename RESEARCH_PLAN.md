@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 51H.** Screen a single fixed binary monitor with no count resolution.
+**Current assignment — Note 51I.** Screen the least change of a ray per turn without assuming photon number or a preferred angular origin.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 51G](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 51H](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What can one photon answer?](OpticalStates/what-one-photon-answers.md) tests the distance between light histories against a different minimum over possible sign records. It separates a finite clock, an ideal clock and a definite count. [Replay Notes 50R–50Z](OpticalStates/README.md#replay).
 
@@ -42,14 +42,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 51G |
+| Criterion | Assessment after 51H |
 |---|---|
-| Proof | [Derivation](OpticalStates/countback-proof.md) and boundary of validity. |
-| Simplicity | The clipped budget protects against rare bright pulses. Extra counting hardware weakens the experimental case. |
-| Measurable distinction | [Tests](OpticalStates/countback-check.md) and [results](OpticalStates/countback-data.csv). |
+| Proof | [Derivation](OpticalStates/oneblink-proof.md) and boundary of validity. |
+| Simplicity | A binary statistic suffices when combined with the later question. The model still supplies photons and a phase generator. |
+| Measurable distinction | [Tests](OpticalStates/oneblink-check.md) and [results](OpticalStates/oneblink-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The proof assumes count sectors, trusted phase encoding, complete mode coverage and a calibrated response.
+**Current limit.** The forecast is highly sensitive to loss. It assumes phase control, full mode coverage and no side channel.
 
 ## Progress
 
@@ -715,8 +715,9 @@
 | [51E](OpticalStates/softprice.md) | What does a small probability of error buy? | One harmonic energy with a cost for the wrong half recovers the full external-clock optimum. With a fully counted clock the best low-budget advantage instead grows linearly with mean photons. |
 | [51F](OpticalStates/paidcurve.md) | Which mix of photons is best when the clock counts? | Mix adjacent counts. Through two mean photons the proof is independent. Above two, optimality over arbitrary decision sets uses a preliminary circle theorem. |
 | [51G](OpticalStates/countback.md) | Can a late decision certify an individual photon sector? | A clipped monitor and the delayed score can force substantial single-photon probability. A clean number-resolving monitor can also estimate it directly. |
-| [51H](#from-a-wave-to-a-detector-record) | Does a single blank or click reading make the sign experiment informative? | Next |
-| [51I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [51H](OpticalStates/oneblink.md) | Can one fixed binary monitor test the one-photon weight? | A 20% click rate fits pure singles or a vacuum and double mixture. A delayed phase score can separate them under a calibrated one-pass encoding. |
+| [51I](#from-a-wave-to-a-detector-record) | Can the boundary force a universal amount of action, or only a minimum rate of distinguishable change? | Next |
+| [51J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3042,7 +3043,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 51G.** The clipped budget protects against rare bright pulses. Extra counting hardware weakens the experimental case.
 
-**Next assignment, 51H.** Screen a single fixed binary monitor with no count resolution.
+**Six hundred and eleventh decision, 30 December 2026.** [51H](OpticalStates/oneblink.md) replaces a resolving monitor with one on/off statistic and retains the loss of power at lower efficiency.
+
+**Simplicity check after 51H.** A binary statistic suffices when combined with the later question. The model still supplies photons and a phase generator.
+
+**Next assignment, 51I.** Screen the least change of a ray per turn without assuming photon number or a preferred angular origin.
 
 ## Define what light could minimize
 
@@ -4467,6 +4472,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[51F · Paying for the whole pulse](OpticalStates/paidcurve.md)** Mix adjacent counts. Through two mean photons the proof is independent. Above two, optimality over arbitrary decision sets uses a preliminary circle theorem.
 
 **[51G · What a good score implies about counts](OpticalStates/countback.md)** A clipped monitor and the delayed score can force substantial single-photon probability. A clean number-resolving monitor can also estimate it directly.
+
+**[51H · One monitor and a late question](OpticalStates/oneblink.md)** A 20% click rate fits pure singles or a vacuum and double mixture. A delayed phase score can separate them under a calibrated one-pass encoding.
 
 ## Decide what survives
 

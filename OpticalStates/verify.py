@@ -420,7 +420,8 @@ def main():
                        "halfprice.py", "halfprice_plot.py",
                        "softprice.py", "softprice_plot.py",
                        "paidcurve.py", "paidcurve_plot.py",
-                       "countback.py", "countback_plot.py"):
+                       "countback.py", "countback_plot.py",
+                       "oneblink.py", "oneblink_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

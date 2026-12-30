@@ -2417,6 +2417,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [What a good score implies about counts](OpticalStates/countback.md) · A clipped monitor and the delayed score can force substantial single-photon probability. A clean number-resolving monitor can also estimate it directly.
 
+## 531. One monitor and a late question
+
+[One monitor and a late question](OpticalStates/oneblink.md) · A 20% click rate fits pure singles or a vacuum and double mixture. A delayed phase score can separate them under a calibrated one-pass encoding.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
