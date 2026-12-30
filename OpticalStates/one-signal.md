@@ -2,7 +2,7 @@
 
 [What can light remember about a path?](what-light-records.md) · [Can a clock check that light deposited a whole unit?](what-a-clock-weighs.md) · [What can returning light tell us about the inside of a detector?](inside-the-meter.md) · [How much of a quantum state can a surface reveal?](from-silence.md) · [Where the geometry of a light pulse works and where it breaks](square-and-record.md) · [What can two counters learn from a wave?](local-light.md) · [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 47Q in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 47R in brief.
 
 [Why a dark port can tell us more than a bright one](darkness-and-clicks.md) traces how cancellation constrains single counts, why coincidences need a second argument and what the boundary must explain.
 
@@ -1012,6 +1012,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## A wave shaped by the danger of a wrong reading
 
 [See the calculation](softmeter.md). The best shape changes with the meter noise. A wave designed for the wrong noise can lose to simple squeezing.
+
+## One dividing line suffices when we can choose the wave
+
+[See the calculation](oneline.md). A single dividing line suffices for a freely prepared meter. Three cuts can be much better for an imposed pair of peaks.
 
 ## Take stock
 

@@ -2041,6 +2041,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A wave shaped by the danger of a wrong reading](OpticalStates/softmeter.md) · The best shape changes with the meter noise. A wave designed for the wrong noise can lose to simple squeezing.
 
+## 437. One dividing line suffices when we can choose the wave
+
+[One dividing line suffices when we can choose the wave](OpticalStates/oneline.md) · A single dividing line suffices for a freely prepared meter. Three cuts can be much better for an imposed pair of peaks.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
