@@ -1629,6 +1629,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One receiving port and the right odds](OpticalStates/oneport.md) · A fixed basis can hide a change from 70% to 84.48%. Testing all input bases forces a common preparation to be linear.
 
+## 334. Two ways of mixing the inputs suffice
+
+[Two ways of mixing the inputs suffice](OpticalStates/twomix.md) · A balanced splitter exposes a change that looks harmless in the original basis. Four fixed phase settings can conceal it.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

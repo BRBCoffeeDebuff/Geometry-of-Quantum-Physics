@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 43R in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 43S in brief.
 
 [Can the same surface describe a light pulse and an empty channel?](surface-and-vacuum.md) traces the latest result from a missing sign to two possible laws for the same blank power.
 
@@ -592,6 +592,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## One receiving port and the right odds
 
 [See the calculation](oneport.md). A fixed basis can hide a change from 70% to 84.48%. Testing all input bases forces a common preparation to be linear.
+
+## Two ways of mixing the inputs suffice
+
+[See the calculation](twomix.md). A balanced splitter exposes a change that looks harmless in the original basis. Four fixed phase settings can conceal it.
 
 ## Take stock
 

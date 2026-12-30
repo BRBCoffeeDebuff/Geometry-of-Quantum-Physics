@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 43S.** Screen how few input mixers suffice to force the joint single-shift rule to imply linear preparation. Start with two ports and two fixed incompatible bases. Check exact rigidity, stability across all harmonics, phase aliasing and the cost of testing a continuum of inputs.
+**Current assignment — Note 43T.** Screen a randomized coherent phase comparison using only a few paths per trial. Test whether it can expose every unwanted integer harmonic without an assumed high-frequency cutoff. Compare its cost and precision with fully resolving the shifts.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 43R](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 43S](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 43R |
+| Criterion | Assessment after 43S |
 |---|---|
-| Proof | [Joint phase test](OpticalStates/oneport-proof.md) connects a minimum to a single shift and bounds deviations from complex linearity across bases. |
-| Simplicity | The single-port argument uses integer addition. For the full weight law, assuming a linear device from the outset remains simpler. |
-| Measurable distinction | [Changing the mixer](OpticalStates/oneport-check.md) can separate two programmed devices perfectly in conventional coherent optics. |
+| Proof | [Two bases](OpticalStates/twomix-proof.md) force linearity for two inputs, with a sharp mean error estimate. |
+| Simplicity | One splitter replaces random mixing. Uniform inputs and full phase information still enter. |
+| Measurable distinction | [Exterior events](OpticalStates/twomix-check.md) distinguish two programmed preparations, as predicted by ordinary mechanics. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The common turn fixes a signed total. Register discreteness, the intensity rule, an action scale and a record mechanism still require physical input.
+**Current limit.** A fixed coarse phase grid can miss a nonlinear response even with every input.
 
 ## Progress
 
@@ -484,8 +484,9 @@
 | [43P](OpticalStates/phasebill.md) | Can one coherently controlled pulse expose the hidden sign and fix an action unit? | Three paths can expose the sign perfectly. A harmonic minimum fixes a median reference while the physical scale stays free. |
 | [43Q](OpticalStates/phaseedge.md) | Which minimum, if any, forces two adjacent shifts at fixed loop phase? | Squared projective speed at constant phase connection does. Shortest length and harmonic cost together can still leave 6.912% elsewhere. |
 | [43R](OpticalStates/oneport.md) | What turns separate binary responses into exactly one receiving port? | One common turn and minimum joint cost force a single shift. Requiring this across bases forces a linear isometry, hence squared weights under the assumed readout. |
-| [43S](#from-a-wave-to-a-detector-record) | Can two fixed mixers replace the random choice of basis? | Next |
-| [43T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [43S](OpticalStates/twomix.md) | Can two fixed mixers replace the random choice of basis? | Yes for two inputs with full phase resolution. The average exterior probability detects at least a quarter of the squared nonlinear error. |
+| [43T](#from-a-wave-to-a-detector-record) | Can a few paths per trial expose arbitrarily high harmonics? | Next |
+| [43U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2000,7 +2001,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 43R.** The least absolute sum rules out compensating shifts. Linearity still needs evidence across bases.
 
-**Next assignment, 43S.** Screen how few input mixers suffice to force the joint single-shift rule to imply linear preparation. Start with two ports and two fixed incompatible bases. Check exact rigidity, stability across all harmonics, phase aliasing and the cost of testing a continuum of inputs.
+**Four hundred and fourteenth decision, 30 December 2026.** [43S](OpticalStates/twomix.md) bounds the failure rate using two fixed input bases and gives a four-setting counterexample.
+
+**Simplicity check after 43S.** Two bases replace a continuum of mixers. A coherent meter with full resolution is still needed for the bound.
+
+**Next assignment, 43T.** Screen a randomized coherent phase comparison using only a few paths per trial. Test whether it can expose every unwanted integer harmonic without an assumed high-frequency cutoff. Compare its cost and precision with fully resolving the shifts.
 
 ## Define what light could minimize
 
@@ -3031,6 +3036,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[43Q · A shortest loop can still miss both intended outputs](OpticalStates/phaseedge.md)** A 70/30 loop keeps its geometric minimum yet sends 6.912% to other shifts. A stricter speed and phase condition gives sharp bounds.
 
 **[43R · One receiving port and the right odds](OpticalStates/oneport.md)** A single common phase turn plus the least joint cost forces one shift. Changing input bases detects hidden changes to the odds.
+
+**[43S · Two ways of mixing the inputs suffice](OpticalStates/twomix.md)** The ordinary and balanced bases force linearity for two inputs with a complete meter. Four phase settings can miss the effect entirely.
 
 ## Decide what survives
 
