@@ -2697,6 +2697,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [How finely to step the delay](OpticalStates/stepfringe.md) · A 32-label cycle exactly imitates a wave at 32 steps per period. At 128 steps per period over 16 periods every fixed stochastic rule on those labels scores at most 0.329 against 0.5.
 
+## 601. How far four labels carry a wave
+
+[How far four labels carry a wave](OpticalStates/freshphase.md) · Ten independent turns of a twelve-position dial yield a sharp score of 0.27743 with four labels between stations. An ordinary wave scores 0.5. The devices can each use a different rule.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 53Z.** Screen a fresh independent phase choice at each stage for a memory bound that allows the rule to change from stage to stage. Compare prior communication games and phase estimation first.
+**Current assignment — Note 54A.** Screen what an ideal score forces within a minimal continuous geometry. Check whether two signed coordinates and a rotation law follow from independent controls, and what a change of the allowed state space can hide.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 53Y](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 53Z](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Where does a light pulse keep time?](OpticalStates/what-the-switch-keeps.md) A surface measures how far a switch moves light in frequency. The same pulse can have a timing pattern only a joint reader can see. [Replay Notes 53K–53T](OpticalStates/README.md#replay).
 
@@ -54,14 +54,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 53Y |
+| Criterion | Assessment after 53Z |
 |---|---|
-| Proof | [Derivation](OpticalStates/stepfringe-proof.md) and boundary of validity. |
-| Simplicity | Allowing discrete updates removes a continuity premise while retaining a finite score gap. |
-| Measurable distinction | [Tests](OpticalStates/stepfringe-check.md) and [results](OpticalStates/stepfringe-data.csv). |
+| Proof | [Derivation](OpticalStates/freshphase-proof.md) and boundary of validity. |
+| Simplicity | Two rotating coordinates outperform a growing list of discrete labels. A large enough dial reproduces every sampled mean. |
+| Measurable distinction | [Tests](OpticalStates/freshphase-check.md) and [results](OpticalStates/freshphase-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Fixed step, one readout, no side channel. Hidden transition drift cannot generally be calibrated from a single observed fringe.
+**Current limit.** No extra communication, independent choices, fixed message sizes. An ordinary classical field already carries the phase.
 
 ## Progress
 
@@ -797,8 +797,9 @@
 | [53W](OpticalStates/darkseam.md) | Can counting surviving paths explain interference in another basis? | Counting paths gives squares in one symmetric basis. A fixed positive two-coordinate insertion misses interference by at least 10.35 percentage points across five preparations, even after arbitrary common normalization. |
 | [53X](OpticalStates/delaypolygon.md) | Can a finite jump process keep the phase over a long delay? | Over 16 periods a fixed continuous jump process on at most 32 states scores at most 0.2285 against 0.5 for two rotating components. The state cost grows at least linearly with the number of periods at any fixed positive score. |
 | [53Y](OpticalStates/stepfringe.md) | Can a digital grid reveal the memory cost? | A 32-label cycle exactly imitates a wave at 32 steps per period. At 128 steps per period over 16 periods every fixed stochastic rule on those labels scores at most 0.329 against 0.5. |
-| [53Z](#from-a-wave-to-a-detector-record) | Can independent phase choices remove the repeated-device assumption? | Next |
-| [54A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [53Z](OpticalStates/freshphase.md) | Can fresh phase choices test memory when all the rules may differ? | Ten independent turns of a twelve-position dial yield a sharp score of 0.27743 with four labels between stations. An ordinary wave scores 0.5. The devices can each use a different rule. |
+| [54A](#from-a-wave-to-a-detector-record) | Does the phase-sum score identify a plane of rotations, or only constrain a memory? | Next |
+| [54B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3412,7 +3413,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 53Y.** Allowing discrete updates removes a continuity premise while retaining a finite score gap.
 
-**Next assignment, 53Z.** Screen a fresh independent phase choice at each stage for a memory bound that allows the rule to change from stage to stage. Compare prior communication games and phase estimation first.
+**Six hundred and eighty-first decision, 30 December 2026.** [53Z](OpticalStates/freshphase.md) replaces the fixed update premise by a limit on what crosses each boundary. The continuous one-bit comparison is prior work.
+
+**Simplicity check after 53Z.** Two rotating coordinates outperform a growing list of discrete labels. A large enough dial reproduces every sampled mean.
+
+**Next assignment, 54A.** Screen what an ideal score forces within a minimal continuous geometry. Check whether two signed coordinates and a rotation law follow from independent controls, and what a change of the allowed state space can hide.
 
 ## Define what light could minimize
 
@@ -4977,6 +4982,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[53X · How many labels remember phase?](OpticalStates/delaypolygon.md)** Over 16 periods a fixed continuous jump process on at most 32 states scores at most 0.2285 against 0.5 for two rotating components. The state cost grows at least linearly with the number of periods at any fixed positive score.
 
 **[53Y · How finely to step the delay](OpticalStates/stepfringe.md)** A 32-label cycle exactly imitates a wave at 32 steps per period. At 128 steps per period over 16 periods every fixed stochastic rule on those labels scores at most 0.329 against 0.5.
+
+**[53Z · How far four labels carry a wave](OpticalStates/freshphase.md)** Ten independent turns of a twelve-position dial yield a sharp score of 0.27743 with four labels between stations. An ordinary wave scores 0.5. The devices can each use a different rule.
 
 ## Decide what survives
 
