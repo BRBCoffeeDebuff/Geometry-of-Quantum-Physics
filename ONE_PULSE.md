@@ -1661,6 +1661,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Reaching 70/30 in three steps](OpticalStates/seventyrate.md) · For a target of 70%, three rows of numbers replace a harmonic expansion. A slight error at the calibration angle can overwhelm the advantage.
 
+## 342. What changes if the arrows have to fit together
+
+[What changes if the arrows have to fit together](OpticalStates/commonrate.md) · One common arrow assignment for every setting makes a much stronger prediction than separate drawings for small groups of tests.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

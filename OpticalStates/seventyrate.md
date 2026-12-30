@@ -30,4 +30,4 @@ First, the target appears in two of the geometric consistency assumptions. If th
 
 Second, a tiny uncertainty at the calibration angle can produce a large interval for the target. A conservative design for percent-level precision needs about **194 billion calibration launches** under the particular confidence and systematic-error allowances used here. This is a sufficient design, far from a lower bound on what any method needs. It is poor as an experimental shortcut.
 
-The conclusion concerns a rotational average of a binary rate. It supplies no count mechanism and does not predict which port fires in a single run. The next useful comparison asks how much better the precision becomes if one common geometry must fit *all* measured settings.
+The conclusion concerns a rotational average of a binary rate. It supplies no count mechanism and does not predict which port fires in a single run. The [next comparison](commonrate.md) measures how much better the precision becomes if one common geometry must fit *all* measured settings.

@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 44A.** Screen whether the stronger assumption of one Euclidean contrast geometry on all settings can turn the square-root error in the 70/30 comparison into a linear error. Identify sharp constants, adversarial tables, and the actual change in calibration effort.
+**Current assignment — Note 44B.** Screen whether positive geometry for triples alone can recover the probability law using a local angular response bound and perfect opposite settings. Compare with statistical distance, Wootters, quantum speed limits and direct optical calibration. Test whether the speed assumption can itself be measured or derived without importing the answer.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 43Z](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 44A](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 43Z |
+| Criterion | Assessment after 44A |
 |---|---|
-| Proof | [Three trine shapes](OpticalStates/seventyrate-proof.md) force a mean rate under stated four-setting assumptions. The target occurs in two premises. |
-| Simplicity | The finite argument is elementary. Its precision is poor near the ideal calibration. |
-| Measurable distinction | [Calibration budget](OpticalStates/seventyrate-check.md) gives a sufficient design of about 194 billion edge trials for the chosen percent-level target guarantee. |
+| Proof | [One common geometry](OpticalStates/commonrate-proof.md) gives sharp linear bounds between averaged binary rates. With label reversal the qubit value is maximal at the 70/30 setting. |
+| Simplicity | A common drawing strengthens a local premise. Why nature should supply the drawing and saturate the bound remains open. |
+| Measurable distinction | [Precision comparison](OpticalStates/commonrate-check.md) lowers a sufficient two-sided calibration count to 1,794,779 under the common geometry and to 822,282 with sign reversal. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The finite construction is conditional on local geometry. It describes an averaged binary rate and leaves dynamics and the action scale open.
+**Current limit.** The result concerns averaged binary probabilities, with no observed departure from standard physics or derivation of a fixed action unit.
 
 ## Progress
 
@@ -492,8 +492,9 @@
 | [43X](OpticalStates/twosides.md) | Can one three-dimensional harmonic problem encode the ray cost? | A prescribed jump across the state sphere gives the measured cost. A direct estimate from one binary event per sampled pair has infinite variance without a cutoff. |
 | [43Y](OpticalStates/threepoints.md) | Can one angle constrain the entire probability table? | The mean binary match rate at 120° fixes the qubit table at its geometric lower bound, given a trine and fourth-direction inequality. Every triple alone can pass a false law. |
 | [43Z](OpticalStates/seventyrate.md) | Can finite trine comparisons pin down a 70/30 prediction? | Three relative shapes suffice for the rotational mean. The target is in two of the premises and the edge calibration becomes expensive. |
-| [44A](#from-a-wave-to-a-detector-record) | How much precision does a single common geometry buy? | Next |
-| [44B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [44A](OpticalStates/commonrate.md) | How much precision does a single common geometry buy? | One consistent set of unit arrows gives sharp linear bounds. Reversing the analyzer by swapping answers makes 70% the largest possible mean at this separation. |
+| [44B](#from-a-wave-to-a-detector-record) | Can a bound on local angular sensitivity replace global consistency? | Next |
+| [44C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2041,7 +2042,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 43Z.** Three additions recover one average using local geometry. The conventional qubit calculation is shorter and requires no separate edge calibration.
 
-**Next assignment, 44A.** Screen whether the stronger assumption of one Euclidean contrast geometry on all settings can turn the square-root error in the 70/30 comparison into a linear error. Identify sharp constants, adversarial tables, and the actual change in calibration effort.
+**Four hundred and twenty-second decision, 30 December 2026.** [44A](OpticalStates/commonrate.md) derives sharp two-angle slopes and shows which calibration cost disappears under global consistency and label reversal.
+
+**Simplicity check after 44A.** The sharp estimates improve precision by strengthening consistency. Two ideal qubit readings are still faster to compute conventionally.
+
+**Next assignment, 44B.** Screen whether positive geometry for triples alone can recover the probability law using a local angular response bound and perfect opposite settings. Compare with statistical distance, Wootters, quantum speed limits and direct optical calibration. Test whether the speed assumption can itself be measured or derived without importing the answer.
 
 ## Define what light could minimize
 
@@ -3088,6 +3093,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[43Y · Three arrows and a fourth question](OpticalStates/threepoints.md)** A measured mean at one angle can force the qubit table under a four-setting condition. A continuous false table fools every three-setting Gram check.
 
 **[43Z · Reaching 70/30 in three steps](OpticalStates/seventyrate.md)** Three trine shapes force one rotationally averaged rate at exact calibration. Its finite precision cost can overwhelm a direct test.
+
+**[44A · What changes if the arrows have to fit together](OpticalStates/commonrate.md)** A common contrast geometry makes the error linear in calibration uncertainty. Reversing the analyzer by swapping answers makes 70% a ceiling on the rotational mean at the chosen setting.
 
 ## Decide what survives
 

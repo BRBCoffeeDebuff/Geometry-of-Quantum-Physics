@@ -45,7 +45,7 @@ For the 70% target alone, [three arrangements](seventyrate.md) of the fourth dir
 
 The conditional reductions isolate physical questions. Why must all comparisons fit such a geometry? Why is the triangle calibration saturated? What makes the one-copy device physically special? What fixes the unit and produces an irreversible record? No result here combines these answers into a theory of quantum physics. The [original two-deposit study](../PhaseRouting/FollowUp/README.md) concerns a continuous classical action transfer and remains distinct from a yes/no analyzer.
 
-The next precision comparison asks what we gain by requiring **one** common geometry for all settings, and which new hypotheses that would cost.
+[Follow-up 44A](commonrate.md) requires **one** common geometry for all settings. The calibration error then enters linearly. Reversing the analyzer by swapping its two labels gives a 70% upper bound at the specified setting. These stronger physical premises must be justified separately.
 
 ## Evidence trail
 

@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 43Z in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 44A in brief.
 
 [How much geometry does a 70/30 prediction need?](winding-and-selection.md) follows a test from a phase dial to a table of measured binary answers.
 
@@ -626,6 +626,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## Reaching 70/30 in three steps
 
 [See the calculation](seventyrate.md). For a target of 70%, three rows of numbers replace a harmonic expansion. A slight error at the calibration angle can overwhelm the advantage.
+
+## What changes if the arrows have to fit together
+
+[See the calculation](commonrate.md). One common arrow assignment for every setting makes a much stronger prediction than separate drawings for small groups of tests.
 
 ## Take stock
 

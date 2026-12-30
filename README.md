@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Reaching 70/30 in three steps](OpticalStates/seventyrate.md) Three trine shapes force one rotationally averaged rate at exact calibration. Its finite precision cost can overwhelm a direct test.
+**Current finding** · [What changes if the arrows have to fit together](OpticalStates/commonrate.md) A common contrast geometry makes the error linear in calibration uncertainty. Reversing the analyzer by swapping answers makes 70% a ceiling on the rotational mean at the chosen setting.
 
 [How much geometry does a 70/30 prediction need?](OpticalStates/winding-and-selection.md) connects phase winding, the two sides of a state sphere and the fourth setting that exposes a false probability law.
 
@@ -268,6 +268,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [43X · Can one three-dimensional harmonic problem encode the ray cost?](OpticalStates/twosides.md) | A prescribed jump across the state sphere gives the measured cost. A direct estimate from one binary event per sampled pair has infinite variance without a cutoff. |
 | [43Y · Can one angle constrain the entire probability table?](OpticalStates/threepoints.md) | The mean binary match rate at 120° fixes the qubit table at its geometric lower bound, given a trine and fourth-direction inequality. Every triple alone can pass a false law. |
 | [43Z · Can finite trine comparisons pin down a 70/30 prediction?](OpticalStates/seventyrate.md) | Three relative shapes suffice for the rotational mean. The target is in two of the premises and the edge calibration becomes expensive. |
+| [44A · How much precision does a single common geometry buy?](OpticalStates/commonrate.md) | One consistent set of unit arrows gives sharp linear bounds. Reversing the analyzer by swapping answers makes 70% the largest possible mean at this separation. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
