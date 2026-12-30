@@ -370,7 +370,8 @@ def main():
                        "localdial.py", "localdial_plot.py",
                        "switches.py", "switches_plot.py",
                        "neardark.py", "neardark_plot.py",
-                       "dialrate.py", "dialrate_plot.py"):
+                       "dialrate.py", "dialrate_plot.py",
+                       "darkturn.py", "darkturn_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

@@ -2217,6 +2217,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [How far can one turn move the odds?](OpticalStates/dialrate.md) · A geometric speed rule on private responses is enough to force a circle. Three independent local readers cannot all keep that rule.
 
+## 481. What a very small turn reveals
+
+[What a very small turn reveals](OpticalStates/darkturn.md) · When either of two small changes brightens a dark event, their combined effect constrains how sharply local readers must change their probabilities.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
