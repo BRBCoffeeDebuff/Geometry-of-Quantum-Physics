@@ -2,7 +2,7 @@
 
 30 December 2026 UTC · [Plan](../RESEARCH_PLAN.md)
 
-[Initial comparison](localdial-protocol.md) · [Source 2d9be2d](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/2d9be2de9dbca367c6e4dfc05d1db909a8610e1c)
+[Initial comparison](localdial-protocol.md) · [Source 2d9be2d](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/2d9be2dd7ac76bc339808a39e9568fb62ac6b4f6)
 
 The first finite polytope programs found no extension for a square, octagons or regular outer polygons through twelve vertices. Tests on the physical circle instead gave feasible finite tables. The all-minus probability vanishes at settings $(0,\pi/3,-\pi/3)$. Revisit this as a rank question. Does *any finite shared variable*, even with arbitrary local private randomness, suffice? Keep possible infinite-variable models distinct from finite ones.
 

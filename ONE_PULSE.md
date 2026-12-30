@@ -2201,6 +2201,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One dial, three signs and a quarter turn](OpticalStates/twodials.md) · The ideal score is 17/16 where the arrows permit at most one. The rotated control hides that gap completely.
 
+## 477. A zero on the dial and a finite list
+
+[A zero on the dial and a finite list](OpticalStates/localdial.md) · A single dark triple has tilted contours. Those contours are incompatible with a finite shared list over every setting, even though a finite grid containing the zero admits an exact model.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

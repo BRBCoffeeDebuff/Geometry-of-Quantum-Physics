@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 49F.** Screen Bell-local simulation of multipartite states with separable pairs, finite angle extensions and loss. Remove the projection law while preserving independent local choices. Decide whether even continuously variable local dials can still be explained with shared randomness for the state used in 49E.
+**Current assignment — Note 49G.** Screen local sign-threshold models, classical phase representations and angular extensions. Test if one random switching angle at each receiver can reproduce the continuous three-party table. Try a finite no-go certificate or a construction and quantify what noise can hide.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 49E](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 49F](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [One wave, many readers](OpticalStates/one-wave-many-readers.md) connects a minimum over time to the exact phase contrast that can be distributed with a common arrow description. [Replay Notes 49A–49D](OpticalStates/README.md#replay).
 
@@ -32,14 +32,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 49E |
+| Criterion | Assessment after 49F |
 |---|---|
-| Proof | [Two common dials](OpticalStates/twodials-proof.md) suffice to test independent planar responses for the state with separable pairs. No constraint on the source phase law enters the inequality. |
-| Simplicity | A triple sign product plus a pair average suffices. The stronger version uses the same records. Both still assume an individual response bound. |
-| Measurable distinction | [Design](OpticalStates/twodials-check.md) predicts .62197 versus at most .59091 at .90 efficiency. A diagonal control agrees with a shared-arrow explanation at all outcomes. |
+| Proof | [Finite alphabet obstruction](OpticalStates/localdial-proof.md) derives a mixed derivative restriction without differentiating any hidden function. The ideal probability table violates it. |
+| Simplicity | The quantum formula needs three angles. A small classical table fits a grid but no finite list covers all angles exactly. |
+| Measurable distinction | [Exact grid](OpticalStates/localdial-check.md) agrees on all 216 sign probabilities. Any positive uniform background removes this proof's exact zero. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The result concerns a joint response rule. It leaves arbitrary setting-dependent local response open. Count units, the detector and the physical channel are still assumed.
+**Current limit.** The proof excludes finite shared support, not a general local model. It gives no usable finite-sample test without additional bounds.
 
 ## Progress
 
@@ -651,8 +651,9 @@
 | [49C](OpticalStates/phaseprice.md) | What is the price of distributing a phase without detectable pair correlations beyond the arrow model? | Three receivers retain up to 5/8 contrast if all pairs fit. The unrestricted quantum limit is 2/3. The best pair construction still fails on the triple. |
 | [49D](OpticalStates/wholephase.md) | How much phase can be distributed if all the readers must fit together? | One line of n + 1 points bounds the mean contrast by 1/[2 cos(π/(n + 2))]. A channel with fully separable outputs on the equator attains it. |
 | [49E](OpticalStates/twodials.md) | Can two settings expose the failure even when each pair fits? | One dial and a quarter turn suffice for the state with separable pairs. A 45° rotation instead admits an exact arrow imitation. |
-| [49F](#from-a-wave-to-a-detector-record) | Does the same three-receiver state admit a local explanation when the dials can respond nonlinearly? | Next |
-| [49G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [49F](OpticalStates/localdial.md) | Can a local explanation survive arbitrary nonlinear responses? | A finite list fits the 27 three-axis configurations exactly. No finite shared alphabet with any private randomness fits the continuous equatorial scan. Infinite shared support remains open. |
+| [49G](#from-a-wave-to-a-detector-record) | Can a continuous supply of shared switching angles explain the three-receiver scan? | Next |
+| [49H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2756,7 +2757,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 49E.** A quarter turn exposes a limit directly, using only the squared projections of each arrow. Inferring a broader failure of local response would require independent settings and a different argument.
 
-**Next assignment, 49F.** Screen Bell-local simulation of multipartite states with separable pairs, finite angle extensions and loss. Remove the projection law while preserving independent local choices. Decide whether even continuously variable local dials can still be explained with shared randomness for the state used in 49E.
+**Five hundred and fifty-seventh decision, 30 December 2026.** [49F](OpticalStates/localdial.md) uses the tilt at an exact joint zero to rule out every finite shared variable on the continuum, and exhibits an exact rational local model on a finite grid.
+
+**Simplicity check after 49F.** The three-qubit calculation describes a smoothly tilted zero that finite shared instructions cannot match. Rotating each receiver separately tests more than scanning a common dial.
+
+**Next assignment, 49G.** Screen local sign-threshold models, classical phase representations and angular extensions. Test if one random switching angle at each receiver can reproduce the continuous three-party table. Try a finite no-go certificate or a construction and quantify what noise can hide.
 
 ## Define what light could minimize
 
@@ -4073,6 +4078,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[49D · The shortest wave and the phase we can share](OpticalStates/wholephase.md)** The smoothest pulse and a limit on distributing a phase share an exact half-sine calculation. Seven receivers can keep 53.21% contrast under a joint arrow description.
 
 **[49E · One dial, three signs and a quarter turn](OpticalStates/twodials.md)** Two common settings expose a failure even though every pair has a separate explanation. Rotating both settings by 45° hides the failure.
+
+**[49F · A zero on the dial and a finite list](OpticalStates/localdial.md)** One dark combination excludes a finite shared list in the continuum. An explicit 18-row list explains 216 probabilities on the grid.
 
 ## Decide what survives
 
