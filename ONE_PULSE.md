@@ -2665,6 +2665,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Two timings reveal more of the clock](OpticalStates/dualclock.md) · The specified spectrum and two gated totals require exactly five consecutive coherent drive levels. A shaped time gate and a spectral score suffice for the exclusion.
 
+## 593. A light wave and its clock can tell time together
+
+[A light wave and its clock can tell time together](OpticalStates/commonclock.md) · One sharp input energy for each part suffices with joint access. A bound on entanglement survives if every off-sector incident is counted.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
