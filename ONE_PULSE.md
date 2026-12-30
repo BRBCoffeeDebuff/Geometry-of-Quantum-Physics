@@ -2113,6 +2113,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One unit on average is a noisy payment](OpticalStates/twopay.md) · Two settings make a geometric uncertainty unavoidable. The initially empty receiver still often gets nothing or several units.
 
+## 455. Can a better starting split make one step certain?
+
+[Can a better starting split make one step certain?](OpticalStates/onemove.md) · The chance of a single net step stays below 38% for all initial splits at the 32-excitation setting. The limit is one over e.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 48J.** Screen exact single-transfer probabilities for number states and passive mixers, including oscillator matrix elements and large-spin asymptotics. Optimize the probability of one net step with initial and final counts, including preparations depending on total size. Check the rare large error loophole.
+**Current assignment — Note 48K.** Screen arbitrary passive multimode collection, single photon generation and counting bounds. With an empty receiver test whether unit probability of one deposit requires an already singly occupied transmitted subspace. Seek a stable converse, a sharp numerical constant and a state with the same mean but different counts.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 48I](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 48J](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What must a meter remember about a light pulse?](OpticalStates/what-a-meter-remembers.md) links one minimum in time, a hidden record and the qubit that lets three paths interfere again. [Replay Notes 47U–48F](OpticalStates/README.md#replay).
 
@@ -26,14 +26,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 48I |
+| Criterion | Assessment after 48J |
 |---|---|
-| Proof | [Two target gains](OpticalStates/twopay-proof.md) · The minimal summed coherent squared error tends to the absolute area, even on opposite-pole superpositions. |
-| Simplicity | Geometry explains a cost of precision. The phase and transfer calculations use the same postulated ladder. |
-| Measurable distinction | [Number test](OpticalStates/twopay-check.md) · Two misses in eight starts challenge a calibrated fixed-unit specification against a particular passive mixer. |
+| Proof | [One net step](OpticalStates/onemove-proof.md) · At a fixed weak mixer setting the sharp probability over all initial counts tends to one over e. The proof includes an exact finite computation. |
+| Simplicity | A simple limit survives. Establishing the optimum needs the detailed interference law. |
+| Measurable distinction | [Two counts](OpticalStates/onemove-check.md) · Fewer than six misses in 17 trials challenge the calibrated passive model under the error allowance. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Second moments alone allow rare large errors. Exact one-step success needs a separate bound.
+**Current limit.** A full swap of neighboring counts can transfer exactly one. The difference was supplied at preparation.
 
 ## Progress
 
@@ -623,8 +623,9 @@
 | [48G](OpticalStates/finitering.md) | Does the area rule survive when a finite optical store supplies the kicks? | At finite total excitation, exact correction can require every possible occupation. Near equal sharing, phase adjustments alone can approach perfect return. |
 | [48H](OpticalStates/latitude.md) | Does a specified energy split determine which coherent message can repair the three histories? | The limiting area is weighted by the initial fractional imbalance. A 75/25 split needs four states where a tagged mixture with the same mean needs two. |
 | [48I](OpticalStates/twopay.md) | Can the order phase predict a definite transfer of energy between the two modes? | For two fixed target transfers the least combined coherent mean-square error approaches the unwrapped rectangle area. An exact mean of one can have many blank and multiple outcomes. |
-| [48J](#from-a-wave-to-a-detector-record) | Can a different initial split make exactly one transfer nearly certain? | Next |
-| [48K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [48J](OpticalStates/onemove.md) | Can a different initial split make exactly one transfer nearly certain? | At intensity fraction one over the total, no split beats an initially empty receiver. The best chance of one net step approaches 36.79%. |
+| [48K](#from-a-wave-to-a-detector-record) | Can many optical modes make one unit certain without preparing it upstream? | Next |
+| [48L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2637,7 +2638,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 48I.** One rectangle gives the best limiting total squared error. Beginning with an energy count changes the test for coherent inputs.
 
-**Next assignment, 48J.** Screen exact single-transfer probabilities for number states and passive mixers, including oscillator matrix elements and large-spin asymptotics. Optimize the probability of one net step with initial and final counts, including preparations depending on total size. Check the rare large error loophole.
+**Five hundred and thirty-fifth decision, 30 December 2026.** [48J](OpticalStates/onemove.md) closes the rare-error loophole for a calibrated two-mode exchange by bounding the exact one-step band, including a finite integer certificate.
+
+**Simplicity check after 48J.** Two neighboring amplitudes suffice for a uniform bound. The quantum calculation and finite certificate are more complex than the direct binomial check at one edge.
+
+**Next assignment, 48K.** Screen arbitrary passive multimode collection, single photon generation and counting bounds. With an empty receiver test whether unit probability of one deposit requires an already singly occupied transmitted subspace. Seek a stable converse, a sharp numerical constant and a state with the same mean but different counts.
 
 ## Define what light could minimize
 
@@ -3910,6 +3915,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[48H · The average energy split misses a phase](OpticalStates/latitude.md)** At a specified imbalance the limiting area is the projected rectangle. Averaging the split first can give the wrong memory requirement.
 
 **[48I · One unit on average is a noisy payment](OpticalStates/twopay.md)** A 32-excitation store with mean transfer one gives that amount in only 37.4% of trials. A geometric uncertainty bound limits improving two settings simultaneously.
+
+**[48J · Can a better starting split make one step certain?](OpticalStates/onemove.md)** At calibrated weak exchange no input split beats an empty receiver for one net gain. Both ends tie. A differently calibrated complete swap breaks this rule.
 
 ## Decide what survives
 

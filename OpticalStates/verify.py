@@ -344,7 +344,8 @@ def main():
                        "turnmemory.py", "turnmemory_plot.py",
                        "finitering.py", "finitering_plot.py",
                        "latitude.py", "latitude_plot.py",
-                       "twopay.py", "twopay_plot.py"):
+                       "twopay.py", "twopay_plot.py",
+                       "onemove.py", "onemove_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

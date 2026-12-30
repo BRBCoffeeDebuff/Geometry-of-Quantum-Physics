@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [One unit on average is a noisy payment](OpticalStates/twopay.md) A 32-excitation store with mean transfer one gives that amount in only 37.4% of trials. A geometric uncertainty bound limits improving two settings simultaneously.
+**Current finding** · [Can a better starting split make one step certain?](OpticalStates/onemove.md) At calibrated weak exchange no input split beats an empty receiver for one net gain. Both ends tie. A differently calibrated complete swap breaks this rule.
 
 [What must a meter remember about a light pulse?](OpticalStates/what-a-meter-remembers.md) links one minimum in time, a hidden record and the qubit that lets three paths interfere again. [Replay Notes 47U–48F](OpticalStates/README.md#replay).
 
@@ -405,6 +405,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [48G · Does the area rule survive when a finite optical store supplies the kicks?](OpticalStates/finitering.md) | At finite total excitation, exact correction can require every possible occupation. Near equal sharing, phase adjustments alone can approach perfect return. |
 | [48H · Does a specified energy split determine which coherent message can repair the three histories?](OpticalStates/latitude.md) | The limiting area is weighted by the initial fractional imbalance. A 75/25 split needs four states where a tagged mixture with the same mean needs two. |
 | [48I · Can the order phase predict a definite transfer of energy between the two modes?](OpticalStates/twopay.md) | For two fixed target transfers the least combined coherent mean-square error approaches the unwrapped rectangle area. An exact mean of one can have many blank and multiple outcomes. |
+| [48J · Can a different initial split make exactly one transfer nearly certain?](OpticalStates/onemove.md) | At intensity fraction one over the total, no split beats an initially empty receiver. The best chance of one net step approaches 36.79%. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
