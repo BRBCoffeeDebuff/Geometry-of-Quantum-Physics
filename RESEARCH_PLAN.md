@@ -2,22 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 45A.** Return from average power to actual detector records. Screen higher-order interference, path blocking, phase harmonics and optical reconstruction. Can the lack of three-path interference force the duration bound on click probabilities without assuming a square-law readout? Test a higher harmonic and require a physically explicit refinement or recombination rule. Keep missed events.
+**Current assignment — Note 45B.** Screen robust phase tests for the click bound. Vary two equal and opposite tilt pairs with cosines summing to one half so that four arms still replace one. Can random choices control all higher harmonics without a frequency cutoff? Determine the strongest valid finite-precision statement, include noninterchangeable copies and quantify the number of real launches needed.
 
 ## Current assessment
 
-[Distance and delay, Notes 44S–44Z](OpticalStates/distance-and-delay.md) compares three geometries. A whole light history has an action distance. Phase chords and frequency differences predict relative powers under different timing constraints. The [eight-study replay](OpticalStates/README.md#replay) covers 44 tables and eight figures.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 45A](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 44Z](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
-
-| Criterion | Assessment after 44Z |
+| Criterion | Assessment after 45A |
 |---|---|
-| Proof | [Finite calibration theorem](OpticalStates/fewteeth-proof.md) bounds the unmeasured power and gives a counterexample to linear error scaling. |
-| Simplicity | A repeating assignment and verified span explain intermediate power. Exact routing at infinitely many settings is dispensable for approximate inference. |
-| Measurable distinction | [Decision](OpticalStates/fewteeth-check.md) separates two ordinary devices and includes the expense of certifying the inputs. |
+| Proof | [Click bound](OpticalStates/fourcopies-proof.md) follows conditionally from path order and exact weak-arm replacement for every pair. |
+| Simplicity | A path test counts alternatives. A phase test controls their oscillations. They answer different questions. |
+| Measurable distinction | [Five paths](OpticalStates/fourcopies-check.md) distinguish two specified phase responses, while high harmonics defeat a tolerance guarantee. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A power measurement alone does not supply a rule for detector clicks. The deadline remains an independently verified physical premise.
+**Current limit.** Exact equivalence of different paths for a detector is an extra premise. The weak-arm test cannot establish it at arbitrary intensities.
 
 ## Progress
 
@@ -520,8 +518,9 @@
 | [44X](OpticalStates/lastwave.md) | Does the fastest complete exit select the same fringe? | At the shortest span, a passive sorter must use the two-path fringe. Small integrated squared tails alone fail to protect that prediction. |
 | [44Y](OpticalStates/teeth.md) | How long does it take to sort a whole frequency comb? | Below one beat period the power curve is unique. At one period the exact lossless alternatives become visible. |
 | [44Z](OpticalStates/fewteeth.md) | How many imperfect tones suffice to infer the middle reading? | With a three-quarter-period deadline, 24 tests at 99.999% bound the halfway error below .89 percentage points. Calibration dominates the trial cost. |
-| [45A](#from-a-wave-to-a-detector-record) | Does the same time bound hold for a detector click? | Next |
-| [45B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [45A](OpticalStates/fourcopies.md) | Does the same time bound hold for a detector click? | Path blocking permits any integer harmonic. One ideal four-arm substitution selects the first but has no uniform tolerance guarantee. |
+| [45B](#from-a-wave-to-a-detector-record) | Can variable tilts give the replacement test a usable tolerance? | Next |
+| [45C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2177,7 +2176,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 44Z.** The ideal infinite comb has a finite replacement for approximate powers. The cost of proving a short response and low loss is high. The ordinary interferometer still gives a shorter calculation for a known circuit.
 
-**Next assignment, 45A.** Return from average power to actual detector records. Screen higher-order interference, path blocking, phase harmonics and optical reconstruction. Can the lack of three-path interference force the duration bound on click probabilities without assuming a square-law readout? Test a higher harmonic and require a physically explicit refinement or recombination rule. Keep missed events.
+**Four hundred and forty-eighth decision, 30 December 2026.** [45A](OpticalStates/fourcopies.md) separates path order from phase order and gives a conditional route to the same time bound for unconditional events.
+
+**Simplicity check after 45A.** The detector assumption is visible and testable on weak arms. One fixed tilt cannot protect the inference against unbounded harmonics.
+
+**Next assignment, 45B.** Screen robust phase tests for the click bound. Vary two equal and opposite tilt pairs with cosines summing to one half so that four arms still replace one. Can random choices control all higher harmonics without a frequency cutoff? Determine the strongest valid finite-precision statement, include noninterchangeable copies and quantify the number of real launches needed.
 
 ## Define what light could minimize
 
@@ -3276,6 +3279,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[44Y · One beat period sets the limit](OpticalStates/teeth.md)** A passive device sorting every tone cyclically must give the Fourier powers until a full beat period fits. At that boundary one extra shape survives.
 
 **[44Z · How many tones do we really need?](OpticalStates/fewteeth.md)** Twenty-four calibrated tones suffice for a tight power interval with a certified short impulse. A frequency shift gives an unavoidable square-root sensitivity.
+
+**[45A · A path test and a phase test](OpticalStates/fourcopies.md)** A threefold phase response passes every path-blocking contrast. An ideal four-arm replacement excludes it, yet very high multiples can pass approximately.
 
 ## Decide what survives
 

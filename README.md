@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [How many tones do we really need?](OpticalStates/fewteeth.md) Twenty-four calibrated tones suffice for a tight power interval with a certified short impulse. A frequency shift gives an unavoidable square-root sensitivity.
+**Current finding** · [A path test and a phase test](OpticalStates/fourcopies.md) A threefold phase response passes every path-blocking contrast. An ideal four-arm replacement excludes it, yet very high multiples can pass approximately.
 
 [Can the time light spends in a device explain where it comes out?](OpticalStates/distance-and-delay.md) connects the shortest delays, the inverse squared distance rule and the failure of a surface to predict a click.
 
@@ -300,6 +300,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [44X · Does the fastest complete exit select the same fringe?](OpticalStates/lastwave.md) | At the shortest span, a passive sorter must use the two-path fringe. Small integrated squared tails alone fail to protect that prediction. |
 | [44Y · How long does it take to sort a whole frequency comb?](OpticalStates/teeth.md) | Below one beat period the power curve is unique. At one period the exact lossless alternatives become visible. |
 | [44Z · How many imperfect tones suffice to infer the middle reading?](OpticalStates/fewteeth.md) | With a three-quarter-period deadline, 24 tests at 99.999% bound the halfway error below .89 percentage points. Calibration dominates the trial cost. |
+| [45A · Does the same time bound hold for a detector click?](OpticalStates/fourcopies.md) | Path blocking permits any integer harmonic. One ideal four-arm substitution selects the first but has no uniform tolerance guarantee. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

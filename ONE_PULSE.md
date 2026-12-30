@@ -1765,6 +1765,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [How many tones do we really need?](OpticalStates/fewteeth.md) · The unresolved slope near a peak sets the accuracy. More tones alone do not remove a common frequency offset.
 
+## 368. A path test and a phase test
+
+[A path test and a phase test](OpticalStates/fourcopies.md) · The number of paths involved in an event and how often its rate oscillates with phase are different. Four equal contributions separate the tests.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
