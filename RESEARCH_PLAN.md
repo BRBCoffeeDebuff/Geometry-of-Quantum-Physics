@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 44O.** Screen how finite sets of preparations and analyzers can certify the continuum lower bound up to a controlled deficit. Compare inner polytope constructions and the reported 1.238-bit benchmark. Give an explicit finite set with checkable constants and distinguish the input prior from channel capacity.
+**Current assignment — Note 44P.** Screen simulation rates for independent copies of a qubit with independently variable binary analyzers. Compare information cost with expected classical message length under unlimited shared randomness. Separate independent parallel from entangled measurements.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 44N](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 44O](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 44N |
+| Criterion | Assessment after 44O |
 |---|---|
-| Proof | [Visibility curve](OpticalStates/contrastcost-proof.md) gives an information bound without perfect preparation or perfect self-matching. |
-| Simplicity | This explains the best classical encoding for a given table. Direct quantum prediction remains shorter. |
-| Measurable distinction | [Noisy test](OpticalStates/contrastcost-check.md) targets at most one bit of classical information at 95% visibility. Both optical comparators agree. |
+| Proof | [Finite apparatus](OpticalStates/fewaxes-proof.md) guarantees over 1.261 bits on a finite grid and prior. |
+| Simplicity | The qubit overlap still gives the shortest direct prediction. Angular geometry helps quantify a competing classical explanation. |
+| Measurable distinction | [One-bit test](OpticalStates/fewaxes-check.md) uses 128 directions per side and all binary records with an explicit systematic error budget. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The one-bit crossing is a lower bound on classical resources. It does not measure the physical capacity of light.
+**Current limit.** This is a bound on information under causal assumptions. Its interpretation as a message rate needs a separate proof.
 
 ## Progress
 
@@ -506,8 +506,9 @@
 | [44L](OpticalStates/bias.md) | What is the least information a classical preparation must carry? | Rearrangement and an explicit sequence of angular tests match the known 1.208801-bit circle and 1.278652-bit sphere constructions under a uniform input prior. |
 | [44M](OpticalStates/lean.md) | Is the cosine hemisphere forced at the information minimum? | Every minimizing classical record reduces to the same cosine law and hemisphere answer up to null sets and redundant labels. A near-minimum controls averages only. |
 | [44N](OpticalStates/contrastcost.md) | How much information is required when the target probabilities are noisy? | A matching lower bound and construction cover all isotropic contrasts. At .95 visibility the full sphere requires 1.072465 bits of mutual information. |
-| [44O](#from-a-wave-to-a-detector-record) | Can a finite apparatus witness the information cost? | Next |
-| [44P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [44O](OpticalStates/fewaxes.md) | Can a finite apparatus witness the information cost? | With 2,048 directions on each side a finite test guarantees over 1.261 bits of classical information for the ideal qubit table. |
+| [44P](#from-a-wave-to-a-detector-record) | Can we translate the mutual information bound into a communication cost? | Next |
+| [44Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2112,7 +2113,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 44N.** The noisy answer table still requires only a simple pole and threshold decision to attain the least information.
 
-**Next assignment, 44O.** Screen how finite sets of preparations and analyzers can certify the continuum lower bound up to a controlled deficit. Compare inner polytope constructions and the reported 1.238-bit benchmark. Give an explicit finite set with checkable constants and distinguish the input prior from channel capacity.
+**Four hundred and thirty-sixth decision, 30 December 2026.** [44O](OpticalStates/fewaxes.md) certifies a finite lower bound for a specified prior and keeps the failed worst-angle estimate at 128 directions.
+
+**Simplicity check after 44O.** A finite list and a single score replace an entire response surface as a test of a resource bound.
+
+**Next assignment, 44P.** Screen simulation rates for independent copies of a qubit with independently variable binary analyzers. Compare information cost with expected classical message length under unlimited shared randomness. Separate independent parallel from entangled measurements.
 
 ## Define what light could minimize
 
@@ -3187,6 +3192,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[44M · The geometry of a minimum record](OpticalStates/lean.md)** Recover the hemisphere direction from the receiver's original decision probabilities. Rare extra clues prevent a uniform stability result.
 
 **[44N · Information at imperfect visibility](OpticalStates/contrastcost.md)** Randomizing some of the ideal arrows uniformly is less economical than changing the entire preparation density. Both give identical rates.
+
+**[44O · Finite settings constrain a classical record](OpticalStates/fewaxes.md)** A worst-angle calculation misses a one-bit threshold at 128 directions. Charging the average rounding loss recovers it.
 
 ## Decide what survives
 

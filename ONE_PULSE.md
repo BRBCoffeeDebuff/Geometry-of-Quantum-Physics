@@ -1717,6 +1717,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Information at imperfect visibility](OpticalStates/contrastcost.md) · At 95% visibility the best classical record needs about 1.0725 bits on the full sphere. A smoother distribution outperforms uniform dilution.
 
+## 356. Finite settings constrain a classical record
+
+[Finite settings constrain a classical record](OpticalStates/fewaxes.md) · A common grid of just 128 directions on each side already excludes a one-bit classical simulation of ideal qubit probabilities.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

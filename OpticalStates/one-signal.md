@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 44N in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 44O in brief.
 
 [How much geometry does a 70/30 prediction need?](winding-and-selection.md) follows a test from a phase dial to a table of measured binary answers.
 
@@ -682,6 +682,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## Information at imperfect visibility
 
 [See the calculation](contrastcost.md). At 95% visibility the best classical record needs about 1.0725 bits on the full sphere. A smoother distribution outperforms uniform dilution.
+
+## Finite settings constrain a classical record
+
+[See the calculation](fewaxes.md). A common grid of just 128 directions on each side already excludes a one-bit classical simulation of ideal qubit probabilities.
 
 ## Take stock
 
