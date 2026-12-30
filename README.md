@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [A longer signal cannot supply its own time origin](OpticalStates/morepulses.md) A fixed independent clock limits discrimination of aligned light from one common random shift, even with unlimited pulses. Frequency gaps can make a small clock completely blind.
 
+[Where does a light pulse keep time?](OpticalStates/what-the-switch-keeps.md) A surface measures how far a switch moves light in frequency. The same pulse can have a timing pattern only a joint reader can see. [Replay Notes 53K–53T](OpticalStates/README.md#replay).
+
 [Does a detector rate reveal how light travelled?](OpticalStates/what-one-port-knows.md) Keeping one detector isolated while mixing the other outputs already constrains the probabilities. Different whole waves still give identical path records. [Replay Notes 53A–53J](OpticalStates/README.md#replay).
 
 [Can geometry explain why a single path carries one unit?](OpticalStates/what-marks-a-path.md) A reliable path mark and one budget for every mixer select one signed phase unit. Averaging costs instead can select a different wave. The physical action scale and the occurrence of a record are open. [Replay Notes 52O–52Z](OpticalStates/README.md#replay).
