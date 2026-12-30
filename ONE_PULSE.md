@@ -2593,6 +2593,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One budget for any mixer](OpticalStates/commonbudget.md) · With three or more paths and fixed relative order, the least uniform budget selects the ordinary symmetric wave. A small excess bounds the weight in other rotation patterns.
 
+## 575. The cheapest reliable path mark
+
+[The cheapest reliable path mark](OpticalStates/pathmark.md) · With three or more paths, a perfectly phase-insensitive label at minimum uniform cost has one unit of absolute order. Either winding gives the ordinary path probabilities.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

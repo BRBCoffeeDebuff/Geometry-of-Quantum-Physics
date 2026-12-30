@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [One budget for any mixer](OpticalStates/commonbudget.md) With three or more paths and fixed relative order, the least uniform budget selects the ordinary symmetric wave. A small excess bounds the weight in other rotation patterns.
+**Current finding** · [The cheapest reliable path mark](OpticalStates/pathmark.md) With three or more paths, a perfectly phase-insensitive label at minimum uniform cost has one unit of absolute order. Either winding gives the ordinary path probabilities.
 
 [Can a shortest turn decide how much light a detector gets?](OpticalStates/what-a-turn-pays.md) A minimum on a time boundary selects the usual wave in a calibrated model. Two receivers then take equally short turns and produce opposite energy patterns with identical phase reports. [Replay Notes 52A–52N](OpticalStates/README.md#replay).
 
@@ -547,6 +547,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [52W · Does the least costly two-path wave have the ordinary total?](OpticalStates/zerocost.md) | At fixed difference two the boundary energy is least for (1, −1). The ordinary pair costs 2 against 4/3 for the signed alternative. |
 | [52X · When does the surface cost select the ordinary pair?](OpticalStates/fourpaths.md) | Two paths favor signed orders, three have a tie and four or more select the ordinary pair. Minimizing each apparatus separately conflicts with an unchanged source. |
 | [52Y · Can a single source obey the same budget for every mixer?](OpticalStates/commonbudget.md) | With three or more paths and fixed relative order, the least uniform budget selects the ordinary symmetric wave. A small excess bounds the weight in other rotation patterns. |
+| [52Z · Does a reliable path label select its own unit?](OpticalStates/pathmark.md) | With three or more paths, a perfectly phase-insensitive label at minimum uniform cost has one unit of absolute order. Either winding gives the ordinary path probabilities. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
