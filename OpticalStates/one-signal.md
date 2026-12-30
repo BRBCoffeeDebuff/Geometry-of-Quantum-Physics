@@ -2,7 +2,7 @@
 
 [What can returning light tell us about the inside of a detector?](inside-the-meter.md) · [How much of a quantum state can a surface reveal?](from-silence.md) · [Where the geometry of a light pulse works and where it breaks](square-and-record.md) · [What can two counters learn from a wave?](local-light.md) · [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 46U in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 46V in brief.
 
 [Why a dark port can tell us more than a bright one](darkness-and-clicks.md) traces how cancellation constrains single counts, why coincidences need a second argument and what the boundary must explain.
 
@@ -924,6 +924,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## The same average can hide different destinations
 
 [See the calculation](anchorpaths.md). A memory can save energy on middle paths and spend it on the ends. Changing the mixture used to check the mean or giving each path a zero among three patterns can prevent that deception.
+
+## A shorter delay and a second delay ask different questions
+
+[See the calculation](shortmask.md). Shortening a single delay fails on a new device for each choice. A fixed device that passes along a sequence tending to zero is much more constrained.
 
 ## Take stock
 

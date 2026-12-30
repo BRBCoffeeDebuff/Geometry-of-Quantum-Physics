@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 46V.** Screen finite time translations, short pulses and common phase ambiguity under one uniform mean. Can the original two circular profiles work at sufficiently short duration? Separate genuine information at one small delay from an assumed derivative or an extra coherent arm. Seek a finite-error result and determine what can give a physical action scale.
+**Current assignment — Note 46W.** Screen randomized time translations, analytic positive-frequency overlaps and harmonic extension. Can one random exposure law turn the two-profile limit into a quantitative energy test without differentiating noisy data? Compare stationary and moving generators. Identify the connection, if any, to the action distance between light histories.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 46U](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 46V](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What can returning light tell us about the inside of a detector?](OpticalStates/inside-the-meter.md) Two shortest arcs constrain where energy was held, even during motion. A complete brief exchange can still escape a finite-precision test. [Replay Notes 46I–46Q](OpticalStates/README.md#replay).
 
@@ -18,14 +18,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 46U |
+| Criterion | Assessment after 46V |
 |---|---|
-| Proof | [Multipath energy](OpticalStates/anchorpaths-proof.md) is fixed by three short delay patterns with one uniform mean, or two with an adjusted calibration. |
-| Simplicity | A zero setting is useful because an unexplained phase there has an independently bounded energy cost. |
-| Measurable distinction | [An explicit device](OpticalStates/anchorpaths-check.md) returns all three original optical tests perfectly while storing at most 31% on its second path. |
+| Proof | [One short exposure](OpticalStates/shortmask-proof.md) is insufficient at 49 paths. A limiting sequence on one fixed device determines the ideal assignment. |
+| Simplicity | A rare high level can make a full phase change at any chosen short duration. Its energy cost grows as duration shrinks. |
+| Measurable distinction | [Half-strength repeat](OpticalStates/shortmask-check.md) gives .537% failures, visible in 1,623 launches against a specified device. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Exact optical data and calibrated controls are still needed. The shortest delay alone does not pick an energy unit.
+**Current limit.** Differentiation at zero is a limiting statement with stringent error requirements. The action scale remains a calibration.
 
 ## Progress
 
@@ -575,8 +575,9 @@
 | [46S](OpticalStates/selfreference.md) | Can the local phase comparisons supply their own energy reference? | In stationary storage two quarter turns and an average energy bound force whole routing at exact optical agreement. Hidden responses can mask errors to fourth order. |
 | [46T](OpticalStates/movingmean.md) | Can a mean budget still constrain the location during motion? | Yes for two receivers when each launch conserves its own total. A worked drive fakes perfect phases even with only 1% of target initially present. |
 | [46U](OpticalStates/anchorpaths.md) | Can two local patterns still suffice for many paths when only the average energy is known? | Two can work for a weighted mean. A uniform mean fails on the earlier circular design even at perfect optical fidelity. Three small rotations suffice with equal weights. |
-| [46V](#from-a-wave-to-a-detector-record) | Does shortening a delay remove the invisible energy substitution with just two patterns? | Next |
-| [46W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [46V](OpticalStates/shortmask.md) | Does shortening a delay remove the invisible energy substitution with just two patterns? | Every predetermined short duration has an exact 49-path counterexample. One fixed device passing along a sequence tending to zero must store the correct amount and location. |
+| [46W](#from-a-wave-to-a-detector-record) | Can a distribution of delays replace the derivative at zero? | Next |
+| [46X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2425,7 +2426,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 46U.** A single mean over the wrong mixture can hide redistribution. A third pattern or a more deliberate calibration removes that ambiguity in the ideal model.
 
-**Next assignment, 46V.** Screen finite time translations, short pulses and common phase ambiguity under one uniform mean. Can the original two circular profiles work at sufficiently short duration? Separate genuine information at one small delay from an assumed derivative or an extra coherent arm. Seek a finite-error result and determine what can give a physical action scale.
+**Four hundred and ninety-fifth decision, 30 December 2026.** [46V](OpticalStates/shortmask.md) disproves uniform certification by shortening the two original patterns and proves the different limit for one fixed device at vanishing strengths.
+
+**Simplicity check after 46V.** A prescribed short delay can be evaded. Repeating on the same apparatus has content that the short-delay approximation lacks.
+
+**Next assignment, 46W.** Screen randomized time translations, analytic positive-frequency overlaps and harmonic extension. Can one random exposure law turn the two-profile limit into a quantitative energy test without differentiating noisy data? Compare stationary and moving generators. Identify the connection, if any, to the action distance between light histories.
 
 ## Define what light could minimize
 
@@ -3618,6 +3623,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[46T · How much energy must a moving memory have held?](OpticalStates/movingmean.md)** Two shortest-arc bounds share one conserved total. A bound on the average can then force the same amount every time. Unaccounted drive work defeats the inference.
 
 **[46U · The same average can hide different destinations](OpticalStates/anchorpaths.md)** Perfect optical returns at 32 paths can mask a badly misplaced deposit. Two patterns work with a changed calibration, three with equal weights.
+
+**[46V · A shorter delay and a second delay ask different questions](OpticalStates/shortmask.md)** A 49-path family defeats every single short duration. Keeping the memory fixed while testing a sequence of strengths instead forces correct storage under a mean cap.
 
 ## Decide what survives
 

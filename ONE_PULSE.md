@@ -1953,6 +1953,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The same average can hide different destinations](OpticalStates/anchorpaths.md) · A memory can save energy on middle paths and spend it on the ends. Changing the mixture used to check the mean or giving each path a zero among three patterns can prevent that deception.
 
+## 415. A shorter delay and a second delay ask different questions
+
+[A shorter delay and a second delay ask different questions](OpticalStates/shortmask.md) · Shortening a single delay fails on a new device for each choice. A fixed device that passes along a sequence tending to zero is much more constrained.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
