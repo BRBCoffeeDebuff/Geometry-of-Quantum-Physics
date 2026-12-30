@@ -2069,6 +2069,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [How much must we hear before a signal arrives?](OpticalStates/earlylate.md) · A signal changes only two bins. Earlier bins can still help by telling us about shared noise. The limit is a mean-subtracted staircase.
 
+## 444. Hearing the sign and missing the time
+
+[Hearing the sign and missing the time](OpticalStates/losttime.md) · Two staircases with equal final height are cheap to confuse. Their timing can stay uncertain even as the sign error falls.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

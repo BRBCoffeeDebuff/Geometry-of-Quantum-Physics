@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 47Y.** Screen position finding, signed pulse trains and displacement discrimination with unknown arrival. Can one preparation learn the sign for an unknown shift time? Compare learning the time itself, including an unbounded observation interval and a protected partner.
+**Current assignment — Note 47Z.** Screen orthogonal shift probes, delocalized cat states and quantum sensing over an unknown location. For a growing set of arrival times, find the least incident excitation per possible arrival that permits reliable sign recognition. Account for memory and collection time.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 47X](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 47Y](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [When can a wave give a definite answer?](OpticalStates/when-a-wave-decides.md) links thermal light, a noisy dial and a test of where an apparent quantum of action comes from. [Replay Notes 47K–47T](OpticalStates/README.md#replay).
 
@@ -24,14 +24,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 47X |
+| Criterion | Assessment after 47Y |
 |---|---|
-| Proof | [Theorem](OpticalStates/earlylate-proof.md) includes a finite number of temporal modes and limits before and after the signal. |
-| Simplicity | The same interference law explains the ordinary forward-time prediction. |
-| Measurable distinction | [Trial](OpticalStates/earlylate-check.md) compares two specified six-bin readers. |
+| Proof | [Proof](OpticalStates/losttime-proof.md) distinguishes joint sign and time decisions, including the order of limits. |
+| Simplicity | The induced change-point comparison is a standard quantum discrimination problem. |
+| Measurable distinction | [Control](OpticalStates/losttime-check.md) uses 34 starts to detect a nearly perfect external timing label. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A known arrival bin, initial state, delay and access to only one output are assumed.
+**Current limit.** The protected modes and collection times can grow without bound.
 
 ## Progress
 
@@ -610,8 +610,9 @@
 | [47V](OpticalStates/lostfield.md) | What distance between two light histories survives a frequency-dependent loss? | The minimum cost of simulating the detected shift through unused ports sets the ultimate error. A transparent point need not allow one perfect reading. |
 | [47W](OpticalStates/edgecost.md) | How quickly can a reader approach certainty near a transparent frequency? | Negative log error can grow linearly in incident excitation. Gaussian inputs reach only square-root growth. The receiver uses increasingly long modes. |
 | [47X](OpticalStates/earlylate.md) | How much time must the reader collect before and after the pulse? | A staircase with its mean removed gives the exact time limit. Both the preparation and the shorter side of the observation window restrict accuracy. |
-| [47Y](#from-a-wave-to-a-detector-record) | Can we tell the sign of a pulse while missing its time? | Next |
-| [47Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [47Y](OpticalStates/losttime.md) | Can we tell the sign of a pulse while missing its time? | The sign can approach certainty while adjacent arrival times remain confusable. Staircase differences give a pure-state change-point problem. |
+| [47Z](#from-a-wave-to-a-detector-record) | How much energy per possible arrival is really needed to read the sign? | Next |
+| [48A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2579,7 +2580,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 47X.** Subtracting the height average of a staircase replaces a noise matrix inverse.
 
-**Next assignment, 47Y.** Screen position finding, signed pulse trains and displacement discrimination with unknown arrival. Can one preparation learn the sign for an unknown shift time? Compare learning the time itself, including an unbounded observation interval and a protected partner.
+**Five hundred and twenty-fourth decision, 30 December 2026.** [47Y](OpticalStates/losttime.md) reduces joint sign and time decisions to a change-point ensemble and distinguishes the fixed-budget and unlimited-preparation limits.
+
+**Simplicity check after 47Y.** Subtracting staircases explains which information can survive. An actual record remains an assumption.
+
+**Next assignment, 47Z.** Screen orthogonal shift probes, delocalized cat states and quantum sensing over an unknown location. For a growing set of arrival times, find the least incident excitation per possible arrival that permits reliable sign recognition. Account for memory and collection time.
 
 ## Define what light could minimize
 
@@ -3830,6 +3835,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[47W · Why a sharp wave edge can help at high energy](OpticalStates/edgecost.md)** A confined wave eventually outperforms every Gaussian preparation at a quadratic transparency edge. The gain assumes very long wave packets.
 
 **[47X · How much must we hear before a signal arrives?](OpticalStates/earlylate.md)** Earlier readings carry no sign information on their own. Keeping them can make the later joint reading more accurate. The shorter side of the window limits the gain.
+
+**[47Y · Hearing the sign and missing the time](OpticalStates/losttime.md)** Two shifted staircases differ only over a short interval. That leaves timing mistakes even when the sign can be read almost perfectly.
 
 ## Decide what survives
 

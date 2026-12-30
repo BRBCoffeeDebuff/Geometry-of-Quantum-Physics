@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [How much must we hear before a signal arrives?](OpticalStates/earlylate.md) Earlier readings carry no sign information on their own. Keeping them can make the later joint reading more accurate. The shorter side of the window limits the gain.
+**Current finding** · [Hearing the sign and missing the time](OpticalStates/losttime.md) Two shifted staircases differ only over a short interval. That leaves timing mistakes even when the sign can be read almost perfectly.
 
 [When can a wave give a definite answer?](OpticalStates/when-a-wave-decides.md) links thermal light, a noisy dial and a test of where an apparent quantum of action comes from. [Replay Notes 47K–47T](OpticalStates/README.md#replay).
 
@@ -392,6 +392,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [47V · What distance between two light histories survives a frequency-dependent loss?](OpticalStates/lostfield.md) | The minimum cost of simulating the detected shift through unused ports sets the ultimate error. A transparent point need not allow one perfect reading. |
 | [47W · How quickly can a reader approach certainty near a transparent frequency?](OpticalStates/edgecost.md) | Negative log error can grow linearly in incident excitation. Gaussian inputs reach only square-root growth. The receiver uses increasingly long modes. |
 | [47X · How much time must the reader collect before and after the pulse?](OpticalStates/earlylate.md) | A staircase with its mean removed gives the exact time limit. Both the preparation and the shorter side of the observation window restrict accuracy. |
+| [47Y · Can we tell the sign of a pulse while missing its time?](OpticalStates/losttime.md) | The sign can approach certainty while adjacent arrival times remain confusable. Staircase differences give a pure-state change-point problem. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
