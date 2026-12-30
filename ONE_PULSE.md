@@ -2397,6 +2397,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Balance at the last available zero](OpticalStates/edgezero.md) · For twice as many distinct lines as photons, only equal phase shares permit zero error. The optimal error grows quadratically near balance for each fixed list.
 
+## 526. The positive half of a cosine
+
+[The positive half of a cosine](OpticalStates/halfwave.md) · A two-sided angular wave gives perfect continuum sign decisions at finite mean order. One-sided shifts and a fully phase-averaged finite-photon apparatus cannot do so.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
