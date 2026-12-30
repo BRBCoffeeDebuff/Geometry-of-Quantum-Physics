@@ -2529,6 +2529,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [An empty path fixes the shared offset](OpticalStates/emptyarm.md) · A contractible relative turn plus an exactly zero arm forces integer phase orders on its passive orbit. Without that calibration a continuous common shift is possible.
 
+## 559. A missing direction fixes the whole wave
+
+[A missing direction fixes the whole wave](OpticalStates/onearm.md) · A single missing negative order on the passive orbit makes its overlap the nth power and fixes multinomial order statistics.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

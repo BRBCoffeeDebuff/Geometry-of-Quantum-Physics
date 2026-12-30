@@ -448,7 +448,8 @@ def main():
                        "pairturn.py", "pairturn_plot.py",
                        "phasewall.py", "phasewall_plot.py",
                        "pairplates.py", "pairplates_plot.py",
-                       "emptyarm.py", "emptyarm_plot.py"):
+                       "emptyarm.py", "emptyarm_plot.py",
+                       "onearm.py", "onearm_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))
