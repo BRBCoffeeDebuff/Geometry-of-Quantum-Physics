@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [The detector left alone](OpticalStates/isolatedport.md) A known Gleason argument extends to ordered outputs with fixed biases. Two calibration settings give a sharp square-root error bound under exact isolation.
+**Current finding** · [How much an isolated detector can drift](OpticalStates/almostalone.md) Averaging three kinds of frames gives a uniform probability bound with calibration errors and misses. An arbitrarily small average drift can hide a 50-point error.
 
 [Can geometry explain why a single path carries one unit?](OpticalStates/what-marks-a-path.md) A reliable path mark and one budget for every mixer select one signed phase unit. Averaging costs instead can select a different wave. The physical action scale and the occurrence of a record are open. [Replay Notes 52O–52Z](OpticalStates/README.md#replay).
 
@@ -559,6 +559,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [53G · Does adding a path compare the complete waves?](OpticalStates/whichbypass.md) | More path mixers leave all signed powers indistinguishable. Separate control of four whole histories can test whether disjoint changes add. |
 | [53H · Can two independent changes replace the minimum?](OpticalStates/disjoint.md) | Two disjoint quarter turns give a sharp bound on everything beyond a single signed wave and a scalar. Orthogonal calibration includes the scalar in the same bound. |
 | [53I · What do two calibrations and an isolated port already predict?](OpticalStates/isolatedport.md) | A known Gleason argument extends to ordered outputs with fixed biases. Two calibration settings give a sharp square-root error bound under exact isolation. |
+| [53J · What if an isolated output can drift a little?](OpticalStates/almostalone.md) | Averaging three kinds of frames gives a uniform probability bound with calibration errors and misses. An arbitrarily small average drift can hide a 50-point error. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

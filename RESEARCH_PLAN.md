@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 53J.** Screen approximate isolation with measured misses. Search for an explicit bound or a discontinuity, beginning with three paths.
+**Current assignment — Note 53K.** Screen whether two mixer histories with the same endpoint must agree on a path record. Compare time-dependent control loops, hidden memory and a boundary description of the complete pulse.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 53I](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 53J](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Can geometry explain why a single path carries one unit?](OpticalStates/what-marks-a-path.md) A reliable path mark and one budget for every mixer select one signed phase unit. Averaging costs instead can select a different wave. The physical action scale and the occurrence of a record are open. [Replay Notes 52O–52Z](OpticalStates/README.md#replay).
 
@@ -50,14 +50,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 53I |
+| Criterion | Assessment after 53J |
 |---|---|
-| Proof | [Derivation](OpticalStates/isolatedport-proof.md) and boundary of validity. |
-| Simplicity | This is a shorter route to the probabilities. It assumes a complete unitary setting description and an exhaustive record. No shortest-history hypothesis is needed. |
-| Measurable distinction | [Tests](OpticalStates/isolatedport-check.md) and [results](OpticalStates/isolatedport-data.csv). |
+| Proof | [Derivation](OpticalStates/almostalone-proof.md) and boundary of validity. |
+| Simplicity | The proof uses three-dimensional averages and two calibrations. It loses exact constants and needs bounds at every setting. |
+| Measurable distinction | [Tests](OpticalStates/almostalone-check.md) and [results](OpticalStates/almostalone-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Gleason and complementary-unitary invariance are prior. No explanation of the occurrence or energy of the record follows.
+**Current limit.** The uniform hypothesis cannot be certified from a random scan alone. The ordinary path probabilities still do not explain which event occurred.
 
 ## Progress
 
@@ -777,8 +777,9 @@
 | [53G](OpticalStates/whichbypass.md) | Does adding a path compare the complete waves? | More path mixers leave all signed powers indistinguishable. Separate control of four whole histories can test whether disjoint changes add. |
 | [53H](OpticalStates/disjoint.md) | Can two independent changes replace the minimum? | Two disjoint quarter turns give a sharp bound on everything beyond a single signed wave and a scalar. Orthogonal calibration includes the scalar in the same bound. |
 | [53I](OpticalStates/isolatedport.md) | What do two calibrations and an isolated port already predict? | A known Gleason argument extends to ordered outputs with fixed biases. Two calibration settings give a sharp square-root error bound under exact isolation. |
-| [53J](#from-a-wave-to-a-detector-record) | Can a small failure of isolation change the conclusion about the path law? | Next |
-| [53K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [53J](OpticalStates/almostalone.md) | What if an isolated output can drift a little? | Averaging three kinds of frames gives a uniform probability bound with calibration errors and misses. An arbitrarily small average drift can hide a 50-point error. |
+| [53K](#from-a-wave-to-a-detector-record) | Does the output depend only on the final mixer or on the route through time? | Next |
+| [53L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3326,7 +3327,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 53I.** This is a shorter route to the probabilities. It assumes a complete unitary setting description and an exhaustive record. No shortest-history hypothesis is needed.
 
-**Next assignment, 53J.** Screen approximate isolation with measured misses. Search for an explicit bound or a discontinuity, beginning with three paths.
+**Six hundred and sixty-fifth decision, 30 December 2026.** [53J](OpticalStates/almostalone.md) bounds the error for individual groups of ports and exhibits a continuous fault missed by average checks.
+
+**Simplicity check after 53J.** The proof uses three-dimensional averages and two calibrations. It loses exact constants and needs bounds at every setting.
+
+**Next assignment, 53K.** Screen whether two mixer histories with the same endpoint must agree on a path record. Compare time-dependent control loops, hidden memory and a boundary description of the complete pulse.
 
 ## Define what light could minimize
 
@@ -4859,6 +4864,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[53H · Two changes that simply add](OpticalStates/disjoint.md)** Two disjoint quarter turns give a sharp bound on everything beyond a single signed wave and a scalar. Orthogonal calibration includes the scalar in the same bound.
 
 **[53I · The detector left alone](OpticalStates/isolatedport.md)** A known Gleason argument extends to ordered outputs with fixed biases. Two calibration settings give a sharp square-root error bound under exact isolation.
+
+**[53J · How much an isolated detector can drift](OpticalStates/almostalone.md)** Averaging three kinds of frames gives a uniform probability bound with calibration errors and misses. An arbitrarily small average drift can hide a 50-point error.
 
 ## Decide what survives
 

@@ -2633,6 +2633,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The detector left alone](OpticalStates/isolatedport.md) · A known Gleason argument extends to ordered outputs with fixed biases. Two calibration settings give a sharp square-root error bound under exact isolation.
 
+## 585. How much an isolated detector can drift
+
+[How much an isolated detector can drift](OpticalStates/almostalone.md) · Averaging three kinds of frames gives a uniform probability bound with calibration errors and misses. An arbitrarily small average drift can hide a 50-point error.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
