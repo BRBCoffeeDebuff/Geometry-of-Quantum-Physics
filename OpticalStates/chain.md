@@ -4,6 +4,8 @@
 
 **We have a geometric comparison of light signals and a conditional reconstruction of optical quantum mechanics. We still lack a physical explanation of why one detector takes one fixed amount of action.** Follow one pulse from its wave shape to a pair of receivers.
 
+[The argument for equally spaced readings](angles-and-amounts.md) starts with the displaced wave fraction and compares direct empty ports with full return after reversal.
+
 ## What is the distance between two versions of the pulse?
 
 Put the two recordings on the same clock. Subtract them and integrate the signed difference. For a repeating signal with zero average, the resulting trace can live on a circle. Imagine it as the height of the rim of a sheet. Adjust the inside until the integral of squared slope is as small as possible.

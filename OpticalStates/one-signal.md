@@ -665,6 +665,8 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 
 ## Take stock
 
+[Two and three paths, from the pulse to the amounts](angles-and-amounts.md) distinguishes the geometric displacement from the assumed relation between the clock and the measured return.
+
 | Picture | What it explains | What it uses |
 |---|---|---|
 | A pair of shapes traced against each other | How the measured area limits blank alarms during removal | A fixed incident quadrature, a Gaussian field vacuum and control of one quantum oscillator |

@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [A third path fixes the size of the step](OpticalStates/thirdpath.md) A two-port comparison and one additional multiport phase rule force equally spaced readings and their joint probabilities. Ordinary quantum mechanics gives the same answer.
 
+[How do two phase tests constrain the size of a detector reading?](OpticalStates/angles-and-amounts.md) connects light histories and a shared blank event to a conditional derivation of whole amounts. It spells out the phase law that still needs an explanation.
+
 [How much geometry does a 70/30 prediction need?](OpticalStates/winding-and-selection.md) connects phase winding, the two sides of a state sphere and the fourth setting that exposes a false probability law.
 
 [Can the shortest history tell us which detector fires?](OpticalStates/curvature-and-time.md) explains what a boundary minimum can tell us about the meter and why two different readings can follow the same shortest loop.

@@ -6,6 +6,8 @@
 
 ## Current assessment
 
+[Read the short explanation of the two- and three-path results](OpticalStates/angles-and-amounts.md) · [Three-path proof](OpticalStates/thirdpath-proof.md) · [Reproduce the nine studies](OpticalStates/README.md#replay)
+
 **A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 44I](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 | Criterion | Assessment after 44I |
@@ -532,6 +534,7 @@ This is the project's “time space” hypothesis. Its strongest form says the g
 | **Multiple boundary signals** | The same minimum for every fixed analyzer direction determines the joint physics. | [42Z–43H synthesis](OpticalStates/currents-and-order.md). Every fixed angle can agree while two successive operations differ. The same filling evaluated on a product measures a mixed response up to a bounded coefficient. |
 | **Curvature, clocks and meter shifts** | Minimum length and minimum harmonic cost at fixed geometric phase select two adjacent shifts. | [43I–43Q synthesis](OpticalStates/curvature-and-time.md). A smooth change of speed leaves both minima intact and sends 6.912% outside the intended pair. Bound the squared speed and calibrate the connection to recover a quantitative guarantee. |
 | **A sphere of preparations** | A minimum on the boundary determines the response and an individual reading. | [43R–43Z synthesis](OpticalStates/winding-and-selection.md). Giving up the common phase replaces a four-ball filling by a jump across a two-sphere. A smooth invertible map can concentrate toward a pole. Check balance and compare the three-shape binary alternative independently. |
+| **The same blank on two paths** | A distance between wave histories fixes whole detector readings and their joint probabilities. | [44A–44I synthesis](OpticalStates/angles-and-amounts.md). The boundary norm gives the displaced fraction. Reconstructing equally spaced amounts also takes a common injective response and a probability rule for coherent return. Check this rule against an explicit reversible meter before interpreting it as a consequence of the boundary minimum. |
 | **Possible common explanation** | The same rule for composing adjacent regions predicts a phase, a causal response, a probability and a unit of action. | Write the map in both directions, identify what gets discarded, and exhibit a held-out test. Count all assumptions about the Hilbert space, probability, calibration, state, boundary clock, geometry and constants. Retire any claimed derivation that puts the answer into the encoding. |
 
 A boundary condition can do several distinct jobs here. For a pulse history the boundary is time and the surface minimizes a squared gradient. For a swept transfer the boundary is the starting momentum and a logarithmic average constrains a probability. Both calculations use harmonic analysis. An identification of the two physical inputs would require an independent preparation map. Neither calculation establishes a trajectory through a second time dimension.
