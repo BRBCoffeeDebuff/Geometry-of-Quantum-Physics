@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 44L.** Screen the information in any classical preparation that reproduces the planar and spherical qubit response for every analyzer. Compare known communication bounds and the cosine hemisphere model. Try a geometric proof using rearrangement and entropy with positive finite kernels.
+**Current assignment — Note 44M.** Screen whether every information-minimizing record reduces to a hemisphere answer up to irrelevant variation. Derive quantitative stability or a counterexample. Check response symmetrization and recover the law of the normal. Compare 32F and the classical simulation literature.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 44K](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 44L](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 44K |
+| Criterion | Assessment after 44L |
 |---|---|
-| Proof | [Stationary return](OpticalStates/region-proof.md) with a positive uniform fraction fails for the full one-unit curve. A biased preparation works exactly. |
-| Simplicity | An ordinary dial with cosine-distributed starts suffices for a single fringe. Its preparation remains an input. |
-| Measurable distinction | [Two angles](OpticalStates/region-check.md) bound a uniform population component using the stationary chain inequality. |
+| Proof | [Entropy argument](OpticalStates/bias-proof.md) gives 1.278652 bits as the least classical mutual information for uniform sphere inputs with arbitrary binary analyzers. This proof needs independent review. |
+| Simplicity | The minimum supplies a reason to study a simple known model. It takes the qubit law as input. |
+| Measurable distinction | [Finite score](OpticalStates/bias-check.md) distinguishes an at-most-one-bit classical record from the specified qubit probabilities. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The reversible dial does not yet explain its preparation or the joint phase rule.
+**Current limit.** No inference of a physical classical record, absolute action scale or mechanism for an individual event. A noise-free table was specified.
 
 ## Progress
 
@@ -503,8 +503,9 @@
 | [44I](OpticalStates/thirdpath.md) | Can three paths remove the assumption about the mean? | A positive three-way splitter with joint phase consistency fixes equal action levels by conservation, without the mean assumption. Separate marginals fail. |
 | [44J](OpticalStates/armclock.md) | What connects a probability histogram to coherent return? | A bounded reversible pointer recovers an average phase but misses the blank probability. A 70/30 half-cycle gives squared pointer one, wave fraction .16 and zero complete classical returns. |
 | [44K](OpticalStates/region.md) | Can a phase-space return event explain the clock rule? | Stationary overlap obeys an established chain bound. A cosine-biased dial escapes and exactly reproduces the single-unit curve. |
-| [44L](#from-a-wave-to-a-detector-record) | What is the least information a classical preparation must carry? | Next |
-| [44M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [44L](OpticalStates/bias.md) | What is the least information a classical preparation must carry? | Rearrangement and an explicit sequence of angular tests match the known 1.208801-bit circle and 1.278652-bit sphere constructions under a uniform input prior. |
+| [44M](#from-a-wave-to-a-detector-record) | Is the cosine hemisphere forced at the information minimum? | Next |
+| [44N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2097,7 +2098,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 44K.** The same dial can reproduce the observed curve by moving the assumption into its initial distribution.
 
-**Next assignment, 44L.** Screen the information in any classical preparation that reproduces the planar and spherical qubit response for every analyzer. Compare known communication bounds and the cosine hemisphere model. Try a geometric proof using rearrangement and entropy with positive finite kernels.
+**Four hundred and thirty-third decision, 30 December 2026.** [44L](OpticalStates/bias.md) gives a matching information lower bound for all measurable classical records of a uniform direction, subject to independent review.
+
+**Simplicity check after 44L.** A hemisphere and a cosine density reach the least information cost. Mutual information measures a classical representation of the qubit table.
+
+**Next assignment, 44M.** Screen whether every information-minimizing record reduces to a hemisphere answer up to irrelevant variation. Derive quantitative stability or a counterexample. Check response symmetrization and recover the law of the normal. Compare 32F and the classical simulation literature.
 
 ## Define what light could minimize
 
@@ -3166,6 +3171,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[44J · The clock and the empty port disagree](OpticalStates/armclock.md)** A reversible classical spin tracks an arm phase perfectly. Its squared mean can be one while the displaced port is never empty.
 
 **[44K · Which points were allowed to start?](OpticalStates/region.md)** Return to a fixed region cannot produce the one-unit curve with a uniform population floor. A cosine preparation can.
+
+**[44L · The least a classical record must remember](OpticalStates/bias.md)** For uniform qubit directions, the cosine model reaches an information lower bound. This uses the measured table and does not explain the origin of the probabilities.
 
 ## Decide what survives
 

@@ -1705,6 +1705,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Which points were allowed to start?](OpticalStates/region.md) · The dial and its return window can stay unchanged while a bias in the initial population changes the entire curve.
 
+## 353. The least a classical record must remember
+
+[The least a classical record must remember](OpticalStates/bias.md) · A hemisphere with cosine-weighted directions attains the lowest classical information cost we derive from the given qubit probabilities.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
