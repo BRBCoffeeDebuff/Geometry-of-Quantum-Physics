@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 53B.** Screen phase randomization of the final paths against coherent detector faults. Seek a size-independent statement and bound the number of settings.
+**Current assignment — Note 53C.** Screen a directly measurable alternative to the uniform budget using relative rotations. Include the three-path exception and a calibration requiring only finite phase settings.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 53A](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 53B](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Can geometry explain why a single path carries one unit?](OpticalStates/what-marks-a-path.md) A reliable path mark and one budget for every mixer select one signed phase unit. Averaging costs instead can select a different wave. The physical action scale and the occurrence of a record are open. [Replay Notes 52O–52Z](OpticalStates/README.md#replay).
 
@@ -50,14 +50,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 53A |
+| Criterion | Assessment after 53B |
 |---|---|
-| Proof | [Derivation](OpticalStates/softmark-proof.md) and boundary of validity. |
-| Simplicity | A coherent sum can expose a fault that is weak on every calibration input. |
-| Measurable distinction | [Tests](OpticalStates/softmark-check.md) and [results](OpticalStates/softmark-data.csv). |
+| Proof | [Derivation](OpticalStates/phaseguard-proof.md) and boundary of validity. |
+| Simplicity | The masks suppress unwanted interference even though high-order sectors can alias. |
+| Measurable distinction | [Tests](OpticalStates/phaseguard-check.md) and [results](OpticalStates/phaseguard-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The cost and calibration premises are uniform. Small excess does not certify an exact absolute charge.
+**Current limit.** A different experiment is needed, and a uniform upper bound on the cost is not established by path calibration.
 
 ## Progress
 
@@ -769,8 +769,9 @@
 | [52Y](OpticalStates/commonbudget.md) | Can a single source obey the same budget for every mixer? | With three or more paths and fixed relative order, the least uniform budget selects the ordinary symmetric wave. A small excess bounds the weight in other rotation patterns. |
 | [52Z](OpticalStates/pathmark.md) | Does a reliable path label select its own unit? | With three or more paths, a perfectly phase-insensitive label at minimum uniform cost has one unit of absolute order. Either winding gives the ordinary path probabilities. |
 | [53A](OpticalStates/softmark.md) | Can noisy path identification still select the wave? | The wave is stable under simultaneous small cost and calibration errors. A reader can nevertheless move a whole superposition to the wrong group as the array grows. |
-| [53B](#from-a-wave-to-a-detector-record) | Can one final phase control preserve path accuracy in a large array? | Next |
-| [53C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [53B](OpticalStates/phaseguard.md) | Can finite phase controls make path accuracy independent of the array size? | Two independent phase plates give a linear bound on averaged output error independent of path count. The plates need only 2m+1 settings each. |
+| [53C](#from-a-wave-to-a-detector-record) | Can a measured return replace the assumed surface budget? | Next |
+| [53D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3286,7 +3287,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 53A.** A coherent sum can expose a fault that is weak on every calibration input.
 
-**Next assignment, 53B.** Screen phase randomization of the final paths against coherent detector faults. Seek a size-independent statement and bound the number of settings.
+**Six hundred and fifty-seventh decision, 30 December 2026.** [53B](OpticalStates/phaseguard.md) eliminates coherent error growth with array size by a finite randomization at each end.
+
+**Simplicity check after 53B.** The masks suppress unwanted interference even though high-order sectors can alias.
+
+**Next assignment, 53C.** Screen a directly measurable alternative to the uniform budget using relative rotations. Include the three-path exception and a calibration requiring only finite phase settings.
 
 ## Define what light could minimize
 
@@ -4803,6 +4808,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[52Z · The cheapest reliable path mark](OpticalStates/pathmark.md)** With three or more paths, a perfectly phase-insensitive label at minimum uniform cost has one unit of absolute order. Either winding gives the ordinary path probabilities.
 
 **[53A · How a small calibration error can change every report](OpticalStates/softmark.md)** The wave is stable under simultaneous small cost and calibration errors. A reader can nevertheless move a whole superposition to the wrong group as the array grows.
+
+**[53B · A random phase at each end](OpticalStates/phaseguard.md)** Two independent phase plates give a linear bound on averaged output error independent of path count. The plates need only 2m+1 settings each.
 
 ## Decide what survives
 

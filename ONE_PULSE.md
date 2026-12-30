@@ -2601,6 +2601,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [How a small calibration error can change every report](OpticalStates/softmark.md) · The wave is stable under simultaneous small cost and calibration errors. A reader can nevertheless move a whole superposition to the wrong group as the array grows.
 
+## 577. A random phase at each end
+
+[A random phase at each end](OpticalStates/phaseguard.md) · Two independent phase plates give a linear bound on averaged output error independent of path count. The plates need only 2m+1 settings each.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
