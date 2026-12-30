@@ -2017,6 +2017,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Two tones and a single energy budget](OpticalStates/twotones.md) · A common budget gives the same width in every direction. Separate budgets leave more room on a diagonal.
 
+## 431. A pulse with a continuum of frequencies
+
+[A pulse with a continuum of frequencies](OpticalStates/openfield.md) · Matched packets constrain a continuous spectrum. The best possible fringe has the same leading energy law.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

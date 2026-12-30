@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 47L.** Screen thermal field states, infinite-mode displacements and phase-space localization. Does the sharp interference law survive for an open field with a continuous spectrum? Work on a bounded band first, then test infrared and high-frequency tails without exchanging limits.
+**Current assignment — Note 47M.** Screen stability of thermal state certification and finite-resolution displacement tests. What happens to the sharp coefficient when local equilibrium is known only to finite accuracy? Find the needed accuracy or a counterexample, then return to how a detector acquires a stable discrete reading.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 47K](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 47L](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What can light remember about a path?](OpticalStates/what-light-records.md) connects the minimum for a light history to interference, readable records and shared errors. [Replay Notes 47A–47J](OpticalStates/README.md#replay).
 
@@ -22,14 +22,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 47K |
+| Criterion | Assessment after 47L |
 |---|---|
-| Proof | [Two-tone theorem](OpticalStates/twotones-proof.md) fixes the leading contrast cost for any finite frequency partition. |
-| Simplicity | An energy ellipsoid explains why joint and separate thermal calibrations yield different bounds. |
-| Measurable distinction | [Two-tone comparison](OpticalStates/twotones-check.md) separates ordinary independent preparations. There is no departure from quantum mechanics. |
+| Proof | [Thermal field theorem](OpticalStates/openfield-proof.md) covers continuous spectra and finite-energy high-frequency tails at fixed depth. |
+| Simplicity | The energy of the difference pulse replaces all frequency coordinates in the leading coefficient. |
+| Measurable distinction | [Four-receiver comparison](OpticalStates/openfield-check.md) tests shared phase noise within standard physics. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The argument uses a finite list of modes and the quantum oscillator spectrum.
+**Current limit.** Exact equilibrium and controlled Weyl translations remain inputs. The theorem concerns an optimum over preparations.
 
 ## Progress
 
@@ -595,8 +595,9 @@
 | [47I](OpticalStates/thinfringe.md) | Can interference alone exclude small groups? | A calibrated displacement and local noise bound suffice. Shared rare packets change the optimal rate of fringe decay even with exact thermal marginals. |
 | [47J](OpticalStates/boxfringe.md) | What fixes the rate at which an interference record fades? | For fixed entanglement depth and exact single-oscillator thermal states the best log visibility cost grows as the square root of the group count. A confined translation fixes its exact coefficient. |
 | [47K](OpticalStates/twotones.md) | Does the shape of the pulse matter when the receiver has many frequencies? | At fixed finite mode count the best leading cost uses total difference energy for a thermal receiver and the largest single-tone energy for separate calibrations. |
-| [47L](#from-a-wave-to-a-detector-record) | What happens to the best interference when a pulse has a continuum of frequencies? | Next |
-| [47M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [47L](OpticalStates/openfield.md) | What happens to the best interference when a pulse has a continuum of frequencies? | The sharp fixed-depth coefficient survives for an entire locally thermal field with finite difference energy and finite thermal phase variance. |
+| [47M](#from-a-wave-to-a-detector-record) | How precisely would a receiver need to be calibrated? | Next |
+| [47N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2511,7 +2512,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 47K.** A single rescaling makes the finite-mode bound independent of the spectrum under joint equilibrium. Separate thermometers leave a different allowed region.
 
-**Next assignment, 47L.** Screen thermal field states, infinite-mode displacements and phase-space localization. Does the sharp interference law survive for an open field with a continuous spectrum? Work on a bounded band first, then test infrared and high-frequency tails without exchanging limits.
+**Five hundred and eleventh decision, 30 December 2026.** [47L](OpticalStates/openfield.md) derives the same sharp leading cost on an open thermal field. A gradual energy cutoff handles long tails and local noise can be restored without extra dephasing.
+
+**Simplicity check after 47L.** Finite bands and a single coordinated noise variable remove the need for a global thermal density matrix. Exact local field states remain strong inputs.
+
+**Next assignment, 47M.** Screen stability of thermal state certification and finite-resolution displacement tests. What happens to the sharp coefficient when local equilibrium is known only to finite accuracy? Find the needed accuracy or a counterexample, then return to how a detector acquires a stable discrete reading.
 
 ## Define what light could minimize
 
@@ -3736,6 +3741,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[47J · Why a square root and why π?](OpticalStates/boxfringe.md)** The first standing wave fixes the exact rate of contrast loss with many locally thermal receivers at bounded entanglement depth. The action unit cancels from the leading coefficient in energy units.
 
 **[47K · Two tones and a single energy budget](OpticalStates/twotones.md)** A thermal receiver sets a circular boundary in energy coordinates. Two tones tested separately can share rare excursions inside a larger square.
+
+**[47L · A pulse with a continuum of frequencies](OpticalStates/openfield.md)** The sharp energy law survives in an open thermal field. A matched wave packet in each band and a common noise constraint suffice for the two bounds.
 
 ## Decide what survives
 
