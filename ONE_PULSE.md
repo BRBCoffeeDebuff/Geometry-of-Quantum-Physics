@@ -2013,6 +2013,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Why a square root and why π?](OpticalStates/boxfringe.md) · A finite interval determines the shape that best survives a displacement.
 
+## 430. Two tones and a single energy budget
+
+[Two tones and a single energy budget](OpticalStates/twotones.md) · A common budget gives the same width in every direction. Separate budgets leave more room on a diagonal.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

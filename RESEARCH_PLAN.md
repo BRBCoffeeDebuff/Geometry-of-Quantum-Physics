@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 47K.** Screen thermal multimode couplings and finite-time displacement records. Does the leading constant depend only on the energy of the difference pulse for a receiver containing many frequencies? Start with two unequal frequencies. Separate Gibbs equilibrium of the whole receiver from matching each individual tone, and check the continuum limit before drawing conclusions about light.
+**Current assignment — Note 47L.** Screen thermal field states, infinite-mode displacements and phase-space localization. Does the sharp interference law survive for an open field with a continuous spectrum? Work on a bounded band first, then test infrared and high-frequency tails without exchanging limits.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 47J](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 47K](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What can light remember about a path?](OpticalStates/what-light-records.md) connects the minimum for a light history to interference, readable records and shared errors. [Replay Notes 47A–47J](OpticalStates/README.md#replay).
 
@@ -22,14 +22,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 47J |
+| Criterion | Assessment after 47K |
 |---|---|
-| Proof | [Exact leading coefficient](OpticalStates/boxfringe-proof.md) follows for local Gibbs states at bounded entanglement depth. |
-| Simplicity | The action scale drops out when using the energy of the difference wave. |
-| Measurable distinction | No departure from quantum mechanics. A [finite fringe test](OpticalStates/thinfringe-check.md) separates specified preparations. The [confinement checks](OpticalStates/boxfringe-check.md) expose a false perfect return from an early cutoff. |
+| Proof | [Two-tone theorem](OpticalStates/twotones-proof.md) fixes the leading contrast cost for any finite frequency partition. |
+| Simplicity | An energy ellipsoid explains why joint and separate thermal calibrations yield different bounds. |
+| Measurable distinction | [Two-tone comparison](OpticalStates/twotones-check.md) separates ordinary independent preparations. There is no departure from quantum mechanics. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Exact thermal tails and the displacement dynamics are supplied. There is no derivation of a single event.
+**Current limit.** The argument uses a finite list of modes and the quantum oscillator spectrum.
 
 ## Progress
 
@@ -594,8 +594,9 @@
 | [47H](OpticalStates/depth.md) | How many receivers must share entanglement? | A sharp noise bound works for arbitrary mixtures. A separable number mixture can fool the shortcut using fringe visibility. |
 | [47I](OpticalStates/thinfringe.md) | Can interference alone exclude small groups? | A calibrated displacement and local noise bound suffice. Shared rare packets change the optimal rate of fringe decay even with exact thermal marginals. |
 | [47J](OpticalStates/boxfringe.md) | What fixes the rate at which an interference record fades? | For fixed entanglement depth and exact single-oscillator thermal states the best log visibility cost grows as the square root of the group count. A confined translation fixes its exact coefficient. |
-| [47K](#from-a-wave-to-a-detector-record) | Does the shape of the pulse matter when the receiver has many frequencies? | Next |
-| [47L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [47K](OpticalStates/twotones.md) | Does the shape of the pulse matter when the receiver has many frequencies? | At fixed finite mode count the best leading cost uses total difference energy for a thermal receiver and the largest single-tone energy for separate calibrations. |
+| [47L](#from-a-wave-to-a-detector-record) | What happens to the best interference when a pulse has a continuum of frequencies? | Next |
+| [47M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2506,7 +2507,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 47J.** A standing wave and a thermal tail give the coefficient. The thermal oscillator spectrum still enters the proof.
 
-**Next assignment, 47K.** Screen thermal multimode couplings and finite-time displacement records. Does the leading constant depend only on the energy of the difference pulse for a receiver containing many frequencies? Start with two unequal frequencies. Separate Gibbs equilibrium of the whole receiver from matching each individual tone, and check the continuum limit before drawing conclusions about light.
+**Five hundred and tenth decision, 30 December 2026.** [47K](OpticalStates/twotones.md) extends the sharp rate to unequal frequencies. The largest energy in a jointly calibrated set replaces a separate price for each frequency.
+
+**Simplicity check after 47K.** A single rescaling makes the finite-mode bound independent of the spectrum under joint equilibrium. Separate thermometers leave a different allowed region.
+
+**Next assignment, 47L.** Screen thermal field states, infinite-mode displacements and phase-space localization. Does the sharp interference law survive for an open field with a continuous spectrum? Work on a bounded band first, then test infrared and high-frequency tails without exchanging limits.
 
 ## Define what light could minimize
 
@@ -3729,6 +3734,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[47I · Can a single fringe rule out small groups?](OpticalStates/thinfringe.md)** One setting can test entanglement depth with a calibrated displacement and local noise. Shared rare waves disprove the exponential decay inferred from joint Gaussian noise.
 
 **[47J · Why a square root and why π?](OpticalStates/boxfringe.md)** The first standing wave fixes the exact rate of contrast loss with many locally thermal receivers at bounded entanglement depth. The action unit cancels from the leading coefficient in energy units.
+
+**[47K · Two tones and a single energy budget](OpticalStates/twotones.md)** A thermal receiver sets a circular boundary in energy coordinates. Two tones tested separately can share rare excursions inside a larger square.
 
 ## Decide what survives
 
