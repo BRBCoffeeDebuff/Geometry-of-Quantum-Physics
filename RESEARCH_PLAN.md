@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 55T.** Screen a harmonic cost on great circles of the real input sphere. Test whether the minimum forces a single linear law across preparations.
+**Current assignment — Note 55U.** Screen compatibility of phase planes across real preparations and mixers. Ask what operational data select a single quarter-turn up to sign, and test it on an unused path.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 55S](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 55T](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Does one flash mean all the light arrived there?](OpticalStates/what-one-lamp-means.md) A common surface cost selects whole delivery under a calibrated rotation law. Two meters at the minimum still give 25% and 75% on the same half input. [Replay Notes 55A–55J](OpticalStates/README.md#replay).
 
@@ -64,14 +64,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 55S |
+| Criterion | Assessment after 55T |
 |---|---|
-| Proof | [Derivation](OpticalStates/signeddisk-proof.md) and boundary of validity. |
-| Simplicity | Real vectors and a balance condition suffice on a fixed family. The chosen sweep ensemble and minimality remain assumptions. |
-| Measurable distinction | [Tests](OpticalStates/signeddisk-check.md) and [results](OpticalStates/signeddisk-data.csv). |
+| Proof | [Derivation](OpticalStates/realcircles-proof.md) and boundary of validity. |
+| Simplicity | One mean cost replaces an assumed linear device under strong balance and minimum hypotheses. A three-point comparison has a dimension-independent guarantee. |
+| Measurable distinction | [Tests](OpticalStates/realcircles-check.md) and [results](OpticalStates/realcircles-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** No rule obliges two instruments to agree on the turn or a detector to ignore a common phase.
+**Current limit.** The result leaves phase equivalence open and does not convert power into a unique event or supply an action unit.
 
 ## Progress
 
@@ -853,8 +853,9 @@
 | [55Q](OpticalStates/randomdial.md) | Can a random clock determine the motion between ticks? | Two averaged checks fix three arms at all times on one input under the law of equal time increments. A smooth change of drive defeats the inference. |
 | [55R](OpticalStates/twogroups.md) | Can two random groups test a wave without a clock law? | One comparison bounds a fresh wrong-count rate by sixteen times the port rate for any number of arms on even dials of size at least four. The constant is sharp. |
 | [55S](OpticalStates/signeddisk.md) | Can a common quarter-turn emerge from real waves? | At minimum cost a centered real response becomes a set of perpendicular circles, giving a quarter-turn and one mark. A different device can reverse just one circle. |
-| [55T](#from-a-wave-to-a-detector-record) | Can the surface force linearity without choosing the phase planes first? | Next |
-| [55U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [55T](OpticalStates/realcircles.md) | Can a single surface minimum force real linearity on all inputs? | The least average disk cost on great circles forces real linearity for a centered unit response. At just 0.39% excess a quadratic device can fail every mark test. |
+| [55U](#from-a-wave-to-a-detector-record) | What measurements could force different devices to share the same phase planes? | Next |
+| [55V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3657,7 +3658,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 55S.** Real vectors and a balance condition suffice on a fixed family. The chosen sweep ensemble and minimality remain assumptions.
 
-**Next assignment, 55T.** Screen a harmonic cost on great circles of the real input sphere. Test whether the minimum forces a single linear law across preparations.
+**Seven hundred and twenty-seventh decision, 30 December 2026.** [55T](OpticalStates/realcircles.md) derives a real isometry and squared group intensities at the exact minimum. A three-point comparison is more stable. Two phase planes still yield opposite physical readings.
+
+**Simplicity check after 55T.** One mean cost replaces an assumed linear device under strong balance and minimum hypotheses. A three-point comparison has a dimension-independent guarantee.
+
+**Next assignment, 55U.** Screen compatibility of phase planes across real preparations and mixers. Ask what operational data select a single quarter-turn up to sign, and test it on an unused path.
 
 ## Define what light could minimize
 
@@ -5314,6 +5319,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[55R · One dark port can test many arms](OpticalStates/twogroups.md)** One comparison bounds a fresh wrong-count rate by sixteen times the port rate for any number of arms on even dials of size at least four. The constant is sharp.
 
 **[55S · When a real wave acquires a quarter-turn](OpticalStates/signeddisk.md)** At minimum cost a centered real response becomes a set of perpendicular circles, giving a quarter-turn and one mark. A different device can reverse just one circle.
+
+**[55T · One surface rule for every input direction](OpticalStates/realcircles.md)** The least average disk cost on great circles forces real linearity for a centered unit response. At just 0.39% excess a quadratic device can fail every mark test.
 
 ## Decide what survives
 

@@ -2881,6 +2881,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [When a real wave acquires a quarter-turn](OpticalStates/signeddisk.md) · At minimum cost a centered real response becomes a set of perpendicular circles, giving a quarter-turn and one mark. A different device can reverse just one circle.
 
+## 647. One surface rule for every input direction
+
+[One surface rule for every input direction](OpticalStates/realcircles.md) · The least average disk cost on great circles forces real linearity for a centered unit response. At just 0.39% excess a quadratic device can fail every mark test.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
