@@ -2709,6 +2709,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Two readings define coordinates](OpticalStates/tworeadings.md) · With at most two affine coordinates, 582 settings determine nearly 62 billion means. The allowed shape lies between two polygons. One extra coordinate passes all 582 checks and can reverse a held-out answer.
 
+## 604. A dozen readings expose a reversal
+
+[A dozen readings expose a reversal](OpticalStates/localvolume.md) · A known volume test applied to the hidden-coordinate example gives 5.1832 against zero for a fixed plane and at most 3.0793 for a full Euclidean ball. The wave predicts zero.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
