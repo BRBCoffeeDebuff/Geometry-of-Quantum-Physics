@@ -2685,6 +2685,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The price of an unknown last pulse](OpticalStates/lastpulse.md) · One rule attains a sharp limiting fraction of the best wave fidelity. With four steps of slack in either direction the fraction is 98.2%, even as absolute fidelity vanishes.
 
+## 598. Why a square can still miss a dark port
+
+[Why a square can still miss a dark port](OpticalStates/darkseam.md) · Counting paths gives squares in one symmetric basis. A fixed positive two-coordinate insertion misses interference by at least 10.35 percentage points across five preparations, even after arbitrary common normalization.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

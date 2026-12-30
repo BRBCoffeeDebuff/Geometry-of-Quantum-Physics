@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 53W.** Screen whether the square of the survival eigenvector can explain the probability rule without assuming single-photon statistics. Test a change of measurement basis and a change of endpoint conditioning.
+**Current assignment — Note 53X.** Screen the least extra information needed at the time cut to enable signed interference. Test coherent phase reconstruction under locality and composition before adding any hidden variables.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 53V](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 53W](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Where does a light pulse keep time?](OpticalStates/what-the-switch-keeps.md) A surface measures how far a switch moves light in frequency. The same pulse can have a timing pattern only a joint reader can see. [Replay Notes 53K–53T](OpticalStates/README.md#replay).
 
@@ -54,14 +54,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 53V |
+| Criterion | Assessment after 53W |
 |---|---|
-| Proof | [Derivation](OpticalStates/lastpulse-proof.md) and boundary of validity. |
-| Simplicity | A single positive length at each energy tells the switch how to allow for a long future. Changing phases without changing frequencies can erase the advantage. |
-| Measurable distinction | [Tests](OpticalStates/lastpulse-check.md) and [results](OpticalStates/lastpulse-data.csv). |
+| Proof | [Derivation](OpticalStates/darkseam-proof.md) and boundary of validity. |
+| Simplicity | Two matching path counts explain a square at an interior cut. Signed recombination remains the shorter account of destructive interference. |
+| Measurable distinction | [Tests](OpticalStates/darkseam-check.md) and [results](OpticalStates/darkseam-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Fidelity still assumes a quantum comparison. This is a conditional optimization theorem, not a mechanism of detection.
+**Current limit.** This rules out fixed positive bilinear readouts of two unchanged boundary coordinates. It leaves general classical waves and larger hidden state spaces open.
 
 ## Progress
 
@@ -794,8 +794,9 @@
 | [53T](OpticalStates/morepulses.md) | Can more pulses replace a timing standard? | A fixed independent clock limits discrimination of aligned light from one common random shift, even with unlimited pulses. Frequency gaps can make a small clock completely blind. |
 | [53U](OpticalStates/energywalk.md) | How long can a limited drive sustain a common phase? | With four steps of storage either way, 12.16% of ideal 64-pulse trains cross a forbidden energy boundary. Final energy misses some excursions. The optimal wave comparison and tone comparison differ. |
 | [53V](OpticalStates/lastpulse.md) | Can one switch meet every duration without advance notice? | One rule attains a sharp limiting fraction of the best wave fidelity. With four steps of slack in either direction the fraction is 98.2%, even as absolute fidelity vanishes. |
-| [53W](#from-a-wave-to-a-detector-record) | Does the squared amplitude law follow from the geometry of surviving paths? | Next |
-| [53X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [53W](OpticalStates/darkseam.md) | Can counting surviving paths explain interference in another basis? | Counting paths gives squares in one symmetric basis. A fixed positive two-coordinate insertion misses interference by at least 10.35 percentage points across five preparations, even after arbitrary common normalization. |
+| [53X](#from-a-wave-to-a-detector-record) | Can an extra phase relation repair positive counting without simply assuming the wave law? | Next |
+| [53Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3397,7 +3398,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 53V.** A single positive length at each energy tells the switch how to allow for a long future. Changing phases without changing frequencies can erase the advantage.
 
-**Next assignment, 53W.** Screen whether the square of the survival eigenvector can explain the probability rule without assuming single-photon statistics. Test a change of measurement basis and a change of endpoint conditioning.
+**Six hundred and seventy-eighth decision, 30 December 2026.** [53W](OpticalStates/darkseam.md) retains the established interior square, proves a sharp change-of-basis obstruction and supplies a five-setting test.
+
+**Simplicity check after 53W.** Two matching path counts explain a square at an interior cut. Signed recombination remains the shorter account of destructive interference.
+
+**Next assignment, 53X.** Screen the least extra information needed at the time cut to enable signed interference. Test coherent phase reconstruction under locality and composition before adding any hidden variables.
 
 ## Define what light could minimize
 
@@ -4956,6 +4961,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[53U · A switch can run out and appear full again](OpticalStates/energywalk.md)** With four steps of storage either way, 12.16% of ideal 64-pulse trains cross a forbidden energy boundary. Final energy misses some excursions. The optimal wave comparison and tone comparison differ.
 
 **[53V · The price of an unknown last pulse](OpticalStates/lastpulse.md)** One rule attains a sharp limiting fraction of the best wave fidelity. With four steps of slack in either direction the fraction is 98.2%, even as absolute fidelity vanishes.
+
+**[53W · Why a square can still miss a dark port](OpticalStates/darkseam.md)** Counting paths gives squares in one symmetric basis. A fixed positive two-coordinate insertion misses interference by at least 10.35 percentage points across five preparations, even after arbitrary common normalization.
 
 ## Decide what survives
 
