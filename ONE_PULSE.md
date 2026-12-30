@@ -2509,6 +2509,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One report and two opposite energy patterns](OpticalStates/pairmixer.md) · Two number-conserving receivers agree on every phase report and disagree on every energy pattern. A fixed passive network cannot attain the ideal phase score.
 
+## 554. When the answer must receive both photons
+
+[When the answer must receive both photons](OpticalStates/pairpay.md) · A balanced two-exit device attains the sharp passive ceiling of 19/32. Joint control permits 90.82% whole and correct.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

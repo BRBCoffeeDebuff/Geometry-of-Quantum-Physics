@@ -443,7 +443,8 @@ def main():
                        "clockfuel.py", "clockfuel_plot.py",
                        "insideclock.py", "insideclock_plot.py",
                        "weighclock.py", "weighclock_plot.py",
-                       "pairmixer.py", "pairmixer_plot.py"):
+                       "pairmixer.py", "pairmixer_plot.py",
+                       "pairpay.py", "pairpay_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))
