@@ -8,6 +8,8 @@
 
 **A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 47J](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
+[What can light remember about a path?](OpticalStates/what-light-records.md) connects the minimum for a light history to interference, readable records and shared errors. [Replay Notes 47A–47J](OpticalStates/README.md#replay).
+
 [Can a clock check that light deposited a whole unit?](OpticalStates/what-a-clock-weighs.md) A known mean can suffice with calibrated control. A drive that borrows energy can fool the clock. [Replay Notes 46R–46Z](OpticalStates/README.md#replay).
 
 [What can returning light tell us about the inside of a detector?](OpticalStates/inside-the-meter.md) Two shortest arcs constrain where energy was held, even during motion. A complete brief exchange can still escape a finite-precision test. [Replay Notes 46I–46Q](OpticalStates/README.md#replay).
@@ -24,7 +26,7 @@
 |---|---|
 | Proof | [Exact leading coefficient](OpticalStates/boxfringe-proof.md) follows for local Gibbs states at bounded entanglement depth. |
 | Simplicity | The action scale drops out when using the energy of the difference wave. |
-| Measurable distinction | [Confinement checks](OpticalStates/boxfringe-check.md) expose a false perfect return from an early cutoff. |
+| Measurable distinction | No departure from quantum mechanics. A [finite fringe test](OpticalStates/thinfringe-check.md) separates specified preparations. The [confinement checks](OpticalStates/boxfringe-check.md) expose a false perfect return from an early cutoff. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
 **Current limit.** Exact thermal tails and the displacement dynamics are supplied. There is no derivation of a single event.
@@ -631,6 +633,7 @@ This is the project's “time space” hypothesis. Its strongest form says the g
 | **A boundary of reference waves** | Holding brightness fixed still allows complete identification of a pure optical state. | [46F](OpticalStates/oneshell.md) proves rigidity in two or more modes and quantifies the precision cost. [46G](OpticalStates/dimsphere.md) excludes all positive competitors below a sharp threshold. [46H](OpticalStates/eightphases.md) treats finite settings. The boundary is a set of laboratory probes, distinct from a physical aperture or a bulk spacetime. |
 | **What a surface can reveal about the interior** | Can optical measurements at the boundary locate energy throughout a storage interval? | [46I–46Q](OpticalStates/inside-the-meter.md) distinguish an optically invisible energy partition from the two shortest arcs that constrain motion under local interventions. Identify who provides the energy budget and the local clock before assigning this information to the boundary alone. |
 | **Holography and energy calibration** | Does the same boundary construction that measures action in light histories account for the amount transferred? | [46R–46Z](OpticalStates/what-a-clock-weighs.md) derive a boundary integral for exposure to a phase control. This uses a different variable from a time history. A bypass fixes a missing phase. The action scale, motion and conservation are still inputs. |
+| **Radiation as a boundary record** | Does the least surface cost of a wave history determine both loss of interference and what an observer can learn? | [47A–47J](OpticalStates/what-light-records.md) identify two distinct far boundary conditions at finite temperature. One collective coordinate can preserve shared errors. The best thermal fringe at bounded entanglement depth has a standing-wave coefficient. Test the single-frequency assumption next. |
 | **Possible common explanation** | The same rule for composing adjacent regions predicts a phase, a causal response, a probability and a unit of action. | Write the map in both directions, identify what gets discarded, and exhibit a held-out test. Count all assumptions about the Hilbert space, probability, calibration, state, boundary clock, geometry and constants. Retire any claimed derivation that puts the answer into the encoding. |
 
 **Update after 44Z.** A prescribed waveform on a boundary and a table of chances require different data. [Minimizing the surface cost directly on the chances](OpticalStates/freerim.md) fails at 60°. Conversely, the [comb reconstruction](OpticalStates/teeth-proof.md) can determine every power while losing phase and timing information. Preserve a phase-sensitive comparison in any proposed physical encoding. [Distance and delay](OpticalStates/distance-and-delay.md) gives the worked examples.
