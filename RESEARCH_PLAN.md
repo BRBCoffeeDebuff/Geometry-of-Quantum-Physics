@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 48A.** Screen distributed summation, phase sensing and orthogonal translation criteria. Can one temporal mode read an arbitrary additive total spread across unknown bins with vanishing error? Determine the excitation price, which assumptions select a common step and whether this would explain any actual deposit.
+**Current assignment — Note 48B.** Screen measurements of degenerate observables, leakage of arrival information and quantum erasure. When the shifts are coherently controlled by a source, can the meter read the sum without recording how the sum was divided? Identify what survives discarding or restoring the second port.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 47Z](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 48A](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [When can a wave give a definite answer?](OpticalStates/when-a-wave-decides.md) links thermal light, a noisy dial and a test of where an apparent quantum of action comes from. [Replay Notes 47K–47T](OpticalStates/README.md#replay).
 
@@ -24,14 +24,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 47Z |
+| Criterion | Assessment after 48A |
 |---|---|
-| Proof | [Theorem](OpticalStates/onepacket-proof.md) bounds every reader and gives a matching single-mode construction. |
-| Simplicity | The explanation simplifies the mode count and still requires quantum superposition and projection. |
-| Measurable distinction | [Trial](OpticalStates/onepacket-check.md) compares a cat with a dephased mixture. |
+| Proof | [Theorem](OpticalStates/sumwave-proof.md) combines temporal mode selection and recognition of all additive totals. |
+| Simplicity | Full cancellation replaces a list of pairwise tests. Exact naming is an assumption. |
+| Measurable distinction | [Comparison](OpticalStates/sumwave-check.md) includes a gain error amplified by repetition. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Using parity to explain why excitation is discrete would be circular.
+**Current limit.** Classical label discrimination can still destroy coherence within a total.
 
 ## Progress
 
@@ -612,8 +612,9 @@
 | [47X](OpticalStates/earlylate.md) | How much time must the reader collect before and after the pulse? | A staircase with its mean removed gives the exact time limit. Both the preparation and the shorter side of the observation window restrict accuracy. |
 | [47Y](OpticalStates/losttime.md) | Can we tell the sign of a pulse while missing its time? | The sign can approach certainty while adjacent arrival times remain confusable. Staircase differences give a pure-state change-point problem. |
 | [47Z](OpticalStates/onepacket.md) | How much energy per possible arrival is really needed to read the sign? | One tapered packet reaches the sharp excitation density for an unknown sign at an unknown time. Any Gaussian input needs diverging density for vanishing error. |
-| [48A](#from-a-wave-to-a-detector-record) | Can a single long wave read a sum spread across many different times? | Next |
-| [48B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [48A](OpticalStates/sumwave.md) | Can a single long wave read a sum spread across many different times? | A tapered packet and a uniform momentum circle attain the minimum excitation density. Exact calibration and unbounded label range remain assumptions. |
+| [48B](#from-a-wave-to-a-detector-record) | Does recording just a sum preserve interference between equal totals? | Next |
+| [48C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2589,7 +2590,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 47Z.** A single temporal mode attains the limiting price. The argument assumes preparation of a cat state and a parity measurement.
 
-**Next assignment, 48A.** Screen distributed summation, phase sensing and orthogonal translation criteria. Can one temporal mode read an arbitrary additive total spread across unknown bins with vanishing error? Determine the excitation price, which assumptions select a common step and whether this would explain any actual deposit.
+**Five hundred and twenty-sixth decision, 30 December 2026.** [48A](OpticalStates/sumwave.md) finds the minimum preparation density for exact names of additive displacements at unknown times, including missing levels.
+
+**Simplicity check after 48A.** The step and its price have a simple circle interpretation. The incident number is not the amount of a detector deposit.
+
+**Next assignment, 48B.** Screen measurements of degenerate observables, leakage of arrival information and quantum erasure. When the shifts are coherently controlled by a source, can the meter read the sum without recording how the sum was divided? Identify what survives discarding or restoring the second port.
 
 ## Define what light could minimize
 
@@ -3844,6 +3849,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[47Y · Hearing the sign and missing the time](OpticalStates/losttime.md)** Two shifted staircases differ only over a short interval. That leaves timing mistakes even when the sign can be read almost perfectly.
 
 **[47Z · One long wave can replace a bank of readers](OpticalStates/onepacket.md)** A flat central section collects the same signal at every time. Gentle ends protect the phase comparison, while fixed extra loss spoils it.
+
+**[48A · Reading a sum without knowing its schedule](OpticalStates/sumwave.md)** One temporal mode can read all calibrated sums. Uniformly spreading the momentum angle costs more than distinguishing two signs.
 
 ## Decide what survives
 

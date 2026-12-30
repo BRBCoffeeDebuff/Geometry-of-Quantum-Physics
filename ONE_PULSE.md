@@ -2077,6 +2077,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One long wave can replace a bank of readers](OpticalStates/onepacket.md) · A flat wave with gentle ends can read the sign at the least possible starting cost. It needs a sensitive parity detector.
 
+## 446. Reading a sum without knowing its schedule
+
+[Reading a sum without knowing its schedule](OpticalStates/sumwave.md) · One flat packet sums shifts at many times. A single miscalibrated bin can give the wrong integer when the sum is large.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

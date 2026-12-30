@@ -1,0 +1,15 @@
+# Checks on the distributed sum
+
+[Explanation](sumwave.md) · [Proof](sumwave-proof.md) · [Prior work](sumwave-protocol.md)
+
+Run `python3 -B sumwave.py` and `python3 -B sumwave_plot.py` here with Python 3.12.14 and [pinned dependencies](README.md#replay). [Program](sumwave.py) imports the [47Z packet dimensions](onepacket.py). [Plot source](sumwave_plot.py). Four tables and the figure reproduced byte for byte.
+
+* [Costs and bounds](sumwave-data.csv). At 64 candidate times and eight ramp steps the starting mean number is 56.62273 for step one. The error on any input is at most .0497541 from the zero-leak term. This is a bound, not a simulated count. Increasing the length while keeping abrupt ends leaves this guarantee above .33 for step one. The bound alone cannot prove an error floor.
+* [Spectral checks](sumwave-check.csv). Independently integrate normalization, moments and translation overlaps by adaptive quadrature. Refine equal grids from 256 to 16384 samples per half-band. A zero-padded Fourier differentiation lost precision at the walls because the derivative jumps, with up to .000132 absolute discrepancy even at the finest mesh. Preserve this control. Odd reflection through the zeros leaves the derivative continuous and exactly doubles the derivative integral. The corrected spectral and direct integrations agree within $10^{-6}$ on the finest grid. Test shifts 1, 2, 5 and 9 in step units.
+* [Input placement](sumwave-input.csv). Apply both physical half copies of the pulses and take the weighted sum. Each total uses repeated contributions of 2 and 3. A .002 gain error at the final time gives offsets 0, .6 and 1 for the three distributions of 500. These are deterministic shifts of the readout center. They are not unconditional record probabilities.
+
+## Blind primary comparison
+
+Use fair neighboring labels in step-one units. For the missing-level example take 2 and 3. Remove the known lower displacement at the collected mode and project onto the chosen initial ray. The appropriate ideal translated rays are orthogonal. For the lower label the correct return is at least $t^{n_M}$. For the higher label probability at that label's ideal ray has the same bound, so false return is at most its complement. Compare a vacuum seed in the same mode with a vacuum return test. The fair error there is $\exp(-1/S)/2=.4928445$. This comparator uses different preparation energy and checks the specified procedures.
+
+With .002 adverse probability bias per setting, [at least four errors in 17 independent starts](sumwave-test.csv) reject the stated upper bound against the vacuum procedure. Fewer reject that vacuum procedure. Worst binomial risks .00992 and .00783. Calibrate the common gain at every time, mode purity, drive, extraction, projection, loss, dark and missed records outside the scored data. Include every start. No finite test validates calibration on an unlimited range or shows that the displaced scalar was action supplied by the input. No physical measurements.
