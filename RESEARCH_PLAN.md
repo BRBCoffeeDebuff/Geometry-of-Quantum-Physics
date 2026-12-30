@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 46O.** Screen convex approximation and error-correcting codes for the best worst-case sensitivity of these optical comparisons. Can two profiles avoid the crowding penalty? Compare designs with more settings, equal trial budgets and a common calibration threshold.
+**Current assignment — Note 46P.** Screen coherent error, dephasing and approximate joint measurement estimates. Do separated phase patterns control the hidden law of all superpositions with the same sensitivity as individual path errors? Test a delocalized coherent fault and distinguish complete from sparse families.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 46N](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 46O](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [How much of a quantum state can a surface reveal?](OpticalStates/from-silence.md) A dim reference can separate pure states from arbitrary mixtures under quantum assumptions. The [finite phase test](OpticalStates/eightphases.md) shows what a few settings miss. [Replay Notes 46A–46H](OpticalStates/README.md#replay).
 
@@ -16,14 +16,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 46N |
+| Criterion | Assessment after 46O |
 |---|---|
-| Proof | [Two local profiles](OpticalStates/arcaddress-proof.md) identify all internal fractions at exact target probabilities when every label is strictly exposed and phase coupling is trusted. |
-| Simplicity | A split lies on a chord. Two delay patterns suffice for arbitrary path count with perfect precision. |
-| Measurable distinction | [Four-path test](OpticalStates/arcaddress-check.md) predicts .621% failures for a specified faulty path. Seventeen paths give only three per million. |
+| Proof | [Convex separation](OpticalStates/crowding-proof.md) gives matching trial orders for path errors, allowing spill and arbitrary common retrieval. |
+| Simplicity | Binary on or off delays make an energy error visible under many settings. Two analog settings offer poor worst-case precision. |
+| Measurable distinction | [Seventeen paths](OpticalStates/crowding-check.md) need 78,000 trials for one conservative coded comparison at one-in-a-million bias. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Quantum inputs, joint probabilities, a fixed budget and local controls remain assumptions. The circle gives no action scale.
+**Current limit.** The strongest bounds so far concern individual path errors. The controls and quantum probabilities are inputs.
 
 ## Progress
 
@@ -566,8 +566,9 @@
 | [46L](OpticalStates/threechecks.md) | Can optical tests identify the orientation despite an unknown recovery channel? | A trusted quarter turn and three exact projections suffice, but a tilted storage basis forces fourth-root sensitivity to probability errors. |
 | [46M](OpticalStates/bothways.md) | Does reversing the local phase restore square-root precision with unknown retrieval? | Yes for calibrated opposite rotations. Changing to the orthogonal optical input alone fails. Upper bounds for general inputs are still loose. |
 | [46N](OpticalStates/arcaddress.md) | Can delaying groups of receivers together constrain the whole multipath energy law? | Two analog profiles suffice at exact probabilities. The exposed points of a convex hull identify the energy destination. Precision degrades quickly. |
-| [46O](#from-a-wave-to-a-detector-record) | How fast must the worst case deteriorate with two patterns? | Next |
-| [46P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [46O](OpticalStates/crowding.md) | How fast must the worst case deteriorate with two patterns? | The best two-pattern projection test costs fifth-power launches in path count for a fixed path error. Redundant binary patterns need linear launches under perfect calibration. |
+| [46P](#from-a-wave-to-a-detector-record) | Can coherent combinations still hide major errors? | Next |
+| [46Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2387,7 +2388,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 46N.** Two real settings hide many precise controls. Binary settings need only on and off values.
 
-**Next assignment, 46O.** Screen convex approximation and error-correcting codes for the best worst-case sensitivity of these optical comparisons. Can two profiles avoid the crowding penalty? Compare designs with more settings, equal trial budgets and a common calibration threshold.
+**Four hundred and eighty-eighth decision, 30 December 2026.** [46O](OpticalStates/crowding.md) translates convex separation into upper and lower bounds for detecting a misdirected energy fraction under unknown retrieval.
+
+**Simplicity check after 46O.** More switches avoid precision costs for many paths under the same optical projection.
+
+**Next assignment, 46P.** Screen coherent error, dephasing and approximate joint measurement estimates. Do separated phase patterns control the hidden law of all superpositions with the same sensitivity as individual path errors? Test a delocalized coherent fault and distinguish complete from sparse families.
 
 ## Define what light could minimize
 
@@ -3566,6 +3571,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[46M · Delay each body in turn](OpticalStates/bothways.md)** Conjugate local phases expose hidden routing errors. Under a closed two-body budget one may delay the other body to reverse the relative phase.
 
 **[46N · Two delays give every receiver a place on a circle](OpticalStates/arcaddress.md)** Whole deposits fall on a circle. Splits land inside it. Two delay patterns suffice with exact quantum measurements but become difficult to read as paths crowd together.
+
+**[46O · Why more switches can save trials](OpticalStates/crowding.md)** Any two bounded delay patterns crowd together as the path count grows. Redundant binary delays can reduce ideal launch costs from fifth-power to linear growth.
 
 ## Decide what survives
 
