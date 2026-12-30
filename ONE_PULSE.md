@@ -1793,6 +1793,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A shutter test for double detection](OpticalStates/doublezero.md) · Each pair of open groups leaves one output dark. The general zero-event theorem then suppresses doubles if it applies to the coincidence record itself.
 
+## 375. Many shutters and two shared controls
+
+[Many shutters and two shared controls](OpticalStates/manyshutters.md) · A pair of spare paths can test every small pair, but errors in the average are multiplied by the number of pairs.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

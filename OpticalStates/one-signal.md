@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 45G in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 45H in brief.
 
 [Can the time light spends in a device explain where it comes out?](distance-and-delay.md) connects the shortest delays, the inverse squared distance rule and the failure of a surface to predict a click.
 
@@ -762,6 +762,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## A shutter test for double detection
 
 [See the calculation](doublezero.md). Each pair of open groups leaves one output dark. The general zero-event theorem then suppresses doubles if it applies to the coincidence record itself.
+
+## Many shutters and two shared controls
+
+[See the calculation](manyshutters.md). A pair of spare paths can test every small pair, but errors in the average are multiplied by the number of pairs.
 
 ## Take stock
 

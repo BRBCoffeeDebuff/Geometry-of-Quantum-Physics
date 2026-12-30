@@ -264,7 +264,8 @@ def main():
                        "thirdbeam.py", "thirdbeam_plot.py",
                        "darksum.py", "darksum_plot.py",
                        "fourports.py", "fourports_plot.py",
-                       "doublezero.py", "doublezero_plot.py"):
+                       "doublezero.py", "doublezero_plot.py",
+                       "manyshutters.py", "manyshutters_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

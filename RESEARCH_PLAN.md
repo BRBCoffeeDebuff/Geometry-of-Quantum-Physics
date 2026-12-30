@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 45H.** Screen a distributed construction that splits a target into n nominally equal controlled paths in one apparatus. Try two shared cancelling paths to test every target pair. Quantify passive energy cost versus excess input and accumulation of path-order errors. Can full transmission be attained in a finite circuit, and must the count of tests grow quadratically?
+**Current assignment — Note 45I.** Screen a single passive device with all its controls open at full transmission. Seek path vectors that certify absence of coincidences by partial cancellations while also contributing to the main signal. Test two paths along one axis, a pair reversing their left components and a bank of paths with both components positive. Check unit optical completion, noise and the simplest balanced design.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 45G](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 45H](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 45G |
+| Criterion | Assessment after 45H |
 |---|---|
-| Proof | [Joint dark-port test](OpticalStates/doublezero-proof.md) derives a coincidence zero in a specified circuit from joint path order and calibrated darkness. |
-| Simplicity | A known quantum cover reduces the problem to three pair masks. Passive optics limits the strength of the test. |
-| Measurable distinction | [All four outcomes](OpticalStates/doublezero-check.md) compare a photon and an admixture of photon pairs with dark gates, loss and no discarded trials. |
+| Proof | [Shared-control construction](OpticalStates/manyshutters-proof.md) tests nearly full transmission via a known subset identity including the blank correction. |
+| Simplicity | More paths can improve transmission and simultaneously make the coincidence test less sensitive. |
+| Measurable distinction | [Trial budgets](OpticalStates/manyshutters-check.md) separate a source comparison from a very costly bound on the path law. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A joint path law is not implied by its two marginals. A strong generic device cannot acquire the cancellation paths for free.
+**Current limit.** The auxiliary paths use some of the input. Evidence for a joint order restriction and the individual action unit remain absent.
 
 ## Progress
 
@@ -525,8 +525,9 @@
 | [45E](OpticalStates/darksum.md) | Can perfect darkness replace the assumption that only the total wave matters? | Six paths suffice on the part of the passive domain where cancellations fit. Continuous alternatives survive outside it. |
 | [45F](OpticalStates/fourports.md) | Does an output splitter remove the remaining amplitude restriction? | Three simultaneous ports and agreement of group reports extend the weak law. Even all two-output ratios leave a loophole. |
 | [45G](OpticalStates/doublezero.md) | Do the separate detector laws force exactly one record across the original outputs? | No. A three-group quantum cover can force no double in a fixed apparatus if coincidences obey path order two. Passive cancellation limits the target strength. |
-| [45H](#from-a-wave-to-a-detector-record) | Can small shutter groups test a nearly full-strength target? | Next |
-| [45I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [45H](OpticalStates/manyshutters.md) | Can small shutter groups test a nearly full-strength target? | Yes with a joint degree-two assumption. Two shared controls reach 93.94% at 64 paths, amplifying the mean error by 2,016. |
+| [45I](#from-a-wave-to-a-detector-record) | Can the controls themselves form part of a fully transmitted signal? | Next |
+| [45J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2210,7 +2211,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 45G.** A joint-event rule replaces an imposed exclusive choice. It carries its own assumption about the source. Silence invariance would already be equivalent to the desired answer once the marginal sum is known.
 
-**Next assignment, 45H.** Screen a distributed construction that splits a target into n nominally equal controlled paths in one apparatus. Try two shared cancelling paths to test every target pair. Quantify passive energy cost versus excess input and accumulation of path-order errors. Can full transmission be attained in a finite circuit, and must the count of tests grow quadratically?
+**Four hundred and fifty-fifth decision, 30 December 2026.** [45H](OpticalStates/manyshutters.md) uses a quantitative subset cover and finds that the near-full-transmission limit can be prohibitively expensive.
+
+**Simplicity check after 45H.** The counting identity simplifies the proof. Its error multiplier can overwhelm an experiment. A different arrangement of paths is needed.
+
+**Next assignment, 45I.** Screen a single passive device with all its controls open at full transmission. Seek path vectors that certify absence of coincidences by partial cancellations while also contributing to the main signal. Test two paths along one axis, a pair reversing their left components and a bank of paths with both components positive. Check unit optical completion, noise and the simplest balanced design.
 
 ## Define what light could minimize
 
@@ -3323,6 +3328,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[45F · When three detectors say more than two](OpticalStates/fourports.md)** Three equal outputs can extend the low-transmission law through the full range. A model that passes every two-output comparison can fail to have consistent joint records.
 
 **[45G · A shutter test for double detection](OpticalStates/doublezero.md)** Individual probabilities need not fix coincidences. A prior quantum-cover theorem and two cancellation paths give a conditional zero test in one device.
+
+**[45H · Many shutters and two shared controls](OpticalStates/manyshutters.md)** Splitting the target leaves more light for the actual test. It also makes small coincidence errors much harder to bound.
 
 ## Decide what survives
 
