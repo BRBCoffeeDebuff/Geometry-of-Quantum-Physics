@@ -2229,6 +2229,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [How an infinite list can cost little on average](OpticalStates/darkpatch.md) · One fixed shared law with finite average information predicts all outcomes near the zero. Its responses can be continuous and must be very sharp on some scales.
 
+## 484. Three moving dials and seven instructions
+
+[Three moving dials and seven instructions](OpticalStates/darkcube.md) · The triple event can change while every pair is fixed. Countably many shared instructions suffice on an open three-angle neighborhood.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

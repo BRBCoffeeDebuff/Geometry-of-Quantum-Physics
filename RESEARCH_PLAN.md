@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 49M.** Screen extending the positive construction to an open set of three independently moving dials. Check whether the zero stays isolated in three variables. Preserve all lower marginals without exposing any remote setting.
+**Current assignment — Note 49N.** Screen the global compatibility of the dark neighborhoods. Start with the independent angles at 0 and ±60 degrees and the full support of feasible deterministic lists. Decide whether all dark triples can be opened simultaneously by a single shared law. Check strict slack before extending any local correction.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 49L](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 49M](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [One wave, many readers](OpticalStates/one-wave-many-readers.md) connects a minimum over time to the exact phase contrast that can be distributed with a common arrow description. [Replay Notes 49A–49D](OpticalStates/README.md#replay).
 
@@ -32,14 +32,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 49L |
+| Criterion | Assessment after 49M |
 |---|---|
-| Proof | [Open patch theorem](OpticalStates/darkpatch-proof.md) matches the complete eight-sign table by a countable finite-entropy local law. |
-| Simplicity | Countable support is enough for the patch even though no finite support can work. |
-| Measurable distinction | [All signs and independent erasures](OpticalStates/darkpatch-check.md) coincide in 214 calculations and analytically over the patch. |
+| Proof | [Three-dial theorem](OpticalStates/darkcube-proof.md) gives exact local laws on a small open neighborhood of a nondegenerate zero. |
+| Simplicity | Local information cost and a finite alphabet are distinct. The small patch has a countable solution and no finite one. |
+| Measurable distinction | [Equivalent readings](OpticalStates/darkcube-check.md) include all signs and independent misses with every dial varying within .0076 degrees of its specified position. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The third reader is still fixed. Global locality of the ideal table remains open.
+**Current limit.** Separate local laws need not agree away from their patch. The global undiluted case and a mechanism for action remain unresolved.
 
 ## Progress
 
@@ -658,8 +658,9 @@
 | [49J](OpticalStates/darkturn.md) | How sharply must a local reader respond near darkness? | Four unconditional probabilities and one single rate force unbounded angular sensitivity in the ideal limit. At one resolution two hidden assignments suffice for those five readings. |
 | [49K](OpticalStates/manyturns.md) | Can the same local instructions be sharp at every resolution? | One fixed preparation cannot attain the single-scale rate uniformly. The sharp cost grows as the fourth root of the number of halvings for five rates per scale. |
 | [49L](OpticalStates/darkpatch.md) | Can one countable law reproduce the whole neighborhood? | All signs, including unequal turns, admit a finite-entropy countable local simulation around the noiseless zero with the third dial fixed. Finite support is impossible. |
-| [49M](#from-a-wave-to-a-detector-record) | Can all three readers turn independently near the zero? | Next |
-| [49N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [49M](OpticalStates/darkcube.md) | What if the third reader also turns? | A countable local law matches every sign and marginal on an open three-angle patch of the noiseless source. A seven-row identity isolates the triple probability. |
+| [49N](#from-a-wave-to-a-detector-record) | Can separated patches share one source of instructions? | Next |
+| [49O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2791,7 +2792,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 49L.** The nested square construction separates support from entropy. The joint state is much simpler as a predictor.
 
-**Next assignment, 49M.** Screen extending the positive construction to an open set of three independently moving dials. Check whether the zero stays isolated in three variables. Preserve all lower marginals without exposing any remote setting.
+**Five hundred and sixty-fourth decision, 30 December 2026.** [49M](OpticalStates/darkcube.md) proves local representability near an isolated quadratic dark event with seven other positive signs and separately affine equatorial moments.
+
+**Simplicity check after 49M.** Seven equally weighted instructions isolate the three-way correlation. The quantum prescription still covers far more settings with fewer assumptions.
+
+**Next assignment, 49N.** Screen the global compatibility of the dark neighborhoods. Start with the independent angles at 0 and ±60 degrees and the full support of feasible deterministic lists. Decide whether all dark triples can be opened simultaneously by a single shared law. Check strict slack before extending any local correction.
 
 ## Define what light could minimize
 
@@ -4122,6 +4127,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[49K · One preparation at every magnification](OpticalStates/manyturns.md)** The necessary root sensitivity grows with the number of tested scales. A matching list breaks on unequal angles.
 
 **[49L · How an infinite list can cost little on average](OpticalStates/darkpatch.md)** A countable law with finite average information reproduces every sign near the noiseless zero for two independent dials and a fixed third.
+
+**[49M · Three moving dials and seven instructions](OpticalStates/darkcube.md)** A shared list can match the complete ideal distribution even with all dials varying within a small cube. The proof keeps all lower moments fixed while changing the triple rate.
 
 ## Decide what survives
 
