@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [One phase operation falls short](OpticalStates/phasewall.md) Even an arbitrary diagonal two-photon phase between passive networks leaves a finite gap to the optimal whole answer.
+**Current finding** · [Three phase operations suffice](OpticalStates/pairplates.md) Three layers of ordinary delays and ideal self-Kerr phases route the pair exactly. Two layers nearly succeed in simulation and remain unresolved.
 
 [When does a clock select a ladder of energies?](OpticalStates/what-time-selects.md) A periodic question selects efficient frequencies, even on a continuous spectrum. Two clocks with the same readings can still have different full-wave returns. A six-phase experiment tests what one earlier measurement can tell us. [Replay Notes 51L–51Z](OpticalStates/README.md#replay).
 
@@ -527,6 +527,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [52E · How often can passive routing make one whole correct payment?](OpticalStates/pairpay.md) | A balanced two-exit device attains the sharp passive ceiling of 19/32. Joint control permits 90.82% whole and correct. |
 | [52F · What is the shortest interaction beyond passive mixing that makes every payment whole?](OpticalStates/pairturn.md) | Both optimal encodings cost arccos(1/√3) in integrated half spectral width. One always splits the photons and the other never does. |
 | [52G · Can a single nonlinear phase operation perform the shortest whole-pair readout?](OpticalStates/phasewall.md) | Even an arbitrary diagonal two-photon phase between passive networks leaves a finite gap to the optimal whole answer. |
+| [52H · How many changes of basis between nonlinear phase operations are enough?](OpticalStates/pairplates.md) | Three layers of ordinary delays and ideal self-Kerr phases route the pair exactly. Two layers nearly succeed in simulation and remain unresolved. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

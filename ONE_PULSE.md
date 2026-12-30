@@ -2521,6 +2521,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One phase operation falls short](OpticalStates/phasewall.md) · Even an arbitrary diagonal two-photon phase between passive networks leaves a finite gap to the optimal whole answer.
 
+## 557. Three phase operations suffice
+
+[Three phase operations suffice](OpticalStates/pairplates.md) · Three layers of ordinary delays and ideal self-Kerr phases route the pair exactly. Two layers nearly succeed in simulation and remain unresolved.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
