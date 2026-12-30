@@ -2169,6 +2169,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A little timing protects a fragile inference](OpticalStates/viscost.md) · As the paths become harder to mark, the missing fourth-order contribution sets a gentler error exponent for an alternating clock.
 
+## 469. Without a brightness ceiling
+
+[Without a brightness ceiling](OpticalStates/nocap.md) · A three-setting statistical ruler covers unbounded photon numbers but needs an overflow class. A six-setting fit fails on a bright test.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
