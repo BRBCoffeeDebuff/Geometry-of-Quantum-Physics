@@ -1549,6 +1549,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The blank agrees but the pulse leaves an echo](OpticalStates/samefield.md) · Two spectra pass every triangular blank test. Only one produces a delayed response in this comparison.
 
+## 314. An exactly silent tail is strong evidence in the ideal model
+
+[An exactly silent tail is strong evidence in the ideal model](OpticalStates/echotail.md) · Exact silence at every sufficiently late time is a powerful assumption. Finer spectral patterns can defeat every finite-precision triangular echo comparison.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

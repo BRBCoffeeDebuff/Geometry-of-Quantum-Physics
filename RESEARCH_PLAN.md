@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 42Y.** Screen how few physical tests can identify the local smooth field. Start with a single pulse shape, all late delays and an unknown instrument memory. Decide whether exact agreement beyond a finite time suffices, then look for a stable finite-band version or a counterexample at finite precision.
+**Current assignment — Note 42Z.** Screen whether locality, discrete scaling and a unique positive-energy vacuum can force Gaussian current correlations directly, with no passive-filter invariance, Gaussian premise or assumed canonical commutator. Check chiral current and Jost–Schroer precedents. Keep coincident auxiliary contacts separate from physical Wightman functions. Identify the weakest useful rigorously supported statement or a counterexample.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 42X](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 42Y](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 42X |
+| Criterion | Assessment after 42Y |
 |---|---|
-| Proof | [Three consistency tests](OpticalStates/samefield-proof.md) distinguish locality and identification of all linear variances from energy balance, which permits silent bands. |
-| Simplicity | The smooth minimum encodes the noise and action of the ideal local channel. The underlying power calibration and physical interpretation are additional premises. |
-| Measurable distinction | [Delayed probe](OpticalStates/samefield-check.md) gives zero versus −.07692 despite identical single triangular blank distributions at every width. Conventional oscillator memory explains the difference. |
+| Proof | [Late response theorem](OpticalStates/echotail-proof.md) needs only one compact pulse and nonzero compact readout for exact rigidity under repeated dilation. Fixed precision loses this conclusion. |
+| Simplicity | The smooth surface predicts both free action and blank variance once the physical premises are supplied. Check next whether Gaussianity itself is forced by locality. |
+| Measurable distinction | [Delay scan](OpticalStates/echotail-check.md) can miss an 80% spectral modulation uniformly at finite precision. A chosen late test gives .0295 versus zero for one calibrated alternative. Ordinary baths explain it. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A conditional free channel has emerged. The local response premise, physical scale, source, individual records and interactions still need explanation.
+**Current limit.** A conditional local free field survives. The origin of the vacuum, action scale, sources and individual detector records is still open.
 
 ## Progress
 
@@ -464,8 +464,9 @@
 | [42V](OpticalStates/doubler.md) | Can one filter and time doubling work without a given noise spectrum? | Gaussianity follows with stationarity, finite continuous second moments and clustering. The spectrum can still change between octaves. |
 | [42W](OpticalStates/ripple.md) | How large can a repeating boundary ripple be with positive reflection? | At time doubling, 2.620 parts per million at most. A single reconstructed frequency per octave attains the sharp upper bound. |
 | [42X](OpticalStates/samefield.md) | What singles out the smooth free field in real time? | Disjoint-window locality or equality of every auxiliary and physical variance works. Energy balance alone permits frequency gaps. All individual triangular blank tests can agree. |
-| [42Y](#from-a-wave-to-a-detector-record) | Can one pulse with a finite response tail certify the smooth field? | Next |
-| [42Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [42Y](OpticalStates/echotail.md) | Can one pulse with an exactly finite response tail certify the smooth field? | Yes under discrete scaling, even with unknown compact instrument memory. No fixed nonzero precision suffices for the full triangular delay family. |
+| [42Z](#from-a-wave-to-a-detector-record) | Can locality and a positive vacuum replace the Gaussian and filter assumptions? | Next |
+| [43A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1897,7 +1898,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 42X.** Two physical assumptions each suffice. The local free field remains the shorter account when its commutator and passive vacuum are known. The geometry identifies which information the energy comparison misses.
 
-**Next assignment, 42Y.** Screen how few physical tests can identify the local smooth field. Start with a single pulse shape, all late delays and an unknown instrument memory. Decide whether exact agreement beyond a finite time suffices, then look for a stable finite-band version or a counterexample at finite precision.
+**Three hundred and ninety-fourth decision, 30 December 2026.** [42Y](OpticalStates/echotail.md) reduces the exact response premise to a single compact drive and a compact readout, and proves a uniform instability at finite precision.
+
+**Simplicity check after 42Y.** One pulse replaces a requirement on every window, but verifying silence at all late times is impossible at fixed accuracy. The familiar local current remains simpler.
+
+**Next assignment, 42Z.** Screen whether locality, discrete scaling and a unique positive-energy vacuum can force Gaussian current correlations directly, with no passive-filter invariance, Gaussian premise or assumed canonical commutator. Check chiral current and Jost–Schroer precedents. Keep coincident auxiliary contacts separate from physical Wightman functions. Identify the weakest useful rigorously supported statement or a counterexample.
 
 ## Define what light could minimize
 
@@ -2888,6 +2893,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[42W · A smooth boundary can hide a ladder of frequencies](OpticalStates/ripple.md)** Under time doubling and positive derivative reflection every boundary cost lies within 2.620 parts per million of the normalized harmonic cost. The reconstructed frequencies can still be discrete.
 
 **[42X · The blank agrees but the pulse leaves an echo](OpticalStates/samefield.md)** Exact locality selects the familiar smooth spectrum. One drive and a delayed reading separate two channels with identical triangular blank distributions at every width. Energy balance alone misses silent bands.
+
+**[42Y · An exactly silent tail is strong evidence in the ideal model](OpticalStates/echotail.md)** A single compact drive and a nonzero compact readout suffice for exact late-time rigidity. At finite precision every equal-width triangular test can miss an 80% spectral modulation.
 
 ## Decide what survives
 
