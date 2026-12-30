@@ -2153,6 +2153,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The faintest wave sets the price](OpticalStates/darkmode.md) · At a fixed exit the faintest wave costs just what the smoothest wave loses. Equalizing transmission recovers information at a steep precision cost.
 
+## 465. When the smoothest wave reveals a hidden difference
+
+[When the smoothest wave reveals a hidden difference](OpticalStates/shortmix.md) · A sixty-degree phase exposes the difference. Across four times the smoothest wave wins for a particular pair of inputs.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
