@@ -2273,6 +2273,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Split votes still matter](OpticalStates/splitvote.md) · A split vote reveals so little that it moves the threshold only by .00392. That still changes the exact answer.
 
+## 495. Partial registrations
+
+[Partial registrations](OpticalStates/partialsigns.md) · Two matching signs with a third missing can rule out an earlier measurement that explains every complete triple.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

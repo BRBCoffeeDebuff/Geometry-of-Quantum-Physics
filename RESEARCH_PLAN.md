@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 49X.** Screen the full two-axis record with independent erasures. Keep all 27 patterns and derive a compatibility criterion that retains information on launches with only one or two registrations.
+**Current assignment — Note 49Y.** Screen a single outcome-dependent score for all 27 patterns, with no fair-sampling premise on the classical decoder. Test whether it can exploit partial records at lower efficiency than the agreement-only score.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 49W](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 49X](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Can three readers agree without comparing settings?](OpticalStates/one-message.md) A fixed source admits a local description across three complete circles. It needs infinitely many possible instructions with finite average information. [Replay Notes 49O–49T](OpticalStates/README.md#replay).
 
@@ -36,14 +36,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 49W |
+| Criterion | Assessment after 49X |
 |---|---|
-| Proof | [Proof](OpticalStates/splitvote-proof.md) gives a constructive boundary for common measurement of two four-outcome summaries. |
-| Simplicity | The allowed unit circle comes from positivity of qubit effects. This is an application of the quantum assumption. |
-| Measurable distinction | [Checks](OpticalStates/splitvote-check.md) bound the threshold between inner and outer polygons and compare with the full channel. |
+| Proof | [Proof](OpticalStates/partialsigns-proof.md) gives a positive parent for the blanked data and rules it out for the full data. |
+| Simplicity | Geometry organizes the detector outcomes according to how much direction each conveys. |
+| Measurable distinction | [Check](OpticalStates/partialsigns-check.md) tests all 27 records and refines the compatibility threshold. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The ideal-reception threshold alone says little about a lossy detector.
+**Current limit.** The erasure channel needs independent calibration. The apparent agreement of complete triples can be misleading.
 
 ## Progress
 
@@ -673,8 +673,9 @@
 | [49U](OpticalStates/sixrays.md) | Can one earlier classical measurement encode the unknown incident qubit? | Two dial triples 30 degrees apart demand incompatible measurements of the input. A decoder with an arbitrary classical record fails. |
 | [49V](OpticalStates/unanimous.md) | What happens if all three dials point together? | Unanimous records at two perpendicular choices exclude an early measurement. Majority votes alone do not. |
 | [49W](OpticalStates/splitvote.md) | Do the split votes change the sharp threshold? | Keeping the minority information lowers the compatibility threshold in visibility from .90548 to .90156. |
-| [49X](#from-a-wave-to-a-detector-record) | How much does discarding partial registrations cost? | Next |
-| [49Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [49X](OpticalStates/partialsigns.md) | How much do incomplete records tell us? | At 90% registration an early classical record can explain complete triples plus blanks but fails when surviving pairs are kept. |
+| [49Y](#from-a-wave-to-a-detector-record) | Can one short inequality retain the information in the full record? | Next |
+| [49Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2852,7 +2853,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 49W.** A circle and a line give the exact threshold for the eight patterns. The effect of the refinement is smaller than the proposed test tolerances.
 
-**Next assignment, 49X.** Screen the full two-axis record with independent erasures. Keep all 27 patterns and derive a compatibility criterion that retains information on launches with only one or two registrations.
+**Five hundred and seventy-fifth decision, 30 December 2026.** [49X](OpticalStates/partialsigns.md) proves a disk criterion for perpendicular measurements with reliability flags and an exact separation for incomplete records.
+
+**Simplicity check after 49X.** A disk condition replaces a list of possible three-reader decoders. The physical measurement assumptions remain quantum.
+
+**Next assignment, 49Y.** Screen a single outcome-dependent score for all 27 patterns, with no fair-sampling premise on the classical decoder. Test whether it can exploit partial records at lower efficiency than the agreement-only score.
 
 ## Define what light could minimize
 
@@ -4205,6 +4210,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[49V · Agreement as well as sign](OpticalStates/unanimous.md)** Use the rate of unanimous answers and their direction. Two perpendicular settings give a larger ideal score gap than the two hexagons.
 
 **[49W · Split votes still matter](OpticalStates/splitvote.md)** At .903 visibility one early measurement can reproduce the agreement record. No such measurement reproduces all eight signs.
+
+**[49X · Partial registrations](OpticalStates/partialsigns.md)** Incomplete launches can decide whether a common classical record works. At .90 efficiency the strongest change comes from keeping two matching signs.
 
 ## Decide what survives
 
