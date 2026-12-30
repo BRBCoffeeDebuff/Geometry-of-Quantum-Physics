@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Randomize the hidden labels](OpticalStates/hiddenmodes.md) Private mixing over the admitted modes restores the count bound even with prior source and detector correlations. A finite two-polarization menu works up to a specified cutoff.
+**Current finding** · [Coincidences at 82% efficiency](OpticalStates/manymeters.md) With eight active sites among 32 a count minus a penalty for pairs gives a nontrivial one-photon bound at 82% efficiency in the worked model.
 
 [What do three lamps tell us about a wave?](OpticalStates/what-three-lamps-test.md) One calibrated count test and a vacuum run constrain all single-excitation records at three or more isolated sites. A stronger coherent test gives a timing prediction. The input excitation remains assumed. [Replay Notes 54O–54Z](OpticalStates/README.md#replay).
 
@@ -616,6 +616,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [54Z · What does a vacuum launch tell us about every other port reading?](OpticalStates/vacuumvote.md) | One full-support single-count calibration at three or more sites and the vacuum table fix every single-excitation report distribution. Keep the vacuum reports and allocate the silent part by the squared amplitudes. |
 | [55A · Can one certify a single photon without trusting the counters?](OpticalStates/blindtriple.md) | Random equal triples of nine sites give a one-photon lower bound of one minus eighteen times a measured error score, even with unknown local responses and shared quantum memory. |
 | [55B · What if an extra photon is invisible to the meters?](OpticalStates/hiddenmodes.md) | Private mixing over the admitted modes restores the count bound even with prior source and detector correlations. A finite two-polarization menu works up to a specified cutoff. |
+| [55C · Can a detector test remain informative with losses?](OpticalStates/manymeters.md) | With eight active sites among 32 a count minus a penalty for pairs gives a nontrivial one-photon bound at 82% efficiency in the worked model. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

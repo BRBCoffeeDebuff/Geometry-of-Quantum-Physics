@@ -2813,6 +2813,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Randomize the hidden labels](OpticalStates/hiddenmodes.md) · Private mixing over the admitted modes restores the count bound even with prior source and detector correlations. A finite two-polarization menu works up to a specified cutoff.
 
+## 630. Coincidences at 82% efficiency
+
+[Coincidences at 82% efficiency](OpticalStates/manymeters.md) · With eight active sites among 32 a count minus a penalty for pairs gives a nontrivial one-photon bound at 82% efficiency in the worked model.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

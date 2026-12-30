@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 55C.** Screen an alternative test using many active sites and the rate of actual coincidences. Look for sensitivity below 90% efficiency without assuming any detector response curve.
+**Current assignment — Note 55D.** Screen a formulation using exchangeable divisions of continuous action instead of an assumed photon number. Ask what a single reliable report actually selects when the pieces have unequal sizes.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 55B](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 55C](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What do three lamps tell us about a wave?](OpticalStates/what-three-lamps-test.md) One calibrated count test and a vacuum run constrain all single-excitation records at three or more isolated sites. A stronger coherent test gives a timing prediction. The input excitation remains assumed. [Replay Notes 54O–54Z](OpticalStates/README.md#replay).
 
@@ -62,14 +62,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 55B |
+| Criterion | Assessment after 55C |
 |---|---|
-| Proof | [Derivation](OpticalStates/hiddenmodes-proof.md) and boundary of validity. |
-| Simplicity | A passive average removes distinguishing information. Hidden control of every admitted mode takes the place of detailed detector calibration. |
-| Measurable distinction | [Tests](OpticalStates/hiddenmodes-check.md) and [results](OpticalStates/hiddenmodes-data.csv). |
+| Proof | [Derivation](OpticalStates/manymeters-proof.md) and boundary of validity. |
+| Simplicity | Counting pairs uses a higher equipment and calibration budget. Ordinary detector theory remains simpler with trusted sensors. |
+| Measurable distinction | [Tests](OpticalStates/manymeters-check.md) and [results](OpticalStates/manymeters-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Vacuum unused inputs, common splitter ratios, complete mode coverage and quantum number sectors are required. Finite exact mixing has a cutoff.
+**Current limit.** The inference assumes the split law and isolation, and it still requires the admitted input space to be controlled.
 
 ## Progress
 
@@ -834,8 +834,9 @@
 | [54Z](OpticalStates/vacuumvote.md) | What does a vacuum launch tell us about every other port reading? | One full-support single-count calibration at three or more sites and the vacuum table fix every single-excitation report distribution. Keep the vacuum reports and allocate the silent part by the squared amplitudes. |
 | [55A](OpticalStates/blindtriple.md) | Can one certify a single photon without trusting the counters? | Random equal triples of nine sites give a one-photon lower bound of one minus eighteen times a measured error score, even with unknown local responses and shared quantum memory. |
 | [55B](OpticalStates/hiddenmodes.md) | What if an extra photon is invisible to the meters? | Private mixing over the admitted modes restores the count bound even with prior source and detector correlations. A finite two-polarization menu works up to a specified cutoff. |
-| [55C](#from-a-wave-to-a-detector-record) | Can a count test remain informative with inefficient meters? | Next |
-| [55D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [55C](OpticalStates/manymeters.md) | Can a detector test remain informative with losses? | With eight active sites among 32 a count minus a penalty for pairs gives a nontrivial one-photon bound at 82% efficiency in the worked model. |
+| [55D](#from-a-wave-to-a-detector-record) | Can count data alone identify which part of a continuous wave the meter saw? | Next |
+| [55E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3569,7 +3570,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 55B.** A passive average removes distinguishing information. Hidden control of every admitted mode takes the place of detailed detector calibration.
 
-**Next assignment, 55C.** Screen an alternative test using many active sites and the rate of actual coincidences. Look for sensitivity below 90% efficiency without assuming any detector response curve.
+**Seven hundred and tenth decision, 30 December 2026.** [55C](OpticalStates/manymeters.md) uses a uniform pair-probability comparison to keep the inference at lower efficiency and records how a coarse coincidence analysis loses sensitivity.
+
+**Simplicity check after 55C.** Counting pairs uses a higher equipment and calibration budget. Ordinary detector theory remains simpler with trusted sensors.
+
+**Next assignment, 55D.** Screen a formulation using exchangeable divisions of continuous action instead of an assumed photon number. Ask what a single reliable report actually selects when the pieces have unequal sizes.
 
 ## Define what light could minimize
 
@@ -5192,6 +5197,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[55A · A hidden choice of three sites](OpticalStates/blindtriple.md)** Random equal triples of nine sites give a one-photon lower bound of one minus eighteen times a measured error score, even with unknown local responses and shared quantum memory.
 
 **[55B · Randomize the hidden labels](OpticalStates/hiddenmodes.md)** Private mixing over the admitted modes restores the count bound even with prior source and detector correlations. A finite two-polarization menu works up to a specified cutoff.
+
+**[55C · Coincidences at 82% efficiency](OpticalStates/manymeters.md)** With eight active sites among 32 a count minus a penalty for pairs gives a nontrivial one-photon bound at 82% efficiency in the worked model.
 
 ## Decide what survives
 

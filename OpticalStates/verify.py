@@ -519,7 +519,8 @@ def main():
                        "weakarm.py", "weakarm_plot.py",
                        "vacuumvote.py", "vacuumvote_plot.py",
                        "blindtriple.py", "blindtriple_plot.py",
-                       "hiddenmodes.py", "hiddenmodes_plot.py"):
+                       "hiddenmodes.py", "hiddenmodes_plot.py",
+                       "manymeters.py", "manymeters_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))
