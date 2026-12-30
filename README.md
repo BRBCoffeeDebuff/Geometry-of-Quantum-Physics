@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [One wave shape and eight phases](OpticalStates/eightphases.md) Eight settings put a sharp bound on a single excitation in a known wave shape. The bound presumes the quantum projection rule and does not measure a deposit.
 
+[How much of a quantum state can a surface reveal?](OpticalStates/from-silence.md) A dim reference can separate pure states from arbitrary mixtures under quantum assumptions. The [finite phase test](OpticalStates/eightphases.md) shows what a few settings miss. [Replay Notes 46A–46H](OpticalStates/README.md#replay).
+
 [Where the geometry of a light pulse works and where it breaks](OpticalStates/square-and-record.md) connects the monitor sensitivity to the minimum for light over time. Three matches show why this distance cannot describe every preparation. [Replay Notes 45R–45Z](OpticalStates/README.md#replay).
 
 [What can two counters learn from a wave?](OpticalStates/local-light.md) follows the minimum for a light history through a test of two detectors. [Replay seven studies](OpticalStates/README.md#replay).
@@ -339,7 +341,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [46E · What must be mixed to recover one joint state from several one-mode pictures?](OpticalStates/jointscan.md) | Separate counts miss the reversal of one path. Consistency with a fixed network and a missing slope forces a pure joint amplitude under the scan rules. |
 | [46F · Does a single reference brightness determine the full joint wave?](OpticalStates/oneshell.md) | Exact pure scans are fixed in two or more modes. Mixtures can agree, and the cost of seeing a sign can grow exponentially. |
 | [46G · Can a single reference strength separate a pure target from any mixture?](OpticalStates/dimsphere.md) | Yes below a sharp threshold under quantum positivity and trace calibration. A rank-d mixture can agree at threshold. |
-| [46H · Can a few phase settings certify a single excitation in a known pulse?](OpticalStates/eightphases.md) | A continuous phase average suffices. Eight exact readings force at least 99.9787% target population. No finite list gives exact uniqueness without extra premises. |
+| [46H · Can a few phase settings certify a single excitation in a known pulse?](OpticalStates/eightphases.md) | A continuous phase average suffices. Eight exact matches to the predicted probabilities force at least 99.9787% target population. No finite list gives exact uniqueness without extra premises. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

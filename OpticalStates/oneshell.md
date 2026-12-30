@@ -16,4 +16,4 @@ Try a blank and a single excitation in the first path. Send the entire reference
 
 A surrounding set of measurements determines information away from that set. The surface lives in **reference settings**, with $2d-1$ real parameters for $d$ modes. Each setting still needs many launches. No detector measured a spacetime interior here. A minimum for comparing ordinary histories can supply a useful notion of brightness. The rigidity comes from a further fact, the complex amplitude form of the joint probabilities. This analysis separates exact reconstruction from usable information.
 
-All numbers are calculations within ordinary optics. The proof addresses a promised class of preparations. Reading a single surface cannot by itself guarantee the promise.
+All numbers are calculations within ordinary optics. The proof addresses a promised class of preparations. [The next result](dimsphere.md) shows when quantum positivity and normalization let a dim surface distinguish that pure state even from mixtures.
