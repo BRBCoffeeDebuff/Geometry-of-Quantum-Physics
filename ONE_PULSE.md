@@ -2889,6 +2889,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Which ports can recognize a common turn?](OpticalStates/flatports.md) · With calibrated quadrature alignment, 2m−2 well-chosen real mixtures suffice and fewer can miss a full swing. Two fixed bases can also fail.
 
+## 649. Can the readings themselves align the circles?
+
+[Can the readings themselves align the circles?](OpticalStates/invisibleturn.md) · Allow a different invisible circle for every input. Exact success on a set of positive volume forces one shared turn for all inputs, unique up to sign on a connected network.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
