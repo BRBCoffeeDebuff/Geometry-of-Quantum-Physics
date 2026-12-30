@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 47G.** Screen collective squeezing, Gaussian marginal constraints, repeated records and contrast. Can arbitrarily many observers each read a sign while a fixed fraction of interference survives? Bound evidence from combining all their readings.
+**Current assignment — Note 47H.** Screen continuous-variable entanglement depth and dephasing witnesses. How many receivers must be entangled to preserve interference at fixed local readability? Test the Gaussian inference under mixing and non-Gaussian noise.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 47F](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 47G](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Can a clock check that light deposited a whole unit?](OpticalStates/what-a-clock-weighs.md) A known mean can suffice with calibrated control. A drive that borrows energy can fool the clock. [Replay Notes 46R–46Z](OpticalStates/README.md#replay).
 
@@ -20,14 +20,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 47F |
+| Criterion | Assessment after 47G |
 |---|---|
-| Proof | [Joint cost minimum](OpticalStates/softnoise-proof.md) includes preparing the correlated thermal field. |
-| Simplicity | Weak correlations beat the product price in the reversible limit. |
-| Measurable distinction | [Sign flip](OpticalStates/softnoise-check.md) changes contrast at fixed readability. |
+| Proof | [Sharp Gaussian visibility limit](OpticalStates/onenote-proof.md) allows many equally readable thermal marginals. |
+| Simplicity | One mode describes the signal, the common error and the squeezing cost. |
+| Measurable distinction | [Array test](OpticalStates/onenote-check.md) probes contrast and correlated errors. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The price excludes hardware, recovery and time penalties.
+**Current limit.** This preparation requires increasing squeezing and suppression of thermal mixing.
 
 ## Progress
 
@@ -588,8 +588,9 @@
 | [47D](OpticalStates/warmstrip.md) | Does lost interference guarantee that the environment holds a readable record? | No. The same strip with different upper boundary conditions yields distinct optimal pulses. Thermal displacement costs limit what the accessible field reveals. |
 | [47E](OpticalStates/copyheat.md) | How much energy does a readable copy cost? | Independent thermal receivers have a sharp minimum signal price at fixed visibility. A shared source can change the price at unchanged local temperature. |
 | [47F](OpticalStates/softnoise.md) | Can sharing a little noise pay for itself? | Yes in an ideal reversible protocol. A unique optimum saves 1.38% for the example pair. Strong mixing loses the benefit. |
-| [47G](#from-a-wave-to-a-detector-record) | Can many readers keep the interference alive? | Next |
-| [47H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [47G](OpticalStates/onenote.md) | Can many readers keep the interference alive? | Yes with collective squeezing and shared errors. The sharp Gaussian contrast limit stays positive with arbitrarily many fixed-temperature receivers. |
+| [47H](#from-a-wave-to-a-detector-record) | How many receivers must share entanglement? | Next |
+| [47I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2483,7 +2484,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 47F.** One collective mode captures the disturbance. Active preparation remains a separate assumption.
 
-**Next assignment, 47G.** Screen collective squeezing, Gaussian marginal constraints, repeated records and contrast. Can arbitrarily many observers each read a sign while a fixed fraction of interference survives? Bound evidence from combining all their readings.
+**Five hundred and sixth decision, 30 December 2026.** [47G](OpticalStates/onenote.md) derives a sharp Gaussian fringe limit for equal thermal marginals and the asymptotic work per reader. Pooled evidence stays bounded.
+
+**Simplicity check after 47G.** The diagonal direction and its conjugate explain the evidence limit. Preparing the required state demands control over many modes.
+
+**Next assignment, 47H.** Screen continuous-variable entanglement depth and dephasing witnesses. How many receivers must be entangled to preserve interference at fixed local readability? Test the Gaussian inference under mixing and non-Gaussian noise.
 
 ## Define what light could minimize
 
@@ -3698,6 +3703,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[47E · How much energy does a readable copy cost?](OpticalStates/copyheat.md)** Independent receivers need a minimum signal energy to keep some interference. One correlated design improves the signal budget and loses the saving in preparation.
 
 **[47F · When does a little noise pay for itself?](OpticalStates/softnoise.md)** Weak anticorrelation lowers the price of preserving contrast in an ideal thermal oscillator array. Passive mixing still loses contrast as the array grows.
+
+**[47G · How many witnesses heard the same noise?](OpticalStates/onenote.md)** A single squeezed coordinate can preserve interference in an arbitrarily large thermal array. Even an optimal reader cannot average away the shared error.
 
 ## Decide what survives
 

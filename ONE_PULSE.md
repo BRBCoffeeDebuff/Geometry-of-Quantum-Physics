@@ -1997,6 +1997,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [When does a little noise pay for itself?](OpticalStates/softnoise.md) · A little opposing noise can save energy even after paying to prepare the noise.
 
+## 426. How many witnesses heard the same noise?
+
+[How many witnesses heard the same noise?](OpticalStates/onenote.md) · The same error can survive every observer combining their readings.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
