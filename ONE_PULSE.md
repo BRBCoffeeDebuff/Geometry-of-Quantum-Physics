@@ -2465,6 +2465,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A continuous clock with the same readings](OpticalStates/nearclock.md) · A good score bounds the distance to integer orders. Identical mean energy and all dial readings still allow a wholly continuous spectrum whose full return is zero when an integer clock returns perfectly.
 
+## 543. The unique ideal reading
+
+[The unique ideal reading](OpticalStates/onlyclock.md) · Exact efficiency fixes every occupied-order probability and forces a continuous phase measurement on the occupied orbit, up to relabeling and extra uninformative labels.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
