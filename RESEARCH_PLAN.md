@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 51I.** Screen the least change of a ray per turn without assuming photon number or a preferred angular origin.
+**Current assignment — Note 51J.** Screen the least possible cost for exactly three outcomes and the role of topology.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 51H](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 51I](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [How much light does a reliable answer cost?](OpticalStates/a-semicircle-of-light.md) One disk with half its edge dark gives a sharp geometric minimum. Sending the clock inside the message changes the bound. [Replay Notes 51A–51H](OpticalStates/README.md#replay).
 
@@ -44,14 +44,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 51H |
+| Criterion | Assessment after 51I |
 |---|---|
-| Proof | [Derivation](OpticalStates/oneblink-proof.md) and boundary of validity. |
-| Simplicity | A binary statistic suffices when combined with the later question. The model still supplies photons and a phase generator. |
-| Measurable distinction | [Tests](OpticalStates/oneblink-check.md) and [results](OpticalStates/oneblink-data.csv). |
+| Proof | [Derivation](OpticalStates/raydial-proof.md) and boundary of validity. |
+| Simplicity | A single interval inequality explains the late cost. It has no units of action. |
+| Measurable distinction | [Tests](OpticalStates/raydial-check.md) and [results](OpticalStates/raydial-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The forecast is highly sensitive to loss. It assumes phase control, full mode coverage and no side channel.
+**Current limit.** The construction programs the amplitudes instead of using a fixed phase shifter. The three-port optimum remains open.
 
 ## Progress
 
@@ -718,8 +718,9 @@
 | [51F](OpticalStates/paidcurve.md) | Which mix of photons is best when the clock counts? | Mix adjacent counts. Through two mean photons the proof is independent. Above two, optimality over arbitrary decision sets uses a preliminary circle theorem. |
 | [51G](OpticalStates/countback.md) | Can a late decision certify an individual photon sector? | A clipped monitor and the delayed score can force substantial single-photon probability. A clean number-resolving monitor can also estimate it directly. |
 | [51H](OpticalStates/oneblink.md) | Can one fixed binary monitor test the one-photon weight? | A 20% click rate fits pure singles or a vacuum and double mixture. A delayed phase score can separate them under a calibrated one-pass encoding. |
-| [51I](#from-a-wave-to-a-detector-record) | Can the boundary force a universal amount of action, or only a minimum rate of distinguishable change? | Next |
-| [51J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [51I](OpticalStates/raydial.md) | Does a turn impose a unit of change without photons? | A perfect late record costs at least one unit of mean squared projective speed. Four programmed ports attain it. Classical square-root probabilities obey the same bound. |
+| [51J](#from-a-wave-to-a-detector-record) | Can winding and the timing of dark intervals force a larger three-port cost? | Next |
+| [51K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3050,7 +3051,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 51H.** A binary statistic suffices when combined with the later question. The model still supplies photons and a phase generator.
 
-**Next assignment, 51I.** Screen the least change of a ray per turn without assuming photon number or a preferred angular origin.
+**Six hundred and twelfth decision, 30 December 2026.** [51I](OpticalStates/raydial.md) removes the count and orbit assumptions and separates projective change from energy transfer.
+
+**Simplicity check after 51I.** A single interval inequality explains the late cost. It has no units of action.
+
+**Next assignment, 51J.** Screen the least possible cost for exactly three outcomes and the role of topology.
 
 ## Define what light could minimize
 
@@ -4477,6 +4482,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[51G · What a good score implies about counts](OpticalStates/countback.md)** A clipped monitor and the delayed score can force substantial single-photon probability. A clean number-resolving monitor can also estimate it directly.
 
 **[51H · One monitor and a late question](OpticalStates/oneblink.md)** A 20% click rate fits pure singles or a vacuum and double mixture. A delayed phase score can separate them under a calibrated one-pass encoding.
+
+**[51I · Four lamps on a circle](OpticalStates/raydial.md)** A perfect late record costs at least one unit of mean squared projective speed. Four programmed ports attain it. Classical square-root probabilities obey the same bound.
 
 ## Decide what survives
 

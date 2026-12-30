@@ -2421,6 +2421,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One monitor and a late question](OpticalStates/oneblink.md) · A 20% click rate fits pure singles or a vacuum and double mixture. A delayed phase score can separate them under a calibrated one-pass encoding.
 
+## 532. Four lamps on a circle
+
+[Four lamps on a circle](OpticalStates/raydial.md) · A perfect late record costs at least one unit of mean squared projective speed. Four programmed ports attain it. Classical square-root probabilities obey the same bound.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
