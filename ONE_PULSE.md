@@ -2349,6 +2349,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The crossing rule](OpticalStates/crossing.md) · One missing correlation must fit a plane. All chord crossings provide an exact geometric test for one channel.
 
+## 514. Testing the invisible correlation
+
+[Testing the invisible correlation](OpticalStates/crossingtrial.md) · Only the visible records enter the count. The specified toy law fails the common-channel bound.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
