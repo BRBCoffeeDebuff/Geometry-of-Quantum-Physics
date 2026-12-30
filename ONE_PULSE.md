@@ -2649,6 +2649,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One rise and one fall](OpticalStates/onehump.md) · Under one speed budget the redirected intensity is unique and monotone on each half. At half speed and half transfer the optimum lies between .079675 and .079831.
 
+## 589. A meter that listens hardest in the middle
+
+[A meter that listens hardest in the middle](OpticalStates/switchgate.md) · A smooth gate must accept between 30.217% and 32.800% of the entire pulse at the optimum. A slower switch with the same total gives a third.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

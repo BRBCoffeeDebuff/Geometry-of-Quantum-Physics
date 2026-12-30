@@ -478,7 +478,8 @@ def main():
                        "almostalone.py", "almostalone_plot.py",
                        "closedmixer.py", "closedmixer_plot.py",
                        "cheaploop.py", "cheaploop_plot.py",
-                       "onehump.py", "onehump_plot.py"):
+                       "onehump.py", "onehump_plot.py",
+                       "switchgate.py", "switchgate_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

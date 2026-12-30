@@ -2,7 +2,7 @@
 
 [Does a detector rate reveal how light travelled?](what-one-port-knows.md) · [Can geometry explain why a single path carries one unit?](what-marks-a-path.md) · [Can a shortest turn decide how much light a detector gets?](what-a-turn-pays.md) · [When does a clock select a ladder of energies?](what-time-selects.md) · [How much light does a reliable answer cost?](a-semicircle-of-light.md) · [What can one photon answer?](what-one-photon-answers.md) · [What two chords can tell us about quantum physics](what-two-chords-test.md) · [Can a surface record the answer before the question?](before-the-choice.md) · [Can three readers agree without comparing settings?](one-message.md) · [What a dark spot can tell three readers](three-readers.md) · [One wave, many readers](one-wave-many-readers.md) · [What changes when we keep the time of arrival?](what-the-clock-keeps.md) · [From a shortest wave to a single count](from-a-push-to-a-count.md) · [What must a meter remember about a light pulse?](what-a-meter-remembers.md) · [When can a wave give a definite answer?](when-a-wave-decides.md) · [What can light remember about a path?](what-light-records.md) · [Can a clock check that light deposited a whole unit?](what-a-clock-weighs.md) · [What can returning light tell us about the inside of a detector?](inside-the-meter.md) · [How much of a quantum state can a surface reveal?](from-silence.md) · [Where the geometry of a light pulse works and where it breaks](square-and-record.md) · [What can two counters learn from a wave?](local-light.md) · [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 53M in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 53N in brief.
 
 [Why a dark port can tell us more than a bright one](darkness-and-clicks.md) traces how cancellation constrains single counts, why coincidences need a second argument and what the boundary must explain.
 
@@ -1620,6 +1620,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## One rise and one fall
 
 [See the calculation](onehump.md). Under one speed budget the redirected intensity is unique and monotone on each half. At half speed and half transfer the optimum lies between .079675 and .079831.
+
+## A meter that listens hardest in the middle
+
+[See the calculation](switchgate.md). A smooth gate must accept between 30.217% and 32.800% of the entire pulse at the optimum. A slower switch with the same total gives a third.
 
 ## Take stock
 

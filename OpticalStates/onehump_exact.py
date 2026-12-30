@@ -11,7 +11,7 @@ from common import read
 S=10**9
 
 
-def upper(h):
+def enclose_wave(h):
     """h contains the positive modes only. Enforce evenness and f(0)=0."""
     M=len(h)
     A=F(2*sum(map(abs,h))+abs(2*sum(h)),S)
@@ -40,7 +40,11 @@ def upper(h):
     Dy=F(sum(k*k*v for k,v in enumerate(w,-M*J)),S*S)
     Py=F(sum(i*i for i in b),S*S)
     assert Dy<=1 and Py-(2+u)*u>=F(1,2)
-    return Ey+F(3,2)*u,D,Py-(2+u)*u,u,Dy
+    return (Ey+F(3,2)*u,D,Py-(2+u)*u,u,Dy),b
+
+
+def upper(h):
+    return enclose_wave(h)[0]
 
 
 def positive(A):
@@ -60,16 +64,17 @@ def positive(A):
     return len(A)
 
 
-def lower(v,lam,nu,c,t,pin):
-    assert lam>0 and nu>0 and c<0 and v[0]==0
+def lower(v,lam,nu,c,t,pin,zero_mean=False):
+    assert lam>0 and nu>0 and v[0]==0
+    assert (zero_mean and not pin) or c<0
     N=len(v)-1
     rad=2*sum(map(abs,v))
     def d(j):
-        return abs(j)+lam*j*j-t*nu-rad
+        return abs(j)+lam*j*j-t*nu-rad-max(c,0)
     def coeff(j):
         return v[abs(j)] if abs(j)<=N else F()
     assert d(N+1)>0
-    modes=list(range(-N,N+1))
+    modes=[k for k in range(-N,N+1) if k or not zero_mean]
     m=len(modes)
     A=[[(abs(k)+lam*k*k-t*nu-c if k==l else -coeff(k-l))
         for l in modes] for k in modes]

@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 53N.** Screen whether a near-minimum cost forces a quantitatively similar measured intensity. Relate the tolerances to a physical switch and its speed.
+**Current assignment — Note 53O.** Screen a direct physical meaning for the surface cost as the first absolute moment of frequency exchange. Check both signs, the lower frequency edge and the energetic cost of a complete device.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 53M](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 53N](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Does a detector rate reveal how light travelled?](OpticalStates/what-one-port-knows.md) Keeping one detector isolated while mixing the other outputs already constrains the probabilities. Different whole waves still give identical path records. [Replay Notes 53A–53J](OpticalStates/README.md#replay).
 
@@ -52,14 +52,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 53M |
+| Criterion | Assessment after 53N |
 |---|---|
-| Proof | [Derivation](OpticalStates/onehump-proof.md) and boundary of validity. |
-| Simplicity | Averaging intensities gives a rigorous test for a unique intensity history. A precise cost alone gives no error bar for what an instrument sees. |
-| Measurable distinction | [Tests](OpticalStates/onehump-check.md) and [results](OpticalStates/onehump-data.csv). |
+| Proof | [Derivation](OpticalStates/switchgate-proof.md) and boundary of validity. |
+| Simplicity | One inequality translates cost into a range for every time filter without knowing the exact optimum. |
+| Measurable distinction | [Tests](OpticalStates/switchgate-check.md) and [results](OpticalStates/switchgate-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The minimized cost belongs to one control column. Physical minimization, quantization and record selection are still open.
+**Current limit.** The gate can reject a minimum principle under calibrated assumptions. Both standard models agree for each programmed switch.
 
 ## Progress
 
@@ -783,8 +783,9 @@
 | [53K](OpticalStates/closedmixer.md) | Does a closed mixer loop leave the record unchanged? | A travelling pulse can see a loop with an identity endpoint. A stored wave can return perfectly for every optical input while a separate bit remembers the loop. |
 | [53L](OpticalStates/cheaploop.md) | How expensive is a large deflection with the switch fixed at one instant? | A single endpoint permits a vanishing surface price for any fixed redirection below unity. A finite speed limit restores a lower bound governed asymptotically by the turning angle. |
 | [53M](OpticalStates/onehump.md) | Is the cheapest finite-speed history unique? | Under one speed budget the redirected intensity is unique and monotone on each half. At half speed and half transfer the optimum lies between .079675 and .079831. |
-| [53N](#from-a-wave-to-a-detector-record) | How close must the recorded intensities be if two switches are almost cheapest? | Next |
-| [53O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [53N](OpticalStates/switchgate.md) | What could a detector read near the minimum? | A smooth gate must accept between 30.217% and 32.800% of the entire pulse at the optimum. A slower switch with the same total gives a third. |
+| [53O](#from-a-wave-to-a-detector-record) | Does the surface measure a real energy exchange when light passes a switching device? | Next |
+| [53P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3349,7 +3350,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 53M.** Averaging intensities gives a rigorous test for a unique intensity history. A precise cost alone gives no error bar for what an instrument sees.
 
-**Next assignment, 53N.** Screen whether a near-minimum cost forces a quantitatively similar measured intensity. Relate the tolerances to a physical switch and its speed.
+**Six hundred and sixty-ninth decision, 30 December 2026.** [53N](OpticalStates/switchgate.md) propagates the certified minimum to every bounded time gate, and separates a slower equal-total control.
+
+**Simplicity check after 53N.** One inequality translates cost into a range for every time filter without knowing the exact optimum.
+
+**Next assignment, 53O.** Screen a direct physical meaning for the surface cost as the first absolute moment of frequency exchange. Check both signs, the lower frequency edge and the energetic cost of a complete device.
 
 ## Define what light could minimize
 
@@ -4890,6 +4895,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[53L · The price of a pinned switch](OpticalStates/cheaploop.md)** A single endpoint permits a vanishing surface price for any fixed redirection below unity. A finite speed limit restores a lower bound governed asymptotically by the turning angle.
 
 **[53M · One rise and one fall](OpticalStates/onehump.md)** Under one speed budget the redirected intensity is unique and monotone on each half. At half speed and half transfer the optimum lies between .079675 and .079831.
+
+**[53N · A meter that listens hardest in the middle](OpticalStates/switchgate.md)** A smooth gate must accept between 30.217% and 32.800% of the entire pulse at the optimum. A slower switch with the same total gives a third.
 
 ## Decide what survives
 
