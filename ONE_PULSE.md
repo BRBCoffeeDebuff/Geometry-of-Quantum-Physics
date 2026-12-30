@@ -1981,6 +1981,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A lasting record in the radiation?](OpticalStates/softrecord.md) · Two signed pulses with the same energy can carry different path information. Returning a charged source to its start imposes an extra constraint.
 
+## 422. One moving charge cannot choose a different wave for every observer
+
+[One moving charge cannot choose a different wave for every observer](OpticalStates/onesky.md) · Different directions retime the same motion. A single charge cannot produce the desired optimal record in every direction.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

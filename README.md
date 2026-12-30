@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A lasting record in the radiation?](OpticalStates/softrecord.md) At fixed energy and duration the sharp squared distance for a balanced coherent record falls about 42% with a second moment constraint. A spectral proof orders the optimal shapes.
+**Current finding** · [One moving charge cannot choose a different wave for every observer](OpticalStates/onesky.md) A full-sky constraint lowers the maximum coherent record at fixed radiation budget. An odd waveform component exposes the change in time from opposite directions.
 
 [Can a clock check that light deposited a whole unit?](OpticalStates/what-a-clock-weighs.md) A known mean can suffice with calibrated control. A drive that borrows energy can fool the clock. [Replay Notes 46R–46Z](OpticalStates/README.md#replay).
 
@@ -366,6 +366,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [46Z · How much does a coherent phase reference simplify the test?](OpticalStates/phasewitness.md) | One calibrated switch and two quarter-turn profiles directly constrain total and misplaced energy. Nearby labels leave a sharp resolution limit. |
 | [47A · Can randomized groups of receivers replace precise analog phase patterns?](OpticalStates/randomgroups.md) | A random cut and opposite input pair give a pooled bound independent of count. One fixed split is detectable in 925 starts under the stated errors. |
 | [47B · Can the geometry of a time history turn a finite energy into a durable record?](OpticalStates/softrecord.md) | A balanced finite coherent pulse cannot give perfect path discrimination. Sharp constants and a simple alternating interval spectrum follow from the same boundary distance. |
+| [47C · Does one moving charge attain the best time waveform in every direction?](OpticalStates/onesky.md) | No at fixed charge, energy and duration. A strict gap follows from having one trajectory. A quantitative odd moment test works on a line. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

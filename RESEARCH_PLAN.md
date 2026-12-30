@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 47C.** Screen radiative action bounds and exact retardation for one returning charge. Can the optimal balanced record be realized simultaneously on the sky? Test for strict loss at a fixed energy and duration, and identify the limiting efficiency.
+**Current assignment — Note 47D.** Screen displaced thermal fields, decoherence without a readable record and quantum hypothesis testing. Can the same boundary geometry price the loss of interference and the creation of an accessible record at nonzero temperature? Distinguish the field from its purification and derive a finite energy or duration limit.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 47B](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 47C](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Can a clock check that light deposited a whole unit?](OpticalStates/what-a-clock-weighs.md) A known mean can suffice with calibrated control. A drive that borrows energy can fool the clock. [Replay Notes 46R–46Z](OpticalStates/README.md#replay).
 
@@ -20,14 +20,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 47B |
+| Criterion | Assessment after 47C |
 |---|---|
-| Proof | [A projected logarithmic kernel](OpticalStates/softrecord-proof.md) has strictly alternating simple modes. They bound the radiation record for a finite closed pulse. |
-| Simplicity | Integration favors low frequencies while reversing parity, which determines the order of all the modes. |
-| Measurable distinction | [Same energy and duration](OpticalStates/softrecord-check.md) give a 10.17 point difference in dark probability in the coherent model. |
+| Proof | [Retarded time](OpticalStates/onesky-proof.md) forces a strict gap for any returning charge at fixed positive budget, with a quantitative bound on a line. |
+| Simplicity | Projection in every direction would require a line trajectory. Its retarded times cannot all align. |
+| Measurable distinction | [An odd moment](OpticalStates/onesky-check.md) separates the full field from the dipole approximation at half light speed. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** These are coherent displacements of a free field. They constrain lost visibility without selecting an outcome or determining the action scale.
+**Current limit.** Ordinary electrodynamics gives the same effect. The rule tying it to visibility assumes coherent radiation.
 
 ## Progress
 
@@ -584,8 +584,9 @@
 | [46Z](OpticalStates/phasewitness.md) | How much does a coherent phase reference simplify the test? | One calibrated switch and two quarter-turn profiles directly constrain total and misplaced energy. Nearby labels leave a sharp resolution limit. |
 | [47A](OpticalStates/randomgroups.md) | Can randomized groups of receivers replace precise analog phase patterns? | A random cut and opposite input pair give a pooled bound independent of count. One fixed split is detectable in 925 starts under the stated errors. |
 | [47B](OpticalStates/softrecord.md) | Can the geometry of a time history turn a finite energy into a durable record? | A balanced finite coherent pulse cannot give perfect path discrimination. Sharp constants and a simple alternating interval spectrum follow from the same boundary distance. |
-| [47C](#from-a-wave-to-a-detector-record) | Does one moving charge attain the best time waveform in every direction? | Next |
-| [47D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [47C](OpticalStates/onesky.md) | Does one moving charge attain the best time waveform in every direction? | No at fixed charge, energy and duration. A strict gap follows from having one trajectory. A quantitative odd moment test works on a line. |
+| [47D](#from-a-wave-to-a-detector-record) | Does lost interference guarantee that the environment holds a readable record? | Next |
+| [47E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2463,7 +2464,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 47B.** Integrating a balanced wave increases its relative low-frequency weight. This orders all the modes of the associated one-interval problem. It leaves the classical source and quantum overlap rule as inputs.
 
-**Next assignment, 47C.** Screen radiative action bounds and exact retardation for one returning charge. Can the optimal balanced record be realized simultaneously on the sky? Test for strict loss at a fixed energy and duration, and identify the limiting efficiency.
+**Five hundred and second decision, 30 December 2026.** [47C](OpticalStates/onesky.md) shows that one closed charge trajectory cannot approach the free radiation bound at a fixed positive dimensionless budget and identifies a directional test.
+
+**Simplicity check after 47C.** A single source constrains the time traces on an entire boundary. The geometric maximum for independent traces is too optimistic.
+
+**Next assignment, 47D.** Screen displaced thermal fields, decoherence without a readable record and quantum hypothesis testing. Can the same boundary geometry price the loss of interference and the creation of an accessible record at nonzero temperature? Distinguish the field from its purification and derive a finite energy or duration limit.
 
 ## Define what light could minimize
 
@@ -3670,6 +3675,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[47A · How to separate two neighboring receivers](OpticalStates/randomgroups.md)** Randomly group receivers and compare two opposite inputs. The specified 49-path split gives 1.07% failure. A general guarantee costs much more precision.
 
 **[47B · A lasting record in the radiation?](OpticalStates/softrecord.md)** At fixed energy and duration the sharp squared distance for a balanced coherent record falls about 42% with a second moment constraint. A spectral proof orders the optimal shapes.
+
+**[47C · One moving charge cannot choose a different wave for every observer](OpticalStates/onesky.md)** A full-sky constraint lowers the maximum coherent record at fixed radiation budget. An odd waveform component exposes the change in time from opposite directions.
 
 ## Decide what survives
 

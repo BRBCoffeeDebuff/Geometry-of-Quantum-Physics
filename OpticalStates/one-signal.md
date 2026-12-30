@@ -2,7 +2,7 @@
 
 [Can a clock check that light deposited a whole unit?](what-a-clock-weighs.md) · [What can returning light tell us about the inside of a detector?](inside-the-meter.md) · [How much of a quantum state can a surface reveal?](from-silence.md) · [Where the geometry of a light pulse works and where it breaks](square-and-record.md) · [What can two counters learn from a wave?](local-light.md) · [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 47B in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 47C in brief.
 
 [Why a dark port can tell us more than a bright one](darkness-and-clicks.md) traces how cancellation constrains single counts, why coincidences need a second argument and what the boundary must explain.
 
@@ -952,6 +952,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## A lasting record in the radiation?
 
 [See the calculation](softrecord.md). Two signed pulses with the same energy can carry different path information. Returning a charged source to its start imposes an extra constraint.
+
+## One moving charge cannot choose a different wave for every observer
+
+[See the calculation](onesky.md). Different directions retime the same motion. A single charge cannot produce the desired optimal record in every direction.
 
 ## Take stock
 
