@@ -2541,6 +2541,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Returning the whole wave](OpticalStates/orbitreturn.md) · The ordinary wave uniquely maximizes mean full-state return and minimizes the harmonic extension cost. A deficit bounds higher spins without a bandwidth cutoff.
 
+## 562. One splitter checks the orbit
+
+[One splitter checks the orbit](OpticalStates/singleturn.md) · At 75% transmission the ordinary pair has a 56.25% zero-arm rate. Every pure higher spin has at most 17.80%. A balanced control fails.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

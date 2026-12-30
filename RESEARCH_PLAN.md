@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 52M.** Screen a single fixed mixing angle with a uniform error guarantee over all higher orders, without assuming a continuous random control.
+**Current assignment — Note 52N.** Screen whether a coherent return check can remove the trusted zero-order detector while using only a calibrated two-path comparison.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 52L](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 52M](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [When does a clock select a ladder of energies?](OpticalStates/what-time-selects.md) A periodic question selects efficient frequencies, even on a continuous spectrum. Two clocks with the same readings can still have different full-wave returns. A six-phase experiment tests what one earlier measurement can tell us. [Replay Notes 51L–51Z](OpticalStates/README.md#replay).
 
@@ -46,14 +46,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 52L |
+| Criterion | Assessment after 52M |
 |---|---|
-| Proof | [Derivation](OpticalStates/orbitreturn-proof.md) and boundary of validity. |
-| Simplicity | A three-dimensional wave returns more often on average than the higher-dimensional alternatives. This is also a minimum of surface energy. |
-| Measurable distinction | [Tests](OpticalStates/orbitreturn-check.md) and [results](OpticalStates/orbitreturn-data.csv). |
+| Proof | [Derivation](OpticalStates/singleturn-proof.md) and boundary of validity. |
+| Simplicity | One splitter replaces a continuous average if the meter resolves the correct subspace. |
+| Measurable distinction | [Tests](OpticalStates/singleturn-check.md) and [results](OpticalStates/singleturn-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The return must test the full pure ray. A repeated occupation count can overstate the guarantee.
+**Current limit.** A silent detector can merge negative and zero. Neither intensity calibration nor phase order derives a unit of action.
 
 ## Progress
 
@@ -750,8 +750,9 @@
 | [52J](OpticalStates/onearm.md) | Does one occupied path determine the many-path counting law? | A single missing negative order on the passive orbit makes its overlap the nth power and fixes multinomial order statistics. |
 | [52K](OpticalStates/weakline.md) | Does a uniformly weak line guarantee the correct interior wave? | Equal weights on separated frequency scales can suppress the minus-one line uniformly while the interior overlap tends to zero. |
 | [52L](OpticalStates/orbitreturn.md) | Can one return probability averaged over orientations replace the fragile harmonic test? | The ordinary wave uniquely maximizes mean full-state return and minimizes the harmonic extension cost. A deficit bounds higher spins without a bandwidth cutoff. |
-| [52M](#from-a-wave-to-a-detector-record) | Can one calibrated beam splitter certify the ordinary order-two orbit? | Next |
-| [52N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [52M](OpticalStates/singleturn.md) | Can one calibrated beam splitter certify the ordinary order-two orbit? | At 75% transmission the ordinary pair has a 56.25% zero-arm rate. Every pure higher spin has at most 17.80%. A balanced control fails. |
+| [52N](#from-a-wave-to-a-detector-record) | Can a phase comparison test the assumed order space without presupposing a meter that resolves it? | Next |
+| [52O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3205,7 +3206,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 52L.** A three-dimensional wave returns more often on average than the higher-dimensional alternatives. This is also a minimum of surface energy.
 
-**Next assignment, 52M.** Screen a single fixed mixing angle with a uniform error guarantee over all higher orders, without assuming a continuous random control.
+**Six hundred and forty-second decision, 30 December 2026.** [52M](OpticalStates/singleturn.md) replaces continuous control by one calibrated splitter with a uniform analytical certificate and an explicit meter failure.
+
+**Simplicity check after 52M.** One splitter replaces a continuous average if the meter resolves the correct subspace.
+
+**Next assignment, 52N.** Screen whether a coherent return check can remove the trusted zero-order detector while using only a calibrated two-path comparison.
 
 ## Define what light could minimize
 
@@ -4692,6 +4697,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[52K · The missing harmonic is unstable](OpticalStates/weakline.md)** Equal weights on separated frequency scales can suppress the minus-one line uniformly while the interior overlap tends to zero.
 
 **[52L · Returning the whole wave](OpticalStates/orbitreturn.md)** The ordinary wave uniquely maximizes mean full-state return and minimizes the harmonic extension cost. A deficit bounds higher spins without a bandwidth cutoff.
+
+**[52M · One splitter checks the orbit](OpticalStates/singleturn.md)** At 75% transmission the ordinary pair has a 56.25% zero-arm rate. Every pure higher spin has at most 17.80%. A balanced control fails.
 
 ## Decide what survives
 
