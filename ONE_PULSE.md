@@ -2741,6 +2741,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [When an empty reading returns the message](OpticalStates/silentletter.md) · An unknown qubit costs at least three quarters of a photon on average with an arbitrary finite store. Three one-photon modes attain the bound. Measuring vacuum then puts the message at the source.
 
+## 612. When a better clock cannot finish the job
+
+[When a better clock cannot finish the job](OpticalStates/clockreader.md) · A separate clock can make recovery almost perfect. Exact recovery requires the message to survive photon number dephasing already. Prearranged source and receiver entanglement evades this requirement.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 54K.** Screen the cost of an independent clock at the receiver. Determine whether a conserving reader with a finite phase reference can decode vacuum perfectly, then quantify the error for the extremal histograms.
+**Current assignment — Note 54L.** Screen the minimum emitted energy with a prearranged reference of sharp total energy. Count its spectral width and compare it with the independent reader.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 54J](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 54K](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [When do two readings tell the whole story?](OpticalStates/when-two-readings-work.md) Two phase readings can reconstruct a chain. One hidden turn can reverse a prediction, and an ordinary quantum device can reproduce it by keeping one more bit. [Replay Notes 54A–54E](OpticalStates/README.md#replay).
 
@@ -58,14 +58,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 54J |
+| Criterion | Assessment after 54K |
 |---|---|
-| Proof | [Derivation](OpticalStates/silentletter-proof.md) and boundary of validity. |
-| Simplicity | The single vacuum direction has to fit inside orthogonal copies of the message. Bell coordinates realize the limit. |
-| Measurable distinction | [Tests](OpticalStates/silentletter-check.md) and [results](OpticalStates/silentletter-data.csv). |
+| Proof | [Derivation](OpticalStates/clockreader-proof.md) and boundary of validity. |
+| Simplicity | At the first occupied clock level one unpaired signal contribution fixes the answer. Successive levels then follow by subtraction. |
+| Measurable distinction | [Tests](OpticalStates/clockreader-check.md) and [results](OpticalStates/clockreader-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Uses equal photon energies, a degenerate input, perfect recovery and unrestricted phase control at the receiver.
+**Current limit.** Requires an invariant receiver, a degenerate logical output and no uncounted phase reference.
 
 ## Progress
 
@@ -812,8 +812,9 @@
 | [54H](OpticalStates/quietqubit.md) | Can the cheapest exact quantum export include vacuum? | Yes. The source must fall by one step in stochastic order. Two coherent source levels suffice for perfect transfer with a one-photon mean and a 25% vacuum probability on a maximally mixed qubit. |
 | [54I](OpticalStates/vacuumcap.md) | How often can a minimum-energy export be empty? | A coherent store with one state per level up to eight can give 43.75% empty readings at the minimum mean. Then 6.25% must carry all eight photons. |
 | [54J](OpticalStates/silentletter.md) | What is the cheapest reversible transfer if the source has internal states at one energy? | An unknown qubit costs at least three quarters of a photon on average with an arbitrary finite store. Three one-photon modes attain the bound. Measuring vacuum then puts the message at the source. |
-| [54K](#from-a-wave-to-a-detector-record) | Can any independent receiver clock restore the unknown state perfectly? | Next |
-| [54L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [54K](OpticalStates/clockreader.md) | What can an independent receiver clock restore? | A separate clock can make recovery almost perfect. Exact recovery requires the message to survive photon number dephasing already. Prearranged source and receiver entanglement evades this requirement. |
+| [54L](#from-a-wave-to-a-detector-record) | What is the true emission floor for a prearranged source and receiver? | Next |
+| [54M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3473,7 +3474,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 54J.** The single vacuum direction has to fit inside orthogonal copies of the message. Bell coordinates realize the limit.
 
-**Next assignment, 54K.** Screen the cost of an independent clock at the receiver. Determine whether a conserving reader with a finite phase reference can decode vacuum perfectly, then quantify the error for the extremal histograms.
+**Six hundred and ninety-second decision, 30 December 2026.** [54K](OpticalStates/clockreader.md) proves cancellation for independent ladder references and quantifies the two frequency gaps with a shared control.
+
+**Simplicity check after 54K.** At the first occupied clock level one unpaired signal contribution fixes the answer. Successive levels then follow by subtraction.
+
+**Next assignment, 54L.** Screen the minimum emitted energy with a prearranged reference of sharp total energy. Count its spectral width and compare it with the independent reader.
 
 ## Define what light could minimize
 
@@ -5060,6 +5065,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[54I · The largest empty fraction](OpticalStates/vacuumcap.md)** A coherent store with one state per level up to eight can give 43.75% empty readings at the minimum mean. Then 6.25% must carry all eight photons.
 
 **[54J · When an empty reading returns the message](OpticalStates/silentletter.md)** An unknown qubit costs at least three quarters of a photon on average with an arbitrary finite store. Three one-photon modes attain the bound. Measuring vacuum then puts the message at the source.
+
+**[54K · When a better clock cannot finish the job](OpticalStates/clockreader.md)** A separate clock can make recovery almost perfect. Exact recovery requires the message to survive photon number dephasing already. Prearranged source and receiver entanglement evades this requirement.
 
 ## Decide what survives
 
