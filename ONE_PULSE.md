@@ -2285,6 +2285,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The exact boundary for all 27 records](OpticalStates/onebound.md) · At full visibility one early classical measurement reproduces all 27 records exactly through 66.554% registration probability per reader.
 
+## 498. Seven launches in eight
+
+[Seven launches in eight](OpticalStates/qubitshare.md) · The cost of two late choices is exactly seven stored qubits per eight ideal launches on average.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
