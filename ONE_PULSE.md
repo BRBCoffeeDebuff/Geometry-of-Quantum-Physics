@@ -1633,6 +1633,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Two ways of mixing the inputs suffice](OpticalStates/twomix.md) · A balanced splitter exposes a change that looks harmless in the original basis. Four fixed phase settings can conceal it.
 
+## 335. Three paths can test unlimited harmonics
+
+[Three paths can test unlimited harmonics](OpticalStates/threearm.md) · Two desired patterns cancel at one output. Random increments expose even a shift of several thousand steps.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

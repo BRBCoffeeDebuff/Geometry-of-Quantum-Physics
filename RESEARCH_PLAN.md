@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 43T.** Screen a randomized coherent phase comparison using only a few paths per trial. Test whether it can expose every unwanted integer harmonic without an assumed high-frequency cutoff. Compare its cost and precision with fully resolving the shifts.
+**Current assignment — Note 43U.** Screen replacing the prescribed one-turn character with phase equivalence on rays, a measured winding and a joint minimum. Test whether topology fixes the winding in an equal-dimensional apparatus. Challenge larger output spaces and arbitrary controlled phase conventions.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 43S](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 43T](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 43S |
+| Criterion | Assessment after 43T |
 |---|---|
-| Proof | [Two bases](OpticalStates/twomix-proof.md) force linearity for two inputs, with a sharp mean error estimate. |
-| Simplicity | One splitter replaces random mixing. Uniform inputs and full phase information still enter. |
-| Measurable distinction | [Exterior events](OpticalStates/twomix-check.md) distinguish two programmed preparations, as predicted by ordinary mechanics. |
+| Proof | [Three-path monitor](OpticalStates/threearm-proof.md) detects every wrong integer pair in expectation and extends to many dials by grouping. |
+| Simplicity | A single monitored output replaces detailed harmonic resolution at the cost of more trials. |
+| Measurable distinction | [Dark-port test](OpticalStates/threearm-check.md) predicts zero or 8.33% for two known preparations, both conventional. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A fixed coarse phase grid can miss a nonlinear response even with every input.
+**Current limit.** Continuous random phases and coherence are resources. One turn of total phase still enters the minimum argument.
 
 ## Progress
 
@@ -485,8 +485,9 @@
 | [43Q](OpticalStates/phaseedge.md) | Which minimum, if any, forces two adjacent shifts at fixed loop phase? | Squared projective speed at constant phase connection does. Shortest length and harmonic cost together can still leave 6.912% elsewhere. |
 | [43R](OpticalStates/oneport.md) | What turns separate binary responses into exactly one receiving port? | One common turn and minimum joint cost force a single shift. Requiring this across bases forces a linear isometry, hence squared weights under the assumed readout. |
 | [43S](OpticalStates/twomix.md) | Can two fixed mixers replace the random choice of basis? | Yes for two inputs with full phase resolution. The average exterior probability detects at least a quarter of the squared nonlinear error. |
-| [43T](#from-a-wave-to-a-detector-record) | Can a few paths per trial expose arbitrarily high harmonics? | Next |
-| [43U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [43T](OpticalStates/threearm.md) | Can a few paths per trial expose arbitrarily high harmonics? | Yes with fresh continuous random phases. Three paths suffice and a fixed phase grid can fail. |
+| [43U](#from-a-wave-to-a-detector-record) | Can the common turn be deduced from ray geometry? | Next |
+| [43V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2005,7 +2006,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 43S.** Two bases replace a continuum of mixers. A coherent meter with full resolution is still needed for the bound.
 
-**Next assignment, 43T.** Screen a randomized coherent phase comparison using only a few paths per trial. Test whether it can expose every unwanted integer harmonic without an assumed high-frequency cutoff. Compare its cost and precision with fully resolving the shifts.
+**Four hundred and fifteenth decision, 30 December 2026.** [43T](OpticalStates/threearm.md) constructs a three-path monitor for arbitrary harmonics and proves a dimension-independent bound under random grouping.
+
+**Simplicity check after 43T.** Three paths replace an unbounded analyzer for detecting an error. The phase settings must still vary appropriately.
+
+**Next assignment, 43U.** Screen replacing the prescribed one-turn character with phase equivalence on rays, a measured winding and a joint minimum. Test whether topology fixes the winding in an equal-dimensional apparatus. Challenge larger output spaces and arbitrary controlled phase conventions.
 
 ## Define what light could minimize
 
@@ -3038,6 +3043,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[43R · One receiving port and the right odds](OpticalStates/oneport.md)** A single common phase turn plus the least joint cost forces one shift. Changing input bases detects hidden changes to the odds.
 
 **[43S · Two ways of mixing the inputs suffice](OpticalStates/twomix.md)** The ordinary and balanced bases force linearity for two inputs with a complete meter. Four phase settings can miss the effect entirely.
+
+**[43T · Three paths can test unlimited harmonics](OpticalStates/threearm.md)** One monitored port sees exactly a quarter of the unwanted two-component weight under continuous random settings.
 
 ## Decide what survives
 
