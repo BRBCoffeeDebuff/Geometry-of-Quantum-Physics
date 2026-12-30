@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 54P.** Screen a simpler construction using stationary probabilities of energy shifts. Try a two-state interior and explicit boundary constraints. Seek a dimension-independent lower limit.
+**Current assignment — Note 54Q.** Screen whether the scalar flow has a matrix counterpart that forces the message to stay balanced on each energy edge. Try the smallest surviving design with two modes.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 54O](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 54P](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Does a fixed receipt mean a whole packet travelled?](OpticalStates/what-the-receiver-keeps.md) A reusable receiver can keep exactly three quarters of a field unit while a separate field counter sees only zero or one. The local spectrum and shared preparation matter. [Replay Notes 54F–54N](OpticalStates/README.md#replay).
 
@@ -60,14 +60,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 54O |
+| Criterion | Assessment after 54P |
 |---|---|
-| Proof | [Derivation](OpticalStates/thirds-proof.md) and boundary of validity. |
-| Simplicity | The vacant part must fit two different projections at once. Unequal dimensions can fit both. |
-| Measurable distinction | [Tests](OpticalStates/thirds-check.md) and [results](OpticalStates/thirds-data.csv). |
+| Proof | [Derivation](OpticalStates/levelcycle-proof.md) and boundary of validity. |
+| Simplicity | Two allowed moves fix the stationary energy counts. Their amplitudes must also preserve both reference marginals. |
+| Measurable distinction | [Tests](OpticalStates/levelcycle-check.md) and [results](OpticalStates/levelcycle-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** This is a quantum communication task with 18 paired labels and 15 optical modes. It does not derive the action scale.
+**Current limit.** Maximum internal rank falls to two but the example needs six shared ticks. Scalar feasibility alone is insufficient.
 
 ## Progress
 
@@ -819,8 +819,9 @@
 | [54M](OpticalStates/repaid.md) | What if the shared state must be ready to use again? | Exact return and perfect recovery require a positive net receipt. One available energy step then fixes the deposit even with empty and bright alternatives in transit. |
 | [54N](OpticalStates/smallerstep.md) | Does a reusable quantum receiver have to bank a whole field excitation? | A finite reserve can return exactly while a qubit receiver banks three quarters of one field excitation on every use. The intervening field has only vacuum and one-photon components. |
 | [54O](OpticalStates/thirds.md) | Can the same reserve deliver a qubit for two thirds of a field excitation? | Four directions on one side and three on the other remove the obstruction. Two thirds of a field excitation can be deposited on every use. |
-| [54P](#from-a-wave-to-a-detector-record) | Can a repeating sequence of simple level shifts explain the fractions? | Next |
-| [54Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [54P](OpticalStates/levelcycle.md) | Can a small repeating set of energy moves carry a qubit? | A three-mode field and twelve paired labels suffice for a two-thirds receipt. A wrong relative sign passes every energy check and fails exact recovery. |
+| [54Q](#from-a-wave-to-a-detector-record) | Which balanced energy paths actually preserve the qubit? | Next |
+| [54R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3501,7 +3502,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 54O.** The vacant part must fit two different projections at once. Unequal dimensions can fit both.
 
-**Next assignment, 54P.** Screen a simpler construction using stationary probabilities of energy shifts. Try a two-state interior and explicit boundary constraints. Seek a dimension-independent lower limit.
+**Six hundred and ninety-seventh decision, 30 December 2026.** [54P](OpticalStates/levelcycle.md) constructs a simpler shift pattern and tests repeated coherent use separately from the energy balance.
+
+**Simplicity check after 54P.** Two allowed moves fix the stationary energy counts. Their amplitudes must also preserve both reference marginals.
+
+**Next assignment, 54Q.** Screen whether the scalar flow has a matrix counterpart that forces the message to stay balanced on each energy edge. Try the smallest surviving design with two modes.
 
 ## Define what light could minimize
 
@@ -5098,6 +5103,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[54N · Three quarters on every use](OpticalStates/smallerstep.md)** A finite reserve can return exactly while a qubit receiver banks three quarters of one field excitation on every use. The intervening field has only vacuum and one-photon components.
 
 **[54O · A two-thirds receipt](OpticalStates/thirds.md)** Four directions on one side and three on the other remove the obstruction. Two thirds of a field excitation can be deposited on every use.
+
+**[54P · Two moves with three optical modes](OpticalStates/levelcycle.md)** A three-mode field and twelve paired labels suffice for a two-thirds receipt. A wrong relative sign passes every energy check and fails exact recovery.
 
 ## Decide what survives
 

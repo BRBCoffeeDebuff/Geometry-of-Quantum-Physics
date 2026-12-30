@@ -2761,6 +2761,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A two-thirds receipt](OpticalStates/thirds.md) · Four directions on one side and three on the other remove the obstruction. Two thirds of a field excitation can be deposited on every use.
 
+## 617. Two moves with three optical modes
+
+[Two moves with three optical modes](OpticalStates/levelcycle.md) · A three-mode field and twelve paired labels suffice for a two-thirds receipt. A wrong relative sign passes every energy check and fails exact recovery.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
