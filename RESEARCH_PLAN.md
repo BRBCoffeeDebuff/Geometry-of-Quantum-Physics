@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 44Y.** Screen repeated cyclic routing of a frequency comb among N orthogonal outputs with a causal passive finite-measure response. Let all endpoint phases be free. Does a minimum duration force a discrete Fourier response and do small duration errors preserve the powers exactly? Compare a finite comb to an infinite one.
+**Current assignment — Note 44Z.** Screen finite derivative interpolation with noisy extrema and a gap below the critical span. Replace the ideal infinite comb by finitely many imperfect calibration tones. Seek a certified error bar on the held-out port and a failure example if the duration gap closes.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 44X](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 44Y](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 44X |
+| Criterion | Assessment after 44Y |
 |---|---|
-| Proof | [Deadline theorem](OpticalStates/lastwave-proof.md) gives the power curve and both delays for perfect orthogonal transmission at minimum span. |
-| Simplicity | A hard duration limit selects two paths. A weak late tail can defeat an intermediate prediction. |
-| Measurable distinction | [Test](OpticalStates/lastwave-check.md) separates the two timing objectives at one held-out frequency. |
+| Proof | [Whole-comb theorem](OpticalStates/teeth-proof.md) fixes powers below one beat period and gives the full family at equality. |
+| Simplicity | A repeated assignment to output ports recovers the regular chord rule, even for continuous delays. |
+| Measurable distinction | [Test](OpticalStates/teeth-check.md) compares two lossless networks identical at every integer tone. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Circuit design explains these curves. An energy threshold for the last arrival is insufficient.
+**Current limit.** A finite set of tones alone does not imply this exact reconstruction at positive slack. Ordinary interference gives the same powers.
 
 ## Progress
 
@@ -516,8 +516,9 @@
 | [44V](OpticalStates/fastring.md) | Does the fastest many-port device choose its own equal spacing? | Yes for a passive network with one common delay step and equal prices. At fixed uneven settings the optimum powers obey a normalized inverse squared chord rule. |
 | [44W](OpticalStates/lineclock.md) | Does the chord law survive without a shared clock step? | The line replaces the circle. Inverse squared frequency differences determine the powers. A certified four-point example rules out equal spacing as a universal minimum. |
 | [44X](OpticalStates/lastwave.md) | Does the fastest complete exit select the same fringe? | At the shortest span, a passive sorter must use the two-path fringe. Small integrated squared tails alone fail to protect that prediction. |
-| [44Y](#from-a-wave-to-a-detector-record) | How long does it take to sort a whole frequency comb? | Next |
-| [44Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [44Y](OpticalStates/teeth.md) | How long does it take to sort a whole frequency comb? | Below one beat period the power curve is unique. At one period the exact lossless alternatives become visible. |
+| [44Z](#from-a-wave-to-a-detector-record) | How many imperfect tones suffice to infer the middle reading? | Next |
+| [45A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2163,7 +2164,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 44X.** An angular speed bound explains a sharp two-path fringe. A hard deadline is a different premise from minimizing group delay.
 
-**Next assignment, 44Y.** Screen repeated cyclic routing of a frequency comb among N orthogonal outputs with a causal passive finite-measure response. Let all endpoint phases be free. Does a minimum duration force a discrete Fourier response and do small duration errors preserve the powers exactly? Compare a finite comb to an infinite one.
+**Four hundred and forty-sixth decision, 30 December 2026.** [44Y](OpticalStates/teeth.md) uses the flatness of perfect readings to recover every intermediate power, and classifies the ambiguity at one beat period.
+
+**Simplicity check after 44Y.** The comb removes an assumed clock step and a timing objective at the price of infinitely many perfect calibrations. A finite list can fail.
+
+**Next assignment, 44Z.** Screen finite derivative interpolation with noisy extrema and a gap below the critical span. Replace the ideal infinite comb by finitely many imperfect calibration tones. Seek a certified error bar on the held-out port and a failure example if the duration gap closes.
 
 ## Define what light could minimize
 
@@ -3258,6 +3263,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[44W · Remove the tick of the clock](OpticalStates/lineclock.md)** The inverse-square formula survives on a frequency line, while universal equal spacing fails. A resonator wins the group-delay contest and has no finite last exit.
 
 **[44X · The shortest complete exit](OpticalStates/lastwave.md)** At the earliest possible final exit the whole power curve is fixed. Even a very faint long echo can defeat the prediction at one tone.
+
+**[44Y · One beat period sets the limit](OpticalStates/teeth.md)** A passive device sorting every tone cyclically must give the Fourier powers until a full beat period fits. At that boundary one extra shape survives.
 
 ## Decide what survives
 

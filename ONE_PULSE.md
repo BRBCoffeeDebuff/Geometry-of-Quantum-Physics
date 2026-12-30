@@ -1757,6 +1757,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The shortest complete exit](OpticalStates/lastwave.md) · The last part of the pulse matters. It can carry a large phase effect at one frequency even when it appears very faint.
 
+## 366. One beat period sets the limit
+
+[One beat period sets the limit](OpticalStates/teeth.md) · A perfect reading is flat at its peak or trough. That gives two pieces of information at each tone. One extra delay lets a new curve hide between them.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 44X in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 44Y in brief.
 
 [What would a geometric detector have to remember?](clock-and-information.md) shows how a cheaper model passes every nearby question and fails at a distance.
 
@@ -724,6 +724,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## The shortest complete exit
 
 [See the calculation](lastwave.md). The last part of the pulse matters. It can carry a large phase effect at one frequency even when it appears very faint.
+
+## One beat period sets the limit
+
+[See the calculation](teeth.md). A perfect reading is flat at its peak or trough. That gives two pieces of information at each tone. One extra delay lets a new curve hide between them.
 
 ## Take stock
 
