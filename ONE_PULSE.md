@@ -1701,6 +1701,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The clock and the empty port disagree](OpticalStates/armclock.md) · The bounded clock can agree perfectly across trials when no pulse comes back in full. A survival measurement needs more than the clock.
 
+## 352. Which points were allowed to start?
+
+[Which points were allowed to start?](OpticalStates/region.md) · The dial and its return window can stay unchanged while a bias in the initial population changes the entire curve.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

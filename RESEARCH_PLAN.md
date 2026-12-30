@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 44K.** Screen a return defined by membership in the prepared region under a measure-preserving dynamics. Compare a conditional stationary ensemble with a biased one. Derive a test under unequal preparation densities and bound how much of the stationary population can remain.
+**Current assignment — Note 44L.** Screen the information in any classical preparation that reproduces the planar and spherical qubit response for every analyzer. Compare known communication bounds and the cosine hemisphere model. Try a geometric proof using rearrangement and entropy with positive finite kernels.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 44J](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 44K](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 44J |
+| Criterion | Assessment after 44K |
 |---|---|
-| Proof | [A reversible pointer](OpticalStates/armclock-proof.md) violates the hypothesized phase law even at zero backaction. |
-| Simplicity | The distinction between an average phase and a blank frequency survives complete reversal. |
-| Measurable distinction | [Wave test](OpticalStates/armclock-check.md) distinguishes unit pointer alignment from zero full returns. This is a classical model test. |
+| Proof | [Stationary return](OpticalStates/region-proof.md) with a positive uniform fraction fails for the full one-unit curve. A biased preparation works exactly. |
+| Simplicity | An ordinary dial with cosine-distributed starts suffices for a single fringe. Its preparation remains an input. |
+| Measurable distinction | [Two angles](OpticalStates/region-check.md) bound a uniform population component using the stationary chain inequality. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The phase law used in the three-path reconstruction needs additional physics. A reversible pointer alone fails.
+**Current limit.** The reversible dial does not yet explain its preparation or the joint phase rule.
 
 ## Progress
 
@@ -502,8 +502,9 @@
 | [44H](OpticalStates/sameblank.md) | Does identifying the return with the same empty-port event simplify the explanation? | The fastest phase oscillation fixes the blank curve. A strictly increasing response and the mean wave split give a common unit without specifying a linear conversion or any smoothness. |
 | [44I](OpticalStates/thirdpath.md) | Can three paths remove the assumption about the mean? | A positive three-way splitter with joint phase consistency fixes equal action levels by conservation, without the mean assumption. Separate marginals fail. |
 | [44J](OpticalStates/armclock.md) | What connects a probability histogram to coherent return? | A bounded reversible pointer recovers an average phase but misses the blank probability. A 70/30 half-cycle gives squared pointer one, wave fraction .16 and zero complete classical returns. |
-| [44K](#from-a-wave-to-a-detector-record) | Can a phase-space return event explain the clock rule? | Next |
-| [44L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [44K](OpticalStates/region.md) | Can a phase-space return event explain the clock rule? | Stationary overlap obeys an established chain bound. A cosine-biased dial escapes and exactly reproduces the single-unit curve. |
+| [44L](#from-a-wave-to-a-detector-record) | What is the least information a classical preparation must carry? | Next |
+| [44M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2092,7 +2093,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 44J.** A real reversible clock does not explain why a projection probability equals a squared mean.
 
-**Next assignment, 44K.** Screen a return defined by membership in the prepared region under a measure-preserving dynamics. Compare a conditional stationary ensemble with a biased one. Derive a test under unequal preparation densities and bound how much of the stationary population can remain.
+**Four hundred and thirty-second decision, 30 December 2026.** [44K](OpticalStates/region.md) bounds the uniform fraction of an initial preparation and reproduces the curve with an explicit biased control.
+
+**Simplicity check after 44K.** The same dial can reproduce the observed curve by moving the assumption into its initial distribution.
+
+**Next assignment, 44L.** Screen the information in any classical preparation that reproduces the planar and spherical qubit response for every analyzer. Compare known communication bounds and the cosine hemisphere model. Try a geometric proof using rearrangement and entropy with positive finite kernels.
 
 ## Define what light could minimize
 
@@ -3159,6 +3164,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[44I · A third path fixes the size of the step](OpticalStates/thirdpath.md)** A two-port comparison and one additional multiport phase rule force equally spaced readings and their joint probabilities. Ordinary quantum mechanics gives the same answer.
 
 **[44J · The clock and the empty port disagree](OpticalStates/armclock.md)** A reversible classical spin tracks an arm phase perfectly. Its squared mean can be one while the displaced port is never empty.
+
+**[44K · Which points were allowed to start?](OpticalStates/region.md)** Return to a fixed region cannot produce the one-unit curve with a uniform population floor. A cosine preparation can.
 
 ## Decide what survives
 

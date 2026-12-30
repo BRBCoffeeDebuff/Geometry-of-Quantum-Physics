@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [The clock and the empty port disagree](OpticalStates/armclock.md) A reversible classical spin tracks an arm phase perfectly. Its squared mean can be one while the displaced port is never empty.
+**Current finding** · [Which points were allowed to start?](OpticalStates/region.md) Return to a fixed region cannot produce the one-unit curve with a uniform population floor. A cosine preparation can.
 
 [How do two phase tests constrain the size of a detector reading?](OpticalStates/angles-and-amounts.md) connects light histories and a shared blank event to a conditional derivation of whole amounts. It spells out the phase law that still needs an explanation.
 
@@ -280,6 +280,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [44H · Does identifying the return with the same empty-port event simplify the explanation?](OpticalStates/sameblank.md) | The fastest phase oscillation fixes the blank curve. A strictly increasing response and the mean wave split give a common unit without specifying a linear conversion or any smoothness. |
 | [44I · Can three paths remove the assumption about the mean?](OpticalStates/thirdpath.md) | A positive three-way splitter with joint phase consistency fixes equal action levels by conservation, without the mean assumption. Separate marginals fail. |
 | [44J · What connects a probability histogram to coherent return?](OpticalStates/armclock.md) | A bounded reversible pointer recovers an average phase but misses the blank probability. A 70/30 half-cycle gives squared pointer one, wave fraction .16 and zero complete classical returns. |
+| [44K · Can a phase-space return event explain the clock rule?](OpticalStates/region.md) | Stationary overlap obeys an established chain bound. A cosine-biased dial escapes and exactly reproduces the single-unit curve. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
