@@ -1993,6 +1993,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [How much energy does a readable copy cost?](OpticalStates/copyheat.md) · The same local records can accompany very different interference.
 
+## 425. When does a little noise pay for itself?
+
+[When does a little noise pay for itself?](OpticalStates/softnoise.md) · A little opposing noise can save energy even after paying to prepare the noise.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
