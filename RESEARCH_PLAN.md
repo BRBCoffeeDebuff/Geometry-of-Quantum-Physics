@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 48F.** Screen assisted recovery with bounded quantum memory, projective representations and dimension witnesses. Allow a common retained quantum message of dimension d in addition to unrestricted classical outcomes and test the area condition again.
+**Current assignment — Note 48G.** Screen finite optical references, energy-conserving two-mode exchange, oscillator contraction and assisted recovery. Replace external kicks by passive mixing with a finite store. Check whether the memory rule survives actual redistribution of energy and distinguish fixed total excitation from a derived quantum of action.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 48E](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 48F](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [When can a wave give a definite answer?](OpticalStates/when-a-wave-decides.md) links thermal light, a noisy dial and a test of where an apparent quantum of action comes from. [Replay Notes 47K–47T](OpticalStates/README.md#replay).
 
@@ -24,14 +24,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 48E |
+| Criterion | Assessment after 48F |
 |---|---|
-| Proof | [Three-way return](OpticalStates/turnerase-proof.md) · The best common return is a magnetic hopping norm. It is two thirds at a half turn. |
-| Simplicity | A single area captures a compatibility condition that all pairwise minima miss. |
-| Measurable distinction | [Return test](OpticalStates/turnerase-check.md) · At least 58 returns in 72 starts challenge phase-only feedback near half a turn with the stated calibration. |
+| Proof | [Coherent dimension](OpticalStates/turnmemory-proof.md) · A phase fraction in lowest terms determines the least coherent message dimension for arbitrarily accurate correction. |
+| Simplicity | Even and odd wave peaks explain the half turn. The geometry still assumes quantum phase and an external drive. |
+| Measurable distinction | [One qubit](OpticalStates/turnmemory-check.md) · The 17-peak example predicts .96084 return against the classical ceiling of two thirds. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Recovery depends on access. The commutation scale is an input and the drives supply the kicks.
+**Current limit.** An area rule constrains a correction. It determines neither a delivered action nor the origin of the commutator.
 
 ## Progress
 
@@ -617,8 +617,9 @@
 | [48C](OpticalStates/sumchannel.md) | Can the same meter preserve an arbitrary superposition inside each total? | A hidden record and an unnoticed phase can each spoil the source. A reference-sensitive test gives a sharp cost for preserving every input. |
 | [48D](OpticalStates/sumloop.md) | Does keeping the sum in one oscillator remove the cost of erasing time? | It can, if sealed. Where light escapes determines which histories remain distinguishable even with unlimited preparation. |
 | [48E](OpticalStates/turnerase.md) | Can one erase histories in both quadratures when the lost field has just one mode? | Any pair can approach perfect recovery. Three alternatives with a half-turn rectangle have a two-thirds ceiling under one classical phase correction. |
-| [48F](#from-a-wave-to-a-detector-record) | How large a coherent memory is needed to erase three histories? | Next |
-| [48G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [48F](OpticalStates/turnmemory.md) | How large a coherent memory is needed to erase three histories? | At a rational phase in turns, its denominator is the least message dimension for asymptotically perfect recovery. A finite test cannot identify an exact denominator. |
+| [48G](#from-a-wave-to-a-detector-record) | Does the area rule survive when a finite optical store supplies the kicks? | Next |
+| [48H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2614,7 +2615,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 48E.** One area fixes the limiting return through a known lattice calculation. It assumes a quantum oscillator and an explicit class of corrections.
 
-**Next assignment, 48F.** Screen assisted recovery with bounded quantum memory, projective representations and dimension witnesses. Allow a common retained quantum message of dimension d in addition to unrestricted classical outcomes and test the area condition again.
+**Five hundred and thirty-first decision, 30 December 2026.** [48F](OpticalStates/turnmemory.md) derives the coherent dimension of a three-history correction and shows how one qubit bypasses the half-turn classical ceiling.
+
+**Simplicity check after 48F.** A shift and a sign on even and odd peaks explain how to correct the two wave components. The test wave and control work remain substantial.
+
+**Next assignment, 48G.** Screen finite optical references, energy-conserving two-mode exchange, oscillator contraction and assisted recovery. Replace external kicks by passive mixing with a finite store. Check whether the memory rule survives actual redistribution of energy and distinguish fixed total excitation from a derived quantum of action.
 
 ## Define what light could minimize
 
@@ -3879,6 +3884,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[48D · When the longer interval is easier to erase](OpticalStates/sumloop.md)** With two leaks the largest recoverable fringe depends on the fraction of the leakage between two times. The longest interval can be easier to erase.
 
 **[48E · Three histories that cannot all be erased in the same way](OpticalStates/turnerase.md)** Every pair alone can recover. At half a phase turn the best common return is two thirds if the correction uses a classical message.
+
+**[48F · One qubit changes the answer](OpticalStates/turnmemory.md)** At half a turn one qubit raises the possible return from two thirds to nearly one. The limiting dimension is the denominator of the phase fraction.
 
 ## Decide what survives
 

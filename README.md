@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Three histories that cannot all be erased in the same way](OpticalStates/turnerase.md) Every pair alone can recover. At half a phase turn the best common return is two thirds if the correction uses a classical message.
+**Current finding** · [One qubit changes the answer](OpticalStates/turnmemory.md) At half a turn one qubit raises the possible return from two thirds to nearly one. The limiting dimension is the denominator of the phase fraction.
 
 [When can a wave give a definite answer?](OpticalStates/when-a-wave-decides.md) links thermal light, a noisy dial and a test of where an apparent quantum of action comes from. [Replay Notes 47K–47T](OpticalStates/README.md#replay).
 
@@ -399,6 +399,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [48C · Can the same meter preserve an arbitrary superposition inside each total?](OpticalStates/sumchannel.md) | A hidden record and an unnoticed phase can each spoil the source. A reference-sensitive test gives a sharp cost for preserving every input. |
 | [48D · Does keeping the sum in one oscillator remove the cost of erasing time?](OpticalStates/sumloop.md) | It can, if sealed. Where light escapes determines which histories remain distinguishable even with unlimited preparation. |
 | [48E · Can one erase histories in both quadratures when the lost field has just one mode?](OpticalStates/turnerase.md) | Any pair can approach perfect recovery. Three alternatives with a half-turn rectangle have a two-thirds ceiling under one classical phase correction. |
+| [48F · How large a coherent memory is needed to erase three histories?](OpticalStates/turnmemory.md) | At a rational phase in turns, its denominator is the least message dimension for asymptotically perfect recovery. A finite test cannot identify an exact denominator. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

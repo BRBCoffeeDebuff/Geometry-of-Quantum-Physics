@@ -2097,6 +2097,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Three histories that cannot all be erased in the same way](OpticalStates/turnerase.md) · Three pair tests miss a restriction that appears when two kicks point a quarter cycle apart.
 
+## 451. One qubit changes the answer
+
+[One qubit changes the answer](OpticalStates/turnmemory.md) · A qubit kept coherent can reverse a phase failure no classical message can fully repair. The oscillator preparation still costs energy.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

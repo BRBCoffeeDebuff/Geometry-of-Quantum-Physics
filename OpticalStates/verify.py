@@ -340,7 +340,8 @@ def main():
                        "quietsum.py", "quietsum_plot.py",
                        "sumchannel.py", "sumchannel_plot.py",
                        "sumloop.py", "sumloop_plot.py",
-                       "turnerase.py", "turnerase_plot.py"):
+                       "turnerase.py", "turnerase_plot.py",
+                       "turnmemory.py", "turnmemory_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))
