@@ -2637,6 +2637,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [How much an isolated detector can drift](OpticalStates/almostalone.md) · Averaging three kinds of frames gives a uniform probability bound with calibration errors and misses. An arbitrarily small average drift can hide a 50-point error.
 
+## 586. When the light forgets a loop
+
+[When the light forgets a loop](OpticalStates/closedmixer.md) · A travelling pulse can see a loop with an identity endpoint. A stored wave can return perfectly for every optical input while a separate bit remembers the loop.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

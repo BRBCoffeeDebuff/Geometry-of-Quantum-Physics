@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 53K.** Screen whether two mixer histories with the same endpoint must agree on a path record. Compare time-dependent control loops, hidden memory and a boundary description of the complete pulse.
+**Current assignment — Note 53L.** Screen the least boundary cost of moving a finite fraction of a passing pulse despite a fixed endpoint. Include a finite angular speed budget.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 53J](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 53K](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Does a detector rate reveal how light travelled?](OpticalStates/what-one-port-knows.md) Keeping one detector isolated while mixing the other outputs already constrains the probabilities. Different whole waves still give identical path records. [Replay Notes 53A–53J](OpticalStates/README.md#replay).
 
@@ -52,14 +52,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 53J |
+| Criterion | Assessment after 53K |
 |---|---|
-| Proof | [Derivation](OpticalStates/almostalone-proof.md) and boundary of validity. |
-| Simplicity | The proof uses three-dimensional averages and two calibrations. It loses exact constants and needs bounds at every setting. |
-| Measurable distinction | [Tests](OpticalStates/almostalone-check.md) and [results](OpticalStates/almostalone-data.csv). |
+| Proof | [Derivation](OpticalStates/closedmixer-proof.md) and boundary of validity. |
+| Simplicity | A single terminal matrix is sufficient only with a specified propagation law and no further information reaching the reader. |
+| Measurable distinction | [Tests](OpticalStates/closedmixer-check.md) and [results](OpticalStates/closedmixer-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The uniform hypothesis cannot be certified from a random scan alone. The ordinary path probabilities still do not explain which event occurred.
+**Current limit.** The bit requires a physical coupling. None of the three ordinary examples predicts a violation of quantum mechanics.
 
 ## Progress
 
@@ -780,8 +780,9 @@
 | [53H](OpticalStates/disjoint.md) | Can two independent changes replace the minimum? | Two disjoint quarter turns give a sharp bound on everything beyond a single signed wave and a scalar. Orthogonal calibration includes the scalar in the same bound. |
 | [53I](OpticalStates/isolatedport.md) | What do two calibrations and an isolated port already predict? | A known Gleason argument extends to ordered outputs with fixed biases. Two calibration settings give a sharp square-root error bound under exact isolation. |
 | [53J](OpticalStates/almostalone.md) | What if an isolated output can drift a little? | Averaging three kinds of frames gives a uniform probability bound with calibration errors and misses. An arbitrarily small average drift can hide a 50-point error. |
-| [53K](#from-a-wave-to-a-detector-record) | Does the output depend only on the final mixer or on the route through time? | Next |
-| [53L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [53K](OpticalStates/closedmixer.md) | Does a closed mixer loop leave the record unchanged? | A travelling pulse can see a loop with an identity endpoint. A stored wave can return perfectly for every optical input while a separate bit remembers the loop. |
+| [53L](#from-a-wave-to-a-detector-record) | Can a cheap time history redirect nearly all the light? | Next |
+| [53M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3334,7 +3335,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 53J.** The proof uses three-dimensional averages and two calibrations. It loses exact constants and needs bounds at every setting.
 
-**Next assignment, 53K.** Screen whether two mixer histories with the same endpoint must agree on a path record. Compare time-dependent control loops, hidden memory and a boundary description of the complete pulse.
+**Six hundred and sixty-sixth decision, 30 December 2026.** [53K](OpticalStates/closedmixer.md) separates terminal settings, whole optical states and auxiliary memory using standard modulation and parity measurements.
+
+**Simplicity check after 53K.** A single terminal matrix is sufficient only with a specified propagation law and no further information reaching the reader.
+
+**Next assignment, 53L.** Screen the least boundary cost of moving a finite fraction of a passing pulse despite a fixed endpoint. Include a finite angular speed budget.
 
 ## Define what light could minimize
 
@@ -4869,6 +4874,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[53I · The detector left alone](OpticalStates/isolatedport.md)** A known Gleason argument extends to ordered outputs with fixed biases. Two calibration settings give a sharp square-root error bound under exact isolation.
 
 **[53J · How much an isolated detector can drift](OpticalStates/almostalone.md)** Averaging three kinds of frames gives a uniform probability bound with calibration errors and misses. An arbitrarily small average drift can hide a 50-point error.
+
+**[53K · When the light forgets a loop](OpticalStates/closedmixer.md)** A travelling pulse can see a loop with an identity endpoint. A stored wave can return perfectly for every optical input while a separate bit remembers the loop.
 
 ## Decide what survives
 
