@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 55U.** Screen compatibility of phase planes across real preparations and mixers. Ask what operational data select a single quarter-turn up to sign, and test it on an unused path.
+**Current assignment — Note 55V.** Screen arbitrary real two-plane readouts. Test whether an invisible circle through each input forces alignment across a connected mixer without assuming identical quadrature gains.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 55T](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 55U](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [How far can a surface take us from a wave to one mark?](OpticalStates/what-a-circle-selects.md) A centered real wave of unit length that minimizes the average disk cost on all input circles must respond linearly. Even perfect linearity leaves the physical phase planes open. [Replay Notes 55K–55T](OpticalStates/README.md#replay).
 
@@ -66,14 +66,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 55T |
+| Criterion | Assessment after 55U |
 |---|---|
-| Proof | [Derivation](OpticalStates/realcircles-proof.md) and boundary of validity. |
-| Simplicity | One mean cost replaces an assumed linear device under strong balance and minimum hypotheses. A three-point comparison has a dimension-independent guarantee. |
-| Measurable distinction | [Tests](OpticalStates/realcircles-check.md) and [results](OpticalStates/realcircles-data.csv). |
+| Proof | [Derivation](OpticalStates/flatports-proof.md) and boundary of validity. |
+| Simplicity | A partition argument gives a sharp mask count. A finite fourth-moment check gives an error bound. |
+| Measurable distinction | [Tests](OpticalStates/flatports-check.md) and [results](OpticalStates/flatports-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The result leaves phase equivalence open and does not convert power into a unique event or supply an action unit.
+**Current limit.** The initial port alignment and great circles are supplied. No absolute orientation, individual event or new quantum prediction follows.
 
 ## Progress
 
@@ -856,8 +856,9 @@
 | [55R](OpticalStates/twogroups.md) | Can two random groups test a wave without a clock law? | One comparison bounds a fresh wrong-count rate by sixteen times the port rate for any number of arms on even dials of size at least four. The constant is sharp. |
 | [55S](OpticalStates/signeddisk.md) | Can a common quarter-turn emerge from real waves? | At minimum cost a centered real response becomes a set of perpendicular circles, giving a quarter-turn and one mark. A different device can reverse just one circle. |
 | [55T](OpticalStates/realcircles.md) | Can a single surface minimum force real linearity on all inputs? | The least average disk cost on great circles forces real linearity for a centered unit response. At just 0.39% excess a quadratic device can fail every mark test. |
-| [55U](#from-a-wave-to-a-detector-record) | What measurements could force different devices to share the same phase planes? | Next |
-| [55V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [55U](OpticalStates/flatports.md) | How many real port mixtures certify one invisible phase plane? | With calibrated quadrature alignment, 2m−2 well-chosen real mixtures suffice and fewer can miss a full swing. Two fixed bases can also fail. |
+| [55V](#from-a-wave-to-a-detector-record) | Can the readouts themselves select common phase planes? | Next |
+| [55W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3665,7 +3666,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 55T.** One mean cost replaces an assumed linear device under strong balance and minimum hypotheses. A three-point comparison has a dimension-independent guarantee.
 
-**Next assignment, 55U.** Screen compatibility of phase planes across real preparations and mixers. Ask what operational data select a single quarter-turn up to sign, and test it on an unused path.
+**Seven hundred and twenty-eighth decision, 30 December 2026.** [55U](OpticalStates/flatports.md) reduces the invisible-circle question to normalized real phase retrieval. The mixer still supplies alignment.
+
+**Simplicity check after 55U.** A partition argument gives a sharp mask count. A finite fourth-moment check gives an error bound.
+
+**Next assignment, 55V.** Screen arbitrary real two-plane readouts. Test whether an invisible circle through each input forces alignment across a connected mixer without assuming identical quadrature gains.
 
 ## Define what light could minimize
 
@@ -5324,6 +5329,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[55S · When a real wave acquires a quarter-turn](OpticalStates/signeddisk.md)** At minimum cost a centered real response becomes a set of perpendicular circles, giving a quarter-turn and one mark. A different device can reverse just one circle.
 
 **[55T · One surface rule for every input direction](OpticalStates/realcircles.md)** The least average disk cost on great circles forces real linearity for a centered unit response. At just 0.39% excess a quadratic device can fail every mark test.
+
+**[55U · Which ports can recognize a common turn?](OpticalStates/flatports.md)** With calibrated quadrature alignment, 2m−2 well-chosen real mixtures suffice and fewer can miss a full swing. Two fixed bases can also fail.
 
 ## Decide what survives
 

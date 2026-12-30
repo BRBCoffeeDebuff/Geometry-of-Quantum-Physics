@@ -2885,6 +2885,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One surface rule for every input direction](OpticalStates/realcircles.md) · The least average disk cost on great circles forces real linearity for a centered unit response. At just 0.39% excess a quadratic device can fail every mark test.
 
+## 648. Which ports can recognize a common turn?
+
+[Which ports can recognize a common turn?](OpticalStates/flatports.md) · With calibrated quadrature alignment, 2m−2 well-chosen real mixtures suffice and fewer can miss a full swing. Two fixed bases can also fail.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
