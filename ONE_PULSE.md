@@ -2461,6 +2461,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [An exact clock threshold](OpticalStates/clocktest.md) · At half a level spacing the ideal periodic binary error is between 10.44% and 10.45% by rational arithmetic. A preset finite experiment under explicit calibration assumptions retains an 8% floor.
 
+## 542. A continuous clock with the same readings
+
+[A continuous clock with the same readings](OpticalStates/nearclock.md) · A good score bounds the distance to integer orders. Identical mean energy and all dial readings still allow a wholly continuous spectrum whose full return is zero when an integer clock returns perfectly.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
