@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A lamp that changes its mind](OpticalStates/reversals.md) Rare instructions can reverse often as power increases. The correlation cost still diverges at perfect precision under any fixed mean allowance.
+**Current finding** · [How sharp must two independent detectors be?](OpticalStates/softturn.md) The sensitivity needed by a smooth local imitation is bounded from below by three groups of launch records. A known statistical mixture saturates the ideal curve.
 
 [Why a dark port can tell us more than a bright one](OpticalStates/darkness-and-clicks.md) traces how cancellation constrains single counts, why coincidences need a second argument and what the boundary must explain.
 
@@ -315,6 +315,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [45K · Can a local absorption rule make the shared blank inevitable?](OpticalStates/quietshare.md) | Independent subdivisions recover the known exponential. Under arbitrary two-arm attenuation, exact one-photon records cost a pair of local simulators at least 1.168 bits at 80% efficiency. |
 | [45L · Does keeping all the light hide the cost of coordination?](OpticalStates/onecut.md) | Yes at perfect efficiency. Two bits suffice for every full split. On an eight-step grid, adding settings with a fixed one-eighth dump raises the minimum from 1.75 bits to three. |
 | [45M · Does a finite number of response reversals remove the digit loophole?](OpticalStates/reversals.md) | Yes in the exact continuum. The minimum correlation on fine grids grows with repeated logarithms for a fixed mean budget. A uniform bound is stronger. |
+| [45N · Can finite sensitivity of a local detector prevent perfect exclusion?](OpticalStates/softturn.md) | Yes for independent local residual noise and continuously changing conditional probability angles with bounded mean squared speed. A known logistic mixture attains the exact bound. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

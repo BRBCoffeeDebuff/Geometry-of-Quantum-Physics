@@ -2,22 +2,22 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 45N.** Screen a smooth alternative to counting reversals. Compare the Fisher length and squared speed of local response probabilities conditional on the pre-existing state to the fraction of blank or double records along a splitter rotation. Test a sharp bound, check conventional counters and identify what a measured average can really certify.
+**Current assignment — Note 45O.** Screen whether an analytic local absorber can suppress true coincidences alone when there are also genuine misses. Check two fixed endpoints and an interval of intermediate settings. Contrast finite phase traversal, loss, arbitrary smooth thresholds and physical probe overlap. Seek a quantitative finite-setting version that uses no derivatives of hidden probability curves.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 45M](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 45N](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 45M |
+| Criterion | Assessment after 45N |
 |---|---|
-| Proof | [Bounded switching hierarchy](OpticalStates/reversals-proof.md) gives different information costs for mean and uniform limits on changes of the local answer. |
-| Simplicity | The common record saves information by placing many reversals in rare instructions. A measured average does not bound such reversals. |
-| Measurable distinction | [The frozen-controller test](OpticalStates/reversals-check.md) separates a digit rule from a monotone response. A repeated photon preparation cannot replay a hidden instruction. |
+| Proof | [Conditional sensitivity](OpticalStates/softturn-proof.md) sets a sharp floor on the combined blank and double rate. The extremal law is a known logistic mixture. |
+| Simplicity | The squared speed of a two-coordinate probability vector makes the hidden assumption precise. The observed average cannot certify that speed limit. |
+| Measurable distinction | [Three groups of launches](OpticalStates/softturn-check.md) test a specified local budget of two with a 90% efficient counter model. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The physical origin of any conditional response bound, of one enduring mark and of an action unit is open.
+**Current limit.** Allowing misses weakens the combined bound. Independent calibration of conditional noise and the origin of the action unit remain open.
 
 ## Progress
 
@@ -533,8 +533,9 @@
 | [45K](OpticalStates/quietshare.md) | Can a local absorption rule make the shared blank inevitable? | Independent subdivisions recover the known exponential. Under arbitrary two-arm attenuation, exact one-photon records cost a pair of local simulators at least 1.168 bits at 80% efficiency. |
 | [45L](OpticalStates/onecut.md) | Does keeping all the light hide the cost of coordination? | Yes at perfect efficiency. Two bits suffice for every full split. On an eight-step grid, adding settings with a fixed one-eighth dump raises the minimum from 1.75 bits to three. |
 | [45M](OpticalStates/reversals.md) | Does a finite number of response reversals remove the digit loophole? | Yes in the exact continuum. The minimum correlation on fine grids grows with repeated logarithms for a fixed mean budget. A uniform bound is stronger. |
-| [45N](#from-a-wave-to-a-detector-record) | Can finite sensitivity of a local detector prevent perfect exclusion? | Next |
-| [45O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [45N](OpticalStates/softturn.md) | Can finite sensitivity of a local detector prevent perfect exclusion? | Yes for independent local residual noise and continuously changing conditional probability angles with bounded mean squared speed. A known logistic mixture attains the exact bound. |
+| [45O](#from-a-wave-to-a-detector-record) | Can analytic local responses hide coincidences behind ordinary losses? | Next |
+| [45P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2243,7 +2244,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 45M.** Bounding the average and bounding each launch have sharply different consequences. Conditional switching remains hard to observe in a destructive experiment.
 
-**Next assignment, 45N.** Screen a smooth alternative to counting reversals. Compare the Fisher length and squared speed of local response probabilities conditional on the pre-existing state to the fraction of blank or double records along a splitter rotation. Test a sharp bound, check conventional counters and identify what a measured average can really certify.
+**Four hundred and sixty-first decision, 30 December 2026.** [45N](OpticalStates/softturn.md) identifies the sharp optical consequence of a binary speed limit, its unique effective shift law and a three-group test.
+
+**Simplicity check after 45N.** An ordinary single photon explains exclusion directly. The geometric bound quantifies which smooth local models fail and identifies the assumption needed to apply it.
+
+**Next assignment, 45O.** Screen whether an analytic local absorber can suppress true coincidences alone when there are also genuine misses. Check two fixed endpoints and an interval of intermediate settings. Contrast finite phase traversal, loss, arbitrary smooth thresholds and physical probe overlap. Seek a quantitative finite-setting version that uses no derivatives of hidden probability curves.
 
 ## Define what light could minimize
 
@@ -3368,6 +3373,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[45L · Why discarding light can tell us more](OpticalStates/onecut.md)** The full-split test permits a compact binary rule. Adding one amount of loss at several settings forces an ordered threshold at perfect efficiency.
 
 **[45M · A lamp that changes its mind](OpticalStates/reversals.md)** Rare instructions can reverse often as power increases. The correlation cost still diverges at perfect precision under any fixed mean allowance.
+
+**[45N · How sharp must two independent detectors be?](OpticalStates/softturn.md)** The sensitivity needed by a smooth local imitation is bounded from below by three groups of launch records. A known statistical mixture saturates the ideal curve.
 
 ## Decide what survives
 

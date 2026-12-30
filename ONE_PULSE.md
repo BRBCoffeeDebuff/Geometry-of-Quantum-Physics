@@ -1817,6 +1817,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A lamp that changes its mind](OpticalStates/reversals.md) · One extra reversal on average can save many bits, while a fixed limit still rules out a finite-information exact account of all fractions.
 
+## 381. How sharp must two independent detectors be?
+
+[How sharp must two independent detectors be?](OpticalStates/softturn.md) · Independent local noise forces blanks or doubles while the response is changing. A known distribution of hidden shifts makes the tradeoff exact.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

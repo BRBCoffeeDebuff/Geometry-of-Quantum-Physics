@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 45M in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 45N in brief.
 
 [Why a dark port can tell us more than a bright one](darkness-and-clicks.md) traces how cancellation constrains single counts, why coincidences need a second argument and what the boundary must explain.
 
@@ -788,6 +788,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## A lamp that changes its mind
 
 [See the calculation](reversals.md). One extra reversal on average can save many bits, while a fixed limit still rules out a finite-information exact account of all fractions.
+
+## How sharp must two independent detectors be?
+
+[See the calculation](softturn.md). Independent local noise forces blanks or doubles while the response is changing. A known distribution of hidden shifts makes the tradeoff exact.
 
 ## Take stock
 
