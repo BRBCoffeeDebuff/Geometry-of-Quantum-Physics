@@ -12,6 +12,8 @@
 
 A wave is a useful probe. There can be other preparations that look very different from waves. Which probability rules can they have if they work in the same optical circuits?
 
+[What can an empty channel tell us about the geometry of light?](field-and-echo.md) connects Notes 42Q–42Y. It follows the one-filter proof, the sharp boundary bound and the delayed response that can expose a hidden frequency pattern.
+
 [Can the same surface describe a light pulse and an empty channel?](surface-and-vacuum.md) connects Notes 42J–42P, including the test that rejects non-Gaussian independent slope noise and the boundary pairs that survive it.
 
 [Which parts of a light pulse can a surface remember?](what-the-image-keeps.md) links Notes 42C–42I from the lost sign of a wave to the limits of photon counting.
@@ -21,6 +23,12 @@ A wave is a useful probe. There can be other preparations that look very differe
 [Which distance does a wave minimize?](which-distance.md) summarizes Notes 41L–41S, their experimental limits and the assumptions still needed.
 
 ## Replay
+
+The [42Q–42Y verifier](verify_noise.py) reproduced 39 tables and nine figures byte for byte in a disposable directory. The primary scripts and plots run in order. It checks the complete set of expected filenames and hashes without overwriting the tracked results.
+
+~~~sh
+python3 -B OpticalStates/verify_noise.py
+~~~
 
 For Notes 42J–42P the [window and vacuum verifier](verify_windows.py) reproduced 36 tables and seven figures byte for byte in a disposable directory.
 

@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [An exactly silent tail is strong evidence in the ideal model](OpticalStates/echotail.md) A single compact drive and a nonzero compact readout suffice for exact late-time rigidity. At finite precision every equal-width triangular test can miss an 80% spectral modulation.
 
+[What can an empty channel tell us about the geometry of light?](OpticalStates/field-and-echo.md) explains how one geometric minimum can describe action and vacuum fluctuations, and why similar boundary costs can hide different physical responses.
+
 [Can the same surface describe a light pulse and an empty channel?](OpticalStates/surface-and-vacuum.md) follows a missing sign to a test that rules out independent random jumps on the surface and to a different law that passes it.
 
 [Which parts of a light pulse can a surface remember?](OpticalStates/what-the-image-keeps.md) connects the temporal distance, the information missing from a pair image and the experiment that reads a hidden sign.
