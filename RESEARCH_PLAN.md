@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 43X.** Screen whether a single three-dimensional harmonic problem realizes the exact projector cost. Check its interior and exterior boundary conditions, constants and a direct pair measurement. Distinguish auxiliary geometry from physical space.
+**Current assignment — Note 43Y.** Screen replacing the assumed projector metric with measured matched probabilities. Test if a single mean at fixed angular separation, together with a common distance geometry, determines other angles. Compare with established sphere and quantum symmetry results.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 43W](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 43X](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 43W |
+| Criterion | Assessment after 43X |
 |---|---|
-| Proof | [Centered qubit responses](OpticalStates/raycost-proof.md) at minimum projector cost are rigid. Smooth bijectivity and winding alone allow arbitrarily low costs. |
-| Simplicity | Pairwise comparisons eliminate a common phase reference. They require purity, balance and a minimum. |
-| Measurable distinction | [Fixed pair test](OpticalStates/raycost-check.md) compares 12.5% to 50% antisymmetric events for two conventional preparations. |
+| Proof | [Inside and outside](OpticalStates/twosides-proof.md) fields recover the same cost as phase scans. The positive spherical operator is known. |
+| Simplicity | One auxiliary problem captures a family of comparisons. It gives no physical extra space. |
+| Measurable distinction | [Pair precision](OpticalStates/twosides-check.md) worsens from 49 to 47,000 trials for a specified cutoff test versus one fixed pair. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Balance is measurable. The reason to select the minimum and the origin of individual counts remain open.
+**Current limit.** The boundary identity assumes a chosen state metric and still uses the standard rule for readout.
 
 ## Progress
 
@@ -489,8 +489,9 @@
 | [43U](OpticalStates/turnclass.md) | Can the common turn be deduced from ray geometry? | Ray injectivity at equal dimensions fixes the absolute winding. At minimum cost across all bases the output dimension limits higher windings. |
 | [43V](OpticalStates/ballflow.md) | Can a boundary relaxation law select the minimum? | A four-ball filling gives the cost. Relaxation can stall at a purely cubic response. |
 | [43W](OpticalStates/raycost.md) | Can the phase cost select a ray map without a common phase reference? | Balanced pure qubit responses at minimum cost preserve all overlaps. A smooth degree-one bijection can have cost arbitrarily near zero without balance. |
-| [43X](#from-a-wave-to-a-detector-record) | Can one three-dimensional harmonic problem encode the ray cost? | Next |
-| [43Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [43X](OpticalStates/twosides.md) | Can one three-dimensional harmonic problem encode the ray cost? | A prescribed jump across the state sphere gives the measured cost. A direct estimate from one binary event per sampled pair has infinite variance without a cutoff. |
+| [43Y](#from-a-wave-to-a-detector-record) | Can one angle constrain the entire probability table? | Next |
+| [43Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2025,7 +2026,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 43W.** The ray comparison drops common phase control. A conventional lossless linear mixer preserves overlaps in one line.
 
-**Next assignment, 43X.** Screen whether a single three-dimensional harmonic problem realizes the exact projector cost. Check its interior and exterior boundary conditions, constants and a direct pair measurement. Distinguish auxiliary geometry from physical space.
+**Four hundred and nineteenth decision, 30 December 2026.** [43X](OpticalStates/twosides.md) identifies the phase cost with a known two-sided harmonic energy and quantifies the cost of omitting short chords.
+
+**Simplicity check after 43X.** A single jump problem unifies many phase scans. The fixed pair is much easier to measure for the two specified maps.
+
+**Next assignment, 43Y.** Screen replacing the assumed projector metric with measured matched probabilities. Test if a single mean at fixed angular separation, together with a common distance geometry, determines other angles. Compare with established sphere and quantum symmetry results.
 
 ## Define what light could minimize
 
@@ -3066,6 +3071,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[43V · A filling can stall](OpticalStates/ballflow.md)** Two complex controls live on the boundary of a four-ball. Its harmonic filling measures their average phase cost, yet a purely cubic response never relaxes.
 
 **[43W · What keeps a globe of states from collapsing](OpticalStates/raycost.md)** Centered pure outputs at least phase cost preserve every ray angle. Mere invertibility allows almost all the points to crowd into a tiny cap.
+
+**[43X · Two fields share a jump](OpticalStates/twosides.md)** The best interior and exterior fields recover the ray cost. Weighting individual binary comparisons at all scales can give infinite noise variance.
 
 ## Decide what survives
 
