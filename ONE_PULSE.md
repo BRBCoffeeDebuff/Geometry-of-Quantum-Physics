@@ -2733,6 +2733,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A one-photon average can hide silence](OpticalStates/quietqubit.md) · Yes. The source must fall by one step in stochastic order. Two coherent source levels suffice for perfect transfer with a one-photon mean and a 25% vacuum probability on a maximally mixed qubit.
 
+## 610. The largest empty fraction
+
+[The largest empty fraction](OpticalStates/vacuumcap.md) · A coherent store with one state per level up to eight can give 43.75% empty readings at the minimum mean. Then 6.25% must carry all eight photons.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
