@@ -1577,6 +1577,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Two separated readings reveal a coupling](OpticalStates/separated.md) · Two signals can lack linear correlation but have correlated squares. The same number governs a change of order when the probes overlap.
 
+## 321. One pulse cannot be applied twice at the ceiling
+
+[One pulse cannot be applied twice at the ceiling](OpticalStates/repeatline.md) · The same coupling inferred from distant readings controls the ability to prepare a special excitation twice. There is a continuous range of couplings.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
