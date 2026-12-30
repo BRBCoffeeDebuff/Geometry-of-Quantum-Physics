@@ -309,7 +309,8 @@ def main():
                        "randomstrength.py", "randomstrength_plot.py",
                        "windowclock.py", "windowclock_plot.py",
                        "finiteclock.py", "finiteclock_plot.py",
-                       "phasewitness.py", "phasewitness_plot.py"):
+                       "phasewitness.py", "phasewitness_plot.py",
+                       "randomgroups.py", "randomgroups_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

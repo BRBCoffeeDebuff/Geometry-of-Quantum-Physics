@@ -1973,6 +1973,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One small clock instead of a trillion angles](OpticalStates/phasewitness.md) · One coherent switch makes the phase relative to a known reference observable. A growing number of receivers still limits spatial resolution.
 
+## 420. How to separate two neighboring receivers
+
+[How to separate two neighboring receivers](OpticalStates/randomgroups.md) · A random partition separates a neighbor from the target about half the time. An optical pair suffices to check it, although the general guarantee is weak.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [One small clock instead of a trillion angles](OpticalStates/phasewitness.md) Adding a coherent switch removes the optical grid. Two shortest-arc comparisons bound amount and location, but near neighbors can almost cancel.
+**Current finding** · [How to separate two neighboring receivers](OpticalStates/randomgroups.md) Randomly group receivers and compare two opposite inputs. The specified 49-path split gives 1.07% failure. A general guarantee costs much more precision.
 
 [Can a clock check that light deposited a whole unit?](OpticalStates/what-a-clock-weighs.md) A known mean can suffice with calibrated control. A drive that borrows energy can fool the clock. [Replay Notes 46R–46Z](OpticalStates/README.md#replay).
 
@@ -364,6 +364,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [46X · Do the random angles have to be unlimited or signed?](OpticalStates/windowclock.md) | A positive bounded interval suffices. Phase order affects the precision. A uniform test separates the named 49-path fault. |
 | [46Y · Can finitely many strengths ever suffice exactly?](OpticalStates/finiteclock.md) | Yes under conserved motion with a mean cap. A proof with a trillion settings for 49 paths has little practical force. |
 | [46Z · How much does a coherent phase reference simplify the test?](OpticalStates/phasewitness.md) | One calibrated switch and two quarter-turn profiles directly constrain total and misplaced energy. Nearby labels leave a sharp resolution limit. |
+| [47A · Can randomized groups of receivers replace precise analog phase patterns?](OpticalStates/randomgroups.md) | A random cut and opposite input pair give a pooled bound independent of count. One fixed split is detectable in 925 starts under the stated errors. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
