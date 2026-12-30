@@ -4,6 +4,8 @@
 
 **We have a geometric comparison of light signals and a conditional reconstruction of optical quantum mechanics. We still lack a physical explanation of why one detector takes one fixed amount of action.** Follow one pulse from its wave shape to a pair of receivers.
 
+[Can the time light spends in a device explain where it comes out?](distance-and-delay.md) connects the shortest delays, the inverse squared distance rule and the failure of a surface to predict a click.
+
 [The clock and the cost of a classical record](clock-and-information.md) tests which links can follow from reversible dynamics and how the same calculation applies to two laboratories.
 
 [The argument for equally spaced readings](angles-and-amounts.md) starts with the displaced wave fraction and compares direct empty ports with full return after reversal.

@@ -6,6 +6,8 @@
 
 ## Current assessment
 
+[Distance and delay, Notes 44S–44Z](OpticalStates/distance-and-delay.md) compares three geometries. A whole light history has an action distance. Phase chords and frequency differences predict relative powers under different timing constraints. The [eight-study replay](OpticalStates/README.md#replay) covers 44 tables and eight figures.
+
 **A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 44Z](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 | Criterion | Assessment after 44Z |
@@ -552,6 +554,8 @@ This is the project's “time space” hypothesis. Its strongest form says the g
 | **The same blank on two paths** | A distance between wave histories fixes whole detector readings and their joint probabilities. | [44A–44I synthesis](OpticalStates/angles-and-amounts.md). The boundary norm gives the displaced fraction. Reconstructing equally spaced amounts also takes a common injective response and a probability rule for coherent return. Check this rule against an explicit reversible meter before interpreting it as a consequence of the boundary minimum. |
 | **Classical information on a boundary** | [44J–44R](OpticalStates/clock-and-information.md) put a sharp conditional cost on a record that must answer later angular questions. | Keep the action distance and the information cost in their own units. Test whether minimizing the filling energy of observed probabilities gives a correct held-out angular law. Check what a signed boundary adds. |
 | **Possible common explanation** | The same rule for composing adjacent regions predicts a phase, a causal response, a probability and a unit of action. | Write the map in both directions, identify what gets discarded, and exhibit a held-out test. Count all assumptions about the Hilbert space, probability, calibration, state, boundary clock, geometry and constants. Retire any claimed derivation that puts the answer into the encoding. |
+
+**Update after 44Z.** A prescribed waveform on a boundary and a table of chances require different data. [Minimizing the surface cost directly on the chances](OpticalStates/freerim.md) fails at 60°. Conversely, the [comb reconstruction](OpticalStates/teeth-proof.md) can determine every power while losing phase and timing information. Preserve a phase-sensitive comparison in any proposed physical encoding. [Distance and delay](OpticalStates/distance-and-delay.md) gives the worked examples.
 
 A boundary condition can do several distinct jobs here. For a pulse history the boundary is time and the surface minimizes a squared gradient. For a swept transfer the boundary is the starting momentum and a logarithmic average constrains a probability. Both calculations use harmonic analysis. An identification of the two physical inputs would require an independent preparation map. Neither calculation establishes a trajectory through a second time dimension.
 

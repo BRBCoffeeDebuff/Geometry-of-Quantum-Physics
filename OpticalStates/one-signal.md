@@ -4,6 +4,8 @@
 
 **A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 44Z in brief.
 
+[Can the time light spends in a device explain where it comes out?](distance-and-delay.md) connects the shortest delays, the inverse squared distance rule and the failure of a surface to predict a click.
+
 [What would a geometric detector have to remember?](clock-and-information.md) shows how a cheaper model passes every nearby question and fails at a distance.
 
 [How much geometry does a 70/30 prediction need?](winding-and-selection.md) follows a test from a phase dial to a table of measured binary answers.

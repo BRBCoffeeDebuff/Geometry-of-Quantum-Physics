@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [How many tones do we really need?](OpticalStates/fewteeth.md) Twenty-four calibrated tones suffice for a tight power interval with a certified short impulse. A frequency shift gives an unavoidable square-root sensitivity.
 
+[Can the time light spends in a device explain where it comes out?](OpticalStates/distance-and-delay.md) connects the shortest delays, the inverse squared distance rule and the failure of a surface to predict a click.
+
 [What would a geometric detector have to remember?](OpticalStates/clock-and-information.md) connects the light clock, the minimum classical record and a cheaper explanation that fails at 60°. [Replay all nine studies](OpticalStates/README.md#replay).
 
 [How do two phase tests constrain the size of a detector reading?](OpticalStates/angles-and-amounts.md) connects light histories and a shared blank event to a conditional derivation of whole amounts. It spells out the phase law that still needs an explanation.
