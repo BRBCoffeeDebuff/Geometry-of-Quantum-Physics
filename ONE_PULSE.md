@@ -2345,6 +2345,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Two recipes for one point](OpticalStates/oneslot.md) · Two diameters force opposite signs for a hidden coordinate even when each separate output has a valid quantum state.
 
+## 513. The crossing rule
+
+[The crossing rule](OpticalStates/crossing.md) · One missing correlation must fit a plane. All chord crossings provide an exact geometric test for one channel.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
