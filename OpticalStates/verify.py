@@ -414,7 +414,8 @@ def main():
                        "signspace.py", "signspace_plot.py",
                        "allaxes.py", "allaxes_plot.py",
                        "howmany.py", "howmany_plot.py",
-                       "tilted.py", "tilted_plot.py"):
+                       "tilted.py", "tilted_plot.py",
+                       "edgezero.py", "edgezero_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

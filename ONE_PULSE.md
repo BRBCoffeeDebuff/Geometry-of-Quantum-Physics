@@ -2393,6 +2393,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A hexagon with a sharp threshold](OpticalStates/tilted.md) · With three equally spaced axes the exact two-photon imbalance limit is 0.67178876. Zero counting misses the loss of available angular weight.
 
+## 525. Balance at the last available zero
+
+[Balance at the last available zero](OpticalStates/edgezero.md) · For twice as many distinct lines as photons, only equal phase shares permit zero error. The optimal error grows quadratically near balance for each fixed list.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
