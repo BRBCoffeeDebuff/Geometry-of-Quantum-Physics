@@ -2125,6 +2125,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Three settings that expose a hidden pair](OpticalStates/pairalarm.md) · Moving one arrival early and one late keeps their time sum. An alternating sine wave on that row is hardest to detect.
 
+## 458. How three photons can evade three tests
+
+[How three photons can evade three tests](OpticalStates/manyalarm.md) · Four phase choices expose a third photon. Even a continuous dial cannot give a larger universal floor under a common phase.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

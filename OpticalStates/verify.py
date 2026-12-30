@@ -347,7 +347,8 @@ def main():
                        "twopay.py", "twopay_plot.py",
                        "onemove.py", "onemove_plot.py",
                        "collectone.py", "collectone_plot.py",
-                       "pairalarm.py", "pairalarm_plot.py"):
+                       "pairalarm.py", "pairalarm_plot.py",
+                       "manyalarm.py", "manyalarm_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

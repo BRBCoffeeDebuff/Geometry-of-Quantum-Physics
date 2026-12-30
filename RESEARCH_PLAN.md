@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 48M.** Screen multiphoton path interference and higher-order count witnesses. Seek the optimum uniform guarantee for detecting at least k photons with one common delay phase, and the fewest settings. Compare finite length, arbitrary correlations and the cost of detecting rare events.
+**Current assignment — Note 48N.** Screen time-varying phase masks and multimode counting. Vary the delayed phase by slot instead of once per pulse. Bound the optimal alarm for all photon numbers and test whether distinguishable internal states or finite phase alphabets defeat the gain.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 48L](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 48M](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What must a meter remember about a light pulse?](OpticalStates/what-a-meter-remembers.md) links one minimum in time, a hidden record and the qubit that lets three paths interfere again. [Replay Notes 47U–48F](OpticalStates/README.md#replay).
 
@@ -26,14 +26,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 48L |
+| Criterion | Assessment after 48M |
 |---|---|
-| Proof | [Phase choice](OpticalStates/pairalarm-proof.md) · Three equally spaced phases maximize the minimum pair alarm, uniformly at least one eighth before losses. |
-| Simplicity | The conservation of the time-index sum reduces the two-photon optimization to a single chain. |
-| Measurable distinction | [One output](OpticalStates/pairalarm-check.md) · Two alarms in 61 starts challenge a single source at eight slots with the stated efficiency and calibration. |
+| Proof | [Higher arrivals](OpticalStates/manyalarm-proof.md) · The best uniform probability at one output with one phase is twice four to the minus k. |
+| Simplicity | Two extreme paths explain a sharp bound. The cost of testing it grows exponentially. |
+| Measurable distinction | [Triple test](OpticalStates/manyalarm-check.md) · Three alarms in 383 starts challenge the below-three account with the specified efficiency and bias. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Vacuum also gives few alarms. The phase choice must be independent and the whole aperture collected.
+**Current limit.** Even a dense phase scan has poor sensitivity at high order. The detector still supplies number resolution.
 
 ## Progress
 
@@ -626,8 +626,9 @@
 | [48J](OpticalStates/onemove.md) | Can a different initial split make exactly one transfer nearly certain? | At intensity fraction one over the total, no split beats an initially empty receiver. The best chance of one net step approaches 36.79%. |
 | [48K](OpticalStates/collectone.md) | Can many optical modes make one unit certain without preparing it upstream? | A high single-count rate forces exactly one excitation in the well transmitted input subspace on most starts. Other modes can hide extra photons. |
 | [48L](OpticalStates/pairalarm.md) | Can changing a delay phase expose every hidden second photon at one output? | Three random phases match a full scan. For a single polarization in eight slots any multiple input triggers a multiple count at least 13.45% of the time. |
-| [48M](#from-a-wave-to-a-detector-record) | Does the three-phase mechanism extend to more than two hidden arrivals? | Next |
-| [48N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [48M](OpticalStates/manyalarm.md) | Does the three-phase mechanism extend to more than two hidden arrivals? | With one phase throughout a pulse, k+1 choices suffice to expose k photons at any duration. The best guaranteed alarm falls fourfold per additional photon. |
+| [48N](#from-a-wave-to-a-detector-record) | Can phase changes within a pulse prevent a row of hidden photons from cancelling? | Next |
+| [48O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2652,7 +2653,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 48L.** Randomizing the phase removes all paths except a row with constant time sum. A finite sine calculation gives the exact bound.
 
-**Next assignment, 48M.** Screen multiphoton path interference and higher-order count witnesses. Seek the optimum uniform guarantee for detecting at least k photons with one common delay phase, and the fewest settings. Compare finite length, arbitrary correlations and the cost of detecting rare events.
+**Five hundred and thirty-eighth decision, 30 December 2026.** [48M](OpticalStates/manyalarm.md) identifies the sharp length-independent higher-count guarantee, its minimal phase design and a family of long pulses that approach it.
+
+**Simplicity check after 48M.** The all-early and all-late alternatives alone determine the asymptotic guarantee. One further phase is needed for each extra hidden photon.
+
+**Next assignment, 48N.** Screen time-varying phase masks and multimode counting. Vary the delayed phase by slot instead of once per pulse. Bound the optimal alarm for all photon numbers and test whether distinguishable internal states or finite phase alphabets defeat the gain.
 
 ## Define what light could minimize
 
@@ -3931,6 +3936,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[48K · A surface can miss a second photon](OpticalStates/collectone.md)** The smoothest temporal mode gives the best single count. A second photon with alternating signs can make nearly the same record.
 
 **[48L · Three settings that expose a hidden pair](OpticalStates/pairalarm.md)** At one observed output a choice among three phases raises the worst pair alarm from .09% to 13.45% for eight slots and one internal state.
+
+**[48M · How three photons can evade three tests](OpticalStates/manyalarm.md)** Four settings expose a third photon with probability at least 3.125% at any length. No common-phase choice raises that uniform floor.
 
 ## Decide what survives
 
