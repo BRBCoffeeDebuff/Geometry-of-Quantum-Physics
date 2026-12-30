@@ -2137,6 +2137,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [When a delayed pair looks like one photon](OpticalStates/onein.md) · At one exit even perfect number resolution can hide the difference between two input mixtures. A sharp inequality survives.
 
+## 461. One bit of timing separates the two sources
+
+[One bit of timing separates the two sources](OpticalStates/paritytime.md) · The last bit of each arrival time separates sources that every total-number histogram confuses.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

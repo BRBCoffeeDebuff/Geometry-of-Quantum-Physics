@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 48P.** Screen time-resolved single-port photodetection and inversion. Can retaining the arrival times separate hidden pair correlations from true single photons? Check the smallest extra time record, stability and higher sectors.
+**Current assignment — Note 48Q.** Screen higher photon moment recovery with signed combinations and partial time records. How far can odd and even counts reconstruct the input? Seek indistinguishable preparations at the first failure, retaining the phase tags.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 48O](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 48P](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What must a meter remember about a light pulse?](OpticalStates/what-a-meter-remembers.md) links one minimum in time, a hidden record and the qubit that lets three paths interfere again. [Replay Notes 47U–48F](OpticalStates/README.md#replay).
 
@@ -26,14 +26,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 48O |
+| Criterion | Assessment after 48P |
 |---|---|
-| Proof | [Two yes/no counters](OpticalStates/onein-proof.md) bound the incident single probability even with unknown packet length and unrestricted internal labels. |
-| Simplicity | Multiphoton arrival correlations can survive a random delay that halves the mean for every input. |
-| Measurable distinction | [Trial design](OpticalStates/onein-check.md) tests an 80% input ceiling under calibrated response. |
+| Proof | [Opposite time groups](OpticalStates/paritytime-proof.md) recover the first two incoming factorial moments for arbitrary internal labels. |
+| Simplicity | The two paths from any time reach different classes. Independent signs cancel cross terms. |
+| Measurable distinction | [A proposed test](OpticalStates/paritytime-check.md) separates earlier identical totals by 8.1% versus 6.075% double registrations. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Equal exit totals alone can conceal a 40 percentage point difference in incident single weight.
+**Current limit.** The lower bound from two moments is prior. The instrument needs a clock and calibrated phase control.
 
 ## Progress
 
@@ -629,8 +629,9 @@
 | [48M](OpticalStates/manyalarm.md) | Does the three-phase mechanism extend to more than two hidden arrivals? | With one phase throughout a pulse, k+1 choices suffice to expose k photons at any duration. The best guaranteed alarm falls fourfold per additional photon. |
 | [48N](OpticalStates/slotphase.md) | Can phase changes within a pulse prevent a row of hidden photons from cancelling? | Changing the delay phase independently by time slot reveals at least one eighth of hidden triples for photons with one internal state. Correlated hidden labels can halve that rate. |
 | [48O](OpticalStates/onein.md) | How often did exactly one photon enter? | Two yes/no counters behind a randomly phased delay bound the chance of a single photon before the delay. Treating average transmission as independent loss can falsely certify singles. |
-| [48P](#from-a-wave-to-a-detector-record) | Can timestamps reveal a hidden pair? | Next |
-| [48Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [48P](OpticalStates/paritytime.md) | Can timestamps reveal a hidden pair? | Keeping odd and even arrivals separate reveals two incident number moments at one exit. Four sign patterns work for every pulse length. |
+| [48Q](#from-a-wave-to-a-detector-record) | Where do two time groups first lose number information? | Next |
+| [48R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2667,7 +2668,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 48O.** The first two number sectors and a straight line for all higher sectors suffice. A direct splitter would be simpler with access to the input.
 
-**Next assignment, 48P.** Screen time-resolved single-port photodetection and inversion. Can retaining the arrival times separate hidden pair correlations from true single photons? Check the smallest extra time record, stability and higher sectors.
+**Five hundred and forty-first decision, 30 December 2026.** [48P](OpticalStates/paritytime.md) recovers the first two factorial moments through a delayed collector and shows minimality for the stated product measurement.
+
+**Simplicity check after 48P.** Alternating times plus two signs replace pulse tomography with a product of two counts. This simplifies inference in a restricted apparatus.
+
+**Next assignment, 48Q.** Screen higher photon moment recovery with signed combinations and partial time records. How far can odd and even counts reconstruct the input? Seek indistinguishable preparations at the first failure, retaining the phase tags.
 
 ## Define what light could minimize
 
@@ -3952,6 +3957,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[48N · Changing the phase inside a pulse](OpticalStates/slotphase.md)** Three photons can hide less easily when different pieces of the pulse see independent phases. The guarantee reaches 12.5% for a single internal state and 6.25% with unrestricted labels.
 
 **[48O · When a delayed pair looks like one photon](OpticalStates/onein.md)** Two sources give identical total counts at one exit for every phase and attenuation. The input single probabilities differ by 40 percentage points.
+
+**[48P · One bit of timing separates the two sources](OpticalStates/paritytime.md)** Every input time has an odd exit and an even one. Two sign switches make opposite-group coincidences count incoming pairs irrespective of their hidden labels.
 
 ## Decide what survives
 
