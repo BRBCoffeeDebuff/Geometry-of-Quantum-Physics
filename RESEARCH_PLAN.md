@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 49D.** Screen fully separable phase cloning, circle moment bounds and finite broadcasting. Optimize the contrast under one independent-arrow law for every receiver together, and test whether the bound is physically attainable for arbitrary receiver number.
+**Current assignment — Note 49E.** Screen joint interference witnesses under unknown source harmonics, detection losses and bounded calibration error. Construct the shortest common-dial test of the all-receiver limit that does not assume a one-qubit source. Test whether a standard two-axis alternative is simpler.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 49C](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 49D](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What changes when we keep the time of arrival?](OpticalStates/what-the-clock-keeps.md) links the minimum over a light history to a list of angles that explains every beam total and fails on a timed pair. [Replay Notes 48S–48Z](OpticalStates/README.md#replay).
 
@@ -30,14 +30,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 49C |
+| Criterion | Assessment after 49D |
 |---|---|
-| Proof | [Three-receiver optimum](OpticalStates/phaseprice-proof.md) gives a sharp 5/8 contrast with pairwise planar rules, attained with separable pair states. |
-| Simplicity | The pair picture succeeds on all pairs and fails on their parent state. The shortest proof uses a four-qubit operator. |
-| Measurable distinction | [Matched single-receiver test](OpticalStates/phaseprice-check.md) gives .5625 versus .6000 at .90 efficiency, conditional on one qubit and no leaked preparation label. |
+| Proof | [Joint phase limit](OpticalStates/wholephase-proof.md) gives 1/[2 cos(π/(n + 2))] for n receivers with independent sinusoidal responses and first-harmonic source dependence. A fixed quantum channel attains it with fully separable equatorial outputs. |
+| Simplicity | One half-sine gives a minimum over time, an upper bound on shared phase contrast and the coefficients constructing the channel. The common geometry does not identify a physical path. |
+| Measurable distinction | [Three receivers](OpticalStates/wholephase-check.md) give .55623 versus .60000 at .90 efficiency under stated calibrations. No measurement or departure from quantum theory. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A single-qubit channel with additional carriers was assumed. No fundamental new dynamics or unit of action follows.
+**Current limit.** The geometric bound uses an assumed response and observed phase identities. A finite quantum implementation still needs carriers, a channel and a count rule. A universal action spacing remains open.
 
 ## Progress
 
@@ -647,8 +647,9 @@
 | [49A](OpticalStates/sixways.md) | How many ways of preparing the same light must the arrows respect? | Five mixtures of six phases give an exact trade between two hidden differences and the largest fringe. A 65% fringe with identical opposite mixtures requires at least 27.11% variation between the triples. |
 | [49B](OpticalStates/thirdreader.md) | Can a second receiver read the hidden difference? | One fixed channel preserves all five equivalent recipes. Two planar records force a common 45° arrow. Unrestricted reuse on a third receiver contradicts that equivalence. |
 | [49C](OpticalStates/phaseprice.md) | What is the price of distributing a phase without detectable pair correlations beyond the arrow model? | Three receivers retain up to 5/8 contrast if all pairs fit. The unrestricted quantum limit is 2/3. The best pair construction still fails on the triple. |
-| [49D](#from-a-wave-to-a-detector-record) | How much phase can be distributed if all the readers must fit together? | Next |
-| [49E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [49D](OpticalStates/wholephase.md) | How much phase can be distributed if all the readers must fit together? | One line of n + 1 points bounds the mean contrast by 1/[2 cos(π/(n + 2))]. A channel with fully separable outputs on the equator attains it. |
+| [49E](#from-a-wave-to-a-detector-record) | Can a few dial settings test the joint rule without trusting the input phase law? | Next |
+| [49F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2743,7 +2744,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 49C.** The dot product gives an operational restriction on the pairs. A quantum channel and extra carriers are still needed to attain the bound and predict the triple.
 
-**Next assignment, 49D.** Screen fully separable phase cloning, circle moment bounds and finite broadcasting. Optimize the contrast under one independent-arrow law for every receiver together, and test whether the bound is physically attainable for arbitrary receiver number.
+**Five hundred and fifty-fifth decision, 30 December 2026.** [49D](OpticalStates/wholephase.md) derives a sharp joint bound from measured harmonics and a random ordering of arrows, then uses the same half-sine to construct a physical channel.
+
+**Simplicity check after 49D.** One tridiagonal matrix explains two optima. Its indices count arrival times in one and accumulated angles in the other. It supplies no physical reason for a universal quantum of action.
+
+**Next assignment, 49E.** Screen joint interference witnesses under unknown source harmonics, detection losses and bounded calibration error. Construct the shortest common-dial test of the all-receiver limit that does not assume a one-qubit source. Test whether a standard two-axis alternative is simpler.
 
 ## Define what light could minimize
 
@@ -4056,6 +4061,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[49B · A third reader changes the explanation](OpticalStates/thirdreader.md)** A single input cannot reveal the mixture recipe. A freely copied hidden arrow would reveal it. A new preparation using the source label is a different experiment.
 
 **[49C · The price of keeping every pair simple](OpticalStates/phaseprice.md)** Three receivers can keep 62.5% contrast with every pair separable. Their triple correlation can still defeat the arrow rule.
+
+**[49D · The shortest wave and the phase we can share](OpticalStates/wholephase.md)** The smoothest pulse and a limit on distributing a phase share an exact half-sine calculation. Seven receivers can keep 53.21% contrast under a joint arrow description.
 
 ## Decide what survives
 

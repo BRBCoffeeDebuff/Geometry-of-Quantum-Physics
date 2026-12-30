@@ -2193,6 +2193,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The price of keeping every pair simple](OpticalStates/phaseprice.md) · Keeping all pair states separable still permits 62.5% contrast. The full three-way record exposes a failure of the pair picture.
 
+## 475. The shortest wave and the phase we can share
+
+[The shortest wave and the phase we can share](OpticalStates/wholephase.md) · The same eight-point half-sine can represent a pulse or constrain seven receivers. Which physical quantities sit on its eight points matters.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
