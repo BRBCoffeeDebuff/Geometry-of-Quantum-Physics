@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 47T.** Screen orthogonal translates, lattice states and covariant measurements. If any quantum measurement may be made on the shifted pointer, can perfect identification cost less energy than a position reading? Separate a readout advantage from the origin of an action unit.
+**Current assignment — Note 47U.** Screen lossy displacement discrimination, environment parameterization and entanglement-assisted estimation. With calibrated attenuation after the shift and arbitrary retained memory, can any energy recover the perfect record on a whole ladder? Determine a sharp error floor and its resources where possible.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 47S](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 47T](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What can light remember about a path?](OpticalStates/what-light-records.md) connects the minimum for a light history to interference, readable records and shared errors. [Replay Notes 47A–47J](OpticalStates/README.md#replay).
 
@@ -22,14 +22,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 47S |
+| Criterion | Assessment after 47T |
 |---|---|
-| Proof | [Theorem](OpticalStates/alltotals-proof.md) characterizes uniform readout on every additive set. |
-| Simplicity | Translated classical noise gives the same necessity. A physical origin of the step remains open. |
-| Measurable distinction | [Test](OpticalStates/alltotals-check.md) distinguishes a large extra label channel from a single meter. |
+| Proof | [Theorem](OpticalStates/foldedruler-proof.md) finds the minimum via a periodic oscillator potential. |
+| Simplicity | The wrapped spectrum is a familiar signal criterion. The oscillator and projection law remain inputs. |
+| Measurable distinction | [Test](OpticalStates/foldedruler-check.md) compares a matched return test with vacuum. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The readout requirement becomes much weaker with any fixed tolerance.
+**Current limit.** Preparation energy excludes reading, displacement work, memory and loss.
 
 ## Progress
 
@@ -603,8 +603,9 @@
 | [47Q](OpticalStates/softmeter.md) | Which wave is best for a noisy sign reading? | Add the local sign error to the oscillator potential and tune its weight to the preparation budget. The best shape depends on the actual noise. |
 | [47R](OpticalStates/oneline.md) | Can a more complicated map of readings improve the answer? | The energy price of shaping the wave limits the gain from arbitrary stripes. One line suffices when we can choose the preparation. |
 | [47S](OpticalStates/alltotals.md) | Does reliable readout of all sums require a common step? | One meter with uniformly positive exact naming success needs a common step. Allowing a fixed tolerance removes the conclusion. |
-| [47T](#from-a-wave-to-a-detector-record) | Can a coherent meter read every step more cheaply? | Next |
-| [47U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [47T](OpticalStates/foldedruler.md) | Can a coherent meter read every step more cheaply? | A uniform distribution around a momentum circle replaces infinitely many orthogonality conditions. Its minimum energy is strictly below that of perfectly separated position readings. |
+| [47U](#from-a-wave-to-a-detector-record) | Can a little loss be overcome by preparing a more energetic pointer? | Next |
+| [47V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2551,7 +2552,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 47S.** Charging each mistake to one neighboring pair gives a short exact result. It assumes unlimited range and exact names.
 
-**Next assignment, 47T.** Screen orthogonal translates, lattice states and covariant measurements. If any quantum measurement may be made on the shifted pointer, can perfect identification cost less energy than a position reading? Separate a readout advantage from the origin of an action unit.
+**Five hundred and nineteenth decision, 30 December 2026.** [47T](OpticalStates/foldedruler.md) characterizes the unique least-energy oscillator seed with orthogonal translates and proves a strict advantage over perfect position reading.
+
+**Simplicity check after 47T.** A uniform fold replaces infinitely many pair comparisons. Measuring the orthogonal family remains a separate assumption.
+
+**Next assignment, 47U.** Screen lossy displacement discrimination, environment parameterization and entanglement-assisted estimation. With calibrated attenuation after the shift and arbitrary retained memory, can any energy recover the perfect record on a whole ladder? Determine a sharp error floor and its resources where possible.
 
 ## Define what light could minimize
 
@@ -3792,6 +3797,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[47R · One dividing line suffices when we can choose the wave](OpticalStates/oneline.md)** A speed limit for a moving window on the dial and a wave energy bound settle the joint optimization. With the preparation fixed a single cut can fail badly.
 
 **[47S · Does a reliable meter force a common unit?](OpticalStates/alltotals.md)** Uniformly positive success at naming every sum forces a common step. The same reasoning applies to a classical scale and fails for a fixed tolerance.
+
+**[47T · A cheaper ruler made from overlapping waves](OpticalStates/foldedruler.md)** The signs of overlapping waves can cancel at every integer shift. At spacing two the minimum preparation excitation drops from .79846 to about .16974 with coherent measurement.
 
 ## Decide what survives
 

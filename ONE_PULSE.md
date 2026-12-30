@@ -2049,6 +2049,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Does a reliable meter force a common unit?](OpticalStates/alltotals.md) · One needle can read all combinations reliably only on a common scale if it must name the exact total. A fixed tolerance changes the conclusion.
 
+## 439. A cheaper ruler made from overlapping waves
+
+[A cheaper ruler made from overlapping waves](OpticalStates/foldedruler.md) · A momentum circle makes every pair of integer shifts distinguishable. The ideal coherent test costs less preparation energy than position readout.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

@@ -2,7 +2,7 @@
 
 [What can light remember about a path?](what-light-records.md) · [Can a clock check that light deposited a whole unit?](what-a-clock-weighs.md) · [What can returning light tell us about the inside of a detector?](inside-the-meter.md) · [How much of a quantum state can a surface reveal?](from-silence.md) · [Where the geometry of a light pulse works and where it breaks](square-and-record.md) · [What can two counters learn from a wave?](local-light.md) · [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 47S in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 47T in brief.
 
 [Why a dark port can tell us more than a bright one](darkness-and-clicks.md) traces how cancellation constrains single counts, why coincidences need a second argument and what the boundary must explain.
 
@@ -1020,6 +1020,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## Does a reliable meter force a common unit?
 
 [See the calculation](alltotals.md). One needle can read all combinations reliably only on a common scale if it must name the exact total. A fixed tolerance changes the conclusion.
+
+## A cheaper ruler made from overlapping waves
+
+[See the calculation](foldedruler.md). A momentum circle makes every pair of integer shifts distinguishable. The ideal coherent test costs less preparation energy than position readout.
 
 ## Take stock
 
