@@ -1,0 +1,15 @@
+# One-port pair alarm, with adversarial time correlations
+
+[Guide](pairalarm.md) · [Proof](pairalarm-proof.md) · [Registration](pairalarm-protocol.md)
+
+Run `python3 -B pairalarm.py` and `python3 -B pairalarm_plot.py` here under Python 3.12.14 with [pinned dependencies](README.md#replay). [Calculation](pairalarm.py) · [Plot](pairalarm_plot.py). Four tables and one figure reproduced byte for byte.
+
+* [Worst inputs](pairalarm-data.csv). Build the compressed pair matrix from the rectangular single-output transmission and diagonalize it on the symmetric pair space. Independently propagate the minimizing amplitude matrix through both output arrays and sum squared amplitudes. Also diagonalize unrestricted temporal factors for the extra-label case. At $M=8$ the one-state minima are .000909 (fixed), .029244 (opposite), .014546 (quarter-separated), .134515 (equilateral and 24 phases), .118487 (third phase displaced by .25 radians), .125846 (weights .4,.3,.3). No optimizer state is used to evolve the optical network. The two-slot extra-label control revealed an exception to necessity of three settings. Opposite phases already give .1875 there.
+* [Individual phases](pairalarm-scan.csv) check the proposed worst vector over 65 phase points including both endpoints. The unrestricted calculation uses a temporal antisymmetric state when needed, paired implicitly with an antisymmetric internal state. Direct probabilities meet the analytic identities to $10^{-8}$. Telling the source the chosen phase lets it aim both photons at a dark mode, restoring the .000909 alarm at eight slots. The [size comparison](pairalarm-size.csv) is a deterministic calculation.
+* The input must be the same ensemble for each phase. Discarding one phase or choosing one after looking at arrivals changes the operator. The map presumes every end bin is recorded, calibrated delay, balanced links and independent loss.
+
+## Blind comparison
+
+Use the eight-slot triple with an independent equal random choice each start. Prepare either one photon or a state supported entirely on two or more. Count every trial including empty output. A single number-resolving receiver alarms on two or more. Verify per-photon efficiency at least .90 over the full aperture and mode range, timing and recovery, dark pulses, false doubles, phase imbalance, source purity and contamination. Require residual probability bias at most .002 after efficiency. The primary design below allows unknown additional internal labels with identical transfer.
+
+[Two or more alarms in 61 independent starts](pairalarm-test.csv) challenge the single source. Fewer challenge the all-multiple account. Risks at most .00677 and .00920 respectively. As a **replacement**, split the same collected port equally into two threshold counters and count both responding during the same full pulse. Three or more coincidences in 160 starts challenge the single account. Risks .00425 and .00977 or less. Select one design before collection. Single-label and arbitrary-length rows are planning variants. A vacuum mixture also gives few alarms, so this is not by itself a certification of useful brightness. No experimental data.

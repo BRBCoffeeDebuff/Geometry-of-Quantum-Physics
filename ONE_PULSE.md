@@ -2121,6 +2121,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A surface can miss a second photon](OpticalStates/collectone.md) · At eight times, one photon gives 96.98% single counts and a suitable pair gives 94.15%. The time minimum still identifies the best pulse.
 
+## 457. Three settings that expose a hidden pair
+
+[Three settings that expose a hidden pair](OpticalStates/pairalarm.md) · Moving one arrival early and one late keeps their time sum. An alternating sine wave on that row is hardest to detect.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

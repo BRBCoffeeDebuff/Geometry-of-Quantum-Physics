@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A surface can miss a second photon](OpticalStates/collectone.md) The smoothest temporal mode gives the best single count. A second photon with alternating signs can make nearly the same record.
+**Current finding** · [Three settings that expose a hidden pair](OpticalStates/pairalarm.md) At one observed output a choice among three phases raises the worst pair alarm from .09% to 13.45% for eight slots and one internal state.
 
 [What must a meter remember about a light pulse?](OpticalStates/what-a-meter-remembers.md) links one minimum in time, a hidden record and the qubit that lets three paths interfere again. [Replay Notes 47U–48F](OpticalStates/README.md#replay).
 
@@ -407,6 +407,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [48I · Can the order phase predict a definite transfer of energy between the two modes?](OpticalStates/twopay.md) | For two fixed target transfers the least combined coherent mean-square error approaches the unwrapped rectangle area. An exact mean of one can have many blank and multiple outcomes. |
 | [48J · Can a different initial split make exactly one transfer nearly certain?](OpticalStates/onemove.md) | At intensity fraction one over the total, no split beats an initially empty receiver. The best chance of one net step approaches 36.79%. |
 | [48K · Can many optical modes make one unit certain without preparing it upstream?](OpticalStates/collectone.md) | A high single-count rate forces exactly one excitation in the well transmitted input subspace on most starts. Other modes can hide extra photons. |
+| [48L · Can changing a delay phase expose every hidden second photon at one output?](OpticalStates/pairalarm.md) | Three random phases match a full scan. For a single polarization in eight slots any multiple input triggers a multiple count at least 13.45% of the time. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
