@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A zero on the dial and a finite list](OpticalStates/localdial.md) One dark combination excludes a finite shared list in the continuum. An explicit 18-row list explains 216 probabilities on the grid.
+**Current finding** · [A smooth fringe from local switches](OpticalStates/switches.md) At two percent replacement noise a shared list of 82 rows and private switches predicts the entire equatorial experiment. The projected-arrow picture still fails.
 
 [One wave, many readers](OpticalStates/one-wave-many-readers.md) connects a minimum over time to the exact phase contrast that can be distributed with a common arrow description. [Replay Notes 49A–49D](OpticalStates/README.md#replay).
 
@@ -434,6 +434,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [49D · How much phase can be distributed if all the readers must fit together?](OpticalStates/wholephase.md) | One line of n + 1 points bounds the mean contrast by 1/[2 cos(π/(n + 2))]. A channel with fully separable outputs on the equator attains it. |
 | [49E · Can two settings expose the failure even when each pair fits?](OpticalStates/twodials.md) | One dial and a quarter turn suffice for the state with separable pairs. A 45° rotation instead admits an exact arrow imitation. |
 | [49F · Can a local explanation survive arbitrary nonlinear responses?](OpticalStates/localdial.md) | A finite list fits the 27 three-axis configurations exactly. No finite shared alphabet with any private randomness fits the continuous equatorial scan. Infinite shared support remains open. |
+| [49G · Can a continuous supply of shared switching angles explain the three-receiver scan?](OpticalStates/switches.md) | An exact finite local model with private switching angles reproduces every sign for 98% visibility, while the arrow test still fails. Full visibility is unresolved. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 49G.** Screen local sign-threshold models, classical phase representations and angular extensions. Test if one random switching angle at each receiver can reproduce the continuous three-party table. Try a finite no-go certificate or a construction and quantify what noise can hide.
+**Current assignment — Note 49H.** Screen adaptive positive interpolation near dark events and infinite shared-variable limits. Test if the switching model can approach unit visibility using finer angular spacing near the dark configurations. Distinguish rigorous convergence from increasingly close finite fits.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 49F](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 49G](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [One wave, many readers](OpticalStates/one-wave-many-readers.md) connects a minimum over time to the exact phase contrast that can be distributed with a common arrow description. [Replay Notes 49A–49D](OpticalStates/README.md#replay).
 
@@ -32,14 +32,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 49F |
+| Criterion | Assessment after 49G |
 |---|---|
-| Proof | [Finite alphabet obstruction](OpticalStates/localdial-proof.md) derives a mixed derivative restriction without differentiating any hidden function. The ideal probability table violates it. |
-| Simplicity | The quantum formula needs three angles. A small classical table fits a grid but no finite list covers all angles exactly. |
-| Measurable distinction | [Exact grid](OpticalStates/localdial-check.md) agrees on all 216 sign probabilities. Any positive uniform background removes this proof's exact zero. |
+| Proof | [Noisy switch construction](OpticalStates/switches-proof.md) certifies all joint signs and marginals with positive rational weights and local continuous-angle interpolation. |
+| Simplicity | A shared 82-row list plus local random angles works at .98 visibility. The quantum calculation uses fewer independent inputs. |
+| Measurable distinction | [Noisy test](OpticalStates/switches-check.md) gives the same .61473 mean for the coherent and switch models, above the .59091 projected-arrow ceiling. No sign test in this family separates the two coincident forecasts. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The proof excludes finite shared support, not a general local model. It gives no usable finite-sample test without additional bounds.
+**Current limit.** The exact noiseless model with unlimited shared randomness is open. Action quantization and causal detector dynamics remain external to the description.
 
 ## Progress
 
@@ -652,8 +652,9 @@
 | [49D](OpticalStates/wholephase.md) | How much phase can be distributed if all the readers must fit together? | One line of n + 1 points bounds the mean contrast by 1/[2 cos(π/(n + 2))]. A channel with fully separable outputs on the equator attains it. |
 | [49E](OpticalStates/twodials.md) | Can two settings expose the failure even when each pair fits? | One dial and a quarter turn suffice for the state with separable pairs. A 45° rotation instead admits an exact arrow imitation. |
 | [49F](OpticalStates/localdial.md) | Can a local explanation survive arbitrary nonlinear responses? | A finite list fits the 27 three-axis configurations exactly. No finite shared alphabet with any private randomness fits the continuous equatorial scan. Infinite shared support remains open. |
-| [49G](#from-a-wave-to-a-detector-record) | Can a continuous supply of shared switching angles explain the three-receiver scan? | Next |
-| [49H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [49G](OpticalStates/switches.md) | Can a continuous supply of shared switching angles explain the three-receiver scan? | An exact finite local model with private switching angles reproduces every sign for 98% visibility, while the arrow test still fails. Full visibility is unresolved. |
+| [49H](#from-a-wave-to-a-detector-record) | Can the finite local construction approach the noiseless scan? | Next |
+| [49I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2761,7 +2762,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 49F.** The three-qubit calculation describes a smoothly tilted zero that finite shared instructions cannot match. Rotating each receiver separately tests more than scanning a common dial.
 
-**Next assignment, 49G.** Screen local sign-threshold models, classical phase representations and angular extensions. Test if one random switching angle at each receiver can reproduce the continuous three-party table. Try a finite no-go certificate or a construction and quantify what noise can hide.
+**Five hundred and fifty-eighth decision, 30 December 2026.** [49G](OpticalStates/switches.md) certifies all 343 ordered coefficients by fractions and extends the construction to arbitrary independent local angles by positive interpolation.
+
+**Simplicity check after 49G.** A local model can be exact while it costs much more description than a three-qubit state. The projected-arrow restriction is doing real work in the earlier disagreement.
+
+**Next assignment, 49H.** Screen adaptive positive interpolation near dark events and infinite shared-variable limits. Test if the switching model can approach unit visibility using finer angular spacing near the dark configurations. Distinguish rigorous convergence from increasingly close finite fits.
 
 ## Define what light could minimize
 
@@ -4080,6 +4085,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[49E · One dial, three signs and a quarter turn](OpticalStates/twodials.md)** Two common settings expose a failure even though every pair has a separate explanation. Rotating both settings by 45° hides the failure.
 
 **[49F · A zero on the dial and a finite list](OpticalStates/localdial.md)** One dark combination excludes a finite shared list in the continuum. An explicit 18-row list explains 216 probabilities on the grid.
+
+**[49G · A smooth fringe from local switches](OpticalStates/switches.md)** At two percent replacement noise a shared list of 82 rows and private switches predicts the entire equatorial experiment. The projected-arrow picture still fails.
 
 ## Decide what survives
 

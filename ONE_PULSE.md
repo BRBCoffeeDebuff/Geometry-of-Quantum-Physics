@@ -2205,6 +2205,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A zero on the dial and a finite list](OpticalStates/localdial.md) · A single dark triple has tilted contours. Those contours are incompatible with a finite shared list over every setting, even though a finite grid containing the zero admits an exact model.
 
+## 478. A smooth fringe from local switches
+
+[A smooth fringe from local switches](OpticalStates/switches.md) · A sharp private switching rule can recover the entire smooth table with two percent replacement, including records forbidden by projected arrows.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
