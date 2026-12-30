@@ -2161,6 +2161,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [When the smoothest shape fails](OpticalStates/missingterm.md) · Different preparations defeat the smoothest wave. One extra statistic works for a three-time clock with a four-photon cap.
 
+## 467. Two meanings of a fading fringe
+
+[Two meanings of a fading fringe](OpticalStates/visibility.md) · A random phase reproduces a fading fringe but can miss an entire family of count correlations. A timing bit helps recover them.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
