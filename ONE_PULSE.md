@@ -2141,6 +2141,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One bit of timing separates the two sources](OpticalStates/paritytime.md) · The last bit of each arrival time separates sources that every total-number histogram confuses.
 
+## 462. Where the fourth photon hides
+
+[Where the fourth photon hides](OpticalStates/parityfour.md) · An exact ambiguity begins at four photons even with every link phase available. A first-bin flag breaks the explicit example.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
