@@ -2373,6 +2373,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A finite optical clock](OpticalStates/paidref.md) · At any finite positive signal and reference power a nonzero phase area costs accuracy. With equal budgets exactly the one-photon sector causes the loss.
 
+## 520. Four lamps and a paid reference
+
+[Four lamps and a paid reference](OpticalStates/fourlamps.md) · Half the budget belongs in the reference. A passive four-port mixer reaches the best balanced score. Exact success at mean one requires a definite photon count under the common-vacuum assumptions.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
