@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 54W.** Screen a return test for a coherent incident pulse and an independent phase or timing mark. Ask what the detector can infer about receipts from the incoming and outgoing records when neither port is guaranteed in advance.
+**Current assignment — Note 54X.** Screen the rigidity of a pure single excitation across at least three independent local sites. Test whether every two-site ambiguity survives a third populated port.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 54V](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 54W](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Does a fixed receipt mean a whole packet travelled?](OpticalStates/what-the-receiver-keeps.md) A reusable receiver can keep exactly three quarters of a field unit while a separate field counter sees only zero or one. The local spectrum and shared preparation matter. [Replay Notes 54F–54N](OpticalStates/README.md#replay).
 
@@ -60,14 +60,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 54V |
+| Criterion | Assessment after 54W |
 |---|---|
-| Proof | [Derivation](OpticalStates/levelmemory-proof.md) and boundary of validity. |
-| Simplicity | Two sums of adjacent level overlaps replace optimization over unbounded memory. A complicated initial entangled preparation is still required. |
-| Measurable distinction | [Tests](OpticalStates/levelmemory-check.md) and [results](OpticalStates/levelmemory-data.csv). |
+| Proof | [Derivation](OpticalStates/armexchange-proof.md) and boundary of validity. |
+| Simplicity | Ordinary two-site quantum dynamics reduces to a chord and two calibrated probabilities. A scan alone need not identify the device. |
+| Measurable distinction | [Tests](OpticalStates/armexchange-check.md) and [results](OpticalStates/armexchange-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Sharp total energy, fixed input arm, exact receipt alternatives and standard amplitudes are assumed.
+**Current limit.** Identical coherent return at one reference input is exact, external marks never control the readers, and the input is quantized from the start.
 
 ## Progress
 
@@ -826,8 +826,9 @@
 | [54T](OpticalStates/portwitness.md) | Does a detector have to retain the energy that reached it? | A weak independent mark and exact pure reserve return force matching energy receipts. At 99.404% return, 70% left input flags coexist with 0.035% left energy receipts. |
 | [54U](OpticalStates/portprice.md) | How much wrong-port transfer can a finite reserve hide? | At half diversion a simple energy ladder passes the joint return test at most 75% of the time at any width. An extra label beats the one-tick ceiling of 50%. |
 | [54V](OpticalStates/levelmemory.md) | Can an arbitrarily complicated store evade the cost of a changed receipt? | Matching lists of local choices beat the 75% simple-ladder limit at two ticks. A finite optimization gives the exact supremum with arbitrary memory. |
-| [54W](#from-a-wave-to-a-detector-record) | Can an intact store and accurate counts conceal a different mechanism for each input arm? | Next |
-| [54X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [54W](OpticalStates/armexchange.md) | Can a phase scan expose a hidden exchange of light? | A timing chord and two arm calibrations predict the reserve return, misses and coincidences. With 70/30 incidence, a phase reversal gives 100% or 16% return at identical local rates. |
+| [54X](#from-a-wave-to-a-detector-record) | Can a third port force a simpler explanation of the entire detector response? | Next |
+| [54Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3536,7 +3537,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 54V.** Two sums of adjacent level overlaps replace optimization over unbounded memory. A complicated initial entangled preparation is still required.
 
-**Next assignment, 54W.** Screen a return test for a coherent incident pulse and an independent phase or timing mark. Ask what the detector can infer about receipts from the incoming and outgoing records when neither port is guaranteed in advance.
+**Seven hundred and fourth decision, 30 December 2026.** [54W](OpticalStates/armexchange.md) derives the phase and timing law without specifying the internals of the reader and constructs inequivalent readers with identical scan data.
+
+**Simplicity check after 54W.** Ordinary two-site quantum dynamics reduces to a chord and two calibrated probabilities. A scan alone need not identify the device.
+
+**Next assignment, 54X.** Screen the rigidity of a pure single excitation across at least three independent local sites. Test whether every two-site ambiguity survives a third populated port.
 
 ## Define what light could minimize
 
@@ -5147,6 +5152,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[54U · A sharp price for changing ports](OpticalStates/portprice.md)** At half diversion a simple energy ladder passes the joint return test at most 75% of the time at any width. An extra label beats the one-tick ceiling of 50%.
 
 **[54V · Memory at a fixed energy](OpticalStates/levelmemory.md)** Matching lists of local choices beat the 75% simple-ladder limit at two ticks. A finite optimization gives the exact supremum with arbitrary memory.
+
+**[54W · Phase and time expose a hidden exchange](OpticalStates/armexchange.md)** A timing chord and two arm calibrations predict the reserve return, misses and coincidences. With 70/30 incidence, a phase reversal gives 100% or 16% return at identical local rates.
 
 ## Decide what survives
 

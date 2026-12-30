@@ -2789,6 +2789,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Memory at a fixed energy](OpticalStates/levelmemory.md) · Matching lists of local choices beat the 75% simple-ladder limit at two ticks. A finite optimization gives the exact supremum with arbitrary memory.
 
+## 624. Phase and time expose a hidden exchange
+
+[Phase and time expose a hidden exchange](OpticalStates/armexchange.md) · A timing chord and two arm calibrations predict the reserve return, misses and coincidences. With 70/30 incidence, a phase reversal gives 100% or 16% return at identical local rates.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
