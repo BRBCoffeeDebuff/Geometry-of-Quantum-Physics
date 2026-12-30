@@ -1889,6 +1889,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One amplitude for several paths](OpticalStates/jointscan.md) · A shared joint phase convention acquires operational content through mixing. The wrong convention can agree on all separate counts.
 
+## 399. One brightness for a whole state
+
+[One brightness for a whole state](OpticalStates/oneshell.md) · A surface can determine the state exactly while hiding distinctions from any affordable number of binary probes.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

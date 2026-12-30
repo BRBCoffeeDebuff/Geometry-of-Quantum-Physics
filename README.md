@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [One amplitude for several paths](OpticalStates/jointscan.md) Mixing four samples resolves the relative sense of two phase dials. Separate counts alone can miss a phase reversal.
+**Current finding** · [One brightness for a whole state](OpticalStates/oneshell.md) A fixed total reference strength suffices to identify a pure state under the phase assumptions. A particular sign can still require exponentially many quiet tests.
 
 [Where the geometry of a light pulse works and where it breaks](OpticalStates/square-and-record.md) connects the monitor sensitivity to the minimum for light over time. Three matches show why this distance cannot describe every preparation. [Replay Notes 45R–45Z](OpticalStates/README.md#replay).
 
@@ -337,6 +337,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [46C · Can one balanced mixer replace the growing family of optical comparisons?](OpticalStates/oneabsent.md) | An absent linear tap response forces the pure-state form of a smooth one-mode scan. Arbitrarily small slopes can hide strong mixing. |
 | [46D · Can instrument consistency supply the missing smoothness of the wave comparison?](OpticalStates/oddtaps.md) | A sparse family of odd tap signs forces analytic scans through a Fourier tail bound. Finite accuracy limits this inference. |
 | [46E · What must be mixed to recover one joint state from several one-mode pictures?](OpticalStates/jointscan.md) | Separate counts miss the reversal of one path. Consistency with a fixed network and a missing slope forces a pure joint amplitude under the scan rules. |
+| [46F · Does a single reference brightness determine the full joint wave?](OpticalStates/oneshell.md) | Exact pure scans are fixed in two or more modes. Mixtures can agree, and the cost of seeing a sign can grow exponentially. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
