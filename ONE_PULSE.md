@@ -1833,6 +1833,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Does it matter where the entanglement is?](OpticalStates/quantumready.md) · When the incoming waves are separate, even entangled counters cannot lower the 8.625% coincidence limit in the 80% example. A split photon can give zero because its arms form a joint state.
 
+## 385. What does a quiet detector tell us?
+
+[What does a quiet detector tell us?](OpticalStates/vacuumtest.md) · Keep the idle-arm reading. Exact silence removes a direction from two state vectors. A weak response can instead interfere with the light and change a count rate by much more than the measured background.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

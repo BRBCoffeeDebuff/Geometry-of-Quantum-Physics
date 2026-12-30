@@ -2,24 +2,24 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 45R.** Screen the effect of including a calibrated vacuum in the full and half probe comparison. Use a single local effect on all three states. Test exact darkness first, then bound the correction for a small measured dark probability without assuming independent additive dark noise. Compare cost and sharpness with 45Q.
+**Current assignment — Note 45S.** Screen independent phase randomization of each local wave before the same three settings. Look for a short sharp bound allowing arbitrary prior entanglement or more general nonsignalling responses. Compare with randomizing only a common phase. Account for all records and phase references.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 45Q](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 45R](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What can two counters learn from a wave?](OpticalStates/local-light.md) compares separable input waves, shared detector memories and a split photon. [Reproduce Notes 45K–45Q](OpticalStates/README.md#replay).
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 45Q |
+| Criterion | Assessment after 45R |
 |---|---|
-| Proof | [Sharp interval with entangled memories](OpticalStates/quantumready-proof.md) removes the assumption of classical coordination for the three-setting example. |
-| Simplicity | The silent subspace gives a short explanation for exact zero. The sharp interval needs more machinery than ordinary photon counting. |
-| Measurable distinction | [Three settings](OpticalStates/quantumready-check.md) test a product-wave explanation even when receivers can share a quantum state. No new prediction against quantum optics. |
+| Proof | [Vacuum calibration](OpticalStates/vacuumtest-proof.md) reduces the exactly silent case to two shorter vectors and bounds the effect of imperfect silence. |
+| Simplicity | A projection is an accessible explanation. The joint probabilities still require a quantum measurement law. |
+| Measurable distinction | [Three settings and 15,600 launches](OpticalStates/vacuumtest-check.md) test a coherent product source even with prior detector entanglement. The cost increases in the specified calibration range. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The present bound assumes quantum effects and product probes with an independently established overlap. It does not explain a discrete action or an individual record.
+**Current limit.** The dark correction is sufficient and may be loose. Source geometry, quantum response and action calibration remain assumptions.
 
 ## Progress
 
@@ -539,8 +539,9 @@
 | [45O](OpticalStates/darkpair.md) | Can analytic local responses hide coincidences behind ordinary losses? | Exact exclusion forces bright rates to sum to at most one. Smooth responses can escape, and unbounded analytic degree destroys finite error margins. |
 | [45P](OpticalStates/halfway.md) | Can the distance between light histories bound simultaneous reports? | Yes if it limits each local response conditionally. At .75 squared overlap and two .8 full rates the sharp minimum of balanced doubles is .08625. |
 | [45Q](OpticalStates/quantumready.md) | Can a shared quantum memory defeat the local wave test? | The sharp 8.625% floor survives arbitrary entangled memories at the specified overlap and rates. The full curve remains open. |
-| [45R](#from-a-wave-to-a-detector-record) | How much can a quiet vacuum add to the two-wave test? | Next |
-| [45S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [45R](OpticalStates/vacuumtest.md) | How much can a quiet vacuum add to the two-wave test? | Removing the vacuum vector gives the exact quiet limit. At action 3.8, 80% full rates and perfect darkness, the double rate is at least 7.33%. |
+| [45S](#from-a-wave-to-a-detector-record) | Can independent phase randomization simplify the two-receiver test? | Next |
+| [45T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2266,7 +2267,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 45Q.** The zero argument needs just a silent subspace. The sharp interval needs an operator inequality and exact computation. The local quantum measurement law remains an input.
 
-**Next assignment, 45R.** Screen the effect of including a calibrated vacuum in the full and half probe comparison. Use a single local effect on all three states. Test exact darkness first, then bound the correction for a small measured dark probability without assuming independent additive dark noise. Compare cost and sharpness with 45Q.
+**Four hundred and sixty-fifth decision, 30 December 2026.** [45R](OpticalStates/vacuumtest.md) uses the idle arm to constrain product-wave models and shows why an additive dark-count correction can fail.
+
+**Simplicity check after 45R.** Crossing out a silent direction is simple. Proving a sharp quantitative interval still requires the earlier machinery and a trusted probe model.
+
+**Next assignment, 45S.** Screen independent phase randomization of each local wave before the same three settings. Look for a short sharp bound allowing arbitrary prior entanglement or more general nonsignalling responses. Compare with randomizing only a common phase. Account for all records and phase references.
 
 ## Define what light could minimize
 
@@ -3399,6 +3404,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[45P · How far is a half-power wave from the original?](OpticalStates/halfway.md)** The boundary distance limits simultaneous detector decisions if it bounds the response for each initial condition. A known average alone does not suffice.
 
 **[45Q · Does it matter where the entanglement is?](OpticalStates/quantumready.md)** Even entangled counters cannot beat a sharp local limit for product inputs near the 80% example. A split photon changes the incoming state.
+
+**[45R · What does a quiet detector tell us?](OpticalStates/vacuumtest.md)** A counter silent on the vacuum can see only the part of each probe perpendicular to it. A small dark probability instead permits interference at the amplitude scale.
 
 ## Decide what survives
 
