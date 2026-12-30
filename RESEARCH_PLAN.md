@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 49P.** Screen a finite positive interpolation modified only near the six vanishing triples. Test whether removing the troublesome corners and restoring the physical event by a countable local product law admits a single global certificate. Keep the finite auxiliary model distinct from a physical Bell test.
+**Current assignment — Note 49Q.** Screen more general finite response laws, including several sign changes and setting-dependent interpolation inside each category. Test whether the modified auxiliary table itself lies outside the full local polytope or if only the one-switch hypothesis failed.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 49O](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 49P](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What a dark spot can tell three readers](OpticalStates/three-readers.md) compares a single-qubit angular limit, a finite list and a countable law for the same optical source. [Replay Notes 49E–49N](OpticalStates/README.md#replay).
 
@@ -34,14 +34,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 49O |
+| Criterion | Assessment after 49P |
 |---|---|
-| Proof | [Product zeros](OpticalStates/darkroots-proof.md) are entirely equatorial and fixed by the roots of one cubic. |
-| Simplicity | The spinor polynomial is simpler than a six-parameter optimization and uses standard quantum inputs. |
-| Measurable distinction | [Physical and extrapolated rates](OpticalStates/darkroots-check.md) separate a failed numerical representation from a physical test. |
+| Proof | [Integer certificate](OpticalStates/tangentbox-proof.md) excludes one-switch signs on the adjusted auxiliary table. |
+| Simplicity | The constructive test fails before restoring the rare events. |
+| Measurable distinction | [Off-circle obstruction](OpticalStates/tangentbox-check.md) cannot distinguish physical theories on its own. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** All equatorial zeros are covered. Global interpolation and the physical reason for the quantum channel remain open.
+**Current limit.** An unrestricted shared law for the complete equatorial circle remains open.
 
 ## Progress
 
@@ -663,8 +663,9 @@
 | [49M](OpticalStates/darkcube.md) | What if the third reader also turns? | A countable local law matches every sign and marginal on an open three-angle patch of the noiseless source. A seven-row identity isolates the triple probability. |
 | [49N](OpticalStates/threeregions.md) | Can three separated neighborhoods share one list? | One law covers all 27 combinations of three disjoint intervals per dial for the exact ideal output. Each tested interval has a guaranteed half-width just over .00095 degrees. |
 | [49O](OpticalStates/darkroots.md) | Where exactly can the sign table vanish? | One cubic identifies every zero even with general projective analyzers. The previous shared law covers the equatorial neighborhoods of all of them. |
-| [49P](#from-a-wave-to-a-detector-record) | Can the measured table be restored after removing problematic corners? | Next |
-| [49Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [49P](OpticalStates/tangentbox.md) | Can one modify only the six groups of problematic corners? | The simple one-switch auxiliary model fails even after removing its negative entries. A finite exact obstruction is available. |
+| [49Q](#from-a-wave-to-a-detector-record) | Can arbitrary local sign rules restore a feasible finite table? | Next |
+| [49R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2809,7 +2810,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 49O.** A cubic replaces a search over six angular parameters. The restriction comes from the source channel.
 
-**Next assignment, 49P.** Screen a finite positive interpolation modified only near the six vanishing triples. Test whether removing the troublesome corners and restoring the physical event by a countable local product law admits a single global certificate. Keep the finite auxiliary model distinct from a physical Bell test.
+**Five hundred and sixty-seventh decision, 30 December 2026.** [49P](OpticalStates/tangentbox.md) checks an integer inequality on all restricted strategies and evaluates its strictly positive excess by interval arithmetic.
+
+**Simplicity check after 49P.** A circle and tangent drawing locates the failure. Adding corners has not simplified prediction.
+
+**Next assignment, 49Q.** Screen more general finite response laws, including several sign changes and setting-dependent interpolation inside each category. Test whether the modified auxiliary table itself lies outside the full local polytope or if only the one-switch hypothesis failed.
 
 ## Define what light could minimize
 
@@ -4146,6 +4151,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[49N · One list for three separated regions](OpticalStates/threeregions.md)** A common source can cover three separated neighborhoods at each of three readers. It compensates all six dark combinations without knowledge of the actual settings.
 
 **[49O · Three roots locate every dark setting](OpticalStates/darkroots.md)** Up to sign flips and permutations the only missing outcome occurs at the source angle and its two 60-degree offsets. No additional polar zeros exist.
+
+**[49P · Fixing impossible probabilities still leaves a problem](OpticalStates/tangentbox.md)** The six-degree construction needs at least 2.04% dilution for the restricted auxiliary sign law. This is a limit of a calculation method.
 
 ## Decide what survives
 

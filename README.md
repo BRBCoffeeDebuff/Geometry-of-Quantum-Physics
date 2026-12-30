@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Three roots locate every dark setting](OpticalStates/darkroots.md) Up to sign flips and permutations the only missing outcome occurs at the source angle and its two 60-degree offsets. No additional polar zeros exist.
+**Current finding** · [Fixing impossible probabilities still leaves a problem](OpticalStates/tangentbox.md) The six-degree construction needs at least 2.04% dilution for the restricted auxiliary sign law. This is a limit of a calculation method.
 
 [What a dark spot can tell three readers](OpticalStates/three-readers.md) compares a single-qubit angular limit, a finite list and a countable law for the same optical source. [Replay Notes 49E–49N](OpticalStates/README.md#replay).
 
@@ -445,6 +445,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [49M · What if the third reader also turns?](OpticalStates/darkcube.md) | A countable local law matches every sign and marginal on an open three-angle patch of the noiseless source. A seven-row identity isolates the triple probability. |
 | [49N · Can three separated neighborhoods share one list?](OpticalStates/threeregions.md) | One law covers all 27 combinations of three disjoint intervals per dial for the exact ideal output. Each tested interval has a guaranteed half-width just over .00095 degrees. |
 | [49O · Where exactly can the sign table vanish?](OpticalStates/darkroots.md) | One cubic identifies every zero even with general projective analyzers. The previous shared law covers the equatorial neighborhoods of all of them. |
+| [49P · Can one modify only the six groups of problematic corners?](OpticalStates/tangentbox.md) | The simple one-switch auxiliary model fails even after removing its negative entries. A finite exact obstruction is available. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

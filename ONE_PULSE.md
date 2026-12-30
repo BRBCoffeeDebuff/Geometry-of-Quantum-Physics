@@ -2241,6 +2241,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Three roots locate every dark setting](OpticalStates/darkroots.md) · The channel singles out three relative phases even if the analyzers can tilt. Straight extrapolation makes a negative probability.
 
+## 487. Fixing impossible probabilities still leaves a problem
+
+[Fixing impossible probabilities still leaves a problem](OpticalStates/tangentbox.md) · Changing the impossible entries is insufficient for readers whose sign changes only once. The artificial corner inequality is not a laboratory test.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
