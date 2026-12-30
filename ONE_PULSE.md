@@ -2545,6 +2545,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One splitter checks the orbit](OpticalStates/singleturn.md) · At 75% transmission the ordinary pair has a 56.25% zero-arm rate. Every pure higher spin has at most 17.80%. A balanced control fails.
 
+## 563. One interference bit checks the wave
+
+[One interference bit checks the wave](OpticalStates/returnarm.md) · A controlled 75/25 turn removes the need to measure the tested wave. An idle control can fake perfect agreement.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

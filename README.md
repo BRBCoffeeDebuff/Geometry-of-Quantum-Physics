@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [One splitter checks the orbit](OpticalStates/singleturn.md) At 75% transmission the ordinary pair has a 56.25% zero-arm rate. Every pure higher spin has at most 17.80%. A balanced control fails.
+**Current finding** · [One interference bit checks the wave](OpticalStates/returnarm.md) A controlled 75/25 turn removes the need to measure the tested wave. An idle control can fake perfect agreement.
 
 [When does a clock select a ladder of energies?](OpticalStates/what-time-selects.md) A periodic question selects efficient frequencies, even on a continuous spectrum. Two clocks with the same readings can still have different full-wave returns. A six-phase experiment tests what one earlier measurement can tell us. [Replay Notes 51L–51Z](OpticalStates/README.md#replay).
 
@@ -533,6 +533,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [52K · Does a uniformly weak line guarantee the correct interior wave?](OpticalStates/weakline.md) | Equal weights on separated frequency scales can suppress the minus-one line uniformly while the interior overlap tends to zero. |
 | [52L · Can one return probability averaged over orientations replace the fragile harmonic test?](OpticalStates/orbitreturn.md) | The ordinary wave uniquely maximizes mean full-state return and minimizes the harmonic extension cost. A deficit bounds higher spins without a bandwidth cutoff. |
 | [52M · Can one calibrated beam splitter certify the ordinary order-two orbit?](OpticalStates/singleturn.md) | At 75% transmission the ordinary pair has a 56.25% zero-arm rate. Every pure higher spin has at most 17.80%. A balanced control fails. |
+| [52N · Can a phase comparison test the assumed order space without presupposing a meter that resolves it?](OpticalStates/returnarm.md) | A controlled 75/25 turn removes the need to measure the tested wave. An idle control can fake perfect agreement. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
