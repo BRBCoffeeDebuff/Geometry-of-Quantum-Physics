@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [The least energy behind a brightness pattern](OpticalStates/edgeclock.md) For an evenly spaced clock, the entire sliding probability pattern determines the minimum mean excitation by Carleson’s disk formula. Two waves can have identical fringes and different energies.
+**Current finding** · [The price of a late clock reading](OpticalStates/clockrate.md) For a periodic clock and a late list of m equally spaced possibilities the optimal large-energy error exponent is 2π tan(π/(2m)) per mean excitation.
 
 [How much light does a reliable answer cost?](OpticalStates/a-semicircle-of-light.md) One disk with half its edge dark gives a sharp geometric minimum. Sending the clock inside the message changes the bound. [Replay Notes 51A–51K](OpticalStates/README.md#replay).
 
@@ -506,6 +506,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [51L · Can free time generate a perfect record for a later choice?](OpticalStates/clocklaw.md) | One fixed measurement of a freely evolving clock with an energy floor leaves ambiguity for almost every pair separated by a fixed delay. A Poisson integral bounds the change of the whole measured law. |
 | [51M · How often must a late answer be wrong?](OpticalStates/latepair.md) | A uniformly moving pair of possible times forces errors even at an energy that suffices for perfect early discrimination. The relaxed benchmark gives about 1.66 mistakes per thousand. |
 | [51N · How much energy must be hidden in a fringe?](OpticalStates/edgeclock.md) | For an evenly spaced clock, the entire sliding probability pattern determines the minimum mean excitation by Carleson’s disk formula. Two waves can have identical fringes and different energies. |
+| [51O · What does each further digit of reliability cost?](OpticalStates/clockrate.md) | For a periodic clock and a late list of m equally spaced possibilities the optimal large-energy error exponent is 2π tan(π/(2m)) per mean excitation. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

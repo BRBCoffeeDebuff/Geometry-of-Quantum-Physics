@@ -2445,6 +2445,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The least energy behind a brightness pattern](OpticalStates/edgeclock.md) · For an evenly spaced clock, the entire sliding probability pattern determines the minimum mean excitation by Carleson’s disk formula. Two waves can have identical fringes and different energies.
 
+## 538. The price of a late clock reading
+
+[The price of a late clock reading](OpticalStates/clockrate.md) · For a periodic clock and a late list of m equally spaced possibilities the optimal large-energy error exponent is 2π tan(π/(2m)) per mean excitation.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
