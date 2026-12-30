@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Four lamps and a paid reference](OpticalStates/fourlamps.md) Half the budget belongs in the reference. A passive four-port mixer reaches the best balanced score. Exact success at mean one requires a definite photon count under the common-vacuum assumptions.
+**Current finding** · [A minimum over sign tables](OpticalStates/signspace.md) The exact one-photon error is a quarter of the squared Bures distance from the weighted mode Gram matrix to the weighted sign correlation polytope.
 
 [What two chords can tell us about quantum physics](OpticalStates/what-two-chords-test.md) gives a geometric test for one common device. It also shows where planar probabilities exceed the quantum limit and what a time boundary must retain. [Replay Notes 50A–50Q](OpticalStates/README.md#replay).
 
@@ -485,6 +485,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [50U · Can two ordinary counters resolve the area effect?](OpticalStates/areatest.md) | A 40,000-launch design needs at least 29,254 correct signs. One sufficient source calibration costs over seven million additional launches. |
 | [50V · Does any finite phase reference preserve the crossover?](OpticalStates/paidref.md) | At any finite positive signal and reference power a nonzero phase area costs accuracy. With equal budgets exactly the one-photon sector causes the loss. |
 | [50W · How should the optical budget be shared?](OpticalStates/fourlamps.md) | Half the budget belongs in the reference. A passive four-port mixer reaches the best balanced score. Exact success at mean one requires a definite photon count under the common-vacuum assumptions. |
+| [50X · What is the error when perfect sign records are impossible?](OpticalStates/signspace.md) | The exact one-photon error is a quarter of the squared Bures distance from the weighted mode Gram matrix to the weighted sign correlation polytope. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

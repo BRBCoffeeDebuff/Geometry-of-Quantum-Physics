@@ -2377,6 +2377,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Four lamps and a paid reference](OpticalStates/fourlamps.md) · Half the budget belongs in the reference. A passive four-port mixer reaches the best balanced score. Exact success at mean one requires a definite photon count under the common-vacuum assumptions.
 
+## 521. A minimum over sign tables
+
+[A minimum over sign tables](OpticalStates/signspace.md) · The exact one-photon error is a quarter of the squared Bures distance from the weighted mode Gram matrix to the weighted sign correlation polytope.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

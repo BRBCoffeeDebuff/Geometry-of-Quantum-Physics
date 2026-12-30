@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 50X.** Screen perfect and approximate answers for more than two axes.
+**Current assignment — Note 50Y.** Screen the worst possible direction lists in a fixed number of modes.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 50W](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 50X](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What two chords can tell us about quantum physics](OpticalStates/what-two-chords-test.md) gives a geometric test for one common device. It also shows where planar probabilities exceed the quantum limit and what a time boundary must retain. [Replay Notes 50A–50Q](OpticalStates/README.md#replay).
 
@@ -40,14 +40,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 50W |
+| Criterion | Assessment after 50X |
 |---|---|
-| Proof | [Derivation](OpticalStates/fourlamps-proof.md) and boundary of validity. |
-| Simplicity | Sign cancellation gives the optimal balanced receiver with no adaptive control. |
-| Measurable distinction | [Tests](OpticalStates/fourlamps-check.md) and [results](OpticalStates/fourlamps-data.csv). |
+| Proof | [Derivation](OpticalStates/signspace-proof.md) and boundary of validity. |
+| Simplicity | The closest table of consistent signs predicts approximate answers on dependent and complex directions. |
+| Measurable distinction | [Tests](OpticalStates/signspace-check.md) and [results](OpticalStates/signspace-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The action per count and the number law are assumptions. Label-dependent vacuum events can carry the answer.
+**Current limit.** A one-photon input, fair signs and the quantum measurement rule are assumed. A sign list can grow exponentially in the number of questions.
 
 ## Progress
 
@@ -703,8 +703,9 @@
 | [50U](OpticalStates/areatest.md) | Can two ordinary counters resolve the area effect? | A 40,000-launch design needs at least 29,254 correct signs. One sufficient source calibration costs over seven million additional launches. |
 | [50V](OpticalStates/paidref.md) | Does any finite phase reference preserve the crossover? | At any finite positive signal and reference power a nonzero phase area costs accuracy. With equal budgets exactly the one-photon sector causes the loss. |
 | [50W](OpticalStates/fourlamps.md) | How should the optical budget be shared? | Half the budget belongs in the reference. A passive four-port mixer reaches the best balanced score. Exact success at mean one requires a definite photon count under the common-vacuum assumptions. |
-| [50X](#from-a-wave-to-a-detector-record) | Which sets of directions allow every nonempty record to be correct? | Next |
-| [50Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [50X](OpticalStates/signspace.md) | What is the error when perfect sign records are impossible? | The exact one-photon error is a quarter of the squared Bures distance from the weighted mode Gram matrix to the weighted sign correlation polytope. |
+| [50Y](#from-a-wave-to-a-detector-record) | What can one universal receiver guarantee on an entire sphere? | Next |
+| [50Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2989,7 +2990,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 50W.** Sign cancellation gives the optimal balanced receiver with no adaptive control.
 
-**Next assignment, 50X.** Screen perfect and approximate answers for more than two axes.
+**Six hundred and first decision, 30 December 2026.** [50X](OpticalStates/signspace.md) turns a qualitative classical-model condition into a quantitative distance and a passive measurement.
+
+**Simplicity check after 50X.** The closest table of consistent signs predicts approximate answers on dependent and complex directions.
+
+**Next assignment, 50Y.** Screen the worst possible direction lists in a fixed number of modes.
 
 ## Define what light could minimize
 
@@ -4394,6 +4399,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[50V · A finite optical clock](OpticalStates/paidref.md)** At any finite positive signal and reference power a nonzero phase area costs accuracy. With equal budgets exactly the one-photon sector causes the loss.
 
 **[50W · Four lamps and a paid reference](OpticalStates/fourlamps.md)** Half the budget belongs in the reference. A passive four-port mixer reaches the best balanced score. Exact success at mean one requires a definite photon count under the common-vacuum assumptions.
+
+**[50X · A minimum over sign tables](OpticalStates/signspace.md)** The exact one-photon error is a quarter of the squared Bures distance from the weighted mode Gram matrix to the weighted sign correlation polytope.
 
 ## Decide what survives
 
