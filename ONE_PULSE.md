@@ -1937,6 +1937,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Where was the energy while the clock was running?](OpticalStates/during.md) · Use the time at which a perturbation starts to trace two curves of wave amplitudes. Perfect results leave no room for detours. At finite accuracy a brief complete transfer can still go unseen.
 
+## 411. Can a clock tell whether each pulse carried the same energy?
+
+[Can a clock tell whether each pulse carried the same energy?](OpticalStates/averageclock.md) · Clock phases can wrap, but high energies then need lower ones to preserve a known mean. A shorter delay makes those shortfalls visible.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

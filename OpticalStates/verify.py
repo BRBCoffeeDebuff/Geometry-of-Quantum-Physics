@@ -300,7 +300,8 @@ def main():
                        "arcaddress.py", "arcaddress_plot.py",
                        "crowding.py", "crowding_plot.py",
                        "coherentfault.py", "coherentfault_plot.py",
-                       "during.py", "during_plot.py"):
+                       "during.py", "during_plot.py",
+                       "averageclock.py", "averageclock_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

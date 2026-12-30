@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 46R.** Screen finite time translations, passive energy witnesses and speed limits. Can an independently calibrated mean and finite boundary phase comparisons replace the sharp energy budget? Start with a nonnegative stationary total energy, compare optical tests with and without a bypass reference, and seek high-energy aliases and stability limits before extending to moving storage.
+**Current assignment — Note 46S.** Screen positive energy moment constraints and relative phase certification without a separate clock arm. Can the local delays and optical projections already force whole routing with only a mean bound on total stored energy? Begin with stationary binary receivers, arbitrary common recovery and hidden spill. Seek a quantitative bound and explicit failure cases.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 46Q](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 46R](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What can returning light tell us about the inside of a detector?](OpticalStates/inside-the-meter.md) Two shortest arcs constrain where energy was held, even during motion. A complete brief exchange can still escape a finite-precision test. [Replay Notes 46I–46Q](OpticalStates/README.md#replay).
 
@@ -18,14 +18,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 46Q |
+| Criterion | Assessment after 46R |
 |---|---|
-| Proof | [Two shortest arcs](OpticalStates/during-proof.md) force the correct energy assignment almost everywhere in time under the stated additive controls. Motion during the delay is allowed. |
-| Simplicity | A common budget makes two shortest paths informative about storage. They are curves of amplitudes parametrized by an intervention time. |
-| Measurable distinction | [Brief exchange](OpticalStates/during-check.md) gives 2.45% failures. Early, late and steady alternatives can agree exactly. A different example shows a strong dependence on ordering. |
+| Proof | [Stationary energy](OpticalStates/averageclock-proof.md) can be checked sharply with one controlled relative phase and a mean cap. |
+| Simplicity | Invisible excesses require visible shortfalls. The response still needs a calibrated energy zero and a bypass. |
+| Measurable distinction | [162 launches](OpticalStates/averageclock-check.md) compare exact energy with at least 20% mean absolute error under stated calibrations. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The sharp energy budget and calibrated generator are assumed. Endpoints alone do not determine an arbitrary history or explain the value of the action unit.
+**Current limit.** The bound checks a preparation. It supplies neither a universal quantum nor invariance during a later drive.
 
 ## Progress
 
@@ -571,8 +571,9 @@
 | [46O](OpticalStates/crowding.md) | How fast must the worst case deteriorate with two patterns? | The best two-pattern projection test costs fifth-power launches in path count for a fixed path error. Redundant binary patterns need linear launches under perfect calibration. |
 | [46P](OpticalStates/coherentfault.md) | Can coherent combinations still hide major errors? | Path tests alone can miss an entire exchange. Balanced, separated binary delays control every coherent input at the same asymptotic launch cost. The current constants are impractical. |
 | [46Q](OpticalStates/during.md) | Does the light tell us where the energy was throughout a moving storage process? | Two shortest arcs exhaust a sharp control budget. Exact tests imply whole storage almost everywhere. A brief complete exchange defeats pointwise finite-precision inference. |
-| [46R](#from-a-wave-to-a-detector-record) | Can the same boundary clock justify the sharp energy budget used in the shortest-arc argument? | Next |
-| [46S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [46R](OpticalStates/averageclock.md) | Can the same boundary clock justify the sharp energy budget used in the shortest-arc argument? | At preparation, yes with a controlled relative phase, positivity and an independent mean cap. An optimized delay gives a sharp bound on mean absolute deviation even with unbounded tails. |
+| [46S](#from-a-wave-to-a-detector-record) | Can the local phase comparisons supply their own energy reference? | Next |
+| [46T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2405,7 +2406,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 46Q.** A minimum explains why an ideal phase return constrains the intervening motion. Replacing an ordered evolution by a mean can still fail.
 
-**Next assignment, 46R.** Screen finite time translations, passive energy witnesses and speed limits. Can an independently calibrated mean and finite boundary phase comparisons replace the sharp energy budget? Start with a nonnegative stationary total energy, compare optical tests with and without a bypass reference, and seek high-energy aliases and stability limits before extending to moving storage.
+**Four hundred and ninety-first decision, 30 December 2026.** [46R](OpticalStates/averageclock.md) derives a sharp one-delay concentration bound for the stationary total from a nonnegative spectrum and independent mean cap. Ordinary return alone has invisible phase aliases.
+
+**Simplicity check after 46R.** One clock can bound deviations from an independently specified energy. The mean constraint and reference still require physical justification.
+
+**Next assignment, 46S.** Screen positive energy moment constraints and relative phase certification without a separate clock arm. Can the local delays and optical projections already force whole routing with only a mean bound on total stored energy? Begin with stationary binary receivers, arbitrary common recovery and hidden spill. Seek a quantitative bound and explicit failure cases.
 
 ## Define what light could minimize
 
@@ -3590,6 +3595,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[46P · A whole wave can go wrong while each path looks nearly right](OpticalStates/coherentfault.md)** A coherent exchange can send a wave entirely to the wrong bank. Balanced delay patterns control the worst error on superpositions under the stated quantum assumptions.
 
 **[46Q · Where was the energy while the clock was running?](OpticalStates/during.md)** The two shortest arcs use up the phase budget even when the storage device moves. Finite precision only constrains a time average. A complete brief excursion can hide.
+
+**[46R · Can a clock tell whether each pulse carried the same energy?](OpticalStates/averageclock.md)** Positivity and an independent mean bound make a single calibrated relative phase informative about an unbounded total. A full turn can be blind to a blank pulse.
 
 ## Decide what survives
 
