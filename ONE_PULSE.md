@@ -2845,6 +2845,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One surface for light and a meter](OpticalStates/equalsteps.md) · With a calibrated rotation for each increment, the minimum harmonic price of reliable reports forces whole delivery and a cosine overlap. The same evolving wave permits 25% or 75% lamp probability at half input.
 
+## 638. Three switches after unwriting
+
+[Three switches after unwriting](OpticalStates/lateword.md) · A count test and a bound on phase sensitivity limit how much information definite shares can return. Tiny shares with arbitrarily strong extra tags evade any continuous inference from counts alone.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

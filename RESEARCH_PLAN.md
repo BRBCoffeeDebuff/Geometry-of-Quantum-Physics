@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 55K.** Screen whether the time boundary and a physical composition law can force the same calibrated response without already assuming a classical amount at each site. Start with coherent recombination after a division.
+**Current assignment — Note 55L.** Screen a composition law on amplitudes without definite amounts. Test whether a late three-phase word forces the action generators to act like mutually exclusive path projections.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 55J](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 55K](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Does one flash mean all the light arrived there?](OpticalStates/what-one-lamp-means.md) A common surface cost selects whole delivery under a calibrated rotation law. Two meters at the minimum still give 25% and 75% on the same half input. [Replay Notes 55A–55J](OpticalStates/README.md#replay).
 
@@ -64,14 +64,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 55J |
+| Criterion | Assessment after 55K |
 |---|---|
-| Proof | [Derivation](OpticalStates/equalsteps-proof.md) and boundary of validity. |
-| Simplicity | A harmonic surface now gives a short argument for a real overlap. Conventional projectors still explain both half-input responses with fewer physical assumptions. |
-| Measurable distinction | [Tests](OpticalStates/equalsteps-check.md) and [results](OpticalStates/equalsteps-data.csv). |
+| Proof | [Derivation](OpticalStates/lateword-proof.md) and boundary of validity. |
+| Simplicity | The ordinary Fourier calculation is shorter. The geometric price quantifies how much untested sensitivity can change the result. |
+| Measurable distinction | [Tests](OpticalStates/lateword-check.md) and [results](OpticalStates/lateword-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Requires a prior division, ideal report task, rotation law, absolute-order reference and minimum. No universal action or mechanism for an individual record follows.
+**Current limit.** The delayed branches must share the same preparation and restoration. A separate wave or unbounded tag can supply more information.
 
 ## Progress
 
@@ -844,8 +844,9 @@
 | [55H](OpticalStates/twosteps.md) | Does a geometric cost on the actual meter select whole delivery? | The least squared angle per gap, summed over three inputs, singles out whole delivery for perfect reporting. Counting just the total turn fails. Continuous monitoring can reveal additional cost. |
 | [55I](OpticalStates/pinmeter.md) | Can the same harmonic surface that prices light select a whole deposit? | Isolated calibration settings let a smooth meter give perfect reports on both whole and split inputs at arbitrarily small harmonic cost. A monotone reading changes the split example. |
 | [55J](OpticalStates/equalsteps.md) | Can repeatable increments give the harmonic surface a role at both ends? | With a calibrated rotation for each increment, the minimum harmonic price of reliable reports forces whole delivery and a cosine overlap. The same evolving wave permits 25% or 75% lamp probability at half input. |
-| [55K](#from-a-wave-to-a-detector-record) | Can the input of a meter remain a classical fraction if the alternatives must interfere again? | Next |
-| [55L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [55K](OpticalStates/lateword.md) | Can a nearly whole definite deposit carry a late interference pattern? | A count test and a bound on phase sensitivity limit how much information definite shares can return. Tiny shares with arbitrarily strong extra tags evade any continuous inference from counts alone. |
+| [55L](#from-a-wave-to-a-detector-record) | Can three phase settings reveal whole-arm response without a pre-existing classical fraction or a photon number postulate? | Next |
+| [55M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3612,7 +3613,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 55J.** A harmonic surface now gives a short argument for a real overlap. Conventional projectors still explain both half-input responses with fewer physical assumptions.
 
-**Next assignment, 55K.** Screen whether the time boundary and a physical composition law can force the same calibrated response without already assuming a classical amount at each site. Start with coherent recombination after a division.
+**Seven hundred and eighteenth decision, 30 December 2026.** [55K](OpticalStates/lateword.md) combines a spare-meter concentration test with a late phase game. A single coherent excitation gives an exact Fourier answer. Separate phase carriers defeat the sole-message premise.
+
+**Simplicity check after 55K.** The ordinary Fourier calculation is shorter. The geometric price quantifies how much untested sensitivity can change the result.
+
+**Next assignment, 55L.** Screen a composition law on amplitudes without definite amounts. Test whether a late three-phase word forces the action generators to act like mutually exclusive path projections.
 
 ## Define what light could minimize
 
@@ -5251,6 +5256,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[55I · Why the surface misses a lamp](OpticalStates/pinmeter.md)** Isolated calibration settings let a smooth meter give perfect reports on both whole and split inputs at arbitrarily small harmonic cost. A monotone reading changes the split example.
 
 **[55J · One surface for light and a meter](OpticalStates/equalsteps.md)** With a calibrated rotation for each increment, the minimum harmonic price of reliable reports forces whole delivery and a cosine overlap. The same evolving wave permits 25% or 75% lamp probability at half input.
+
+**[55K · Three switches after unwriting](OpticalStates/lateword.md)** A count test and a bound on phase sensitivity limit how much information definite shares can return. Tiny shares with arbitrarily strong extra tags evade any continuous inference from counts alone.
 
 ## Decide what survives
 
