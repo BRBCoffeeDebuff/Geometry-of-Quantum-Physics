@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [When a better clock cannot finish the job](OpticalStates/clockreader.md) A separate clock can make recovery almost perfect. Exact recovery requires the message to survive photon number dephasing already. Prearranged source and receiver entanglement evades this requirement.
+**Current finding** · [One energy step shared between two stations](OpticalStates/commonstore.md) At one shared step, a qubit needs 0.6 photons on average. No finite shared ladder can reach half, though larger preparations approach it.
 
 [When do two readings tell the whole story?](OpticalStates/when-two-readings-work.md) Two phase readings can reconstruct a chain. One hidden turn can reverse a prediction, and an ordinary quantum device can reproduce it by keeping one more bit. [Replay Notes 54A–54E](OpticalStates/README.md#replay).
 
@@ -595,6 +595,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [54I · How often can a minimum-energy export be empty?](OpticalStates/vacuumcap.md) | A coherent store with one state per level up to eight can give 43.75% empty readings at the minimum mean. Then 6.25% must carry all eight photons. |
 | [54J · What is the cheapest reversible transfer if the source has internal states at one energy?](OpticalStates/silentletter.md) | An unknown qubit costs at least three quarters of a photon on average with an arbitrary finite store. Three one-photon modes attain the bound. Measuring vacuum then puts the message at the source. |
 | [54K · What can an independent receiver clock restore?](OpticalStates/clockreader.md) | A separate clock can make recovery almost perfect. Exact recovery requires the message to survive photon number dephasing already. Prearranged source and receiver entanglement evades this requirement. |
+| [54L · What does a qubit cost with a shared sharp energy?](OpticalStates/commonstore.md) | At one shared step, a qubit needs 0.6 photons on average. No finite shared ladder can reach half, though larger preparations approach it. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

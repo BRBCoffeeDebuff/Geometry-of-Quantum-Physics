@@ -2745,6 +2745,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [When a better clock cannot finish the job](OpticalStates/clockreader.md) · A separate clock can make recovery almost perfect. Exact recovery requires the message to survive photon number dephasing already. Prearranged source and receiver entanglement evades this requirement.
 
+## 613. One energy step shared between two stations
+
+[One energy step shared between two stations](OpticalStates/commonstore.md) · At one shared step, a qubit needs 0.6 photons on average. No finite shared ladder can reach half, though larger preparations approach it.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
