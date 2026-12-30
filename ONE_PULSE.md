@@ -2185,6 +2185,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Five ways to reach the same center](OpticalStates/sixways.md) · The same mixture can be made in five ways. At 65% contrast the implied cost of explaining them with arrows depends strongly on which hidden identities are imposed.
 
+## 473. A third reader changes the explanation
+
+[A third reader changes the explanation](OpticalStates/thirdreader.md) · The two-receiver arrow picture fits the planar readings exactly. Reusing its arrow at three receivers would let them read a recipe that is absent from the physical input.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
