@@ -2401,6 +2401,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The positive half of a cosine](OpticalStates/halfwave.md) · A two-sided angular wave gives perfect continuum sign decisions at finite mean order. One-sided shifts and a fully phase-averaged finite-photon apparatus cannot do so.
 
+## 527. The price of one dark semicircle
+
+[The price of one dark semicircle](OpticalStates/halfprice.md) · The ideal minimum equals the first mixed Steklov–Dirichlet eigenvalue of a disk with one dark semicircle. Its certified value lies between 0.657942328098 and 0.657942328262.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

@@ -416,7 +416,8 @@ def main():
                        "howmany.py", "howmany_plot.py",
                        "tilted.py", "tilted_plot.py",
                        "edgezero.py", "edgezero_plot.py",
-                       "halfwave.py", "halfwave_plot.py"):
+                       "halfwave.py", "halfwave_plot.py",
+                       "halfprice.py", "halfprice_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

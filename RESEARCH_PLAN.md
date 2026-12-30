@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 51D.** Screen the least harmonic filling cost of a perfect record over arbitrary receivers.
+**Current assignment — Note 51E.** Screen an error-tolerant version of the boundary minimum.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 51C](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 51D](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What can one photon answer?](OpticalStates/what-one-photon-answers.md) tests the distance between light histories against a different minimum over possible sign records. It separates a finite clock, an ideal clock and a definite count. [Replay Notes 50R–50Z](OpticalStates/README.md#replay).
 
@@ -42,14 +42,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 51C |
+| Criterion | Assessment after 51D |
 |---|---|
-| Proof | [Derivation](OpticalStates/halfwave-proof.md) and boundary of validity. |
-| Simplicity | A clipped cosine explains the geometric possibility. Hardy uniqueness explains the one-sided failure. |
-| Measurable distinction | [Tests](OpticalStates/halfwave-check.md) and [results](OpticalStates/halfwave-data.csv). |
+| Proof | [Derivation](OpticalStates/halfprice-proof.md) and boundary of validity. |
+| Simplicity | Rearrangement reduces arbitrary possible records to one connected illuminated arc. A strip gives a computable certificate. |
+| Measurable distinction | [Tests](OpticalStates/halfprice-check.md) and [results](OpticalStates/halfprice-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The perfect construction uses unbounded angular orders and an external phase standard. It does not price a complete apparatus.
+**Current limit.** The physical energy interpretation uses a single traversal, an external phase standard and a two-sided unbounded spectrum.
 
 ## Progress
 
@@ -711,8 +711,9 @@
 | [51A](OpticalStates/tilted.md) | How much phase imbalance can two photons tolerate? | With three equally spaced axes the exact two-photon imbalance limit is 0.67178876. Zero counting misses the loss of available angular weight. |
 | [51B](OpticalStates/edgezero.md) | When does a full list of zeros force phase balance? | For twice as many distinct lines as photons, only equal phase shares permit zero error. The optimal error grows quadratically near balance for each fixed list. |
 | [51C](OpticalStates/halfwave.md) | Can every late sign be recovered at finite mean action? | A two-sided angular wave gives perfect continuum sign decisions at finite mean order. One-sided shifts and a fully phase-averaged finite-photon apparatus cannot do so. |
-| [51D](#from-a-wave-to-a-detector-record) | What is the sharp mean angular budget for an exact continuum answer? | Next |
-| [51E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [51D](OpticalStates/halfprice.md) | What is the smallest mean angular cost of a perfect answer? | The ideal minimum equals the first mixed Steklov–Dirichlet eigenvalue of a disk with one dark semicircle. Its certified value lies between 0.657942328098 and 0.657942328262. |
+| [51E](#from-a-wave-to-a-detector-record) | Can geometry predict the whole error versus cost curve? | Next |
+| [51F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3022,7 +3023,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 51C.** A clipped cosine explains the geometric possibility. Hardy uniqueness explains the one-sided failure.
 
-**Next assignment, 51D.** Screen the least harmonic filling cost of a perfect record over arbitrary receivers.
+**Six hundred and seventh decision, 30 December 2026.** [51D](OpticalStates/halfprice.md) turns an optimum over all measurements into the least harmonic filling of a semicircle.
+
+**Simplicity check after 51D.** Rearrangement reduces arbitrary possible records to one connected illuminated arc. A strip gives a computable certificate.
+
+**Next assignment, 51E.** Screen an error-tolerant version of the boundary minimum.
 
 ## Define what light could minimize
 
@@ -4439,6 +4444,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[51B · Balance at the last available zero](OpticalStates/edgezero.md)** For twice as many distinct lines as photons, only equal phase shares permit zero error. The optimal error grows quadratically near balance for each fixed list.
 
 **[51C · The positive half of a cosine](OpticalStates/halfwave.md)** A two-sided angular wave gives perfect continuum sign decisions at finite mean order. One-sided shifts and a fully phase-averaged finite-photon apparatus cannot do so.
+
+**[51D · The price of one dark semicircle](OpticalStates/halfprice.md)** The ideal minimum equals the first mixed Steklov–Dirichlet eigenvalue of a disk with one dark semicircle. Its certified value lies between 0.657942328098 and 0.657942328262.
 
 ## Decide what survives
 
