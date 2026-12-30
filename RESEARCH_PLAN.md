@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 54N.** Screen the exact receipt bound without inserting an evenly spaced spectrum. Compare continuous delays, a gap above vacuum and many independent message coordinates per cycle. Determine what, if anything, fixes an action scale.
+**Current assignment — Note 54O.** Screen the smallest unresolved rational qubit receipt, two thirds of the field gap. Seek a lower bound independent of the number of internal states. Compare with deriving a packet scale from a clock alone.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 54M](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 54N](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [When do two readings tell the whole story?](OpticalStates/when-two-readings-work.md) Two phase readings can reconstruct a chain. One hidden turn can reverse a prediction, and an ordinary quantum device can reproduce it by keeping one more bit. [Replay Notes 54A–54E](OpticalStates/README.md#replay).
 
@@ -58,14 +58,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 54M |
+| Criterion | Assessment after 54N |
 |---|---|
-| Proof | [Derivation](OpticalStates/repaid-proof.md) and boundary of validity. |
-| Simplicity | A single vacuum direction cannot hold both the old correlations and the new message at the lowest receiver energy. |
-| Measurable distinction | [Tests](OpticalStates/repaid-check.md) and [results](OpticalStates/repaid-data.csv). |
+| Proof | [Derivation](OpticalStates/smallerstep-proof.md) and boundary of validity. |
+| Simplicity | A cyclic shift of energy remainders returns the reserve. An energy counter along the way fails to determine the receipt. |
+| Measurable distinction | [Tests](OpticalStates/smallerstep-check.md) and [results](OpticalStates/smallerstep-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A quantum task with an assumed gap and one available step. No detector choice, permanent record or universal action scale is derived.
+**Current limit.** Sixteen one-photon modes, fine-structure storage and a prearranged entangled reserve. No fundamental quantum of action or record follows.
 
 ## Progress
 
@@ -815,8 +815,9 @@
 | [54K](OpticalStates/clockreader.md) | What can an independent receiver clock restore? | A separate clock can make recovery almost perfect. Exact recovery requires the message to survive photon number dephasing already. Prearranged source and receiver entanglement evades this requirement. |
 | [54L](OpticalStates/commonstore.md) | What does a qubit cost with a shared sharp energy? | At one shared step, a qubit needs 0.6 photons on average. No finite shared ladder can reach half, though larger preparations approach it. |
 | [54M](OpticalStates/repaid.md) | What if the shared state must be ready to use again? | Exact return and perfect recovery require a positive net receipt. One available energy step then fixes the deposit even with empty and bright alternatives in transit. |
-| [54N](#from-a-wave-to-a-detector-record) | Which part of the one-step claim survives without a photon ladder? | Next |
-| [54O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [54N](OpticalStates/smallerstep.md) | Does a reusable quantum receiver have to bank a whole field excitation? | A finite reserve can return exactly while a qubit receiver banks three quarters of one field excitation on every use. The intervening field has only vacuum and one-photon components. |
+| [54O](#from-a-wave-to-a-detector-record) | Is the quarter-step example economical, or can a simpler mechanism pay even less? | Next |
+| [54P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3488,7 +3489,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 54M.** A single vacuum direction cannot hold both the old correlations and the new message at the lowest receiver energy.
 
-**Next assignment, 54N.** Screen the exact receipt bound without inserting an evenly spaced spectrum. Compare continuous delays, a gap above vacuum and many independent message coordinates per cycle. Determine what, if anything, fixes an action scale.
+**Six hundred and ninety-fifth decision, 30 December 2026.** [54N](OpticalStates/smallerstep.md) breaks the field-gap claim with two conserving local maps and a fully restored reserve, and explains the arithmetic restriction on a fixed receipt.
+
+**Simplicity check after 54N.** A cyclic shift of energy remainders returns the reserve. An energy counter along the way fails to determine the receipt.
+
+**Next assignment, 54O.** Screen the smallest unresolved rational qubit receipt, two thirds of the field gap. Seek a lower bound independent of the number of internal states. Compare with deriving a packet scale from a clock alone.
 
 ## Define what light could minimize
 
@@ -5081,6 +5086,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[54L · One energy step shared between two stations](OpticalStates/commonstore.md)** At one shared step, a qubit needs 0.6 photons on average. No finite shared ladder can reach half, though larger preparations approach it.
 
 **[54M · A steady receipt and a fluctuating packet](OpticalStates/repaid.md)** Exact return and perfect recovery require a positive net receipt. One available energy step then fixes the deposit even with empty and bright alternatives in transit.
+
+**[54N · Three quarters on every use](OpticalStates/smallerstep.md)** A finite reserve can return exactly while a qubit receiver banks three quarters of one field excitation on every use. The intervening field has only vacuum and one-photon components.
 
 ## Decide what survives
 

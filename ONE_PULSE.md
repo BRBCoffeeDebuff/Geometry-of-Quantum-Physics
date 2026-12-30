@@ -2753,6 +2753,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A steady receipt and a fluctuating packet](OpticalStates/repaid.md) · Exact return and perfect recovery require a positive net receipt. One available energy step then fixes the deposit even with empty and bright alternatives in transit.
 
+## 615. Three quarters on every use
+
+[Three quarters on every use](OpticalStates/smallerstep.md) · A finite reserve can return exactly while a qubit receiver banks three quarters of one field excitation on every use. The intervening field has only vacuum and one-photon components.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
