@@ -2817,6 +2817,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Coincidences at 82% efficiency](OpticalStates/manymeters.md) · With eight active sites among 32 a count minus a penalty for pairs gives a nontrivial one-photon bound at 82% efficiency in the worked model.
 
+## 631. The lamp that follows one percent
+
+[The lamp that follows one percent](OpticalStates/chosenpiece.md) · Under exchangeable independent division a perfect report follows an identifiable piece. Its weight can be arbitrarily small. A joint action reading tests the difference.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
