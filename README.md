@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [A shortest loop can still miss both intended outputs](OpticalStates/phaseedge.md) A 70/30 loop keeps its geometric minimum yet sends 6.912% to other shifts. A stricter speed and phase condition gives sharp bounds.
 
+[Can the shortest history tell us which detector fires?](OpticalStates/curvature-and-time.md) explains what a boundary minimum can tell us about the meter and why two different readings can follow the same shortest loop.
+
 [What can two wave directions tell us about each other?](OpticalStates/currents-and-order.md) links the order of two controls, the correlation of separated readings and a limit on repeated excitation.
 
 [What can an empty channel tell us about the geometry of light?](OpticalStates/field-and-echo.md) explains how one geometric minimum can describe action and vacuum fluctuations, and why similar boundary costs can hide different physical responses.
