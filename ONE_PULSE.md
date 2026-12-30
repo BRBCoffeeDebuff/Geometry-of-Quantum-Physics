@@ -2085,6 +2085,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The meter says one. Did it also learn when?](OpticalStates/quietsum.md) · Both meters can give the same readings. A lost beam can still destroy interference between two ways to make the same total.
 
+## 448. The display is right. Can we put the source back together?
+
+[The display is right. Can we put the source back together?](OpticalStates/sumchannel.md) · A hidden record or a phase flip can ruin a correct reading. Check both the source and the meter.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

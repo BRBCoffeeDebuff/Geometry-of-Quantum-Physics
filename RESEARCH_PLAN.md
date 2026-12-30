@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 48C.** Screen uniform quantum measurement accuracy, Schur multiplier bounds and Lüders instruments. Impose one channel-level guarantee with a reference for every input superposition. Determine whether the hidden timing price is still sharp for the complete apparatus.
+**Current assignment — Note 48D.** Screen sequential oscillator meters, loss between interactions and erasure. Replace the separate time modes by one reused memory. Find when this cheaper geometry can keep only the total and what timing evidence a discarded field must retain.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 48B](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 48C](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [When can a wave give a definite answer?](OpticalStates/when-a-wave-decides.md) links thermal light, a noisy dial and a test of where an apparent quantum of action comes from. [Replay Notes 47K–47T](OpticalStates/README.md#replay).
 
@@ -24,14 +24,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 48B |
+| Criterion | Assessment after 48C |
 |---|---|
-| Proof | [Theorem](OpticalStates/quietsum-proof.md) gives a sharp leading cost to hide timing information with one output missing. |
-| Simplicity | The controllable phase of a source remains a premise. |
-| Measurable distinction | [Trial](OpticalStates/quietsum-check.md) uses all 29 starts, independent of the sum result. |
+| Proof | [Full measurement](OpticalStates/sumchannel-proof.md) · The sharp leading cost survives arbitrary recovery after loss, with a uniform guarantee on the whole instrument. |
+| Simplicity | This is ordinary quantum measurement theory with the input alphabet supplied. |
+| Measurable distinction | [Source return](OpticalStates/sumchannel-check.md) · Three misses in six starts challenge the .05 guarantee under the specified calibration. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A fringe on every pair has yet to certify the whole quantum operation.
+**Current limit.** A display and pairwise visibility magnitudes miss relative phases. The cost depends on a particular scattering network.
 
 ## Progress
 
@@ -614,8 +614,9 @@
 | [47Z](OpticalStates/onepacket.md) | How much energy per possible arrival is really needed to read the sign? | One tapered packet reaches the sharp excitation density for an unknown sign at an unknown time. Any Gaussian input needs diverging density for vanishing error. |
 | [48A](OpticalStates/sumwave.md) | Can a single long wave read a sum spread across many different times? | A tapered packet and a uniform momentum circle attain the minimum excitation density. Exact calibration and unbounded label range remain assumptions. |
 | [48B](OpticalStates/quietsum.md) | Does recording just a sum preserve interference between equal totals? | A discarded beam can reveal the schedule. Hiding it at high visibility has an additional cost proportional to the number of possible arrival times. |
-| [48C](#from-a-wave-to-a-detector-record) | Can the same meter preserve an arbitrary superposition inside each total? | Next |
-| [48D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [48C](OpticalStates/sumchannel.md) | Can the same meter preserve an arbitrary superposition inside each total? | A hidden record and an unnoticed phase can each spoil the source. A reference-sensitive test gives a sharp cost for preserving every input. |
+| [48D](#from-a-wave-to-a-detector-record) | Does keeping the sum in one oscillator remove the cost of erasing time? | Next |
+| [48E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2599,7 +2600,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 48B.** Separating one sum direction from all differences explains the extra resource. The usual quantum overlap supplies the fringe.
 
-**Next assignment, 48C.** Screen uniform quantum measurement accuracy, Schur multiplier bounds and Lüders instruments. Impose one channel-level guarantee with a reference for every input superposition. Determine whether the hidden timing price is still sharp for the complete apparatus.
+**Five hundred and twenty-eighth decision, 30 December 2026.** [48C](OpticalStates/sumchannel.md) establishes the sharp leading excitation cost for an entire total measurement and shows how perfect pair contrast can hide a complete failure.
+
+**Simplicity check after 48C.** The sum and difference directions give a short construction. A reference rules out artificial repairs.
+
+**Next assignment, 48D.** Screen sequential oscillator meters, loss between interactions and erasure. Replace the separate time modes by one reused memory. Find when this cheaper geometry can keep only the total and what timing evidence a discarded field must retain.
 
 ## Define what light could minimize
 
@@ -3858,6 +3863,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[48A · Reading a sum without knowing its schedule](OpticalStates/sumwave.md)** One temporal mode can read all calibrated sums. Uniformly spreading the momentum angle costs more than distinguishing two signs.
 
 **[48B · The meter says one. Did it also learn when?](OpticalStates/quietsum.md)** A small error on every sum can coexist with strong loss of phase. One missing beam forces a separate preparation cost to preserve coherence.
+
+**[48C · The display is right. Can we put the source back together?](OpticalStates/sumchannel.md)** Correct totals and perfect pair contrast can hide zero return. A test with an outside reference gives a sharp leading cost for protecting the complete measurement.
 
 ## Decide what survives
 
