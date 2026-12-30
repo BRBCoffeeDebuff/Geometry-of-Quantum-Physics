@@ -2713,6 +2713,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A dozen readings expose a reversal](OpticalStates/localvolume.md) · A known volume test applied to the hidden-coordinate example gives 5.1832 against zero for a fixed plane and at most 3.0793 for a full Euclidean ball. The wave predicts zero.
 
+## 605. A quantum copy must keep a mark
+
+[A quantum copy must keep a mark](OpticalStates/paritymark.md) · A four-level quantum device reproduces the whole hidden-turn example and three levels cannot. Even with unrestricted dimension, two visible mixtures must be distinguishable to a quantum receiver with at least 94.18% success under equal priors.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
