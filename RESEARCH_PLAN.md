@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 49H.** Screen adaptive positive interpolation near dark events and infinite shared-variable limits. Test if the switching model can approach unit visibility using finer angular spacing near the dark configurations. Distinguish rigorous convergence from increasingly close finite fits.
+**Current assignment — Note 49I.** Screen bounds on the angular sensitivity of a local response. Test whether a finite change of dials can rule out a common angular metric without fixing the hidden distribution. Distinguish a test of that metric from locality.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 49G](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 49H](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [One wave, many readers](OpticalStates/one-wave-many-readers.md) connects a minimum over time to the exact phase contrast that can be distributed with a common arrow description. [Replay Notes 49A–49D](OpticalStates/README.md#replay).
 
@@ -32,14 +32,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 49G |
+| Criterion | Assessment after 49H |
 |---|---|
-| Proof | [Noisy switch construction](OpticalStates/switches-proof.md) certifies all joint signs and marginals with positive rational weights and local continuous-angle interpolation. |
-| Simplicity | A shared 82-row list plus local random angles works at .98 visibility. The quantum calculation uses fewer independent inputs. |
-| Measurable distinction | [Noisy test](OpticalStates/switches-check.md) gives the same .61473 mean for the coherent and switch models, above the .59091 projected-arrow ceiling. No sign test in this family separates the two coincident forecasts. |
+| Proof | [Angular bracket](OpticalStates/neardark-proof.md) and exact shared law for the mixed source at 99.9998% visibility. |
+| Simplicity | The local construction buys agreement with many more moving parts. |
+| Measurable distinction | [All signs](OpticalStates/neardark-check.md) coincide, including independent erasures. The ideal limit remains open. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The exact noiseless model with unlimited shared randomness is open. Action quantization and causal detector dynamics remain external to the description.
+**Current limit.** There is no deduction of a single payment or of a new spacetime geometry.
 
 ## Progress
 
@@ -653,8 +653,9 @@
 | [49E](OpticalStates/twodials.md) | Can two settings expose the failure even when each pair fits? | One dial and a quarter turn suffice for the state with separable pairs. A 45° rotation instead admits an exact arrow imitation. |
 | [49F](OpticalStates/localdial.md) | Can a local explanation survive arbitrary nonlinear responses? | A finite list fits the 27 three-axis configurations exactly. No finite shared alphabet with any private randomness fits the continuous equatorial scan. Infinite shared support remains open. |
 | [49G](OpticalStates/switches.md) | Can a continuous supply of shared switching angles explain the three-receiver scan? | An exact finite local model with private switching angles reproduces every sign for 98% visibility, while the arrow test still fails. Full visibility is unresolved. |
-| [49H](#from-a-wave-to-a-detector-record) | Can the finite local construction approach the noiseless scan? | Next |
-| [49I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [49H](OpticalStates/neardark.md) | Can angular refinement close the gap to the ideal surface? | A local law reproduces all sign probabilities exactly at 99.9998% visibility. A convergent bracket still leaves the ideal case open. |
+| [49I](#from-a-wave-to-a-detector-record) | How sensitive must each local reader be? | Next |
+| [49J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2766,7 +2767,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 49G.** A local model can be exact while it costs much more description than a three-qubit state. The projected-arrow restriction is doing real work in the earlier disagreement.
 
-**Next assignment, 49H.** Screen adaptive positive interpolation near dark events and infinite shared-variable limits. Test if the switching model can approach unit visibility using finer angular spacing near the dark configurations. Distinguish rigorous convergence from increasingly close finite fits.
+**Five hundred and fifty-ninth decision, 30 December 2026.** [49H](OpticalStates/neardark.md) repairs a numerical law by exact rational probabilities and proves an angular bracket of width O(1/n²) for the switch subclass.
+
+**Simplicity check after 49H.** The matrix needs fewer instructions than this local simulation. The new theorem narrows where the two could differ.
+
+**Next assignment, 49I.** Screen bounds on the angular sensitivity of a local response. Test whether a finite change of dials can rule out a common angular metric without fixing the hidden distribution. Distinguish a test of that metric from locality.
 
 ## Define what light could minimize
 
@@ -4087,6 +4092,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[49F · A zero on the dial and a finite list](OpticalStates/localdial.md)** One dark combination excludes a finite shared list in the continuum. An explicit 18-row list explains 216 probabilities on the grid.
 
 **[49G · A smooth fringe from local switches](OpticalStates/switches.md)** At two percent replacement noise a shared list of 82 rows and private switches predicts the entire equatorial experiment. The projected-arrow picture still fails.
+
+**[49H · Two parts in a million](OpticalStates/neardark.md)** Putting more directions near a dark setting permits an exact local fit over all angles at 99.9998% visibility.
 
 ## Decide what survives
 

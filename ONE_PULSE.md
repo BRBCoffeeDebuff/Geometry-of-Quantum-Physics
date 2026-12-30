@@ -2209,6 +2209,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A smooth fringe from local switches](OpticalStates/switches.md) · A sharp private switching rule can recover the entire smooth table with two percent replacement, including records forbidden by projected arrows.
 
+## 479. Two parts in a million
+
+[Two parts in a million](OpticalStates/neardark.md) · A dark configuration suggests where to add private angular resolution. The resulting finite list can reproduce an entire optical scan with two random replacements per million.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
