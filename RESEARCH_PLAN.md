@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 46L.** Screen saturation of phase distinguishability, recoverable channels and optical memory tests. Replace the trusted inverse by one fixed unknown retrieval. Can a shorter local delay and baseline returns select the orientation as well as the energy law? Seek an operational stability bound and counterexamples.
+**Current assignment — Note 46M.** Screen conjugate clock settings and robust channel verification. Try an opposite quarter turn on the same balanced wave. Test whether it removes the fourth-root ambiguity with unknown retrieval, and whether the same physical delay can be replaced by another input phase.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 46K](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 46L](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [How much of a quantum state can a surface reveal?](OpticalStates/from-silence.md) A dim reference can separate pure states from arbitrary mixtures under quantum assumptions. The [finite phase test](OpticalStates/eightphases.md) shows what a few settings miss. [Replay Notes 46A–46H](OpticalStates/README.md#replay).
 
@@ -16,14 +16,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 46K |
+| Criterion | Assessment after 46L |
 |---|---|
-| Proof | [Two optical echoes](OpticalStates/twoecho-proof.md) enforce the binary law with a uniform finite-precision estimate, conditional on correct reversal. |
-| Simplicity | Two scalar returns replace a separately controlled auxiliary clock. They require a calibrated local phase and trusted recovery. |
-| Measurable distinction | [Two input settings](OpticalStates/twoecho-check.md) constrain all superpositions with a single simultaneous confidence statement. The result uses conventional quantum mechanics. |
+| Proof | [Three optical checks](OpticalStates/threechecks-proof.md) force the energy law with orientation under a bounded local generator and fixed channels. |
+| Simplicity | Unknown retrieval is allowed. A tilted two-level device hides a first-order error in a fourth-order probability. |
+| Measurable distinction | [The proposed 60,000-launch design](OpticalStates/threechecks-check.md) fails to give a useful uniform guarantee with this bound even for flawless counts. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The two echoes cannot distinguish the endpoint orientation. A mistaken sign in the inverse can fake both.
+**Current limit.** The coupling to the named body's energy is still assumed. No definite outcome rule follows.
 
 ## Progress
 
@@ -563,8 +563,9 @@
 | [46I](OpticalStates/splitloss.md) | Can a certified input and all optical outputs fix the energy gained by one meter? | No. Holding the full optical instrument fixed leaves every admissible positive subdivision of each energy-transfer block available with sufficient auxiliary levels. |
 | [46J](OpticalStates/oneclock.md) | Can a local clock phase reveal how much energy entered the named body? | With controlled time and bounded deposits one full period detects every partial value. Half a period can distinguish full from empty. The clock coupling must be independently calibrated. |
 | [46K](OpticalStates/twoecho.md) | Can two returns determine whole transfer and the path weights on an input plane? | Yes up to one orientation under a bounded local phase and perfect reversal. Finite errors admit a uniform transport bound, yet an incorrect inverse can fool both tests. |
-| [46L](#from-a-wave-to-a-detector-record) | Can the same detector geometry be established with unknown recovery and no complete-state projection? | Next |
-| [46M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [46L](OpticalStates/threechecks.md) | Can optical tests identify the orientation despite an unknown recovery channel? | A trusted quarter turn and three exact projections suffice, but a tilted storage basis forces fourth-root sensitivity to probability errors. |
+| [46M](#from-a-wave-to-a-detector-record) | Does an opposite local phase restore a useful finite guarantee on every input? | Next |
+| [46N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2372,7 +2373,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 46K.** A semicircle explains the two-path weights. Reversing all inaccessible degrees of freedom makes this costly.
 
-**Next assignment, 46L.** Screen saturation of phase distinguishability, recoverable channels and optical memory tests. Replace the trusted inverse by one fixed unknown retrieval. Can a shorter local delay and baseline returns select the orientation as well as the energy law? Seek an operational stability bound and counterexamples.
+**Four hundred and eighty-fifth decision, 30 December 2026.** [46L](OpticalStates/threechecks.md) replaces trusted recovery by three optical projections and finds a fourth-root obstruction to precision.
+
+**Simplicity check after 46L.** The trusted inverse is removed. The cost is poor worst-case precision and a calibrated interior phase shift.
+
+**Next assignment, 46M.** Screen conjugate clock settings and robust channel verification. Try an opposite quarter turn on the same balanced wave. Test whether it removes the fourth-root ambiguity with unknown retrieval, and whether the same physical delay can be replaced by another input phase.
 
 ## Define what light could minimize
 
@@ -3545,6 +3550,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[46J · A clock for partial deposits](OpticalStates/oneclock.md)** A full-turn interference test is blind to the choice of endpoint and sensitive to every partial value under an exact energy cap.
 
 **[46K · Two echoes constrain every input](OpticalStates/twoecho.md)** At an exact half-turn a bright path and dark balanced ray force complementary endpoint energies, up to exchanging the recipients. An incorrect retrieval can fake the result.
+
+**[46L · Three projections with unknown retrieval](OpticalStates/threechecks.md)** Three ideal optical checks identify the local energy orientation. A ten percent routing error can hide behind one failed projection in ten thousand.
 
 ## Decide what survives
 

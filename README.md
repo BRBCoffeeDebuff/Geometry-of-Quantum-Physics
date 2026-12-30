@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Two echoes constrain every input](OpticalStates/twoecho.md) At an exact half-turn a bright path and dark balanced ray force complementary endpoint energies, up to exchanging the recipients. An incorrect retrieval can fake the result.
+**Current finding** · [Three projections with unknown retrieval](OpticalStates/threechecks.md) Three ideal optical checks identify the local energy orientation. A ten percent routing error can hide behind one failed projection in ten thousand.
 
 [How much of a quantum state can a surface reveal?](OpticalStates/from-silence.md) A dim reference can separate pure states from arbitrary mixtures under quantum assumptions. The [finite phase test](OpticalStates/eightphases.md) shows what a few settings miss. [Replay Notes 46A–46H](OpticalStates/README.md#replay).
 
@@ -345,6 +345,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [46I · Can a certified input and all optical outputs fix the energy gained by one meter?](OpticalStates/splitloss.md) | No. Holding the full optical instrument fixed leaves every admissible positive subdivision of each energy-transfer block available with sufficient auxiliary levels. |
 | [46J · Can a local clock phase reveal how much energy entered the named body?](OpticalStates/oneclock.md) | With controlled time and bounded deposits one full period detects every partial value. Half a period can distinguish full from empty. The clock coupling must be independently calibrated. |
 | [46K · Can two returns determine whole transfer and the path weights on an input plane?](OpticalStates/twoecho.md) | Yes up to one orientation under a bounded local phase and perfect reversal. Finite errors admit a uniform transport bound, yet an incorrect inverse can fool both tests. |
+| [46L · Can optical tests identify the orientation despite an unknown recovery channel?](OpticalStates/threechecks.md) | A trusted quarter turn and three exact projections suffice, but a tilted storage basis forces fourth-root sensitivity to probability errors. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

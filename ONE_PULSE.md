@@ -1913,6 +1913,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Two echoes constrain every input](OpticalStates/twoecho.md) · The dark return requires equal contributions at opposite ends of a semicircle. One perfect return then identifies the path basis up to exchange.
 
+## 405. Three projections with unknown retrieval
+
+[Three projections with unknown retrieval](OpticalStates/threechecks.md) · A shorter arc fixes which path pays without trusting the inverse. The geometry also explains a severe sensitivity problem.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
