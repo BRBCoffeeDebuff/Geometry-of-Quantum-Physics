@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 44I.** Screen whether one additional three-way splitter at fixed wave shares with independent phase changes removes the calibrated mean. Seek the full joint histogram from the same blank law and conservation per trial. Compare three separate marginals with a simultaneous scan.
+**Current assignment — Note 44J.** Screen whether the characteristic phase rule itself follows from the geometry of wave histories and a reversible meter. Distinguish a coherent return amplitude, a classical average of phase rotations and a probability of an empty port. Start with one input, one arm phase and a bounded classical pointer, then construct a counterexample if the implication fails. Compare 33G, 35P and 43R before extending.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 44H](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 44I](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 44H |
+| Criterion | Assessment after 44I |
 |---|---|
-| Proof | [The highest harmonic](OpticalStates/sameblank-proof.md) forces a binomial law of phase labels. A shared increasing clock and calibrated mean force common spacing. |
-| Simplicity | Using the same blank event removes the earlier smoothness requirement and prior linear conversion. A phase law is still needed. |
-| Measurable distinction | [Blank test](OpticalStates/sameblank-check.md) compares two ways of giving one port .64 of the wave. A singular response gives 36 percentage points disagreement. |
+| Proof | [Three paths](OpticalStates/thirdpath-proof.md) fix equal spacing by conservation on individual trials, once a shared blank and a joint phase rule are assumed. |
+| Simplicity | The mean rule and a prior linear action conversion can be removed. The phase comparison across experiments still needs a physical explanation. |
+| Measurable distinction | [Three-port test](OpticalStates/thirdpath-check.md) predicts zero versus one third for an artificial redistribution with identical separate histograms. Standard optics agrees with zero. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The phase relation, common clock and average division remain assumptions. There is no measured departure from ordinary optics.
+**Current limit.** The same clock response, blank-event consistency and coherent return law are assumed. No universal numerical unit, individual event mechanism or quantum departure has been established.
 
 ## Progress
 
@@ -500,8 +500,9 @@
 | [44F](OpticalStates/changing.md) | How much conservation does a splitter need? | Conserving only the mean admits dependent division and even fractional amounts at equality. Uniform bounds of every moment order force whole readings. A bounded counterexample still defeats conditional allocation. |
 | [44G](OpticalStates/equalreturn.md) | Can an equal return after equal wave displacements replace the optimality assumption? | A calibrated characteristic phase, smooth probabilities and equal returns at equal wave displacements force a binomial split. A moving set of fractional readings evades weak continuity. |
 | [44H](OpticalStates/sameblank.md) | Does identifying the return with the same empty-port event simplify the explanation? | The fastest phase oscillation fixes the blank curve. A strictly increasing response and the mean wave split give a common unit without specifying a linear conversion or any smoothness. |
-| [44I](#from-a-wave-to-a-detector-record) | Can three paths remove the assumption about the mean? | Next |
-| [44J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [44I](OpticalStates/thirdpath.md) | Can three paths remove the assumption about the mean? | A positive three-way splitter with joint phase consistency fixes equal action levels by conservation, without the mean assumption. Separate marginals fail. |
+| [44J](#from-a-wave-to-a-detector-record) | What connects a probability histogram to coherent return? | Next |
+| [44K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2081,7 +2082,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 44H.** One blank identity removes two regularity conditions. The mean fraction and coherence law still need independent justification.
 
-**Next assignment, 44I.** Screen whether one additional three-way splitter at fixed wave shares with independent phase changes removes the calibrated mean. Seek the full joint histogram from the same blank law and conservation per trial. Compare three separate marginals with a simultaneous scan.
+**Four hundred and thirtieth decision, 30 December 2026.** [44I](OpticalStates/thirdpath.md) derives multinomial weights and common spacing using one additional multiport with joint phase response, and breaks the inference from one-port histograms.
+
+**Simplicity check after 44I.** One extra path removes the need to supply the average split, but extending the phase law to simultaneous changes is substantive. Conventional prediction remains shorter.
+
+**Next assignment, 44J.** Screen whether the characteristic phase rule itself follows from the geometry of wave histories and a reversible meter. Distinguish a coherent return amplitude, a classical average of phase rotations and a probability of an empty port. Start with one input, one arm phase and a bounded classical pointer, then construct a counterexample if the implication fails. Compare 33G, 35P and 43R before extending.
 
 ## Define what light could minimize
 
@@ -3144,6 +3149,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[44G · The hidden ambiguity in a phase return](OpticalStates/equalreturn.md)** At fixed total, smooth probabilities, phase calibration and a return depending only on the wave displacement imply whole units and binomial shares. A spurious zero requires a sharp turn.
 
 **[44H · One blank measured two ways](OpticalStates/sameblank.md)** Equating direct and reversed empty events fixes binomial phase labels without smoothness. A calibrated mean and one injective clock then fix equal action steps.
+
+**[44I · A third path fixes the size of the step](OpticalStates/thirdpath.md)** A two-port comparison and one additional multiport phase rule force equally spaced readings and their joint probabilities. Ordinary quantum mechanics gives the same answer.
 
 ## Decide what survives
 

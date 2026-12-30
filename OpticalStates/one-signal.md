@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 44H in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 44I in brief.
 
 [How much geometry does a 70/30 prediction need?](winding-and-selection.md) follows a test from a phase dial to a table of measured binary answers.
 
@@ -658,6 +658,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## One blank measured two ways
 
 [See the calculation](sameblank.md). The fastest oscillation compares the two extreme readings. Equating direct and reversed blanks fixes the clock labels. An average split then fixes the amounts.
+
+## A third path fixes the size of the step
+
+[See the calculation](thirdpath.md). Two paths fix the phase labels. A third path makes the size of each step the same. The clock rule itself is still an assumption.
 
 ## Take stock
 

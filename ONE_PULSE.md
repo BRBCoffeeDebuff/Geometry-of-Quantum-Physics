@@ -1693,6 +1693,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One blank measured two ways](OpticalStates/sameblank.md) · The fastest oscillation compares the two extreme readings. Equating direct and reversed blanks fixes the clock labels. An average split then fixes the amounts.
 
+## 350. A third path fixes the size of the step
+
+[A third path fixes the size of the step](OpticalStates/thirdpath.md) · Two paths fix the phase labels. A third path makes the size of each step the same. The clock rule itself is still an assumption.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

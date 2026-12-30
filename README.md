@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [One blank measured two ways](OpticalStates/sameblank.md) Equating direct and reversed empty events fixes binomial phase labels without smoothness. A calibrated mean and one injective clock then fix equal action steps.
+**Current finding** · [A third path fixes the size of the step](OpticalStates/thirdpath.md) A two-port comparison and one additional multiport phase rule force equally spaced readings and their joint probabilities. Ordinary quantum mechanics gives the same answer.
 
 [How much geometry does a 70/30 prediction need?](OpticalStates/winding-and-selection.md) connects phase winding, the two sides of a state sphere and the fourth setting that exposes a false probability law.
 
@@ -276,6 +276,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [44F · How much conservation does a splitter need?](OpticalStates/changing.md) | Conserving only the mean admits dependent division and even fractional amounts at equality. Uniform bounds of every moment order force whole readings. A bounded counterexample still defeats conditional allocation. |
 | [44G · Can an equal return after equal wave displacements replace the optimality assumption?](OpticalStates/equalreturn.md) | A calibrated characteristic phase, smooth probabilities and equal returns at equal wave displacements force a binomial split. A moving set of fractional readings evades weak continuity. |
 | [44H · Does identifying the return with the same empty-port event simplify the explanation?](OpticalStates/sameblank.md) | The fastest phase oscillation fixes the blank curve. A strictly increasing response and the mean wave split give a common unit without specifying a linear conversion or any smoothness. |
+| [44I · Can three paths remove the assumption about the mean?](OpticalStates/thirdpath.md) | A positive three-way splitter with joint phase consistency fixes equal action levels by conservation, without the mean assumption. Separate marginals fail. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
