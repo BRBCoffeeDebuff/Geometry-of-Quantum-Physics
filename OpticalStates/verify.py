@@ -260,7 +260,8 @@ def main():
                        "fewteeth.py", "fewteeth_plot.py",
                        "fourcopies.py", "fourcopies_plot.py",
                        "tilts.py", "tilts_plot.py",
-                       "twosizes.py", "twosizes_plot.py"):
+                       "twosizes.py", "twosizes_plot.py",
+                       "thirdbeam.py", "thirdbeam_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

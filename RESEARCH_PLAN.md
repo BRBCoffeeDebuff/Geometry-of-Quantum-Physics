@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 45D.** Screen the isolated event probability. For calibrated complex contributions with total absolute amplitude at most one, assume the chosen record depends only on their sum, with no absolute phase and no postselection. Test whether third differences on a perpendicular cancelling pair plus one path, and on three equal aligned paths, suffice to recover the entire squared law. Derive a uniform noisy bound or find the missing premise.
+**Current assignment — Note 45E.** Screen preclusion, decoherence functionals and optical cancellation. Drop the assumption that a detector only sees the resultant. Instead require zero selected events at exact cancellation, independent common phase, path-order two, consistent contributions and nonnegative rates within the passive budget. Does insensitivity to arbitrary dark additions follow? Count the path multiplicity and accessible amplitude domain. Look for finite-resource counterexamples.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 45C](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 45D](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 45C |
+| Criterion | Assessment after 45D |
 |---|---|
-| Proof | [Two merger families](OpticalStates/twosizes-proof.md) determine the interaction with a reference on a bounded disk. |
-| Simplicity | Linearity follows on the accessible disk by a phase projection and two strength comparisons. Raw rates involve further information. |
-| Measurable distinction | [Held-out collinear test](OpticalStates/twosizes-check.md) separates two calibrated event tables. |
+| Proof | [Two triple families](OpticalStates/thirdbeam-proof.md) force the calibrated squared law under a common resultant response. |
+| Simplicity | Cancellation produces a right triangle. Aligned tests extend the argument to full amplitude. Path-order tests alone can miss a different response. |
+| Measurable distinction | [One-excitation and coherent tests](OpticalStates/thirdbeam-check.md) differ despite identical endpoints in conventional quantum optics. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The measured contrast subtracts the probability of the beam on its own. The result cannot yet recover that term.
+**Current limit.** The assumption that the detector forgets the path decomposition is unproved. No individual action scale follows.
 
 ## Progress
 
@@ -521,8 +521,9 @@
 | [45A](OpticalStates/fourcopies.md) | Does the same time bound hold for a detector click? | Path blocking permits any integer harmonic. One ideal four-arm substitution selects the first but has no uniform tolerance guarantee. |
 | [45B](OpticalStates/tilts.md) | Can variable tilts give the replacement test a usable tolerance? | Yes for mean-square error with continuous random tilts. The worst extra harmonic is the fourth. Every finite menu can fail. |
 | [45C](OpticalStates/twosizes.md) | Can two paths determine how interference scales with strength? | Two families of equal-arm mergers force linear dependence on the complex contribution, with an RMS error bound on a passive disk. |
-| [45D](#from-a-wave-to-a-detector-record) | Can a path test recover the response to one beam on its own? | Next |
-| [45E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [45D](OpticalStates/thirdbeam.md) | Can a path test recover the response to one beam on its own? | Two triple families force an affine squared law if the resultant suffices. Seven triples constrain the halfway statistic. |
+| [45E](#from-a-wave-to-a-detector-record) | Can perfect darkness replace the assumption that only the total wave matters? | Next |
+| [45F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2190,7 +2191,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 45C.** Two paths plus a reference suffice. The result relocates the problem to what makes paths interchangeable and the probability of a single isolated beam.
 
-**Next assignment, 45D.** Screen the isolated event probability. For calibrated complex contributions with total absolute amplitude at most one, assume the chosen record depends only on their sum, with no absolute phase and no postselection. Test whether third differences on a perpendicular cancelling pair plus one path, and on three equal aligned paths, suffice to recover the entire squared law. Derive a uniform noisy bound or find the missing premise.
+**Four hundred and fifty-first decision, 30 December 2026.** [45D](OpticalStates/thirdbeam.md) derives the entire scalar response from two three-path families under resultant sufficiency and gives a finite consistency test.
+
+**Simplicity check after 45D.** A right triangle reduces the probability problem to addition, provided detector responses to different realizations of the same wave agree. That premise needs an independent test.
+
+**Next assignment, 45E.** Screen preclusion, decoherence functionals and optical cancellation. Drop the assumption that a detector only sees the resultant. Instead require zero selected events at exact cancellation, independent common phase, path-order two, consistent contributions and nonnegative rates within the passive budget. Does insensitivity to arbitrary dark additions follow? Count the path multiplicity and accessible amplitude domain. Look for finite-resource counterexamples.
 
 ## Define what light could minimize
 
@@ -3295,6 +3300,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[45B · Random tilts expose hidden oscillations](OpticalStates/tilts.md)** Continuous random choices protect average interference against arbitrarily high harmonics. Independent repeats avoid a false discrepancy from detection noise.
 
 **[45C · Two paths test both angle and strength](OpticalStates/twosizes.md)** Two merger checks force a signed projection for the interaction with a reference. A five-turn rule passes every fixed-radius check but fails aligned doubling.
+
+**[45D · Three paths and the response of one beam](OpticalStates/thirdbeam.md)** If the detector sees only the resultant, two blocking tests suffice to fix its full response. A steep continuous edge can defeat one family alone.
 
 ## Decide what survives
 

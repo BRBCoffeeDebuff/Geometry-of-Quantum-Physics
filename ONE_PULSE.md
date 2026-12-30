@@ -1777,6 +1777,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Two paths test both angle and strength](OpticalStates/twosizes.md) · Keep the arrows the same length while turning them, then keep them aligned while dimming them. Both tests matter.
 
+## 371. Three paths and the response of one beam
+
+[Three paths and the response of one beam](OpticalStates/thirdbeam.md) · Add two sideways arrows that cancel, then use three aligned arrows to test the whole range. The crucial assumption is what the detector forgets.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
