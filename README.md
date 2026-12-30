@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [One small clock instead of a trillion angles](OpticalStates/phasewitness.md) Adding a coherent switch removes the optical grid. Two shortest-arc comparisons bound amount and location, but near neighbors can almost cancel.
 
+[Can a clock check that light deposited a whole unit?](OpticalStates/what-a-clock-weighs.md) A known mean can suffice with calibrated control. A drive that borrows energy can fool the clock. [Replay Notes 46R–46Z](OpticalStates/README.md#replay).
+
 [What can returning light tell us about the inside of a detector?](OpticalStates/inside-the-meter.md) Two shortest arcs constrain where energy was held, even during motion. A complete brief exchange can still escape a finite-precision test. [Replay Notes 46I–46Q](OpticalStates/README.md#replay).
 
 [How much of a quantum state can a surface reveal?](OpticalStates/from-silence.md) A dim reference can separate pure states from arbitrary mixtures under quantum assumptions. The [finite phase test](OpticalStates/eightphases.md) shows what a few settings miss. [Replay Notes 46A–46H](OpticalStates/README.md#replay).
