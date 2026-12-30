@@ -2609,6 +2609,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One dark port and a path label](OpticalStates/pairprobe.md) · A random opposite turn and finite path calibration bound unwanted rotation types without a surface cost cap. A twelve-angle grid can miss order twelve entirely.
 
+## 579. One finite chord after mixing
+
+[One finite chord after mixing](OpticalStates/sixthturn.md) · A single sixth turn after random mixing separates the opposite pair even on three paths. A half turn can reverse the proposed minimum.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

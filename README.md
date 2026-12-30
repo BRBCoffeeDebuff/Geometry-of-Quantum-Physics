@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [One dark port and a path label](OpticalStates/pairprobe.md) A random opposite turn and finite path calibration bound unwanted rotation types without a surface cost cap. A twelve-angle grid can miss order twelve entirely.
+**Current finding** · [One finite chord after mixing](OpticalStates/sixthturn.md) A single sixth turn after random mixing separates the opposite pair even on three paths. A half turn can reverse the proposed minimum.
 
 [Can geometry explain why a single path carries one unit?](OpticalStates/what-marks-a-path.md) A reliable path mark and one budget for every mixer select one signed phase unit. Averaging costs instead can select a different wave. The physical action scale and the occurrence of a record are open. [Replay Notes 52O–52Z](OpticalStates/README.md#replay).
 
@@ -553,6 +553,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [53A · Can noisy path identification still select the wave?](OpticalStates/softmark.md) | The wave is stable under simultaneous small cost and calibration errors. A reader can nevertheless move a whole superposition to the wrong group as the array grows. |
 | [53B · Can finite phase controls make path accuracy independent of the array size?](OpticalStates/phaseguard.md) | Two independent phase plates give a linear bound on averaged output error independent of path count. The plates need only 2m+1 settings each. |
 | [53C · Can a bounded return reading replace the assumed energy ceiling?](OpticalStates/pairprobe.md) | A random opposite turn and finite path calibration bound unwanted rotation types without a surface cost cap. A twelve-angle grid can miss order twelve entirely. |
+| [53D · Can one fixed turn test the relative wave?](OpticalStates/sixthturn.md) | A single sixth turn after random mixing separates the opposite pair even on three paths. A half turn can reverse the proposed minimum. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

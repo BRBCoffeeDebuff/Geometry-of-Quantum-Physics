@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 53D.** Screen fixed opposite turns after random mixing, including high orders that alias individual angles.
+**Current assignment — Note 53E.** Screen whether the wave distance can constrain the reader without assuming a quantum measurement. Include ordinary distance contraction and a sharp counterexample.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 53C](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 53D](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Can geometry explain why a single path carries one unit?](OpticalStates/what-marks-a-path.md) A reliable path mark and one budget for every mixer select one signed phase unit. Averaging costs instead can select a different wave. The physical action scale and the occurrence of a record are open. [Replay Notes 52O–52Z](OpticalStates/README.md#replay).
 
@@ -50,14 +50,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 53C |
+| Criterion | Assessment after 53D |
 |---|---|
-| Proof | [Derivation](OpticalStates/pairprobe-proof.md) and boundary of validity. |
-| Simplicity | One bounded bit replaces an unbounded assumed cost for a relative conclusion. Coherent control and a calibrated mixer distribution remain assumptions. |
-| Measurable distinction | [Tests](OpticalStates/pairprobe-check.md) and [results](OpticalStates/pairprobe-data.csv). |
+| Proof | [Derivation](OpticalStates/sixthturn-proof.md) and boundary of validity. |
+| Simplicity | One mean chord can replace a surface budget for relative path selection. It still assumes a quantum reader and random orientation. |
+| Measurable distinction | [Tests](OpticalStates/sixthturn-check.md) and [results](OpticalStates/sixthturn-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The method leaves common twists, large absolute moments and the origin of the probability rule unresolved.
+**Current limit.** Common shifts and the dimensional unit of action remain invisible. A fixed turn on unrandomized paths can miss an entire high order.
 
 ## Progress
 
@@ -771,8 +771,9 @@
 | [53A](OpticalStates/softmark.md) | Can noisy path identification still select the wave? | The wave is stable under simultaneous small cost and calibration errors. A reader can nevertheless move a whole superposition to the wrong group as the array grows. |
 | [53B](OpticalStates/phaseguard.md) | Can finite phase controls make path accuracy independent of the array size? | Two independent phase plates give a linear bound on averaged output error independent of path count. The plates need only 2m+1 settings each. |
 | [53C](OpticalStates/pairprobe.md) | Can a bounded return reading replace the assumed energy ceiling? | A random opposite turn and finite path calibration bound unwanted rotation types without a surface cost cap. A twelve-angle grid can miss order twelve entirely. |
-| [53D](#from-a-wave-to-a-detector-record) | Can one fixed angle remove the need for a second orientation law? | Next |
-| [53E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [53D](OpticalStates/sixthturn.md) | Can one fixed turn test the relative wave? | A single sixth turn after random mixing separates the opposite pair even on three paths. A half turn can reverse the proposed minimum. |
+| [53E](#from-a-wave-to-a-detector-record) | How much of the probability rule was supplied by the reader assumption? | Next |
+| [53F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3296,7 +3297,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 53C.** One bounded bit replaces an unbounded assumed cost for a relative conclusion. Coherent control and a calibrated mixer distribution remain assumptions.
 
-**Next assignment, 53D.** Screen fixed opposite turns after random mixing, including high orders that alias individual angles.
+**Six hundred and fifty-ninth decision, 30 December 2026.** [53D](OpticalStates/sixthturn.md) proves a relative minimum from a bounded mean chord, leaving absolute order free.
+
+**Simplicity check after 53D.** One mean chord can replace a surface budget for relative path selection. It still assumes a quantum reader and random orientation.
+
+**Next assignment, 53E.** Screen whether the wave distance can constrain the reader without assuming a quantum measurement. Include ordinary distance contraction and a sharp counterexample.
 
 ## Define what light could minimize
 
@@ -4817,6 +4822,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[53B · A random phase at each end](OpticalStates/phaseguard.md)** Two independent phase plates give a linear bound on averaged output error independent of path count. The plates need only 2m+1 settings each.
 
 **[53C · One dark port and a path label](OpticalStates/pairprobe.md)** A random opposite turn and finite path calibration bound unwanted rotation types without a surface cost cap. A twelve-angle grid can miss order twelve entirely.
+
+**[53D · One finite chord after mixing](OpticalStates/sixthturn.md)** A single sixth turn after random mixing separates the opposite pair even on three paths. A half turn can reverse the proposed minimum.
 
 ## Decide what survives
 
