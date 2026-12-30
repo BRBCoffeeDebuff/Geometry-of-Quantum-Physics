@@ -2681,6 +2681,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A switch can run out and appear full again](OpticalStates/energywalk.md) · With four steps of storage either way, 12.16% of ideal 64-pulse trains cross a forbidden energy boundary. Final energy misses some excursions. The optimal wave comparison and tone comparison differ.
 
+## 597. The price of an unknown last pulse
+
+[The price of an unknown last pulse](OpticalStates/lastpulse.md) · One rule attains a sharp limiting fraction of the best wave fidelity. With four steps of slack in either direction the fraction is 98.2%, even as absolute fidelity vanishes.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
