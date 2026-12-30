@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 46E.** Test whether the missing difference event can recover a joint amplitude for several physical modes. Screen rank, phase tomography and partial-transpose criteria. Determine how many orientations must be checked and try a two-mode false state that imitates all separate mode counts.
+**Current assignment — Note 46F.** Screen the phase retrieval literature for a pure joint scan measured only at one total reference strength. Does the boundary fix the interior and how stable is that inference?
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 46D](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 46E](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Where the geometry of a light pulse works and where it breaks](OpticalStates/square-and-record.md) connects the monitor sensitivity to the minimum for light over time. Three matches show why this distance cannot describe every preparation. [Replay Notes 45R–45Z](OpticalStates/README.md#replay).
 
@@ -14,14 +14,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 46D |
+| Criterion | Assessment after 46E |
 |---|---|
-| Proof | [Selected odd arrays](OpticalStates/oddtaps-proof.md) enforce analytic regularity and exclude the false fractional zeros. |
-| Simplicity | The regularity proof needs fewer signs than a full counting law, but their experimental cost is high. |
-| Measurable distinction | [Three taps](OpticalStates/oddtaps-check.md) distinguish two conventional sources at a cost of millions of pairs in this design. No departure from quantum optics. |
+| Proof | [Joint quiet scans](OpticalStates/jointscan-proof.md) give one pure optical amplitude under the stated marginal and regularity rules. |
+| Simplicity | Exchange symmetry predicts the null directly. Its converse requires additional calibrated reference tests. |
+| Measurable distinction | [Stable and randomized phases](OpticalStates/jointscan-check.md) give 3.125% and 8.705% responses in one ideal design. Both are conventional predictions. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The result is conditional on calibrated joint probabilities and independent copies. The physical action unit and microscopic record formation remain open.
+**Current limit.** These tests establish neither a source-independent action unit nor the selection of an individual record.
 
 ## Progress
 
@@ -554,8 +554,9 @@
 | [46B](OpticalStates/emptyrow.md) | Does the return argument really need positivity for tests beyond the original waves? | A false table meets every single-wave positivity check. A family of two-copy probabilities replaces full positivity at a saturated return. |
 | [46C](OpticalStates/oneabsent.md) | Can one balanced mixer replace the growing family of optical comparisons? | An absent linear tap response forces the pure-state form of a smooth one-mode scan. Arbitrarily small slopes can hide strong mixing. |
 | [46D](OpticalStates/oddtaps.md) | Can instrument consistency supply the missing smoothness of the wave comparison? | A sparse family of odd tap signs forces analytic scans through a Fourier tail bound. Finite accuracy limits this inference. |
-| [46E](#from-a-wave-to-a-detector-record) | What must be mixed to recover one joint state from several one-mode pictures? | Next |
-| [46F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [46E](OpticalStates/jointscan.md) | What must be mixed to recover one joint state from several one-mode pictures? | Separate counts miss the reversal of one path. Consistency with a fixed network and a missing slope forces a pure joint amplitude under the scan rules. |
+| [46F](#from-a-wave-to-a-detector-record) | Can one shell of fixed brightness determine the joint state? | Next |
+| [46G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2334,7 +2335,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 46D.** Smoothness need not be postulated, but asking for calibrated arrays of arbitrarily high order costs more than using the quantum count model. Keep the bound as a conditional consistency result.
 
-**Next assignment, 46E.** Test whether the missing difference event can recover a joint amplitude for several physical modes. Screen rank, phase tomography and partial-transpose criteria. Determine how many orientations must be checked and try a two-mode false state that imitates all separate mode counts.
+**Four hundred and seventy-eighth decision, 30 December 2026.** [46E](OpticalStates/jointscan.md) recovers the joint pure-state form and quantifies a phase reversal that demands a negative event probability.
+
+**Simplicity check after 46E.** A single missing event constrains all modes if mixed directions and a continuum of reference settings have consistent probabilities.
+
+**Next assignment, 46F.** Screen the phase retrieval literature for a pure joint scan measured only at one total reference strength. Does the boundary fix the interior and how stable is that inference?
 
 ## Define what light could minimize
 
@@ -3493,6 +3498,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[46C · What one missing count tells us](OpticalStates/oneabsent.md)** A fixed splitter, a quiet arm and a weak tap connect a smooth probability scan to a pure optical amplitude. A random sign on bright waves defeats the approximate converse.
 
 **[46D · A dark spot under the microscope](OpticalStates/oddtaps.md)** Some radial pictures pass the local equation but require negative probabilities when a small fraction of light is shared among enough counters.
+
+**[46E · One amplitude for several paths](OpticalStates/jointscan.md)** Mixing four samples resolves the relative sense of two phase dials. Separate counts alone can miss a phase reversal.
 
 ## Decide what survives
 
