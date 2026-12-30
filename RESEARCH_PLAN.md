@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 50U.** Screen a calibrated finite experiment with displaced on/off detectors.
+**Current assignment — Note 50V.** Screen a common phase reference billed to each launch.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 50T](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 50U](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What two chords can tell us about quantum physics](OpticalStates/what-two-chords-test.md) gives a geometric test for one common device. It also shows where planar probabilities exceed the quantum limit and what a time boundary must retain. [Replay Notes 50A–50Q](OpticalStates/README.md#replay).
 
@@ -40,14 +40,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 50T |
+| Criterion | Assessment after 50U |
 |---|---|
-| Proof | [Derivation](OpticalStates/areacost-proof.md) and boundary of validity. |
-| Simplicity | One extra signed integral classifies the plane under passive optics. The optimum still uses coherent-state quantum mechanics. |
-| Measurable distinction | [Tests](OpticalStates/areacost-check.md) and [results](OpticalStates/areacost-data.csv). |
+| Proof | [Derivation](OpticalStates/areatest-proof.md) and boundary of validity. |
+| Simplicity | Displaced counting has an elementary Poisson forecast. Certifying the inputs is much harder. |
+| Measurable distinction | [Tests](OpticalStates/areatest-check.md) and [results](OpticalStates/areatest-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The pairwise data exclude probes external to this plane. No reference energy is charged yet.
+**Current limit.** Conditional power assumes the specified ranges, side-channel exclusion and stability. No apparatus has been tested.
 
 ## Progress
 
@@ -700,8 +700,9 @@
 | [50R](OpticalStates/maskwave.md) | Does the minimum assigned to a light history enforce the crossing rule? | Identical minimum distances and individual readings allow two joint laws on opposite sides of the qubit bound. |
 | [50S](OpticalStates/pulsebits.md) | How well can one coherent pulse answer a question asked late? | Above 0.753859 mean received photons the optimal late receiver matches early binary accuracy for the four specified phases. |
 | [50T](OpticalStates/areacost.md) | Can isometric temporal signals have different optimal late scores? | Two coherent families preserve the whole real metric plane. At 0.1 mean photons a displaced two-path receiver beats the one-path quantum limit by 2.94 percentage points. |
-| [50U](#from-a-wave-to-a-detector-record) | Can ordinary loss and calibration hide this gap? | Next |
-| [50V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [50U](OpticalStates/areatest.md) | Can two ordinary counters resolve the area effect? | A 40,000-launch design needs at least 29,254 correct signs. One sufficient source calibration costs over seven million additional launches. |
+| [50V](#from-a-wave-to-a-detector-record) | Does the compatibility threshold survive when reference light is finite? | Next |
+| [50W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2974,7 +2975,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 50T.** One extra signed integral classifies the plane under passive optics. The optimum still uses coherent-state quantum mechanics.
 
-**Next assignment, 50U.** Screen a calibrated finite experiment with displaced on/off detectors.
+**Five hundred and ninety-eighth decision, 30 December 2026.** [50U](OpticalStates/areatest.md) prices a one-sided test against the accepted single-mode quantum limit.
+
+**Simplicity check after 50U.** Displaced counting has an elementary Poisson forecast. Certifying the inputs is much harder.
+
+**Next assignment, 50V.** Screen a common phase reference billed to each launch.
 
 ## Define what light could minimize
 
@@ -4373,6 +4378,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[50S · Two questions for one pulse](OpticalStates/pulsebits.md)** Above 0.753859 mean received photons the optimal late receiver matches early binary accuracy for the four specified phases.
 
 **[50T · A square with signed area](OpticalStates/areacost.md)** Two coherent families preserve the whole real metric plane. At 0.1 mean photons a displaced two-path receiver beats the one-path quantum limit by 2.94 percentage points.
+
+**[50U · A conditional laboratory test](OpticalStates/areatest.md)** A 40,000-launch design needs at least 29,254 correct signs. One sufficient source calibration costs over seven million additional launches.
 
 ## Decide what survives
 

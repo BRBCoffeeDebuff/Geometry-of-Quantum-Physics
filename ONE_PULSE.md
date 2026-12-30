@@ -2365,6 +2365,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A square with signed area](OpticalStates/areacost.md) · Two coherent families preserve the whole real metric plane. At 0.1 mean photons a displaced two-path receiver beats the one-path quantum limit by 2.94 percentage points.
 
+## 518. A conditional laboratory test
+
+[A conditional laboratory test](OpticalStates/areatest.md) · A 40,000-launch design needs at least 29,254 correct signs. One sufficient source calibration costs over seven million additional launches.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
