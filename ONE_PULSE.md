@@ -2361,6 +2361,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Two questions for one pulse](OpticalStates/pulsebits.md) · Above 0.753859 mean received photons the optimal late receiver matches early binary accuracy for the four specified phases.
 
+## 517. A square with signed area
+
+[A square with signed area](OpticalStates/areacost.md) · Two coherent families preserve the whole real metric plane. At 0.1 mean photons a displaced two-path receiver beats the one-path quantum limit by 2.94 percentage points.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

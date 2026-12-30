@@ -406,7 +406,8 @@ def main():
                        "crossing.py", "crossing_plot.py",
                        "crossingtrial.py", "crossingtrial_plot.py",
                        "maskwave.py", "maskwave_plot.py",
-                       "pulsebits.py", "pulsebits_plot.py"):
+                       "pulsebits.py", "pulsebits_plot.py",
+                       "areacost.py", "areacost_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

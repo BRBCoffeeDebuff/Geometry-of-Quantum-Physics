@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Two questions for one pulse](OpticalStates/pulsebits.md) Above 0.753859 mean received photons the optimal late receiver matches early binary accuracy for the four specified phases.
+**Current finding** · [A square with signed area](OpticalStates/areacost.md) Two coherent families preserve the whole real metric plane. At 0.1 mean photons a displaced two-path receiver beats the one-path quantum limit by 2.94 percentage points.
 
 [What two chords can tell us about quantum physics](OpticalStates/what-two-chords-test.md) gives a geometric test for one common device. It also shows where planar probabilities exceed the quantum limit and what a time boundary must retain. [Replay Notes 50A–50Q](OpticalStates/README.md#replay).
 
@@ -481,6 +481,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [50Q · Can the missing correlation be tested using only measured signs?](OpticalStates/crossingtrial.md) | A registered score with four preparations and two local axes separates the mathematical alternative by 0.3073 percentage points before errors. |
 | [50R · Does the minimum assigned to a light history enforce the crossing rule?](OpticalStates/maskwave.md) | Identical minimum distances and individual readings allow two joint laws on opposite sides of the qubit bound. |
 | [50S · How well can one coherent pulse answer a question asked late?](OpticalStates/pulsebits.md) | Above 0.753859 mean received photons the optimal late receiver matches early binary accuracy for the four specified phases. |
+| [50T · Can isometric temporal signals have different optimal late scores?](OpticalStates/areacost.md) | Two coherent families preserve the whole real metric plane. At 0.1 mean photons a displaced two-path receiver beats the one-path quantum limit by 2.94 percentage points. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

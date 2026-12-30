@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 50T.** Screen a two-mode realization with the same distance between every pair of wave histories and a different phase area. Test whether the sign scores change at fixed action and whether coherent pulses give a realizable comparison.
+**Current assignment — Note 50U.** Screen a calibrated finite experiment with displaced on/off detectors.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 50S](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 50T](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What two chords can tell us about quantum physics](OpticalStates/what-two-chords-test.md) gives a geometric test for one common device. It also shows where planar probabilities exceed the quantum limit and what a time boundary must retain. [Replay Notes 50A–50Q](OpticalStates/README.md#replay).
 
@@ -40,14 +40,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 50S |
+| Criterion | Assessment after 50T |
 |---|---|
-| Proof | [Derivation](OpticalStates/pulsebits-proof.md) and boundary of validity. |
-| Simplicity | One scalar product and four residue masses determine the ideal score. The reference and the coherent source law are assumptions. |
-| Measurable distinction | [Tests](OpticalStates/pulsebits-check.md) and [results](OpticalStates/pulsebits-data.csv). |
+| Proof | [Derivation](OpticalStates/areacost-proof.md) and boundary of validity. |
+| Simplicity | One extra signed integral classifies the plane under passive optics. The optimum still uses coherent-state quantum mechanics. |
+| Measurable distinction | [Tests](OpticalStates/areacost-check.md) and [results](OpticalStates/areacost-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The intensity is a receiver crossover, with no universal action spacing.
+**Current limit.** The pairwise data exclude probes external to this plane. No reference energy is charged yet.
 
 ## Progress
 
@@ -699,8 +699,9 @@
 | [50Q](OpticalStates/crossingtrial.md) | Can the missing correlation be tested using only measured signs? | A registered score with four preparations and two local axes separates the mathematical alternative by 0.3073 percentage points before errors. |
 | [50R](OpticalStates/maskwave.md) | Does the minimum assigned to a light history enforce the crossing rule? | Identical minimum distances and individual readings allow two joint laws on opposite sides of the qubit bound. |
 | [50S](OpticalStates/pulsebits.md) | How well can one coherent pulse answer a question asked late? | Above 0.753859 mean received photons the optimal late receiver matches early binary accuracy for the four specified phases. |
-| [50T](#from-a-wave-to-a-detector-record) | Can optical preparations at identical boundary distances require different late receivers? | Next |
-| [50U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [50T](OpticalStates/areacost.md) | Can isometric temporal signals have different optimal late scores? | Two coherent families preserve the whole real metric plane. At 0.1 mean photons a displaced two-path receiver beats the one-path quantum limit by 2.94 percentage points. |
+| [50U](#from-a-wave-to-a-detector-record) | Can ordinary loss and calibration hide this gap? | Next |
+| [50V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2969,7 +2970,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 50S.** One scalar product and four residue masses determine the ideal score. The reference and the coherent source law are assumptions.
 
-**Next assignment, 50T.** Screen a two-mode realization with the same distance between every pair of wave histories and a different phase area. Test whether the sign scores change at fixed action and whether coherent pulses give a realizable comparison.
+**Five hundred and ninety-seventh decision, 30 December 2026.** [50T](OpticalStates/areacost.md) separates the signed time integral from all pairwise match minima on a signal plane.
+
+**Simplicity check after 50T.** One extra signed integral classifies the plane under passive optics. The optimum still uses coherent-state quantum mechanics.
+
+**Next assignment, 50U.** Screen a calibrated finite experiment with displaced on/off detectors.
 
 ## Define what light could minimize
 
@@ -4366,6 +4371,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[50R · One harmonic, two readers](OpticalStates/maskwave.md)** Identical minimum distances and individual readings allow two joint laws on opposite sides of the qubit bound.
 
 **[50S · Two questions for one pulse](OpticalStates/pulsebits.md)** Above 0.753859 mean received photons the optimal late receiver matches early binary accuracy for the four specified phases.
+
+**[50T · A square with signed area](OpticalStates/areacost.md)** Two coherent families preserve the whole real metric plane. At 0.1 mean photons a displaced two-path receiver beats the one-path quantum limit by 2.94 percentage points.
 
 ## Decide what survives
 
