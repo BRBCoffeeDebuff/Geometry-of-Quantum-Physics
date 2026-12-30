@@ -2149,6 +2149,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A complete clock at one exit can be fooled](OpticalStates/fullclock.md) · The two beams can each give the same arrival records for two sources, yet their joint totals differ.
 
+## 464. The faintest wave sets the price
+
+[The faintest wave sets the price](OpticalStates/darkmode.md) · At a fixed exit the faintest wave costs just what the smoothest wave loses. Equalizing transmission recovers information at a steep precision cost.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A complete clock at one exit can be fooled](OpticalStates/fullclock.md) With two unobserved polarizations different incoming number laws match every one-exit arrival probability. Recording both exits on the same launch separates them.
+**Current finding** · [The faintest wave sets the price](OpticalStates/darkmode.md) The weakest direction gives an exact worst-case experiment. Uniform attenuation leaves the two test sources much too close at the stated precision.
 
 [From a shortest wave to a single count](OpticalStates/from-a-push-to-a-count.md) connects the minimum over time, a finite energy store and two sources that agree on every timestamp at either exit. [Replay Notes 48G–48R](OpticalStates/README.md#replay).
 
@@ -416,6 +416,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [48P · Can timestamps reveal a hidden pair?](OpticalStates/paritytime.md) | Keeping odd and even arrivals separate reveals two incident number moments at one exit. Four sign patterns work for every pulse length. |
 | [48Q · Where do two time groups first lose number information?](OpticalStates/parityfour.md) | Odd and even counts recover the third moment. At four photons the entire two-group histogram can hide different incident number laws for every phase. |
 | [48R · Does a complete arrival record restore number information when internal states are hidden?](OpticalStates/fullclock.md) | Two unresolved polarizations suffice to make every timestamp distribution at either exit identical for sources with different single probabilities. Access to both exits on each launch separates them. |
+| [48S · Can coherent access to one boundary recover what every timestamp misses?](OpticalStates/darkmode.md) | Sorting the wave and equalizing its transmitted modes recovers the incident number distribution in principle. The faintest direction sets the worst-case price. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

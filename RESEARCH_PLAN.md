@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 48S.** Return to holography and the minimum over light histories. Screen coherent recovery from a restricted boundary. Can a passive recombination of times at the same exit restore the number law with unknown internal states? Compare a uniform attenuating inverse, the one-tick minimum cost, finite precision and the need for a second physical aperture.
+**Current assignment — Note 48T.** Screen direct interference between outgoing times. For the two specific 48R sources, find the least additional coherent control at one exit that separates the preparations. Compare a single dark output, a short delay, joint counting and the uniform inverse under identical errors.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 48R](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 48S](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [From a shortest wave to a single count](OpticalStates/from-a-push-to-a-count.md) connects the minimum over time, a finite energy store and two sources that agree on every timestamp at either exit. [Replay Notes 48G–48R](OpticalStates/README.md#replay).
 
@@ -28,14 +28,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 48R |
+| Criterion | Assessment after 48S |
 |---|---|
-| Proof | [Complete timing](OpticalStates/fullclock-proof.md) at either exit fails to determine input number weights for two polarization mixtures even with arbitrary phase control. |
-| Simplicity | A pair of polarizations lets exchanges hide a difference on every clock record of one beam. |
-| Measurable distinction | [Combined counts](OpticalStates/fullclock-check.md) give 6.852% versus 15.6% singles at 90% efficiency. |
+| Proof | [Coherent recovery](OpticalStates/darkmode-proof.md) gives the exact minimax decision risk for arbitrary input states at one fixed passive boundary. |
+| Simplicity | A sign reversal turns the best wave into the worst. This connects a geometric minimum and a statistical loss. |
+| Measurable distinction | [Calibration check](OpticalStates/darkmode-check.md) gives a .00004024 difference between the single rates, below the .001 bias allowance. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** One port counted in time is a restricted boundary. Full coherent access and the origin of unit action are separate questions.
+**Current limit.** The theory assumes iid preparations, coherent access and known transfer. Alternative settings can change the bound.
 
 ## Progress
 
@@ -634,8 +634,9 @@
 | [48P](OpticalStates/paritytime.md) | Can timestamps reveal a hidden pair? | Keeping odd and even arrivals separate reveals two incident number moments at one exit. Four sign patterns work for every pulse length. |
 | [48Q](OpticalStates/parityfour.md) | Where do two time groups first lose number information? | Odd and even counts recover the third moment. At four photons the entire two-group histogram can hide different incident number laws for every phase. |
 | [48R](OpticalStates/fullclock.md) | Does a complete arrival record restore number information when internal states are hidden? | Two unresolved polarizations suffice to make every timestamp distribution at either exit identical for sources with different single probabilities. Access to both exits on each launch separates them. |
-| [48S](#from-a-wave-to-a-detector-record) | Can coherent access to one boundary recover what every timestamp misses? | Next |
-| [48T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [48S](OpticalStates/darkmode.md) | Can coherent access to one boundary recover what every timestamp misses? | Sorting the wave and equalizing its transmitted modes recovers the incident number distribution in principle. The faintest direction sets the worst-case price. |
+| [48T](#from-a-wave-to-a-detector-record) | Can a short optical delay replace a full coherent inverse? | Next |
+| [48U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2685,7 +2686,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 48R.** The quartic identity survives all four independent time variables when two polarizations supply the exchange terms. A joint total is simpler with access to both exits.
 
-**Next assignment, 48S.** Return to holography and the minimum over light histories. Screen coherent recovery from a restricted boundary. Can a passive recombination of times at the same exit restore the number law with unknown internal states? Compare a uniform attenuating inverse, the one-tick minimum cost, finite precision and the need for a second physical aperture.
+**Five hundred and forty-fourth decision, 30 December 2026.** [48S](OpticalStates/darkmode.md) reduces the worst-case decision problem at a fixed coherent boundary to thinning at the smallest transmission and retains a failed laboratory comparison.
+
+**Simplicity check after 48S.** The minimum over time sets the cost of a universal recovery at a fixed exit. Perfect knowledge of a distribution is weaker than good finite precision.
+
+**Next assignment, 48T.** Screen direct interference between outgoing times. For the two specific 48R sources, find the least additional coherent control at one exit that separates the preparations. Compare a single dark output, a short delay, joint counting and the uniform inverse under identical errors.
 
 ## Define what light could minimize
 
@@ -3976,6 +3981,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[48Q · Where the fourth photon hides](OpticalStates/parityfour.md)** Three photons allow recovery. With four and one shared internal state, arbitrarily many phase scans can miss a 21.82 percentage point difference in single probability.
 
 **[48R · A complete clock at one exit can be fooled](OpticalStates/fullclock.md)** With two unobserved polarizations different incoming number laws match every one-exit arrival probability. Recording both exits on the same launch separates them.
+
+**[48S · The faintest wave sets the price](OpticalStates/darkmode.md)** The weakest direction gives an exact worst-case experiment. Uniform attenuation leaves the two test sources much too close at the stated precision.
 
 ## Decide what survives
 
