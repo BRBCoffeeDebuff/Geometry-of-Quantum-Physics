@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 43I.** Screen whether the measured interaction strength is a sectional curvature of an operational space of frames. Distinguish a local metric construction from state-space distance, a global group and the actual transport of light. Test which further information finite loops require.
+**Current assignment — Note 43J.** Screen and compute the intrinsic projective curvature of preparations made with one fixed pulse shape and two control amplitudes. Compare their metric to the internal group, test shape dependence, and identify which overlap records would estimate it.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 43H](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 43I](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 43H |
+| Criterion | Assessment after 43I |
 |---|---|
-| Proof | [Frequency argument](OpticalStates/lowbands-proof.md) removes the extra energy assumption and recovers an invariant metric on the internal directions. |
-| Simplicity | Mutual locality excludes a hidden constant. Each direction can be tested with the original one-component premise. |
-| Measurable distinction | [Separated readings](OpticalStates/separated-check.md) and [order tests](OpticalStates/twodrives-check.md) probe the same algebra. Standard quantum models realize the alternatives. |
+| Proof | [Internal group calculation](OpticalStates/framecurve-proof.md) gives curvature from two-window data under the line assumptions. |
+| Simplicity | The transformation metric is calibrated by the variance of one probe. Finite rotations still depend on higher information. |
+| Measurable distinction | [Matched test](OpticalStates/framecurve-check.md) predicts blank rates 1 and .798545. Conventional spin rotations suffice. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The internal directions follow conditionally from local quantum fields. The choice of physical interaction and the action unit remain open.
+**Current limit.** The internal group curvature describes controls. State preparation and spacetime require separate arguments.
 
 ## Progress
 
@@ -474,8 +474,9 @@
 | [43F](OpticalStates/repeatline.md) | How large can the mixed response be? | A repeated circular excitation gives a sharp bound. Every intermediate strength occurs. Maximal strength excludes repetition for one special profile. |
 | [43G](OpticalStates/maxpair.md) | Does maximal response determine the whole current algebra? | Yes with the energy budget through four insertions. At lesser strength identical fourth moments can conceal different sixth moments. |
 | [43H](OpticalStates/lowbands.md) | Can the extra energy assumption be removed? | Yes. Individual current relations and mutual locality control every finite sequence, including soft frequencies. The internal brackets have an invariant metric. |
-| [43I](#from-a-wave-to-a-detector-record) | Can a measured interaction determine a curvature? | Next |
-| [43J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [43I](OpticalStates/framecurve.md) | Can a measured interaction determine a curvature? | Yes for the group of internal transformations in a specified metric. Two devices with this same curvature have unequal finite returns. |
+| [43J](#from-a-wave-to-a-detector-record) | What curvature do the prepared states have? | Next |
+| [43K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1949,7 +1950,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 43H.** The same premises used on each component suffice for the endpoint theorem. The internal algebra is derived but its choice is undetermined.
 
-**Next assignment, 43I.** Screen whether the measured interaction strength is a sectional curvature of an operational space of frames. Distinguish a local metric construction from state-space distance, a global group and the actual transport of light. Test which further information finite loops require.
+**Four hundred and fourth decision, 30 December 2026.** [43I](OpticalStates/framecurve.md) identifies the calibrated internal group curvature and disproves a finite-return inference.
+
+**Simplicity check after 43I.** The usual bracket formula describes internal triangles. A fixed pulse does not implement the whole group.
+
+**Next assignment, 43J.** Screen and compute the intrinsic projective curvature of preparations made with one fixed pulse shape and two control amplitudes. Compare their metric to the internal group, test shape dependence, and identify which overlap records would estimate it.
 
 ## Define what light could minimize
 
@@ -2960,6 +2965,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[43G · At the ceiling the two controls force a third](OpticalStates/maxpair.md)** At maximal coupling the two fields generate a spin current under the four-insertion budget. Two models below it match fourth moments and split at sixth order.
 
 **[43H · Every fixed sequence follows from the separate currents](OpticalStates/lowbands.md)** Positive energy and mutual locality extend single-component bounds to every fixed finite word. The stronger premise in 43G is unnecessary.
+
+**[43I · A curvature assigned to two controls](OpticalStates/framecurve.md)** The measured mixed coefficient determines curvature in the internal group. Equal values give blank probabilities of 1 and .798545 at a finite rotation.
 
 ## Decide what survives
 

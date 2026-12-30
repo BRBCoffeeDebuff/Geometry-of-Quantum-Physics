@@ -1589,6 +1589,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Every fixed sequence follows from the separate currents](OpticalStates/lowbands.md) · A pulse reaches an energy floor after finitely many downward steps in any band away from zero. Summability and mutual locality recover the low frequencies and bound any fixed number of operations.
 
+## 324. A curvature assigned to two controls
+
+[A curvature assigned to two controls](OpticalStates/framecurve.md) · Two models agree on the geometry of small triangles. A large rotation distinguishes them. The space of transformations differs from the space of observable states.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
