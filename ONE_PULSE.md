@@ -2629,6 +2629,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Two changes that simply add](OpticalStates/disjoint.md) · Two disjoint quarter turns give a sharp bound on everything beyond a single signed wave and a scalar. Orthogonal calibration includes the scalar in the same bound.
 
+## 584. The detector left alone
+
+[The detector left alone](OpticalStates/isolatedport.md) · A known Gleason argument extends to ordered outputs with fixed biases. Two calibration settings give a sharp square-root error bound under exact isolation.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
