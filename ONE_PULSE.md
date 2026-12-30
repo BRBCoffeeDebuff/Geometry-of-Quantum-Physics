@@ -1665,6 +1665,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [What changes if the arrows have to fit together](OpticalStates/commonrate.md) · One common arrow assignment for every setting makes a much stronger prediction than separate drawings for small groups of tests.
 
+## 343. How fast can a match turn into a miss?
+
+[How fast can a match turn into a miss?](OpticalStates/localangle.md) · The trip from perfect yes to perfect no must use the entire available angle. A continuous deformation can hide motion on a set of zero area.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
