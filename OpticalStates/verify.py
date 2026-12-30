@@ -441,7 +441,8 @@ def main():
                        "halfturn.py", "halfturn_plot.py",
                        "sixclock.py", "sixclock_plot.py",
                        "clockfuel.py", "clockfuel_plot.py",
-                       "insideclock.py", "insideclock_plot.py"):
+                       "insideclock.py", "insideclock_plot.py",
+                       "weighclock.py", "weighclock_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

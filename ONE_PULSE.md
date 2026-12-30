@@ -2501,6 +2501,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A clock between two waves](OpticalStates/insideclock.md) · A coherent pair at fixed total two reaches the ideal six-phase score. The same separate order distributions permit chance performance.
 
+## 552. A finite window on the incoming amount
+
+[A finite window on the incoming amount](OpticalStates/weighclock.md) · A sharp error bound certifies weight in an energy interval. At any nonzero tolerance a source with no atom at two can approach the ideal.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
