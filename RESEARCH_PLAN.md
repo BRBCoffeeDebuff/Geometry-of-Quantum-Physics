@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 52D.** Screen whether passive optics can both realize the ideal switch and route the entire pair to one port.
+**Current assignment — Note 52E.** Screen a score which counts a success only when one physical exit receives both quanta and gives the correct phase answer.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 52C](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 52D](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [When does a clock select a ladder of energies?](OpticalStates/what-time-selects.md) A periodic question selects efficient frequencies, even on a continuous spectrum. Two clocks with the same readings can still have different full-wave returns. A six-phase experiment tests what one earlier measurement can tell us. [Replay Notes 51L–51Z](OpticalStates/README.md#replay).
 
@@ -46,14 +46,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 52C |
+| Criterion | Assessment after 52D |
 |---|---|
-| Proof | [Derivation](OpticalStates/weighclock-proof.md) and boundary of validity. |
-| Simplicity | Four bins suffice even with arbitrarily high or continuous reference orders. |
-| Measurable distinction | [Tests](OpticalStates/weighclock-check.md) and [results](OpticalStates/weighclock-data.csv). |
+| Proof | [Derivation](OpticalStates/pairmixer-proof.md) and boundary of validity. |
+| Simplicity | The geometry of three input patterns gives a passive limit independent of the number of outputs. |
+| Measurable distinction | [Tests](OpticalStates/pairmixer-check.md) and [results](OpticalStates/pairmixer-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** An incoming order is not a deposited action. The monitor and signal orders require calibration.
+**Current limit.** The passive error bound is conservative. Two photons and the frequency-to-energy conversion were stipulated.
 
 ## Progress
 
@@ -741,8 +741,9 @@
 | [52A](OpticalStates/clockfuel.md) | How much reference does a conserving six-phase measurement need? | The two gains both scale by the reference coherence between neighboring orders. Six consecutive levels can beat a common reading with a free reference. |
 | [52B](OpticalStates/insideclock.md) | Can an internal reference replace a separate phase standard? | A coherent pair at fixed total two reaches the ideal six-phase score. The same separate order distributions permit chance performance. |
 | [52C](OpticalStates/weighclock.md) | Can a phase decision certify a definite amount on individual runs? | A sharp error bound certifies weight in an energy interval. At any nonzero tolerance a source with no atom at two can approach the ideal. |
-| [52D](#from-a-wave-to-a-detector-record) | Can passive optics read the best internal clock and deliver a whole pair? | Next |
-| [52E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [52D](OpticalStates/pairmixer.md) | Can passive optics read the best internal clock and deliver a whole pair? | Two number-conserving receivers agree on every phase report and disagree on every energy pattern. A fixed passive network cannot attain the ideal phase score. |
+| [52E](#from-a-wave-to-a-detector-record) | How often can passive routing make one whole correct payment? | Next |
+| [52F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3160,7 +3161,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 52C.** Four bins suffice even with arbitrarily high or continuous reference orders.
 
-**Next assignment, 52D.** Screen whether passive optics can both realize the ideal switch and route the entire pair to one port.
+**Six hundred and thirty-third decision, 30 December 2026.** [52D](OpticalStates/pairmixer.md) separates the ability to read the phase from the ability to concentrate the payment in one exit.
+
+**Simplicity check after 52D.** The geometry of three input patterns gives a passive limit independent of the number of outputs.
+
+**Next assignment, 52E.** Screen a score which counts a success only when one physical exit receives both quanta and gives the correct phase answer.
 
 ## Define what light could minimize
 
@@ -4629,6 +4634,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[52B · A clock between two waves](OpticalStates/insideclock.md)** A coherent pair at fixed total two reaches the ideal six-phase score. The same separate order distributions permit chance performance.
 
 **[52C · A finite window on the incoming amount](OpticalStates/weighclock.md)** A sharp error bound certifies weight in an energy interval. At any nonzero tolerance a source with no atom at two can approach the ideal.
+
+**[52D · One report and two opposite energy patterns](OpticalStates/pairmixer.md)** Two number-conserving receivers agree on every phase report and disagree on every energy pattern. A fixed passive network cannot attain the ideal phase score.
 
 ## Decide what survives
 

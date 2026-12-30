@@ -2505,6 +2505,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A finite window on the incoming amount](OpticalStates/weighclock.md) · A sharp error bound certifies weight in an energy interval. At any nonzero tolerance a source with no atom at two can approach the ideal.
 
+## 553. One report and two opposite energy patterns
+
+[One report and two opposite energy patterns](OpticalStates/pairmixer.md) · Two number-conserving receivers agree on every phase report and disagree on every energy pattern. A fixed passive network cannot attain the ideal phase score.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
