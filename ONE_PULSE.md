@@ -1673,6 +1673,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Measure small turns before taking a derivative](OpticalStates/arcmean.md) · Averaging finite turns before shrinking them can expose motion hidden on a set of zero area. Any finite set of spacings can still be fooled.
 
+## 345. Two midpoint comparisons predict one unmeasured rate
+
+[Two midpoint comparisons predict one unmeasured rate](OpticalStates/halfturns.md) · The two halves of a turn can bound an unmeasured probability. A rule that changes only obtuse angles fools the randomized calibration if triangles fail.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

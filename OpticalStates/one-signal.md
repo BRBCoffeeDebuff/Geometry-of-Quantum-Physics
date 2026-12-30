@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 44C in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 44D in brief.
 
 [How much geometry does a 70/30 prediction need?](winding-and-selection.md) follows a test from a phase dial to a table of measured binary answers.
 
@@ -638,6 +638,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## Measure small turns before taking a derivative
 
 [See the calculation](arcmean.md). Averaging finite turns before shrinking them can expose motion hidden on a set of zero area. Any finite set of spacings can still be fooled.
+
+## Two midpoint comparisons predict one unmeasured rate
+
+[See the calculation](halfturns.md). The two halves of a turn can bound an unmeasured probability. A rule that changes only obtuse angles fools the randomized calibration if triangles fail.
 
 ## Take stock
 

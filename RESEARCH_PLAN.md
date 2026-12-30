@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 44D.** Screen whether unequal steps with calibrated weights along a semicircle give an independent bound on a held-out probability. Target 70/30 without directly testing it. Check error and alternate geometric tables before interpreting any minimum as physical.
+**Current assignment — Note 44E.** Screen whether statistical speed and relative phase fluctuation budgets on one continuous change of a passive splitter can force the unit and destination of arbitrary nonnegative deposits. Compare 35M–P, known binomial families and loss metrology. Vary the assumption about total action without assuming a count lattice.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 44C](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 44D](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 44C |
+| Criterion | Assessment after 44D |
 |---|---|
-| Proof | [Finite arc bounds](OpticalStates/arcmean-proof.md) control probability errors from a sequence of average small displacements. No differentiability assumption is needed. |
-| Simplicity | This removes the need for pointwise sensitivity calibration. It still requires saturation in a limit. |
-| Measurable distinction | [Parity comparison](OpticalStates/arcmean-check.md) predicts 6.70% versus 17.52% misses at 30°. The two responses are conventional. |
+| Proof | [Two midpoint bounds](OpticalStates/halfturns-proof.md) predict a held-out probability under angular triangles. The minimum randomized miss rate is 12.5%. |
+| Simplicity | The construction needs only two angle calibrations for a rotational mean. The geometric compatibility assumption still covers the target. |
+| Measurable distinction | [Prospective comparison](OpticalStates/halfturns-check.md) against a localized 80% alternative needs 1,141,000 calibration trials at the selected precision. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The mean law requires a minimum and perfect opposition. Individual records and a physical action scale remain open.
+**Current limit.** Angular consistency is a physical premise. These rates alone say nothing about the unit of action.
 
 ## Progress
 
@@ -495,8 +495,9 @@
 | [44A](OpticalStates/commonrate.md) | How much precision does a single common geometry buy? | One consistent set of unit arrows gives sharp linear bounds. Reversing the analyzer by swapping answers makes 70% the largest possible mean at this separation. |
 | [44B](OpticalStates/localangle.md) | Can a bound on local angular sensitivity replace global consistency? | Triangle inequalities and perfect opposites turn a local mismatch cap into the exact qubit rule. A cap almost everywhere can miss singular motion. |
 | [44C](OpticalStates/arcmean.md) | Can a mean small-step miss rate determine the whole table? | A sequence of finite averaged miss rates at the minimum suffices under triangular consistency and perfect opposites. Every finite list of spacings admits a hidden distortion. |
-| [44D](#from-a-wave-to-a-detector-record) | Can a weighted chain predict 70/30 without measuring the target? | Next |
-| [44E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [44D](OpticalStates/halfturns.md) | Can a weighted chain predict 70/30 without measuring the target? | Two shorter turns on each side suffice under angular triangles. A single randomized miss rate also controls integrated error. A table that violates the triangles evades it. |
+| [44E](#from-a-wave-to-a-detector-record) | Can the same splitter geometry force a fixed amount and its destination? | Next |
+| [44F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2056,7 +2057,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 44C.** A mean over finite arcs detects motion missed by derivatives. Inferring an unmeasured angle at high precision can still be expensive.
 
-**Next assignment, 44D.** Screen whether unequal steps with calibrated weights along a semicircle give an independent bound on a held-out probability. Target 70/30 without directly testing it. Check error and alternate geometric tables before interpreting any minimum as physical.
+**Four hundred and twenty-fifth decision, 30 December 2026.** [44D](OpticalStates/halfturns.md) bounds a held-out rate from two calibrated contrasts and challenges the physical necessity of the triangles.
+
+**Simplicity check after 44D.** A simpler angular calibration still needs over a million trials in one design and assumes triangle consistency.
+
+**Next assignment, 44E.** Screen whether statistical speed and relative phase fluctuation budgets on one continuous change of a passive splitter can force the unit and destination of arbitrary nonnegative deposits. Compare 35M–P, known binomial families and loss metrology. Vary the assumption about total action without assuming a count lattice.
 
 ## Define what light could minimize
 
@@ -3109,6 +3114,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[44B · How fast can a match turn into a miss?](OpticalStates/localangle.md)** If the measured angle never outruns a short turn, reaching a perfect opposite forces the usual qubit rule. Checking only almost everywhere can miss a singular distortion.
 
 **[44C · Measure small turns before taking a derivative](OpticalStates/arcmean.md)** Small turns with random starting points expose hidden motion when measured before averaging. A single finite resolution still misses some continuous alternatives.
+
+**[44D · Two midpoint comparisons predict one unmeasured rate](OpticalStates/halfturns.md)** Measure two shorter turns and predict a 70% match under angular triangles. A randomized score can miss a distortion when this geometric assumption fails.
 
 ## Decide what survives
 
