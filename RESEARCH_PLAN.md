@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 53O.** Screen a direct physical meaning for the surface cost as the first absolute moment of frequency exchange. Check both signs, the lower frequency edge and the energetic cost of a complete device.
+**Current assignment — Note 53P.** Screen the time reference that a physical frequency-changing switch must supply. Test whether identical spectral costs can conceal different gated records under exact energy conservation.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 53N](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 53O](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Does a detector rate reveal how light travelled?](OpticalStates/what-one-port-knows.md) Keeping one detector isolated while mixing the other outputs already constrains the probabilities. Different whole waves still give identical path records. [Replay Notes 53A–53J](OpticalStates/README.md#replay).
 
@@ -52,14 +52,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 53N |
+| Criterion | Assessment after 53O |
 |---|---|
-| Proof | [Derivation](OpticalStates/switchgate-proof.md) and boundary of validity. |
-| Simplicity | One inequality translates cost into a range for every time filter without knowing the exact optimum. |
-| Measurable distinction | [Tests](OpticalStates/switchgate-check.md) and [results](OpticalStates/switchgate-data.csv). |
+| Proof | [Derivation](OpticalStates/spectralprice-proof.md) and boundary of validity. |
+| Simplicity | Count frequency steps in both directions. This gives the disk a physical readout while retaining an explicit drive. |
+| Measurable distinction | [Tests](OpticalStates/spectralprice-check.md) and [results](OpticalStates/spectralprice-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The gate can reject a minimum principle under calibrated assumptions. Both standard models agree for each programmed switch.
+**Current limit.** Absolute shift is distinct from net work. A fixed energy per photon remains a premise.
 
 ## Progress
 
@@ -784,8 +784,9 @@
 | [53L](OpticalStates/cheaploop.md) | How expensive is a large deflection with the switch fixed at one instant? | A single endpoint permits a vanishing surface price for any fixed redirection below unity. A finite speed limit restores a lower bound governed asymptotically by the turning angle. |
 | [53M](OpticalStates/onehump.md) | Is the cheapest finite-speed history unique? | Under one speed budget the redirected intensity is unique and monotone on each half. At half speed and half transfer the optimum lies between .079675 and .079831. |
 | [53N](OpticalStates/switchgate.md) | What could a detector read near the minimum? | A smooth gate must accept between 30.217% and 32.800% of the entire pulse at the optimum. A slower switch with the same total gives a third. |
-| [53O](#from-a-wave-to-a-detector-record) | Does the surface measure a real energy exchange when light passes a switching device? | Next |
-| [53P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [53O](OpticalStates/spectralprice.md) | Which physical quantity matches the disk cost? | A surface cost is the mean absolute sideband shift. In a reversible positive-frequency example the first moment is reliable at high carrier, while squared shifts can miss by a factor of two. |
+| [53P](#from-a-wave-to-a-detector-record) | Does seeing the right spectrum guarantee the predicted time gate if the driver is a physical quantum system? | Next |
+| [53Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3354,7 +3355,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 53N.** One inequality translates cost into a range for every time filter without knowing the exact optimum.
 
-**Next assignment, 53O.** Screen a direct physical meaning for the surface cost as the first absolute moment of frequency exchange. Check both signs, the lower frequency edge and the energetic cost of a complete device.
+**Six hundred and seventieth decision, 30 December 2026.** [53O](OpticalStates/spectralprice.md) identifies a spectral meaning, proves a high-carrier bound and breaks uniform convergence of the squared shift.
+
+**Simplicity check after 53O.** Count frequency steps in both directions. This gives the disk a physical readout while retaining an explicit drive.
+
+**Next assignment, 53P.** Screen the time reference that a physical frequency-changing switch must supply. Test whether identical spectral costs can conceal different gated records under exact energy conservation.
 
 ## Define what light could minimize
 
@@ -4897,6 +4902,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[53M · One rise and one fall](OpticalStates/onehump.md)** Under one speed budget the redirected intensity is unique and monotone on each half. At half speed and half transfer the optimum lies between .079675 and .079831.
 
 **[53N · A meter that listens hardest in the middle](OpticalStates/switchgate.md)** A smooth gate must accept between 30.217% and 32.800% of the entire pulse at the optimum. A slower switch with the same total gives a third.
+
+**[53O · How far the colour moves](OpticalStates/spectralprice.md)** A surface cost is the mean absolute sideband shift. In a reversible positive-frequency example the first moment is reliable at high carrier, while squared shifts can miss by a factor of two.
 
 ## Decide what survives
 

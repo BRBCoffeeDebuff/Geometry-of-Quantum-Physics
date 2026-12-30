@@ -2653,6 +2653,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A meter that listens hardest in the middle](OpticalStates/switchgate.md) · A smooth gate must accept between 30.217% and 32.800% of the entire pulse at the optimum. A slower switch with the same total gives a third.
 
+## 590. How far the colour moves
+
+[How far the colour moves](OpticalStates/spectralprice.md) · A surface cost is the mean absolute sideband shift. In a reversible positive-frequency example the first moment is reliable at high carrier, while squared shifts can miss by a factor of two.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
