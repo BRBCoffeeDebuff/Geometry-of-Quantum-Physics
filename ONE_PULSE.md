@@ -2621,6 +2621,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The wave behind the path law](OpticalStates/idlepaths.md) · Ray invariance on unused paths and an ordered record suffice without a minimum. Only whole forward and reverse tensor powers realize the complete overlaps.
 
+## 582. Two bypasses that can look the same
+
+[Two bypasses that can look the same](OpticalStates/whichbypass.md) · More path mixers leave all signed powers indistinguishable. Separate control of four whole histories can test whether disjoint changes add.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

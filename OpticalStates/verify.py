@@ -471,7 +471,8 @@ def main():
                        "pairprobe.py", "pairprobe_plot.py",
                        "sixthturn.py", "sixthturn_plot.py",
                        "rankread.py", "rankread_plot.py",
-                       "idlepaths.py", "idlepaths_plot.py"):
+                       "idlepaths.py", "idlepaths_plot.py",
+                       "whichbypass.py", "whichbypass_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))
