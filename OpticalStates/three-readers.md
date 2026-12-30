@@ -1,6 +1,6 @@
 # What a dark spot can tell three readers
 
-[Research plan](../RESEARCH_PLAN.md) · [How the time minimum enters](one-wave-many-readers.md) · [Replay 49E–49M](README.md#replay)
+[Research plan](../RESEARCH_PLAN.md) · [How the time minimum enters](one-wave-many-readers.md) · [Replay 49E–49N](README.md#replay)
 
 **A common phase does not tell us how an individual detector must respond.** Three readers can reject a particular geometric rule for the response of one reader. More flexible local rules explain the same observations over a surprisingly large range. So far the conventional joint quantum state predicts more with a shorter description.
 
@@ -23,7 +23,7 @@ Suppose the source sends correlated instructions before any analyzer choices. Ea
 | Project an ordinary planar arrow on the dial | Fails at two common dial settings, even though each pair has a separate arrow explanation. | [49E · sign score and rotated control](twodials.md) |
 | Change the odds only as fast as one two-path quantum measurement | Fails even if the response need not be sinusoidal. Randomized reversals remove an assumption about opposite settings. | [49I · four positions per reader](dialrate.md) |
 | Use a finite shared list and arbitrary response curves | Works on the three-axis grid. Fails on every open neighborhood of the exact dark point. With uniform replacement of two launches per million on average, a finite list works over three whole circles. | [49F · impossibility](localdial.md), [49G · switch rule](switches.md), [49H · certified probability budget](neardark.md) |
-| Use countably many instructions with finite average information | Works at zero added noise for two moving readers within about 1.91° each and for three within about 0.0076° each. The full noiseless circles remain open. | [49L · two angles](darkpatch.md), [49M · three angles](darkcube.md) |
+| Use countably many instructions with finite average information | Works at zero added noise for two moving readers within about 1.91° each and for three within about 0.0076° each. One common law also works when each reader chooses any of three disjoint intervals of ±0.00095°. The full noiseless circles remain open. | [49L · two angles](darkpatch.md), [49M · three angles](darkcube.md), [49N · separated intervals](threeregions.md) |
 
 The sharpest lesson comes from combining the last two rows. The presence of a zero can demand infinitely many possible instructions while leaving their average information finite. This is a property of a representation. It does not imply that an actual photon carries such a list.
 
@@ -45,4 +45,4 @@ If the question is whether the hidden list or the quantum state describes the sa
 
 ## Next test
 
-A common model on separate neighborhoods must work when **different** readers select **different** neighborhoods on the same launch. Start from the [exact finite-angle table](localdial-rules.csv). After a prior-work check, test whether the allowed instructions have enough probability left to vary all the neighborhoods at once. If this fails, distinguish failure of the particular extension from a genuine inequality on the measured settings. Do not extrapolate from either the small noiseless patches or the near-ideal diluted source.
+[One shared law](threeregions-proof.md) works when different readers select different neighborhoods on the same launch. The missing settings are the angles **between** those neighborhoods. Identify all zeros on the full circles before attempting to interpolate. First check that any proposed interpolation preserves the six exact dark records. A failure of an extrapolation outside the physical circle cannot establish a Bell inequality.

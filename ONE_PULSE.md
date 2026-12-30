@@ -2233,6 +2233,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Three moving dials and seven instructions](OpticalStates/darkcube.md) · The triple event can change while every pair is fixed. Countably many shared instructions suffice on an open three-angle neighborhood.
 
+## 485. One list for three separated regions
+
+[One list for three separated regions](OpticalStates/threeregions.md) · Readers can independently choose different regions and still draw from one fixed shared list. This avoids changing the source after learning the actual dials.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

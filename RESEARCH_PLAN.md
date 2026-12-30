@@ -2,13 +2,13 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 49N.** Screen the global compatibility of the dark neighborhoods. Start with the independent angles at 0 and ±60 degrees and the full support of feasible deterministic lists. Decide whether all dark triples can be opened simultaneously by a single shared law. Check strict slack before extending any local correction.
+**Current assignment — Note 49O.** Screen the classification of all exact dark events on the equator and interpolation methods that preserve their zeros. Locate every zero algebraically, then test whether one positive continuum model can fill the intervals between the patches without spoiling the exact centers. Separate a failed extension from a Bell witness.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 49M](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 49N](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-[What a dark spot can tell three readers](OpticalStates/three-readers.md) compares a single-qubit angular limit, a finite list and a countable law for the same optical source. [Replay Notes 49E–49M](OpticalStates/README.md#replay).
+[What a dark spot can tell three readers](OpticalStates/three-readers.md) compares a single-qubit angular limit, a finite list and a countable law for the same optical source. [Replay Notes 49E–49N](OpticalStates/README.md#replay).
 
 [One wave, many readers](OpticalStates/one-wave-many-readers.md) connects a minimum over time to the exact phase contrast that can be distributed with a common arrow description. [Replay Notes 49A–49D](OpticalStates/README.md#replay).
 
@@ -34,14 +34,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 49M |
+| Criterion | Assessment after 49N |
 |---|---|
-| Proof | [Three-dial theorem](OpticalStates/darkcube-proof.md) gives exact local laws on a small open neighborhood of a nondegenerate zero. |
-| Simplicity | Local information cost and a finite alphabet are distinct. The small patch has a countable solution and no finite one. |
-| Measurable distinction | [Equivalent readings](OpticalStates/darkcube-check.md) include all signs and independent misses with every dial varying within .0076 degrees of its specified position. |
+| Proof | [Compatible regions](OpticalStates/threeregions-proof.md) gives an exact shared source for all 27 products of three disjoint intervals. |
+| Simplicity | Finite average information suffices. The quantum calculation still covers more settings with fewer assumptions. |
+| Measurable distinction | [Exact and numerical checks](OpticalStates/threeregions-check.md) agree for every sign and independent erasure on the proved domain. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Separate local laws need not agree away from their patch. The global undiluted case and a mechanism for action remain unresolved.
+**Current limit.** The gaps between settings remain open. The shared law presupposes the source, probability rule and readout.
 
 ## Progress
 
@@ -661,8 +661,9 @@
 | [49K](OpticalStates/manyturns.md) | Can the same local instructions be sharp at every resolution? | One fixed preparation cannot attain the single-scale rate uniformly. The sharp cost grows as the fourth root of the number of halvings for five rates per scale. |
 | [49L](OpticalStates/darkpatch.md) | Can one countable law reproduce the whole neighborhood? | All signs, including unequal turns, admit a finite-entropy countable local simulation around the noiseless zero with the third dial fixed. Finite support is impossible. |
 | [49M](OpticalStates/darkcube.md) | What if the third reader also turns? | A countable local law matches every sign and marginal on an open three-angle patch of the noiseless source. A seven-row identity isolates the triple probability. |
-| [49N](#from-a-wave-to-a-detector-record) | Can separated patches share one source of instructions? | Next |
-| [49O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [49N](OpticalStates/threeregions.md) | Can three separated neighborhoods share one list? | One law covers all 27 combinations of three disjoint intervals per dial for the exact ideal output. Each tested interval has a guaranteed half-width just over .00095 degrees. |
+| [49O](#from-a-wave-to-a-detector-record) | Which obstructions remain between the three regions? | Next |
+| [49P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -706,7 +707,7 @@ This is the project's “time space” hypothesis. Its strongest form says the g
 | **A complete optical count record** | Does an intensity measurement that resolves every arrival at one boundary determine even the incoming number law? | [48G–48R](OpticalStates/from-a-push-to-a-count.md) show how a minimum in time conceals an extra photon. The [two-polarization example](OpticalStates/fullclock.md) keeps each marginal fixed and changes the joint count. Compare the same aperture with coherent recombination before the counter. |
 | **A list of angles on a surface** | Can preassigned angles and independent sinusoidal routing represent every optical record? | [48S–48Z](OpticalStates/what-the-clock-keeps.md) separate incident number recovery from explanation. The list works for all beam totals in the one-input interferometer. The arrival times expose a failure for two coherent photons above overlap 1/√2. |
 | **Can a description on a surface be copied?** | If hidden directions reproduce a boundary record, can a fixed device distribute them to more observers? | [49A–49D](OpticalStates/one-wave-many-readers.md) show that additional reads can expose an impossible distinction. The half-sine gives a sharp finite limit under the joint response rule. An angle list can represent the recorded signs even when it cannot be read off the input. |
-| **What a surface record implies about local responses** | Does simultaneous agreement on all signs force an underlying single-qubit angular rule at each site? | [49E–49M](OpticalStates/three-readers.md) reject that rule for the specified source. Countably many shared instructions still suffice around the noiseless dark setting, with finite average information. Test whether distant neighborhoods admit one setting-independent law. |
+| **What a surface record implies about local responses** | Does simultaneous agreement on all signs force an underlying single-qubit angular rule at each site? | [49E–49N](OpticalStates/three-readers.md) reject that rule for the specified source. Countably many shared instructions still suffice around the noiseless dark setting, with finite average information. One law covers three disjoint intervals per reader. The intervening settings remain open. |
 | **Possible common explanation** | The same rule for composing adjacent regions predicts a phase, a causal response, a probability and a unit of action. | Write the map in both directions, identify what gets discarded, and exhibit a held-out test. Count all assumptions about the Hilbert space, probability, calibration, state, boundary clock, geometry and constants. Retire any claimed derivation that puts the answer into the encoding. |
 
 **Update after 44Z.** A prescribed waveform on a boundary and a table of chances require different data. [Minimizing the surface cost directly on the chances](OpticalStates/freerim.md) fails at 60°. Conversely, the [comb reconstruction](OpticalStates/teeth-proof.md) can determine every power while losing phase and timing information. Preserve a phase-sensitive comparison in any proposed physical encoding. [Distance and delay](OpticalStates/distance-and-delay.md) gives the worked examples.
@@ -2799,7 +2800,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 49M.** Seven equally weighted instructions isolate the three-way correlation. The quantum prescription still covers far more settings with fewer assumptions.
 
-**Next assignment, 49N.** Screen the global compatibility of the dark neighborhoods. Start with the independent angles at 0 and ±60 degrees and the full support of feasible deterministic lists. Decide whether all dark triples can be opened simultaneously by a single shared law. Check strict slack before extending any local correction.
+**Five hundred and sixty-fifth decision, 30 December 2026.** [49N](OpticalStates/threeregions.md) certifies spare probability on 58 deterministic plans and replaces them to match all eight signs for simultaneous independent settings.
+
+**Simplicity check after 49N.** Extending the local explanation across separated settings requires many corrections. One state gives the quantum probabilities at every angle.
+
+**Next assignment, 49O.** Screen the classification of all exact dark events on the equator and interpolation methods that preserve their zeros. Locate every zero algebraically, then test whether one positive continuum model can fill the intervals between the patches without spoiling the exact centers. Separate a failed extension from a Bell witness.
 
 ## Define what light could minimize
 
@@ -4132,6 +4137,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[49L · How an infinite list can cost little on average](OpticalStates/darkpatch.md)** A countable law with finite average information reproduces every sign near the noiseless zero for two independent dials and a fixed third.
 
 **[49M · Three moving dials and seven instructions](OpticalStates/darkcube.md)** A shared list can match the complete ideal distribution even with all dials varying within a small cube. The proof keeps all lower moments fixed while changing the triple rate.
+
+**[49N · One list for three separated regions](OpticalStates/threeregions.md)** A common source can cover three separated neighborhoods at each of three readers. It compensates all six dark combinations without knowledge of the actual settings.
 
 ## Decide what survives
 
