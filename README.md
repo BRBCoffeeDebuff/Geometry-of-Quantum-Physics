@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A place where geometry predicts too much](OpticalStates/zeropair.md) A short, everywhere positive formula beats a quantum bound. This is a counterexample to equivalence of two model classes.
+**Current finding** · [One input already fails](OpticalStates/statecut.md) Four arrangements rule out the planar counterexample even before a channel is required. Each two-reader slice separately passes.
 
 [Can a surface record the answer before the question?](OpticalStates/before-the-choice.md) distinguishes a fixed source from a boundary that must accept an unknown state. One inequality decides when an earlier classical measurement can reproduce all 27 records in the two-axis experiment. [Replay Notes 49U–49Z](OpticalStates/README.md#replay).
 
@@ -472,6 +472,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [50J · What remains after freeing every marginal response curve?](OpticalStates/freecurves.md) | At optimal average contrast all readers agree in their response laws but two directional parameters remain. Optimizing the worst direction selects the isotropic table. |
 | [50K · Does local geometry recover the full quantum equality family?](OpticalStates/trineface.md) | Every planar table saturating the triangle bound has a quantum realization. The pair-score range is exactly 2/7 to 2/3. |
 | [50L · Does positive planar geometry suffice at zero average pair product?](OpticalStates/zeropair.md) | No. The sharp contrast is 0.474624 for planar projections and 0.462475 for a quantum channel. |
+| [50M · Can one known input already disprove a quantum completion?](OpticalStates/statecut.md) | Four settings separate the planar counterexample from every three-qubit state, although every two-reader slice has its own quantum description. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

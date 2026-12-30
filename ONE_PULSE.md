@@ -2333,6 +2333,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A place where geometry predicts too much](OpticalStates/zeropair.md) · The triangle agreement cannot be universal. An explicit positive table exceeds a quantum ceiling.
 
+## 510. One input already fails
+
+[One input already fails](OpticalStates/statecut.md) · Each pair can be quantum. A positive score shows that the triples cannot all come from one quantum state.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
