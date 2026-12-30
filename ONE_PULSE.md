@@ -2585,6 +2585,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The cheapest two-path wave has the wrong total](OpticalStates/zerocost.md) · At fixed difference two the boundary energy is least for (1, −1). The ordinary pair costs 2 against 4/3 for the signed alternative.
 
+## 573. Why four paths pick a different zero
+
+[Why four paths pick a different zero](OpticalStates/fourpaths.md) · Two paths favor signed orders, three have a tie and four or more select the ordinary pair. Minimizing each apparatus separately conflicts with an unchanged source.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

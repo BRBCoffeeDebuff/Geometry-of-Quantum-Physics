@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [The cheapest two-path wave has the wrong total](OpticalStates/zerocost.md) At fixed difference two the boundary energy is least for (1, −1). The ordinary pair costs 2 against 4/3 for the signed alternative.
+**Current finding** · [Why four paths pick a different zero](OpticalStates/fourpaths.md) Two paths favor signed orders, three have a tie and four or more select the ordinary pair. Minimizing each apparatus separately conflicts with an unchanged source.
 
 [Can a shortest turn decide how much light a detector gets?](OpticalStates/what-a-turn-pays.md) A minimum on a time boundary selects the usual wave in a calibrated model. Two receivers then take equally short turns and produce opposite energy patterns with identical phase reports. [Replay Notes 52A–52N](OpticalStates/README.md#replay).
 
@@ -545,6 +545,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [52U · Can keeping the common detector dark save trials?](OpticalStates/darkclock.md) | Separate relative and common checks reach 97.6% projected power with 15,000 launches under tight calibration. A fresh-query channel bound explains the leading short-turn cost. |
 | [52V · Does stability on many paths force integer orders?](OpticalStates/manypaths.md) | Stability against weak independent turns in growing arrays forces integer orders with a consistent first path. A direct full turn tests fixed deviations more efficiently. |
 | [52W · Does the least costly two-path wave have the ordinary total?](OpticalStates/zerocost.md) | At fixed difference two the boundary energy is least for (1, −1). The ordinary pair costs 2 against 4/3 for the signed alternative. |
+| [52X · When does the surface cost select the ordinary pair?](OpticalStates/fourpaths.md) | Two paths favor signed orders, three have a tie and four or more select the ordinary pair. Minimizing each apparatus separately conflicts with an unchanged source. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

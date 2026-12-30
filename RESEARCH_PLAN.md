@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 52X.** Screen the same minimum for a relative pair with three or more interchangeable paths. Check whether any threshold is stable under adding modes.
+**Current assignment — Note 52Y.** Screen whether one resource bound across all path extensions resolves the change of preferred zero for general relative order. Require a uniform stability estimate or a counterexample.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 52W](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 52X](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Can a shortest turn decide how much light a detector gets?](OpticalStates/what-a-turn-pays.md) A minimum on a time boundary selects the usual wave in a calibrated model. Two receivers then take equally short turns and produce opposite energy patterns with identical phase reports. [Replay Notes 52A–52N](OpticalStates/README.md#replay).
 
@@ -48,14 +48,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 52W |
+| Criterion | Assessment after 52X |
 |---|---|
-| Proof | [Derivation](OpticalStates/zerocost-proof.md) and boundary of validity. |
-| Simplicity | A centered distribution costs less in absolute value. A common quarter turn distinguishes these pure alternatives. |
-| Measurable distinction | [Tests](OpticalStates/zerocost-check.md) and [results](OpticalStates/zerocost-data.csv). |
+| Proof | [Derivation](OpticalStates/fourpaths-proof.md) and boundary of validity. |
+| Simplicity | The integer differences and the triangle inequality suffice for four or more paths. A filled time surface supplies the absolute-value cost. |
+| Measurable distinction | [Tests](OpticalStates/fourpaths-check.md) and [results](OpticalStates/fourpaths-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Nonnegative orders would restore the pair by adding an assumption. No negative photon energy is inferred.
+**Current limit.** The relative input order, geometry of the controls, phase-sensitive vector and variational premise are assumed.
 
 ## Progress
 
@@ -763,8 +763,9 @@
 | [52U](OpticalStates/darkclock.md) | Can keeping the common detector dark save trials? | Separate relative and common checks reach 97.6% projected power with 15,000 launches under tight calibration. A fresh-query channel bound explains the leading short-turn cost. |
 | [52V](OpticalStates/manypaths.md) | Does stability on many paths force integer orders? | Stability against weak independent turns in growing arrays forces integer orders with a consistent first path. A direct full turn tests fixed deviations more efficiently. |
 | [52W](OpticalStates/zerocost.md) | Does the least costly two-path wave have the ordinary total? | At fixed difference two the boundary energy is least for (1, −1). The ordinary pair costs 2 against 4/3 for the signed alternative. |
-| [52X](#from-a-wave-to-a-detector-record) | Can the number of paths change the selected zero? | Next |
-| [52Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [52X](OpticalStates/fourpaths.md) | When does the surface cost select the ordinary pair? | Two paths favor signed orders, three have a tie and four or more select the ordinary pair. Minimizing each apparatus separately conflicts with an unchanged source. |
+| [52Y](#from-a-wave-to-a-detector-record) | Can a single source minimize a cost independent of the chosen array? | Next |
+| [52Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3263,7 +3264,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 52W.** A centered distribution costs less in absolute value. A common quarter turn distinguishes these pure alternatives.
 
-**Next assignment, 52X.** Screen the same minimum for a relative pair with three or more interchangeable paths. Check whether any threshold is stable under adding modes.
+**Six hundred and fifty-third decision, 30 December 2026.** [52X](OpticalStates/fourpaths.md) proves the full threshold for the relative pair, including the three-path tie. Proper extension of the same source is still required.
+
+**Simplicity check after 52X.** The integer differences and the triangle inequality suffice for four or more paths. A filled time surface supplies the absolute-value cost.
+
+**Next assignment, 52Y.** Screen whether one resource bound across all path extensions resolves the change of preferred zero for general relative order. Require a uniform stability estimate or a counterexample.
 
 ## Define what light could minimize
 
@@ -4772,6 +4777,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[52V · Small turns on many paths](OpticalStates/manypaths.md)** Stability against weak independent turns in growing arrays forces integer orders with a consistent first path. A direct full turn tests fixed deviations more efficiently.
 
 **[52W · The cheapest two-path wave has the wrong total](OpticalStates/zerocost.md)** At fixed difference two the boundary energy is least for (1, −1). The ordinary pair costs 2 against 4/3 for the signed alternative.
+
+**[52X · Why four paths pick a different zero](OpticalStates/fourpaths.md)** Two paths favor signed orders, three have a tie and four or more select the ordinary pair. Minimizing each apparatus separately conflicts with an unchanged source.
 
 ## Decide what survives
 
