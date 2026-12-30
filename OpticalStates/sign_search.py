@@ -143,7 +143,7 @@ def mirror(n,d,v,a,keys):
        rows.append(count);cols.append(yi);vals.append(val*.5)
        count+=1
  return M,sparse.coo_matrix((vals,(rows,cols)),shape=(count,len(keys))).tocsr()
-def run(d,full=False,N=35,W=0.,tau=0.,savename='extrasigns',reflect=False):
+def run(d,full=False,N=35,W=0.,tau=0.,savename='extrasigns',reflect=False,fraction=0.):
  st=time.time()
  v,a,n,B,keys,b,idx=setup(d,full)
  base=np.vstack([np.eye(n,dtype=int),-np.eye(n,dtype=int)])
@@ -153,7 +153,13 @@ def run(d,full=False,N=35,W=0.,tau=0.,savename='extrasigns',reflect=False):
  if W:
     # each target category assigned to one party, all proper subsets
     sp=convert(np.array([[1-2*((a==i)*bit) for i,bit in enumerate(sel)] for sel in list(product([0,1],repeat=3))[:-1]]))
-    b-=6*W*np.asarray(orbit(sp,idx,n).sum(axis=1)).ravel()
+    b-=6*W*(1-fraction)*np.asarray(orbit(sp,idx,n).sum(axis=1)).ravel()
+    if fraction:
+        assert not full and n==18
+        flags=list(product([0,1],repeat=3))[:-1]
+        signs=np.array([[1-2*((a==i)*bit) for i,bit in enumerate(sel)] for sel in flags])
+        signs[:,0,-1]=-1
+        b-=6*W*fraction*np.asarray(orbit(convert(signs),idx,n).sum(axis=1)).ravel()
  if tau:
     # one reserve on each allowable sparse deterministic plan, orbit weighting
     sm=np.vstack([np.ones(n,int),1-2*np.eye(n,dtype=int)])

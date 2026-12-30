@@ -49,8 +49,8 @@ def wanted(x,y,z):
     return poly(x,y,z,x*x,y*y,z*z)/(128*(1+x*x)*(1+y*y)*(1+z*z))
 
 
-def mirrored_data(name,d,reserve):
-    info,r,top,mass=proof(name,False,d,reserve,True)
+def mirrored_data(name,d,reserve,percent=0,sparse_out=None):
+    info,r,top,mass=proof(name,False,d,reserve,True,percent,sparse_out)
     print(info)
     g=np.deg2rad(d)
     v,tags=mesh(g)

@@ -2257,6 +2257,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Two marks on a ruler](OpticalStates/cutprice.md) · Two private checks measure a squared distance. The remaining terms pay for the curvature of the dials.
 
+## 491. Three complete circles
+
+[Three complete circles](OpticalStates/allangles.md) · The exact local representation covers three complete circles with no visibility loss. An infinite list can have finite average information.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Two marks on a ruler](OpticalStates/cutprice.md) A positive product expansion costs .001882. The original reserve falls short. An outside-answer variant is promising.
+**Current finding** · [Three complete circles](OpticalStates/allangles.md) One countable local law reproduces the full equatorial table exactly. A finite alphabet is impossible. The conclusion concerns one known input.
 
 [What a dark spot can tell three readers](OpticalStates/three-readers.md) compares a single-qubit angular limit, a finite list and a countable law for the same optical source. [Replay Notes 49E–49N](OpticalStates/README.md#replay).
 
@@ -449,6 +449,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [49Q · Does the finite obstruction survive extra sign changes?](OpticalStates/extrasigns.md) | The adjusted 18-label table admits a positive local model with unrestricted signs. The obstruction was specific to one-switch instructions. |
 | [49R · Can restored endpoints bridge the gaps?](OpticalStates/realends.md) | A physical endpoint can be reused after repairing the special arc. The verified table sets aside 1.6 parts per thousand per row. |
 | [49S · Can a pair of random cuts cover the dark regions?](OpticalStates/cutprice.md) | A squared difference is the area where two marks fall between two points. Countably many local products produce the full rate for less than .002. |
+| [49T · Is the complete ideal three-reader table local with finite shared entropy?](OpticalStates/allangles.md) | Yes for this fixed phase and three equatorial readers. The countable source has entropy below 16.27 bits. No finite shared support works. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

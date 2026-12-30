@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 49T.** Screen the exact three-circle claim against classical simulations and Bell-local models. Verify a .002 reserve with one randomized outside answer. Combine it with the product rule and test the actual local instructions independently.
+**Current assignment — Note 49U.** Screen measurement compatibility when the phase is unknown. Test one classical message obtained by measuring the incident qubit before the three dial settings are chosen. Use all eight records, including those with little phase information.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 49S](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 49T](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What a dark spot can tell three readers](OpticalStates/three-readers.md) compares a single-qubit angular limit, a finite list and a countable law for the same optical source. [Replay Notes 49E–49N](OpticalStates/README.md#replay).
 
@@ -34,14 +34,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 49S |
+| Criterion | Assessment after 49T |
 |---|---|
-| Proof | [Theorem](OpticalStates/cutprice-proof.md) constructs a positive factorization with finite shared entropy over each special region. |
-| Simplicity | An infinite series is physically different from a finite response table even when it uses little shared information on average. |
-| Measurable distinction | [Test](OpticalStates/cutprice-check.md) checks the depth error and the independent projection calculation. |
+| Proof | [Theorem](OpticalStates/allangles-proof.md) proves exact locality with finite shared entropy and necessarily infinite support for the full three-circle sign table. |
+| Simplicity | The construction is tied to the known preparation. A classical message obtained from an unknown qubit is a separate physical claim. |
+| Measurable distinction | [Test](OpticalStates/allangles-check.md) checks the complete distribution and separately evaluates the local response functions with a controlled tail. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The previous reserve is too small for this construction.
+**Current limit.** This is a representation of fixed-source records. Neither energy spacing nor a general dynamical origin follows.
 
 ## Progress
 
@@ -667,8 +667,9 @@
 | [49Q](OpticalStates/extrasigns.md) | Does the finite obstruction survive extra sign changes? | The adjusted 18-label table admits a positive local model with unrestricted signs. The obstruction was specific to one-switch instructions. |
 | [49R](OpticalStates/realends.md) | Can restored endpoints bridge the gaps? | A physical endpoint can be reused after repairing the special arc. The verified table sets aside 1.6 parts per thousand per row. |
 | [49S](OpticalStates/cutprice.md) | Can a pair of random cuts cover the dark regions? | A squared difference is the area where two marks fall between two points. Countably many local products produce the full rate for less than .002. |
-| [49T](#from-a-wave-to-a-detector-record) | Is the complete ideal three-reader table local with finite shared entropy? | Next |
-| [49U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [49T](OpticalStates/allangles.md) | Is the complete ideal three-reader table local with finite shared entropy? | Yes for this fixed phase and three equatorial readers. The countable source has entropy below 16.27 bits. No finite shared support works. |
+| [49U](#from-a-wave-to-a-detector-record) | Can the same source replace an unknown quantum input by a classical record? | Next |
+| [49V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2829,7 +2830,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 49S.** Squared distance becomes a simple probability. The correction also requires curvature terms and rare arbitrarily fine partitions.
 
-**Next assignment, 49T.** Screen the exact three-circle claim against classical simulations and Bell-local models. Verify a .002 reserve with one randomized outside answer. Combine it with the product rule and test the actual local instructions independently.
+**Five hundred and seventy-first decision, 30 December 2026.** [49T](OpticalStates/allangles.md) combines a certified 18-label reserve with local products, restored endpoints and independent gap interpolation.
+
+**Simplicity check after 49T.** The quantum state and three projectors are shorter. The new explanation classifies what the surface record alone can certify about a fixed source.
+
+**Next assignment, 49U.** Screen measurement compatibility when the phase is unknown. Test one classical message obtained by measuring the incident qubit before the three dial settings are chosen. Use all eight records, including those with little phase information.
 
 ## Define what light could minimize
 
@@ -4174,6 +4179,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[49R · Reusing a corrected endpoint](OpticalStates/realends.md)** A local correction within each arc suffices if its positive product weights fit. The reserved law and the interpolation are verified separately.
 
 **[49S · Two marks on a ruler](OpticalStates/cutprice.md)** A positive product expansion costs .001882. The original reserve falls short. An outside-answer variant is promising.
+
+**[49T · Three complete circles](OpticalStates/allangles.md)** One countable local law reproduces the full equatorial table exactly. A finite alphabet is impossible. The conclusion concerns one known input.
 
 ## Decide what survives
 

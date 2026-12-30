@@ -46,7 +46,7 @@ def ticket_values(name,n):
     return count,changed,v
 
 
-def proof(name="extrasigns",full=False,d=(6,30),reserve=0,reflected=False):
+def proof(name="extrasigns",full=False,d=(6,30),reserve=0,reflected=False,percent=0,sparse_out=None):
     v,tag=axes(full,d)
     n=len(v)
     cnt,changed,mass=ticket_values(name,n)
@@ -76,14 +76,20 @@ def proof(name="extrasigns",full=False,d=(6,30),reserve=0,reflected=False):
         for p in product(range(1,n+1),repeat=3):
             if set(lab[i] for i in p)=={0,1,2}:A[p]=0
         reflected_sparse=np.einsum("ia,jb,kc,abc->ijk",Y,Y,Y,A,optimize=True)
+    @lru_cache(None)
     def spent(ids):
         if not reserve:return 0
-        def contribution(reverse):
+        def contribution(reverse,mark=False):
             s=0
             for k in permutations(range(3)):
                 known=0
                 for i,group in zip(ids,k):
-                    if reverse and i-1>pivot:continue
+                    # In the marked variant the first group answers minus on
+                    # label 17. Its reflection answers plus on label 16.
+                    if reverse and i-1>pivot:
+                        if mark and group==2 and i-1==16:break
+                        continue
+                    if mark and not reverse and group==0 and i-1==17:continue
                     if lab[i]!=group:break
                     known+=1
                 else:
@@ -93,7 +99,12 @@ def proof(name="extrasigns",full=False,d=(6,30),reserve=0,reflected=False):
         # all six permutations removes the need to relabel them explicitly.
         if reflected:
             pre=reflected_sparse[(0,)*(3-len(ids))+ids]
-            return reserve*(contribution(False)+contribution(True))/2+iv.mpf(int(pre))/10**9
+            base=contribution(False)+contribution(True)
+            if percent:
+                assert n==18 and not full and 0<percent<100
+                marked=contribution(False,True)+contribution(True,True)
+                return reserve*((100-percent)*base+percent*marked)/200+iv.mpf(int(pre))/10**9
+            return reserve*base/2+iv.mpf(int(pre))/10**9
         return reserve*contribution(False)
     R=np.empty(cnt.shape,object)
     for raw in choose(range(n+1),3):
@@ -118,6 +129,7 @@ def proof(name="extrasigns",full=False,d=(6,30),reserve=0,reflected=False):
               minimum=float(min(nz).mid),maximum=float(max(nz).mid),largest_changes=int(max(top)))
     # Reconstruct all moments directly from the exact residual plans.
     r=np.array([float(x.mid) for x in R.ravel()]).reshape(R.shape)
+    if sparse_out is not None:sparse_out.append(r.copy())
     for j in range(3):
         z=np.moveaxis(r,j,0);z[0]=np.sum(z,axis=0)
     r+=cnt/(6*DEN)
