@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 44N.** Screen isotropic noise in the qubit response table and compare earlier finite planar formulas. Try an exact entropy lower bound and matching preparation at every visibility, with the sphere held out. Distinguish a noisy response law from slack in the information budget.
+**Current assignment — Note 44O.** Screen how finite sets of preparations and analyzers can certify the continuum lower bound up to a controlled deficit. Compare inner polytope constructions and the reported 1.238-bit benchmark. Give an explicit finite set with checkable constants and distinguish the input prior from channel capacity.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 44M](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 44N](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 44M |
+| Criterion | Assessment after 44N |
 |---|---|
-| Proof | [Rigidity and stability](OpticalStates/lean-proof.md) recover the classical hemisphere response and its cosine law at minimum information. |
-| Simplicity | The geometry can emerge from an optimization over records with a supplied table. This is a reverse inference. |
-| Measurable distinction | [Unused flags](OpticalStates/lean-check.md) change the record while preserving all probabilities. The data alone do not certify minimality. |
+| Proof | [Visibility curve](OpticalStates/contrastcost-proof.md) gives an information bound without perfect preparation or perfect self-matching. |
+| Simplicity | This explains the best classical encoding for a given table. Direct quantum prediction remains shorter. |
+| Measurable distinction | [Noisy test](OpticalStates/contrastcost-check.md) targets at most one bit of classical information at 95% visibility. Both optical comparators agree. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The underlying qubit table is assumed. Optimal classical records need not describe a physical detector or light pulse.
+**Current limit.** The one-bit crossing is a lower bound on classical resources. It does not measure the physical capacity of light.
 
 ## Progress
 
@@ -505,8 +505,9 @@
 | [44K](OpticalStates/region.md) | Can a phase-space return event explain the clock rule? | Stationary overlap obeys an established chain bound. A cosine-biased dial escapes and exactly reproduces the single-unit curve. |
 | [44L](OpticalStates/bias.md) | What is the least information a classical preparation must carry? | Rearrangement and an explicit sequence of angular tests match the known 1.208801-bit circle and 1.278652-bit sphere constructions under a uniform input prior. |
 | [44M](OpticalStates/lean.md) | Is the cosine hemisphere forced at the information minimum? | Every minimizing classical record reduces to the same cosine law and hemisphere answer up to null sets and redundant labels. A near-minimum controls averages only. |
-| [44N](#from-a-wave-to-a-detector-record) | How much information is required when the target probabilities are noisy? | Next |
-| [44O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [44N](OpticalStates/contrastcost.md) | How much information is required when the target probabilities are noisy? | A matching lower bound and construction cover all isotropic contrasts. At .95 visibility the full sphere requires 1.072465 bits of mutual information. |
+| [44O](#from-a-wave-to-a-detector-record) | Can a finite apparatus witness the information cost? | Next |
+| [44P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2107,7 +2108,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 44M.** At exact minimum the direction can be recovered from behavior. The information budget is still an independent assumption.
 
-**Next assignment, 44N.** Screen isotropic noise in the qubit response table and compare earlier finite planar formulas. Try an exact entropy lower bound and matching preparation at every visibility, with the sphere held out. Distinguish a noisy response law from slack in the information budget.
+**Four hundred and thirty-fifth decision, 30 December 2026.** [44N](OpticalStates/contrastcost.md) extends the record bound to noise without a perfect-match assumption and retains a coarse-grid failure.
+
+**Simplicity check after 44N.** The noisy answer table still requires only a simple pole and threshold decision to attain the least information.
+
+**Next assignment, 44O.** Screen how finite sets of preparations and analyzers can certify the continuum lower bound up to a controlled deficit. Compare inner polytope constructions and the reported 1.238-bit benchmark. Give an explicit finite set with checkable constants and distinguish the input prior from channel capacity.
 
 ## Define what light could minimize
 
@@ -3180,6 +3185,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[44L · The least a classical record must remember](OpticalStates/bias.md)** For uniform qubit directions, the cosine model reaches an information lower bound. This uses the measured table and does not explain the origin of the probabilities.
 
 **[44M · The geometry of a minimum record](OpticalStates/lean.md)** Recover the hemisphere direction from the receiver's original decision probabilities. Rare extra clues prevent a uniform stability result.
+
+**[44N · Information at imperfect visibility](OpticalStates/contrastcost.md)** Randomizing some of the ideal arrows uniformly is less economical than changing the entire preparation density. Both give identical rates.
 
 ## Decide what survives
 

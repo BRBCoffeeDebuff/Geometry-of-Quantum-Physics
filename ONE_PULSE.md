@@ -1713,6 +1713,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The geometry of a minimum record](OpticalStates/lean.md) · Many classical devices can fit all the probabilities. Only the minimum-information ones have this particular geometry up to redundant labels.
 
+## 355. Information at imperfect visibility
+
+[Information at imperfect visibility](OpticalStates/contrastcost.md) · At 95% visibility the best classical record needs about 1.0725 bits on the full sphere. A smoother distribution outperforms uniform dilution.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
