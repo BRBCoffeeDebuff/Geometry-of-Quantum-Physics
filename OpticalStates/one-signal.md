@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 43I in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 43J in brief.
 
 [Can the same surface describe a light pulse and an empty channel?](surface-and-vacuum.md) traces the latest result from a missing sign to two possible laws for the same blank power.
 
@@ -556,6 +556,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## A curvature assigned to two controls
 
 [See the calculation](framecurve.md). Two models agree on the geometry of small triangles. A large rotation distinguishes them. The space of transformations differs from the space of observable states.
+
+## Repetition measured by curvature
+
+[See the calculation](pulsecurve.md). One spin pair gives a curved two-dimensional family of pulse states. The missing part of the squared repeat length predicts the amount of curvature at the blank.
 
 ## Take stock
 

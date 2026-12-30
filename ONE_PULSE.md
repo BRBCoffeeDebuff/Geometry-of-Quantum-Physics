@@ -1593,6 +1593,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A curvature assigned to two controls](OpticalStates/framecurve.md) · Two models agree on the geometry of small triangles. A large rotation distinguishes them. The space of transformations differs from the space of observable states.
 
+## 325. Repetition measured by curvature
+
+[Repetition measured by curvature](OpticalStates/pulsecurve.md) · One spin pair gives a curved two-dimensional family of pulse states. The missing part of the squared repeat length predicts the amount of curvature at the blank.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

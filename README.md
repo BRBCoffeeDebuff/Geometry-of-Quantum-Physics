@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A curvature assigned to two controls](OpticalStates/framecurve.md) The measured mixed coefficient determines curvature in the internal group. Equal values give blank probabilities of 1 and .798545 at a finite rotation.
+**Current finding** · [Repetition measured by curvature](OpticalStates/pulsecurve.md) Curvature at the blank equals three times the relative deficit of the repeat vector, under the current hypotheses. In the spin example one and two cycles give 3 and 1.5.
 
 [What can two wave directions tell us about each other?](OpticalStates/currents-and-order.md) links the order of two controls, the correlation of separated readings and a limit on repeated excitation.
 
@@ -247,6 +247,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [43G · Does maximal response determine the whole current algebra?](OpticalStates/maxpair.md) | Yes with the energy budget through four insertions. At lesser strength identical fourth moments can conceal different sixth moments. |
 | [43H · Can the extra energy assumption be removed?](OpticalStates/lowbands.md) | Yes. Individual current relations and mutual locality control every finite sequence, including soft frequencies. The internal brackets have an invariant metric. |
 | [43I · Can a measured interaction determine a curvature?](OpticalStates/framecurve.md) | Yes for the group of internal transformations in a specified metric. Two devices with this same curvature have unequal finite returns. |
+| [43J · What curvature do the prepared states have?](OpticalStates/pulsecurve.md) | At the blank, intrinsic curvature equals three times the normalized repeat deficit. An independent factor comes from the time profile. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

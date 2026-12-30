@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 43J.** Screen and compute the intrinsic projective curvature of preparations made with one fixed pulse shape and two control amplitudes. Compare their metric to the internal group, test shape dependence, and identify which overlap records would estimate it.
+**Current assignment — Note 43K.** Screen whether harmonic multiplication on a filled ring is operationally equivalent to adding independent copies. Seek the exact algebraic equivalence, limits on the time line, a distinguishing observation and the physical cost.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 43I](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 43J](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 43I |
+| Criterion | Assessment after 43J |
 |---|---|
-| Proof | [Internal group calculation](OpticalStates/framecurve-proof.md) gives curvature from two-window data under the line assumptions. |
-| Simplicity | The transformation metric is calibrated by the variance of one probe. Finite rotations still depend on higher information. |
-| Measurable distinction | [Matched test](OpticalStates/framecurve-check.md) predicts blank rates 1 and .798545. Conventional spin rotations suffice. |
+| Proof | [Pulse surface](OpticalStates/pulsecurve-proof.md) connects the curvature at the blank to the response of a repeated circular excitation. |
+| Simplicity | Order sensitivity and a time-profile integral factor the curvature. Independent coupling information is still needed. |
+| Measurable distinction | [Inverse preparation](OpticalStates/pulsecurve-check.md) compares readout probabilities .311 and .217. No departure from conventional quantum mechanics. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The internal group curvature describes controls. State preparation and spacetime require separate arguments.
+**Current limit.** The curvature measures a relative suppression. It does not determine a particular detection record.
 
 ## Progress
 
@@ -475,8 +475,9 @@
 | [43G](OpticalStates/maxpair.md) | Does maximal response determine the whole current algebra? | Yes with the energy budget through four insertions. At lesser strength identical fourth moments can conceal different sixth moments. |
 | [43H](OpticalStates/lowbands.md) | Can the extra energy assumption be removed? | Yes. Individual current relations and mutual locality control every finite sequence, including soft frequencies. The internal brackets have an invariant metric. |
 | [43I](OpticalStates/framecurve.md) | Can a measured interaction determine a curvature? | Yes for the group of internal transformations in a specified metric. Two devices with this same curvature have unequal finite returns. |
-| [43J](#from-a-wave-to-a-detector-record) | What curvature do the prepared states have? | Next |
-| [43K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [43J](OpticalStates/pulsecurve.md) | What curvature do the prepared states have? | At the blank, intrinsic curvature equals three times the normalized repeat deficit. An independent factor comes from the time profile. |
+| [43K](#from-a-wave-to-a-detector-record) | Can changing a pulse imitate extra internal channels? | Next |
+| [43L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1954,7 +1955,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 43I.** The usual bracket formula describes internal triangles. A fixed pulse does not implement the whole group.
 
-**Next assignment, 43J.** Screen and compute the intrinsic projective curvature of preparations made with one fixed pulse shape and two control amplitudes. Compare their metric to the internal group, test shape dependence, and identify which overlap records would estimate it.
+**Four hundred and fifth decision, 30 December 2026.** [43J](OpticalStates/pulsecurve.md) relates the intrinsic curvature of pulse states to repeated excitation and a fourth-power boundary integral.
+
+**Simplicity check after 43J.** One geometric number compares different preparations. Quantum amplitudes, instruments and absolute action units remain inputs.
+
+**Next assignment, 43K.** Screen whether harmonic multiplication on a filled ring is operationally equivalent to adding independent copies. Seek the exact algebraic equivalence, limits on the time line, a distinguishing observation and the physical cost.
 
 ## Define what light could minimize
 
@@ -2967,6 +2972,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[43H · Every fixed sequence follows from the separate currents](OpticalStates/lowbands.md)** Positive energy and mutual locality extend single-component bounds to every fixed finite word. The stronger premise in 43G is unnecessary.
 
 **[43I · A curvature assigned to two controls](OpticalStates/framecurve.md)** The measured mixed coefficient determines curvature in the internal group. Equal values give blank probabilities of 1 and .798545 at a finite rotation.
+
+**[43J · Repetition measured by curvature](OpticalStates/pulsecurve.md)** Curvature at the blank equals three times the relative deficit of the repeat vector, under the current hypotheses. In the spin example one and two cycles give 3 and 1.5.
 
 ## Decide what survives
 
