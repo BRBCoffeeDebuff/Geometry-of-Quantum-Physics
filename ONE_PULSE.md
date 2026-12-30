@@ -2145,6 +2145,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Where the fourth photon hides](OpticalStates/parityfour.md) · An exact ambiguity begins at four photons even with every link phase available. A first-bin flag breaks the explicit example.
 
+## 463. A complete clock at one exit can be fooled
+
+[A complete clock at one exit can be fooled](OpticalStates/fullclock.md) · The two beams can each give the same arrival records for two sources, yet their joint totals differ.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

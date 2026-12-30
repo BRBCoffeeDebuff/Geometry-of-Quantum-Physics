@@ -352,7 +352,8 @@ def main():
                        "slotphase.py", "slotphase_plot.py",
                        "onein.py", "onein_plot.py",
                        "paritytime.py", "paritytime_plot.py",
-                       "parityfour.py", "parityfour_plot.py"):
+                       "parityfour.py", "parityfour_plot.py",
+                       "fullclock.py", "fullclock_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))
