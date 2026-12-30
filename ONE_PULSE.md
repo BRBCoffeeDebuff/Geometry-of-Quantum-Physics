@@ -2265,6 +2265,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A record made too early](OpticalStates/sixrays.md) · Changing when the phase becomes available changes the result. Two arrangements rule out one measurement made early on an unknown qubit.
 
+## 493. Agreement as well as sign
+
+[Agreement as well as sign](OpticalStates/unanimous.md) · Keeping the rate of three matching signs matters more here than taking a majority.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

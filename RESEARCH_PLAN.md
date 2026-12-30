@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 49V.** Screen a simpler unknown-input experiment with three aligned dials. Test unanimity and majority, keeping every launch. Compare the effect size and required precision with the six-direction readout.
+**Current assignment — Note 49W.** Screen compatibility of readouts with several reported levels of reliability. Keep all sign patterns and determine whether the split votes shift the exact threshold.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 49U](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 49V](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Can three readers agree without comparing settings?](OpticalStates/one-message.md) A fixed source admits a local description across three complete circles. It needs infinitely many possible instructions with finite average information. [Replay Notes 49O–49T](OpticalStates/README.md#replay).
 
@@ -36,14 +36,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 49U |
+| Criterion | Assessment after 49V |
 |---|---|
-| Proof | [Proof](OpticalStates/sixrays-proof.md) distinguishes a fixed source from a classical message extracted from an unknown qubit. |
-| Simplicity | This test uses a trusted input and arbitrary classical processing after one measurement. Even unlimited classical memory is insufficient. |
-| Measurable distinction | [Design](OpticalStates/sixrays-check.md) uses two analyzer choices and four input phases. The ideal score gap is .02981. |
+| Proof | [Proof](OpticalStates/unanimous-proof.md) gives an ideal signed contrast of 39/64 against a maximum of about .55178 per launch. |
+| Simplicity | This compares a quantum input channel with a single earlier measurement. It has no dependence on a new action scale. |
+| Measurable distinction | [Design](OpticalStates/unanimous-check.md) forecasts 92,281 launches with calibrated inputs and .98 registration per reader. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A qubit or a supplied phase label can evade the classical-record restriction. No departure from standard physics is predicted.
+**Current limit.** The coarse record leaves potentially useful split votes untested.
 
 ## Progress
 
@@ -671,8 +671,9 @@
 | [49S](OpticalStates/cutprice.md) | Can a pair of random cuts cover the dark regions? | A squared difference is the area where two marks fall between two points. Countably many local products produce the full rate for less than .002. |
 | [49T](OpticalStates/allangles.md) | Is the complete ideal three-reader table local with finite shared entropy? | Yes for this fixed phase and three equatorial readers. The countable source has entropy below 16.27 bits. No finite shared support works. |
 | [49U](OpticalStates/sixrays.md) | Can one earlier classical measurement encode the unknown incident qubit? | Two dial triples 30 degrees apart demand incompatible measurements of the input. A decoder with an arbitrary classical record fails. |
-| [49V](#from-a-wave-to-a-detector-record) | Can aligned dials give a stronger test with fewer angular calibrations? | Next |
-| [49W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [49V](OpticalStates/unanimous.md) | What happens if all three dials point together? | Unanimous records at two perpendicular choices exclude an early measurement. Majority votes alone do not. |
+| [49W](#from-a-wave-to-a-detector-record) | What did the agreement test lose by assigning zero to the split votes? | Next |
+| [49X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2842,7 +2843,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 49U.** The simple geometry of two hexagons exposes the cost of assuming access to an input phase. Conventional quantum mechanics predicts the effect.
 
-**Next assignment, 49V.** Screen a simpler unknown-input experiment with three aligned dials. Test unanimity and majority, keeping every launch. Compare the effect size and required precision with the six-direction readout.
+**Five hundred and seventy-third decision, 30 December 2026.** [49V](OpticalStates/unanimous.md) derives the agreement rate and its contrast and compares the sharp two-choice bound to the channel.
+
+**Simplicity check after 49V.** Two perpendicular axes and a count of agreement simplify this trusted-input test. The conditional contrast alone fails as a witness.
+
+**Next assignment, 49W.** Screen compatibility of readouts with several reported levels of reliability. Keep all sign patterns and determine whether the split votes shift the exact threshold.
 
 ## Define what light could minimize
 
@@ -4191,6 +4196,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[49T · Three complete circles](OpticalStates/allangles.md)** One countable local law reproduces the full equatorial table exactly. A finite alphabet is impossible. The conclusion concerns one known input.
 
 **[49U · A record made too early](OpticalStates/sixrays.md)** An earlier measurement followed only by classical processing cannot reproduce the rotated six-direction records for one unknown qubit.
+
+**[49V · Agreement as well as sign](OpticalStates/unanimous.md)** Use the rate of unanimous answers and their direction. Two perpendicular settings give a larger ideal score gap than the two hexagons.
 
 ## Decide what survives
 

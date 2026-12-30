@@ -382,7 +382,8 @@ def main():
                        "realends_search.py", "realends.py", "realends_plot.py",
                        "cutprice.py", "cutprice_plot.py",
                        "allangles_search.py", "allangles.py", "allangles_plot.py",
-                       "sixrays.py", "sixrays_plot.py"):
+                       "sixrays.py", "sixrays_plot.py",
+                       "unanimous.py", "unanimous_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))
