@@ -4,7 +4,9 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Many shutters and two shared controls](OpticalStates/manyshutters.md) Splitting the target leaves more light for the actual test. It also makes small coincidence errors much harder to bound.
+**Current finding** · [Both outputs bright with no doubles](OpticalStates/brightcover.md) Fourteen paths give a balanced, fully transmitted wave. Darkness in 72 settings excludes double detection if the joint rate has at most pair terms.
+
+[Why a dark port can tell us more than a bright one](OpticalStates/darkness-and-clicks.md) traces how cancellation constrains single counts, why coincidences need a second argument and what the boundary must explain.
 
 [Can the time light spends in a device explain where it comes out?](OpticalStates/distance-and-delay.md) connects the shortest delays, the inverse squared distance rule and the failure of a surface to predict a click.
 
@@ -308,6 +310,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [45F · Does an output splitter remove the remaining amplitude restriction?](OpticalStates/fourports.md) | Three simultaneous ports and agreement of group reports extend the weak law. Even all two-output ratios leave a loophole. |
 | [45G · Do the separate detector laws force exactly one record across the original outputs?](OpticalStates/doublezero.md) | No. A three-group quantum cover can force no double in a fixed apparatus if coincidences obey path order two. Passive cancellation limits the target strength. |
 | [45H · Can small shutter groups test a nearly full-strength target?](OpticalStates/manyshutters.md) | Yes with a joint degree-two assumption. Two shared controls reach 93.94% at 64 paths, amplifying the mean error by 2,016. |
+| [45I · Can the controls themselves form part of a fully transmitted signal?](OpticalStates/brightcover.md) | Yes. Fourteen paths give a passive balanced design. The joint degree-two assumption remains essential. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

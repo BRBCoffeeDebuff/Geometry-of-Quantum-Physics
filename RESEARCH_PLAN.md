@@ -2,20 +2,22 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 45I.** Screen a single passive device with all its controls open at full transmission. Seek path vectors that certify absence of coincidences by partial cancellations while also contributing to the main signal. Test two paths along one axis, a pair reversing their left components and a bank of paths with both components positive. Check unit optical completion, noise and the simplest balanced design.
+**Current assignment — Note 45J.** Screen a way to check the joint path law without using the double-click target itself. Try the probability of no response at either port and its behavior under reversible changes of basis or grouping. Find the weakest physical price of that substitute and the smallest independent optical test. Preserve any circularity as a negative result.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 45H](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 45I](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 45H |
+[Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45I](OpticalStates/README.md#replay).
+
+| Criterion | Assessment after 45I |
 |---|---|
-| Proof | [Shared-control construction](OpticalStates/manyshutters-proof.md) tests nearly full transmission via a known subset identity including the blank correction. |
-| Simplicity | More paths can improve transmission and simultaneously make the coincidence test less sensitive. |
-| Measurable distinction | [Trial budgets](OpticalStates/manyshutters-check.md) separate a source comparison from a very costly bound on the path law. |
+| Proof | [Full-power cancellation test](OpticalStates/brightcover-proof.md) derives a conditional exclusion result at full transmission with a sharp small-error bound. |
+| Simplicity | Two reversed paths can carry the signal. Knowing the incident excitation number remains simpler when it is available. |
+| Measurable distinction | [Source and path tests](OpticalStates/brightcover-check.md) have radically different precision requirements. Ordinary two-photon input violates the joint assumption. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The auxiliary paths use some of the input. Evidence for a joint order restriction and the individual action unit remain absent.
+**Current limit.** Exclusion follows conditionally. Neither the joint path law nor an action unit follows from propagation alone.
 
 ## Progress
 
@@ -526,8 +528,9 @@
 | [45F](OpticalStates/fourports.md) | Does an output splitter remove the remaining amplitude restriction? | Three simultaneous ports and agreement of group reports extend the weak law. Even all two-output ratios leave a loophole. |
 | [45G](OpticalStates/doublezero.md) | Do the separate detector laws force exactly one record across the original outputs? | No. A three-group quantum cover can force no double in a fixed apparatus if coincidences obey path order two. Passive cancellation limits the target strength. |
 | [45H](OpticalStates/manyshutters.md) | Can small shutter groups test a nearly full-strength target? | Yes with a joint degree-two assumption. Two shared controls reach 93.94% at 64 paths, amplifying the mean error by 2,016. |
-| [45I](#from-a-wave-to-a-detector-record) | Can the controls themselves form part of a fully transmitted signal? | Next |
-| [45J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [45I](OpticalStates/brightcover.md) | Can the controls themselves form part of a fully transmitted signal? | Yes. Fourteen paths give a passive balanced design. The joint degree-two assumption remains essential. |
+| [45J](#from-a-wave-to-a-detector-record) | Can an independent blank measurement explain the joint path rule? | Next |
+| [45K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -559,6 +562,7 @@ This is the project's “time space” hypothesis. Its strongest form says the g
 | **A sphere of preparations** | A minimum on the boundary determines the response and an individual reading. | [43R–43Z synthesis](OpticalStates/winding-and-selection.md). Giving up the common phase replaces a four-ball filling by a jump across a two-sphere. A smooth invertible map can concentrate toward a pole. Check balance and compare the three-shape binary alternative independently. |
 | **The same blank on two paths** | A distance between wave histories fixes whole detector readings and their joint probabilities. | [44A–44I synthesis](OpticalStates/angles-and-amounts.md). The boundary norm gives the displaced fraction. Reconstructing equally spaced amounts also takes a common injective response and a probability rule for coherent return. Check this rule against an explicit reversible meter before interpreting it as a consequence of the boundary minimum. |
 | **Classical information on a boundary** | [44J–44R](OpticalStates/clock-and-information.md) put a sharp conditional cost on a record that must answer later angular questions. | Keep the action distance and the information cost in their own units. Test whether minimizing the filling energy of observed probabilities gives a correct held-out angular law. Check what a signed boundary adds. |
+| **One surface and two counters** | [The same optical boundary arrows allow different joint records](OpticalStates/darkness-and-clicks.md). | Derive the joint response from independently calibrated surface dynamics. Compare against independent coins and a pair source before fitting any coincidences. |
 | **Possible common explanation** | The same rule for composing adjacent regions predicts a phase, a causal response, a probability and a unit of action. | Write the map in both directions, identify what gets discarded, and exhibit a held-out test. Count all assumptions about the Hilbert space, probability, calibration, state, boundary clock, geometry and constants. Retire any claimed derivation that puts the answer into the encoding. |
 
 **Update after 44Z.** A prescribed waveform on a boundary and a table of chances require different data. [Minimizing the surface cost directly on the chances](OpticalStates/freerim.md) fails at 60°. Conversely, the [comb reconstruction](OpticalStates/teeth-proof.md) can determine every power while losing phase and timing information. Preserve a phase-sensitive comparison in any proposed physical encoding. [Distance and delay](OpticalStates/distance-and-delay.md) gives the worked examples.
@@ -2215,7 +2219,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 45H.** The counting identity simplifies the proof. Its error multiplier can overwhelm an experiment. A different arrangement of paths is needed.
 
-**Next assignment, 45I.** Screen a single passive device with all its controls open at full transmission. Seek path vectors that certify absence of coincidences by partial cancellations while also contributing to the main signal. Test two paths along one axis, a pair reversing their left components and a bank of paths with both components positive. Check unit optical completion, noise and the simplest balanced design.
+**Four hundred and fifty-sixth decision, 30 December 2026.** [45I](OpticalStates/brightcover.md) derives a fully transmitted conditional exclusion test and a sharp error bound in one interferometer.
+
+**Simplicity check after 45I.** Destructive interference bounds the joint record without assuming one incoming photon, at a price in path assumptions and settings. A known single photon is simpler.
+
+**Next assignment, 45J.** Screen a way to check the joint path law without using the double-click target itself. Try the probability of no response at either port and its behavior under reversible changes of basis or grouping. Find the weakest physical price of that substitute and the smallest independent optical test. Preserve any circularity as a negative result.
 
 ## Define what light could minimize
 
@@ -3330,6 +3338,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[45G · A shutter test for double detection](OpticalStates/doublezero.md)** Individual probabilities need not fix coincidences. A prior quantum-cover theorem and two cancellation paths give a conditional zero test in one device.
 
 **[45H · Many shutters and two shared controls](OpticalStates/manyshutters.md)** Splitting the target leaves more light for the actual test. It also makes small coincidence errors much harder to bound.
+
+**[45I · Both outputs bright with no doubles](OpticalStates/brightcover.md)** Fourteen paths give a balanced, fully transmitted wave. Darkness in 72 settings excludes double detection if the joint rate has at most pair terms.
 
 ## Decide what survives
 

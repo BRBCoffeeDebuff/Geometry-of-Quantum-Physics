@@ -2,7 +2,9 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 45H in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 45I in brief.
+
+[Why a dark port can tell us more than a bright one](darkness-and-clicks.md) traces how cancellation constrains single counts, why coincidences need a second argument and what the boundary must explain.
 
 [Can the time light spends in a device explain where it comes out?](distance-and-delay.md) connects the shortest delays, the inverse squared distance rule and the failure of a surface to predict a click.
 
@@ -766,6 +768,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## Many shutters and two shared controls
 
 [See the calculation](manyshutters.md). A pair of spare paths can test every small pair, but errors in the average are multiplied by the number of pairs.
+
+## Both outputs bright with no doubles
+
+[See the calculation](brightcover.md). The two reversed waves help send all the power to the two detectors, yet darkness constrains their coincidences only under a separate rule.
 
 ## Take stock
 

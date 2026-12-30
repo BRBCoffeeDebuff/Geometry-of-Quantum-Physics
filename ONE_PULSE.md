@@ -1,6 +1,6 @@
 # One pulse, two possible times, one detector record
 
-[Can the time light spends in a device explain where it comes out?](OpticalStates/distance-and-delay.md) · [The clock and the cost of a classical record](OpticalStates/clock-and-information.md) · [Two phase tests and the amount received](OpticalStates/angles-and-amounts.md) · [How much geometry does a 70/30 prediction need?](OpticalStates/winding-and-selection.md) · [What can a recording of light tell us?](OpticalStates/shape-and-number.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [From waves to detector symbols](OutcomeGeometry/labels.md) · [Amount and recipient](OutcomeGeometry/action.md) · [Wave guide](RayGeometry/route.md) · [Research plan](RESEARCH_PLAN.md) · [All studies](README.md) · [Phase and energy](LoopPhase/README.md) · [Absorption](Absorption/README.md) · [What the pad kept](Retention/README.md) · [Receiver tests](Receivers/README.md)
+[Why a dark port can tell us more than a bright one](OpticalStates/darkness-and-clicks.md) · [Can the time light spends in a device explain where it comes out?](OpticalStates/distance-and-delay.md) · [The clock and the cost of a classical record](OpticalStates/clock-and-information.md) · [Two phase tests and the amount received](OpticalStates/angles-and-amounts.md) · [How much geometry does a 70/30 prediction need?](OpticalStates/winding-and-selection.md) · [What can a recording of light tell us?](OpticalStates/shape-and-number.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [From waves to detector symbols](OutcomeGeometry/labels.md) · [Amount and recipient](OutcomeGeometry/action.md) · [Wave guide](RayGeometry/route.md) · [Research plan](RESEARCH_PLAN.md) · [All studies](README.md) · [Phase and energy](LoopPhase/README.md) · [Absorption](Absorption/README.md) · [What the pad kept](Retention/README.md) · [Receiver tests](Receivers/README.md)
 
 Imagine a pulse that can reach an apparatus early or late. A recording surface may keep a trace of its arrival. A controlled delay then brings the two alternatives together. One detector lights up when the waves reinforce each other, the other when their relative sign is reversed.
 
@@ -1796,6 +1796,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 ## 375. Many shutters and two shared controls
 
 [Many shutters and two shared controls](OpticalStates/manyshutters.md) · A pair of spare paths can test every small pair, but errors in the average are multiplied by the number of pairs.
+
+## 376. Both outputs bright with no doubles
+
+[Both outputs bright with no doubles](OpticalStates/brightcover.md) · The two reversed waves help send all the power to the two detectors, yet darkness constrains their coincidences only under a separate rule.
 
 ## What the geometry has earned
 
