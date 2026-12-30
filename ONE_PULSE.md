@@ -2617,6 +2617,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A ranking against one reference](OpticalStates/rankread.md) · Independent strings ordered against one reference force a common power. The geometric minimum and exhaustive labels select the square. A stationary memory breaks the inference.
 
+## 581. The wave behind the path law
+
+[The wave behind the path law](OpticalStates/idlepaths.md) · Ray invariance on unused paths and an ordered record suffice without a minimum. Only whole forward and reverse tensor powers realize the complete overlaps.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
