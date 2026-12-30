@@ -1881,6 +1881,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [What one missing count tells us](OpticalStates/oneabsent.md) · An absent count on one arm imposes a harmonic equation on the other arm. The conventional prediction uses symmetry of identical inputs.
 
+## 397. A dark spot under the microscope
+
+[A dark spot under the microscope](OpticalStates/oddtaps.md) · Nonnegative probabilities for a sparse family of detector arrays force a smooth optical comparison. The exact argument makes demands on an unbounded sequence of devices.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
