@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Testing the invisible correlation](OpticalStates/crossingtrial.md) A score from two visible axes challenges the geometric counterexample. Calibration dominates the example trial budget.
 
+[What two chords can tell us about quantum physics](OpticalStates/what-two-chords-test.md) gives a geometric test for one common device. It also shows where planar probabilities exceed the quantum limit and what a time boundary must retain. [Replay Notes 50A–50Q](OpticalStates/README.md#replay).
+
 [Can a surface record the answer before the question?](OpticalStates/before-the-choice.md) distinguishes a fixed source from a boundary that must accept an unknown state. One inequality decides when an earlier classical measurement can reproduce all 27 records in the two-axis experiment. [Replay Notes 49U–49Z](OpticalStates/README.md#replay).
 
 [Can three readers agree without comparing settings?](OpticalStates/one-message.md) A fixed source admits a local description across three complete circles. It needs infinitely many possible instructions with finite average information. [Replay Notes 49O–49T](OpticalStates/README.md#replay).
