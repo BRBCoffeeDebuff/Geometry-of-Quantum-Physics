@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 43O in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 43P in brief.
 
 [Can the same surface describe a light pulse and an empty channel?](surface-and-vacuum.md) traces the latest result from a missing sign to two possible laws for the same blank power.
 
@@ -580,6 +580,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## Two ways of going around a triangle
 
 [See the calculation](phasepair.md). Phase can vanish on every continuous loop of knob settings and still appear when we compare three states directly.
+
+## Three paths can reveal a missing sign
+
+[See the calculation](phasebill.md). A pair of mirrors invisible to distance measurements sends a coherent three-path control to opposite ports.
 
 ## Take stock
 

@@ -1617,6 +1617,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Two ways of going around a triangle](OpticalStates/phasepair.md) · Phase can vanish on every continuous loop of knob settings and still appear when we compare three states directly.
 
+## 331. Three paths can reveal a missing sign
+
+[Three paths can reveal a missing sign](OpticalStates/phasebill.md) · A pair of mirrors invisible to distance measurements sends a coherent three-path control to opposite ports.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

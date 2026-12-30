@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 43P.** Screen a coherent phase register for the same signed response. Can it measure a finite effect more simply, and can its integer label or physical action spacing be derived from the geometry? Check aliasing, back-action and reference dependence.
+**Current assignment — Note 43Q.** Screen the isoholonomic inequality and Fourier moment bounds. Can a geometric minimum at fixed phase force a two-port law on adjacent integers? Distinguish the first absolute moment from squared speed, fix the gauge operationally and seek a quantitative failure bound.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 43O](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 43P](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 43O |
+| Criterion | Assessment after 43P |
 |---|---|
-| Proof | [A zero Berry field](OpticalStates/phasepair-proof.md) can hide the signed response. Oriented triples recover it. |
-| Simplicity | Directly comparing states bypasses the ambiguity of a continuous loop but requires a phase reference. |
-| Measurable distinction | [Cycle test](OpticalStates/phasepair-check.md) separates two ordinary devices with probability contrast .00517. |
+| Proof | [Three paths suffice](OpticalStates/phasebill-proof.md) for optimal mirror discrimination. A harmonic minimum measures mean deviation about a median. |
+| Simplicity | Grouping shifts modulo three explains a perfect signal. The register supplies discrete outputs. |
+| Measurable distinction | [A finite test](OpticalStates/phasebill-check.md) gives contrast one at strength π in a controlled conventional interferometer. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A simpler instrument might connect oriented phase to a finite record. The action scale remains an input.
+**Current limit.** A minimum over phase choices does not tell us which reference is physically realized or how much action a step represents.
 
 ## Progress
 
@@ -481,8 +481,9 @@
 | [43M](OpticalStates/foldenergy.md) | Can measured energy certify agreement without a pointwise speed limit? | Yes using mean energy before and after the time change. Either one alone fails. |
 | [43N](OpticalStates/signedcurve.md) | Does a full map of pulse distances fix which circular combination repeats? | No. Two mirrors agree on all distances, Gaussian marginals and excitation energies but reverse the signed response. |
 | [43O](OpticalStates/phasepair.md) | What extra phase information determines a signed repeat? | Oriented triples suffice. Even the whole Berry field plus all distances can fail. |
-| [43P](#from-a-wave-to-a-detector-record) | Can one coherently controlled pulse expose the hidden sign and fix an action unit? | Next |
-| [43Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [43P](OpticalStates/phasebill.md) | Can one coherently controlled pulse expose the hidden sign and fix an action unit? | Three paths can expose the sign perfectly. A harmonic minimum fixes a median reference while the physical scale stays free. |
+| [43Q](#from-a-wave-to-a-detector-record) | Which minimum, if any, forces two adjacent shifts at fixed loop phase? | Next |
+| [43R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1984,7 +1985,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 43O.** A direct comparison of three states adds information absent from every loop on the pulse surface.
 
-**Next assignment, 43P.** Screen a coherent phase register for the same signed response. Can it measure a finite effect more simply, and can its integer label or physical action spacing be derived from the geometry? Check aliasing, back-action and reference dependence.
+**Four hundred and eleventh decision, 30 December 2026.** [43P](OpticalStates/phasebill.md) proves an optimal three-path comparison and interprets the least lift cost as the mean absolute shift about a median.
+
+**Simplicity check after 43P.** Clock arithmetic explains why three equally spaced settings outperform four for these mirrors.
+
+**Next assignment, 43Q.** Screen the isoholonomic inequality and Fourier moment bounds. Can a geometric minimum at fixed phase force a two-port law on adjacent integers? Distinguish the first absolute moment from squared speed, fix the gauge operationally and seek a quantitative failure bound.
 
 ## Define what light could minimize
 
@@ -3009,6 +3014,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[43N · Every distance agrees. A signed detector disagrees.](OpticalStates/signedcurve.md)** Distances can give the mean of two responses while leaving their signs unresolved.
 
 **[43O · Two ways of going around a triangle](OpticalStates/phasepair.md)** All continuous loops in a pulse plane can have zero geometric phase while three directly compared states reveal a sign.
+
+**[43P · Three paths can reveal a missing sign](OpticalStates/phasebill.md)** A three-path meter can distinguish the mirrors perfectly. The smoothest choice of phase reference puts zero at a median of the shifts.
 
 ## Decide what survives
 
