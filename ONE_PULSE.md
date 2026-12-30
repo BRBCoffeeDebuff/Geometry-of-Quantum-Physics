@@ -2901,6 +2901,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [When two snapshots determine the phase rule](OpticalStates/twotimes.md) · With a fixed real generator and less than a quarter-cycle of maximum rotation, universal power ambiguity at two times forces complex unitary evolution. The limit is sharp.
 
+## 652. What random snapshots tell us about the times between them
+
+[What random snapshots tell us about the times between them](OpticalStates/turntimes.md) · Small errors over enough random times constrain a common turn over the whole interval, even if signs were refitted. The instantaneous rate can still disagree without limit.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
