@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 43O.** Screen the smallest phase measurement that can recover each signed repeat without the current assumptions. Try a local geometric phase and a phase around a triangle. Require a test with independently calibrated pulse orientation.
+**Current assignment — Note 43P.** Screen a coherent phase register for the same signed response. Can it measure a finite effect more simply, and can its integer label or physical action spacing be derived from the geometry? Check aliasing, back-action and reference dependence.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 43N](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 43O](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 43N |
+| Criterion | Assessment after 43O |
 |---|---|
-| Proof | [Two signed repeats](OpticalStates/signedcurve-proof.md) can differ at identical distances, Gaussian laws and energy statistics. |
-| Simplicity | A metric alone cannot pick an external sign. The earlier current symmetry supplied it. |
-| Measurable distinction | [A marked output](OpticalStates/signedcurve-check.md) has probability 4.60% or zero for two distinct ordinary quantum models. |
+| Proof | [A zero Berry field](OpticalStates/phasepair-proof.md) can hide the signed response. Oriented triples recover it. |
+| Simplicity | Directly comparing states bypasses the ambiguity of a continuous loop but requires a phase reference. |
+| Measurable distinction | [Cycle test](OpticalStates/phasepair-check.md) separates two ordinary devices with probability contrast .00517. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Oriented phase information may be needed in addition to distance.
+**Current limit.** A simpler instrument might connect oriented phase to a finite record. The action scale remains an input.
 
 ## Progress
 
@@ -480,8 +480,9 @@
 | [43L](OpticalStates/foldbound.md) | Does near-minimum cost bound the error in copy records? | Yes for templates with bounded sensitivity. Fixed harmonic action alone permits an 8.35-point blank error at vanishing cost excess. |
 | [43M](OpticalStates/foldenergy.md) | Can measured energy certify agreement without a pointwise speed limit? | Yes using mean energy before and after the time change. Either one alone fails. |
 | [43N](OpticalStates/signedcurve.md) | Does a full map of pulse distances fix which circular combination repeats? | No. Two mirrors agree on all distances, Gaussian marginals and excitation energies but reverse the signed response. |
-| [43O](#from-a-wave-to-a-detector-record) | What extra phase information determines a signed repeat? | Next |
-| [43P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [43O](OpticalStates/phasepair.md) | What extra phase information determines a signed repeat? | Oriented triples suffice. Even the whole Berry field plus all distances can fail. |
+| [43P](#from-a-wave-to-a-detector-record) | Can one coherently controlled pulse expose the hidden sign and fix an action unit? | Next |
+| [43Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1979,7 +1980,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 43N.** Averaging over signs explains which part of the response is geometric under weaker assumptions.
 
-**Next assignment, 43O.** Screen the smallest phase measurement that can recover each signed repeat without the current assumptions. Try a local geometric phase and a phase around a triangle. Require a test with independently calibrated pulse orientation.
+**Four hundred and tenth decision, 30 December 2026.** [43O](OpticalStates/phasepair.md) constructs a pair with zero Berry field throughout and proves a signed reconstruction from three-state phases.
+
+**Simplicity check after 43O.** A direct comparison of three states adds information absent from every loop on the pulse surface.
+
+**Next assignment, 43P.** Screen a coherent phase register for the same signed response. Can it measure a finite effect more simply, and can its integer label or physical action spacing be derived from the geometry? Check aliasing, back-action and reference dependence.
 
 ## Define what light could minimize
 
@@ -3002,6 +3007,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[43M · Why measure energy twice?](OpticalStates/foldenergy.md)** Two energy limits suffice even for one-way clocks with extreme compression. Either alone fails.
 
 **[43N · Every distance agrees. A signed detector disagrees.](OpticalStates/signedcurve.md)** Distances can give the mean of two responses while leaving their signs unresolved.
+
+**[43O · Two ways of going around a triangle](OpticalStates/phasepair.md)** All continuous loops in a pulse plane can have zero geometric phase while three directly compared states reveal a sign.
 
 ## Decide what survives
 

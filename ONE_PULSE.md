@@ -1613,6 +1613,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Every distance agrees. A signed detector disagrees.](OpticalStates/signedcurve.md) · Two generators give the same return for any two pulses. A fixed signed detector distinguishes them.
 
+## 330. Two ways of going around a triangle
+
+[Two ways of going around a triangle](OpticalStates/phasepair.md) · Phase can vanish on every continuous loop of knob settings and still appear when we compare three states directly.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
