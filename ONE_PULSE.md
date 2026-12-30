@@ -2433,6 +2433,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [What a small error still forces](OpticalStates/softloop.md) · A quantitative overlap bound survives leakage. A sufficient mean error below 2.37 parts per million forces a higher speed than the perfect four-output minimum.
 
+## 535. The common clock reading
+
+[The common clock reading](OpticalStates/clocklaw.md) · One fixed measurement of a freely evolving clock with an energy floor leaves ambiguity for almost every pair separated by a fixed delay. A Poisson integral bounds the change of the whole measured law.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

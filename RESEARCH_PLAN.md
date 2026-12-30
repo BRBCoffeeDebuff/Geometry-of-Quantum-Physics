@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 51L.** Screen a freely evolving positive-energy light clock against a source programmed by an external phase label.
+**Current assignment — Note 51M.** Screen a quantitative error floor over a uniform interval of questions.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 51K](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 51L](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [How much light does a reliable answer cost?](OpticalStates/a-semicircle-of-light.md) One disk with half its edge dark gives a sharp geometric minimum. Sending the clock inside the message changes the bound. [Replay Notes 51A–51K](OpticalStates/README.md#replay).
 
@@ -44,14 +44,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 51K |
+| Criterion | Assessment after 51L |
 |---|---|
-| Proof | [Derivation](OpticalStates/softloop-proof.md) and boundary of validity. |
-| Simplicity | A threshold applied inside the proof gives a stable bound without clipping any physical data. |
-| Measurable distinction | [Tests](OpticalStates/softloop-check.md) and [results](OpticalStates/softloop-data.csv). |
+| Proof | [Derivation](OpticalStates/clocklaw-proof.md) and boundary of validity. |
+| Simplicity | One analytic continuation handles discrete and continuous records without specifying a detector geometry. |
+| Measurable distinction | [Tests](OpticalStates/clocklaw-check.md) and [results](OpticalStates/clocklaw-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The sufficient test requires about 1.27 million ideal error-free trials. It bounds state change, not a detector deposit.
+**Current limit.** The imaginary coordinate is a filter. The result assumes the dynamics and measurement law and leaves the energy unit unexplained.
 
 ## Progress
 
@@ -721,8 +721,9 @@
 | [51I](OpticalStates/raydial.md) | Does a turn impose a unit of change without photons? | A perfect late record costs at least one unit of mean squared projective speed. Four programmed ports attain it. Classical square-root probabilities obey the same bound. |
 | [51J](OpticalStates/hexloop.md) | Is the cost of three possible records topological? | Perfect three-record discrimination costs at least 9/8 in mean squared projective speed. Winding persists under background contamination even as the cost tends to zero. |
 | [51K](OpticalStates/softloop.md) | How much of the three-lamp cost survives imperfect records? | A quantitative overlap bound survives leakage. A sufficient mean error below 2.37 parts per million forces a higher speed than the perfect four-output minimum. |
-| [51L](#from-a-wave-to-a-detector-record) | Can an autonomous physical time evolution generate a perfect late record on even one finite observation interval? | Next |
-| [51M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [51L](OpticalStates/clocklaw.md) | Can free time generate a perfect record for a later choice? | One fixed measurement of a freely evolving clock with an energy floor leaves ambiguity for almost every pair separated by a fixed delay. A Poisson integral bounds the change of the whole measured law. |
+| [51M](#from-a-wave-to-a-detector-record) | What observable error does a finite mean energy force? | Next |
+| [51N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3066,7 +3067,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 51K.** A threshold applied inside the proof gives a stable bound without clipping any physical data.
 
-**Next assignment, 51L.** Screen a freely evolving positive-energy light clock against a source programmed by an external phase label.
+**Six hundred and fifteenth decision, 30 December 2026.** [51L](OpticalStates/clocklaw.md) extends the one-effect darkness test to a single common reference law for all later sorting rules.
+
+**Simplicity check after 51L.** One analytic continuation handles discrete and continuous records without specifying a detector geometry.
+
+**Next assignment, 51M.** Screen a quantitative error floor over a uniform interval of questions.
 
 ## Define what light could minimize
 
@@ -4499,6 +4504,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[51J · The hexagon of opposite inputs](OpticalStates/hexloop.md)** Perfect three-record discrimination costs at least 9/8 in mean squared projective speed. Winding persists under background contamination even as the cost tends to zero.
 
 **[51K · What a small error still forces](OpticalStates/softloop.md)** A quantitative overlap bound survives leakage. A sufficient mean error below 2.37 parts per million forces a higher speed than the perfect four-output minimum.
+
+**[51L · The common clock reading](OpticalStates/clocklaw.md)** One fixed measurement of a freely evolving clock with an energy floor leaves ambiguity for almost every pair separated by a fixed delay. A Poisson integral bounds the change of the whole measured law.
 
 ## Decide what survives
 
