@@ -2,24 +2,24 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 45U.** Screen whether one calibrated on/off optical measurement can replace the capped mean assumption. Use a physical routing or tap model, keep all trials and include its cost for the photon reference. Seek a bound for arbitrary brightness distributions, with finite phase control and no per-pulse number measurement by the experimenter.
+**Current assignment — Note 45V.** Screen whether the optical distance between hypothetical full/full and actual half/half probes can set the monitor efficiency directly. Remove random phase controls and photon-number optimization if possible. Use locality to justify the unmeasured pair. Test a quantum receiver with shared memory and a preparation that fails.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 45T](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 45U](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What can two counters learn from a wave?](OpticalStates/local-light.md) compares separable input waves, shared detector memories and a split photon. [Reproduce Notes 45K–45Q](OpticalStates/README.md#replay).
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 45T |
+| Criterion | Assessment after 45U |
 |---|---|
-| Proof | [Proof with arbitrary intensity fluctuations](OpticalStates/pulsebudget-proof.md) encloses a minimum of the joint report probability within two billionths. |
-| Simplicity | One straight line replaces a model of the intensity distribution. The required calibration has not yet been derived from a physical monitor. |
-| Measurable distinction | [2,400 launches after calibration](OpticalStates/pulsebudget-check.md) use 24 phase choices per arm. With no brightness information high-power waves can reproduce low coincidence rates. |
+| Proof | [One trusted on/off monitor](OpticalStates/onewatch-proof.md) removes the unknown mean of the coherent intensity mixture. |
+| Simplicity | The monitor can saturate because the bounded score also saturates. The conventional two-setting control is shorter with extra calibration. |
+| Measurable distinction | [Four routes and 1,600 launches](OpticalStates/onewatch-check.md) require independent phase choices and a trusted minimum response of the monitor for every permitted mode and strength. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The controlled experiment still assumes a photon-number law for coherent waves. The boundary minimum alone supplies neither the amount nor an individual outcome.
+**Current limit.** The test constrains a classical mixture of coherent preparations using a quantum receiver model. It has not derived a quantum action or an individual record.
 
 ## Progress
 
@@ -542,8 +542,9 @@
 | [45R](OpticalStates/vacuumtest.md) | How much can a quiet vacuum add to the two-wave test? | Removing the vacuum vector gives the exact quiet limit. At action 3.8, 80% full rates and perfect darkness, the double rate is at least 7.33%. |
 | [45S](OpticalStates/separate.md) | Can independent phase randomization simplify the two-receiver test? | Yes. At action 3.8 and .8 full rates the sharp floor is .155625. A common phase fails. |
 | [45T](OpticalStates/pulsebudget.md) | What if the coherent pulse changes on every launch? | A capped mean of 3.8 and 80% full rates force 15.2342% doubles under independent phase averaging. A fixed-strength substitution is wrong. |
-| [45U](#from-a-wave-to-a-detector-record) | Can one trusted on/off measurement remove the mean budget? | Next |
-| [45V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [45U](OpticalStates/onewatch.md) | Can one trusted on/off measurement remove the mean budget? | Yes with a calibrated response envelope. A fourth route and two independent phase controls suffice without a brightness budget. |
+| [45V](#from-a-wave-to-a-detector-record) | Can the distance itself specify a four-route comparison without phase randomization? | Next |
+| [45W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2281,7 +2282,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 45T.** A line above all fixed-intensity curves controls arbitrary mixtures without a distribution fit. The number law and an independent action calibration still enter.
 
-**Next assignment, 45U.** Screen whether one calibrated on/off optical measurement can replace the capped mean assumption. Use a physical routing or tap model, keep all trials and include its cost for the photon reference. Seek a bound for arbitrary brightness distributions, with finite phase control and no per-pulse number measurement by the experimenter.
+**Four hundred and sixty-eighth decision, 30 December 2026.** [45U](OpticalStates/onewatch.md) turns the brightness constraint into a bounded observation and finds a simpler two-attenuation control when its calibration is available.
+
+**Simplicity check after 45U.** One trusted click rate avoids a brightness fit. Independent phases and the detailed response envelope still cost more than a conventional two-attenuation comparison.
+
+**Next assignment, 45V.** Screen whether the optical distance between hypothetical full/full and actual half/half probes can set the monitor efficiency directly. Remove random phase controls and photon-number optimization if possible. Use locality to justify the unmeasured pair. Test a quantum receiver with shared memory and a preparation that fails.
 
 ## Define what light could minimize
 
@@ -3420,6 +3425,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[45S · Turn each phase separately](OpticalStates/separate.md)** At normalized action 3.8 the two independent phase controls give a sharp continuous-phase minimum of 15.56% doubles for 80% full readings. A common rotation preserves relative information.
 
 **[45T · Can occasional bright flashes fool two counters?](OpticalStates/pulsebudget.md)** Even when the receivers know each intensity, a capped average of 3.8 and full readings averaging 80% force at least 15.23% doubles with independently randomized continuous phases.
+
+**[45U · A fourth route for the light](OpticalStates/onewatch.md)** A weak trusted monitor can replace the brightness budget. The conventional two-attenuation alternative is shorter when the same counter is trusted at both settings.
 
 ## Decide what survives
 

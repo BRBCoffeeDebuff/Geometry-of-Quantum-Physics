@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Can occasional bright flashes fool two counters?](OpticalStates/pulsebudget.md) Even when the receivers know each intensity, a capped average of 3.8 and full readings averaging 80% force at least 15.23% doubles with independently randomized continuous phases.
+**Current finding** · [A fourth route for the light](OpticalStates/onewatch.md) A weak trusted monitor can replace the brightness budget. The conventional two-attenuation alternative is shorter when the same counter is trusted at both settings.
 
 [What can two counters learn from a wave?](OpticalStates/local-light.md) follows the minimum for a light history through a test of two detectors. [Replay seven studies](OpticalStates/README.md#replay).
 
@@ -324,6 +324,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [45R · How much can a quiet vacuum add to the two-wave test?](OpticalStates/vacuumtest.md) | Removing the vacuum vector gives the exact quiet limit. At action 3.8, 80% full rates and perfect darkness, the double rate is at least 7.33%. |
 | [45S · Can independent phase randomization simplify the two-receiver test?](OpticalStates/separate.md) | Yes. At action 3.8 and .8 full rates the sharp floor is .155625. A common phase fails. |
 | [45T · What if the coherent pulse changes on every launch?](OpticalStates/pulsebudget.md) | A capped mean of 3.8 and 80% full rates force 15.2342% doubles under independent phase averaging. A fixed-strength substitution is wrong. |
+| [45U · Can one trusted on/off measurement remove the mean budget?](OpticalStates/onewatch.md) | Yes with a calibrated response envelope. A fourth route and two independent phase controls suffice without a brightness budget. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

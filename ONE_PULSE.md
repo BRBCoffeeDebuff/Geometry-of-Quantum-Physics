@@ -1845,6 +1845,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Can occasional bright flashes fool two counters?](OpticalStates/pulsebudget.md) · Two strengths can beat a single fixed pulse of the same mean. Even a cap on the average of clipped intensities gives a quantitative test.
 
+## 388. A fourth route for the light
+
+[A fourth route for the light](OpticalStates/onewatch.md) · A weak monitor can answer a useful yes or no question even when a measurement of average power cannot rule out a rare flash. Its response must cover every allowed pulse.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

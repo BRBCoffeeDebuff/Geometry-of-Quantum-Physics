@@ -2,7 +2,7 @@
 
 [What can two counters learn from a wave?](local-light.md) · [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 45T in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 45U in brief.
 
 [Why a dark port can tell us more than a bright one](darkness-and-clicks.md) traces how cancellation constrains single counts, why coincidences need a second argument and what the boundary must explain.
 
@@ -816,6 +816,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## Can occasional bright flashes fool two counters?
 
 [See the calculation](pulsebudget.md). Two strengths can beat a single fixed pulse of the same mean. Even a cap on the average of clipped intensities gives a quantitative test.
+
+## A fourth route for the light
+
+[See the calculation](onewatch.md). A weak monitor can answer a useful yes or no question even when a measurement of average power cannot rule out a rare flash. Its response must cover every allowed pulse.
 
 ## Take stock
 
