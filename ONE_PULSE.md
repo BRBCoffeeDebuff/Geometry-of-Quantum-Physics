@@ -2469,6 +2469,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The unique ideal reading](OpticalStates/onlyclock.md) · Exact efficiency fixes every occupied-order probability and forces a continuous phase measurement on the occupied orbit, up to relabeling and extra uninformative labels.
 
+## 544. The value of one extra reading
+
+[The value of one extra reading](OpticalStates/clockbits.md) · With m possible times, fewer than m records leave a fixed error floor. Exactly m give inverse-energy scaling. Even one more permits exponential improvement, with a strict rate penalty at each finite memory size.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

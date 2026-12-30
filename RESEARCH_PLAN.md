@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 51U.** Screen finite records and the extra error caused by limiting what the receiver can remember.
+**Current assignment — Note 51V.** Screen the exact rate for a receiver with one extra discrete output.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 51T](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 51U](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [How much light does a reliable answer cost?](OpticalStates/a-semicircle-of-light.md) One disk with half its edge dark gives a sharp geometric minimum. Sending the clock inside the message changes the bound. [Replay Notes 51A–51K](OpticalStates/README.md#replay).
 
@@ -44,14 +44,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 51T |
+| Criterion | Assessment after 51U |
 |---|---|
-| Proof | [Derivation](OpticalStates/onlyclock-proof.md) and boundary of validity. |
-| Simplicity | The two edges of the best arc determine enough harmonic differences to exclude biased phase measures. |
-| Measurable distinction | [Tests](OpticalStates/onlyclock-check.md) and [results](OpticalStates/onlyclock-data.csv). |
+| Proof | [Derivation](OpticalStates/clockbits-proof.md) and boundary of validity. |
+| Simplicity | A single additional record opens a positive angular margin. This explains why a continuous readout can matter. |
+| Measurable distinction | [Tests](OpticalStates/clockbits-check.md) and [results](OpticalStates/clockbits-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** This identifies the ideal statistics on the tested orbit. The continuous near-optimal counterexample prevents a claim about real sharp levels.
+**Current limit.** The optimal exponent between the finite bounds is open. Classical record count is not deposited action.
 
 ## Progress
 
@@ -730,8 +730,9 @@
 | [51R](OpticalStates/clocktest.md) | Can the clock comparison be certified and tested on a finite grid? | At half a level spacing the ideal periodic binary error is between 10.44% and 10.45% by rational arithmetic. A preset finite experiment under explicit calibration assumptions retains an 8% floor. |
 | [51S](OpticalStates/nearclock.md) | Does a near-optimal clock have discrete levels? | A good score bounds the distance to integer orders. Identical mean energy and all dial readings still allow a wholly continuous spectrum whose full return is zero when an integer clock returns perfectly. |
 | [51T](OpticalStates/onlyclock.md) | What would exact optimality tell us about the clock and its detector? | Exact efficiency fixes every occupied-order probability and forces a continuous phase measurement on the occupied orbit, up to relabeling and extra uninformative labels. |
-| [51U](#from-a-wave-to-a-detector-record) | How many classical records does near-optimal performance require? | Next |
-| [51V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [51U](OpticalStates/clockbits.md) | How many distinct readings must be saved? | With m possible times, fewer than m records leave a fixed error floor. Exactly m give inverse-energy scaling. Even one more permits exponential improvement, with a strict rate penalty at each finite memory size. |
+| [51V](#from-a-wave-to-a-detector-record) | Does a direct measurement with three outputs beat binning the reading of a binary clock? | Next |
+| [51W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3111,7 +3112,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 51T.** The two edges of the best arc determine enough harmonic differences to exclude biased phase measures.
 
-**Next assignment, 51U.** Screen finite records and the extra error caused by limiting what the receiver can remember.
+**Six hundred and twenty-fourth decision, 30 December 2026.** [51U](OpticalStates/clockbits.md) derives a change of scaling from continuity at a memory limit and the geometry of overlapping decision arcs.
+
+**Simplicity check after 51U.** A single additional record opens a positive angular margin. This explains why a continuous readout can matter.
+
+**Next assignment, 51V.** Screen the exact rate for a receiver with one extra discrete output.
 
 ## Define what light could minimize
 
@@ -4562,6 +4567,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[51S · A continuous clock with the same readings](OpticalStates/nearclock.md)** A good score bounds the distance to integer orders. Identical mean energy and all dial readings still allow a wholly continuous spectrum whose full return is zero when an integer clock returns perfectly.
 
 **[51T · The unique ideal reading](OpticalStates/onlyclock.md)** Exact efficiency fixes every occupied-order probability and forces a continuous phase measurement on the occupied orbit, up to relabeling and extra uninformative labels.
+
+**[51U · The value of one extra reading](OpticalStates/clockbits.md)** With m possible times, fewer than m records leave a fixed error floor. Exactly m give inverse-energy scaling. Even one more permits exponential improvement, with a strict rate penalty at each finite memory size.
 
 ## Decide what survives
 
