@@ -1541,6 +1541,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Time doubling selects the histogram but leaves the spectrum open](OpticalStates/doubler.md) · A repeating pattern can evade every doubling check. The proof also exposes a precision problem.
 
+## 312. A smooth boundary can hide a ladder of frequencies
+
+[A smooth boundary can hide a ladder of frequencies](OpticalStates/ripple.md) · Positive reflection makes the cost nearly unique. It can still hide extremely different excitation spectra.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

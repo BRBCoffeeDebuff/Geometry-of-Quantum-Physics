@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 42W.** Screen a sharp bound on the spectral ripple allowed by derivative reflection and discrete doubling. Classify the positive spectra, track equal-time contact terms and distinguish the auxiliary spectrum from physical excitations. Ask whether a different bulk can realize each case.
+**Current assignment — Note 42X.** Screen the consistency of the reconstructed field with local disjoint-window response, the original boundary variances or calibrated traveling power. Can each select the exact smooth law? Seek a finite real-time check separate from the poor auxiliary-frequency comparison.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 42V](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 42W](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 42V |
+| Criterion | Assessment after 42W |
 |---|---|
-| Proof | [Discrete scaling](OpticalStates/doubler-proof.md) and one phase filter give Gaussianity with finite continuous second moments, stationarity and clustering. Adding a second independent scale fixes the variance up to normalization. |
-| Simplicity | Repeated doubling suffices for the Gaussian shape. The assumptions are exact at every scale. The proof uses very large powers. |
-| Measurable distinction | [Half-octave comparison](OpticalStates/doubler-check.md) can detect a .17641 contrast missed by octave comparisons. These are simulated signal laws. |
+| Proof | [Sharp ripple bound](OpticalStates/ripple-proof.md) under doubling and derivative reflection limits all auxiliary costs to within 2.620 parts per million of the normalized harmonic minimum. |
+| Simplicity | The smooth sheet estimates the cost closely. The reconstructed frequencies can still be discrete and hard to infer. |
+| Measurable distinction | [Two-band comparison](OpticalStates/ripple-check.md) fails its .005 bias allowance even at infinite sample size. A real-time response test could be more informative. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A log-periodic spectrum is possible. Reflection, the action unit and a detector record need separate arguments.
+**Current limit.** The exact underlying spectrum, physical propagation and individual records remain open.
 
 ## Progress
 
@@ -462,8 +462,9 @@
 | [42T](OpticalStates/bandpairs.md) | How much power would the paired law cost in one frequency band? | A band from zero to 10 GHz costs 16.57 fW with the vacuum supplied. Two frequencies carry excess correlations even at identical marginal laws. |
 | [42U](OpticalStates/onefilter.md) | Does one lossless phase filter single out the Gaussian boundary law? | Yes given the variance, full scale symmetry, distant independence and invariance for every linear reading. Preserving power alone fails. |
 | [42V](OpticalStates/doubler.md) | Can one filter and time doubling work without a given noise spectrum? | Gaussianity follows with stationarity, finite continuous second moments and clustering. The spectrum can still change between octaves. |
-| [42W](#from-a-wave-to-a-detector-record) | How large a repeating spectral ripple can give positive lengths? | Next |
-| [42X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [42W](OpticalStates/ripple.md) | How large can a repeating boundary ripple be with positive reflection? | At time doubling, 2.620 parts per million at most. A single reconstructed frequency per octave attains the sharp upper bound. |
+| [42X](#from-a-wave-to-a-detector-record) | What would select the exact smooth spectrum in real time? | Next |
+| [42Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1887,7 +1888,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 42V.** The selection no longer needs a preassigned variance. Even a 30% repeating ripple can pass an octave test before reflection is imposed.
 
-**Next assignment, 42W.** Screen a sharp bound on the spectral ripple allowed by derivative reflection and discrete doubling. Classify the positive spectra, track equal-time contact terms and distinguish the auxiliary spectrum from physical excitations. Ask whether a different bulk can realize each case.
+**Three hundred and ninety-second decision, 30 December 2026.** [42W](OpticalStates/ripple.md) bounds all allowed auxiliary spectra by a positive average over a logarithmic period and constructs a discrete extremizer.
+
+**Simplicity check after 42W.** The ordinary sheet estimates all auxiliary costs closely, although inversion can strongly amplify tiny differences. Additional depth structure has to earn its place with real-time observations.
+
+**Next assignment, 42X.** Screen the consistency of the reconstructed field with local disjoint-window response, the original boundary variances or calibrated traveling power. Can each select the exact smooth law? Seek a finite real-time check separate from the poor auxiliary-frequency comparison.
 
 ## Define what light could minimize
 
@@ -2874,6 +2879,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[42U · One passive filter can single out a Gaussian law](OpticalStates/onefilter.md)** If time stretching and one phase response preserve all linear readings, distant independence forces a Gaussian law at the given variance.
 
 **[42V · Time doubling selects the histogram but leaves the spectrum open](OpticalStates/doubler.md)** One filter and repeated time doubling force Gaussianity with stationarity and clustering. A repeating spectrum can still escape every octave comparison.
+
+**[42W · A smooth boundary can hide a ladder of frequencies](OpticalStates/ripple.md)** Under time doubling and positive derivative reflection every boundary cost lies within 2.620 parts per million of the normalized harmonic cost. The reconstructed frequencies can still be discrete.
 
 ## Decide what survives
 
