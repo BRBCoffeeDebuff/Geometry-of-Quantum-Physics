@@ -2,24 +2,24 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 45V.** Screen whether the optical distance between hypothetical full/full and actual half/half probes can set the monitor efficiency directly. Remove random phase controls and photon-number optimization if possible. Use locality to justify the unmeasured pair. Test a quantum receiver with shared memory and a preparation that fails.
+**Current assignment — Note 45W.** Screen whether a record geometry based on repeatable ideal filters, reversible measurement and a symmetric return probability can derive the binary overlap bound without assuming Hilbert amplitudes. Identify the exact operational assumption and seek a model violating it. Compare with general probabilistic theories and ordinary projective measurement.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 45U](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 45V](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What can two counters learn from a wave?](OpticalStates/local-light.md) compares separable input waves, shared detector memories and a split photon. [Reproduce Notes 45K–45Q](OpticalStates/README.md#replay).
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 45U |
+| Criterion | Assessment after 45V |
 |---|---|
-| Proof | [One trusted on/off monitor](OpticalStates/onewatch-proof.md) removes the unknown mean of the coherent intensity mixture. |
-| Simplicity | The monitor can saturate because the bounded score also saturates. The conventional two-setting control is shorter with extra calibration. |
-| Measurable distinction | [Four routes and 1,600 launches](OpticalStates/onewatch-check.md) require independent phase choices and a trusted minimum response of the monitor for every permitted mode and strength. |
+| Proof | [The sum of two squared wave differences](OpticalStates/matchcost-proof.md) gives a four-setting bound with entangled detector memories and arbitrary mixtures of coherent pulses. |
+| Simplicity | One square fixes the monitor setting. The two private phase controls and the photon-number search can go. |
+| Measurable distinction | [4,000-launch comparison](OpticalStates/matchcost-check.md) tests the calibrated product-wave explanation. A phase reversal demonstrates why power alone is insufficient. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The test constrains a classical mixture of coherent preparations using a quantum receiver model. It has not derived a quantum action or an individual record.
+**Current limit.** The proof uses the quantum relation between wave distance and state overlap. Deriving the detector law, a fixed action and one record from physical geometry remains open.
 
 ## Progress
 
@@ -543,8 +543,9 @@
 | [45S](OpticalStates/separate.md) | Can independent phase randomization simplify the two-receiver test? | Yes. At action 3.8 and .8 full rates the sharp floor is .155625. A common phase fails. |
 | [45T](OpticalStates/pulsebudget.md) | What if the coherent pulse changes on every launch? | A capped mean of 3.8 and 80% full rates force 15.2342% doubles under independent phase averaging. A fixed-strength substitution is wrong. |
 | [45U](OpticalStates/onewatch.md) | Can one trusted on/off measurement remove the mean budget? | Yes with a calibrated response envelope. A fourth route and two independent phase controls suffice without a brightness budget. |
-| [45V](#from-a-wave-to-a-detector-record) | Can the distance itself specify a four-route comparison without phase randomization? | Next |
-| [45W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [45V](OpticalStates/matchcost.md) | Can the distance itself specify a four-route comparison without phase randomization? | Yes. The matched difference costs 3 − 2√2 of the incoming action. It sets one monitor efficiency and bounds a joint record even with shared quantum memory. |
+| [45W](#from-a-wave-to-a-detector-record) | Can geometry of a reversible record explain the binary probability bound? | Next |
+| [45X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2286,7 +2287,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 45U.** One trusted click rate avoids a brightness fit. Independent phases and the detailed response envelope still cost more than a conventional two-attenuation comparison.
 
-**Next assignment, 45V.** Screen whether the optical distance between hypothetical full/full and actual half/half probes can set the monitor efficiency directly. Remove random phase controls and photon-number optimization if possible. Use locality to justify the unmeasured pair. Test a quantum receiver with shared memory and a preparation that fails.
+**Four hundred and sixty-ninth decision, 30 December 2026.** [45V](OpticalStates/matchcost.md) replaces both phase controls and the number optimization by a distance and one binary probability inequality.
+
+**Simplicity check after 45V.** A square and the triangle inequality give an observable test. This removes two controls and the strength budget. The coherent-state link between geometry and probability remains.
+
+**Next assignment, 45W.** Screen whether a record geometry based on repeatable ideal filters, reversible measurement and a symmetric return probability can derive the binary overlap bound without assuming Hilbert amplitudes. Identify the exact operational assumption and seek a model violating it. Compare with general probabilistic theories and ordinary projective measurement.
 
 ## Define what light could minimize
 
@@ -3427,6 +3432,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[45T · Can occasional bright flashes fool two counters?](OpticalStates/pulsebudget.md)** Even when the receivers know each intensity, a capped average of 3.8 and full readings averaging 80% force at least 15.23% doubles with independently randomized continuous phases.
 
 **[45U · A fourth route for the light](OpticalStates/onewatch.md)** A weak trusted monitor can replace the brightness budget. The conventional two-attenuation alternative is shorter when the same counter is trusted at both settings.
+
+**[45V · Can the drawing tell us how to set a detector?](OpticalStates/matchcost.md)** The squared distance between the hypothetical pair of full waves and the actual pair of half waves sets a monitor efficiency of 3 − 2√2. Neither phase control nor brightness estimation is needed.
 
 ## Decide what survives
 

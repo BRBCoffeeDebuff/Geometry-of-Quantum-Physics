@@ -1849,6 +1849,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A fourth route for the light](OpticalStates/onewatch.md) · A weak monitor can answer a useful yes or no question even when a measurement of average power cannot rule out a rare flash. Its response must cover every allowed pulse.
 
+## 389. Can the drawing tell us how to set a detector?
+
+[Can the drawing tell us how to set a detector?](OpticalStates/matchcost.md) · A weak monitor with about 18% effective efficiency tests how much the two arms can tell apart without random phase controls. The number comes from a square in wave space.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
