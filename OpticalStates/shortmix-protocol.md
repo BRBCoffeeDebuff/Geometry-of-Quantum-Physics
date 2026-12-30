@@ -11,6 +11,10 @@ Use the specified [48R mixtures](fullclock-proof.md) at zero delay phase. Collec
 * [Temporal-mode measurement tomography](https://doi.org/10.1103/PhysRevA.96.063817), Fig. 1, treats physical projections using a quantum pulse gate. [Multiphoton tomography](https://doi.org/10.1103/PhysRevLett.121.250402), Theorem 1, addresses fixed number using many linear optical settings. [Discriminating distinguishability](https://doi.org/10.1103/PhysRevA.98.043839) considers unambiguous discrimination with passive transformations and photon counting.
 * [Spagnolo et al., Theorem 2](https://doi.org/10.1103/PhysRevLett.111.130503) treats full bunching. [48R's formula](fullclock-proof.md) provides this project's two preparations. Credit the prior generating functions and earlier phase experiments. The restricted optimum for these mixtures is a design question. Searches include time-bin tomography and partial distinguishability, selected preprints and citations. No priority asserted.
 
+## Extended comparison, before simulation
+
+Also optimize over arbitrary coherent projections to **one** normalized exit mode. Check the analytic maximum against independent continuous optimization for four times. Keep the primary two-slot decision. Prespecify a separate alternative apparatus using all four times with the same outcome and calibration requirements. Treat its finite-sample comparison as the only proposed laboratory test if the short switch fails. If testing both designs, allocate .005 per tail per design.
+
 ## Checks set before numerical work
 
 Use complete output propagation and a separate scalar formula. Scan all time pairs and refine the phase and splitting grids separately. Require pointwise agreement within $10^{-8}$. Include a single slot, classically combining arrivals, and balanced sums and differences. Primary decision uses the event of exactly one registration at the optimized two-time shape, .001 absolute bias on each hypothesis, risks below .01. Retain failures. If bias blocks discrimination, report the needed precision and whether an equal superposition of all four times works at that bias.
@@ -26,4 +30,6 @@ Use complete output propagation and a separate scalar formula. Scan all time pai
 6 site:arxiv.org photon counting generating function partial distinguishability multiboson projection single port threshold detectors dark probabilities Eqs. 5 optical
 7 site:arxiv.org time-bin high dimensional quantum state tomography cascaded delay interferometers two path interfering time bins multiphoton 2026
 8 site:arxiv.org optimal receiver distinguish two mixed Fock states linear optics mode sorting photon counting bounds arbitrary binary hypothesis testing multiphoton
+9 site:arxiv.org optimal temporal mode projection photon number resolving state discrimination interferometer four-photon pulse shaping unitaries heralding bunching
+10 site:arxiv.org Heron's formula discriminant interference multiphoton optical modes optimizing quantum hypothesis counting probabilities passive discriminator total variation distance single port projections
 ~~~
