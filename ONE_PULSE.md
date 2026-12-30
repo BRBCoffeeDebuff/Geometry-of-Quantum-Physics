@@ -2533,6 +2533,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A missing direction fixes the whole wave](OpticalStates/onearm.md) · A single missing negative order on the passive orbit makes its overlap the nth power and fixes multinomial order statistics.
 
+## 560. The missing harmonic is unstable
+
+[The missing harmonic is unstable](OpticalStates/weakline.md) · Equal weights on separated frequency scales can suppress the minus-one line uniformly while the interior overlap tends to zero.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

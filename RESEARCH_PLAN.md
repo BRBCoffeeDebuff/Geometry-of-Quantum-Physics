@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 52K.** Screen stability of the missing harmonic under finite measurement precision and test high-order counterexamples.
+**Current assignment — Note 52L.** Screen a bounded return measurement averaged over two-mode orientations and derive a robust statement independent of bandwidth.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 52J](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 52K](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [When does a clock select a ladder of energies?](OpticalStates/what-time-selects.md) A periodic question selects efficient frequencies, even on a continuous spectrum. Two clocks with the same readings can still have different full-wave returns. A six-phase experiment tests what one earlier measurement can tell us. [Replay Notes 51L–51Z](OpticalStates/README.md#replay).
 
@@ -46,14 +46,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 52J |
+| Criterion | Assessment after 52K |
 |---|---|
-| Proof | [Derivation](OpticalStates/onearm-proof.md) and boundary of validity. |
-| Simplicity | The entire wave law follows from one contour integral condition. The usual binomial expansion is shorter once the representation is given. |
-| Measurable distinction | [Tests](OpticalStates/onearm-check.md) and [results](OpticalStates/onearm-data.csv). |
+| Proof | [Derivation](OpticalStates/weakline-proof.md) and boundary of validity. |
+| Simplicity | The counterexample needs arbitrarily large signed orders. It identifies a weakness of the proposed test. |
+| Measurable distinction | [Tests](OpticalStates/weakline-check.md) and [results](OpticalStates/weakline-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The Hilbert space, coherent mixing, an occupied input and the probability interpretation remain assumptions.
+**Current limit.** This challenges an inference and supplies no negative optical energy or departure from quantum mechanics.
 
 ## Progress
 
@@ -748,8 +748,9 @@
 | [52H](OpticalStates/pairplates.md) | How many changes of basis between nonlinear phase operations are enough? | Three layers of ordinary delays and ideal self-Kerr phases route the pair exactly. Two layers nearly succeed in simulation and remain unresolved. |
 | [52I](OpticalStates/emptyarm.md) | Can an empty path and reversible mixing force integer orders? | A contractible relative turn plus an exactly zero arm forces integer phase orders on its passive orbit. Without that calibration a continuous common shift is possible. |
 | [52J](OpticalStates/onearm.md) | Does one occupied path determine the many-path counting law? | A single missing negative order on the passive orbit makes its overlap the nth power and fixes multinomial order statistics. |
-| [52K](#from-a-wave-to-a-detector-record) | Does a uniformly weak line guarantee the correct interior wave? | Next |
-| [52L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [52K](OpticalStates/weakline.md) | Does a uniformly weak line guarantee the correct interior wave? | Equal weights on separated frequency scales can suppress the minus-one line uniformly while the interior overlap tends to zero. |
+| [52L](#from-a-wave-to-a-detector-record) | Can one return probability averaged over orientations replace the fragile harmonic test? | Next |
+| [52M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3195,7 +3196,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 52J.** The entire wave law follows from one contour integral condition. The usual binomial expansion is shorter once the representation is given.
 
-**Next assignment, 52K.** Screen stability of the missing harmonic under finite measurement precision and test high-order counterexamples.
+**Six hundred and fortieth decision, 30 December 2026.** [52K](OpticalStates/weakline.md) constructs finite representations that defeat every fixed single-line tolerance at unbounded bandwidth.
+
+**Simplicity check after 52K.** The counterexample needs arbitrarily large signed orders. It identifies a weakness of the proposed test.
+
+**Next assignment, 52L.** Screen a bounded return measurement averaged over two-mode orientations and derive a robust statement independent of bandwidth.
 
 ## Define what light could minimize
 
@@ -4678,6 +4683,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[52I · An empty path fixes the shared offset](OpticalStates/emptyarm.md)** A contractible relative turn plus an exactly zero arm forces integer phase orders on its passive orbit. Without that calibration a continuous common shift is possible.
 
 **[52J · A missing direction fixes the whole wave](OpticalStates/onearm.md)** A single missing negative order on the passive orbit makes its overlap the nth power and fixes multinomial order statistics.
+
+**[52K · The missing harmonic is unstable](OpticalStates/weakline.md)** Equal weights on separated frequency scales can suppress the minus-one line uniformly while the interior overlap tends to zero.
 
 ## Decide what survives
 
