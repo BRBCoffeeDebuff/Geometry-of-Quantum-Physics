@@ -2,7 +2,7 @@
 
 [Where the geometry of a light pulse works and where it breaks](square-and-record.md) · [What can two counters learn from a wave?](local-light.md) · [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 46B in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 46C in brief.
 
 [Why a dark port can tell us more than a bright one](darkness-and-clicks.md) traces how cancellation constrains single counts, why coincidences need a second argument and what the boundary must explain.
 
@@ -848,6 +848,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## One acceptable answer at a time can still lead to an impossibility
 
 [See the calculation](emptyrow.md). A second copy exposes a false account of the surviving wave. One balanced splitter already catches the smallest example.
+
+## What one missing count tells us
+
+[See the calculation](oneabsent.md). An absent count on one arm imposes a harmonic equation on the other arm. The conventional prediction uses symmetry of identical inputs.
 
 ## Take stock
 

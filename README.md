@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [One acceptable answer at a time can still lead to an impossibility](OpticalStates/emptyrow.md) A table with a perfect return on one input would require a probability of minus two ninths when two copies interfere. Testing specific joint outcomes recovers the intended state.
+**Current finding** · [What one missing count tells us](OpticalStates/oneabsent.md) A fixed splitter, a quiet arm and a weak tap connect a smooth probability scan to a pure optical amplitude. A random sign on bright waves defeats the approximate converse.
 
 [Where the geometry of a light pulse works and where it breaks](OpticalStates/square-and-record.md) connects the monitor sensitivity to the minimum for light over time. Three matches show why this distance cannot describe every preparation. [Replay Notes 45R–45Z](OpticalStates/README.md#replay).
 
@@ -334,6 +334,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [45Z · Can a common boundary geometry explain the assumed return pairing?](OpticalStates/threewaves.md) | Three returns exclude a universal Gaussian history geometry even with common random mixtures. The coherent-sector law survives. |
 | [46A · Can the boundary geometry determine the action of a filter that distinguishes the blank?](OpticalStates/keepwave.md) | Identical bare phases, repeatable flags and reciprocity allow different returns. Saturated return fixes the output if its scan is positive in the operator sense. |
 | [46B · Does the return argument really need positivity for tests beyond the original waves?](OpticalStates/emptyrow.md) | A false table meets every single-wave positivity check. A family of two-copy probabilities replaces full positivity at a saturated return. |
+| [46C · Can one balanced mixer replace the growing family of optical comparisons?](OpticalStates/oneabsent.md) | An absent linear tap response forces the pure-state form of a smooth one-mode scan. Arbitrarily small slopes can hide strong mixing. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

@@ -1877,6 +1877,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One acceptable answer at a time can still lead to an impossibility](OpticalStates/emptyrow.md) · A second copy exposes a false account of the surviving wave. One balanced splitter already catches the smallest example.
 
+## 396. What one missing count tells us
+
+[What one missing count tells us](OpticalStates/oneabsent.md) · An absent count on one arm imposes a harmonic equation on the other arm. The conventional prediction uses symmetry of identical inputs.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
