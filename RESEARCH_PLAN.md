@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 50S.** Screen the actual phase information in four coherent optical pulses with a common reference. Compare their optimal parity response with a phase qubit and the known-wave controller.
+**Current assignment — Note 50T.** Screen a two-mode realization with the same distance between every pair of wave histories and a different phase area. Test whether the sign scores change at fixed action and whether coherent pulses give a realizable comparison.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 50R](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 50S](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What two chords can tell us about quantum physics](OpticalStates/what-two-chords-test.md) gives a geometric test for one common device. It also shows where planar probabilities exceed the quantum limit and what a time boundary must retain. [Replay Notes 50A–50Q](OpticalStates/README.md#replay).
 
@@ -40,14 +40,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 50R |
+| Criterion | Assessment after 50S |
 |---|---|
-| Proof | [Derivation](OpticalStates/maskwave-proof.md) and boundary of validity. |
-| Simplicity | Two diameters recover the known qubit limit. Neither the time norm nor the individual rates determines the joint coefficients. |
-| Measurable distinction | [Tests](OpticalStates/maskwave-check.md) and [results](OpticalStates/maskwave-data.csv). |
+| Proof | [Derivation](OpticalStates/pulsebits-proof.md) and boundary of validity. |
+| Simplicity | One scalar product and four residue masses determine the ideal score. The reference and the coherent source law are assumptions. |
+| Measurable distinction | [Tests](OpticalStates/pulsebits-check.md) and [results](OpticalStates/pulsebits-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A wave label, an unknown qubit and a physical coherent field are distinct resources.
+**Current limit.** The intensity is a receiver crossover, with no universal action spacing.
 
 ## Progress
 
@@ -698,8 +698,9 @@
 | [50P](OpticalStates/crossing.md) | Do crossing chords recognize a common quantum device? | Yes for one planar input and two planar qubit readers. Every obstruction has a four-preparation witness, and the worst half-gap equals the exact affine fitting error. |
 | [50Q](OpticalStates/crossingtrial.md) | Can the missing correlation be tested using only measured signs? | A registered score with four preparations and two local axes separates the mathematical alternative by 0.3073 percentage points before errors. |
 | [50R](OpticalStates/maskwave.md) | Does the minimum assigned to a light history enforce the crossing rule? | Identical minimum distances and individual readings allow two joint laws on opposite sides of the qubit bound. |
-| [50S](#from-a-wave-to-a-detector-record) | How much can a pulse really tell two readers about its phase? | Next |
-| [50T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [50S](OpticalStates/pulsebits.md) | How well can one coherent pulse answer a question asked late? | Above 0.753859 mean received photons the optimal late receiver matches early binary accuracy for the four specified phases. |
+| [50T](#from-a-wave-to-a-detector-record) | Can optical preparations at identical boundary distances require different late receivers? | Next |
+| [50U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2964,7 +2965,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 50R.** Two diameters recover the known qubit limit. Neither the time norm nor the individual rates determines the joint coefficients.
 
-**Next assignment, 50S.** Screen the actual phase information in four coherent optical pulses with a common reference. Compare their optimal parity response with a phase qubit and the known-wave controller.
+**Five hundred and ninety-sixth decision, 30 December 2026.** [50S](OpticalStates/pulsebits.md) reduces the four-phase receiver to an angle between two vectors and proves the finite crossover with a constructive measurement.
+
+**Simplicity check after 50S.** One scalar product and four residue masses determine the ideal score. The reference and the coherent source law are assumptions.
+
+**Next assignment, 50T.** Screen a two-mode realization with the same distance between every pair of wave histories and a different phase area. Test whether the sign scores change at fixed action and whether coherent pulses give a realizable comparison.
 
 ## Define what light could minimize
 
@@ -4359,6 +4364,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[50Q · Testing the invisible correlation](OpticalStates/crossingtrial.md)** A score from two visible axes challenges the geometric counterexample. Calibration dominates the example trial budget.
 
 **[50R · One harmonic, two readers](OpticalStates/maskwave.md)** Identical minimum distances and individual readings allow two joint laws on opposite sides of the qubit bound.
+
+**[50S · Two questions for one pulse](OpticalStates/pulsebits.md)** Above 0.753859 mean received photons the optimal late receiver matches early binary accuracy for the four specified phases.
 
 ## Decide what survives
 

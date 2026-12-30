@@ -2357,6 +2357,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One harmonic, two readers](OpticalStates/maskwave.md) · Identical minimum distances and individual readings allow two joint laws on opposite sides of the qubit bound.
 
+## 516. Two questions for one pulse
+
+[Two questions for one pulse](OpticalStates/pulsebits.md) · Above 0.753859 mean received photons the optimal late receiver matches early binary accuracy for the four specified phases.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
