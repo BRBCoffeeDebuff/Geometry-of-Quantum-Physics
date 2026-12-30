@@ -2661,6 +2661,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A colour spectrum can forget the clock](OpticalStates/gateclock.md) · For one nine-tone target the exact spectrum and first time gate need three initially occupied clock levels with energy-dependent coupling. The usual uniform shift cannot match the gate at finite width.
 
+## 592. Two timings reveal more of the clock
+
+[Two timings reveal more of the clock](OpticalStates/dualclock.md) · The specified spectrum and two gated totals require exactly five consecutive coherent drive levels. A shaped time gate and a spectral score suffice for the exclusion.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
