@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 53U.** Screen an autonomous drive of fixed finite energy used on a train. Determine how long the shared-phase explanation can last, including boundary events, resource depletion and the full unconditional record.
+**Current assignment — Note 53V.** Screen the cost of removing duration information. Can the same reversible switch imitate a train for every length at optimal wave fidelity, and how does the answer depend on the spectrum?
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 53T](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 53U](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Where does a light pulse keep time?](OpticalStates/what-the-switch-keeps.md) A surface measures how far a switch moves light in frequency. The same pulse can have a timing pattern only a joint reader can see. [Replay Notes 53K–53T](OpticalStates/README.md#replay).
 
@@ -54,14 +54,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 53T |
+| Criterion | Assessment after 53U |
 |---|---|
-| Proof | [Derivation](OpticalStates/morepulses-proof.md) and boundary of validity. |
-| Simplicity | The common time origin can be absent from every accessible measurement. Only the clock levels matching the signal spacings can recover it. |
-| Measurable distinction | [Tests](OpticalStates/morepulses-check.md) and [results](OpticalStates/morepulses-data.csv). |
+| Proof | [Derivation](OpticalStates/energywalk-proof.md) and boundary of validity. |
+| Simplicity | Keeping a running energy sum solves the frequency-record obstruction. The closest coherent train depends on the distance used. |
+| Measurable distinction | [Tests](OpticalStates/energywalk-check.md) and [results](OpticalStates/energywalk-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** This reference-frame comparison presupposes quantum coherence and the measurement rule. It derives no action unit or individual count.
+**Current limit.** The energy quantum and one excitation per slot were supplied. The collective optimum can require a counter and advance knowledge of the duration.
 
 ## Progress
 
@@ -792,8 +792,9 @@
 | [53R](OpticalStates/commonclock.md) | What if the meter uses the same drive? | One sharp input energy for each part suffices with joint access. A bound on entanglement survives if every off-sector incident is counted. |
 | [53S](OpticalStates/twopulse.md) | Can two outgoing pulses reveal the clock without a timed gate? | Exact purity ceilings for nine clock widths survive independent tests. Reusing a drive turns a 4.99% coincidence rate into zero with identical single-pulse states. |
 | [53T](OpticalStates/morepulses.md) | Can more pulses replace a timing standard? | A fixed independent clock limits discrimination of aligned light from one common random shift, even with unlimited pulses. Frequency gaps can make a small clock completely blind. |
-| [53U](#from-a-wave-to-a-detector-record) | Can a fixed physical drive keep producing the same apparent pure signal without an unlimited energy buffer? | Next |
-| [53V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [53U](OpticalStates/energywalk.md) | How long can a limited drive sustain a common phase? | With four steps of storage either way, 12.16% of ideal 64-pulse trains cross a forbidden energy boundary. Final energy misses some excursions. The optimal wave comparison and tone comparison differ. |
+| [53V](#from-a-wave-to-a-detector-record) | Can one fixed switch meet every duration without sacrificing agreement in phase? | Next |
+| [53W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3387,7 +3388,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 53T.** The common time origin can be absent from every accessible measurement. Only the clock levels matching the signal spacings can recover it.
 
-**Next assignment, 53U.** Screen an autonomous drive of fixed finite energy used on a train. Determine how long the shared-phase explanation can last, including boundary events, resource depletion and the full unconditional record.
+**Six hundred and seventy-sixth decision, 30 December 2026.** [53U](OpticalStates/energywalk.md) solves the best feasible finite-length comparison for tone lists, squared fidelity and collective trace distance.
+
+**Simplicity check after 53U.** Keeping a running energy sum solves the frequency-record obstruction. The closest coherent train depends on the distance used.
+
+**Next assignment, 53V.** Screen the cost of removing duration information. Can the same reversible switch imitate a train for every length at optimal wave fidelity, and how does the answer depend on the spectrum?
 
 ## Define what light could minimize
 
@@ -4942,6 +4947,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[53S · Two pulses can keep a common record](OpticalStates/twopulse.md)** Exact purity ceilings for nine clock widths survive independent tests. Reusing a drive turns a 4.99% coincidence rate into zero with identical single-pulse states.
 
 **[53T · A longer signal cannot supply its own time origin](OpticalStates/morepulses.md)** A fixed independent clock limits discrimination of aligned light from one common random shift, even with unlimited pulses. Frequency gaps can make a small clock completely blind.
+
+**[53U · A switch can run out and appear full again](OpticalStates/energywalk.md)** With four steps of storage either way, 12.16% of ideal 64-pulse trains cross a forbidden energy boundary. Final energy misses some excursions. The optimal wave comparison and tone comparison differ.
 
 ## Decide what survives
 

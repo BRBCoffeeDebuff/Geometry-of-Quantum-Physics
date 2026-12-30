@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A longer signal cannot supply its own time origin](OpticalStates/morepulses.md) A fixed independent clock limits discrimination of aligned light from one common random shift, even with unlimited pulses. Frequency gaps can make a small clock completely blind.
+**Current finding** · [A switch can run out and appear full again](OpticalStates/energywalk.md) With four steps of storage either way, 12.16% of ideal 64-pulse trains cross a forbidden energy boundary. Final energy misses some excursions. The optimal wave comparison and tone comparison differ.
 
 [Where does a light pulse keep time?](OpticalStates/what-the-switch-keeps.md) A surface measures how far a switch moves light in frequency. The same pulse can have a timing pattern only a joint reader can see. [Replay Notes 53K–53T](OpticalStates/README.md#replay).
 
@@ -574,6 +574,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [53R · What if the meter uses the same drive?](OpticalStates/commonclock.md) | One sharp input energy for each part suffices with joint access. A bound on entanglement survives if every off-sector incident is counted. |
 | [53S · Can two outgoing pulses reveal the clock without a timed gate?](OpticalStates/twopulse.md) | Exact purity ceilings for nine clock widths survive independent tests. Reusing a drive turns a 4.99% coincidence rate into zero with identical single-pulse states. |
 | [53T · Can more pulses replace a timing standard?](OpticalStates/morepulses.md) | A fixed independent clock limits discrimination of aligned light from one common random shift, even with unlimited pulses. Frequency gaps can make a small clock completely blind. |
+| [53U · How long can a limited drive sustain a common phase?](OpticalStates/energywalk.md) | With four steps of storage either way, 12.16% of ideal 64-pulse trains cross a forbidden energy boundary. Final energy misses some excursions. The optimal wave comparison and tone comparison differ. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

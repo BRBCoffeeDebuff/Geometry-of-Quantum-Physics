@@ -2677,6 +2677,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A longer signal cannot supply its own time origin](OpticalStates/morepulses.md) · A fixed independent clock limits discrimination of aligned light from one common random shift, even with unlimited pulses. Frequency gaps can make a small clock completely blind.
 
+## 596. A switch can run out and appear full again
+
+[A switch can run out and appear full again](OpticalStates/energywalk.md) · With four steps of storage either way, 12.16% of ideal 64-pulse trains cross a forbidden energy boundary. Final energy misses some excursions. The optimal wave comparison and tone comparison differ.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
