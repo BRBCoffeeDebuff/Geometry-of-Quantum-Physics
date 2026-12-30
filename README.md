@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A clock that only turns forward](OpticalStates/windowclock.md) Positive bounded angles suffice in principle. Uniform sampling on one radian distinguishes a named 49-path fault more readily than concentrating near zero.
+**Current finding** · [When a finite list of angles is enough](OpticalStates/finiteclock.md) A relative error bound closes the gap between samples. A trillion settings suffice in our 49-path example, with no claim that this is necessary.
 
 [What can returning light tell us about the inside of a detector?](OpticalStates/inside-the-meter.md) Two shortest arcs constrain where energy was held, even during motion. A complete brief exchange can still escape a finite-precision test. [Replay Notes 46I–46Q](OpticalStates/README.md#replay).
 
@@ -360,6 +360,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [46V · Does shortening a delay remove the invisible energy substitution with just two patterns?](OpticalStates/shortmask.md) | Every predetermined short duration has an exact 49-path counterexample. One fixed device passing along a sequence tending to zero must store the correct amount and location. |
 | [46W · Can a distribution of delays replace the derivative at zero?](OpticalStates/randomstrength.md) | A random signed strength suffices under a uniform mean and conservation. The first modest precision test fails. |
 | [46X · Do the random angles have to be unlimited or signed?](OpticalStates/windowclock.md) | A positive bounded interval suffices. Phase order affects the precision. A uniform test separates the named 49-path fault. |
+| [46Y · Can finitely many strengths ever suffice exactly?](OpticalStates/finiteclock.md) | Yes under conserved motion with a mean cap. A proof with a trillion settings for 49 paths has little practical force. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

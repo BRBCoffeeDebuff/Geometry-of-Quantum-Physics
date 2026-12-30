@@ -1965,6 +1965,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A clock that only turns forward](OpticalStates/windowclock.md) · A clock can turn only forward through a limited angle. How much of the boundary we see controls the guaranteed error.
 
+## 418. When a finite list of angles is enough
+
+[When a finite list of angles is enough](OpticalStates/finiteclock.md) · When little energy is misplaced there is less freedom to bend the response between samples. The finite construction is costly.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
