@@ -2289,6 +2289,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Seven launches in eight](OpticalStates/qubitshare.md) · The cost of two late choices is exactly seven stored qubits per eight ideal launches on average.
 
+## 499. The failure of blind discarding
+
+[The failure of blind discarding](OpticalStates/allcuts.md) · Two aligned readers and a perpendicular third leave too little freedom to discard one input in sixteen.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

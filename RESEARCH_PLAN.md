@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 50B.** Screen all independent rotations of the three phase analyzers. Test a common input-independent part of the effective measurements by minimizing their total smallest eigenvalues. Compare with the continuum of sharp rotated hexagons.
+**Current assignment — Note 50C.** Screen a fixed trine measurement on the classical branch. Seek a uniform analytic bound on the noise content and construct a residual measurement for every angle.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 50A](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 50B](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Can a surface record the answer before the question?](OpticalStates/before-the-choice.md) distinguishes a fixed source from a boundary that must accept an unknown state. One inequality decides when an earlier classical measurement can reproduce all 27 records in the two-axis experiment. [Replay Notes 49U–49Z](OpticalStates/README.md#replay).
 
@@ -38,14 +38,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 50A |
+| Criterion | Assessment after 50B |
 |---|---|
-| Proof | [Proof](OpticalStates/qubitshare-proof.md) gives the exact stored fraction across a cut for two hexagonal measurements. |
-| Simplicity | Classical outcomes can be generated early on some launches. The bound concerns memory use on the mixed input. |
-| Measurable distinction | [Test](OpticalStates/qubitshare-check.md) gives the confidence penalty for inferring the minimal fraction from counts. |
+| Proof | [Proof](OpticalStates/allcuts-proof.md) gives the exact rotational cost and a counterexample to blind discarding for the larger family. |
+| Simplicity | A classical memory can retain information about an input measured early. |
+| Measurable distinction | [Checks](OpticalStates/allcuts-check.md) compare all eight effects directly at 168 triples. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A fraction of launches cannot by itself set the duration or the energy of storage.
+**Current limit.** The lower bound alone cannot decide whether it is attainable on three full circles.
 
 ## Progress
 
@@ -679,8 +679,9 @@
 | [49Y](OpticalStates/fivescores.md) | Can one score use every partial launch? | With fixed simple weights the trusted input test survives .80 efficiency and .995 visibility in the forecast. One surviving sign earns more weight than a split vote. |
 | [49Z](OpticalStates/onebound.md) | Does a single inequality decide compatibility at every efficiency? | Yes for the specified two-axis channel. At full visibility a single earlier measurement works exactly through registration probability .6655393306… per reader. |
 | [50A](OpticalStates/qubitshare.md) | How often must a qubit survive until the choice? | Seven launches in eight at the ideal two hexagons. A preset coin attains the minimum even against decisions made on the input. |
-| [50B](#from-a-wave-to-a-detector-record) | What must survive for all three independently chosen angles? | Next |
-| [50C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [50B](OpticalStates/allcuts.md) | What if all three dials move independently? | All rotations need a stored fraction of at least 15/16. Ignoring one input in sixteen cannot attain it across three independent dials. |
+| [50C](#from-a-wave-to-a-detector-record) | Can a three-symbol record on the saved launches achieve the rotational bound? | Next |
+| [50D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2875,7 +2876,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 50A.** A known resource measure becomes a one-line function of two calibrated quantities. It adds no action scale.
 
-**Next assignment, 50B.** Screen all independent rotations of the three phase analyzers. Test a common input-independent part of the effective measurements by minimizing their total smallest eigenvalues. Compare with the continuum of sharp rotated hexagons.
+**Five hundred and seventy-ninth decision, 30 December 2026.** [50B](OpticalStates/allcuts.md) exhibits a perpendicular setting with only .035821 of input-independent output available.
+
+**Simplicity check after 50B.** Counting forbidden directions is simple. Identifying a useful common earlier record is harder.
+
+**Next assignment, 50C.** Screen a fixed trine measurement on the classical branch. Seek a uniform analytic bound on the noise content and construct a residual measurement for every angle.
 
 ## Define what light could minimize
 
@@ -4236,6 +4241,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[49Z · The exact boundary for all 27 records](OpticalStates/onebound.md)** For this channel compatibility is equivalent to one scalar inequality. It fails as a sufficient condition for arbitrary reliability levels.
 
 **[50A · Seven launches in eight](OpticalStates/qubitshare.md)** For two late choices, a coin and a guess achieve the exact minimum fraction retaining a qubit. This is an implementation cost.
+
+**[50B · The failure of blind discarding](OpticalStates/allcuts.md)** A sharp bound for the rotating hexagon survives as a lower bound. The easiest construction fails for independent choices.
 
 ## Decide what survives
 
