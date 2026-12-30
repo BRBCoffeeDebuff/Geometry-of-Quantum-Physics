@@ -2825,6 +2825,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [When one lamp certifies the whole amount](OpticalStates/shortmark.md) · At the minimum calibrated peak sensitivity, perfect reports force all the action to the reporting site under a product input assumption. Increasing sensitivity by a factor of 10/7 hides an 80%, 10%, 10% split.
 
+## 633. The spare lamp test
+
+[The spare lamp test](OpticalStates/litshare.md) · Random assignment and one spare bound the mean amount at the lamp that lights, even with entangled memories. At minimum sensitivity a perfect lamp gets everything. At twice that sensitivity an empty site can light.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
