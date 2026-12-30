@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [The hidden ambiguity in a phase return](OpticalStates/equalreturn.md) At fixed total, smooth probabilities, phase calibration and a return depending only on the wave displacement imply whole units and binomial shares. A spurious zero requires a sharp turn.
+**Current finding** · [One blank measured two ways](OpticalStates/sameblank.md) Equating direct and reversed empty events fixes binomial phase labels without smoothness. A calibrated mean and one injective clock then fix equal action steps.
 
 [How much geometry does a 70/30 prediction need?](OpticalStates/winding-and-selection.md) connects phase winding, the two sides of a state sphere and the fourth setting that exposes a false probability law.
 
@@ -275,6 +275,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [44E · Can the same splitter geometry force a fixed amount and its destination?](OpticalStates/divider.md) | Equal action scales from sensitivity and raw imbalance force whole units and binomial division when the total distribution is conserved. Centered noise fails. |
 | [44F · How much conservation does a splitter need?](OpticalStates/changing.md) | Conserving only the mean admits dependent division and even fractional amounts at equality. Uniform bounds of every moment order force whole readings. A bounded counterexample still defeats conditional allocation. |
 | [44G · Can an equal return after equal wave displacements replace the optimality assumption?](OpticalStates/equalreturn.md) | A calibrated characteristic phase, smooth probabilities and equal returns at equal wave displacements force a binomial split. A moving set of fractional readings evades weak continuity. |
+| [44H · Does identifying the return with the same empty-port event simplify the explanation?](OpticalStates/sameblank.md) | The fastest phase oscillation fixes the blank curve. A strictly increasing response and the mean wave split give a common unit without specifying a linear conversion or any smoothness. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

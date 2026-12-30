@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 44G in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 44H in brief.
 
 [How much geometry does a 70/30 prediction need?](winding-and-selection.md) follows a test from a phase dial to a table of measured binary answers.
 
@@ -654,6 +654,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## The hidden ambiguity in a phase return
 
 [See the calculation](equalreturn.md). The phase response of a reversing splitter fixes the histogram if it varies smoothly and equal wave displacements give equal returns.
+
+## One blank measured two ways
+
+[See the calculation](sameblank.md). The fastest oscillation compares the two extreme readings. Equating direct and reversed blanks fixes the clock labels. An average split then fixes the amounts.
 
 ## Take stock
 

@@ -1689,6 +1689,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The hidden ambiguity in a phase return](OpticalStates/equalreturn.md) · The phase response of a reversing splitter fixes the histogram if it varies smoothly and equal wave displacements give equal returns.
 
+## 349. One blank measured two ways
+
+[One blank measured two ways](OpticalStates/sameblank.md) · The fastest oscillation compares the two extreme readings. Equating direct and reversed blanks fixes the clock labels. An average split then fixes the amounts.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
