@@ -1737,6 +1737,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A surface that chooses the wrong fringe](OpticalStates/freerim.md) · The same mathematical surface that measures wave differences gives the wrong fringe when allowed to set the unknown detector responses.
 
+## 361. What a reference beam can tell us
+
+[What a reference beam can tell us](OpticalStates/passdial.md) · In a reference interferometer the bend of the fringe at a perfect match can fix the whole curve. Five passive delays defeat the argument for direct intensities.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

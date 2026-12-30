@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 44S in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 44T in brief.
 
 [What would a geometric detector have to remember?](clock-and-information.md) shows how a cheaper model passes every nearby question and fails at a distance.
 
@@ -704,6 +704,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## A surface that chooses the wrong fringe
 
 [See the calculation](freerim.md). The same mathematical surface that measures wave differences gives the wrong fringe when allowed to set the unknown detector responses.
+
+## What a reference beam can tell us
+
+[See the calculation](passdial.md). In a reference interferometer the bend of the fringe at a perfect match can fix the whole curve. Five passive delays defeat the argument for direct intensities.
 
 ## Take stock
 
