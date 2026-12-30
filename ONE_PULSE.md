@@ -1809,6 +1809,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The cost of agreeing which lamp lights](OpticalStates/quietshare.md) · Pre-existing correlation can reproduce the two-counter results, but in this local model it has a price that grows as measurements become more precise.
 
+## 379. Why discarding light can tell us more
+
+[Why discarding light can tell us more](OpticalStates/onecut.md) · Each lamp can infer the setting of the other when nothing is lost. Sending a fixed small fraction to a dump changes that.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 45K in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 45L in brief.
 
 [Why a dark port can tell us more than a bright one](darkness-and-clicks.md) traces how cancellation constrains single counts, why coincidences need a second argument and what the boundary must explain.
 
@@ -780,6 +780,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## The cost of agreeing which lamp lights
 
 [See the calculation](quietshare.md). Pre-existing correlation can reproduce the two-counter results, but in this local model it has a price that grows as measurements become more precise.
+
+## Why discarding light can tell us more
+
+[See the calculation](onecut.md). Each lamp can infer the setting of the other when nothing is lost. Sending a fixed small fraction to a dump changes that.
 
 ## Take stock
 

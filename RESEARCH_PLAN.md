@@ -2,22 +2,22 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 45L.** Screen the case without a dump. Test whether complementary full-power splits can use a finite shared record at perfect efficiency even when arbitrary attenuation forces infinite mutual information. Count the minimal entropy for the full grid and continuum, examine physical regularity of the counterexample, and seek a sparse set of attenuated settings to distinguish the mechanisms.
+**Current assignment — Note 45M.** Screen whether a finite expected number of local response changes rules out finite common information even without a dump. Quantify the finite precision tradeoff. Test whether repeated traversals of a passive temporal device or a measured bandwidth can actually impose the needed regularity.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 45K](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 45L](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 45K |
+| Criterion | Assessment after 45L |
 |---|---|
-| Proof | [The minimum record correlation](OpticalStates/quietshare-proof.md) follows from an ordered coupling after reducing arbitrary local responses to first possible trigger settings. |
-| Simplicity | An entropy cost for a local simulation exposes a missing physical resource. One photon and a splitter remain simpler. |
-| Measurable distinction | [Two budget tests](OpticalStates/quietshare-check.md) compare single and joint frequencies, with every launch included. They test a simulation class. |
+| Proof | [Full versus attenuated splits](OpticalStates/onecut-proof.md) separate a two-bit classical simulation from a grid cost growing without bound at perfect efficiency. |
+| Simplicity | Checking a single amount of loss at neighboring settings replaces the full triangle in the perfect case. |
+| Measurable distinction | [Comparison designs](OpticalStates/onecut-check.md) separate a 20-launch test of a specific imitation from a 2.6-million-launch test of an entire class. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The optical history provides the local power fractions. Explaining the paired instructions or replacing them with actual dynamics, and deriving an action step, remain open.
+**Current limit.** The response rules can be arbitrarily irregular. Actual detector dynamics and the amount of a lasting record still need an explanation.
 
 ## Progress
 
@@ -531,8 +531,9 @@
 | [45I](OpticalStates/brightcover.md) | Can the controls themselves form part of a fully transmitted signal? | Yes. Fourteen paths give a passive balanced design. The joint degree-two assumption remains essential. |
 | [45J](OpticalStates/swapped.md) | Can an independent blank measurement explain the joint path rule? | At constant total marginal rate, transferring the blank is identical to transferring the coincidence. Random input swaps reduce calibration bias. |
 | [45K](OpticalStates/quietshare.md) | Can a local absorption rule make the shared blank inevitable? | Independent subdivisions recover the known exponential. Under arbitrary two-arm attenuation, exact one-photon records cost a pair of local simulators at least 1.168 bits at 80% efficiency. |
-| [45L](#from-a-wave-to-a-detector-record) | Does keeping all the light hide the cost of coordination? | Next |
-| [45M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [45L](OpticalStates/onecut.md) | Does keeping all the light hide the cost of coordination? | Yes at perfect efficiency. Two bits suffice for every full split. On an eight-step grid, adding settings with a fixed one-eighth dump raises the minimum from 1.75 bits to three. |
+| [45M](#from-a-wave-to-a-detector-record) | Does a finite number of response reversals remove the digit loophole? | Next |
+| [45N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2233,7 +2234,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 45K.** Counting hidden coordination clarifies the role of the two local inputs. One balanced setting beats the proposed six for the low information threshold.
 
-**Next assignment, 45L.** Screen the case without a dump. Test whether complementary full-power splits can use a finite shared record at perfect efficiency even when arbitrary attenuation forces infinite mutual information. Count the minimal entropy for the full grid and continuum, examine physical regularity of the counterexample, and seek a sparse set of attenuated settings to distinguish the mechanisms.
+**Four hundred and fifty-ninth decision, 30 December 2026.** [45L](OpticalStates/onecut.md) proves the full-split entropy minimum and shows how a single level of rejected power destroys the digit simulation.
+
+**Simplicity check after 45L.** The new comparison is a simple test for an artificial rule. The general information test demands much higher precision than ordinary optical source characterization.
+
+**Next assignment, 45M.** Screen whether a finite expected number of local response changes rules out finite common information even without a dump. Quantify the finite precision tradeoff. Test whether repeated traversals of a passive temporal device or a measured bandwidth can actually impose the needed regularity.
 
 ## Define what light could minimize
 
@@ -3354,6 +3359,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[45J · How much can a detector swap fix?](OpticalStates/swapped.md)** The shortcut through silent trials is circular at fixed marginal sum. Randomly interchanging two unequal counters can still reduce a ten-point bias to half a point.
 
 **[45K · The cost of agreeing which lamp lights](OpticalStates/quietshare.md)** Allowing the unused light to leave through a third port exposes a precise minimum amount of pre-existing correlation in a local model.
+
+**[45L · Why discarding light can tell us more](OpticalStates/onecut.md)** The full-split test permits a compact binary rule. Adding one amount of loss at several settings forces an ordered threshold at perfect efficiency.
 
 ## Decide what survives
 

@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [The cost of agreeing which lamp lights](OpticalStates/quietshare.md) Allowing the unused light to leave through a third port exposes a precise minimum amount of pre-existing correlation in a local model.
+**Current finding** · [Why discarding light can tell us more](OpticalStates/onecut.md) The full-split test permits a compact binary rule. Adding one amount of loss at several settings forces an ordered threshold at perfect efficiency.
 
 [Why a dark port can tell us more than a bright one](OpticalStates/darkness-and-clicks.md) traces how cancellation constrains single counts, why coincidences need a second argument and what the boundary must explain.
 
@@ -313,6 +313,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [45I · Can the controls themselves form part of a fully transmitted signal?](OpticalStates/brightcover.md) | Yes. Fourteen paths give a passive balanced design. The joint degree-two assumption remains essential. |
 | [45J · Can an independent blank measurement explain the joint path rule?](OpticalStates/swapped.md) | At constant total marginal rate, transferring the blank is identical to transferring the coincidence. Random input swaps reduce calibration bias. |
 | [45K · Can a local absorption rule make the shared blank inevitable?](OpticalStates/quietshare.md) | Independent subdivisions recover the known exponential. Under arbitrary two-arm attenuation, exact one-photon records cost a pair of local simulators at least 1.168 bits at 80% efficiency. |
+| [45L · Does keeping all the light hide the cost of coordination?](OpticalStates/onecut.md) | Yes at perfect efficiency. Two bits suffice for every full split. On an eight-step grid, adding settings with a fixed one-eighth dump raises the minimum from 1.75 bits to three. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
