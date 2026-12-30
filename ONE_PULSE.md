@@ -2277,6 +2277,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Partial registrations](OpticalStates/partialsigns.md) · Two matching signs with a third missing can rule out an earlier measurement that explains every complete triple.
 
+## 496. A score for all launches
+
+[A score for all launches](OpticalStates/fivescores.md) · Weighting one surviving signal above a split vote gives a test that works at lower registration efficiency.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
