@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 45I in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 45J in brief.
 
 [Why a dark port can tell us more than a bright one](darkness-and-clicks.md) traces how cancellation constrains single counts, why coincidences need a second argument and what the boundary must explain.
 
@@ -772,6 +772,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## Both outputs bright with no doubles
 
 [See the calculation](brightcover.md). The two reversed waves help send all the power to the two detectors, yet darkness constrains their coincidences only under a separate rule.
+
+## How much can a detector swap fix?
+
+[See the calculation](swapped.md). A detector swap can improve the measurement. The joint probability still requires an independent physical premise.
 
 ## Take stock
 

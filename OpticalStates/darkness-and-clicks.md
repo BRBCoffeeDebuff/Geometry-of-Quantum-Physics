@@ -38,6 +38,10 @@ In the [14-path design](brightcover.md) all the light reaches the two ports. Hal
 
 Ordinary theory with one incident photon gets the same answer from number conservation in a passive device. With two photons, every ideal dark test still succeeds and the all-open coincidence rate becomes 50%. Even the independent decisions in the table match the ideal individual rates for every mask if their coins use each port's optical power. They break the joint restriction. That is why we cannot infer the joint rule from optical cancellation or the separate counters alone.
 
+## Is there a shorter test?
+
+Measure how often neither detector fires. At constant sum of the two individual rates, an unchanged blank rate is exactly equivalent to an unchanged double rate. We have to explain that invariance before it can do any work. [The two-detector calculation](swapped.md) shows why conventional matched counters can have it, and how much physically interchanging unequal detectors can help. It also shows why two photons can have the same blank rate at every dial setting and still produce doubles.
+
 ## What does the boundary tell us?
 
 A recording surface that retains the complex light history can preserve the signs in these diagrams. A record of local brightness alone can lose them. The [minimum extension of a time history](route.md) gives a geometric way to compare waves and, with physical normalization, to express an action. A complete optical field model at the boundary still needs a rule for mapping it to a table of detector records. Our different tables can use the very same arrows. This is a concrete test for the [holography program](../RESEARCH_PLAN.md#holography-as-a-core-geometric-question). The map must predict the missing joint information without storing the answer in its inputs.

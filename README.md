@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Both outputs bright with no doubles](OpticalStates/brightcover.md) Fourteen paths give a balanced, fully transmitted wave. Darkness in 72 settings excludes double detection if the joint rate has at most pair terms.
+**Current finding** · [How much can a detector swap fix?](OpticalStates/swapped.md) The shortcut through silent trials is circular at fixed marginal sum. Randomly interchanging two unequal counters can still reduce a ten-point bias to half a point.
 
 [Why a dark port can tell us more than a bright one](OpticalStates/darkness-and-clicks.md) traces how cancellation constrains single counts, why coincidences need a second argument and what the boundary must explain.
 
@@ -311,6 +311,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [45G · Do the separate detector laws force exactly one record across the original outputs?](OpticalStates/doublezero.md) | No. A three-group quantum cover can force no double in a fixed apparatus if coincidences obey path order two. Passive cancellation limits the target strength. |
 | [45H · Can small shutter groups test a nearly full-strength target?](OpticalStates/manyshutters.md) | Yes with a joint degree-two assumption. Two shared controls reach 93.94% at 64 paths, amplifying the mean error by 2,016. |
 | [45I · Can the controls themselves form part of a fully transmitted signal?](OpticalStates/brightcover.md) | Yes. Fourteen paths give a passive balanced design. The joint degree-two assumption remains essential. |
+| [45J · Can an independent blank measurement explain the joint path rule?](OpticalStates/swapped.md) | At constant total marginal rate, transferring the blank is identical to transferring the coincidence. Random input swaps reduce calibration bias. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

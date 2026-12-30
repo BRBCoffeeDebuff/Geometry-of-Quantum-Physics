@@ -1801,6 +1801,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Both outputs bright with no doubles](OpticalStates/brightcover.md) · The two reversed waves help send all the power to the two detectors, yet darkness constrains their coincidences only under a separate rule.
 
+## 377. How much can a detector swap fix?
+
+[How much can a detector swap fix?](OpticalStates/swapped.md) · A detector swap can improve the measurement. The joint probability still requires an independent physical premise.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

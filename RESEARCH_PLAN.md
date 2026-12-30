@@ -2,22 +2,22 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 45J.** Screen a way to check the joint path law without using the double-click target itself. Try the probability of no response at either port and its behavior under reversible changes of basis or grouping. Find the weakest physical price of that substitute and the smallest independent optical test. Preserve any circularity as a negative result.
+**Current assignment — Note 45K.** Screen a physical origin for the common blank from joining a reversible wave region to local absorbers. Compare factorized silence for independently prepared signals, fixed total action and correlated sources. Test whether common rotation symmetry implies an exponential response incompatible with exact single-quantum marginal rates. Keep the holographic boundary variables explicit.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 45I](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 45J](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-[Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45I](OpticalStates/README.md#replay).
+[Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 45I |
+| Criterion | Assessment after 45J |
 |---|---|
-| Proof | [Full-power cancellation test](OpticalStates/brightcover-proof.md) derives a conditional exclusion result at full transmission with a sharp small-error bound. |
-| Simplicity | Two reversed paths can carry the signal. Knowing the incident excitation number remains simpler when it is available. |
-| Measurable distinction | [Source and path tests](OpticalStates/brightcover-check.md) have radically different precision requirements. Ordinary two-photon input violates the joint assumption. |
+| Proof | [A blank-rate identity and a calibration bound](OpticalStates/swapped-proof.md) separate a circular argument from a sharp optical consequence of physically swapping detectors. |
+| Simplicity | With calibrated individual readings it takes one shared blank to determine doubles. That blank still needs an independent explanation. |
+| Measurable distinction | [The proposed comparison](OpticalStates/swapped-check.md) can distinguish independent electronic decisions from a calibrated one-photon source. No departure from ordinary theory. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Exclusion follows conditionally. Neither the joint path law nor an action unit follows from propagation alone.
+**Current limit.** Mean optical fields leave the shared blank, joint correlations and action unit unexplained.
 
 ## Progress
 
@@ -529,8 +529,9 @@
 | [45G](OpticalStates/doublezero.md) | Do the separate detector laws force exactly one record across the original outputs? | No. A three-group quantum cover can force no double in a fixed apparatus if coincidences obey path order two. Passive cancellation limits the target strength. |
 | [45H](OpticalStates/manyshutters.md) | Can small shutter groups test a nearly full-strength target? | Yes with a joint degree-two assumption. Two shared controls reach 93.94% at 64 paths, amplifying the mean error by 2,016. |
 | [45I](OpticalStates/brightcover.md) | Can the controls themselves form part of a fully transmitted signal? | Yes. Fourteen paths give a passive balanced design. The joint degree-two assumption remains essential. |
-| [45J](#from-a-wave-to-a-detector-record) | Can an independent blank measurement explain the joint path rule? | Next |
-| [45K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [45J](OpticalStates/swapped.md) | Can an independent blank measurement explain the joint path rule? | At constant total marginal rate, transferring the blank is identical to transferring the coincidence. Random input swaps reduce calibration bias. |
+| [45K](#from-a-wave-to-a-detector-record) | Can a local absorption rule make the shared blank inevitable? | Next |
+| [45L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2223,7 +2224,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 45I.** Destructive interference bounds the joint record without assuming one incoming photon, at a price in path assumptions and settings. A known single photon is simpler.
 
-**Next assignment, 45J.** Screen a way to check the joint path law without using the double-click target itself. Try the probability of no response at either port and its behavior under reversible changes of basis or grouping. Find the weakest physical price of that substitute and the smallest independent optical test. Preserve any circularity as a negative result.
+**Four hundred and fifty-seventh decision, 30 December 2026.** [45J](OpticalStates/swapped.md) finds the circularity in a blank-rate shortcut and bounds the residual effect of unequal detectors.
+
+**Simplicity check after 45J.** A two-setting comparison is shorter. At fixed marginal sum the missing conclusion has simply moved into the invariant blank assumption.
+
+**Next assignment, 45K.** Screen a physical origin for the common blank from joining a reversible wave region to local absorbers. Compare factorized silence for independently prepared signals, fixed total action and correlated sources. Test whether common rotation symmetry implies an exponential response incompatible with exact single-quantum marginal rates. Keep the holographic boundary variables explicit.
 
 ## Define what light could minimize
 
@@ -3340,6 +3345,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[45H · Many shutters and two shared controls](OpticalStates/manyshutters.md)** Splitting the target leaves more light for the actual test. It also makes small coincidence errors much harder to bound.
 
 **[45I · Both outputs bright with no doubles](OpticalStates/brightcover.md)** Fourteen paths give a balanced, fully transmitted wave. Darkness in 72 settings excludes double detection if the joint rate has at most pair terms.
+
+**[45J · How much can a detector swap fix?](OpticalStates/swapped.md)** The shortcut through silent trials is circular at fixed marginal sum. Randomly interchanging two unequal counters can still reduce a ten-point bias to half a point.
 
 ## Decide what survives
 
