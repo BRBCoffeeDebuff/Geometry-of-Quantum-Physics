@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 43B in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 43C in brief.
 
 [Can the same surface describe a light pulse and an empty channel?](surface-and-vacuum.md) traces the latest result from a missing sign to two possible laws for the same blank power.
 
@@ -528,6 +528,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## The average wave has an energy budget
 
 [See the calculation](meanpower.md). Shorter probes reach higher frequencies. The available energy grows just fast enough to compensate for their shorter duration. The average wave can exhaust the budget or leave arbitrary slack.
+
+## Two drives can fail to undo each other
+
+[See the calculation](twodrives.md). The same noise geometry can describe either additive waves or rotations in an internal space. Two overlapping operations in different orders probe that distinction.
 
 ## Take stock
 

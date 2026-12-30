@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 43C.** Screen whether a shared energy budget and Gaussian noise in every constant polarization force independent fields. Check mixed currents, symmetry, joint probes and conventional comparators.
+**Current assignment — Note 43D.** Screen whether one mixed commutator norm per pair certifies independence from line locality and the energy budget. Find the precise pulse dependence, the smallest failure of a finite-angle test and the limits of finite precision.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 43B](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 43C](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 43B |
+| Criterion | Assessment after 43C |
 |---|---|
-| Proof | [Energy argument](OpticalStates/meanpower-proof.md) derives one local current from a bound on mean signals in superpositions through two field insertions. |
-| Simplicity | Duration and frequency compensate under compression. Absolute gain still needs calibration. |
-| Measurable distinction | [Mean-wave test](OpticalStates/meanpower-check.md) catches excess gain. Coherent optics and classical aligned pulses agree. |
+| Proof | [Two-current counterexample](OpticalStates/twodrives-proof.md) matches Gaussian restrictions to all constant axes and the sharp vector energy limit. |
+| Simplicity | A distance for one component omits the order of two changes of frame. |
+| Measurable distinction | [Four drives](OpticalStates/twodrives-check.md) give a blank probability of .607 or 1. Both models are conventional quantum systems. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The one-field result assumes quantum states and positive energy. Independence of several components is open.
+**Current limit.** A common distance leaves the joint law open even for two measured components.
 
 ## Progress
 
@@ -468,8 +468,9 @@
 | [42Z](OpticalStates/shortcomm.md) | Can locality and positive energy replace the Gaussian premise? | Yes for one chiral Wightman field with unique vacuum and one short-distance commutator bound. One exact doubling symmetry suffices for the bound. |
 | [43A](OpticalStates/halfalgebra.md) | Can one variance condition replace the fourth-order bound? | Yes if one cut has compatible bounded local operations. A half-line symmetry then scales the vacuum vectors for two successive fields. |
 | [43B](OpticalStates/meanpower.md) | Does an energy budget force the free current? | Yes for one local field on a positive-energy vacuum, given the inequality on all superpositions up to two insertions. Absolute gain remains free. |
-| [43C](#from-a-wave-to-a-detector-record) | Does one power limit force independent polarizations? | Next |
-| [43D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [43C](OpticalStates/twodrives.md) | Does one power limit force independent polarizations? | No. Spin currents match the energy limit, all fixed directions and all second moments. The order of two drives distinguishes them. |
+| [43D](#from-a-wave-to-a-detector-record) | Can one mixed probe certify joint Gaussian behavior? | Next |
+| [43E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1918,7 +1919,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 43B.** A measurable energy inequality replaces a formal scale assumption. The class of preparations and quantum state space remain substantial inputs.
 
-**Next assignment, 43C.** Screen whether a shared energy budget and Gaussian noise in every constant polarization force independent fields. Check mixed currents, symmetry, joint probes and conventional comparators.
+**Three hundred and ninety-eighth decision, 30 December 2026.** [43C](OpticalStates/twodrives.md) exhibits a conventional noncommuting pair with a sharp shared energy bound.
+
+**Simplicity check after 43C.** A single quadratic geometry leaves out the order in which the field acts on internal states.
+
+**Next assignment, 43D.** Screen whether one mixed commutator norm per pair certifies independence from line locality and the energy budget. Find the precise pulse dependence, the smallest failure of a finite-angle test and the limits of finite precision.
 
 ## Define what light could minimize
 
@@ -2917,6 +2922,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[43A · A variance condition can suffice at one cut](OpticalStates/halfalgebra.md)** A short-pulse variance bound forces Gaussian correlations if the field is compatible with bounded local operations on either side of one cut.
 
 **[43B · The average wave has an energy budget](OpticalStates/meanpower.md)** A bound on the energy of the mean signal yields the short-probe estimate for a single local quantum field.
+
+**[43C · Two drives can fail to undo each other](OpticalStates/twodrives.md)** Two spin currents agree with independent fields along every fixed axis. Four drives return the blank with probability .607 versus 1.
 
 ## Decide what survives
 

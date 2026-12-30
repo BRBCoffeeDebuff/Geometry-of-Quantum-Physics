@@ -1565,6 +1565,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The average wave has an energy budget](OpticalStates/meanpower.md) · Shorter probes reach higher frequencies. The available energy grows just fast enough to compensate for their shorter duration. The average wave can exhaust the budget or leave arbitrary slack.
 
+## 318. Two drives can fail to undo each other
+
+[Two drives can fail to undo each other](OpticalStates/twodrives.md) · The same noise geometry can describe either additive waves or rotations in an internal space. Two overlapping operations in different orders probe that distinction.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
