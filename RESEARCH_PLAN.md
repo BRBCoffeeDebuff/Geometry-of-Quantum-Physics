@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 46B.** Check whether ordinary nonnegative probabilities on every coherent probe, a unit return vector, no blank component and the maximal self return already force the occupied state. Screen prior work on nonpositive operators with positive optical scans and find a finite physical consistency check.
+**Current assignment — Note 46C.** Screen whether one balanced mixer with identical copies and a variable reference on its sum port forces a valid pure output from a vanishing odd difference. Compare purity measurements, displaced Fock minors and conditional state reconstruction. Find failure cases for incomplete phase coverage or loss.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 46A](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 46B](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Where the geometry of a light pulse works and where it breaks](OpticalStates/square-and-record.md) connects the monitor sensitivity to the minimum for light over time. Three matches show why this distance cannot describe every preparation. [Replay Notes 45R–45Z](OpticalStates/README.md#replay).
 
@@ -14,14 +14,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 46A |
+| Criterion | Assessment after 46B |
 |---|---|
-| Proof | [One occupied branch](OpticalStates/keepwave-proof.md) is determined by its self return at the ceiling under a positive scan hypothesis. Repeatability alone fails. |
-| Simplicity | The conventional amplitude subtraction is shorter. Separating the flag from the surviving light identifies the missing assumption. |
-| Measurable distinction | [Two signs](OpticalStates/keepwave-check.md) distinguish coherent grouping from an extra parity record in a 480-launch design. Ordinary quantum optics agrees. |
+| Proof | [Two copies](OpticalStates/emptyrow-proof.md) rule out a false single-wave table and replace full operator positivity at a saturated return. |
+| Simplicity | The vacuum row alone suffices. One family of network tests is still costlier than conventional projection. |
+| Measurable distinction | [Two-copy control](OpticalStates/emptyrow-check.md) separates an aligned pair of physical superpositions from an independent mixture. Negative model probabilities are contradictions, not trial rates. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Knowing all unfiltered wave matches and phases still leaves different physical instruments. A unit of action and an individual outcome remain open.
+**Current limit.** A restricted consistency principle can replace full positivity here. The measurement controls, action scale and single-event rule still need physics.
 
 ## Progress
 
@@ -551,8 +551,9 @@
 | [45Y](OpticalStates/twodimmers.md) | Why should a reversible filter dim interference by the square root of its power transmission? | One reciprocal dimmer with an inverse up to loss forces three rates and ideal limiting shutters. A relative phase turn remains independent. |
 | [45Z](OpticalStates/threewaves.md) | Can a common boundary geometry explain the assumed return pairing? | Three returns exclude a universal Gaussian history geometry even with common random mixtures. The coherent-sector law survives. |
 | [46A](OpticalStates/keepwave.md) | Can the boundary geometry determine the action of a filter that distinguishes the blank? | Identical bare phases, repeatable flags and reciprocity allow different returns. Saturated return fixes the output if its scan is positive in the operator sense. |
-| [46B](#from-a-wave-to-a-detector-record) | Does the return argument really need positivity for tests beyond the original waves? | Next |
-| [46C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [46B](OpticalStates/emptyrow.md) | Does the return argument really need positivity for tests beyond the original waves? | A false table meets every single-wave positivity check. A family of two-copy probabilities replaces full positivity at a saturated return. |
+| [46C](#from-a-wave-to-a-detector-record) | Can one balanced mixer replace the growing family of optical comparisons? | Next |
+| [46D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2319,7 +2320,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 46A.** The sign contrast diagnoses what remains in the apparatus. The saturated return test replaces process tomography at one input, but a positive description of the transmitted light is still assumed.
 
-**Next assignment, 46B.** Check whether ordinary nonnegative probabilities on every coherent probe, a unit return vector, no blank component and the maximal self return already force the occupied state. Screen prior work on nonpositive operators with positive optical scans and find a finite physical consistency check.
+**Four hundred and seventy-fifth decision, 30 December 2026.** [46B](OpticalStates/emptyrow.md) breaks the inference from single-wave tests and recovers the occupied branch using only the vacuum row of two-copy consistency conditions.
+
+**Simplicity check after 46B.** Only the vacuum row needs to vanish. This reduces the mathematical demands, while the number and precision of the required network controls grow quickly.
+
+**Next assignment, 46C.** Screen whether one balanced mixer with identical copies and a variable reference on its sum port forces a valid pure output from a vanishing odd difference. Compare purity measurements, displaced Fock minors and conditional state reconstruction. Find failure cases for incomplete phase coverage or loss.
 
 ## Define what light could minimize
 
@@ -3472,6 +3477,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[45Z · Three matches that one wave distance cannot explain](OpticalStates/threewaves.md)** Each filtered state can match the original 80% of the time while their mutual match is only 36%. This is too low even for a common random mixture of Gaussian histories.
 
 **[46A · The same lamp can leave different light behind](OpticalStates/keepwave.md)** A hidden parity mark changes the joint return at unit strength from about 40% to 23%. No change of the displayed flag is required.
+
+**[46B · One acceptable answer at a time can still lead to an impossibility](OpticalStates/emptyrow.md)** A table with a perfect return on one input would require a probability of minus two ninths when two copies interfere. Testing specific joint outcomes recovers the intended state.
 
 ## Decide what survives
 

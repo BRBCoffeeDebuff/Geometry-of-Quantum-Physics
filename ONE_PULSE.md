@@ -1873,6 +1873,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The same lamp can leave different light behind](OpticalStates/keepwave.md) · An empty-input filter could leave hidden information even when its lamp always gives the right answer. A second reference wave tests that information.
 
+## 395. One acceptable answer at a time can still lead to an impossibility
+
+[One acceptable answer at a time can still lead to an impossibility](OpticalStates/emptyrow.md) · A second copy exposes a false account of the surviving wave. One balanced splitter already catches the smallest example.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
