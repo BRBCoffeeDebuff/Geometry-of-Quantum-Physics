@@ -1829,6 +1829,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [How far is a half-power wave from the original?](OpticalStates/halfway.md) · A small change to the light history constrains what local counters can do together if the same overlap bound holds for their initial conditions.
 
+## 384. Does it matter where the entanglement is?
+
+[Does it matter where the entanglement is?](OpticalStates/quantumready.md) · When the incoming waves are separate, even entangled counters cannot lower the 8.625% coincidence limit in the 80% example. A split photon can give zero because its arms form a joint state.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

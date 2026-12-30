@@ -2,22 +2,22 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 45Q.** Screen whether a pair of entangled detector memories can evade the full-to-half overlap argument with local readout and product input waves. Use the actual input overlap, an unmeasured full/full preparation only if justified by locality, and a held-out numerical check. Separate a result about quantum receivers from a derivation of their rules.
+**Current assignment — Note 45R.** Screen the effect of including a calibrated vacuum in the full and half probe comparison. Use a single local effect on all three states. Test exact darkness first, then bound the correction for a small measured dark probability without assuming independent additive dark noise. Compare cost and sharpness with 45Q.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 45P](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 45Q](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 45P |
+| Criterion | Assessment after 45Q |
 |---|---|
-| Proof | [Three-setting overlap theorem](OpticalStates/halfway-proof.md) solves a two-station extremum with unlimited classical pre-existing coordination. |
-| Simplicity | The time geometry supplies a useful number once the conditional overlap premise is justified. A single photon and a coherent wave are different inputs. |
-| Measurable distinction | [7,500 launches in a specified design](OpticalStates/halfway-check.md) test a local wave explanation. Matching both single rates can still miss the joint restriction. |
+| Proof | [Sharp interval with entangled memories](OpticalStates/quantumready-proof.md) removes the assumption of classical coordination for the three-setting example. |
+| Simplicity | The silent subspace gives a short explanation for exact zero. The sharp interval needs more machinery than ordinary photon counting. |
+| Measurable distinction | [Three settings](OpticalStates/quantumready-check.md) test a product-wave explanation even when receivers can share a quantum state. No new prediction against quantum optics. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The current proof assumes independent decisions once classical records are given. Neither the record nor its action is yet derived.
+**Current limit.** The present bound assumes quantum effects and product probes with an independently established overlap. It does not explain a discrete action or an individual record.
 
 ## Progress
 
@@ -536,8 +536,9 @@
 | [45N](OpticalStates/softturn.md) | Can finite sensitivity of a local detector prevent perfect exclusion? | Yes for independent local residual noise and continuously changing conditional probability angles with bounded mean squared speed. A known logistic mixture attains the exact bound. |
 | [45O](OpticalStates/darkpair.md) | Can analytic local responses hide coincidences behind ordinary losses? | Exact exclusion forces bright rates to sum to at most one. Smooth responses can escape, and unbounded analytic degree destroys finite error margins. |
 | [45P](OpticalStates/halfway.md) | Can the distance between light histories bound simultaneous reports? | Yes if it limits each local response conditionally. At .75 squared overlap and two .8 full rates the sharp minimum of balanced doubles is .08625. |
-| [45Q](#from-a-wave-to-a-detector-record) | Can a shared quantum memory defeat the local wave test? | Next |
-| [45R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [45Q](OpticalStates/quantumready.md) | Can a shared quantum memory defeat the local wave test? | The sharp 8.625% floor survives arbitrary entangled memories at the specified overlap and rates. The full curve remains open. |
+| [45R](#from-a-wave-to-a-detector-record) | How much can a quiet vacuum add to the two-wave test? | Next |
+| [45S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2258,7 +2259,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 45P.** A direct comparison of two waves avoids hidden differentiation and path-order assumptions. It needs a calibrated local overlap and a common-cause model.
 
-**Next assignment, 45Q.** Screen whether a pair of entangled detector memories can evade the full-to-half overlap argument with local readout and product input waves. Use the actual input overlap, an unmeasured full/full preparation only if justified by locality, and a held-out numerical check. Separate a result about quantum receivers from a derivation of their rules.
+**Four hundred and sixty-fourth decision, 30 December 2026.** [45Q](OpticalStates/quantumready.md) proves the exact zero case and a sharp interval with entangled receivers by an operator bound and an integer certificate.
+
+**Simplicity check after 45Q.** The zero argument needs just a silent subspace. The sharp interval needs an operator inequality and exact computation. The local quantum measurement law remains an input.
+
+**Next assignment, 45R.** Screen the effect of including a calibrated vacuum in the full and half probe comparison. Use a single local effect on all three states. Test exact darkness first, then bound the correction for a small measured dark probability without assuming independent additive dark noise. Compare cost and sharpness with 45Q.
 
 ## Define what light could minimize
 
@@ -3389,6 +3394,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[45O · How losses can conceal a local imitation](OpticalStates/darkpair.md)** At 80% efficiency six common instructions with smooth responses can fake the counts. A first-harmonic restriction instead forces a measurable double rate.
 
 **[45P · How far is a half-power wave from the original?](OpticalStates/halfway.md)** The boundary distance limits simultaneous detector decisions if it bounds the response for each initial condition. A known average alone does not suffice.
+
+**[45Q · Does it matter where the entanglement is?](OpticalStates/quantumready.md)** Even entangled counters cannot beat a sharp local limit for product inputs near the 80% example. A split photon changes the incoming state.
 
 ## Decide what survives
 

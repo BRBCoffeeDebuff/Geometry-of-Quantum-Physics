@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 45P in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 45Q in brief.
 
 [Why a dark port can tell us more than a bright one](darkness-and-clicks.md) traces how cancellation constrains single counts, why coincidences need a second argument and what the boundary must explain.
 
@@ -800,6 +800,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## How far is a half-power wave from the original?
 
 [See the calculation](halfway.md). A small change to the light history constrains what local counters can do together if the same overlap bound holds for their initial conditions.
+
+## Does it matter where the entanglement is?
+
+[See the calculation](quantumready.md). When the incoming waves are separate, even entangled counters cannot lower the 8.625% coincidence limit in the 80% example. A split photon can give zero because its arms form a joint state.
 
 ## Take stock
 
