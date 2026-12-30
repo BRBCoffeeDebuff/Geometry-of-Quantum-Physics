@@ -2821,6 +2821,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The lamp that follows one percent](OpticalStates/chosenpiece.md) · Under exchangeable independent division a perfect report follows an identifiable piece. Its weight can be arbitrarily small. A joint action reading tests the difference.
 
+## 632. When one lamp certifies the whole amount
+
+[When one lamp certifies the whole amount](OpticalStates/shortmark.md) · At the minimum calibrated peak sensitivity, perfect reports force all the action to the reporting site under a product input assumption. Increasing sensitivity by a factor of 10/7 hides an 80%, 10%, 10% split.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

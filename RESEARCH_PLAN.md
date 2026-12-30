@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 55E.** Screen a calibrated geometry for a local meter with finite phase speed. Replace an infinitely precise scalar by a physical mark and ask whether near-perfect reports impose an action cost.
+**Current assignment — Note 55F.** Screen local rotations on a shared state. Test how much reaches the reporting site with small errors, without assuming separate pure input marks.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 55D](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 55E](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What do three lamps tell us about a wave?](OpticalStates/what-three-lamps-test.md) One calibrated count test and a vacuum run constrain all single-excitation records at three or more isolated sites. A stronger coherent test gives a timing prediction. The input excitation remains assumed. [Replay Notes 54O–54Z](OpticalStates/README.md#replay).
 
@@ -62,14 +62,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 55D |
+| Criterion | Assessment after 55E |
 |---|---|
-| Proof | [Derivation](OpticalStates/chosenpiece-proof.md) and boundary of validity. |
-| Simplicity | A single marked piece explains the distribution of the lamps in this model. Distinguishable sums and independent allocation provide strong physical input. |
-| Measurable distinction | [Tests](OpticalStates/chosenpiece-check.md) and [results](OpticalStates/chosenpiece-data.csv). |
+| Proof | [Derivation](OpticalStates/shortmark-proof.md) and boundary of validity. |
+| Simplicity | A quarter-turn explains the minimum once the local input geometry is calibrated. Ordinary quantum measurement already supplies that geometry. |
+| Measurable distinction | [Tests](OpticalStates/shortmark-check.md) and [results](OpticalStates/shortmark-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** An additive random measure with consistent refinement is assumed. No universal amount, microscopic count process or new quantum prediction follows.
+**Current limit.** A calibration fixes the scale. The classical fractions and existence of an outcome remain assumptions.
 
 ## Progress
 
@@ -836,8 +836,9 @@
 | [55B](OpticalStates/hiddenmodes.md) | What if an extra photon is invisible to the meters? | Private mixing over the admitted modes restores the count bound even with prior source and detector correlations. A finite two-polarization menu works up to a specified cutoff. |
 | [55C](OpticalStates/manymeters.md) | Can a detector test remain informative with losses? | With eight active sites among 32 a count minus a penalty for pairs gives a nontrivial one-photon bound at 82% efficiency in the worked model. |
 | [55D](OpticalStates/chosenpiece.md) | Can the lamps follow just one small piece of the action? | Under exchangeable independent division a perfect report follows an identifiable piece. Its weight can be arbitrarily small. A joint action reading tests the difference. |
-| [55E](#from-a-wave-to-a-detector-record) | Does the shortest possible meter turn constrain the action carried by a report? | Next |
-| [55F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [55E](OpticalStates/shortmark.md) | How far must a local pointer turn to give exactly one report? | At the minimum calibrated peak sensitivity, perfect reports force all the action to the reporting site under a product input assumption. Increasing sensitivity by a factor of 10/7 hides an 80%, 10%, 10% split. |
+| [55F](#from-a-wave-to-a-detector-record) | What can imperfect reports certify about the actual share at the lamp that lights? | Next |
+| [55G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3579,7 +3580,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 55D.** A single marked piece explains the distribution of the lamps in this model. Distinguishable sums and independent allocation provide strong physical input.
 
-**Next assignment, 55E.** Screen a calibrated geometry for a local meter with finite phase speed. Replace an infinitely precise scalar by a physical mark and ask whether near-perfect reports impose an action cost.
+**Seven hundred and twelfth decision, 30 December 2026.** [55E](OpticalStates/shortmark.md) bounds the concentration of the action with imperfect lamps and identifies the exact zero-error boundary.
+
+**Simplicity check after 55E.** A quarter-turn explains the minimum once the local input geometry is calibrated. Ordinary quantum measurement already supplies that geometry.
+
+**Next assignment, 55F.** Screen local rotations on a shared state. Test how much reaches the reporting site with small errors, without assuming separate pure input marks.
 
 ## Define what light could minimize
 
@@ -5206,6 +5211,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[55C · Coincidences at 82% efficiency](OpticalStates/manymeters.md)** With eight active sites among 32 a count minus a penalty for pairs gives a nontrivial one-photon bound at 82% efficiency in the worked model.
 
 **[55D · The lamp that follows one percent](OpticalStates/chosenpiece.md)** Under exchangeable independent division a perfect report follows an identifiable piece. Its weight can be arbitrarily small. A joint action reading tests the difference.
+
+**[55E · When one lamp certifies the whole amount](OpticalStates/shortmark.md)** At the minimum calibrated peak sensitivity, perfect reports force all the action to the reporting site under a product input assumption. Increasing sensitivity by a factor of 10/7 hides an 80%, 10%, 10% split.
 
 ## Decide what survives
 
