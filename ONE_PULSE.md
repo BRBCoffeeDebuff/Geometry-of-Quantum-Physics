@@ -2029,6 +2029,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Can a warm pulse write a certain sign?](OpticalStates/warmdecision.md) · A warm canceled wave can still produce counts. Confidence and certainty require distinct assumptions.
 
+## 434. A hint about the noise can permit a certain answer
+
+[A hint about the noise can permit a certain answer](OpticalStates/raretag.md) · A single yes-or-no fact about the background can permit exact decisions. One mistaken tag can undo the guarantee.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

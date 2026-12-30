@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Can a warm pulse write a certain sign?](OpticalStates/warmdecision.md) Fresh thermal pulses cannot certify an exact sign in finite rounds. A pilot and photon check can approach the leading energy bound for very small error.
+**Current finding** · [A hint about the noise can permit a certain answer](OpticalStates/raretag.md) A threshold label can reach the leading gain of arbitrary side information while leaving the local thermal background unchanged. Many more attempts are needed as the label gets rarer.
 
 [What can light remember about a path?](OpticalStates/what-light-records.md) connects the minimum for a light history to interference, readable records and shared errors. [Replay Notes 47A–47J](OpticalStates/README.md#replay).
 
@@ -380,6 +380,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [47L · What happens to the best interference when a pulse has a continuum of frequencies?](OpticalStates/openfield.md) | The sharp fixed-depth coefficient survives for an entire locally thermal field with finite difference energy and finite thermal phase variance. |
 | [47M · How precisely would a receiver need to be calibrated?](OpticalStates/thermaltolerance.md) | With allowed local state error the leading log penalty is the smaller of the exact cost and the calibration exponent. Fixed error becomes a contrast floor for the supremum. |
 | [47N · Can an ordinary warm pulse write a certain sign?](OpticalStates/warmdecision.md) | Fresh thermal probes cannot declare an error-free sign at any finite round. The stopped difference energy has an information lower bound, approached in leading order by a pilot and count test. |
+| [47O · Can a hint about the background make an exact record possible?](OpticalStates/raretag.md) | A binary tag can unlock conclusive signs at unchanged thermal marginal. Even a general quantum side system cannot improve the leading log enhancement at small mutual information. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
