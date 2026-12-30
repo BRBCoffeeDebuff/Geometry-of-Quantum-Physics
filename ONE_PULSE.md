@@ -2785,6 +2785,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A sharp price for changing ports](OpticalStates/portprice.md) · At half diversion a simple energy ladder passes the joint return test at most 75% of the time at any width. An extra label beats the one-tick ceiling of 50%.
 
+## 623. Memory at a fixed energy
+
+[Memory at a fixed energy](OpticalStates/levelmemory.md) · Matching lists of local choices beat the 75% simple-ladder limit at two ticks. A finite optimization gives the exact supremum with arbitrary memory.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
