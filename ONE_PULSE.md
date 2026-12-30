@@ -2237,6 +2237,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One list for three separated regions](OpticalStates/threeregions.md) · Readers can independently choose different regions and still draw from one fixed shared list. This avoids changing the source after learning the actual dials.
 
+## 486. Three roots locate every dark setting
+
+[Three roots locate every dark setting](OpticalStates/darkroots.md) · The channel singles out three relative phases even if the analyzers can tilt. Straight extrapolation makes a negative probability.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
