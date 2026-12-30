@@ -1893,6 +1893,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One brightness for a whole state](OpticalStates/oneshell.md) · A surface can determine the state exactly while hiding distinctions from any affordable number of binary probes.
 
+## 400. Dim reference light can rule out mixtures
+
+[Dim reference light can rule out mixtures](OpticalStates/dimsphere.md) · In two modes the blank and an equally weighted single excitation give identical scans at strength two. At strength one the blank is distinguishable from every other state.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
