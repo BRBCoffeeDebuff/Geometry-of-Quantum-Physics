@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 42V.** Screen the single-channel problem with only time doubling and one passive filter. Drop the prescribed variance and classify remaining spectra. Then test what reflection positivity permits in the log-periodic ambiguity.
+**Current assignment — Note 42W.** Screen a sharp bound on the spectral ripple allowed by derivative reflection and discrete doubling. Classify the positive spectra, track equal-time contact terms and distinguish the auxiliary spectrum from physical excitations. Ask whether a different bulk can realize each case.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 42U](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 42V](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 42U |
+| Criterion | Assessment after 42V |
 |---|---|
-| Proof | [Single-filter theorem](OpticalStates/onefilter-proof.md) gives Gaussian statistics at fixed covariance from a passive phase symmetry, dilations and distant independence. |
-| Simplicity | Equal-cost statistics follow from testable symmetry assumptions. All test shapes and scales still enter the argument. |
-| Measurable distinction | [Filter test](OpticalStates/onefilter-check.md) predicts a −.00871 change for one paired source and zero for a Gaussian. No distinction from ordinary optics. |
+| Proof | [Discrete scaling](OpticalStates/doubler-proof.md) and one phase filter give Gaussianity with finite continuous second moments, stationarity and clustering. Adding a second independent scale fixes the variance up to normalization. |
+| Simplicity | Repeated doubling suffices for the Gaussian shape. The assumptions are exact at every scale. The proof uses very large powers. |
+| Measurable distinction | [Half-octave comparison](OpticalStates/doubler-check.md) can detect a .17641 contrast missed by octave comparisons. These are simulated signal laws. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The spectral cost, quantum calibration and individual detection records still require explanation.
+**Current limit.** A log-periodic spectrum is possible. Reflection, the action unit and a detector record need separate arguments.
 
 ## Progress
 
@@ -461,8 +461,9 @@
 | [42S](OpticalStates/noisefloor.md) | Can Gaussian noise make the paired law a quantum field state? | At unit commutator scale, .445139 vacuum variances are necessary and one suffices abstractly. Every fixed positive jump fails local normality. |
 | [42T](OpticalStates/bandpairs.md) | How much power would the paired law cost in one frequency band? | A band from zero to 10 GHz costs 16.57 fW with the vacuum supplied. Two frequencies carry excess correlations even at identical marginal laws. |
 | [42U](OpticalStates/onefilter.md) | Does one lossless phase filter single out the Gaussian boundary law? | Yes given the variance, full scale symmetry, distant independence and invariance for every linear reading. Preserving power alone fails. |
-| [42V](#from-a-wave-to-a-detector-record) | Do time doubling and one filter suffice without prescribing a variance? | Next |
-| [42W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [42V](OpticalStates/doubler.md) | Can one filter and time doubling work without a given noise spectrum? | Gaussianity follows with stationarity, finite continuous second moments and clustering. The spectrum can still change between octaves. |
+| [42W](#from-a-wave-to-a-detector-record) | How large a repeating spectral ripple can give positive lengths? | Next |
+| [42X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1882,7 +1883,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 42U.** The physical filter is a concrete alternative to assuming equal laws at equal cost. The proof uses every test and arbitrary stretches. A balanced mixer with an independent copy is simpler.
 
-**Next assignment, 42V.** Screen the single-channel problem with only time doubling and one passive filter. Drop the prescribed variance and classify remaining spectra. Then test what reflection positivity permits in the log-periodic ambiguity.
+**Three hundred and ninety-first decision, 30 December 2026.** [42V](OpticalStates/doubler.md) removes the given noise spectrum and continuous scale symmetry from Gaussian selection and keeps an explicit repeating ambiguity.
+
+**Simplicity check after 42V.** The selection no longer needs a preassigned variance. Even a 30% repeating ripple can pass an octave test before reflection is imposed.
+
+**Next assignment, 42W.** Screen a sharp bound on the spectral ripple allowed by derivative reflection and discrete doubling. Classify the positive spectra, track equal-time contact terms and distinguish the auxiliary spectrum from physical excitations. Ask whether a different bulk can realize each case.
 
 ## Define what light could minimize
 
@@ -2867,6 +2872,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[42T · Two sources with identical single-frequency readings](OpticalStates/bandpairs.md)** Shared time pairs and independent pairs give distinct two-frequency readings even with every one-frequency test fixed. Both have standard optical realizations.
 
 **[42U · One passive filter can single out a Gaussian law](OpticalStates/onefilter.md)** If time stretching and one phase response preserve all linear readings, distant independence forces a Gaussian law at the given variance.
+
+**[42V · Time doubling selects the histogram but leaves the spectrum open](OpticalStates/doubler.md)** One filter and repeated time doubling force Gaussianity with stationarity and clustering. A repeating spectrum can still escape every octave comparison.
 
 ## Decide what survives
 

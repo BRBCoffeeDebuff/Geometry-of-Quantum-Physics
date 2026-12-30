@@ -1537,6 +1537,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One passive filter can single out a Gaussian law](OpticalStates/onefilter.md) · Two equal-power receiver shapes reveal why keeping the noise power is weaker than preserving a blank.
 
+## 311. Time doubling selects the histogram but leaves the spectrum open
+
+[Time doubling selects the histogram but leaves the spectrum open](OpticalStates/doubler.md) · A repeating pattern can evade every doubling check. The proof also exposes a precision problem.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
