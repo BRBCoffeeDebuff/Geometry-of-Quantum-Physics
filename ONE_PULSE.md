@@ -2385,6 +2385,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A receiver for the entire sphere](OpticalStates/allaxes.md) · A randomized passive basis achieves the sharp worst-direction score. A real plane gives 95.02% and a single arbitrary optical phase gives 81.83%.
 
+## 523. Counting dark directions
+
+[Counting dark directions](OpticalStates/howmany.md) · One photon per two distinct real lines or per one phase line is necessary and sufficient with unrestricted measurements. A fixed passive mixer can fail at every finite count.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
