@@ -2065,6 +2065,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Why a sharp wave edge can help at high energy](OpticalStates/edgecost.md) · Exact confinement eventually beats Gaussian tails under quadratic loss, yet ordinary squeezing wins at the worked moderate budget.
 
+## 443. How much must we hear before a signal arrives?
+
+[How much must we hear before a signal arrives?](OpticalStates/earlylate.md) · A signal changes only two bins. Earlier bins can still help by telling us about shared noise. The limit is a mean-subtracted staircase.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

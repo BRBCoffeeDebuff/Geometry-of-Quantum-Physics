@@ -332,7 +332,8 @@ def main():
                        "foldedruler.py", "foldedruler_plot.py",
                        "lostdial.py", "lostdial_plot.py",
                        "lostfield.py", "lostfield_plot.py",
-                       "edgecost.py", "edgecost_plot.py"):
+                       "edgecost.py", "edgecost_plot.py",
+                       "earlylate.py", "earlylate_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

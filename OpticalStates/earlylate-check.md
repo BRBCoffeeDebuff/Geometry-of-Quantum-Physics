@@ -1,0 +1,13 @@
+# Checking early and late light
+
+[Guide](earlylate.md) · [Proof](earlylate-proof.md) · [Registration](earlylate-protocol.md)
+
+Run `python3 -B earlylate.py` and `python3 -B earlylate_plot.py` here with Python 3.12.14 and the [pinned stack](README.md#replay). [Code](earlylate.py), [47U covariance routine](lostdial.py), [figure source](earlylate_plot.py). Five deterministic tables and the figure reproduced byte for byte.
+
+* [Windows](earlylate-data.csv). Multiply two explicit balanced mixing matrices and a one-bin shift, discarding the incomplete first output. Solve the unused-port linear system by minimum norm least squares. Compare a second calculation from the incident matrix and the closed formula to $10^{-7}$. Keep asymmetric, reflected and disconnected controls. Earlier output displacement is zero throughout. The full invariance claim follows from the proof. [Window scan](earlylate-span.csv).
+* [Joint budgets](earlylate-rate.csv). For a given $n$ optimize the squeezed position mode by inverting the tridiagonal noise matrix. Check against the stated infinite-line ceiling and finite window cost. Compare the guaranteed error bound of the confined construction, with the specified conservative choice of subwindow. Its plotted negative log is a **lower bound**. The curves plateau as a chosen design stops adding modes or the inverse reaches its infinite-window limit numerically. No finite sharp crossover is inferred.
+* [Two receiver designs](earlylate-case.csv). For the .6 displacement difference, use the [47V matched packet](lostfield-proof.md) and its protected partner, 16 excitations each, calibrated extraction and a binary Helstrom measurement. Cross-check by covariance propagation. The finite squared distances are 1.098895 and .833221. This is an idealized procedure comparison with settings selected before the sign, not an optimization over all finite-energy readers.
+
+## Trial proposal
+
+Independent fair signs, one blind choice of receiver design. With .002 total absolute probability uncertainty, [279 or more wrong signs in 2596 starts](earlylate-test.csv) reject the centered design in favor of the late one. Fewer reject the late design against the centered one. Worst binomial errors .00989 and .00982. Calibrate time-bin orthogonality, delay and phase, dark port isolation, squeezing, memory, displacement and loss separately. Include missed events in errors and examine the earlier unconditioned timestamps, missed starts and signs for leakage. A sign dependence before launch invalidates the comparison. Other windows are calculations, with no extra significance claim. This uses standard quantum optics. No laboratory results.
