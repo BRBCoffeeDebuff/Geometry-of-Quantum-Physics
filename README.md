@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Three matches that one wave distance cannot explain](OpticalStates/threewaves.md) Each filtered state can match the original 80% of the time while their mutual match is only 36%. This is too low even for a common random mixture of Gaussian histories.
 
+[Where the geometry of a light pulse works and where it breaks](OpticalStates/square-and-record.md) connects the monitor sensitivity to the minimum for light over time. Three matches show why this distance cannot describe every preparation. [Replay Notes 45R–45Z](OpticalStates/README.md#replay).
+
 [What can two counters learn from a wave?](OpticalStates/local-light.md) follows the minimum for a light history through a test of two detectors. [Replay seven studies](OpticalStates/README.md#replay).
 
 [Why a dark port can tell us more than a bright one](OpticalStates/darkness-and-clicks.md) traces how cancellation constrains single counts, why coincidences need a second argument and what the boundary must explain.

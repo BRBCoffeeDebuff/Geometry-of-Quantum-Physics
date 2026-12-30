@@ -1,6 +1,6 @@
 # What the clock explains and what the detector adds
 
-[What can two counters learn from a wave?](local-light.md) · [Short guide through 45Z](one-signal.md) · [Project index](../README.md) · [The distance picture](route.md) · [Proofs, data and code](README.md) · [Live research plan](../RESEARCH_PLAN.md)
+[Where the geometry of a light pulse works and where it breaks](square-and-record.md) · [What can two counters learn from a wave?](local-light.md) · [Short guide through 45Z](one-signal.md) · [Project index](../README.md) · [The distance picture](route.md) · [Proofs, data and code](README.md) · [Live research plan](../RESEARCH_PLAN.md)
 
 **We have a geometric comparison of light signals and a conditional reconstruction of optical quantum mechanics. We still lack a physical explanation of why one detector takes one fixed amount of action.** Follow one pulse from its wave shape to a pair of receivers.
 
