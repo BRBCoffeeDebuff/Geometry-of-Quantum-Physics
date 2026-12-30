@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [What a rotating experiment needs](OpticalStates/phasecompletion.md) Individual completions restore both quantum scores. A rotation-covariant table is recovered in full.
+**Current finding** · [Two recipes for one point](OpticalStates/oneslot.md) Every input has a valid state. Two diameters force incompatible hidden correlations at the center.
 
 [Can a surface record the answer before the question?](OpticalStates/before-the-choice.md) distinguishes a fixed source from a boundary that must accept an unknown state. One inequality decides when an earlier classical measurement can reproduce all 27 records in the two-axis experiment. [Replay Notes 49U–49Z](OpticalStates/README.md#replay).
 
@@ -474,6 +474,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [50L · Does positive planar geometry suffice at zero average pair product?](OpticalStates/zeropair.md) | No. The sharp contrast is 0.474624 for planar projections and 0.462475 for a quantum channel. |
 | [50M · Can one known input already disprove a quantum completion?](OpticalStates/statecut.md) | Four settings separate the planar counterexample from every three-qubit state, although every two-reader slice has its own quantum description. |
 | [50N · Can independent output states restore quantum bounds?](OpticalStates/phasecompletion.md) | For the averaged scores, yes. Five input states and joint consistency recover the channel bounds for three readers. |
+| [50O · Can a separate valid state for every input still fail to fit one device?](OpticalStates/oneslot.md) | Yes. One missing two-reader correlation has disjoint permitted means for two mixtures at the same disk center. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

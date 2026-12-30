@@ -2341,6 +2341,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [What a rotating experiment needs](OpticalStates/phasecompletion.md) · Averaging five aligned states restores the quantum scores even if invisible coordinates originally varied independently.
 
+## 512. Two recipes for one point
+
+[Two recipes for one point](OpticalStates/oneslot.md) · Two diameters force opposite signs for a hidden coordinate even when each separate output has a valid quantum state.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

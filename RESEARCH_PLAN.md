@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 50O.** Screen what fails without the common rotation average. Try converting a noncompletable three-reader table into a planar preparation and two-reader experiment, with an individually valid state for every input.
+**Current assignment — Note 50P.** Screen a complete geometric criterion for two-reader channel realization. Test whether all pairs of crossing chords suffice for the invisible correlation to have an affine assignment.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 50N](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 50O](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Can a surface record the answer before the question?](OpticalStates/before-the-choice.md) distinguishes a fixed source from a boundary that must accept an unknown state. One inequality decides when an earlier classical measurement can reproduce all 27 records in the two-axis experiment. [Replay Notes 49U–49Z](OpticalStates/README.md#replay).
 
@@ -38,14 +38,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 50N |
+| Criterion | Assessment after 50O |
 |---|---|
-| Proof | [Proof](OpticalStates/phasecompletion-proof.md) recovering all rotation-averaged sign laws from five state completions. |
-| Simplicity | This replaces a channel assumption by joint output-state consistency for these scores. Joint positivity is still a quantum premise. |
-| Measurable distinction | [Checks](OpticalStates/phasecompletion-check.md) include unrelated invisible terms, a four-angle grid and a four-reader control. |
+| Proof | [Proof](OpticalStates/oneslot-proof.md) and a failed choice of four preparations. |
+| Simplicity | The contradiction lies in a compulsory mixture relation. It does not make equivalent preparations distinguishable by the measured signs. |
+| Measurable distinction | [Checks](OpticalStates/oneslot-check.md) and [two centered intervals](OpticalStates/oneslot-mixtures.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Averaging can erase directional information and the proof uses the three-reader restriction.
+**Current limit.** Averaging over orientation hides the obstruction.
 
 ## Progress
 
@@ -692,8 +692,9 @@
 | [50L](OpticalStates/zeropair.md) | Does positive planar geometry suffice at zero average pair product? | No. The sharp contrast is 0.474624 for planar projections and 0.462475 for a quantum channel. |
 | [50M](OpticalStates/statecut.md) | Can one known input already disprove a quantum completion? | Four settings separate the planar counterexample from every three-qubit state, although every two-reader slice has its own quantum description. |
 | [50N](OpticalStates/phasecompletion.md) | Can independent output states restore quantum bounds? | For the averaged scores, yes. Five input states and joint consistency recover the channel bounds for three readers. |
-| [50O](#from-a-wave-to-a-detector-record) | Can a separate valid state for every input ever fail to fit one device? | Next |
-| [50P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [50O](OpticalStates/oneslot.md) | Can a separate valid state for every input still fail to fit one device? | Yes. One missing two-reader correlation has disjoint permitted means for two mixtures at the same disk center. |
+| [50P](#from-a-wave-to-a-detector-record) | Can crossing chords decide exactly which two-reader tables fit a common device? | Next |
+| [50Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2940,7 +2941,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 50N.** Five points suffice for the rotation average. Real unmeasured terms have at most one rotating factor for three readers.
 
-**Next assignment, 50O.** Screen what fails without the common rotation average. Try converting a noncompletable three-reader table into a planar preparation and two-reader experiment, with an individually valid state for every input.
+**Five hundred and ninety-second decision, 30 December 2026.** [50O](OpticalStates/oneslot.md) turns a three-party table into a two-reader preparation test, exhibiting a single inaccessible coordinate that obstructs every channel.
+
+**Simplicity check after 50O.** A single invisible correlation suffices to separate individual state descriptions from a consistent preparation map.
+
+**Next assignment, 50P.** Screen a complete geometric criterion for two-reader channel realization. Test whether all pairs of crossing chords suffice for the invisible correlation to have an affine assignment.
 
 ## Define what light could minimize
 
@@ -4327,6 +4332,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[50M · One input already fails](OpticalStates/statecut.md)** Four arrangements rule out the planar counterexample even before a channel is required. Each two-reader slice separately passes.
 
 **[50N · What a rotating experiment needs](OpticalStates/phasecompletion.md)** Individual completions restore both quantum scores. A rotation-covariant table is recovered in full.
+
+**[50O · Two recipes for one point](OpticalStates/oneslot.md)** Every input has a valid state. Two diameters force incompatible hidden correlations at the center.
 
 ## Decide what survives
 
