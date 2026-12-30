@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Agreement as well as sign](OpticalStates/unanimous.md) Use the rate of unanimous answers and their direction. Two perpendicular settings give a larger ideal score gap than the two hexagons.
+**Current finding** · [Split votes still matter](OpticalStates/splitvote.md) At .903 visibility one early measurement can reproduce the agreement record. No such measurement reproduces all eight signs.
 
 [Can three readers agree without comparing settings?](OpticalStates/one-message.md) A fixed source admits a local description across three complete circles. It needs infinitely many possible instructions with finite average information. [Replay Notes 49O–49T](OpticalStates/README.md#replay).
 
@@ -454,6 +454,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [49T · Is the complete ideal three-reader table local with finite shared entropy?](OpticalStates/allangles.md) | Yes for this fixed phase and three equatorial readers. The countable source has entropy below 16.27 bits. No finite shared support works. |
 | [49U · Can one earlier classical measurement encode the unknown incident qubit?](OpticalStates/sixrays.md) | Two dial triples 30 degrees apart demand incompatible measurements of the input. A decoder with an arbitrary classical record fails. |
 | [49V · What happens if all three dials point together?](OpticalStates/unanimous.md) | Unanimous records at two perpendicular choices exclude an early measurement. Majority votes alone do not. |
+| [49W · Do the split votes change the sharp threshold?](OpticalStates/splitvote.md) | Keeping the minority information lowers the compatibility threshold in visibility from .90548 to .90156. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

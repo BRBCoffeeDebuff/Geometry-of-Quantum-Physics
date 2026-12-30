@@ -2269,6 +2269,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Agreement as well as sign](OpticalStates/unanimous.md) · Keeping the rate of three matching signs matters more here than taking a majority.
 
+## 494. Split votes still matter
+
+[Split votes still matter](OpticalStates/splitvote.md) · A split vote reveals so little that it moves the threshold only by .00392. That still changes the exact answer.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
