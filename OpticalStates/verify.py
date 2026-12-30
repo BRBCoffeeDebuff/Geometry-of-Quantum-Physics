@@ -508,7 +508,8 @@ def main():
                        "smallerstep.py", "smallerstep_plot.py",
                        "thirds.py", "thirds_plot.py",
                        "levelcycle.py", "levelcycle_plot.py",
-                       "tetraflow.py", "tetraflow_plot.py"):
+                       "tetraflow.py", "tetraflow_plot.py",
+                       "numberprint.py", "numberprint_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

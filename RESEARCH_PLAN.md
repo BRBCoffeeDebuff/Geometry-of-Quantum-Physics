@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 54R.** Screen the cost of giving a travelling energy alternative a readable record. Optimize over all receivers, including correction informed by the count. Compare with the time and boundary geometry.
+**Current assignment — Note 54S.** Screen partial external records. Can the best recovery of the complete signal be obtained by minimizing a distance on the surface of possible marks? Compare with a fixed inverse and a time-shift test.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 54Q](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 54R](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Does a fixed receipt mean a whole packet travelled?](OpticalStates/what-the-receiver-keeps.md) A reusable receiver can keep exactly three quarters of a field unit while a separate field counter sees only zero or one. The local spectrum and shared preparation matter. [Replay Notes 54F–54N](OpticalStates/README.md#replay).
 
@@ -60,14 +60,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 54Q |
+| Criterion | Assessment after 54R |
 |---|---|
-| Proof | [Derivation](OpticalStates/tetraflow-proof.md) and boundary of validity. |
-| Simplicity | The absent cycles force scalar edge marginals. Both central moves use one known symmetric state. |
-| Measurable distinction | [Tests](OpticalStates/tetraflow-check.md) and [results](OpticalStates/tetraflow-data.csv). |
+| Proof | [Derivation](OpticalStates/numberprint-proof.md) and boundary of validity. |
+| Simplicity | Comparing the initial and restored energy laws suffices for the perfect-record obstruction. Exact imperfect recovery needs the internal quantum directions. |
+| Measurable distinction | [Tests](OpticalStates/numberprint-check.md) and [results](OpticalStates/numberprint-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The ten-label minimum assumes uniform blocks of rank at most two. A packet ladder and a credible joint verifier are still necessary.
+**Current limit.** Assumes a genuinely external number record and a complete accounting of receiver energy.
 
 ## Progress
 
@@ -821,8 +821,9 @@
 | [54O](OpticalStates/thirds.md) | Can the same reserve deliver a qubit for two thirds of a field excitation? | Four directions on one side and three on the other remove the obstruction. Two thirds of a field excitation can be deposited on every use. |
 | [54P](OpticalStates/levelcycle.md) | Can a small repeating set of energy moves carry a qubit? | A three-mode field and twelve paired labels suffice for a two-thirds receipt. A wrong relative sign passes every energy check and fails exact recovery. |
 | [54Q](OpticalStates/tetraflow.md) | Which balanced energy paths preserve the qubit? | Two optical modes and ten shared labels suffice for a two-thirds receipt. Each energy move must reveal nothing about the input for a two-energy carrier. |
-| [54R](#from-a-wave-to-a-detector-record) | Can a readable energy history coexist with the same exact returned state? | Next |
-| [54S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [54R](OpticalStates/numberprint.md) | Can an external surface retain the exact travelling energy? | A retained perfect number record and exact pure resource return force the packet and receipt to agree. For the two-mode device even the best informed receiver then passes only 60.26% of trials. |
+| [54S](#from-a-wave-to-a-detector-record) | What does a partially readable energy mark cost? | Next |
+| [54T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3511,7 +3512,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 54Q.** The absent cycles force scalar edge marginals. Both central moves use one known symmetric state.
 
-**Next assignment, 54R.** Screen the cost of giving a travelling energy alternative a readable record. Optimize over all receivers, including correction informed by the count. Compare with the time and boundary geometry.
+**Six hundred and ninety-ninth decision, 30 December 2026.** [54R](OpticalStates/numberprint.md) proves the retained-record obstruction for arbitrary normalizable share laws and computes optimal feedback for the calibrated codes.
+
+**Simplicity check after 54R.** Comparing the initial and restored energy laws suffices for the perfect-record obstruction. Exact imperfect recovery needs the internal quantum directions.
+
+**Next assignment, 54S.** Screen partial external records. Can the best recovery of the complete signal be obtained by minimizing a distance on the surface of possible marks? Compare with a fixed inverse and a time-shift test.
 
 ## Define what light could minimize
 
@@ -5112,6 +5117,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[54P · Two moves with three optical modes](OpticalStates/levelcycle.md)** A three-mode field and twelve paired labels suffice for a two-thirds receipt. A wrong relative sign passes every energy check and fails exact recovery.
 
 **[54Q · A tetrahedron saves a mode](OpticalStates/tetraflow.md)** Two optical modes and ten shared labels suffice for a two-thirds receipt. Each energy move must reveal nothing about the input for a two-energy carrier.
+
+**[54R · When a count destroys the return](OpticalStates/numberprint.md)** A retained perfect number record and exact pure resource return force the packet and receipt to agree. For the two-mode device even the best informed receiver then passes only 60.26% of trials.
 
 ## Decide what survives
 

@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A tetrahedron saves a mode](OpticalStates/tetraflow.md) Two optical modes and ten shared labels suffice for a two-thirds receipt. Each energy move must reveal nothing about the input for a two-energy carrier.
+**Current finding** · [When a count destroys the return](OpticalStates/numberprint.md) A retained perfect number record and exact pure resource return force the packet and receipt to agree. For the two-mode device even the best informed receiver then passes only 60.26% of trials.
 
 [Does a fixed receipt mean a whole packet travelled?](OpticalStates/what-the-receiver-keeps.md) A reusable receiver can keep exactly three quarters of a field unit while a separate field counter sees only zero or one. The local spectrum and shared preparation matter. [Replay Notes 54F–54N](OpticalStates/README.md#replay).
 
@@ -603,6 +603,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [54O · Can the same reserve deliver a qubit for two thirds of a field excitation?](OpticalStates/thirds.md) | Four directions on one side and three on the other remove the obstruction. Two thirds of a field excitation can be deposited on every use. |
 | [54P · Can a small repeating set of energy moves carry a qubit?](OpticalStates/levelcycle.md) | A three-mode field and twelve paired labels suffice for a two-thirds receipt. A wrong relative sign passes every energy check and fails exact recovery. |
 | [54Q · Which balanced energy paths preserve the qubit?](OpticalStates/tetraflow.md) | Two optical modes and ten shared labels suffice for a two-thirds receipt. Each energy move must reveal nothing about the input for a two-energy carrier. |
+| [54R · Can an external surface retain the exact travelling energy?](OpticalStates/numberprint.md) | A retained perfect number record and exact pure resource return force the packet and receipt to agree. For the two-mode device even the best informed receiver then passes only 60.26% of trials. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
