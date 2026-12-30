@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 54A.** Screen what an ideal score forces within a minimal continuous geometry. Check whether two signed coordinates and a rotation law follow from independent controls, and what a change of the allowed state space can hide.
+**Current assignment — Note 54B.** Screen removing roundness by measuring the whole phase table in minimal affine dimension. Decide how much of the disk, transformations and reader a finite grid can actually force. Test approximate data against extra hidden coordinates.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 53Z](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 54A](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What has to pass from one part of a light path to the next?](OpticalStates/what-crosses-the-cut.md) A phase angle beats a small list of labels. Positive paths can explain a square and miss a dark port. [Replay Notes 53U–53Z](OpticalStates/README.md#replay).
 
@@ -56,14 +56,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 53Z |
+| Criterion | Assessment after 54A |
 |---|---|
-| Proof | [Derivation](OpticalStates/freshphase-proof.md) and boundary of validity. |
-| Simplicity | Two rotating coordinates outperform a growing list of discrete labels. A large enough dial reproduces every sampled mean. |
-| Measurable distinction | [Tests](OpticalStates/freshphase-check.md) and [results](OpticalStates/freshphase-data.csv). |
+| Proof | [Derivation](OpticalStates/fringeplane-proof.md) and boundary of validity. |
+| Simplicity | No common axes or prescribed gate geometry are needed once roundness and score saturation are given. The conventional projection law is still shorter for prediction. |
+| Measurable distinction | [Tests](OpticalStates/fringeplane-check.md) and [results](OpticalStates/fringeplane-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** No extra communication, independent choices, fixed message sizes. An ordinary classical field already carries the phase.
+**Current limit.** Changing the state space changes the conclusion. Rotations alone supply neither a fixed action nor an individual record.
 
 ## Progress
 
@@ -800,8 +800,9 @@
 | [53X](OpticalStates/delaypolygon.md) | Can a finite jump process keep the phase over a long delay? | Over 16 periods a fixed continuous jump process on at most 32 states scores at most 0.2285 against 0.5 for two rotating components. The state cost grows at least linearly with the number of periods at any fixed positive score. |
 | [53Y](OpticalStates/stepfringe.md) | Can a digital grid reveal the memory cost? | A 32-label cycle exactly imitates a wave at 32 steps per period. At 128 steps per period over 16 periods every fixed stochastic rule on those labels scores at most 0.329 against 0.5. |
 | [53Z](OpticalStates/freshphase.md) | Can fresh phase choices test memory when all the rules may differ? | Ten independent turns of a twelve-position dial yield a sharp score of 0.27743 with four labels between stations. An ordinary wave scores 0.5. The devices can each use a different rule. |
-| [54A](#from-a-wave-to-a-detector-record) | Does the phase-sum score identify a plane of rotations, or only constrain a memory? | Next |
-| [54B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [54A](OpticalStates/fringeplane.md) | Does the score force a rotating plane at every cut? | A score of one half forces the tested states, operations and reader onto a rotating plane at every link of an affine ball chain. A polygon can give the same score and a different fringe. |
+| [54B](#from-a-wave-to-a-detector-record) | Can the measured fringe itself force roundness without assuming a ball? | Next |
+| [54C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3420,7 +3421,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 53Z.** Two rotating coordinates outperform a growing list of discrete labels. A large enough dial reproduces every sampled mean.
 
-**Next assignment, 54A.** Screen what an ideal score forces within a minimal continuous geometry. Check whether two signed coordinates and a rotation law follow from independent controls, and what a change of the allowed state space can hide.
+**Six hundred and eighty-second decision, 30 December 2026.** [54A](OpticalStates/fringeplane.md) derives an angle addition rule conditional on full Euclidean balls, with a length-independent bound on mean squared error at each cut.
+
+**Simplicity check after 54A.** No common axes or prescribed gate geometry are needed once roundness and score saturation are given. The conventional projection law is still shorter for prediction.
+
+**Next assignment, 54B.** Screen removing roundness by measuring the whole phase table in minimal affine dimension. Decide how much of the disk, transformations and reader a finite grid can actually force. Test approximate data against extra hidden coordinates.
 
 ## Define what light could minimize
 
@@ -4987,6 +4992,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[53Y · How finely to step the delay](OpticalStates/stepfringe.md)** A 32-label cycle exactly imitates a wave at 32 steps per period. At 128 steps per period over 16 periods every fixed stochastic rule on those labels scores at most 0.329 against 0.5.
 
 **[53Z · How far four labels carry a wave](OpticalStates/freshphase.md)** Ten independent turns of a twelve-position dial yield a sharp score of 0.27743 with four labels between stations. An ordinary wave scores 0.5. The devices can each use a different rule.
+
+**[54A · When a rotating plane is forced](OpticalStates/fringeplane.md)** A score of one half forces the tested states, operations and reader onto a rotating plane at every link of an affine ball chain. A polygon can give the same score and a different fringe.
 
 ## Decide what survives
 

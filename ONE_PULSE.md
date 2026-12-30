@@ -2701,6 +2701,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [How far four labels carry a wave](OpticalStates/freshphase.md) · Ten independent turns of a twelve-position dial yield a sharp score of 0.27743 with four labels between stations. An ordinary wave scores 0.5. The devices can each use a different rule.
 
+## 602. When a rotating plane is forced
+
+[When a rotating plane is forced](OpticalStates/fringeplane.md) · A score of one half forces the tested states, operations and reader onto a rotating plane at every link of an affine ball chain. A polygon can give the same score and a different fringe.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
