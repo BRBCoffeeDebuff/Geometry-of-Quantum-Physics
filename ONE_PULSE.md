@@ -2429,6 +2429,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The hexagon of opposite inputs](OpticalStates/hexloop.md) · Perfect three-record discrimination costs at least 9/8 in mean squared projective speed. Winding persists under background contamination even as the cost tends to zero.
 
+## 534. What a small error still forces
+
+[What a small error still forces](OpticalStates/softloop.md) · A quantitative overlap bound survives leakage. A sufficient mean error below 2.37 parts per million forces a higher speed than the perfect four-output minimum.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

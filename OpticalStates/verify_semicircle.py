@@ -1,4 +1,4 @@
-"""Replay just Notes 51A through 51H and check their tracked outputs."""
+"""Replay just Notes 51A through 51K and check their tracked outputs."""
 import os
 from pathlib import Path
 import shutil
@@ -11,7 +11,7 @@ from verify import ROOT, hashes
 
 def main():
     studies = ("tilted", "edgezero", "halfwave", "halfprice", "softprice",
-               "paidcurve", "countback", "oneblink")
+               "paidcurve", "countback", "oneblink", "raydial", "hexloop", "softloop")
     expected = {k: v for k, v in hashes(ROOT).items() if Path(k).stem.split("-")[0] in studies}
     with tempfile.TemporaryDirectory(prefix="phase-semicycle-") as scratch:
         dest = Path(scratch) / "OpticalStates"
