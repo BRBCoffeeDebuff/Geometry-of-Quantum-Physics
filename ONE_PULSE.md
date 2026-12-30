@@ -2757,6 +2757,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Three quarters on every use](OpticalStates/smallerstep.md) · A finite reserve can return exactly while a qubit receiver banks three quarters of one field excitation on every use. The intervening field has only vacuum and one-photon components.
 
+## 616. A two-thirds receipt
+
+[A two-thirds receipt](OpticalStates/thirds.md) · Four directions on one side and three on the other remove the obstruction. Two thirds of a field excitation can be deposited on every use.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
