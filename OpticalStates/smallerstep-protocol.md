@@ -35,3 +35,16 @@ Reject any candidate if the energy-resolved input and output pair marginals fail
 14 site:arxiv.org time energy information quantum speed limits minimum energy photon transmission clock gapless bandwidth lower bound particle channel time signal
 15 site:arxiv.org Gibbs entropy bound partition function degeneracy quantum information energy efficiency harmonic rank energy subspaces dimension encoding bosonic information limits exact zero-error codes
 ~~~
+
+### Follow-up on fractional steps after the transfer test
+
+Compare [Exact Catalysts Preserve Residual Symmetries, Theorem 1](https://arxiv.org/pdf/2612.29838#page=2), preprint, and [marginal catalysts, Theorem 2](https://arxiv.org/pdf/2106.12592#page=2), [published](https://doi.org/10.1103/PhysRevLett.128.240501). A claim about newly generated off-diagonal Bohr modes is different from a deterministic shift of a diagonal energy distribution. Here residue probabilities are invariant by local conservation, and the receiver share can be correlated with the field on arrival. This follow-up addresses a necessary arithmetic condition, not the earlier construction's priority.
+
+~~~text
+16 site:arxiv.org exact catalytic quantum state energy coherence resonant gaps group integer combinations energy levels period lattice closed energy translations catalyst cyclic subgroups
+17 site:arxiv.org quantum catalysis energy superselection discrete cyclic subgroup fractional energy deterministic work finite catalyst mod energy conservation shift support catalytic coherences
+18 site:arxiv.org catalytic coherence fractional charges discrete symmetry lifting uniform superposition finite orbit catalyst exact transformation energy translation phase reference
+19 site:arxiv.org no broadcasting coherence modes resonant gaps rational group shifts finite catalysts marginal asymmetry Yadin Takagi Shiraishi energy gaps integer
+20 site:arxiv.org exact coherence transformations marginal catalysts rational linear span of energy gaps time translation operation catalysts energy preserving
+21 site:arxiv.org catalytic transformations quantum coherence resonant modes impossibility exact finite catalyst coherence gap integer sums 2026
+~~~
