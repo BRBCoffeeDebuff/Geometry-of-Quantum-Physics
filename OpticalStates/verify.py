@@ -237,7 +237,8 @@ def main():
                        "arcmean.py", "arcmean_plot.py",
                        "halfturns.py", "halfturns_plot.py",
                        "divider.py", "divider_plot.py",
-                       "changing.py", "changing_plot.py"):
+                       "changing.py", "changing_plot.py",
+                       "equalreturn.py", "equalreturn_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

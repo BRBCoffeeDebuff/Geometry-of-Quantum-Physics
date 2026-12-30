@@ -1685,6 +1685,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [What conserving the mean can hide](OpticalStates/changing.md) · Conserving just the average can hide fractional totals. A hard cap forces whole readings at equality but need not fix where they go.
 
+## 348. The hidden ambiguity in a phase return
+
+[The hidden ambiguity in a phase return](OpticalStates/equalreturn.md) · The phase response of a reversing splitter fixes the histogram if it varies smoothly and equal wave displacements give equal returns.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

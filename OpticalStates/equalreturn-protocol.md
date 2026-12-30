@@ -36,3 +36,14 @@ Use a fixed positive total $s$ in a single populated input, a blank, and an adju
 14 site:arxiv.org SU(2) binomial characterization distribution modulus probability generating function binomial thinning 2026 coherent states spin
 15 site:arxiv.org Abanov Ivanov generalized binomial counting statistics zeros phase transitions 2025 factorization inverse characteristic function
 ~~~
+
+## Follow-up search on spectral regularity
+
+The reciprocal-pair analysis above remains the closest ingredient. The additional search was made after the algebraic argument. The narrower issue here is transport between the two specified endpoint polynomials.
+
+~~~text
+16 "spectral factorization" Hölder continuity roots unit circle polynomials Fejer Riesz phase stability 1/2
+17 site:arxiv.org spectral factor continuity magnitude squared contour minimum phase polynomials zero unit circle nonnegative trigonometric phase retrieval binomial
+18 site:arxiv.org root crossing phase winding modulus polynomial characteristic function probability generating function binomial interferometer phase reconstruction 2026
+19 site:arxiv.org beam splitter interferometer inverse beam splitter generating function characteristic function probability full return Loschmidt echo number distribution phase coherence
+~~~

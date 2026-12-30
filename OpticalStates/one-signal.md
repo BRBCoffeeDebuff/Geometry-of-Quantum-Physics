@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 44F in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 44G in brief.
 
 [How much geometry does a 70/30 prediction need?](winding-and-selection.md) follows a test from a phase dial to a table of measured binary answers.
 
@@ -650,6 +650,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## What conserving the mean can hide
 
 [See the calculation](changing.md). Conserving just the average can hide fractional totals. A hard cap forces whole readings at equality but need not fix where they go.
+
+## The hidden ambiguity in a phase return
+
+[See the calculation](equalreturn.md). The phase response of a reversing splitter fixes the histogram if it varies smoothly and equal wave displacements give equal returns.
 
 ## Take stock
 

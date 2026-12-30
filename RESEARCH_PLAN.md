@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 44G.** Screen whether the return after a phase turn, measured using the same splitter in reverse, can force a unit and its division without postulating statistical efficiency. Compare probability generating functions, root ambiguities and spin coherent states. Separate a physical phase law from a relabeling of probabilities.
+**Current assignment — Note 44H.** Screen the use of the same empty-port event for return and for direct measurement. Can an extreme Fourier coefficient eliminate the smoothness condition? Check what phase calibration still imports and test consistency on the previous alternatives.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 44F](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 44G](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 44F |
+| Criterion | Assessment after 44G |
 |---|---|
-| Proof | [Changing totals](OpticalStates/changing-proof.md) allow fractional amounts despite optimal costs and fixed mean. Hard caps restore discreteness but leave the allocation open. |
-| Simplicity | A fixed histogram is stronger than average energy conservation. Check the total on every trial. |
-| Measurable distinction | [Conservation test](OpticalStates/changing-check.md) compares the frequency of total one at two settings, with a 40 percentage point change in the adaptive control. |
+| Proof | [Equal returns](OpticalStates/equalreturn-proof.md) force binomial division at fixed total with a calibrated phase law and smooth probabilities. |
+| Simplicity | A phase comparison replaces numerical sensitivity ceilings. A moving background and a singular probability curve evade weaker assumptions. |
+| Measurable distinction | [Return experiment](OpticalStates/equalreturn-check.md) compares 12.96% with an early zero at a displaced wave fraction of .64. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A passive supply and fixed total distribution still require physical justification. A limit on incoming light may not bound the meter.
+**Current limit.** The phase law and the action scale are physical premises. No universal spacing follows from the boundary metric alone.
 
 ## Progress
 
@@ -498,8 +498,9 @@
 | [44D](OpticalStates/halfturns.md) | Can a weighted chain predict 70/30 without measuring the target? | Two shorter turns on each side suffice under angular triangles. A single randomized miss rate also controls integrated error. A table that violates the triangles evades it. |
 | [44E](OpticalStates/divider.md) | Can the same splitter geometry force a fixed amount and its destination? | Equal action scales from sensitivity and raw imbalance force whole units and binomial division when the total distribution is conserved. Centered noise fails. |
 | [44F](OpticalStates/changing.md) | How much conservation does a splitter need? | Conserving only the mean admits dependent division and even fractional amounts at equality. Uniform bounds of every moment order force whole readings. A bounded counterexample still defeats conditional allocation. |
-| [44G](#from-a-wave-to-a-detector-record) | Can an equal return after equal wave displacements replace the optimality assumption? | Next |
-| [44H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [44G](OpticalStates/equalreturn.md) | Can an equal return after equal wave displacements replace the optimality assumption? | A calibrated characteristic phase, smooth probabilities and equal returns at equal wave displacements force a binomial split. A moving set of fractional readings evades weak continuity. |
+| [44H](#from-a-wave-to-a-detector-record) | Does identifying the return with the same empty-port event simplify the explanation? | Next |
+| [44I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2071,7 +2072,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 44F.** Whole readings and correct division need separate arguments. Conservation of the complete distribution remains a simpler sufficient premise.
 
-**Next assignment, 44G.** Screen whether the return after a phase turn, measured using the same splitter in reverse, can force a unit and its division without postulating statistical efficiency. Compare probability generating functions, root ambiguities and spin coherent states. Separate a physical phase law from a relabeling of probabilities.
+**Four hundred and twenty-eighth decision, 30 December 2026.** [44G](OpticalStates/equalreturn.md) replaces an optimality premise with return measurements and a regularity condition and exhibits two failure cases.
+
+**Simplicity check after 44G.** No optimality assumption is needed. The inverse argument still uses regularity and requires the phase scale in advance.
+
+**Next assignment, 44H.** Screen the use of the same empty-port event for return and for direct measurement. Can an extreme Fourier coefficient eliminate the smoothness condition? Check what phase calibration still imports and test consistency on the previous alternatives.
 
 ## Define what light could minimize
 
@@ -3130,6 +3135,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[44E · An amount and a destination from one sweep](OpticalStates/divider.md)** If two scales agree and a splitter preserves the total distribution, whole amounts and binomial shares follow together. Neither the equality nor the physical value of the unit is established.
 
 **[44F · What conserving the mean can hide](OpticalStates/changing.md)** A bounded stopping rule hides the wrong allocation. Rare, very large totals can even hide fractional readings at the geometric minimum.
+
+**[44G · The hidden ambiguity in a phase return](OpticalStates/equalreturn.md)** At fixed total, smooth probabilities, phase calibration and a return depending only on the wave displacement imply whole units and binomial shares. A spurious zero requires a sharp turn.
 
 ## Decide what survives
 
