@@ -2857,6 +2857,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One turn without a supplied total](OpticalStates/oneorder.md) · For commuting controls the least mean absolute phase rate forces a single signed turn, even with a continuous spectrum. Interacting controls can hide unbounded rates off the initial state and evade the result.
 
+## 641. A budget for every reachable state
+
+[A budget for every reachable state](OpticalStates/allstates.md) · A uniform bound on all accessible states recovers the single signed response even when the controls interact. A five-dimensional reader passes all words with average cost under one and fails the count 37% of the time.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

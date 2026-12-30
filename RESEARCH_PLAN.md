@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 55N.** Screen an operational cost for interacting controls. Test whether paying on the states reached during the phase comparisons prevents the hidden common response.
+**Current assignment — Note 55O.** Screen finite interferometric alternatives to a full spectral cost. Ask whether the count is predictable from a small number of accessible controls without imposing an unmeasurable high-order cutoff.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 55M](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 55N](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Does one flash mean all the light arrived there?](OpticalStates/what-one-lamp-means.md) A common surface cost selects whole delivery under a calibrated rotation law. Two meters at the minimum still give 25% and 75% on the same half input. [Replay Notes 55A–55J](OpticalStates/README.md#replay).
 
@@ -64,14 +64,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 55M |
+| Criterion | Assessment after 55N |
 |---|---|
-| Proof | [Derivation](OpticalStates/oneorder-proof.md) and boundary of validity. |
-| Simplicity | A short inequality prices arbitrary real rates and yields the projected response on the tested source. It still presumes a quantum reader and a calibrated angular unit. |
-| Measurable distinction | [Tests](OpticalStates/oneorder-check.md) and [results](OpticalStates/oneorder-data.csv). |
+| Proof | [Derivation](OpticalStates/allstates-proof.md) and boundary of validity. |
+| Simplicity | A seven-block dilation explains why calibration of the complete operating space matters. The uniform bound remains costly to establish. |
+| Measurable distinction | [Tests](OpticalStates/allstates-check.md) and [results](OpticalStates/allstates-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A price on the starting wave alone can be arbitrarily small when controls interact. No universal physical action scale is implied.
+**Current limit.** A guarantee on each word state in isolation is unresolved. An inverse control must retain its reference phase.
 
 ## Progress
 
@@ -847,8 +847,9 @@
 | [55K](OpticalStates/lateword.md) | Can a nearly whole definite deposit carry a late interference pattern? | A count test and a bound on phase sensitivity limit how much information definite shares can return. Tiny shares with arbitrarily strong extra tags evade any continuous inference from counts alone. |
 | [55L](OpticalStates/threephases.md) | Can three phase patterns force the single-excitation law? | Positive controls adding to one and perfect reading force the usual three-arm orbit, even without commutativity. A coherent binary test then has one mark. Unseen common phase or signed rates can give two or three. |
 | [55M](OpticalStates/oneorder.md) | Can a single unit emerge with positive and negative real phase rates? | For commuting controls the least mean absolute phase rate forces a single signed turn, even with a continuous spectrum. Interacting controls can hide unbounded rates off the initial state and evade the result. |
-| [55N](#from-a-wave-to-a-detector-record) | Can the same test constrain the whole path of the apparatus without assuming commutation or a known total? | Next |
-| [55O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [55N](OpticalStates/allstates.md) | How broad must a common budget be for interacting controls? | A uniform bound on all accessible states recovers the single signed response even when the controls interact. A five-dimensional reader passes all words with average cost under one and fails the count 37% of the time. |
+| [55O](#from-a-wave-to-a-detector-record) | Can a few additional phase comparisons avoid assumptions about the unobserved spectrum? | Next |
+| [55P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3627,7 +3628,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 55M.** A short inequality prices arbitrary real rates and yields the projected response on the tested source. It still presumes a quantum reader and a calibrated angular unit.
 
-**Next assignment, 55N.** Screen an operational cost for interacting controls. Test whether paying on the states reached during the phase comparisons prevents the hidden common response.
+**Seven hundred and twenty-first decision, 30 December 2026.** [55N](OpticalStates/allstates.md) extends the price result with a common limit on the operating space. Averaging the price over calibration outputs fails.
+
+**Simplicity check after 55N.** A seven-block dilation explains why calibration of the complete operating space matters. The uniform bound remains costly to establish.
+
+**Next assignment, 55O.** Screen finite interferometric alternatives to a full spectral cost. Ask whether the count is predictable from a small number of accessible controls without imposing an unmeasurable high-order cutoff.
 
 ## Define what light could minimize
 
@@ -5272,6 +5277,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[55L · Three patterns predict a separate count](OpticalStates/threephases.md)** Positive controls adding to one and perfect reading force the usual three-arm orbit, even without commutativity. A coherent binary test then has one mark. Unseen common phase or signed rates can give two or three.
 
 **[55M · One turn without a supplied total](OpticalStates/oneorder.md)** For commuting controls the least mean absolute phase rate forces a single signed turn, even with a continuous spectrum. Interacting controls can hide unbounded rates off the initial state and evade the result.
+
+**[55N · A budget for every reachable state](OpticalStates/allstates.md)** A uniform bound on all accessible states recovers the single signed response even when the controls interact. A five-dimensional reader passes all words with average cost under one and fails the count 37% of the time.
 
 ## Decide what survives
 
