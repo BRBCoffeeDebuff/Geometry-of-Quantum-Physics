@@ -1897,6 +1897,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Dim reference light can rule out mixtures](OpticalStates/dimsphere.md) · In two modes the blank and an equally weighted single excitation give identical scans at strength two. At strength one the blank is distinguishable from every other state.
 
+## 401. One wave shape and eight phases
+
+[One wave shape and eight phases](OpticalStates/eightphases.md) · The best reference brightness for the continuous comparison gives equal weight to the two nearest competitors. A discrete phase dial admits exact counterexamples.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 46H.** Screen quantitative certification of nonblank targets from reference probabilities. Seek finite error bounds without an energy promise on the competitor. Begin with a one-excitation target and test whether a finite set of phases and splits suffices.
+**Current assignment — Note 46I.** Return to action exchange. Read 37E, 38L and 39V, then screen quantum calorimetry, absorption and energy conservation for a way to connect a certified pulse to a single measured deposit. Separate control work, unobserved exits, bandwidth and readout error. Try an indistinguishable pair of instruments first.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 46G](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 46H](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Where the geometry of a light pulse works and where it breaks](OpticalStates/square-and-record.md) connects the monitor sensitivity to the minimum for light over time. Three matches show why this distance cannot describe every preparation. [Replay Notes 45R–45Z](OpticalStates/README.md#replay).
 
@@ -14,14 +14,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 46G |
+| Criterion | Assessment after 46H |
 |---|---|
-| Proof | [A sharp reference threshold](OpticalStates/dimsphere-proof.md) separates pure optical states from arbitrary positive competitors under a trace bound. |
-| Simplicity | Normalization replaces a purity promise. Full directional scans and calibrated probability rules still enter. |
-| Measurable distinction | [501 independent launches](OpticalStates/dimsphere-check.md) can distinguish the blank from the zero-blank sector in a calibrated design. The predictions are conventional. |
+| Proof | [Eight phases](OpticalStates/eightphases-proof.md) give a sharp one-excitation population bound, including arbitrary higher components. Any finite set misses some states. |
+| Simplicity | The one-excitation test needs one matched shape and one phase dial. Quantum optics supplies the same short calculation. |
+| Measurable distinction | [6,993 launches](OpticalStates/eightphases-check.md) compare an ideal target with population at most half under calibration bounds. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The proof assumes quantum positivity. It does not explain the origin of individual outcomes or the action scale.
+**Current limit.** This test recognizes a state under quantum assumptions. It cannot establish the action deposited in an individual detector.
 
 ## Progress
 
@@ -557,8 +557,9 @@
 | [46E](OpticalStates/jointscan.md) | What must be mixed to recover one joint state from several one-mode pictures? | Separate counts miss the reversal of one path. Consistency with a fixed network and a missing slope forces a pure joint amplitude under the scan rules. |
 | [46F](OpticalStates/oneshell.md) | Does a single reference brightness determine the full joint wave? | Exact pure scans are fixed in two or more modes. Mixtures can agree, and the cost of seeing a sign can grow exponentially. |
 | [46G](OpticalStates/dimsphere.md) | Can a single reference strength separate a pure target from any mixture? | Yes below a sharp threshold under quantum positivity and trace calibration. A rank-d mixture can agree at threshold. |
-| [46H](#from-a-wave-to-a-detector-record) | How many settings certify a nonblank target against arbitrary mixtures? | Next |
-| [46I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [46H](OpticalStates/eightphases.md) | Can a few phase settings certify a single excitation in a known pulse? | A continuous phase average suffices. Eight exact readings force at least 99.9787% target population. No finite list gives exact uniqueness without extra premises. |
+| [46I](#from-a-wave-to-a-detector-record) | Can a certified input and measurements of the outgoing light determine the action deposited in one detector? | Next |
+| [46J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2349,7 +2350,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 46G.** Dimming removes a purity promise for the competitor. It need not improve the statistical precision of a nonblank scan.
 
-**Next assignment, 46H.** Screen quantitative certification of nonblank targets from reference probabilities. Seek finite error bounds without an energy promise on the competitor. Begin with a one-excitation target and test whether a finite set of phases and splits suffices.
+**Four hundred and eighty-first decision, 30 December 2026.** [46H](OpticalStates/eightphases.md) derives sharp finite-phase population bounds and preserves the finite-list failure.
+
+**Simplicity check after 46H.** One common phase replaces a surface scan for this target. Conventional phase averaging gives the same explanation.
+
+**Next assignment, 46I.** Return to action exchange. Read 37E, 38L and 39V, then screen quantum calorimetry, absorption and energy conservation for a way to connect a certified pulse to a single measured deposit. Separate control work, unobserved exits, bandwidth and readout error. Try an indistinguishable pair of instruments first.
 
 ## Define what light could minimize
 
@@ -3514,6 +3519,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[46F · One brightness for a whole state](OpticalStates/oneshell.md)** A fixed total reference strength suffices to identify a pure state under the phase assumptions. A particular sign can still require exponentially many quiet tests.
 
 **[46G · Dim reference light can rule out mixtures](OpticalStates/dimsphere.md)** Below a sharp strength an optical sphere separates every pure state from all positive competitors. The trace is essential. Even the blank loses its guarantee at the threshold.
+
+**[46H · One wave shape and eight phases](OpticalStates/eightphases.md)** Eight settings put a sharp bound on a single excitation in a known wave shape. The bound presumes the quantum projection rule and does not measure a deposit.
 
 ## Decide what survives
 
