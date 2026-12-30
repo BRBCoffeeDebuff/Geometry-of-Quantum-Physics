@@ -1585,6 +1585,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [At the ceiling the two controls force a third](OpticalStates/maxpair.md) · At the upper limit three directions close to form the spin algebra. Below the limit, identical fourth moments need not determine a third preparation attempt.
 
+## 323. Every fixed sequence follows from the separate currents
+
+[Every fixed sequence follows from the separate currents](OpticalStates/lowbands.md) · A pulse reaches an energy floor after finitely many downward steps in any band away from zero. Summability and mutual locality recover the low frequencies and bound any fixed number of operations.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

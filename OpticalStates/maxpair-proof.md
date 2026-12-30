@@ -2,6 +2,8 @@
 
 [Explanation](maxpair.md) · [Prior results and protocol](maxpair-protocol.md) · [Tests](maxpair-check.md)
 
+[43H §§1–4](lowbands-proof.md) now supplies the product estimate used in §2 directly from the individual current laws and mutual locality. The longer-word assumption below can therefore be dropped.
+
 ## 1. Conditional statement
 
 Take a nonsingular pair in [43F](repeatline-proof.md). Strengthen the mean-wave energy inequality by admitting unit superpositions of band-limited vacuum words through length **four** in the original two fields. Its left side still contains only the two measured mean signals. Keep the common domain, locality, translation spectrum, temperateness and unique cyclic vacuum. Normalize the pair to fields $X,Y$ with matrix $\gamma_* I$, $\gamma_*=1/(8\pi)$ as in 43F. The finite energy constant can change upon normalization. Write $\rho=b/\gamma_*$ in this basis.

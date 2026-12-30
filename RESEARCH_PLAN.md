@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 43H.** Screen whether positive energy and a central commutator for each measured component automatically bound longer products, without an extra energy budget. Test shrinking frequency bands and possible zero-frequency terms before extending the closure result.
+**Current assignment — Note 43I.** Screen whether the measured interaction strength is a sectional curvature of an operational space of frames. Distinguish a local metric construction from state-space distance, a global group and the actual transport of light. Test which further information finite loops require.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 43G](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 43H](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 43G |
+| Criterion | Assessment after 43H |
 |---|---|
-| Proof | [Closure proof](OpticalStates/maxpair-proof.md) forces a level-one spin current at maximal strength with the budget through four insertions. |
-| Simplicity | At a maximum a projection uses the whole available length. Away from it higher moments can differ. |
-| Measurable distinction | [Third attempt](OpticalStates/maxpair-check.md) distinguishes two fourth-order matches. Both are conventional quantum models. |
+| Proof | [Frequency argument](OpticalStates/lowbands-proof.md) removes the extra energy assumption and recovers an invariant metric on the internal directions. |
+| Simplicity | Mutual locality excludes a hidden constant. Each direction can be tested with the original one-component premise. |
+| Measurable distinction | [Separated readings](OpticalStates/separated-check.md) and [order tests](OpticalStates/twodrives-check.md) probe the same algebra. Standard quantum models realize the alternatives. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The endpoint proof uses a longer-word assumption. Finite precision does not establish saturation.
+**Current limit.** The internal directions follow conditionally from local quantum fields. The choice of physical interaction and the action unit remain open.
 
 ## Progress
 
@@ -473,8 +473,9 @@
 | [43E](OpticalStates/separated.md) | Can separated readings reveal order dependence? | Yes. With positive weights the connected correlation between squares measures the mixed coefficient. Its size can be very small. |
 | [43F](OpticalStates/repeatline.md) | How large can the mixed response be? | A repeated circular excitation gives a sharp bound. Every intermediate strength occurs. Maximal strength excludes repetition for one special profile. |
 | [43G](OpticalStates/maxpair.md) | Does maximal response determine the whole current algebra? | Yes with the energy budget through four insertions. At lesser strength identical fourth moments can conceal different sixth moments. |
-| [43H](#from-a-wave-to-a-detector-record) | Can the extra energy assumption be removed? | Next |
-| [43I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [43H](OpticalStates/lowbands.md) | Can the extra energy assumption be removed? | Yes. Individual current relations and mutual locality control every finite sequence, including soft frequencies. The internal brackets have an invariant metric. |
+| [43I](#from-a-wave-to-a-detector-record) | Can a measured interaction determine a curvature? | Next |
+| [43J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -501,6 +502,7 @@ This is the project's “time space” hypothesis. Its strongest form says the g
 | **What scalar boundary records lose** | Knowing the vacuum relative entropy on every connected interval fixes the action of a wave. | [42C–42I synthesis](OpticalStates/what-the-image-keeps.md). Identical local power hides arbitrarily different actions in the free current. A reference phase distinguishes the examples. Check two separated intervals next. |
 | **The vacuum on the surface** | Independent contributions from the slope of the harmonic filling select a quantum vacuum. | [42J–42P synthesis](OpticalStates/surface-and-vacuum.md). With derivative reflection positivity and the stated independent local slope law, only a Gaussian survives. Opposite contributions at pairs of times evade the conclusion and retain all separated correlations. The action to noise ratio is conventional. |
 | **The surface and the field** | A cost within a few parts per million of the harmonic minimum fixes the spectrum of the physical field. | [42Q–42Y synthesis](OpticalStates/field-and-echo.md). Positive derivative reflection and doubling allow a discrete frequency ladder. Exact finite response forces the smooth model, but arbitrarily small triangular echoes can still conceal 80% modulation at finite precision. Test locality as a route to Gaussianity. |
+| **Multiple boundary signals** | The same minimum for every fixed analyzer direction determines the joint physics. | [42Z–43H synthesis](OpticalStates/currents-and-order.md). Every fixed angle can agree while two successive operations differ. The same filling evaluated on a product measures a mixed response up to a bounded coefficient. |
 | **Possible common explanation** | The same rule for composing adjacent regions predicts a phase, a causal response, a probability and a unit of action. | Write the map in both directions, identify what gets discarded, and exhibit a held-out test. Count all assumptions about the Hilbert space, probability, calibration, state, boundary clock, geometry and constants. Retire any claimed derivation that puts the answer into the encoding. |
 
 A boundary condition can do several distinct jobs here. For a pulse history the boundary is time and the surface minimizes a squared gradient. For a swept transfer the boundary is the starting momentum and a logarithmic average constrains a probability. Both calculations use harmonic analysis. An identification of the two physical inputs would require an independent preparation map. Neither calculation establishes a trajectory through a second time dimension.
@@ -1943,7 +1945,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 43G.** A fixed projection exhausts the norm bound at the endpoint. Its proof uses a stronger energy premise.
 
-**Next assignment, 43H.** Screen whether positive energy and a central commutator for each measured component automatically bound longer products, without an extra energy budget. Test shrinking frequency bands and possible zero-frequency terms before extending the closure result.
+**Four hundred and third decision, 30 December 2026.** [43H](OpticalStates/lowbands.md) removes the stronger power hypothesis and constructs a metric algebra from the measured currents.
+
+**Simplicity check after 43H.** The same premises used on each component suffice for the endpoint theorem. The internal algebra is derived but its choice is undetermined.
+
+**Next assignment, 43I.** Screen whether the measured interaction strength is a sectional curvature of an operational space of frames. Distinguish a local metric construction from state-space distance, a global group and the actual transport of light. Test which further information finite loops require.
 
 ## Define what light could minimize
 
@@ -2952,6 +2958,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[43F · One pulse cannot be applied twice at the ceiling](OpticalStates/repeatline.md)** The same mixed coefficient controls a time-separated correlation and exclusion of a repeated excitation. A different shape allows repeats.
 
 **[43G · At the ceiling the two controls force a third](OpticalStates/maxpair.md)** At maximal coupling the two fields generate a spin current under the four-insertion budget. Two models below it match fourth moments and split at sixth order.
+
+**[43H · Every fixed sequence follows from the separate currents](OpticalStates/lowbands.md)** Positive energy and mutual locality extend single-component bounds to every fixed finite word. The stronger premise in 43G is unnecessary.
 
 ## Decide what survives
 

@@ -4,7 +4,9 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [At the ceiling the two controls force a third](OpticalStates/maxpair.md) At maximal coupling the two fields generate a spin current under the four-insertion budget. Two models below it match fourth moments and split at sixth order.
+**Current finding** · [Every fixed sequence follows from the separate currents](OpticalStates/lowbands.md) Positive energy and mutual locality extend single-component bounds to every fixed finite word. The stronger premise in 43G is unnecessary.
+
+[What can two wave directions tell us about each other?](OpticalStates/currents-and-order.md) links the order of two controls, the correlation of separated readings and a limit on repeated excitation.
 
 [What can an empty channel tell us about the geometry of light?](OpticalStates/field-and-echo.md) explains how one geometric minimum can describe action and vacuum fluctuations, and why similar boundary costs can hide different physical responses.
 
@@ -243,6 +245,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [43E · Can separated readings reveal order dependence?](OpticalStates/separated.md) | Yes. With positive weights the connected correlation between squares measures the mixed coefficient. Its size can be very small. |
 | [43F · How large can the mixed response be?](OpticalStates/repeatline.md) | A repeated circular excitation gives a sharp bound. Every intermediate strength occurs. Maximal strength excludes repetition for one special profile. |
 | [43G · Does maximal response determine the whole current algebra?](OpticalStates/maxpair.md) | Yes with the energy budget through four insertions. At lesser strength identical fourth moments can conceal different sixth moments. |
+| [43H · Can the extra energy assumption be removed?](OpticalStates/lowbands.md) | Yes. Individual current relations and mutual locality control every finite sequence, including soft frequencies. The internal brackets have an invariant metric. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
