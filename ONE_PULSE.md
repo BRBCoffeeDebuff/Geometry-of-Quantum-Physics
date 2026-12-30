@@ -2313,6 +2313,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Count rare patterns](OpticalStates/triadtrial.md) · One prespecified score includes missing records. The cost of independent calibration exceeds the number of production launches.
 
+## 505. Mixing marked points
+
+[Mixing marked points](OpticalStates/phasepolygon.md) · A polygon suffices for the bound if internal records respect mixing. A label can defeat that premise.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
