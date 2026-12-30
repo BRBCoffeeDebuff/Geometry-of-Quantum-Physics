@@ -2749,6 +2749,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One energy step shared between two stations](OpticalStates/commonstore.md) · At one shared step, a qubit needs 0.6 photons on average. No finite shared ladder can reach half, though larger preparations approach it.
 
+## 614. A steady receipt and a fluctuating packet
+
+[A steady receipt and a fluctuating packet](OpticalStates/repaid.md) · Exact return and perfect recovery require a positive net receipt. One available energy step then fixes the deposit even with empty and bright alternatives in transit.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

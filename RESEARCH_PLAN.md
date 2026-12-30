@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 54M.** Screen the cost of returning the shared state exactly. Track a fresh source payment separately from the travelling packet and the final deposit. Try to use the resource twice.
+**Current assignment — Note 54N.** Screen the exact receipt bound without inserting an evenly spaced spectrum. Compare continuous delays, a gap above vacuum and many independent message coordinates per cycle. Determine what, if anything, fixes an action scale.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 54L](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 54M](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [When do two readings tell the whole story?](OpticalStates/when-two-readings-work.md) Two phase readings can reconstruct a chain. One hidden turn can reverse a prediction, and an ordinary quantum device can reproduce it by keeping one more bit. [Replay Notes 54A–54E](OpticalStates/README.md#replay).
 
@@ -58,14 +58,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 54L |
+| Criterion | Assessment after 54M |
 |---|---|
-| Proof | [Derivation](OpticalStates/commonstore-proof.md) and boundary of validity. |
-| Simplicity | Two overlapping energy distributions bound the vacuum probability. The initial correlations are a resource. |
-| Measurable distinction | [Tests](OpticalStates/commonstore-check.md) and [results](OpticalStates/commonstore-data.csv). |
+| Proof | [Derivation](OpticalStates/repaid-proof.md) and boundary of validity. |
+| Simplicity | A single vacuum direction cannot hold both the old correlations and the new message at the lowest receiver energy. |
+| Measurable distinction | [Tests](OpticalStates/repaid-check.md) and [results](OpticalStates/repaid-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Counts emitted light only. Requires shared preparation and unknown quantum input. Intermediate ladder optima are open.
+**Current limit.** A quantum task with an assumed gap and one available step. No detector choice, permanent record or universal action scale is derived.
 
 ## Progress
 
@@ -814,8 +814,9 @@
 | [54J](OpticalStates/silentletter.md) | What is the cheapest reversible transfer if the source has internal states at one energy? | An unknown qubit costs at least three quarters of a photon on average with an arbitrary finite store. Three one-photon modes attain the bound. Measuring vacuum then puts the message at the source. |
 | [54K](OpticalStates/clockreader.md) | What can an independent receiver clock restore? | A separate clock can make recovery almost perfect. Exact recovery requires the message to survive photon number dephasing already. Prearranged source and receiver entanglement evades this requirement. |
 | [54L](OpticalStates/commonstore.md) | What does a qubit cost with a shared sharp energy? | At one shared step, a qubit needs 0.6 photons on average. No finite shared ladder can reach half, though larger preparations approach it. |
-| [54M](#from-a-wave-to-a-detector-record) | Does returning the shared resource restore a whole step? | Next |
-| [54N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [54M](OpticalStates/repaid.md) | What if the shared state must be ready to use again? | Exact return and perfect recovery require a positive net receipt. One available energy step then fixes the deposit even with empty and bright alternatives in transit. |
+| [54N](#from-a-wave-to-a-detector-record) | Which part of the one-step claim survives without a photon ladder? | Next |
+| [54O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3483,7 +3484,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 54L.** Two overlapping energy distributions bound the vacuum probability. The initial correlations are a resource.
 
-**Next assignment, 54M.** Screen the cost of returning the shared state exactly. Track a fresh source payment separately from the travelling packet and the final deposit. Try to use the resource twice.
+**Six hundred and ninety-fourth decision, 30 December 2026.** [54M](OpticalStates/repaid.md) excludes a zero receipt by local dimension, quantifies imperfect return and reuses a fluctuating carrier twice.
+
+**Simplicity check after 54M.** A single vacuum direction cannot hold both the old correlations and the new message at the lowest receiver energy.
+
+**Next assignment, 54N.** Screen the exact receipt bound without inserting an evenly spaced spectrum. Compare continuous delays, a gap above vacuum and many independent message coordinates per cycle. Determine what, if anything, fixes an action scale.
 
 ## Define what light could minimize
 
@@ -5074,6 +5079,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[54K · When a better clock cannot finish the job](OpticalStates/clockreader.md)** A separate clock can make recovery almost perfect. Exact recovery requires the message to survive photon number dephasing already. Prearranged source and receiver entanglement evades this requirement.
 
 **[54L · One energy step shared between two stations](OpticalStates/commonstore.md)** At one shared step, a qubit needs 0.6 photons on average. No finite shared ladder can reach half, though larger preparations approach it.
+
+**[54M · A steady receipt and a fluctuating packet](OpticalStates/repaid.md)** Exact return and perfect recovery require a positive net receipt. One available energy step then fixes the deposit even with empty and bright alternatives in transit.
 
 ## Decide what survives
 

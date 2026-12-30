@@ -503,7 +503,8 @@ def main():
                        "vacuumcap.py", "vacuumcap_plot.py",
                        "silentletter.py", "silentletter_plot.py",
                        "clockreader.py", "clockreader_plot.py",
-                       "commonstore.py", "commonstore_plot.py"):
+                       "commonstore.py", "commonstore_plot.py",
+                       "repaid.py", "repaid_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))
