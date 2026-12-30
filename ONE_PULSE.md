@@ -2589,6 +2589,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Why four paths pick a different zero](OpticalStates/fourpaths.md) · Two paths favor signed orders, three have a tie and four or more select the ordinary pair. Minimizing each apparatus separately conflicts with an unchanged source.
 
+## 574. One budget for any mixer
+
+[One budget for any mixer](OpticalStates/commonbudget.md) · With three or more paths and fixed relative order, the least uniform budget selects the ordinary symmetric wave. A small excess bounds the weight in other rotation patterns.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

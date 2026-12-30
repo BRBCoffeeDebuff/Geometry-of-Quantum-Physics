@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 52Y.** Screen whether one resource bound across all path extensions resolves the change of preferred zero for general relative order. Require a uniform stability estimate or a counterexample.
+**Current assignment — Note 52Z.** Screen whether a perfectly distinguishable input path, insensitive to phase changes, can replace the assumed relative order. Check vacuum components and both winding signs.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 52X](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 52Y](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Can a shortest turn decide how much light a detector gets?](OpticalStates/what-a-turn-pays.md) A minimum on a time boundary selects the usual wave in a calibrated model. Two receivers then take equally short turns and produce opposite energy patterns with identical phase reports. [Replay Notes 52A–52N](OpticalStates/README.md#replay).
 
@@ -48,14 +48,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 52X |
+| Criterion | Assessment after 52Y |
 |---|---|
-| Proof | [Derivation](OpticalStates/fourpaths-proof.md) and boundary of validity. |
-| Simplicity | The integer differences and the triangle inequality suffice for four or more paths. A filled time surface supplies the absolute-value cost. |
-| Measurable distinction | [Tests](OpticalStates/fourpaths-check.md) and [results](OpticalStates/fourpaths-data.csv). |
+| Proof | [Derivation](OpticalStates/commonbudget-proof.md) and boundary of validity. |
+| Simplicity | Identity fixes the common offset. All rotations together test positivity. |
+| Measurable distinction | [Tests](OpticalStates/commonbudget-check.md) and [results](OpticalStates/commonbudget-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The relative input order, geometry of the controls, phase-sensitive vector and variational premise are assumed.
+**Current limit.** A small cost excess cannot certify exact point values. The alternative budget remains a physical premise.
 
 ## Progress
 
@@ -764,8 +764,9 @@
 | [52V](OpticalStates/manypaths.md) | Does stability on many paths force integer orders? | Stability against weak independent turns in growing arrays forces integer orders with a consistent first path. A direct full turn tests fixed deviations more efficiently. |
 | [52W](OpticalStates/zerocost.md) | Does the least costly two-path wave have the ordinary total? | At fixed difference two the boundary energy is least for (1, −1). The ordinary pair costs 2 against 4/3 for the signed alternative. |
 | [52X](OpticalStates/fourpaths.md) | When does the surface cost select the ordinary pair? | Two paths favor signed orders, three have a tie and four or more select the ordinary pair. Minimizing each apparatus separately conflicts with an unchanged source. |
-| [52Y](#from-a-wave-to-a-detector-record) | Can a single source minimize a cost independent of the chosen array? | Next |
-| [52Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [52Y](OpticalStates/commonbudget.md) | Can a single source obey the same budget for every mixer? | With three or more paths and fixed relative order, the least uniform budget selects the ordinary symmetric wave. A small excess bounds the weight in other rotation patterns. |
+| [52Z](#from-a-wave-to-a-detector-record) | Does the cheapest reliable path label carry one unit? | Next |
+| [53A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3268,7 +3269,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 52X.** The integer differences and the triangle inequality suffice for four or more paths. A filled time surface supplies the absolute-value cost.
 
-**Next assignment, 52Y.** Screen whether one resource bound across all path extensions resolves the change of preferred zero for general relative order. Require a uniform stability estimate or a counterexample.
+**Six hundred and fifty-fourth decision, 30 December 2026.** [52Y](OpticalStates/commonbudget.md) establishes extension consistency and a stability bound under the stronger uniform budget. The input order is still supplied.
+
+**Simplicity check after 52Y.** Identity fixes the common offset. All rotations together test positivity.
+
+**Next assignment, 52Z.** Screen whether a perfectly distinguishable input path, insensitive to phase changes, can replace the assumed relative order. Check vacuum components and both winding signs.
 
 ## Define what light could minimize
 
@@ -4779,6 +4784,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[52W · The cheapest two-path wave has the wrong total](OpticalStates/zerocost.md)** At fixed difference two the boundary energy is least for (1, −1). The ordinary pair costs 2 against 4/3 for the signed alternative.
 
 **[52X · Why four paths pick a different zero](OpticalStates/fourpaths.md)** Two paths favor signed orders, three have a tie and four or more select the ordinary pair. Minimizing each apparatus separately conflicts with an unchanged source.
+
+**[52Y · One budget for any mixer](OpticalStates/commonbudget.md)** With three or more paths and fixed relative order, the least uniform budget selects the ordinary symmetric wave. A small excess bounds the weight in other rotation patterns.
 
 ## Decide what survives
 

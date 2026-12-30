@@ -463,7 +463,8 @@ def main():
                        "darkclock.py", "darkclock_plot.py",
                        "manypaths.py", "manypaths_plot.py",
                        "zerocost.py", "zerocost_plot.py",
-                       "fourpaths.py", "fourpaths_plot.py"):
+                       "fourpaths.py", "fourpaths_plot.py",
+                       "commonbudget.py", "commonbudget_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))
