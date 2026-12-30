@@ -2729,6 +2729,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [What silence costs a transmitted qubit](OpticalStates/solelight.md) · With sharp source energy and light as the only recoverable output, perfect qubit transfer excludes vacuum. Two modes and minimum mean then give one photon. A coherent source can approach perfect recovery with 50% vacuum.
 
+## 609. A one-photon average can hide silence
+
+[A one-photon average can hide silence](OpticalStates/quietqubit.md) · Yes. The source must fall by one step in stochastic order. Two coherent source levels suffice for perfect transfer with a one-photon mean and a 25% vacuum probability on a maximally mixed qubit.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

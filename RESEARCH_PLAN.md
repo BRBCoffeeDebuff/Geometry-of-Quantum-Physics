@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 54H.** Screen exact recovery with finite source coherence. Separate pure outgoing waves from mixed waves still entangled with an energy store. Try the smallest hidden correlation that allows vacuum.
+**Current assignment — Note 54I.** Screen the largest vacuum fraction at the exact minimum. Allow arbitrary residual correlations and a finite nondegenerate ladder. Check whether a hard bound on the fluctuations survives if the battery has degeneracy.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 54G](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 54H](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [When do two readings tell the whole story?](OpticalStates/when-two-readings-work.md) Two phase readings can reconstruct a chain. One hidden turn can reverse a prediction, and an ordinary quantum device can reproduce it by keeping one more bit. [Replay Notes 54A–54E](OpticalStates/README.md#replay).
 
@@ -58,14 +58,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 54G |
+| Criterion | Assessment after 54H |
 |---|---|
-| Proof | [Derivation](OpticalStates/solelight-proof.md) and boundary of validity. |
-| Simplicity | An energy ladder and optimal coherent communication explain a conditional step. A detector recording only a classical sign need not satisfy either assumption. |
-| Measurable distinction | [Tests](OpticalStates/solelight-check.md) and [results](OpticalStates/solelight-data.csv). |
+| Proof | [Derivation](OpticalStates/quietqubit-proof.md) and boundary of validity. |
+| Simplicity | One missing assumption was purity of the outgoing wave. Counting photons alone cannot check it. |
+| Measurable distinction | [Tests](OpticalStates/quietqubit-check.md) and [results](OpticalStates/quietqubit-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The mode spectrum, qubit, transfer condition and minimization law are inputs. No universal scale has been derived.
+**Current limit.** An assumed quantum energy ladder supplies the scale. The decoder needs phase-sensitive access, and counting destroys coherence.
 
 ## Progress
 
@@ -809,8 +809,9 @@
 | [54E](OpticalStates/turnprogram.md) | Does passing an unknown qubit force a perfect record? | If the unknown input is a trusted qubit, four reader choices force an ideal quantum copy to retain both that qubit and a perfectly distinguishable history bit. A source label defeats the inference. |
 | [54F](OpticalStates/blankprice.md) | Does clearing a bit pay one quantum? | Two energy-conserving controllers clear the same record at the same minimum control length. One pays one step every time. The other pays zero or two, with the same mean. |
 | [54G](OpticalStates/solelight.md) | If light must take the history, is one photon forced? | With sharp source energy and light as the only recoverable output, perfect qubit transfer excludes vacuum. Two modes and minimum mean then give one photon. A coherent source can approach perfect recovery with 50% vacuum. |
-| [54H](#from-a-wave-to-a-detector-record) | Can a finite coherent store permit exact recovery with vacuum in the outgoing light? | Next |
-| [54I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [54H](OpticalStates/quietqubit.md) | Can the cheapest exact quantum export include vacuum? | Yes. The source must fall by one step in stochastic order. Two coherent source levels suffice for perfect transfer with a one-photon mean and a 25% vacuum probability on a maximally mixed qubit. |
+| [54I](#from-a-wave-to-a-detector-record) | How often can a minimum-mean transfer produce a vacuum reading? | Next |
+| [54J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3458,7 +3459,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 54G.** An energy ladder and optimal coherent communication explain a conditional step. A detector recording only a classical sign need not satisfy either assumption.
 
-**Next assignment, 54H.** Screen exact recovery with finite source coherence. Separate pure outgoing waves from mixed waves still entangled with an energy store. Try the smallest hidden correlation that allows vacuum.
+**Six hundred and eighty-ninth decision, 30 December 2026.** [54H](OpticalStates/quietqubit.md) proves the energy marginal criterion, gives a conserving counterexample at minimum mean and identifies the role of residual correlations.
+
+**Simplicity check after 54H.** One missing assumption was purity of the outgoing wave. Counting photons alone cannot check it.
+
+**Next assignment, 54I.** Screen the largest vacuum fraction at the exact minimum. Allow arbitrary residual correlations and a finite nondegenerate ladder. Check whether a hard bound on the fluctuations survives if the battery has degeneracy.
 
 ## Define what light could minimize
 
@@ -5039,6 +5044,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[54F · The same reset, different deposits](OpticalStates/blankprice.md)** Two energy-conserving controllers clear the same record at the same minimum control length. One pays one step every time. The other pays zero or two, with the same mean.
 
 **[54G · What silence costs a transmitted qubit](OpticalStates/solelight.md)** With sharp source energy and light as the only recoverable output, perfect qubit transfer excludes vacuum. Two modes and minimum mean then give one photon. A coherent source can approach perfect recovery with 50% vacuum.
+
+**[54H · A one-photon average can hide silence](OpticalStates/quietqubit.md)** Yes. The source must fall by one step in stochastic order. Two coherent source levels suffice for perfect transfer with a one-photon mean and a 25% vacuum probability on a maximally mixed qubit.
 
 ## Decide what survives
 
