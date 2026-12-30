@@ -1957,6 +1957,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A shorter delay and a second delay ask different questions](OpticalStates/shortmask.md) · Shortening a single delay fails on a new device for each choice. A fixed device that passes along a sequence tending to zero is much more constrained.
 
+## 416. Weighing stored light with random phase shifts
+
+[Weighing stored light with random phase shifts](OpticalStates/randomstrength.md) · Averaging clock rotations can make a wrong energy visible. A reference and a known mean are still required.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
