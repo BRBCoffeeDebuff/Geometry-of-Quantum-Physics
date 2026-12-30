@@ -2865,6 +2865,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Two shorter tests](OpticalStates/smallturns.md) · A multiple-mark check and a destructive interference test on one step bound wrong counts after three steps. Sevenfold phase rates pass identically and disagree between steps.
 
+## 643. Why turn one arm backwards?
+
+[Why turn one arm backwards?](OpticalStates/steporder.md) · An interference check and ordered pairs in both directions suffice on the prepared wave. Forward pairs alone miss a device with 35% error.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
