@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 44E.** Screen whether statistical speed and relative phase fluctuation budgets on one continuous change of a passive splitter can force the unit and destination of arbitrary nonnegative deposits. Compare 35M–P, known binomial families and loss metrology. Vary the assumption about total action without assuming a count lattice.
+**Current assignment — Note 44F.** Screen the role of conservation of the whole sum distribution. Can fixed average total alone allow noninteger readings or nonbinomial splits even at optimal statistical speed? Try sequential allocation and positive fractional power expansions. Require finite costs and both endpoints.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 44D](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 44E](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 44D |
+| Criterion | Assessment after 44E |
 |---|---|
-| Proof | [Two midpoint bounds](OpticalStates/halfturns-proof.md) predict a held-out probability under angular triangles. The minimum randomized miss rate is 12.5%. |
-| Simplicity | The construction needs only two angle calibrations for a rotational mean. The geometric compatibility assumption still covers the target. |
-| Measurable distinction | [Prospective comparison](OpticalStates/halfturns-check.md) against a localized 80% alternative needs 1,141,000 calibration trials at the selected precision. |
+| Proof | [One angular sweep](OpticalStates/divider-proof.md) fixes a unit and a binomial split if the two action scales meet and the total law stays fixed. |
+| Simplicity | A single comparison replaces separate assumptions of a count lattice and its division. The boundary geometry does not prove optimality. |
+| Measurable distinction | [Two-unit test](OpticalStates/divider-check.md) predicts 42% middle readings against zero for whole-pulse routing at 70/30. Both ideal budgets can saturate at different scales. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Angular consistency is a physical premise. These rates alone say nothing about the unit of action.
+**Current limit.** Equality, conservation of the total law and a common physical scale require independent justification.
 
 ## Progress
 
@@ -496,8 +496,9 @@
 | [44B](OpticalStates/localangle.md) | Can a bound on local angular sensitivity replace global consistency? | Triangle inequalities and perfect opposites turn a local mismatch cap into the exact qubit rule. A cap almost everywhere can miss singular motion. |
 | [44C](OpticalStates/arcmean.md) | Can a mean small-step miss rate determine the whole table? | A sequence of finite averaged miss rates at the minimum suffices under triangular consistency and perfect opposites. Every finite list of spacings admits a hidden distortion. |
 | [44D](OpticalStates/halfturns.md) | Can a weighted chain predict 70/30 without measuring the target? | Two shorter turns on each side suffice under angular triangles. A single randomized miss rate also controls integrated error. A table that violates the triangles evades it. |
-| [44E](#from-a-wave-to-a-detector-record) | Can the same splitter geometry force a fixed amount and its destination? | Next |
-| [44F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [44E](OpticalStates/divider.md) | Can the same splitter geometry force a fixed amount and its destination? | Equal action scales from sensitivity and raw imbalance force whole units and binomial division when the total distribution is conserved. Centered noise fails. |
+| [44F](#from-a-wave-to-a-detector-record) | How much conservation does a splitter need? | Next |
+| [44G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2061,7 +2062,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 44D.** A simpler angular calibration still needs over a million trials in one design and assumes triangle consistency.
 
-**Next assignment, 44E.** Screen whether statistical speed and relative phase fluctuation budgets on one continuous change of a passive splitter can force the unit and destination of arbitrary nonnegative deposits. Compare 35M–P, known binomial families and loss metrology. Vary the assumption about total action without assuming a count lattice.
+**Four hundred and twenty-sixth decision, 30 December 2026.** [44E](OpticalStates/divider.md) proves a conditional quantization result and rejects a weaker version that centers on the measured mean.
+
+**Simplicity check after 44E.** One sweep from arbitrary external readings fixes scale and allocation conditionally. A conventional number-state prediction still takes fewer steps.
+
+**Next assignment, 44F.** Screen the role of conservation of the whole sum distribution. Can fixed average total alone allow noninteger readings or nonbinomial splits even at optimal statistical speed? Try sequential allocation and positive fractional power expansions. Require finite costs and both endpoints.
 
 ## Define what light could minimize
 
@@ -3116,6 +3121,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[44C · Measure small turns before taking a derivative](OpticalStates/arcmean.md)** Small turns with random starting points expose hidden motion when measured before averaging. A single finite resolution still misses some continuous alternatives.
 
 **[44D · Two midpoint comparisons predict one unmeasured rate](OpticalStates/halfturns.md)** Measure two shorter turns and predict a 70% match under angular triangles. A randomized score can miss a distortion when this geometric assumption fails.
+
+**[44E · An amount and a destination from one sweep](OpticalStates/divider.md)** If two scales agree and a splitter preserves the total distribution, whole amounts and binomial shares follow together. Neither the equality nor the physical value of the unit is established.
 
 ## Decide what survives
 

@@ -1677,6 +1677,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Two midpoint comparisons predict one unmeasured rate](OpticalStates/halfturns.md) · The two halves of a turn can bound an unmeasured probability. A rule that changes only obtuse angles fools the randomized calibration if triangles fail.
 
+## 346. An amount and a destination from one sweep
+
+[An amount and a destination from one sweep](OpticalStates/divider.md) · Two readings of an action scale can agree only for whole units and binomial division if the total law is fixed. Centering on the measured mean can give a false positive.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

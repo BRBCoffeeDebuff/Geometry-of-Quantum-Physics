@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 44D in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 44E in brief.
 
 [How much geometry does a 70/30 prediction need?](winding-and-selection.md) follows a test from a phase dial to a table of measured binary answers.
 
@@ -642,6 +642,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## Two midpoint comparisons predict one unmeasured rate
 
 [See the calculation](halfturns.md). The two halves of a turn can bound an unmeasured probability. A rule that changes only obtuse angles fools the randomized calibration if triangles fail.
+
+## An amount and a destination from one sweep
+
+[See the calculation](divider.md). Two readings of an action scale can agree only for whole units and binomial division if the total law is fixed. Centering on the measured mean can give a false positive.
 
 ## Take stock
 
