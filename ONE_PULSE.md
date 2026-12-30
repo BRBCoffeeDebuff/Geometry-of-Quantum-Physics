@@ -1641,6 +1641,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Where one turn can come from](OpticalStates/turnclass.md) · Turning twice at the minimum requires additional output modes. Winding alone leaves many possible meter responses.
 
+## 337. A filling can stall
+
+[A filling can stall](OpticalStates/ballflow.md) · Keeping the response length fixed can cancel the entire pull toward a simpler map. A mixture instead loses its distortion.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

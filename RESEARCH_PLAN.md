@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 43V.** Screen whether the averaged phase cost at unit character for two components is a single harmonic filling on the four-ball. Test whether a dissipative wave mechanism actually selects its minimum. Separate a prepared device adapting across inputs from a single detector event.
+**Current assignment — Note 43W.** Screen a cost defined directly on rays, with no phase reference. Ask which constraint prevents concentration near a single output. Compare the cost of a balanced qubit map with degree-one distortions and identify what can actually be measured.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 43U](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 43V](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 43U |
+| Criterion | Assessment after 43V |
 |---|---|
-| Proof | [Winding and dimension](OpticalStates/turnclass-proof.md) constrain a nonconstant response at the joint minimum to symmetric tensor powers up to conjugation. |
-| Simplicity | A topological integer can come from the ray family. The equality classification still requires an ideal minimum. |
-| Measurable distinction | [Scalar phase test](OpticalStates/turnclass-check.md) changes 8.70% of the readings with every ray unchanged, within ordinary quantum mechanics. |
+| Proof | [Four-ball filling](OpticalStates/ballflow-proof.md) gives the averaged cost under a unit phase character. Pure cubic data can stall above the minimum. |
+| Simplicity | A single filling is useful for stability. Evolving two calibrated modes is shorter for the worked example. |
+| Measurable distinction | [Adaptation test](OpticalStates/ballflow-check.md) compares 0.90% with 25% exterior shifts. Both responses are possible with conventional waves. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The proof fixes a dimensionless winding under explicit assumptions. It leaves the mechanism for the minimum and a unit of action open.
+**Current limit.** Adaptation acts across settings. It provides neither a one-event selector nor a unit of action.
 
 ## Progress
 
@@ -487,8 +487,9 @@
 | [43S](OpticalStates/twomix.md) | Can two fixed mixers replace the random choice of basis? | Yes for two inputs with full phase resolution. The average exterior probability detects at least a quarter of the squared nonlinear error. |
 | [43T](OpticalStates/threearm.md) | Can a few paths per trial expose arbitrarily high harmonics? | Yes with fresh continuous random phases. Three paths suffice and a fixed phase grid can fail. |
 | [43U](OpticalStates/turnclass.md) | Can the common turn be deduced from ray geometry? | Ray injectivity at equal dimensions fixes the absolute winding. At minimum cost across all bases the output dimension limits higher windings. |
-| [43V](#from-a-wave-to-a-detector-record) | Can a boundary relaxation law select the minimum? | Next |
-| [43W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [43V](OpticalStates/ballflow.md) | Can a boundary relaxation law select the minimum? | A four-ball filling gives the cost. Relaxation can stall at a purely cubic response. |
+| [43W](#from-a-wave-to-a-detector-record) | Can the phase cost select a ray map without a common phase reference? | Next |
+| [43X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2015,7 +2016,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 43U.** The dimension count replaces uniform phase advance with ray equivalence and equality of a cost. A mechanism for the minimum is still missing.
 
-**Next assignment, 43V.** Screen whether the averaged phase cost at unit character for two components is a single harmonic filling on the four-ball. Test whether a dissipative wave mechanism actually selects its minimum. Separate a prepared device adapting across inputs from a single detector event.
+**Four hundred and seventeenth decision, 30 December 2026.** [43V](OpticalStates/ballflow.md) combines phase scans into one harmonic extension at unit character and exhibits a stationary nonlinear response.
+
+**Simplicity check after 43V.** One ball replaces many disks for two inputs. Projected relaxation imports a controller and fails from some preparations.
+
+**Next assignment, 43W.** Screen a cost defined directly on rays, with no phase reference. Ask which constraint prevents concentration near a single output. Compare the cost of a balanced qubit map with degree-one distortions and identify what can actually be measured.
 
 ## Define what light could minimize
 
@@ -3052,6 +3057,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[43T · Three paths can test unlimited harmonics](OpticalStates/threearm.md)** One monitored port sees exactly a quarter of the unwanted two-component weight under continuous random settings.
 
 **[43U · Where one turn can come from](OpticalStates/turnclass.md)** At minimum cost a double turn needs three output modes for two inputs. With only two modes a nonconstant ray response forces one turn up to orientation.
+
+**[43V · A filling can stall](OpticalStates/ballflow.md)** Two complex controls live on the boundary of a four-ball. Its harmonic filling measures their average phase cost, yet a purely cubic response never relaxes.
 
 ## Decide what survives
 

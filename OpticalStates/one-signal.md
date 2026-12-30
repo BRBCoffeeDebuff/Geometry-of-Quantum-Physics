@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 43U in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 43V in brief.
 
 [Can the same surface describe a light pulse and an empty channel?](surface-and-vacuum.md) traces the latest result from a missing sign to two possible laws for the same blank power.
 
@@ -604,6 +604,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## Where one turn can come from
 
 [See the calculation](turnclass.md). Turning twice at the minimum requires additional output modes. Winding alone leaves many possible meter responses.
+
+## A filling can stall
+
+[See the calculation](ballflow.md). Keeping the response length fixed can cancel the entire pull toward a simpler map. A mixture instead loses its distortion.
 
 ## Take stock
 
