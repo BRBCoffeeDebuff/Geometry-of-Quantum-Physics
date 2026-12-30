@@ -1697,6 +1697,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A third path fixes the size of the step](OpticalStates/thirdpath.md) · Two paths fix the phase labels. A third path makes the size of each step the same. The clock rule itself is still an assumption.
 
+## 351. The clock and the empty port disagree
+
+[The clock and the empty port disagree](OpticalStates/armclock.md) · The bounded clock can agree perfectly across trials when no pulse comes back in full. A survival measurement needs more than the clock.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
