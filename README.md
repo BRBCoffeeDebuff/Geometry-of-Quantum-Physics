@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [How much the shared arrow must know](OpticalStates/oneside.md) The ideal singlet needs .278652 bits of dependence on one setting in this classical family. Local marginals distinguish models with identical product correlations.
 
+[What would a geometric detector have to remember?](OpticalStates/clock-and-information.md) connects the light clock, the minimum classical record and a cheaper explanation that fails at 60°. [Replay all nine studies](OpticalStates/README.md#replay).
+
 [How do two phase tests constrain the size of a detector reading?](OpticalStates/angles-and-amounts.md) connects light histories and a shared blank event to a conditional derivation of whole amounts. It spells out the phase law that still needs an explanation.
 
 [How much geometry does a 70/30 prediction need?](OpticalStates/winding-and-selection.md) connects phase winding, the two sides of a state sphere and the fourth setting that exposes a false probability law.

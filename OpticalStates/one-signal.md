@@ -4,6 +4,8 @@
 
 **A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 44R in brief.
 
+[What would a geometric detector have to remember?](clock-and-information.md) shows how a cheaper model passes every nearby question and fails at a distance.
+
 [How much geometry does a 70/30 prediction need?](winding-and-selection.md) follows a test from a phase dial to a table of measured binary answers.
 
 [Can the same surface describe a light pulse and an empty channel?](surface-and-vacuum.md) traces an earlier result from a missing sign to two possible laws for the same blank power.
