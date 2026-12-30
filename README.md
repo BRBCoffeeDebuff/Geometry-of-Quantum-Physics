@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [How much an isolated detector can drift](OpticalStates/almostalone.md) Averaging three kinds of frames gives a uniform probability bound with calibration errors and misses. An arbitrarily small average drift can hide a 50-point error.
 
+[Does a detector rate reveal how light travelled?](OpticalStates/what-one-port-knows.md) Keeping one detector isolated while mixing the other outputs already constrains the probabilities. Different whole waves still give identical path records. [Replay Notes 53A–53J](OpticalStates/README.md#replay).
+
 [Can geometry explain why a single path carries one unit?](OpticalStates/what-marks-a-path.md) A reliable path mark and one budget for every mixer select one signed phase unit. Averaging costs instead can select a different wave. The physical action scale and the occurrence of a record are open. [Replay Notes 52O–52Z](OpticalStates/README.md#replay).
 
 [Can a shortest turn decide how much light a detector gets?](OpticalStates/what-a-turn-pays.md) A minimum on a time boundary selects the usual wave in a calibrated model. Two receivers then take equally short turns and produce opposite energy patterns with identical phase reports. [Replay Notes 52A–52N](OpticalStates/README.md#replay).
