@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Four arrows can describe a pair](OpticalStates/twoangles.md) At overlap .65 every pair can be fitted, but a mixture-preserving assignment including all single photons fails.
 
+[What changes when we keep the time of arrival?](OpticalStates/what-the-clock-keeps.md) links the minimum over a light history to a list of angles that explains every beam total and fails on a timed pair. [Replay Notes 48S–48Z](OpticalStates/README.md#replay).
+
 [From a shortest wave to a single count](OpticalStates/from-a-push-to-a-count.md) connects the minimum over time, a finite energy store and two sources that agree on every timestamp at either exit. [Replay Notes 48G–48R](OpticalStates/README.md#replay).
 
 [What must a meter remember about a light pulse?](OpticalStates/what-a-meter-remembers.md) links one minimum in time, a hidden record and the qubit that lets three paths interfere again. [Replay Notes 47U–48F](OpticalStates/README.md#replay).
