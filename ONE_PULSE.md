@@ -2693,6 +2693,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [How many labels remember phase?](OpticalStates/delaypolygon.md) · Over 16 periods a fixed continuous jump process on at most 32 states scores at most 0.2285 against 0.5 for two rotating components. The state cost grows at least linearly with the number of periods at any fixed positive score.
 
+## 600. How finely to step the delay
+
+[How finely to step the delay](OpticalStates/stepfringe.md) · A 32-label cycle exactly imitates a wave at 32 steps per period. At 128 steps per period over 16 periods every fixed stochastic rule on those labels scores at most 0.329 against 0.5.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
