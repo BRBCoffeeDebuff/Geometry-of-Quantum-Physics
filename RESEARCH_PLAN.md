@@ -2,22 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 44S.** Return to the clock and holography. Screen minimization of the harmonic filling energy of the measured binary contrast on a phase dial. Does it recover the cosine with perfect matches, antipodal reversal and local quadratic calibration? Compare endpoint constraints against a whole-band calibration and a signed phase lift. Check point capacity, noise and the cost of borrowing phase information.
+**Current assignment — Note 44T.** Screen whether a bounded, analytic two-quadrature response on the disk needs only a matched-point curvature bound to force the cosine. Compare the boundary Schwarz lemma, causal passive delays and a signed phase imposed by hand. Seek a test with finite resolution and a counterexample when the dial is a scanned setting.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 44R](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 44S](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-[What would a geometric detector have to remember?](OpticalStates/clock-and-information.md) summarizes 44J–44R. The [independent replay](OpticalStates/verify_information.py) regenerated 47 tables and nine plots byte for byte. The lower-bound and equality arguments await independent mathematical review.
-
-| Criterion | Assessment after 44R |
+| Criterion | Assessment after 44S |
 |---|---|
-| Proof | [One-sided model](OpticalStates/oneside-proof.md) gives a conditional sharp lower bound and equality test for an existing singlet construction. |
-| Simplicity | The two information problems share one hemisphere proof. The usual singlet calculation has fewer physical premises. |
-| Measurable distinction | [Two-laboratory comparison](OpticalStates/oneside-check.md) could reject a bounded one-sided dependence under specified assumptions. A sign control passes every correlation but fails the local checks. |
+| Proof | [Mixed boundary problem](OpticalStates/freerim-proof.md) gives an exact counterexample to minimum scalar energy as a fringe selector. |
+| Simplicity | Ordinary coherent addition takes one line. A second signed component repairs the variational result but adds a physical constraint. |
+| Measurable distinction | [60° decision](OpticalStates/freerim-check.md) separates the scalar minimum from the ordinary prediction by 14.87 percentage points. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The information is a conditional simulation cost. No need for a future boundary or a physical dependence of choices on a source has been shown.
+**Current limit.** A temporal wave history carries action units. A curve of probabilities against phase is dimensionless. The filling operation alone supplies no conversion.
 
 ## Progress
 
@@ -512,8 +510,9 @@
 | [44P](OpticalStates/sendbits.md) | Can we translate the mutual information bound into a communication cost? | The rate for independent pure qubits and separate binary queries is 1.278652 bits per system under the stated classical resources. The simple code has exponential search cost. |
 | [44Q](OpticalStates/endbands.md) | Does least information predict the missing angles? | No. A classical answer rule that agrees on the first and last 15° can cost less and give 70.41% at 60° where a qubit gives 75%. |
 | [44R](OpticalStates/oneside.md) | How much setting dependence does a classical singlet model need? | With independent uniform axes, one-sided dependence and factored responses the ideal singlet costs .278652 bits. The known biased-arrow construction attains the proposed lower bound. |
-| [44S](#from-a-wave-to-a-detector-record) | Can the same least-action surface choose the binary response? | Next |
-| [44T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [44S](OpticalStates/freerim.md) | Can the same least-action surface choose the binary response? | No. Fixing the true rates near 0° and 180° leaves the scalar minimum free to give 60.13% at 60°, where a qubit gives 75%. |
+| [44T](#from-a-wave-to-a-detector-record) | Can a passive phase response replace the unit-arrow assumption? | Next |
+| [44U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2135,7 +2134,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 44R.** A bookkeeping bit connects the two information bounds. Explaining correlations this way still assumes a setting-dependent shared distribution.
 
-**Next assignment, 44S.** Return to the clock and holography. Screen minimization of the harmonic filling energy of the measured binary contrast on a phase dial. Does it recover the cosine with perfect matches, antipodal reversal and local quadratic calibration? Compare endpoint constraints against a whole-band calibration and a signed phase lift. Check point capacity, noise and the cost of borrowing phase information.
+**Four hundred and fortieth decision, 30 December 2026.** [44S](OpticalStates/freerim.md) solves the mixed disk problem and rejects minimizing the energy of the scalar contrast. A unit signed pair recovers the usual law at the cost of another premise.
+
+**Simplicity check after 44S.** The surface explains how to compare two specified wave histories. Minimizing over detector responses instead gives the wrong result.
+
+**Next assignment, 44T.** Screen whether a bounded, analytic two-quadrature response on the disk needs only a matched-point curvature bound to force the cosine. Compare the boundary Schwarz lemma, causal passive delays and a signed phase imposed by hand. Seek a test with finite resolution and a counterexample when the dial is a scanned setting.
 
 ## Define what light could minimize
 
@@ -3218,6 +3221,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[44Q · What the rim of a hemisphere can tell us](OpticalStates/endbands.md)** Nearby angular questions test only the rim. Redistributing the interior saves information and changes the prediction at 60°.
 
 **[44R · How much the shared arrow must know](OpticalStates/oneside.md)** The ideal singlet needs .278652 bits of dependence on one setting in this classical family. Local marginals distinguish models with identical product correlations.
+
+**[44S · A surface that chooses the wrong fringe](OpticalStates/freerim.md)** Fix the correct answers within 15° of either end. The energy-minimizing scalar response still differs by nearly 15 percentage points at 60°.
 
 ## Decide what survives
 

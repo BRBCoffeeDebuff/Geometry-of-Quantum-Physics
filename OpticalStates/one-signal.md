@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 44R in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 44S in brief.
 
 [What would a geometric detector have to remember?](clock-and-information.md) shows how a cheaper model passes every nearby question and fails at a distance.
 
@@ -700,6 +700,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## How much the shared arrow must know
 
 [See the calculation](oneside.md). One sign relates the two problems. The shared arrow reproduces the singlet only by giving up independence from one setting.
+
+## A surface that chooses the wrong fringe
+
+[See the calculation](freerim.md). The same mathematical surface that measures wave differences gives the wrong fringe when allowed to set the unknown detector responses.
 
 ## Take stock
 
