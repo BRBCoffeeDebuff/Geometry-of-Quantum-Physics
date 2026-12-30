@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 50G.** Screen the cost of a randomized finite experiment. Include preparation calibration, missed events and the attainable statistical precision of the two-trine comparison.
+**Current assignment — Note 50H.** Screen the hidden quantum premise. Replace trusted qubits by affine probabilities on the actual finite list of preparations. Test whether a geometric boundary alone suffices under operational equivalences.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 50F](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 50G](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Can a surface record the answer before the question?](OpticalStates/before-the-choice.md) distinguishes a fixed source from a boundary that must accept an unknown state. One inequality decides when an earlier classical measurement can reproduce all 27 records in the two-axis experiment. [Replay Notes 49U–49Z](OpticalStates/README.md#replay).
 
@@ -38,14 +38,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 50F |
+| Criterion | Assessment after 50G |
 |---|---|
-| Proof | [Proof](OpticalStates/turncut-proof.md) for 48 scored preparation and answer combinations. |
-| Simplicity | One decoder can use an early classical measurement more often than separated readers. |
-| Measurable distinction | [Rate table](OpticalStates/turncut-rates.csv) and [checks](OpticalStates/turncut-check.md). |
+| Proof | [Proof](OpticalStates/triadtrial-proof.md) correcting the finite inequality for fidelity errors. |
+| Simplicity | The trial compares ways of storing the same input. It predicts no quantum anomaly. |
+| Measurable distinction | [Design](OpticalStates/triadtrial-check.md) and [power](OpticalStates/triadtrial-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Worst-case uniform probability errors of order 0.0001 can consume the finite gap.
+**Current limit.** About 29 additional misses per million exhaust the margin for 90% power in the ideal independent-loss example.
 
 ## Progress
 
@@ -684,8 +684,9 @@
 | [50D](OpticalStates/bitcut.md) | Would one bit on the early branch work? | Two symbols cannot attain the quantum optimum. The trine is minimal when all common side information is charged. |
 | [50E](OpticalStates/separatecut.md) | Does separating the readers change the optimal quantum fraction? | An unknown qubit and three separate late choices leave zero weight for purely classical storage under the ideal assumptions. |
 | [50F](OpticalStates/turncut.md) | Can fixed finite settings close the resource gap? | Two rotations and 48 scored records bound the classical share by 1.8913% in the ideal model. |
-| [50G](#from-a-wave-to-a-detector-record) | How many usable launches would the separated-reader test require? | Next |
-| [50H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [50G](OpticalStates/triadtrial.md) | How many launches would a calibrated comparison require? | With a one-degree input cap, 22 counted events or fewer out of 250,000 reject the pointwise null under the isolation conditions. |
+| [50H](#from-a-wave-to-a-detector-record) | How far can the trine test go without assuming the input is quantum? | Next |
+| [50I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2900,7 +2901,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 50F.** Two rotated triangles cover all hidden alignments. The result is a resource inequality within the assumed input geometry.
 
-**Next assignment, 50G.** Screen the cost of a randomized finite experiment. Include preparation calibration, missed events and the attainable statistical precision of the two-trine comparison.
+**Five hundred and eighty-fourth decision, 30 December 2026.** [50G](OpticalStates/triadtrial.md) derives a corrected geometric coverage bound, sizes a single lower-tail test and quantifies the cost of lost signs.
+
+**Simplicity check after 50G.** Using the angular caps is sharper than subtracting a common probability error. The calibration still assumes quantum inputs.
+
+**Next assignment, 50H.** Screen the hidden quantum premise. Replace trusted qubits by affine probabilities on the actual finite list of preparations. Test whether a geometric boundary alone suffices under operational equivalences.
 
 ## Define what light could minimize
 
@@ -4271,6 +4276,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[50E · The price of separated readers](OpticalStates/separatecut.md)** Under the ideal assumptions, separated readers rule out every positive classical share. One decoder can achieve 1/16.
 
 **[50F · A finite test with two triangles](OpticalStates/turncut.md)** Six local dial angles suffice for a gap even with nonzero dark rates. Small calibration errors matter.
+
+**[50G · Count rare patterns](OpticalStates/triadtrial.md)** The registered comparison has high ideal power but misses and independent calibration are expensive.
 
 ## Decide what survives
 

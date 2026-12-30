@@ -2309,6 +2309,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A finite test with two triangles](OpticalStates/turncut.md) · Swap two arrows or repeat one. Two orientations cover each other's blind spots.
 
+## 504. Count rare patterns
+
+[Count rare patterns](OpticalStates/triadtrial.md) · One prespecified score includes missing records. The cost of independent calibration exceeds the number of production launches.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
