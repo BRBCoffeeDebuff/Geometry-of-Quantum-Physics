@@ -2721,6 +2721,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A switch that must remember one bit](OpticalStates/turnprogram.md) · If the unknown input is a trusted qubit, four reader choices force an ideal quantum copy to retain both that qubit and a perfectly distinguishable history bit. A source label defeats the inference.
 
+## 607. The same reset, different deposits
+
+[The same reset, different deposits](OpticalStates/blankprice.md) · Two energy-conserving controllers clear the same record at the same minimum control length. One pays one step every time. The other pays zero or two, with the same mean.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

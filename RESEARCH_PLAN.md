@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 54F.** Screen the cost of resetting the history when it was encoded alongside light. Compare reversible uncomputation with a genuinely discarded record and look for any necessity for a fixed action per use.
+**Current assignment — Note 54G.** Screen the strongest remaining restriction. Require the emitted light alone to take the history and the store to retain no record. Compare coherent and classical records, the vacuum, available frequency degeneracies and fixed versus average cost.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 54E](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 54F](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [When do two readings tell the whole story?](OpticalStates/when-two-readings-work.md) Two phase readings can reconstruct a chain. One hidden turn can reverse a prediction, and an ordinary quantum device can reproduce it by keeping one more bit. [Replay Notes 54A–54E](OpticalStates/README.md#replay).
 
@@ -58,14 +58,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 54E |
+| Criterion | Assessment after 54F |
 |---|---|
-| Proof | [Derivation](OpticalStates/turnprogram-proof.md) and boundary of validity. |
-| Simplicity | The phase and a binary memory already give a compact implementation. Exact recovery and history inference use conventional quantum channels. |
-| Measurable distinction | [Tests](OpticalStates/turnprogram-check.md) and [results](OpticalStates/turnprogram-data.csv). |
+| Proof | [Derivation](OpticalStates/blankprice-proof.md) and boundary of validity. |
+| Simplicity | Heat, control length and oscillator action are different quantities. The standard unitary calculation separates all three. |
+| Measurable distinction | [Tests](OpticalStates/blankprice-check.md) and [results](OpticalStates/blankprice-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The ideal answer is conditional on trusted inputs. No universal amount of light follows from this information requirement.
+**Current limit.** The spectra and blank are supplied. The counterexample says nothing about a device with only one possible place to send the record.
 
 ## Progress
 
@@ -807,8 +807,9 @@
 | [54C](OpticalStates/localvolume.md) | Can a dozen readings expose the extra coordinate? | A known volume test applied to the hidden-coordinate example gives 5.1832 against zero for a fixed plane and at most 3.0793 for a full Euclidean ball. The wave predicts zero. |
 | [54D](OpticalStates/paritymark.md) | What must a quantum copy of the extra coordinate remember? | A four-level quantum device reproduces the whole hidden-turn example and three levels cannot. Even with unrestricted dimension, two visible mixtures must be distinguishable to a quantum receiver with at least 94.18% success under equal priors. |
 | [54E](OpticalStates/turnprogram.md) | Does passing an unknown qubit force a perfect record? | If the unknown input is a trusted qubit, four reader choices force an ideal quantum copy to retain both that qubit and a perfectly distinguishable history bit. A source label defeats the inference. |
-| [54F](#from-a-wave-to-a-detector-record) | Does removal of a history bit ever require a fixed unit of action, or only an entropy budget? | Next |
-| [54G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [54F](OpticalStates/blankprice.md) | Does clearing a bit pay one quantum? | Two energy-conserving controllers clear the same record at the same minimum control length. One pays one step every time. The other pays zero or two, with the same mean. |
+| [54G](#from-a-wave-to-a-detector-record) | Does a sole outgoing wave have to carry exactly one excitation to take a history bit? | Next |
+| [54H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3448,7 +3449,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 54E.** The phase and a binary memory already give a compact implementation. Exact recovery and history inference use conventional quantum channels.
 
-**Next assignment, 54F.** Screen the cost of resetting the history when it was encoded alongside light. Compare reversible uncomputation with a genuinely discarded record and look for any necessity for a fixed action per use.
+**Six hundred and eighty-seventh decision, 30 December 2026.** [54F](OpticalStates/blankprice.md) rules out deriving individual detector action from the reset or the control angle alone. A blank register takes the history.
+
+**Simplicity check after 54F.** Heat, control length and oscillator action are different quantities. The standard unitary calculation separates all three.
+
+**Next assignment, 54G.** Screen the strongest remaining restriction. Require the emitted light alone to take the history and the store to retain no record. Compare coherent and classical records, the vacuum, available frequency degeneracies and fixed versus average cost.
 
 ## Define what light could minimize
 
@@ -5025,6 +5030,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[54D · A quantum copy must keep a mark](OpticalStates/paritymark.md)** A four-level quantum device reproduces the whole hidden-turn example and three levels cannot. Even with unrestricted dimension, two visible mixtures must be distinguishable to a quantum receiver with at least 94.18% success under equal priors.
 
 **[54E · A switch that must remember one bit](OpticalStates/turnprogram.md)** If the unknown input is a trusted qubit, four reader choices force an ideal quantum copy to retain both that qubit and a perfectly distinguishable history bit. A source label defeats the inference.
+
+**[54F · The same reset, different deposits](OpticalStates/blankprice.md)** Two energy-conserving controllers clear the same record at the same minimum control length. One pays one step every time. The other pays zero or two, with the same mean.
 
 ## Decide what survives
 
