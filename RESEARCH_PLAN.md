@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 55S.** Screen harmonic minima on random signed sweeps of a real wave. Ask whether a common quarter-turn can be recovered without specifying an orientation.
+**Current assignment — Note 55T.** Screen a harmonic cost on great circles of the real input sphere. Test whether the minimum forces a single linear law across preparations.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 55R](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 55S](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Does one flash mean all the light arrived there?](OpticalStates/what-one-lamp-means.md) A common surface cost selects whole delivery under a calibrated rotation law. Two meters at the minimum still give 25% and 75% on the same half input. [Replay Notes 55A–55J](OpticalStates/README.md#replay).
 
@@ -64,14 +64,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 55R |
+| Criterion | Assessment after 55S |
 |---|---|
-| Proof | [Derivation](OpticalStates/twogroups-proof.md) and boundary of validity. |
-| Simplicity | A single filter and a random split give a dimension-independent bound. Access to whole preparations replaces a model of individual controls. |
-| Measurable distinction | [Tests](OpticalStates/twogroups-check.md) and [results](OpticalStates/twogroups-data.csv). |
+| Proof | [Derivation](OpticalStates/signeddisk-proof.md) and boundary of validity. |
+| Simplicity | Real vectors and a balance condition suffice on a fixed family. The chosen sweep ensemble and minimality remain assumptions. |
+| Measurable distinction | [Tests](OpticalStates/signeddisk-check.md) and [results](OpticalStates/signeddisk-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The bound is on a controlled reading averaged over starts. It does not imply a photon count, a value of action or a trajectory.
+**Current limit.** No rule obliges two instruments to agree on the turn or a detector to ignore a common phase.
 
 ## Progress
 
@@ -852,8 +852,9 @@
 | [55P](OpticalStates/steporder.md) | Can two short marks certify three long ones when the steps interact? | An interference check and ordered pairs in both directions suffice on the prepared wave. Forward pairs alone miss a device with 35% error. |
 | [55Q](OpticalStates/randomdial.md) | Can a random clock determine the motion between ticks? | Two averaged checks fix three arms at all times on one input under the law of equal time increments. A smooth change of drive defeats the inference. |
 | [55R](OpticalStates/twogroups.md) | Can two random groups test a wave without a clock law? | One comparison bounds a fresh wrong-count rate by sixteen times the port rate for any number of arms on even dials of size at least four. The constant is sharp. |
-| [55S](#from-a-wave-to-a-detector-record) | Can the same geometric cost produce a quarter-turn without assuming complex amplitudes? | Next |
-| [55T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [55S](OpticalStates/signeddisk.md) | Can a common quarter-turn emerge from real waves? | At minimum cost a centered real response becomes a set of perpendicular circles, giving a quarter-turn and one mark. A different device can reverse just one circle. |
+| [55T](#from-a-wave-to-a-detector-record) | Can the surface force linearity without choosing the phase planes first? | Next |
+| [55U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3652,7 +3653,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 55R.** A single filter and a random split give a dimension-independent bound. Access to whole preparations replaces a model of individual controls.
 
-**Next assignment, 55S.** Screen harmonic minima on random signed sweeps of a real wave. Ask whether a common quarter-turn can be recovered without specifying an orientation.
+**Seven hundred and twenty-sixth decision, 30 December 2026.** [55S](OpticalStates/signeddisk.md) finds an induced complex structure on a single phase family and shows why moving every dial without pauses spoils the minimum.
+
+**Simplicity check after 55S.** Real vectors and a balance condition suffice on a fixed family. The chosen sweep ensemble and minimality remain assumptions.
+
+**Next assignment, 55T.** Screen a harmonic cost on great circles of the real input sphere. Test whether the minimum forces a single linear law across preparations.
 
 ## Define what light could minimize
 
@@ -5307,6 +5312,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[55Q · Can the dial miss a faster wave?](OpticalStates/randomdial.md)** Two averaged checks fix three arms at all times on one input under the law of equal time increments. A smooth change of drive defeats the inference.
 
 **[55R · One dark port can test many arms](OpticalStates/twogroups.md)** One comparison bounds a fresh wrong-count rate by sixteen times the port rate for any number of arms on even dials of size at least four. The constant is sharp.
+
+**[55S · When a real wave acquires a quarter-turn](OpticalStates/signeddisk.md)** At minimum cost a centered real response becomes a set of perpendicular circles, giving a quarter-turn and one mark. A different device can reverse just one circle.
 
 ## Decide what survives
 

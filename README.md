@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [One dark port can test many arms](OpticalStates/twogroups.md) One comparison bounds a fresh wrong-count rate by sixteen times the port rate for any number of arms on even dials of size at least four. The constant is sharp.
+**Current finding** · [When a real wave acquires a quarter-turn](OpticalStates/signeddisk.md) At minimum cost a centered real response becomes a set of perpendicular circles, giving a quarter-turn and one mark. A different device can reverse just one circle.
 
 [Does one flash mean all the light arrived there?](OpticalStates/what-one-lamp-means.md) A common surface cost selects whole delivery under a calibrated rotation law. Two meters at the minimum still give 25% and 75% on the same half input. [Replay Notes 55A–55J](OpticalStates/README.md#replay).
 
@@ -634,6 +634,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [55P · Can two short marks certify three long ones when the steps interact?](OpticalStates/steporder.md) | An interference check and ordered pairs in both directions suffice on the prepared wave. Forward pairs alone miss a device with 35% error. |
 | [55Q · Can a random clock determine the motion between ticks?](OpticalStates/randomdial.md) | Two averaged checks fix three arms at all times on one input under the law of equal time increments. A smooth change of drive defeats the inference. |
 | [55R · Can two random groups test a wave without a clock law?](OpticalStates/twogroups.md) | One comparison bounds a fresh wrong-count rate by sixteen times the port rate for any number of arms on even dials of size at least four. The constant is sharp. |
+| [55S · Can a common quarter-turn emerge from real waves?](OpticalStates/signeddisk.md) | At minimum cost a centered real response becomes a set of perpendicular circles, giving a quarter-turn and one mark. A different device can reverse just one circle. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

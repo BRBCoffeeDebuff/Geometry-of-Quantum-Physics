@@ -2877,6 +2877,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One dark port can test many arms](OpticalStates/twogroups.md) · One comparison bounds a fresh wrong-count rate by sixteen times the port rate for any number of arms on even dials of size at least four. The constant is sharp.
 
+## 646. When a real wave acquires a quarter-turn
+
+[When a real wave acquires a quarter-turn](OpticalStates/signeddisk.md) · At minimum cost a centered real response becomes a set of perpendicular circles, giving a quarter-turn and one mark. A different device can reverse just one circle.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
