@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [What a reference beam can tell us](OpticalStates/passdial.md) A matched reference arm with the right local bend gives the cosine. The ordinary intensity readout of a five-delay circuit can have the same bend and a different response.
+**Current finding** · [Two readings of a clock](OpticalStates/twodelays.md) The shortest sum of group delays at two perfectly routed settings determines the whole power fringe. Timing constrains a device, without choosing a detector on an individual trial.
 
 [What would a geometric detector have to remember?](OpticalStates/clock-and-information.md) connects the light clock, the minimum classical record and a cheaper explanation that fails at 60°. [Replay all nine studies](OpticalStates/README.md#replay).
 
@@ -292,6 +292,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [44R · How much setting dependence does a classical singlet model need?](OpticalStates/oneside.md) | With independent uniform axes, one-sided dependence and factored responses the ideal singlet costs .278652 bits. The known biased-arrow construction attains the proposed lower bound. |
 | [44S · Can the same least-action surface choose the binary response?](OpticalStates/freerim.md) | No. Fixing the true rates near 0° and 180° leaves the scalar minimum free to give 60.13% at 60°, where a qubit gives 75%. |
 | [44T · Can a passive phase response replace the unit-arrow assumption?](OpticalStates/passdial.md) | Only with a reference readout. Bounded analytic transmission and the local contrast cap force one pass. Direct output intensities of a passive network can fail. |
+| [44U · Can two measured delays determine the entire fringe?](OpticalStates/twodelays.md) | Yes at the minimum for orthogonal endpoints in a passive delay network. An exact residual controls integrated power error, with a narrow resonance refuting uniform stability. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

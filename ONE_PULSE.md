@@ -1741,6 +1741,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [What a reference beam can tell us](OpticalStates/passdial.md) · In a reference interferometer the bend of the fringe at a perfect match can fix the whole curve. Five passive delays defeat the argument for direct intensities.
 
+## 362. Two readings of a clock
+
+[Two readings of a clock](OpticalStates/twodelays.md) · Two measured group delays determine a full fringe at their minimum. A 1% excess can still hide a narrow dip.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

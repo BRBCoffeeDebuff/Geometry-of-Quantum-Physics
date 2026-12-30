@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 44U.** Screen a time-based test for a lossless network whose output goes to orthogonal ports at phase 0 and π. Can the shortest total group delay at those endpoints force a whole cosine law for direct power, without a reference-arm readout? Audit the boundary Pick inequality, equality, imperfect delay and storage costs.
+**Current assignment — Note 44V.** Screen multiport perfect routing at freely chosen frequencies. Does minimizing total group delay force equal phase spacings and the discrete Fourier interferometer together? Compare matrix interpolation, lossless filter banks, multiport phase estimation and equilibrium of points on a circle. Audit stability and uneven controls.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 44T](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 44U](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 44T |
+| Criterion | Assessment after 44U |
 |---|---|
-| Proof | [Reference-arm rigidity](OpticalStates/passdial-proof.md) forces a cosine from one locally calibrated real channel for a passive analytic transfer. |
-| Simplicity | A bounded transfer replaces an assumed unit arrow. A direct power meter violates the claimed generalization even in a lossless circuit. |
-| Measurable distinction | [Finite average test](OpticalStates/passdial-check.md) uses one distribution of phases and includes all residual launches. |
+| Proof | [Exact timing budget](OpticalStates/twodelays-proof.md) recovers a two-path response from the shortest sum of group delays at orthogonal outputs. |
+| Simplicity | A two-setting clock comparison gives an inverse result for a family of circuits. Quantum predictions for a known two-path device still need fewer premises. |
+| Measurable distinction | [Power test](OpticalStates/twodelays-check.md) checks an integrated consequence with leakage and a calibrated time reference. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The time direction of a transfer is a stronger premise than merely ordering the settings of an analyzer.
+**Current limit.** The time minimum is a design premise. The integral controls average error but fails to predict every individual frequency at finite slack.
 
 ## Progress
 
@@ -512,8 +512,9 @@
 | [44R](OpticalStates/oneside.md) | How much setting dependence does a classical singlet model need? | With independent uniform axes, one-sided dependence and factored responses the ideal singlet costs .278652 bits. The known biased-arrow construction attains the proposed lower bound. |
 | [44S](OpticalStates/freerim.md) | Can the same least-action surface choose the binary response? | No. Fixing the true rates near 0° and 180° leaves the scalar minimum free to give 60.13% at 60°, where a qubit gives 75%. |
 | [44T](OpticalStates/passdial.md) | Can a passive phase response replace the unit-arrow assumption? | Only with a reference readout. Bounded analytic transmission and the local contrast cap force one pass. Direct output intensities of a passive network can fail. |
-| [44U](#from-a-wave-to-a-detector-record) | Can two measured delays determine the entire fringe? | Next |
-| [44V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [44U](OpticalStates/twodelays.md) | Can two measured delays determine the entire fringe? | Yes at the minimum for orthogonal endpoints in a passive delay network. An exact residual controls integrated power error, with a narrow resonance refuting uniform stability. |
+| [44V](#from-a-wave-to-a-detector-record) | Does the fastest many-port device choose its own equal spacing? | Next |
+| [44W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2143,7 +2144,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 44T.** The reference law replaces knowledge of both signed components by analyticity and an apparatus-specific readout. It imports coherent detection.
 
-**Next assignment, 44U.** Screen a time-based test for a lossless network whose output goes to orthogonal ports at phase 0 and π. Can the shortest total group delay at those endpoints force a whole cosine law for direct power, without a reference-arm readout? Audit the boundary Pick inequality, equality, imperfect delay and storage costs.
+**Four hundred and forty-second decision, 30 December 2026.** [44U](OpticalStates/twodelays.md) derives the two-tap transfer from the least sum of two group delays and separates a timing statement from a detector law.
+
+**Simplicity check after 44U.** At minimum, two internal wave states coincide. Linear superposition then forces the whole fringe. The forward calculation remains shorter if the layout is known.
+
+**Next assignment, 44V.** Screen multiport perfect routing at freely chosen frequencies. Does minimizing total group delay force equal phase spacings and the discrete Fourier interferometer together? Compare matrix interpolation, lossless filter banks, multiport phase estimation and equilibrium of points on a circle. Audit stability and uneven controls.
 
 ## Define what light could minimize
 
@@ -3230,6 +3235,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[44S · A surface that chooses the wrong fringe](OpticalStates/freerim.md)** Fix the correct answers within 15° of either end. The energy-minimizing scalar response still differs by nearly 15 percentage points at 60°.
 
 **[44T · What a reference beam can tell us](OpticalStates/passdial.md)** A matched reference arm with the right local bend gives the cosine. The ordinary intensity readout of a five-delay circuit can have the same bend and a different response.
+
+**[44U · Two readings of a clock](OpticalStates/twodelays.md)** The shortest sum of group delays at two perfectly routed settings determines the whole power fringe. Timing constrains a device, without choosing a detector on an individual trial.
 
 ## Decide what survives
 
