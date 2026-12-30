@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 53C.** Screen a directly measurable alternative to the uniform budget using relative rotations. Include the three-path exception and a calibration requiring only finite phase settings.
+**Current assignment — Note 53D.** Screen fixed opposite turns after random mixing, including high orders that alias individual angles.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 53B](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 53C](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Can geometry explain why a single path carries one unit?](OpticalStates/what-marks-a-path.md) A reliable path mark and one budget for every mixer select one signed phase unit. Averaging costs instead can select a different wave. The physical action scale and the occurrence of a record are open. [Replay Notes 52O–52Z](OpticalStates/README.md#replay).
 
@@ -50,14 +50,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 53B |
+| Criterion | Assessment after 53C |
 |---|---|
-| Proof | [Derivation](OpticalStates/phaseguard-proof.md) and boundary of validity. |
-| Simplicity | The masks suppress unwanted interference even though high-order sectors can alias. |
-| Measurable distinction | [Tests](OpticalStates/phaseguard-check.md) and [results](OpticalStates/phaseguard-data.csv). |
+| Proof | [Derivation](OpticalStates/pairprobe-proof.md) and boundary of validity. |
+| Simplicity | One bounded bit replaces an unbounded assumed cost for a relative conclusion. Coherent control and a calibrated mixer distribution remain assumptions. |
+| Measurable distinction | [Tests](OpticalStates/pairprobe-check.md) and [results](OpticalStates/pairprobe-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A different experiment is needed, and a uniform upper bound on the cost is not established by path calibration.
+**Current limit.** The method leaves common twists, large absolute moments and the origin of the probability rule unresolved.
 
 ## Progress
 
@@ -770,8 +770,9 @@
 | [52Z](OpticalStates/pathmark.md) | Does a reliable path label select its own unit? | With three or more paths, a perfectly phase-insensitive label at minimum uniform cost has one unit of absolute order. Either winding gives the ordinary path probabilities. |
 | [53A](OpticalStates/softmark.md) | Can noisy path identification still select the wave? | The wave is stable under simultaneous small cost and calibration errors. A reader can nevertheless move a whole superposition to the wrong group as the array grows. |
 | [53B](OpticalStates/phaseguard.md) | Can finite phase controls make path accuracy independent of the array size? | Two independent phase plates give a linear bound on averaged output error independent of path count. The plates need only 2m+1 settings each. |
-| [53C](#from-a-wave-to-a-detector-record) | Can a measured return replace the assumed surface budget? | Next |
-| [53D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [53C](OpticalStates/pairprobe.md) | Can a bounded return reading replace the assumed energy ceiling? | A random opposite turn and finite path calibration bound unwanted rotation types without a surface cost cap. A twelve-angle grid can miss order twelve entirely. |
+| [53D](#from-a-wave-to-a-detector-record) | Can one fixed angle remove the need for a second orientation law? | Next |
+| [53E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3291,7 +3292,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 53B.** The masks suppress unwanted interference even though high-order sectors can alias.
 
-**Next assignment, 53C.** Screen a directly measurable alternative to the uniform budget using relative rotations. Include the three-path exception and a calibration requiring only finite phase settings.
+**Six hundred and fifty-eighth decision, 30 December 2026.** [53C](OpticalStates/pairprobe.md) derives a bounded relative test, retaining a separate Fourier orientation for three paths.
+
+**Simplicity check after 53C.** One bounded bit replaces an unbounded assumed cost for a relative conclusion. Coherent control and a calibrated mixer distribution remain assumptions.
+
+**Next assignment, 53D.** Screen fixed opposite turns after random mixing, including high orders that alias individual angles.
 
 ## Define what light could minimize
 
@@ -4810,6 +4815,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[53A · How a small calibration error can change every report](OpticalStates/softmark.md)** The wave is stable under simultaneous small cost and calibration errors. A reader can nevertheless move a whole superposition to the wrong group as the array grows.
 
 **[53B · A random phase at each end](OpticalStates/phaseguard.md)** Two independent phase plates give a linear bound on averaged output error independent of path count. The plates need only 2m+1 settings each.
+
+**[53C · One dark port and a path label](OpticalStates/pairprobe.md)** A random opposite turn and finite path calibration bound unwanted rotation types without a surface cost cap. A twelve-angle grid can miss order twelve entirely.
 
 ## Decide what survives
 

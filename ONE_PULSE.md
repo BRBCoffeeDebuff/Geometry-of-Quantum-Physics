@@ -2605,6 +2605,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A random phase at each end](OpticalStates/phaseguard.md) · Two independent phase plates give a linear bound on averaged output error independent of path count. The plates need only 2m+1 settings each.
 
+## 578. One dark port and a path label
+
+[One dark port and a path label](OpticalStates/pairprobe.md) · A random opposite turn and finite path calibration bound unwanted rotation types without a surface cost cap. A twelve-angle grid can miss order twelve entirely.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
