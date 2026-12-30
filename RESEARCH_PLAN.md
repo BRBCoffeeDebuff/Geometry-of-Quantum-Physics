@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 45G.** Screen multiple original outputs of a lossless mixer. Determine the least extra premise needed to pass from single-port probabilities to the joint record. Compare invariance of silence, path-order tests for the joint event and local independence of unused outputs. Seek an actual countermodel with every single-port law and splitter test correct. Check whether the dark-list proof can be applied to vector-valued contributions.
+**Current assignment — Note 45H.** Screen a distributed construction that splits a target into n nominally equal controlled paths in one apparatus. Try two shared cancelling paths to test every target pair. Quantify passive energy cost versus excess input and accumulation of path-order errors. Can full transmission be attained in a finite circuit, and must the count of tests grow quadratically?
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 45F](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 45G](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 45F |
+| Criterion | Assessment after 45G |
 |---|---|
-| Proof | [Splitter consistency](OpticalStates/fourports-proof.md) extends the cancellation result and forces no multiple records within one split. |
-| Simplicity | A pair of detectors can conceal a contradiction visible when three are read together. Counting a union and adding rates are different operations. |
-| Measurable distinction | [Count comparison](OpticalStates/fourports-check.md) includes dark gates, missed trials and a 10% two-photon alternative. |
+| Proof | [Joint dark-port test](OpticalStates/doublezero-proof.md) derives a coincidence zero in a specified circuit from joint path order and calibrated darkness. |
+| Simplicity | A known quantum cover reduces the problem to three pair masks. Passive optics limits the strength of the test. |
+| Measurable distinction | [All four outcomes](OpticalStates/doublezero-check.md) compare a photon and an admixture of photon pairs with dark gates, loss and no discarded trials. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Group invariance must be tested. Original ports still need a joint law. The response supplies no universal action scale.
+**Current limit.** A joint path law is not implied by its two marginals. A strong generic device cannot acquire the cancellation paths for free.
 
 ## Progress
 
@@ -524,8 +524,9 @@
 | [45D](OpticalStates/thirdbeam.md) | Can a path test recover the response to one beam on its own? | Two triple families force an affine squared law if the resultant suffices. Seven triples constrain the halfway statistic. |
 | [45E](OpticalStates/darksum.md) | Can perfect darkness replace the assumption that only the total wave matters? | Six paths suffice on the part of the passive domain where cancellations fit. Continuous alternatives survive outside it. |
 | [45F](OpticalStates/fourports.md) | Does an output splitter remove the remaining amplitude restriction? | Three simultaneous ports and agreement of group reports extend the weak law. Even all two-output ratios leave a loophole. |
-| [45G](#from-a-wave-to-a-detector-record) | Do the separate detector laws force exactly one record across the original outputs? | Next |
-| [45H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [45G](OpticalStates/doublezero.md) | Do the separate detector laws force exactly one record across the original outputs? | No. A three-group quantum cover can force no double in a fixed apparatus if coincidences obey path order two. Passive cancellation limits the target strength. |
+| [45H](#from-a-wave-to-a-detector-record) | Can small shutter groups test a nearly full-strength target? | Next |
+| [45I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2205,7 +2206,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 45F.** Only elementary union bounds are needed after the weak law. Consistency across detector groups is a substantial premise. One-excitation optics remains shorter for known inputs.
 
-**Next assignment, 45G.** Screen multiple original outputs of a lossless mixer. Determine the least extra premise needed to pass from single-port probabilities to the joint record. Compare invariance of silence, path-order tests for the joint event and local independence of unused outputs. Seek an actual countermodel with every single-port law and splitter test correct. Check whether the dark-list proof can be applied to vector-valued contributions.
+**Four hundred and fifty-fourth decision, 30 December 2026.** [45G](OpticalStates/doublezero.md) applies an established zero-event theorem to a passive coincidence test and shows why the separate output rates alone leave a free joint law.
+
+**Simplicity check after 45G.** A joint-event rule replaces an imposed exclusive choice. It carries its own assumption about the source. Silence invariance would already be equivalent to the desired answer once the marginal sum is known.
+
+**Next assignment, 45H.** Screen a distributed construction that splits a target into n nominally equal controlled paths in one apparatus. Try two shared cancelling paths to test every target pair. Quantify passive energy cost versus excess input and accumulation of path-order errors. Can full transmission be attained in a finite circuit, and must the count of tests grow quadratically?
 
 ## Define what light could minimize
 
@@ -3316,6 +3321,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[45E · What darkness tells us about a bright port](OpticalStates/darksum.md)** Zero events at exact cancellation force a squared law where opposite contributions fit, assuming fixed pair interactions and arbitrarily weak probes. Strong individual paths can evade every cancellation.
 
 **[45F · When three detectors say more than two](OpticalStates/fourports.md)** Three equal outputs can extend the low-transmission law through the full range. A model that passes every two-output comparison can fail to have consistent joint records.
+
+**[45G · A shutter test for double detection](OpticalStates/doublezero.md)** Individual probabilities need not fix coincidences. A prior quantum-cover theorem and two cancellation paths give a conditional zero test in one device.
 
 ## Decide what survives
 

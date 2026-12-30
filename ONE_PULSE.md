@@ -1789,6 +1789,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [When three detectors say more than two](OpticalStates/fourports.md) · If two identical receivers together report twice as often as either one, they cannot both have fired. Three allow this fact to extend the weak response.
 
+## 374. A shutter test for double detection
+
+[A shutter test for double detection](OpticalStates/doublezero.md) · Each pair of open groups leaves one output dark. The general zero-event theorem then suppresses doubles if it applies to the coincidence record itself.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
