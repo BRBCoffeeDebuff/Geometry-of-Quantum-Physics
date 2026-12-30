@@ -2765,6 +2765,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Two moves with three optical modes](OpticalStates/levelcycle.md) · A three-mode field and twelve paired labels suffice for a two-thirds receipt. A wrong relative sign passes every energy check and fails exact recovery.
 
+## 618. A tetrahedron saves a mode
+
+[A tetrahedron saves a mode](OpticalStates/tetraflow.md) · Two optical modes and ten shared labels suffice for a two-thirds receipt. Each energy move must reveal nothing about the input for a two-energy carrier.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
