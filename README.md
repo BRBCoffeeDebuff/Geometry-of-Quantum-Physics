@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Reading a sum without knowing its schedule](OpticalStates/sumwave.md) One temporal mode can read all calibrated sums. Uniformly spreading the momentum angle costs more than distinguishing two signs.
+**Current finding** · [The meter says one. Did it also learn when?](OpticalStates/quietsum.md) A small error on every sum can coexist with strong loss of phase. One missing beam forces a separate preparation cost to preserve coherence.
 
 [When can a wave give a definite answer?](OpticalStates/when-a-wave-decides.md) links thermal light, a noisy dial and a test of where an apparent quantum of action comes from. [Replay Notes 47K–47T](OpticalStates/README.md#replay).
 
@@ -395,6 +395,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [47Y · Can we tell the sign of a pulse while missing its time?](OpticalStates/losttime.md) | The sign can approach certainty while adjacent arrival times remain confusable. Staircase differences give a pure-state change-point problem. |
 | [47Z · How much energy per possible arrival is really needed to read the sign?](OpticalStates/onepacket.md) | One tapered packet reaches the sharp excitation density for an unknown sign at an unknown time. Any Gaussian input needs diverging density for vanishing error. |
 | [48A · Can a single long wave read a sum spread across many different times?](OpticalStates/sumwave.md) | A tapered packet and a uniform momentum circle attain the minimum excitation density. Exact calibration and unbounded label range remain assumptions. |
+| [48B · Does recording just a sum preserve interference between equal totals?](OpticalStates/quietsum.md) | A discarded beam can reveal the schedule. Hiding it at high visibility has an additional cost proportional to the number of possible arrival times. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

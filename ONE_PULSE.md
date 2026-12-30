@@ -2081,6 +2081,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Reading a sum without knowing its schedule](OpticalStates/sumwave.md) · One flat packet sums shifts at many times. A single miscalibrated bin can give the wrong integer when the sum is large.
 
+## 447. The meter says one. Did it also learn when?
+
+[The meter says one. Did it also learn when?](OpticalStates/quietsum.md) · Both meters can give the same readings. A lost beam can still destroy interference between two ways to make the same total.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
