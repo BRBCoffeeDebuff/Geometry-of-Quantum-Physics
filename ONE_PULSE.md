@@ -1961,6 +1961,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Weighing stored light with random phase shifts](OpticalStates/randomstrength.md) · Averaging clock rotations can make a wrong energy visible. A reference and a known mean are still required.
 
+## 417. A clock that only turns forward
+
+[A clock that only turns forward](OpticalStates/windowclock.md) · A clock can turn only forward through a limited angle. How much of the boundary we see controls the guaranteed error.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

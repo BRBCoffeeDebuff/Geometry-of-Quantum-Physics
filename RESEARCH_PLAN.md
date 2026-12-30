@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 46X.** Screen bounded analytic continuation and finite-cost control distributions. Can positive strengths in a finite interval still certify energy when the mean alone is known? Compare cost and sensitivity with the two-sided Poisson average.
+**Current assignment — Note 46Y.** Screen finite quadratures, interpolation with saturation and positive-generator phase inequalities. Is an exact finite list of positive phases sufficient with the same two patterns and a mean budget, even during motion?
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 46W](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 46X](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What can returning light tell us about the inside of a detector?](OpticalStates/inside-the-meter.md) Two shortest arcs constrain where energy was held, even during motion. A complete brief exchange can still escape a finite-precision test. [Replay Notes 46I–46Q](OpticalStates/README.md#replay).
 
@@ -18,14 +18,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 46W |
+| Criterion | Assessment after 46X |
 |---|---|
-| Proof | [Three comparison rates](OpticalStates/randomstrength-proof.md) control the mean amount and location error with conserved moving storage. |
-| Simplicity | A weighted distance between real responses measures exposure. Its coordinate is a calibrated control strength. |
-| Measurable distinction | [A 49-path fault](OpticalStates/randomstrength-check.md) gives 130 misses per million at the cutoff against 200 per million assumed bias. |
+| Proof | [A positive window](OpticalStates/windowclock-proof.md) preserves identifiability and gives a finite-grid error estimate with a mean cap. |
+| Simplicity | The viewing angle in a half-plane determines the accuracy of one reconstruction. |
+| Measurable distinction | [Uniform sampling](OpticalStates/windowclock-check.md) separates a named fault in 4,167 launches. A distribution concentrated near zero fails at the same bias. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The unrestricted probe has infinite mean absolute angle. The small-scale comparison lacks sensitivity.
+**Current limit.** The guarantee for arbitrary hidden errors is much weaker than detection of one known device. Finite-grid accuracy remains costly.
 
 ## Progress
 
@@ -577,8 +577,9 @@
 | [46U](OpticalStates/anchorpaths.md) | Can two local patterns still suffice for many paths when only the average energy is known? | Two can work for a weighted mean. A uniform mean fails on the earlier circular design even at perfect optical fidelity. Three small rotations suffice with equal weights. |
 | [46V](OpticalStates/shortmask.md) | Does shortening a delay remove the invisible energy substitution with just two patterns? | Every predetermined short duration has an exact 49-path counterexample. One fixed device passing along a sequence tending to zero must store the correct amount and location. |
 | [46W](OpticalStates/randomstrength.md) | Can a distribution of delays replace the derivative at zero? | A random signed strength suffices under a uniform mean and conservation. The first modest precision test fails. |
-| [46X](#from-a-wave-to-a-detector-record) | Do the random angles have to be unlimited or signed? | Next |
-| [46Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [46X](OpticalStates/windowclock.md) | Do the random angles have to be unlimited or signed? | A positive bounded interval suffices. Phase order affects the precision. A uniform test separates the named 49-path fault. |
+| [46Y](#from-a-wave-to-a-detector-record) | Can finitely many strengths ever suffice exactly? | Next |
+| [46Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2435,7 +2436,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 46W.** A random phase test removes a limiting derivative but the chosen law requires unbounded signed strengths.
 
-**Next assignment, 46X.** Screen bounded analytic continuation and finite-cost control distributions. Can positive strengths in a finite interval still certify energy when the mean alone is known? Compare cost and sensitivity with the two-sided Poisson average.
+**Four hundred and ninety-seventh decision, 30 December 2026.** [46X](OpticalStates/windowclock.md) replaces the unbounded signed control with a finite positive interval and quantifies the cost of a grid, sign symmetry and finite mean square alternatives.
+
+**Simplicity check after 46X.** A positive interval removes the need for unbounded and reversed strengths. Precision depends on the angle subtended by that interval.
+
+**Next assignment, 46Y.** Screen finite quadratures, interpolation with saturation and positive-generator phase inequalities. Is an exact finite list of positive phases sufficient with the same two patterns and a mean budget, even during motion?
 
 ## Define what light could minimize
 
@@ -3632,6 +3637,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[46V · A shorter delay and a second delay ask different questions](OpticalStates/shortmask.md)** A 49-path family defeats every single short duration. Keeping the memory fixed while testing a sequence of strengths instead forces correct storage under a mean cap.
 
 **[46W · Weighing stored light with random phase shifts](OpticalStates/randomstrength.md)** A random rotation law relates three optical probabilities to the amount stored and its location under a mean budget. The first finite test lacks sensitivity.
+
+**[46X · A clock that only turns forward](OpticalStates/windowclock.md)** Positive bounded angles suffice in principle. Uniform sampling on one radian distinguishes a named 49-path fault more readily than concentrating near zero.
 
 ## Decide what survives
 
