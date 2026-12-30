@@ -2,24 +2,24 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 45Z.** Test whether the unit norm of pure preparations and reciprocity can follow from a weaker boundary condition. Screen the geometry of operational verification, coherent kernels and self-duality before adopting another metric. Try to break the return argument with the smallest alternative geometry.
+**Current assignment — Note 46A.** Start with the three-return obstruction. Screen prior work on coherent-state kernels, vacuum filters and reconstruction of nonclassical branches. Test whether a reciprocal filter that separates the blank from all other responses can be determined by the time-boundary match and its phase alone. Compare two inequivalent extensions before adding state variables.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 45Y](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 45Z](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What can two counters learn from a wave?](OpticalStates/local-light.md) compares separable input waves, shared detector memories and a split photon. [Reproduce Notes 45K–45Q](OpticalStates/README.md#replay).
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 45Y |
+| Criterion | Assessment after 45Z |
 |---|---|
-| Proof | [One reciprocal dimmer](OpticalStates/twodimmers-proof.md) fixes three rates under a unit-norm assumption. The ideal pure branch filters follow as limits. |
-| Simplicity | One partially transmitting device replaces assumed ideal shutters. The return geometry remains an input. Ordinary amplitude calculations are shorter. |
-| Measurable distinction | [Path test](OpticalStates/twodimmers-check.md) changes the return from 4/9 to 5/18 with unchanged transmitted power. Standard optics agrees. |
+| Proof | [Three returns](OpticalStates/threewaves-proof.md) exclude one Gaussian distance for all pure preparations under reversible filtering. A sharp bound survives random mixtures. |
+| Simplicity | A triangle exposes the failure. The conventional two-path calculation uses three vectors. No simpler complete theory follows. |
+| Measurable distinction | [Overlap decision](OpticalStates/threewaves-check.md) has a 4/27 ideal gap in a weighted score. Printed photonic data are inconclusive here. Standard quantum optics predicts the gap. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The boundary minimum has yet to explain the preparation geometry, reciprocal filtering, the action unit or an individual permanent outcome.
+**Current limit.** The light-history minimum is useful on a restricted sector. It cannot by itself explain the space of all preparations, a fixed unit of action or one permanent record.
 
 ## Progress
 
@@ -547,8 +547,9 @@
 | [45W](OpticalStates/branchreturn.md) | Can geometry of a reversible record explain the binary probability bound? | Orthogonal filters with pure branches suffice. Repeatability and reversible phase alone fail. A return check diagnoses lost information. |
 | [45X](OpticalStates/onesign.md) | Can one adjustable filter replace the assumed geometry of the whole state space? | Positivity at one setting gives a weaker counting test. Two repeatable models would need negative returns. |
 | [45Y](OpticalStates/twodimmers.md) | Why should a reversible filter dim interference by the square root of its power transmission? | One reciprocal dimmer with an inverse up to loss forces three rates and ideal limiting shutters. A relative phase turn remains independent. |
-| [45Z](#from-a-wave-to-a-detector-record) | Can a common boundary geometry explain the assumed return pairing? | Next |
-| [46A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [45Z](OpticalStates/threewaves.md) | Can a common boundary geometry explain the assumed return pairing? | Three returns exclude a universal Gaussian history geometry even with common random mixtures. The coherent-sector law survives. |
+| [46A](#from-a-wave-to-a-detector-record) | Can the boundary geometry determine the action of a filter that distinguishes the blank? | Next |
+| [46B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2306,7 +2307,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 45Y.** Deriving limiting shutters from one dimmer reduces the list of operations assumed. Real return vectors of unit norm for pure states still carry much of the explanation. Ordinary optics calculates the return faster.
 
-**Next assignment, 45Z.** Test whether the unit norm of pure preparations and reciprocity can follow from a weaker boundary condition. Screen the geometry of operational verification, coherent kernels and self-duality before adopting another metric. Try to break the return argument with the smallest alternative geometry.
+**Four hundred and seventy-third decision, 30 December 2026.** [45Z](OpticalStates/threewaves.md) rules out a universal Gaussian distance for the three reversible filter preparations, even allowing common random mixtures. The printed photon example remains inconclusive.
+
+**Simplicity check after 45Z.** Three matches expose the cost of extending the wave law universally. The conventional calculation takes three normalized vectors. A new geometry needs to explain what the missing preparations are.
+
+**Next assignment, 46A.** Start with the three-return obstruction. Screen prior work on coherent-state kernels, vacuum filters and reconstruction of nonclassical branches. Test whether a reciprocal filter that separates the blank from all other responses can be determined by the time-boundary match and its phase alone. Compare two inequivalent extensions before adding state variables.
 
 ## Define what light could minimize
 
@@ -3455,6 +3460,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[45X · One setting can expose an impossible return](OpticalStates/onesign.md)** A half-turn followed by dimming tests two competing explanations of repeatable records. It gives a weaker test without a geometry for every state.
 
 **[45Y · Why the middle term fades at a different rate](OpticalStates/twodimmers.md)** A dimmer that can be undone up to uniform loss fixes the interference rate under a reciprocal return geometry. A hidden phase defeats a power-only check.
+
+**[45Z · Three matches that one wave distance cannot explain](OpticalStates/threewaves.md)** Each filtered state can match the original 80% of the time while their mutual match is only 36%. This is too low even for a common random mixture of Gaussian histories.
 
 ## Decide what survives
 

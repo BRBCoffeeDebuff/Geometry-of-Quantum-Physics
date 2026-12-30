@@ -1865,6 +1865,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Why the middle term fades at a different rate](OpticalStates/twodimmers.md) · The square root of transmission follows after two passes if pure preparations have unit length and a reciprocal dimmer can be undone up to loss. A single pass can hide a sign.
 
+## 393. Three matches that one wave distance cannot explain
+
+[Three matches that one wave distance cannot explain](OpticalStates/threewaves.md) · Three matches test an entire class of geometric descriptions. Even common mixtures fail for an ideal balanced filter. Ordinary quantum mechanics predicts the result.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

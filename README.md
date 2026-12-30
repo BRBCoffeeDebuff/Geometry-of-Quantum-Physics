@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Why the middle term fades at a different rate](OpticalStates/twodimmers.md) A dimmer that can be undone up to uniform loss fixes the interference rate under a reciprocal return geometry. A hidden phase defeats a power-only check.
+**Current finding** · [Three matches that one wave distance cannot explain](OpticalStates/threewaves.md) Each filtered state can match the original 80% of the time while their mutual match is only 36%. This is too low even for a common random mixture of Gaussian histories.
 
 [What can two counters learn from a wave?](OpticalStates/local-light.md) follows the minimum for a light history through a test of two detectors. [Replay seven studies](OpticalStates/README.md#replay).
 
@@ -329,6 +329,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [45W · Can geometry of a reversible record explain the binary probability bound?](OpticalStates/branchreturn.md) | Orthogonal filters with pure branches suffice. Repeatability and reversible phase alone fail. A return check diagnoses lost information. |
 | [45X · Can one adjustable filter replace the assumed geometry of the whole state space?](OpticalStates/onesign.md) | Positivity at one setting gives a weaker counting test. Two repeatable models would need negative returns. |
 | [45Y · Why should a reversible filter dim interference by the square root of its power transmission?](OpticalStates/twodimmers.md) | One reciprocal dimmer with an inverse up to loss forces three rates and ideal limiting shutters. A relative phase turn remains independent. |
+| [45Z · Can a common boundary geometry explain the assumed return pairing?](OpticalStates/threewaves.md) | Three returns exclude a universal Gaussian history geometry even with common random mixtures. The coherent-sector law survives. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
