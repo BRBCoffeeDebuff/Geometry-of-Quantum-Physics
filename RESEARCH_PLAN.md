@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 44C.** Screen averaging finite steps before taking the small-angle limit. Try to recover the table and a usable stability bound from random arcs. Check whether a single finite separation can leave undetectable distortions, and whether singular motion still escapes.
+**Current assignment — Note 44D.** Screen whether unequal steps with calibrated weights along a semicircle give an independent bound on a held-out probability. Target 70/30 without directly testing it. Check error and alternate geometric tables before interpreting any minimum as physical.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 44B](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 44C](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 44B |
+| Criterion | Assessment after 44C |
 |---|---|
-| Proof | [Angular rigidity](OpticalStates/localangle-proof.md) follows from perfect opposites, triangle inequalities and local quadratic mismatch control at every setting. |
-| Simplicity | The short geometric argument drops the global embedding and a special-angle calibration, while retaining a local probability scale. |
-| Measurable distinction | [Small-step check](OpticalStates/localangle-check.md) compares 1.70% and 6.70% misses in a binary response test. The first prediction is conventional. |
+| Proof | [Finite arc bounds](OpticalStates/arcmean-proof.md) control probability errors from a sequence of average small displacements. No differentiability assumption is needed. |
+| Simplicity | This removes the need for pointwise sensitivity calibration. It still requires saturation in a limit. |
+| Measurable distinction | [Parity comparison](OpticalStates/arcmean-check.md) predicts 6.70% versus 17.52% misses at 30°. The two responses are conventional. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A matched-angle coefficient is a probability calibration. Classical power alone does not define it for individual counts.
+**Current limit.** The mean law requires a minimum and perfect opposition. Individual records and a physical action scale remain open.
 
 ## Progress
 
@@ -494,8 +494,9 @@
 | [43Z](OpticalStates/seventyrate.md) | Can finite trine comparisons pin down a 70/30 prediction? | Three relative shapes suffice for the rotational mean. The target is in two of the premises and the edge calibration becomes expensive. |
 | [44A](OpticalStates/commonrate.md) | How much precision does a single common geometry buy? | One consistent set of unit arrows gives sharp linear bounds. Reversing the analyzer by swapping answers makes 70% the largest possible mean at this separation. |
 | [44B](OpticalStates/localangle.md) | Can a bound on local angular sensitivity replace global consistency? | Triangle inequalities and perfect opposites turn a local mismatch cap into the exact qubit rule. A cap almost everywhere can miss singular motion. |
-| [44C](#from-a-wave-to-a-detector-record) | Can a mean small-step miss rate determine the whole table? | Next |
-| [44D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [44C](OpticalStates/arcmean.md) | Can a mean small-step miss rate determine the whole table? | A sequence of finite averaged miss rates at the minimum suffices under triangular consistency and perfect opposites. Every finite list of spacings admits a hidden distortion. |
+| [44D](#from-a-wave-to-a-detector-record) | Can a weighted chain predict 70/30 without measuring the target? | Next |
+| [44E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2051,7 +2052,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 44B.** The proof uses only triangular consistency and a local calibration. A physical origin of the local response is still missing.
 
-**Next assignment, 44C.** Screen averaging finite steps before taking the small-angle limit. Try to recover the table and a usable stability bound from random arcs. Check whether a single finite separation can leave undetectable distortions, and whether singular motion still escapes.
+**Four hundred and twenty-fourth decision, 30 December 2026.** [44C](OpticalStates/arcmean.md) proves rigidity by averaging before shrinking the step and gives an explicit counterexample to a finite list of angles.
+
+**Simplicity check after 44C.** A mean over finite arcs detects motion missed by derivatives. Inferring an unmeasured angle at high precision can still be expensive.
+
+**Next assignment, 44D.** Screen whether unequal steps with calibrated weights along a semicircle give an independent bound on a held-out probability. Target 70/30 without directly testing it. Check error and alternate geometric tables before interpreting any minimum as physical.
 
 ## Define what light could minimize
 
@@ -3102,6 +3107,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[44A · What changes if the arrows have to fit together](OpticalStates/commonrate.md)** A common contrast geometry makes the error linear in calibration uncertainty. Reversing the analyzer by swapping answers makes 70% a ceiling on the rotational mean at the chosen setting.
 
 **[44B · How fast can a match turn into a miss?](OpticalStates/localangle.md)** If the measured angle never outruns a short turn, reaching a perfect opposite forces the usual qubit rule. Checking only almost everywhere can miss a singular distortion.
+
+**[44C · Measure small turns before taking a derivative](OpticalStates/arcmean.md)** Small turns with random starting points expose hidden motion when measured before averaging. A single finite resolution still misses some continuous alternatives.
 
 ## Decide what survives
 

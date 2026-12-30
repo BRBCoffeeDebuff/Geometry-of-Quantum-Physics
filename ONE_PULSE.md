@@ -1669,6 +1669,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [How fast can a match turn into a miss?](OpticalStates/localangle.md) · The trip from perfect yes to perfect no must use the entire available angle. A continuous deformation can hide motion on a set of zero area.
 
+## 344. Measure small turns before taking a derivative
+
+[Measure small turns before taking a derivative](OpticalStates/arcmean.md) · Averaging finite turns before shrinking them can expose motion hidden on a set of zero area. Any finite set of spacings can still be fooled.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

@@ -233,7 +233,8 @@ def main():
                        "threepoints.py", "threepoints_plot.py",
                        "seventyrate.py", "seventyrate_plot.py",
                        "commonrate.py", "commonrate_plot.py",
-                       "localangle.py", "localangle_plot.py"):
+                       "localangle.py", "localangle_plot.py",
+                       "arcmean.py", "arcmean_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

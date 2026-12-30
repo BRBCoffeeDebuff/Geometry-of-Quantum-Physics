@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 44B in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 44C in brief.
 
 [How much geometry does a 70/30 prediction need?](winding-and-selection.md) follows a test from a phase dial to a table of measured binary answers.
 
@@ -634,6 +634,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## How fast can a match turn into a miss?
 
 [See the calculation](localangle.md). The trip from perfect yes to perfect no must use the entire available angle. A continuous deformation can hide motion on a set of zero area.
+
+## Measure small turns before taking a derivative
+
+[See the calculation](arcmean.md). Averaging finite turns before shrinking them can expose motion hidden on a set of zero area. Any finite set of spacings can still be fooled.
 
 ## Take stock
 
