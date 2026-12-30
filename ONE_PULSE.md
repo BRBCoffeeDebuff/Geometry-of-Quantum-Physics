@@ -2093,6 +2093,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [When the longer interval is easier to erase](OpticalStates/sumloop.md) · The relative locations of two kicks in accumulated loss set the timing record that a correction cannot undo.
 
+## 450. Three histories that cannot all be erased in the same way
+
+[Three histories that cannot all be erased in the same way](OpticalStates/turnerase.md) · Three pair tests miss a restriction that appears when two kicks point a quarter cycle apart.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

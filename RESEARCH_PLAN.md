@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 48E.** Screen complementary shift erasure, Weyl relations, grid states and assisted correction. Rotate some kicks by a quarter turn. At a single leak where the real minimum vanishes, test whether one classical readout and phase corrections can still erase all timing information.
+**Current assignment — Note 48F.** Screen assisted recovery with bounded quantum memory, projective representations and dimension witnesses. Allow a common retained quantum message of dimension d in addition to unrestricted classical outcomes and test the area condition again.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 48D](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 48E](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [When can a wave give a definite answer?](OpticalStates/when-a-wave-decides.md) links thermal light, a noisy dial and a test of where an apparent quantum of action comes from. [Replay Notes 47K–47T](OpticalStates/README.md#replay).
 
@@ -24,14 +24,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 48D |
+| Criterion | Assessment after 48E |
 |---|---|
-| Proof | [Lost timing](OpticalStates/sumloop-proof.md) · A minimum over one initial offset leaves the squared current cost on a circle. |
-| Simplicity | The circle is simpler for the limit. Quantum oscillators, loss and feedback still supply the mechanism. |
-| Measurable distinction | [Loss location](OpticalStates/sumloop-check.md) · At fixed total loss two placements predict dark rates .19969 and .01923. |
+| Proof | [Three-way return](OpticalStates/turnerase-proof.md) · The best common return is a magnetic hopping norm. It is two thirds at a half turn. |
+| Simplicity | A single area captures a compatibility condition that all pairwise minima miss. |
+| Measurable distinction | [Return test](OpticalStates/turnerase-check.md) · At least 58 returns in 72 starts challenge phase-only feedback near half a turn with the stated calibration. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Real kicks in a known quadrature add without changing the source labels. Their work and quantum action scale are supplied.
+**Current limit.** Recovery depends on access. The commutation scale is an input and the drives supply the kicks.
 
 ## Progress
 
@@ -616,8 +616,9 @@
 | [48B](OpticalStates/quietsum.md) | Does recording just a sum preserve interference between equal totals? | A discarded beam can reveal the schedule. Hiding it at high visibility has an additional cost proportional to the number of possible arrival times. |
 | [48C](OpticalStates/sumchannel.md) | Can the same meter preserve an arbitrary superposition inside each total? | A hidden record and an unnoticed phase can each spoil the source. A reference-sensitive test gives a sharp cost for preserving every input. |
 | [48D](OpticalStates/sumloop.md) | Does keeping the sum in one oscillator remove the cost of erasing time? | It can, if sealed. Where light escapes determines which histories remain distinguishable even with unlimited preparation. |
-| [48E](#from-a-wave-to-a-detector-record) | Can one erase histories in both quadratures when the lost field has just one mode? | Next |
-| [48F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [48E](OpticalStates/turnerase.md) | Can one erase histories in both quadratures when the lost field has just one mode? | Any pair can approach perfect recovery. Three alternatives with a half-turn rectangle have a two-thirds ceiling under one classical phase correction. |
+| [48F](#from-a-wave-to-a-detector-record) | How large a coherent memory is needed to erase three histories? | Next |
+| [48G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2609,7 +2610,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 48D.** A ring replaces all the loss ports for the limiting fringe. Its coordinate depends on the apparatus.
 
-**Next assignment, 48E.** Screen complementary shift erasure, Weyl relations, grid states and assisted correction. Rotate some kicks by a quarter turn. At a single leak where the real minimum vanishes, test whether one classical readout and phase corrections can still erase all timing information.
+**Five hundred and thirtieth decision, 30 December 2026.** [48E](OpticalStates/turnerase.md) connects three-way return to a known magnetic lattice spectrum and finds a half-turn obstruction invisible to separate pair tests.
+
+**Simplicity check after 48E.** One area fixes the limiting return through a known lattice calculation. It assumes a quantum oscillator and an explicit class of corrections.
+
+**Next assignment, 48F.** Screen assisted recovery with bounded quantum memory, projective representations and dimension witnesses. Allow a common retained quantum message of dimension d in addition to unrestricted classical outcomes and test the area condition again.
 
 ## Define what light could minimize
 
@@ -3872,6 +3877,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[48C · The display is right. Can we put the source back together?](OpticalStates/sumchannel.md)** Correct totals and perfect pair contrast can hide zero return. A test with an outside reference gives a sharp leading cost for protecting the complete measurement.
 
 **[48D · When the longer interval is easier to erase](OpticalStates/sumloop.md)** With two leaks the largest recoverable fringe depends on the fraction of the leakage between two times. The longest interval can be easier to erase.
+
+**[48E · Three histories that cannot all be erased in the same way](OpticalStates/turnerase.md)** Every pair alone can recover. At half a phase turn the best common return is two thirds if the correction uses a classical message.
 
 ## Decide what survives
 
