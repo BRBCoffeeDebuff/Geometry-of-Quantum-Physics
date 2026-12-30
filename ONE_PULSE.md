@@ -1533,6 +1533,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Two sources with identical single-frequency readings](OpticalStates/bandpairs.md) · Sharing one drawing across frequencies has a measurable effect, with a conventional explanation.
 
+## 310. One passive filter can single out a Gaussian law
+
+[One passive filter can single out a Gaussian law](OpticalStates/onefilter.md) · Two equal-power receiver shapes reveal why keeping the noise power is weaker than preserving a blank.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

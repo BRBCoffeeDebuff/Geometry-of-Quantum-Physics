@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 42U.** Screen invariant random signals and Gaussian selection by passive propagation. Can invariance of one blank channel under one lossless resonator, scale symmetry and decorrelation replace the stronger radial probability law in 42M? Check prior filter and spectral theorems and the paired counterexample.
+**Current assignment — Note 42V.** Screen the single-channel problem with only time doubling and one passive filter. Drop the prescribed variance and classify remaining spectra. Then test what reflection positivity permits in the log-periodic ambiguity.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 42T](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 42U](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 42T |
+| Criterion | Assessment after 42U |
 |---|---|
-| Proof | [Finite band](OpticalStates/bandpairs-proof.md) costs half an excitation per mode for the paired signal on vacuum. Its squared readings have a simple inverse harmonic covariance. |
-| Simplicity | The pairs explain a correlation of an engineered source. The ordinary vacuum has no such excess power. |
-| Measurable distinction | [Two-frequency test](OpticalStates/bandpairs-check.md) gives .269 versus .220 despite identical individual laws. Ordinary coherent drives reproduce both. |
+| Proof | [Single-filter theorem](OpticalStates/onefilter-proof.md) gives Gaussian statistics at fixed covariance from a passive phase symmetry, dilations and distant independence. |
+| Simplicity | Equal-cost statistics follow from testable symmetry assumptions. All test shapes and scales still enter the argument. |
+| Measurable distinction | [Filter test](OpticalStates/onefilter-check.md) predicts a −.00871 change for one paired source and zero for a Gaussian. No distinction from ordinary optics. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The paired law on vacuum needs extra energy. The origin of vacuum statistics, action and individual outcomes remains open.
+**Current limit.** The spectral cost, quantum calibration and individual detection records still require explanation.
 
 ## Progress
 
@@ -460,8 +460,9 @@
 | [42R](OpticalStates/pairweyl.md) | Can a canonical quantum field give the paired law on all linear readings? | No at any nonzero commutator scale for a fixed positive jump. Two finite smearing functions give a bounded uncertainty violation. |
 | [42S](OpticalStates/noisefloor.md) | Can Gaussian noise make the paired law a quantum field state? | At unit commutator scale, .445139 vacuum variances are necessary and one suffices abstractly. Every fixed positive jump fails local normality. |
 | [42T](OpticalStates/bandpairs.md) | How much power would the paired law cost in one frequency band? | A band from zero to 10 GHz costs 16.57 fW with the vacuum supplied. Two frequencies carry excess correlations even at identical marginal laws. |
-| [42U](#from-a-wave-to-a-detector-record) | Does one passive resonator select the Gaussian vacuum law? | Next |
-| [42V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [42U](OpticalStates/onefilter.md) | Does one lossless phase filter single out the Gaussian boundary law? | Yes given the variance, full scale symmetry, distant independence and invariance for every linear reading. Preserving power alone fails. |
+| [42V](#from-a-wave-to-a-detector-record) | Do time doubling and one filter suffice without prescribing a variance? | Next |
+| [42W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1877,7 +1878,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 42T.** The geometry predicts a simple correlation for a specified random drive. The conventional oscillator already accounts for its energy and every reading.
 
-**Next assignment, 42U.** Screen invariant random signals and Gaussian selection by passive propagation. Can invariance of one blank channel under one lossless resonator, scale symmetry and decorrelation replace the stronger radial probability law in 42M? Check prior filter and spectral theorems and the paired counterexample.
+**Three hundred and ninetieth decision, 30 December 2026.** [42U](OpticalStates/onefilter.md) derives Gaussian statistics from phase-filter symmetry and clustering on a scale-invariant single channel with the specified variance.
+
+**Simplicity check after 42U.** The physical filter is a concrete alternative to assuming equal laws at equal cost. The proof uses every test and arbitrary stretches. A balanced mixer with an independent copy is simpler.
+
+**Next assignment, 42V.** Screen the single-channel problem with only time doubling and one passive filter. Drop the prescribed variance and classify remaining spectra. Then test what reflection positivity permits in the log-periodic ambiguity.
 
 ## Define what light could minimize
 
@@ -2860,6 +2865,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[42S · How much Gaussian noise would help?](OpticalStates/noisefloor.md)** An entire vacuum contribution works for the abstract measurement rules. The predicted scale invariance costs too much energy at small scales.
 
 **[42T · Two sources with identical single-frequency readings](OpticalStates/bandpairs.md)** Shared time pairs and independent pairs give distinct two-frequency readings even with every one-frequency test fixed. Both have standard optical realizations.
+
+**[42U · One passive filter can single out a Gaussian law](OpticalStates/onefilter.md)** If time stretching and one phase response preserve all linear readings, distant independence forces a Gaussian law at the given variance.
 
 ## Decide what survives
 

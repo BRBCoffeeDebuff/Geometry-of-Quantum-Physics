@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 42T in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 42U in brief.
 
 [Can the same surface describe a light pulse and an empty channel?](surface-and-vacuum.md) traces the latest result from a missing sign to two possible laws for the same blank power.
 
@@ -496,6 +496,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## Two sources with identical single-frequency readings
 
 [See the calculation](bandpairs.md). Sharing one drawing across frequencies has a measurable effect, with a conventional explanation.
+
+## One passive filter can single out a Gaussian law
+
+[See the calculation](onefilter.md). Two equal-power receiver shapes reveal why keeping the noise power is weaker than preserving a blank.
 
 ## Take stock
 
