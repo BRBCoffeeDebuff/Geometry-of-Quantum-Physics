@@ -28,3 +28,16 @@ Given [42W §5](ripple-proof.md), compare three premises **separately**. Do all 
 7 "chiral" field current commutators support at origin derivatives delta tests massless locality generalized free currents long range interaction 1+1
 8 site:arxiv.org bosonic environment Caldeira Leggett spectral density super Ohmic Kubo delta derivative memory kernel nonlocal dissipative harmonic bath
 ~~~
+## Follow-up screen on the triangular control
+
+The primary comparison at delay three stays unchanged. The power spectrum of a triangular gate has the squared second-difference numerator familiar from the Allan variance. Check whether the predicted equality of blank variances extends to every width under doubling. [Greenhall, IEEE Trans. Instrum. Meas. 47, 623–627 (1998), Theorems 1 and 2, p. 625](https://doi.org/10.1109/19.744312) gives the spectral ambiguity, including log-periodic modulations. [NASA abstract](https://ntrs.nasa.gov/citations/20060036293) and [indexed text](https://www.academia.edu/23377175/Spectral_ambiguity_of_Allan_variance) consulted on 30 December 2026. Some equations in the latter did not extract reliably. Treat the ambiguity as known. Check the exact transformation to these measures, including the atomic orbit, by a direct telescoping proof and shifted widths as diagnostics. No extra confirmatory contrast.
+
+~~~text
+1 dyadic Calderon identity tent functions sin4 x x squared frequency Littlewood Paley partition unity Haar wavelet power spectrum tight frame
+2 Haar wavelet dyadic partition of unity sine squared divided frequency Allan variance log periodic fluctuations 1/f noise octave averaging
+3 Allan variance kernel zeros log periodic spectrum non uniqueness 1/f Mellin transform reconstruct
+4 "Allan variance" "non-uniqueness" inversion spectral density inverse ambiguity Greenhall octave
+5 Greenhall relation generalized Allan variances power spectra ambiguity log periodic nonuniqueness oscillator stability Allan spectrum pdf
+6 "Spectral ambiguity of Allan variance" Greenhall DOI scale doubling periodic pdf theorem
+7 site:ipnpr.jpl.nasa.gov Greenhall "Spectral ambiguity" Allan theorem 1996 octave power
+~~~
