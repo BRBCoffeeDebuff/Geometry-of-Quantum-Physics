@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 51P.** Screen the full finite-energy curve using rearrangement and the one-sided shift.
+**Current assignment — Note 51Q.** Screen removal of the equally spaced spectrum from the late clock test.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 51O](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 51P](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [How much light does a reliable answer cost?](OpticalStates/a-semicircle-of-light.md) One disk with half its edge dark gives a sharp geometric minimum. Sending the clock inside the message changes the bound. [Replay Notes 51A–51K](OpticalStates/README.md#replay).
 
@@ -44,14 +44,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 51O |
+| Criterion | Assessment after 51P |
 |---|---|
-| Proof | [Derivation](OpticalStates/clockrate-proof.md) and boundary of validity. |
-| Simplicity | The farthest arc determines the asymptotic rate even with an arbitrary saved classical record. |
-| Measurable distinction | [Tests](OpticalStates/clockrate-check.md) and [results](OpticalStates/clockrate-data.csv). |
+| Proof | [Derivation](OpticalStates/clockarc-proof.md) and boundary of validity. |
+| Simplicity | The arbitrary list of decisions reduces to a single arc, even though the wave has harmonics of only one sign. |
+| Measurable distinction | [Tests](OpticalStates/clockarc-check.md) and [results](OpticalStates/clockarc-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The leading rate is not an accurate finite-energy prediction in general. The clock spectrum, phase reference and readout law remain assumptions.
+**Current limit.** The timing mechanism is periodic. An external phase reference, energy units and measurement probabilities remain premises.
 
 ## Progress
 
@@ -725,8 +725,9 @@
 | [51M](OpticalStates/latepair.md) | How often must a late answer be wrong? | A uniformly moving pair of possible times forces errors even at an energy that suffices for perfect early discrimination. The relaxed benchmark gives about 1.66 mistakes per thousand. |
 | [51N](OpticalStates/edgeclock.md) | How much energy must be hidden in a fringe? | For an evenly spaced clock, the entire sliding probability pattern determines the minimum mean excitation by Carleson’s disk formula. Two waves can have identical fringes and different energies. |
 | [51O](OpticalStates/clockrate.md) | What does each further digit of reliability cost? | For a periodic clock and a late list of m equally spaced possibilities the optimal large-energy error exponent is 2π tan(π/(2m)) per mean excitation. |
-| [51P](#from-a-wave-to-a-detector-record) | Does a single connected arc solve the finite problem too? | Next |
-| [51Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [51P](OpticalStates/clockarc.md) | What is the best error at every energy? | For a late list of equally spaced clock times, one arc and one eigenvalue describe the optimum at every finite mean. The binary error at half a level spacing is about 10.45%. |
+| [51Q](#from-a-wave-to-a-detector-record) | Is the ladder of levels an input or a consequence of asking for a periodic record? | Next |
+| [51R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3086,7 +3087,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 51O.** The farthest arc determines the asymptotic rate even with an arbitrary saved classical record.
 
-**Next assignment, 51P.** Screen the full finite-energy curve using rearrangement and the one-sided shift.
+**Six hundred and nineteenth decision, 30 December 2026.** [51P](OpticalStates/clockarc.md) shows how sorting probabilities and restoring their analytic phase produces a single optimal clock for every finite budget.
+
+**Simplicity check after 51P.** The arbitrary list of decisions reduces to a single arc, even though the wave has harmonics of only one sign.
+
+**Next assignment, 51Q.** Screen removal of the equally spaced spectrum from the late clock test.
 
 ## Define what light could minimize
 
@@ -4527,6 +4532,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[51N · The least energy behind a brightness pattern](OpticalStates/edgeclock.md)** For an evenly spaced clock, the entire sliding probability pattern determines the minimum mean excitation by Carleson’s disk formula. Two waves can have identical fringes and different energies.
 
 **[51O · The price of a late clock reading](OpticalStates/clockrate.md)** For a periodic clock and a late list of m equally spaced possibilities the optimal large-energy error exponent is 2π tan(π/(2m)) per mean excitation.
+
+**[51P · One connected arc suffices](OpticalStates/clockarc.md)** For a late list of equally spaced clock times, one arc and one eigenvalue describe the optimum at every finite mean. The binary error at half a level spacing is about 10.45%.
 
 ## Decide what survives
 

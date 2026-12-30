@@ -2449,6 +2449,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The price of a late clock reading](OpticalStates/clockrate.md) · For a periodic clock and a late list of m equally spaced possibilities the optimal large-energy error exponent is 2π tan(π/(2m)) per mean excitation.
 
+## 539. One connected arc suffices
+
+[One connected arc suffices](OpticalStates/clockarc.md) · For a late list of equally spaced clock times, one arc and one eigenvalue describe the optimum at every finite mean. The binary error at half a level spacing is about 10.45%.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
