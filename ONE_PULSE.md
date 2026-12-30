@@ -2405,6 +2405,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The price of one dark semicircle](OpticalStates/halfprice.md) · The ideal minimum equals the first mixed Steklov–Dirichlet eigenvalue of a disk with one dark semicircle. Its certified value lies between 0.657942328098 and 0.657942328262.
 
+## 528. An entire curve from one boundary problem
+
+[An entire curve from one boundary problem](OpticalStates/softprice.md) · One harmonic energy with a cost for the wrong half recovers the full external-clock optimum. With a fully counted clock the best low-budget advantage instead grows linearly with mean photons.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
