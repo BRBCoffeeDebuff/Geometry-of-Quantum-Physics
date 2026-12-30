@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A one-turn clock can work](OpticalStates/shortclock.md) A continuous antenna window makes one turn informative with more trials. A sign reversal variant loses most of its power.
+**Current finding** · [What a dark output saves](OpticalStates/darkclock.md) Separate relative and common checks reach 97.6% projected power with 15,000 launches under tight calibration. A fresh-query channel bound explains the leading short-turn cost.
 
 [Can a shortest turn decide how much light a detector gets?](OpticalStates/what-a-turn-pays.md) A minimum on a time boundary selects the usual wave in a calibrated model. Two receivers then take equally short turns and produce opposite energy patterns with identical phase reports. [Replay Notes 52A–52N](OpticalStates/README.md#replay).
 
@@ -542,6 +542,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [52R · Can relative rotations identify the pair without an absolute clock?](OpticalStates/spinread.md) | A weighted random splitter gives an exact relative population from one mean bit. The maximal linear score coefficient is two thirds. |
 | [52S · How much common phase checks a total interval?](OpticalStates/clockwindow.md) | Logan’s theorem makes five common turns necessary and sufficient for a full-contrast nonpositive response outside a total-order half-width of 0.1. |
 | [52T · How far can one shorten the common rotation?](OpticalStates/shortclock.md) | A continuous antenna window makes one turn informative with more trials. A sign reversal variant loses most of its power. |
+| [52U · Can keeping the common detector dark save trials?](OpticalStates/darkclock.md) | Separate relative and common checks reach 97.6% projected power with 15,000 launches under tight calibration. A fresh-query channel bound explains the leading short-turn cost. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

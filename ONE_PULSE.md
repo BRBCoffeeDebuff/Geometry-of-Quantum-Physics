@@ -2573,6 +2573,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A one-turn clock can work](OpticalStates/shortclock.md) · A continuous antenna window makes one turn informative with more trials. A sign reversal variant loses most of its power.
 
+## 570. What a dark output saves
+
+[What a dark output saves](OpticalStates/darkclock.md) · Separate relative and common checks reach 97.6% projected power with 15,000 launches under tight calibration. A fresh-query channel bound explains the leading short-turn cost.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
