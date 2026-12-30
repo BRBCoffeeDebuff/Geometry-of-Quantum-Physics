@@ -2129,6 +2129,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [How three photons can evade three tests](OpticalStates/manyalarm.md) · Four phase choices expose a third photon. Even a continuous dial cannot give a larger universal floor under a common phase.
 
+## 459. Changing the phase inside a pulse
+
+[Changing the phase inside a pulse](OpticalStates/slotphase.md) · Three photons expose a difference between sharing one internal state and allowing correlated labels. Independent phase changes improve both guarantees.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
