@@ -1917,6 +1917,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Three projections with unknown retrieval](OpticalStates/threechecks.md) · A shorter arc fixes which path pays without trusting the inverse. The geometry also explains a severe sensitivity problem.
 
+## 406. Delay each body in turn
+
+[Delay each body in turn](OpticalStates/bothways.md) · The shifted outputs should be perfectly distinguishable. This forces a semicircle condition on the stored energy and improves sensitivity to path errors.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
