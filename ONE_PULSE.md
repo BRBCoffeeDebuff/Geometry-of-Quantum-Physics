@@ -2253,6 +2253,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Reusing a corrected endpoint](OpticalStates/realends.md) · A reader may mix in a repaired endpoint, reducing the remaining task to a cost bound inside six boxes.
 
+## 490. Two marks on a ruler
+
+[Two marks on a ruler](OpticalStates/cutprice.md) · Two private checks measure a squared distance. The remaining terms pay for the curvature of the dials.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
