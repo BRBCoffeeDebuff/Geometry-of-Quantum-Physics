@@ -2,22 +2,22 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 45K.** Screen a physical origin for the common blank from joining a reversible wave region to local absorbers. Compare factorized silence for independently prepared signals, fixed total action and correlated sources. Test whether common rotation symmetry implies an exponential response incompatible with exact single-quantum marginal rates. Keep the holographic boundary variables explicit.
+**Current assignment — Note 45L.** Screen the case without a dump. Test whether complementary full-power splits can use a finite shared record at perfect efficiency even when arbitrary attenuation forces infinite mutual information. Count the minimal entropy for the full grid and continuum, examine physical regularity of the counterexample, and seek a sparse set of attenuated settings to distinguish the mechanisms.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 45J](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 45K](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 45J |
+| Criterion | Assessment after 45K |
 |---|---|
-| Proof | [A blank-rate identity and a calibration bound](OpticalStates/swapped-proof.md) separate a circular argument from a sharp optical consequence of physically swapping detectors. |
-| Simplicity | With calibrated individual readings it takes one shared blank to determine doubles. That blank still needs an independent explanation. |
-| Measurable distinction | [The proposed comparison](OpticalStates/swapped-check.md) can distinguish independent electronic decisions from a calibrated one-photon source. No departure from ordinary theory. |
+| Proof | [The minimum record correlation](OpticalStates/quietshare-proof.md) follows from an ordered coupling after reducing arbitrary local responses to first possible trigger settings. |
+| Simplicity | An entropy cost for a local simulation exposes a missing physical resource. One photon and a splitter remain simpler. |
+| Measurable distinction | [Two budget tests](OpticalStates/quietshare-check.md) compare single and joint frequencies, with every launch included. They test a simulation class. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Mean optical fields leave the shared blank, joint correlations and action unit unexplained.
+**Current limit.** The optical history provides the local power fractions. Explaining the paired instructions or replacing them with actual dynamics, and deriving an action step, remain open.
 
 ## Progress
 
@@ -530,8 +530,9 @@
 | [45H](OpticalStates/manyshutters.md) | Can small shutter groups test a nearly full-strength target? | Yes with a joint degree-two assumption. Two shared controls reach 93.94% at 64 paths, amplifying the mean error by 2,016. |
 | [45I](OpticalStates/brightcover.md) | Can the controls themselves form part of a fully transmitted signal? | Yes. Fourteen paths give a passive balanced design. The joint degree-two assumption remains essential. |
 | [45J](OpticalStates/swapped.md) | Can an independent blank measurement explain the joint path rule? | At constant total marginal rate, transferring the blank is identical to transferring the coincidence. Random input swaps reduce calibration bias. |
-| [45K](#from-a-wave-to-a-detector-record) | Can a local absorption rule make the shared blank inevitable? | Next |
-| [45L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [45K](OpticalStates/quietshare.md) | Can a local absorption rule make the shared blank inevitable? | Independent subdivisions recover the known exponential. Under arbitrary two-arm attenuation, exact one-photon records cost a pair of local simulators at least 1.168 bits at 80% efficiency. |
+| [45L](#from-a-wave-to-a-detector-record) | Does keeping all the light hide the cost of coordination? | Next |
+| [45M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2228,7 +2229,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 45J.** A two-setting comparison is shorter. At fixed marginal sum the missing conclusion has simply moved into the invariant blank assumption.
 
-**Next assignment, 45K.** Screen a physical origin for the common blank from joining a reversible wave region to local absorbers. Compare factorized silence for independently prepared signals, fixed total action and correlated sources. Test whether common rotation symmetry implies an exponential response incompatible with exact single-quantum marginal rates. Keep the holographic boundary variables explicit.
+**Four hundred and fifty-eighth decision, 30 December 2026.** [45K](OpticalStates/quietshare.md) reduces arbitrary local responses to a known ordered coupling and proves sharp continuous and finite correlation costs.
+
+**Simplicity check after 45K.** Counting hidden coordination clarifies the role of the two local inputs. One balanced setting beats the proposed six for the low information threshold.
+
+**Next assignment, 45L.** Screen the case without a dump. Test whether complementary full-power splits can use a finite shared record at perfect efficiency even when arbitrary attenuation forces infinite mutual information. Count the minimal entropy for the full grid and continuum, examine physical regularity of the counterexample, and seek a sparse set of attenuated settings to distinguish the mechanisms.
 
 ## Define what light could minimize
 
@@ -3347,6 +3352,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[45I · Both outputs bright with no doubles](OpticalStates/brightcover.md)** Fourteen paths give a balanced, fully transmitted wave. Darkness in 72 settings excludes double detection if the joint rate has at most pair terms.
 
 **[45J · How much can a detector swap fix?](OpticalStates/swapped.md)** The shortcut through silent trials is circular at fixed marginal sum. Randomly interchanging two unequal counters can still reduce a ten-point bias to half a point.
+
+**[45K · The cost of agreeing which lamp lights](OpticalStates/quietshare.md)** Allowing the unused light to leave through a third port exposes a precise minimum amount of pre-existing correlation in a local model.
 
 ## Decide what survives
 

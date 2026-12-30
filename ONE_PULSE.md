@@ -1805,6 +1805,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [How much can a detector swap fix?](OpticalStates/swapped.md) · A detector swap can improve the measurement. The joint probability still requires an independent physical premise.
 
+## 378. The cost of agreeing which lamp lights
+
+[The cost of agreeing which lamp lights](OpticalStates/quietshare.md) · Pre-existing correlation can reproduce the two-counter results, but in this local model it has a price that grows as measurements become more precise.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
