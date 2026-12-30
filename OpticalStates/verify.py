@@ -492,7 +492,8 @@ def main():
                        "delaypolygon.py", "delaypolygon_plot.py",
                        "stepfringe.py", "stepfringe_plot.py",
                        "freshphase.py", "freshphase_plot.py",
-                       "fringeplane.py", "fringeplane_plot.py"):
+                       "fringeplane.py", "fringeplane_plot.py",
+                       "tworeadings.py", "tworeadings_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

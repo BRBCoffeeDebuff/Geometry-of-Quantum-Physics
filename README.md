@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [When a rotating plane is forced](OpticalStates/fringeplane.md) A score of one half forces the tested states, operations and reader onto a rotating plane at every link of an affine ball chain. A polygon can give the same score and a different fringe.
+**Current finding** · [Two readings define coordinates](OpticalStates/tworeadings.md) With at most two affine coordinates, 582 settings determine nearly 62 billion means. The allowed shape lies between two polygons. One extra coordinate passes all 582 checks and can reverse a held-out answer.
 
 [What has to pass from one part of a light path to the next?](OpticalStates/what-crosses-the-cut.md) A phase angle beats a small list of labels. Positive paths can explain a square and miss a dark port. [Replay Notes 53U–53Z](OpticalStates/README.md#replay).
 
@@ -583,6 +583,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [53Y · Can a digital grid reveal the memory cost?](OpticalStates/stepfringe.md) | A 32-label cycle exactly imitates a wave at 32 steps per period. At 128 steps per period over 16 periods every fixed stochastic rule on those labels scores at most 0.329 against 0.5. |
 | [53Z · Can fresh phase choices test memory when all the rules may differ?](OpticalStates/freshphase.md) | Ten independent turns of a twelve-position dial yield a sharp score of 0.27743 with four labels between stations. An ordinary wave scores 0.5. The devices can each use a different rule. |
 | [54A · Does the score force a rotating plane at every cut?](OpticalStates/fringeplane.md) | A score of one half forces the tested states, operations and reader onto a rotating plane at every link of an affine ball chain. A polygon can give the same score and a different fringe. |
+| [54B · Can the measured fringe force a round shape?](OpticalStates/tworeadings.md) | With at most two affine coordinates, 582 settings determine nearly 62 billion means. The allowed shape lies between two polygons. One extra coordinate passes all 582 checks and can reverse a held-out answer. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

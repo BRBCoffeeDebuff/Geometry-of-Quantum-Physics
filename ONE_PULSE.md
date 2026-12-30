@@ -2705,6 +2705,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [When a rotating plane is forced](OpticalStates/fringeplane.md) · A score of one half forces the tested states, operations and reader onto a rotating plane at every link of an affine ball chain. A polygon can give the same score and a different fringe.
 
+## 603. Two readings define coordinates
+
+[Two readings define coordinates](OpticalStates/tworeadings.md) · With at most two affine coordinates, 582 settings determine nearly 62 billion means. The allowed shape lies between two polygons. One extra coordinate passes all 582 checks and can reverse a held-out answer.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
