@@ -1933,6 +1933,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A whole wave can go wrong while each path looks nearly right](OpticalStates/coherentfault.md) · Exchanging two uniform waves can send all the energy to the wrong bank with small errors on each path. Balanced local phase tests bound even these hidden exchanges.
 
+## 410. Where was the energy while the clock was running?
+
+[Where was the energy while the clock was running?](OpticalStates/during.md) · Use the time at which a perturbation starts to trace two curves of wave amplitudes. Perfect results leave no room for detours. At finite accuracy a brief complete transfer can still go unseen.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
