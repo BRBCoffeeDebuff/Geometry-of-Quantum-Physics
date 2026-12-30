@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Does it matter where the entanglement is?](OpticalStates/quantumready.md) Even entangled counters cannot beat a sharp local limit for product inputs near the 80% example. A split photon changes the incoming state.
 
+[What can two counters learn from a wave?](OpticalStates/local-light.md) follows the minimum for a light history through a test of two detectors. [Replay seven studies](OpticalStates/README.md#replay).
+
 [Why a dark port can tell us more than a bright one](OpticalStates/darkness-and-clicks.md) traces how cancellation constrains single counts, why coincidences need a second argument and what the boundary must explain.
 
 [Can the time light spends in a device explain where it comes out?](OpticalStates/distance-and-delay.md) connects the shortest delays, the inverse squared distance rule and the failure of a surface to predict a click.
