@@ -2225,6 +2225,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One preparation at every magnification](OpticalStates/manyturns.md) · A list fixed before the settings must spread its probability across scales. The explicit imitation fails on unequal dial movements.
 
+## 483. How an infinite list can cost little on average
+
+[How an infinite list can cost little on average](OpticalStates/darkpatch.md) · One fixed shared law with finite average information predicts all outcomes near the zero. Its responses can be continuous and must be very sharp on some scales.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
