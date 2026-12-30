@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 47W.** Screen constrained displacement sensing, loss and compact probes near a transparent frequency. Can finite-energy waves beat the matched Gaussian scaling, and can a converse bound the fastest possible error decay?
+**Current assignment — Note 47X.** Screen finite-window quantum waveform detection, delay interferometers and inverse noise spectra. Test a single shifted time bin in a balanced two-path delay, with separate times available before and after it. Derive a simultaneous budget and duration bound if possible.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 47V](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 47W](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [When can a wave give a definite answer?](OpticalStates/when-a-wave-decides.md) links thermal light, a noisy dial and a test of where an apparent quantum of action comes from. [Replay Notes 47K–47T](OpticalStates/README.md#replay).
 
@@ -24,14 +24,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 47V |
+| Criterion | Assessment after 47W |
 |---|---|
-| Proof | [Theorem](OpticalStates/lostfield-proof.md) includes a continuum of frequencies and arbitrary passive mixing. |
-| Simplicity | For diagonal loss an ordinary weighted spectrum gives the same result. |
-| Measurable distinction | [Test](OpticalStates/lostfield-check.md) compares two specified receivers over 428 starts. |
+| Proof | [Bounds](OpticalStates/edgecost-proof.md) distinguish the order of optimal log errors for arbitrary and Gaussian incident states. |
+| Simplicity | The shape and sign of one mode matter. Conventional field theory supplies its noise. |
+| Measurable distinction | [Finite trial](OpticalStates/edgecost-check.md) is unresolved at the stipulated calibration precision. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A nearly transparent frequency can give an infinite simulation cost without an exact record.
+**Current limit.** The leading constants and real cost of the long packets are unresolved.
 
 ## Progress
 
@@ -608,8 +608,9 @@
 | [47T](OpticalStates/foldedruler.md) | Can a coherent meter read every step more cheaply? | A uniform distribution around a momentum circle replaces infinitely many orthogonality conditions. Its minimum energy is strictly below that of perfectly separated position readings. |
 | [47U](OpticalStates/lostdial.md) | Can a little loss be overcome by preparing a more energetic pointer? | A simulated light pulse bounds the readable signal even with a retained partner. Both binary and full-ladder limits need diverging energy to approach. |
 | [47V](OpticalStates/lostfield.md) | What distance between two light histories survives a frequency-dependent loss? | The minimum cost of simulating the detected shift through unused ports sets the ultimate error. A transparent point need not allow one perfect reading. |
-| [47W](#from-a-wave-to-a-detector-record) | How quickly can a reader approach certainty near a transparent frequency? | Next |
-| [47X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [47W](OpticalStates/edgecost.md) | How quickly can a reader approach certainty near a transparent frequency? | Negative log error can grow linearly in incident excitation. Gaussian inputs reach only square-root growth. The receiver uses increasingly long modes. |
+| [47X](#from-a-wave-to-a-detector-record) | How much time must the reader collect before and after the pulse? | Next |
+| [47Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2569,7 +2570,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 47V.** One boundary minimization explains the transmission to loss ratio. The reader still assumes the quantum probability law.
 
-**Next assignment, 47W.** Screen constrained displacement sensing, loss and compact probes near a transparent frequency. Can finite-energy waves beat the matched Gaussian scaling, and can a converse bound the fastest possible error decay?
+**Five hundred and twenty-second decision, 30 December 2026.** [47W](OpticalStates/edgecost.md) bounds the error exponent for finite-resource probes at a transparency edge and retains the failure of the finite-precision test.
+
+**Simplicity check after 47W.** The closest imperfect imitation determines a useful reading direction. The result does not remove the cost of arbitrarily long modes.
+
+**Next assignment, 47X.** Screen finite-window quantum waveform detection, delay interferometers and inverse noise spectra. Test a single shifted time bin in a balanced two-path delay, with separate times available before and after it. Derive a simultaneous budget and duration bound if possible.
 
 ## Define what light could minimize
 
@@ -3816,6 +3821,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[47U · Can more energy repair a lost part of a record?](OpticalStates/lostdial.md)** An equivalent coherent pulse gives a sharp error floor even for unlimited initial energy. Returning the missing port permits an exact reading at finite energy.
 
 **[47V · Which distance survives loss across a light pulse?](OpticalStates/lostfield.md)** Matching both incident and collected distances still allows different reading errors. The least cost to simulate the signal from unused ports accounts for the difference.
+
+**[47W · Why a sharp wave edge can help at high energy](OpticalStates/edgecost.md)** A confined wave eventually outperforms every Gaussian preparation at a quadratic transparency edge. The gain assumes very long wave packets.
 
 ## Decide what survives
 

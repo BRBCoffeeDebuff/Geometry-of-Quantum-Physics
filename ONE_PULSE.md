@@ -2061,6 +2061,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Which distance survives loss across a light pulse?](OpticalStates/lostfield.md) · Which frequencies escape matters. The least costly pulse that simulates the observation through the other ports sets the sharp limit.
 
+## 442. Why a sharp wave edge can help at high energy
+
+[Why a sharp wave edge can help at high energy](OpticalStates/edgecost.md) · Exact confinement eventually beats Gaussian tails under quadratic loss, yet ordinary squeezing wins at the worked moderate budget.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
