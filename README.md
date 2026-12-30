@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [One partner can force a whole circle](OpticalStates/onepartner.md) With all real two-component path powers known, a second input beyond global sign for every input forces a common phase turn. Many partners almost everywhere do not suffice.
+**Current finding** · [When two snapshots determine the phase rule](OpticalStates/twotimes.md) With a fixed real generator and less than a quarter-cycle of maximum rotation, universal power ambiguity at two times forces complex unitary evolution. The limit is sharp.
 
 [How far can a surface take us from a wave to one mark?](OpticalStates/what-a-circle-selects.md) A centered real wave of unit length that minimizes the average disk cost on all input circles must respond linearly. Even perfect linearity leaves the physical phase planes open. [Replay Notes 55K–55T](OpticalStates/README.md#replay).
 
@@ -641,6 +641,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [55U · How many real port mixtures certify one invisible phase plane?](OpticalStates/flatports.md) | With calibrated quadrature alignment, 2m−2 well-chosen real mixtures suffice and fewer can miss a full swing. Two fixed bases can also fail. |
 | [55V · Can the readouts themselves select common phase planes?](OpticalStates/invisibleturn.md) | Allow a different invisible circle for every input. Exact success on a set of positive volume forces one shared turn for all inputs, unique up to sign on a connected network. |
 | [55W · Do two indistinguishable inputs already force a continuous phase symmetry?](OpticalStates/onepartner.md) | With all real two-component path powers known, a second input beyond global sign for every input forces a common phase turn. Many partners almost everywhere do not suffice. |
+| [55X · Can two times force a shared phase rule for the entire evolution?](OpticalStates/twotimes.md) | With a fixed real generator and less than a quarter-cycle of maximum rotation, universal power ambiguity at two times forces complex unitary evolution. The limit is sharp. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

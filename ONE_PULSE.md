@@ -2897,6 +2897,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One partner can force a whole circle](OpticalStates/onepartner.md) · With all real two-component path powers known, a second input beyond global sign for every input forces a common phase turn. Many partners almost everywhere do not suffice.
 
+## 651. When two snapshots determine the phase rule
+
+[When two snapshots determine the phase rule](OpticalStates/twotimes.md) · With a fixed real generator and less than a quarter-cycle of maximum rotation, universal power ambiguity at two times forces complex unitary evolution. The limit is sharp.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

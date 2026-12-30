@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 55X.** Screen time-resolved power readings of a real orthogonal evolution. Test whether the same ambiguity at two instants forces evolution to respect one phase geometry.
+**Current assignment — Note 55Y.** Screen random-time tests of the shared turn without a speed ceiling. Keep finite errors and allow the apparent sign to depend on time.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 55W](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 55X](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [How far can a surface take us from a wave to one mark?](OpticalStates/what-a-circle-selects.md) A centered real wave of unit length that minimizes the average disk cost on all input circles must respond linearly. Even perfect linearity leaves the physical phase planes open. [Replay Notes 55K–55T](OpticalStates/README.md#replay).
 
@@ -66,14 +66,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 55W |
+| Criterion | Assessment after 55X |
 |---|---|
-| Proof | [Derivation](OpticalStates/onepartner-proof.md) and boundary of validity. |
-| Simplicity | A single partner replaces a postulated circle. Independent two-component path powers and universal quantification do the work. |
-| Measurable distinction | [Tests](OpticalStates/onepartner-check.md) and [results](OpticalStates/onepartner-data.csv). |
+| Proof | [Derivation](OpticalStates/twotimes-proof.md) and boundary of validity. |
+| Simplicity | Two power lists replace direct phase tracking with exact universal ambiguity and a calibrated rate ceiling. |
+| Measurable distinction | [Tests](OpticalStates/twotimes-check.md) and [results](OpticalStates/twotimes-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** No partner law has yet been derived physically. Higher-rank paths and almost-everywhere tests fail.
+**Current limit.** Time homogeneity, path pairs and the ambiguity premise are supplied. No energy scale or positive spectrum follows.
 
 ## Progress
 
@@ -859,8 +859,9 @@
 | [55U](OpticalStates/flatports.md) | How many real port mixtures certify one invisible phase plane? | With calibrated quadrature alignment, 2m−2 well-chosen real mixtures suffice and fewer can miss a full swing. Two fixed bases can also fail. |
 | [55V](OpticalStates/invisibleturn.md) | Can the readouts themselves select common phase planes? | Allow a different invisible circle for every input. Exact success on a set of positive volume forces one shared turn for all inputs, unique up to sign on a connected network. |
 | [55W](OpticalStates/onepartner.md) | Do two indistinguishable inputs already force a continuous phase symmetry? | With all real two-component path powers known, a second input beyond global sign for every input forces a common phase turn. Many partners almost everywhere do not suffice. |
-| [55X](#from-a-wave-to-a-detector-record) | Can two times force a shared phase rule for the entire evolution? | Next |
-| [55Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [55X](OpticalStates/twotimes.md) | Can two times force a shared phase rule for the entire evolution? | With a fixed real generator and less than a quarter-cycle of maximum rotation, universal power ambiguity at two times forces complex unitary evolution. The limit is sharp. |
+| [55Y](#from-a-wave-to-a-detector-record) | Can randomly timed power tests certify one common turn without a frequency bound? | Next |
+| [55Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3680,7 +3681,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 55W.** A single partner replaces a postulated circle. Independent two-component path powers and universal quantification do the work.
 
-**Next assignment, 55X.** Screen time-resolved power readings of a real orthogonal evolution. Test whether the same ambiguity at two instants forces evolution to respect one phase geometry.
+**Seven hundred and thirty-first decision, 30 December 2026.** [55X](OpticalStates/twotimes.md) extends the inferred phase geometry through time. At the boundary an apparent reversal of every phase conceals a dark-to-bright change halfway through.
+
+**Simplicity check after 55X.** Two power lists replace direct phase tracking with exact universal ambiguity and a calibrated rate ceiling.
+
+**Next assignment, 55Y.** Screen random-time tests of the shared turn without a speed ceiling. Keep finite errors and allow the apparent sign to depend on time.
 
 ## Define what light could minimize
 
@@ -5345,6 +5350,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[55V · Can the readings themselves align the circles?](OpticalStates/invisibleturn.md)** Allow a different invisible circle for every input. Exact success on a set of positive volume forces one shared turn for all inputs, unique up to sign on a connected network.
 
 **[55W · One partner can force a whole circle](OpticalStates/onepartner.md)** With all real two-component path powers known, a second input beyond global sign for every input forces a common phase turn. Many partners almost everywhere do not suffice.
+
+**[55X · When two snapshots determine the phase rule](OpticalStates/twotimes.md)** With a fixed real generator and less than a quarter-cycle of maximum rotation, universal power ambiguity at two times forces complex unitary evolution. The limit is sharp.
 
 ## Decide what survives
 
