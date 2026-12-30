@@ -1909,6 +1909,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A clock for partial deposits](OpticalStates/oneclock.md) · One clock cycle responds to partial deposits and stays silent at either endpoint. Additional cycles can hide a partial transfer.
 
+## 404. Two echoes constrain every input
+
+[Two echoes constrain every input](OpticalStates/twoecho.md) · The dark return requires equal contributions at opposite ends of a semicircle. One perfect return then identifies the path basis up to exchange.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

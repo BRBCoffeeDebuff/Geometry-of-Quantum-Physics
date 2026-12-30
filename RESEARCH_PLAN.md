@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 46K.** Screen quantum speed limits, optical echoes and state transfer. Try to infer whole transfer and routing for every coherent combination of two inputs from a bright return on one input and a dark return on a balanced combination. Remove the controlled ancilla, charge the cost of reversal, test unknown orientation and derive finite-error bounds.
+**Current assignment — Note 46L.** Screen saturation of phase distinguishability, recoverable channels and optical memory tests. Replace the trusted inverse by one fixed unknown retrieval. Can a shorter local delay and baseline returns select the orientation as well as the energy law? Seek an operational stability bound and counterexamples.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 46J](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 46K](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [How much of a quantum state can a surface reveal?](OpticalStates/from-silence.md) A dim reference can separate pure states from arbitrary mixtures under quantum assumptions. The [finite phase test](OpticalStates/eightphases.md) shows what a few settings miss. [Replay Notes 46A–46H](OpticalStates/README.md#replay).
 
@@ -16,14 +16,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 46J |
+| Criterion | Assessment after 46K |
 |---|---|
-| Proof | [The bounded clock test](OpticalStates/oneclock-proof.md) separates the largest probability gap from the best ideal long-run error exponent. |
-| Simplicity | One delay can detect partial deposits under a strict energy cap. It takes another setting to distinguish the endpoints. |
-| Measurable distinction | [156 launches](OpticalStates/oneclock-check.md) test the specified interior population under calibration limits. This is conventional interference. |
+| Proof | [Two optical echoes](OpticalStates/twoecho-proof.md) enforce the binary law with a uniform finite-precision estimate, conditional on correct reversal. |
+| Simplicity | Two scalar returns replace a separately controlled auxiliary clock. They require a calibrated local phase and trusted recovery. |
+| Measurable distinction | [Two input settings](OpticalStates/twoecho-check.md) constrain all superpositions with a single simultaneous confidence statement. The result uses conventional quantum mechanics. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The energy-to-phase relation and a calibrated interaction with the meter are assumed. Nothing forces a full deposit.
+**Current limit.** The two echoes cannot distinguish the endpoint orientation. A mistaken sign in the inverse can fake both.
 
 ## Progress
 
@@ -562,8 +562,9 @@
 | [46H](OpticalStates/eightphases.md) | Can a few phase settings certify a single excitation in a known pulse? | A continuous phase average suffices. Eight exact matches to the predicted probabilities force at least 99.9787% target population. No finite list gives exact uniqueness without extra premises. |
 | [46I](OpticalStates/splitloss.md) | Can a certified input and all optical outputs fix the energy gained by one meter? | No. Holding the full optical instrument fixed leaves every admissible positive subdivision of each energy-transfer block available with sufficient auxiliary levels. |
 | [46J](OpticalStates/oneclock.md) | Can a local clock phase reveal how much energy entered the named body? | With controlled time and bounded deposits one full period detects every partial value. Half a period can distinguish full from empty. The clock coupling must be independently calibrated. |
-| [46K](#from-a-wave-to-a-detector-record) | Can two return probabilities force a whole deposit and the path weights for an entire input plane? | Next |
-| [46L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [46K](OpticalStates/twoecho.md) | Can two returns determine whole transfer and the path weights on an input plane? | Yes up to one orientation under a bounded local phase and perfect reversal. Finite errors admit a uniform transport bound, yet an incorrect inverse can fool both tests. |
+| [46L](#from-a-wave-to-a-detector-record) | Can the same detector geometry be established with unknown recovery and no complete-state projection? | Next |
+| [46M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2367,7 +2368,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 46J.** The clock replaces energy resolution with conditional evolution. A closed budget still does essential work.
 
-**Next assignment, 46K.** Screen quantum speed limits, optical echoes and state transfer. Try to infer whole transfer and routing for every coherent combination of two inputs from a bright return on one input and a dark return on a balanced combination. Remove the controlled ancilla, charge the cost of reversal, test unknown orientation and derive finite-error bounds.
+**Four hundred and eighty-fourth decision, 30 December 2026.** [46K](OpticalStates/twoecho.md) infers a whole two-path energy law from a bright and dark return and exhibits the cost of trusting an inverse.
+
+**Simplicity check after 46K.** A semicircle explains the two-path weights. Reversing all inaccessible degrees of freedom makes this costly.
+
+**Next assignment, 46L.** Screen saturation of phase distinguishability, recoverable channels and optical memory tests. Replace the trusted inverse by one fixed unknown retrieval. Can a shorter local delay and baseline returns select the orientation as well as the energy law? Seek an operational stability bound and counterexamples.
 
 ## Define what light could minimize
 
@@ -3538,6 +3543,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[46I · One lamp can hide two different energy accounts](OpticalStates/splitloss.md)** Even conserving devices with identical light and lamp records can differ by 42 percentage points in local single-excitation gain.
 
 **[46J · A clock for partial deposits](OpticalStates/oneclock.md)** A full-turn interference test is blind to the choice of endpoint and sensitive to every partial value under an exact energy cap.
+
+**[46K · Two echoes constrain every input](OpticalStates/twoecho.md)** At an exact half-turn a bright path and dark balanced ray force complementary endpoint energies, up to exchanging the recipients. An incorrect retrieval can fake the result.
 
 ## Decide what survives
 
