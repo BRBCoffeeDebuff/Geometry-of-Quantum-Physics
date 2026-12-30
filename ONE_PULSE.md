@@ -2837,6 +2837,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Two measured turns](OpticalStates/twosteps.md) · The least squared angle per gap, summed over three inputs, singles out whole delivery for perfect reporting. Counting just the total turn fails. Continuous monitoring can reveal additional cost.
 
+## 636. Why the surface misses a lamp
+
+[Why the surface misses a lamp](OpticalStates/pinmeter.md) · Isolated calibration settings let a smooth meter give perfect reports on both whole and split inputs at arbitrarily small harmonic cost. A monotone reading changes the split example.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

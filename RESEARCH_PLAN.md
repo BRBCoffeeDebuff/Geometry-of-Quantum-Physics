@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 55I.** Screen the original harmonic filling cost on the response of a meter. Test whether it can do the same work as squared speed without a new minimization law.
+**Current assignment — Note 55J.** Screen a composition law for equal increments of action. Does a repeatable phase rotation restore a common harmonic cost and a testable consequence?
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 55H](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 55I](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What do three lamps tell us about a wave?](OpticalStates/what-three-lamps-test.md) One calibrated count test and a vacuum run constrain all single-excitation records at three or more isolated sites. A stronger coherent test gives a timing prediction. The input excitation remains assumed. [Replay Notes 54O–54Z](OpticalStates/README.md#replay).
 
@@ -62,14 +62,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 55H |
+| Criterion | Assessment after 55I |
 |---|---|
-| Proof | [Derivation](OpticalStates/twosteps-proof.md) and boundary of validity. |
-| Simplicity | Two measured angles suffice for the minimum. The direct fringe test is stronger for rejection. The weighted cost still needs a physical reason. |
-| Measurable distinction | [Tests](OpticalStates/twosteps-check.md) and [results](OpticalStates/twosteps-data.csv). |
+| Proof | [Derivation](OpticalStates/pinmeter-proof.md) and boundary of validity. |
+| Simplicity | The wave calculation stays useful. Applying its functional to a freely programmable meter loses control of tested values. |
+| Measurable distinction | [Tests](OpticalStates/pinmeter-check.md) and [results](OpticalStates/pinmeter-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The gaps are supplied and this choice of cost is a hypothesis. The count rule and turn-to-action scale remain open.
+**Current limit.** The closing half of the control cycle is free. No maximum speed, bandwidth or incremental law was assumed.
 
 ## Progress
 
@@ -840,8 +840,9 @@
 | [55F](OpticalStates/litshare.md) | How much action actually reaches a reporting lamp? | Random assignment and one spare bound the mean amount at the lamp that lights, even with entangled memories. At minimum sensitivity a perfect lamp gets everything. At twice that sensitivity an empty site can light. |
 | [55G](OpticalStates/sparefringe.md) | Can measured interference replace a worst-case meter calibration? | At perfect counts each pair's contrast is bounded by the report probability on the remaining input. Shared randomness realizes every allowed triple for distinct freely programmable settings. |
 | [55H](OpticalStates/twosteps.md) | Does a geometric cost on the actual meter select whole delivery? | The least squared angle per gap, summed over three inputs, singles out whole delivery for perfect reporting. Counting just the total turn fails. Continuous monitoring can reveal additional cost. |
-| [55I](#from-a-wave-to-a-detector-record) | Can the time-history surface select a whole receipt using the same cost? | Next |
-| [55J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [55I](OpticalStates/pinmeter.md) | Can the same harmonic surface that prices light select a whole deposit? | Isolated calibration settings let a smooth meter give perfect reports on both whole and split inputs at arbitrarily small harmonic cost. A monotone reading changes the split example. |
+| [55J](#from-a-wave-to-a-detector-record) | What happens if each extra amount produces the same rotation wherever the meter started? | Next |
+| [55K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3599,7 +3600,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 55H.** Two measured angles suffice for the minimum. The direct fringe test is stronger for rejection. The weighted cost still needs a physical reason.
 
-**Next assignment, 55I.** Screen the original harmonic filling cost on the response of a meter. Test whether it can do the same work as squared speed without a new minimization law.
+**Seven hundred and sixteenth decision, 30 December 2026.** [55I](OpticalStates/pinmeter.md) applies known point capacity to the proposed common surface. A single compressed phase turn fails to reduce the price.
+
+**Simplicity check after 55I.** The wave calculation stays useful. Applying its functional to a freely programmable meter loses control of tested values.
+
+**Next assignment, 55J.** Screen a composition law for equal increments of action. Does a repeatable phase rotation restore a common harmonic cost and a testable consequence?
 
 ## Define what light could minimize
 
@@ -5234,6 +5239,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[55G · Three fringes and one report](OpticalStates/sparefringe.md)** At perfect counts each pair's contrast is bounded by the report probability on the remaining input. Shared randomness realizes every allowed triple for distinct freely programmable settings.
 
 **[55H · Two measured turns](OpticalStates/twosteps.md)** The least squared angle per gap, summed over three inputs, singles out whole delivery for perfect reporting. Counting just the total turn fails. Continuous monitoring can reveal additional cost.
+
+**[55I · Why the surface misses a lamp](OpticalStates/pinmeter.md)** Isolated calibration settings let a smooth meter give perfect reports on both whole and split inputs at arbitrarily small harmonic cost. A monotone reading changes the split example.
 
 ## Decide what survives
 
