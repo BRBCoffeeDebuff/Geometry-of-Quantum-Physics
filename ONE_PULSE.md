@@ -2565,6 +2565,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Reading a relative pair](OpticalStates/spinread.md) · A weighted random splitter gives an exact relative population from one mean bit. The maximal linear score coefficient is two thirds.
 
+## 568. Five turns to check an interval
+
+[Five turns to check an interval](OpticalStates/clockwindow.md) · Logan’s theorem makes five common turns necessary and sufficient for a full-contrast nonpositive response outside a total-order half-width of 0.1.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

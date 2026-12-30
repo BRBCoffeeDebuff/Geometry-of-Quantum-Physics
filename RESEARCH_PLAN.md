@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 52S.** Screen a bounded common rotation that checks a total-order interval without assuming integer phase orders.
+**Current assignment — Note 52T.** Screen shorter clocks with smaller contrast or a positive tolerated response outside the interval. Price them in trials.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 52R](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 52S](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Can a shortest turn decide how much light a detector gets?](OpticalStates/what-a-turn-pays.md) A minimum on a time boundary selects the usual wave in a calibrated model. Two receivers then take equally short turns and produce opposite energy patterns with identical phase reports. [Replay Notes 52A–52N](OpticalStates/README.md#replay).
 
@@ -48,14 +48,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 52R |
+| Criterion | Assessment after 52S |
 |---|---|
-| Proof | [Derivation](OpticalStates/spinread-proof.md) and boundary of validity. |
-| Simplicity | Projection cancels unwanted sectors and replaces the large-spin estimates. |
-| Measurable distinction | [Tests](OpticalStates/spinread-check.md) and [results](OpticalStates/spinread-data.csv). |
+| Proof | [Derivation](OpticalStates/clockwindow-proof.md) and boundary of validity. |
+| Simplicity | A sine distribution samples the external clock. Its sign constrains a whole interval. |
+| Measurable distinction | [Tests](OpticalStates/clockwindow-check.md) and [results](OpticalStates/clockwindow-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The entire distribution of common order is invisible to special unitary rotations.
+**Current limit.** Any bounded clock can be fooled about an exact point mass by a sufficiently small change of total order.
 
 ## Progress
 
@@ -758,8 +758,9 @@
 | [52P](OpticalStates/signedbit.md) | Can one reading check a signed order and its rotation law? | One setting gives 87.5% bright for the ordinary pair and at most 78.125% for any competing sector with a true blank. An occupied path can fake it. |
 | [52Q](OpticalStates/blankscan.md) | Can the experiment check its own empty path? | Using one continuous phase twice in the same direction restores the sharp pair bound. Any fixed finite menu admits near imitations. |
 | [52R](OpticalStates/spinread.md) | Can relative rotations identify the pair without an absolute clock? | A weighted random splitter gives an exact relative population from one mean bit. The maximal linear score coefficient is two thirds. |
-| [52S](#from-a-wave-to-a-detector-record) | Can a finite clock check the absolute order to a specified resolution? | Next |
-| [52T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [52S](OpticalStates/clockwindow.md) | How much common phase checks a total interval? | Logan’s theorem makes five common turns necessary and sufficient for a full-contrast nonpositive response outside a total-order half-width of 0.1. |
+| [52T](#from-a-wave-to-a-detector-record) | What changes when extra launches can replace long turns? | Next |
+| [52U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3238,7 +3239,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 52R.** Projection cancels unwanted sectors and replaces the large-spin estimates.
 
-**Next assignment, 52S.** Screen a bounded common rotation that checks a total-order interval without assuming integer phase orders.
+**Six hundred and forty-eighth decision, 30 December 2026.** [52S](OpticalStates/clockwindow.md) uses the known Logan bound to connect the cost of a common turn to absolute interval resolution.
+
+**Simplicity check after 52S.** A sine distribution samples the external clock. Its sign constrains a whole interval.
+
+**Next assignment, 52T.** Screen shorter clocks with smaller contrast or a positive tolerated response outside the interval. Price them in trials.
 
 ## Define what light could minimize
 
@@ -4737,6 +4742,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[52Q · One shared phase checks the blank](OpticalStates/blankscan.md)** Using one continuous phase twice in the same direction restores the sharp pair bound. Any fixed finite menu admits near imitations.
 
 **[52R · Reading a relative pair](OpticalStates/spinread.md)** A weighted random splitter gives an exact relative population from one mean bit. The maximal linear score coefficient is two thirds.
+
+**[52S · Five turns to check an interval](OpticalStates/clockwindow.md)** Logan’s theorem makes five common turns necessary and sufficient for a full-contrast nonpositive response outside a total-order half-width of 0.1.
 
 ## Decide what survives
 
