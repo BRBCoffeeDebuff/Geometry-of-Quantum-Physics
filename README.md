@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [What a list of angles explains](OpticalStates/phasecards.md) Every integrated count can agree with a correlated list of angles. Timed events expose an independent-routing limit.
+**Current finding** · [Four arrows can describe a pair](OpticalStates/twoangles.md) At overlap .65 every pair can be fitted, but a mixture-preserving assignment including all single photons fails.
 
 [From a shortest wave to a single count](OpticalStates/from-a-push-to-a-count.md) connects the minimum over time, a finite energy store and two sources that agree on every timestamp at either exit. [Replay Notes 48G–48R](OpticalStates/README.md#replay).
 
@@ -423,6 +423,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [48W · How stable is number recovery when every allowed setting leaves interference?](OpticalStates/viscost.md) | A timing bit halves the leading power of noise amplification when the marker range narrows. Even the improved inversion can still be ill-conditioned. |
 | [48X · What can we recover without assuming a photon ceiling?](OpticalStates/nocap.md) | Three splitter settings and a finite score give a uniform single-weight bias below .0201 without a photon cap. A nominally better fit fails on bright pulses. |
 | [48Y · Can the one-exit tests be explained by ordinary marks with angles?](OpticalStates/phasecards.md) | One positive list of angles reproduces all un-timed totals for a single spatial input. Timing can rule out the independent sinusoidal routing law above half overlap. |
+| [48Z · Can every pair be routed by angles below the observed harmonic threshold?](OpticalStates/twoangles.md) | Four choices per real component reproduce all pair records through overlap 1/√2. A rule preserving all source mixtures including single photons reaches only 1/2. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

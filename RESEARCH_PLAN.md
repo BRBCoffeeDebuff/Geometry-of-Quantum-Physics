@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 48Z.** Screen positive tensor products, qubit compatibility and plane correlations. Resolve the exact two-photon visibility at which a time-resolved independent angle representation can first fail for any input. Check which independence and preparation assumptions matter.
+**Current assignment — Note 49A.** Screen finite preparation equivalences and polygon models. Determine how many phases can test mixture consistency of the arrow explanation and how imperfect equivalences affect the test.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 48Y](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 48Z](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [From a shortest wave to a single count](OpticalStates/from-a-push-to-a-count.md) connects the minimum over time, a finite energy store and two sources that agree on every timestamp at either exit. [Replay Notes 48G–48R](OpticalStates/README.md#replay).
 
@@ -28,14 +28,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 48Y |
+| Criterion | Assessment after 48Z |
 |---|---|
-| Proof | [Angle lists](OpticalStates/phasecards-proof.md) explain integrated counts at every integer delay. The sharp timing threshold over all occupations is half overlap under the stated response rule. |
-| Simplicity | The joint spectrum is enough until the clock distinguishes interfering alternatives. The probability law of that spectrum remains a premise. |
-| Measurable distinction | [Unconditional score](OpticalStates/phasecards-check.md) uses 9,975 starts in a calibrated pair test of the response class. |
+| Proof | [Four arrows](OpticalStates/twoangles-proof.md) give a constructive pair limit of 1/√2 and a universal mixture limit of 1/2. |
+| Simplicity | The geometry makes the role of independent choices and the cost of consistency visible. Conventional optics directly gives the probabilities. |
+| Measurable distinction | [Pair test](OpticalStates/twoangles-check.md) reuses the four phases and .062775 predicted excess. No data were taken. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The test assumes sinusoidal independent routing. A shared parity coin can reproduce the example. No Bell or general classical exclusion follows.
+**Current limit.** A state-dependent construction need not preserve hidden mixtures. The count unit remains an input.
 
 ## Progress
 
@@ -641,8 +641,9 @@
 | [48W](OpticalStates/viscost.md) | How stable is number recovery when every allowed setting leaves interference? | A timing bit halves the leading power of noise amplification when the marker range narrows. Even the improved inversion can still be ill-conditioned. |
 | [48X](OpticalStates/nocap.md) | What can we recover without assuming a photon ceiling? | Three splitter settings and a finite score give a uniform single-weight bias below .0201 without a photon cap. A nominally better fit fails on bright pulses. |
 | [48Y](OpticalStates/phasecards.md) | Can the one-exit tests be explained by ordinary marks with angles? | One positive list of angles reproduces all un-timed totals for a single spatial input. Timing can rule out the independent sinusoidal routing law above half overlap. |
-| [48Z](#from-a-wave-to-a-detector-record) | Can every pair be routed by angles below the observed harmonic threshold? | Next |
-| [49A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [48Z](OpticalStates/twoangles.md) | Can every pair be routed by angles below the observed harmonic threshold? | Four choices per real component reproduce all pair records through overlap 1/√2. A rule preserving all source mixtures including single photons reaches only 1/2. |
+| [49A](#from-a-wave-to-a-detector-record) | How many ways of preparing the same light must the arrows respect? | Next |
+| [49B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2720,7 +2721,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 48Y.** Time integration turns all these single-input networks into ordinary averages over frequency. A number and angular law are still required.
 
-**Next assignment, 48Z.** Screen positive tensor products, qubit compatibility and plane correlations. Resolve the exact two-photon visibility at which a time-resolved independent angle representation can first fail for any input. Check which independence and preparation assumptions matter.
+**Five hundred and fifty-first decision, 30 December 2026.** [48Z](OpticalStates/twoangles.md) constructs the pair rule, locates the separate mixture obstruction and keeps the failed sine orientation as a control.
+
+**Simplicity check after 48Z.** Four diagonal directions explain why the pair fringe has a sharp limit. Constructing the arrow list still uses the input density and an assumed discrete response.
+
+**Next assignment, 49A.** Screen finite preparation equivalences and polygon models. Determine how many phases can test mixture consistency of the arrow explanation and how imperfect equivalences affect the test.
 
 ## Define what light could minimize
 
@@ -4025,6 +4030,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[48X · Without a brightness ceiling](OpticalStates/nocap.md)** An open range of nonzero visibility suffices for arbitrarily good approximations. A three-setting count score bounds the bias for every brightness.
 
 **[48Y · What a list of angles explains](OpticalStates/phasecards.md)** Every integrated count can agree with a correlated list of angles. Timed events expose an independent-routing limit.
+
+**[48Z · Four arrows can describe a pair](OpticalStates/twoangles.md)** At overlap .65 every pair can be fitted, but a mixture-preserving assignment including all single photons fails.
 
 ## Decide what survives
 

@@ -2177,6 +2177,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [What a list of angles explains](OpticalStates/phasecards.md) · A common list of frequency angles explains totals across delays. Arrival records expose an independence assumption.
 
+## 471. Four arrows can describe a pair
+
+[Four arrows can describe a pair](OpticalStates/twoangles.md) · The pair fits through overlap 1/√2. Asking the same rule to respect all preparations, including single photons, lowers the limit to 1/2.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
