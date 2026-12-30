@@ -12,6 +12,8 @@
 
 A wave is a useful probe. There can be other preparations that look very different from waves. Which probability rules can they have if they work in the same optical circuits?
 
+[How much geometry does a 70/30 prediction need?](winding-and-selection.md) connects Notes 43R–43Z. A harmonic filling and a probability calibration make different predictions about what can be inferred.
+
 [Can the shortest history tell us which detector fires?](curvature-and-time.md) connects Notes 43I–43Q. A loop can remain shortest and still change the distribution of readings. Coherent phase measurements recover information absent from distances.
 
 [What can two wave directions tell us about each other?](currents-and-order.md) connects Notes 42Z–43H. A common coefficient governs a change of order, a correlation between squared readings and the suppression of a repeated excitation.
@@ -27,6 +29,12 @@ A wave is a useful probe. There can be other preparations that look very differe
 [Which distance does a wave minimize?](which-distance.md) summarizes Notes 41L–41S, their experimental limits and the assumptions still needed.
 
 ## Replay
+
+The [43R–43Z verifier](verify_winding.py) reproduced 55 tables and nine figures byte for byte in a disposable directory. [Results and limits](winding-and-selection.md) compare phase meters, surface geometry and binary tests.
+
+~~~sh
+python3 -B OpticalStates/verify_winding.py
+~~~
 
 The [43I–43Q verifier](verify_curvature.py) reproduced 49 tables and nine figures byte for byte in a disposable directory. [Results and limits](curvature-and-time.md) connect the pulse surface, time changes and phase meter. The baseline was [94c2187](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/94c218751f3f6041528b246037021fddaf19d3c0). The results run through [47d8f98](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/47d8f98). Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 and Matplotlib 3.10.8. See individual checks for study-specific settings and limitations.
 

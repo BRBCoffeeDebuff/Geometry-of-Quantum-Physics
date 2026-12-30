@@ -1,6 +1,6 @@
 # One pulse, two possible times, one detector record
 
-[What can a recording of light tell us?](OpticalStates/shape-and-number.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [From waves to detector symbols](OutcomeGeometry/labels.md) · [Amount and recipient](OutcomeGeometry/action.md) · [Wave guide](RayGeometry/route.md) · [Research plan](RESEARCH_PLAN.md) · [All studies](README.md) · [Phase and energy](LoopPhase/README.md) · [Absorption](Absorption/README.md) · [What the pad kept](Retention/README.md) · [Receiver tests](Receivers/README.md)
+[How much geometry does a 70/30 prediction need?](OpticalStates/winding-and-selection.md) · [What can a recording of light tell us?](OpticalStates/shape-and-number.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [From waves to detector symbols](OutcomeGeometry/labels.md) · [Amount and recipient](OutcomeGeometry/action.md) · [Wave guide](RayGeometry/route.md) · [Research plan](RESEARCH_PLAN.md) · [All studies](README.md) · [Phase and energy](LoopPhase/README.md) · [Absorption](Absorption/README.md) · [What the pad kept](Retention/README.md) · [Receiver tests](Receivers/README.md)
 
 Imagine a pulse that can reach an apparatus early or late. A recording surface may keep a trace of its arrival. A controlled delay then brings the two alternatives together. One detector lights up when the waves reinforce each other, the other when their relative sign is reversed.
 

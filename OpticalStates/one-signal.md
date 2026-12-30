@@ -4,7 +4,9 @@
 
 **A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 43Z in brief.
 
-[Can the same surface describe a light pulse and an empty channel?](surface-and-vacuum.md) traces the latest result from a missing sign to two possible laws for the same blank power.
+[How much geometry does a 70/30 prediction need?](winding-and-selection.md) follows a test from a phase dial to a table of measured binary answers.
+
+[Can the same surface describe a light pulse and an empty channel?](surface-and-vacuum.md) traces an earlier result from a missing sign to two possible laws for the same blank power.
 
 For the distinction between a pulse shape and an amount of light, see [What can a recording of light tell us?](shape-and-number.md).
 

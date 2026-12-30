@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Reaching 70/30 in three steps](OpticalStates/seventyrate.md) Three trine shapes force one rotationally averaged rate at exact calibration. Its finite precision cost can overwhelm a direct test.
 
+[How much geometry does a 70/30 prediction need?](OpticalStates/winding-and-selection.md) connects phase winding, the two sides of a state sphere and the fourth setting that exposes a false probability law.
+
 [Can the shortest history tell us which detector fires?](OpticalStates/curvature-and-time.md) explains what a boundary minimum can tell us about the meter and why two different readings can follow the same shortest loop.
 
 [What can two wave directions tell us about each other?](OpticalStates/currents-and-order.md) links the order of two controls, the correlation of separated readings and a limit on repeated excitation.
