@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [A six-phase test of one earlier record](OpticalStates/sixclock.md) Six trusted phase inputs give 9.18% ideal error for separate readouts and at least 14.64% for any common earlier measurement. A three-corner chord proves the difference.
 
+[When does a clock select a ladder of energies?](OpticalStates/what-time-selects.md) A periodic question selects efficient frequencies, even on a continuous spectrum. Two clocks with the same readings can still have different full-wave returns. A six-phase experiment tests what one earlier measurement can tell us. [Replay Notes 51L–51Z](OpticalStates/README.md#replay).
+
 [How much light does a reliable answer cost?](OpticalStates/a-semicircle-of-light.md) One disk with half its edge dark gives a sharp geometric minimum. Sending the clock inside the message changes the bound. [Replay Notes 51A–51K](OpticalStates/README.md#replay).
 
 [What can one photon answer?](OpticalStates/what-one-photon-answers.md) tests the distance between light histories against a different minimum over possible sign records. It separates a finite clock, an ideal clock and a definite count. [Replay Notes 50R–50Z](OpticalStates/README.md#replay).
