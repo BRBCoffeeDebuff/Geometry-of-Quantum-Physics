@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 44Q in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 44R in brief.
 
 [How much geometry does a 70/30 prediction need?](winding-and-selection.md) follows a test from a phase dial to a table of measured binary answers.
 
@@ -694,6 +694,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## What the rim of a hemisphere can tell us
 
 [See the calculation](endbands.md). Calibrating a 15° range at either end leaves the middle undecided. The cheapest radial alternative is detectably different at 60°.
+
+## How much the shared arrow must know
+
+[See the calculation](oneside.md). One sign relates the two problems. The shared arrow reproduces the singlet only by giving up independence from one setting.
 
 ## Take stock
 

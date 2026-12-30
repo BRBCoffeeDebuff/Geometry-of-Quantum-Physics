@@ -1729,6 +1729,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [What the rim of a hemisphere can tell us](OpticalStates/endbands.md) · Calibrating a 15° range at either end leaves the middle undecided. The cheapest radial alternative is detectably different at 60°.
 
+## 359. How much the shared arrow must know
+
+[How much the shared arrow must know](OpticalStates/oneside.md) · One sign relates the two problems. The shared arrow reproduces the singlet only by giving up independence from one setting.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

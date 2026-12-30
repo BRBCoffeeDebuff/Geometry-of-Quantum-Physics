@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 44R.** Screen one-sided measurement dependence for the full singlet table with independent uniform settings. Compare published .28-bit constructions with a lower bound from the classical record calculation. Verify local marginals, visibility, the fixed finite apparatus and what the causal resource would mean physically.
+**Current assignment — Note 44S.** Return to the clock and holography. Screen minimization of the harmonic filling energy of the measured binary contrast on a phase dial. Does it recover the cosine with perfect matches, antipodal reversal and local quadratic calibration? Compare endpoint constraints against a whole-band calibration and a signed phase lift. Check point capacity, noise and the cost of borrowing phase information.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 44Q](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 44R](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 44Q |
+| Criterion | Assessment after 44R |
 |---|---|
-| Proof | [Endpoint counterexample](OpticalStates/endbands-proof.md) rules out minimum classical information as the missing physical premise. |
-| Simplicity | A calibrated distance triangle links local facts to distant angles. Local calibration and a preference for less information cannot replace that link. |
-| Measurable distinction | [Withheld 60° angle](OpticalStates/endbands-check.md) gives a 4.59 percentage point difference between a radial entropy minimizer and the usual qubit law. |
+| Proof | [One-sided model](OpticalStates/oneside-proof.md) gives a conditional sharp lower bound and equality test for an existing singlet construction. |
+| Simplicity | The two information problems share one hemisphere proof. The usual singlet calculation has fewer physical premises. |
+| Measurable distinction | [Two-laboratory comparison](OpticalStates/oneside-check.md) could reject a bounded one-sided dependence under specified assumptions. A sign control passes every correlation but fails the local checks. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The alternative is a failed derivation. A conditional classical information result does not establish an underlying physical record.
+**Current limit.** The information is a conditional simulation cost. No need for a future boundary or a physical dependence of choices on a source has been shown.
 
 ## Progress
 
@@ -509,8 +509,9 @@
 | [44O](OpticalStates/fewaxes.md) | Can a finite apparatus witness the information cost? | With 2,048 directions on each side a finite test guarantees over 1.261 bits of classical information for the ideal qubit table. |
 | [44P](OpticalStates/sendbits.md) | Can we translate the mutual information bound into a communication cost? | The rate for independent pure qubits and separate binary queries is 1.278652 bits per system under the stated classical resources. The simple code has exponential search cost. |
 | [44Q](OpticalStates/endbands.md) | Does least information predict the missing angles? | No. A classical answer rule that agrees on the first and last 15° can cost less and give 70.41% at 60° where a qubit gives 75%. |
-| [44R](#from-a-wave-to-a-detector-record) | How much setting dependence does a classical singlet model need? | Next |
-| [44S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [44R](OpticalStates/oneside.md) | How much setting dependence does a classical singlet model need? | With independent uniform axes, one-sided dependence and factored responses the ideal singlet costs .278652 bits. The known biased-arrow construction attains the proposed lower bound. |
+| [44S](#from-a-wave-to-a-detector-record) | Can the same least-action surface choose the binary response? | Next |
+| [44T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2127,7 +2128,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 44Q.** A distance geometry on triples implies a global constraint that even whole neighborhoods of exact local calibration cannot supply alone.
 
-**Next assignment, 44R.** Screen one-sided measurement dependence for the full singlet table with independent uniform settings. Compare published .28-bit constructions with a lower bound from the classical record calculation. Verify local marginals, visibility, the fixed finite apparatus and what the causal resource would mean physically.
+**Four hundred and thirty-ninth decision, 30 December 2026.** [44R](OpticalStates/oneside.md) matches the published one-sided cost with a conditional converse and identifies the forced axis up to irrelevant record data. A control preserves every sign product while violating local marginals.
+
+**Simplicity check after 44R.** A bookkeeping bit connects the two information bounds. Explaining correlations this way still assumes a setting-dependent shared distribution.
+
+**Next assignment, 44S.** Return to the clock and holography. Screen minimization of the harmonic filling energy of the measured binary contrast on a phase dial. Does it recover the cosine with perfect matches, antipodal reversal and local quadratic calibration? Compare endpoint constraints against a whole-band calibration and a signed phase lift. Check point capacity, noise and the cost of borrowing phase information.
 
 ## Define what light could minimize
 
@@ -3208,6 +3213,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[44P · Transmitting a sequence of arrows](OpticalStates/sendbits.md)** The optimal rate under independent preparations and separate questions follows from the record bound and known shared-randomness coding. A faster truncated implementation fails.
 
 **[44Q · What the rim of a hemisphere can tell us](OpticalStates/endbands.md)** Nearby angular questions test only the rim. Redistributing the interior saves information and changes the prediction at 60°.
+
+**[44R · How much the shared arrow must know](OpticalStates/oneside.md)** The ideal singlet needs .278652 bits of dependence on one setting in this classical family. Local marginals distinguish models with identical product correlations.
 
 ## Decide what survives
 
