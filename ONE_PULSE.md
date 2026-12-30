@@ -2777,6 +2777,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A sphere of possible records](OpticalStates/faintprint.md) · In a class of binary carrier devices a minimum average squared distance to the surface marks gives the best joint recovery. At mark overlap one half the two-mode receiver can reach 78.31%.
 
+## 621. A weak mark and a strong reset
+
+[A weak mark and a strong reset](OpticalStates/portwitness.md) · A weak independent mark and exact pure reserve return force matching energy receipts. At 99.404% return, 70% left input flags coexist with 0.035% left energy receipts.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

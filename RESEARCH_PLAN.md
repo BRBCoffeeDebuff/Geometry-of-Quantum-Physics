@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 54T.** Screen the implications of a readable surface for several carrier energies and local detector receipts. Drop the requirement of recovering a quantum message. Test which records of a real transfer are enough.
+**Current assignment — Note 54U.** Screen how tightly finite reserve width limits the probability of a changed port. Start with a known incident arm and exactly one terminal energy receipt. Test whether extra states at the same energy change the bound.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 54S](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 54T](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Does a fixed receipt mean a whole packet travelled?](OpticalStates/what-the-receiver-keeps.md) A reusable receiver can keep exactly three quarters of a field unit while a separate field counter sees only zero or one. The local spectrum and shared preparation matter. [Replay Notes 54F–54N](OpticalStates/README.md#replay).
 
@@ -60,14 +60,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 54S |
+| Criterion | Assessment after 54T |
 |---|---|
-| Proof | [Derivation](OpticalStates/faintprint-proof.md) and boundary of validity. |
-| Simplicity | A single trial point on a sphere replaces a search over receiver operations for the specified test. |
-| Measurable distinction | [Tests](OpticalStates/faintprint-check.md) and [results](OpticalStates/faintprint-data.csv). |
+| Proof | [Derivation](OpticalStates/portwitness-proof.md) and boundary of validity. |
+| Simplicity | Conservation at the two extreme levels replaces a full receiver model in the exact limit. |
+| Measurable distinction | [Tests](OpticalStates/portwitness-check.md) and [results](OpticalStates/portwitness-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Uses quantum purification, equal weights within each energy, a coherent source and two pure conditional marks. It explains no individual outcome.
+**Current limit.** Assumes the incoming sectors and a quantum probability rule. A screen mark or pointer bit alone is no calorimeter.
 
 ## Progress
 
@@ -823,8 +823,9 @@
 | [54Q](OpticalStates/tetraflow.md) | Which balanced energy paths preserve the qubit? | Two optical modes and ten shared labels suffice for a two-thirds receipt. Each energy move must reveal nothing about the input for a two-energy carrier. |
 | [54R](OpticalStates/numberprint.md) | Can an external surface retain the exact travelling energy? | A retained perfect number record and exact pure resource return force the packet and receipt to agree. For the two-mode device even the best informed receiver then passes only 60.26% of trials. |
 | [54S](OpticalStates/faintprint.md) | What does a partly readable mark cost? | In a class of binary carrier devices a minimum average squared distance to the surface marks gives the best joint recovery. At mark overlap one half the two-mode receiver can reach 78.31%. |
-| [54T](#from-a-wave-to-a-detector-record) | Can the surface tie the amount to a detector even if the message is destroyed? | Next |
-| [54U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [54T](OpticalStates/portwitness.md) | Does a detector have to retain the energy that reached it? | A weak independent mark and exact pure reserve return force matching energy receipts. At 99.404% return, 70% left input flags coexist with 0.035% left energy receipts. |
+| [54U](#from-a-wave-to-a-detector-record) | How much wrong-port transfer can a finite reserve hide? | Next |
+| [54V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3521,7 +3522,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 54S.** A single trial point on a sphere replaces a search over receiver operations for the specified test.
 
-**Next assignment, 54T.** Screen the implications of a readable surface for several carrier energies and local detector receipts. Drop the requirement of recovering a quantum message. Test which records of a real transfer are enough.
+**Seven hundred and first decision, 30 December 2026.** [54T](OpticalStates/portwitness.md) links local deposition to distinguishable arrivals without a communication objective and breaks the inference at high but imperfect return.
+
+**Simplicity check after 54T.** Conservation at the two extreme levels replaces a full receiver model in the exact limit.
+
+**Next assignment, 54U.** Screen how tightly finite reserve width limits the probability of a changed port. Start with a known incident arm and exactly one terminal energy receipt. Test whether extra states at the same energy change the bound.
 
 ## Define what light could minimize
 
@@ -5126,6 +5131,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[54R · When a count destroys the return](OpticalStates/numberprint.md)** A retained perfect number record and exact pure resource return force the packet and receipt to agree. For the two-mode device even the best informed receiver then passes only 60.26% of trials.
 
 **[54S · A sphere of possible records](OpticalStates/faintprint.md)** In a class of binary carrier devices a minimum average squared distance to the surface marks gives the best joint recovery. At mark overlap one half the two-mode receiver can reach 78.31%.
+
+**[54T · A weak mark and a strong reset](OpticalStates/portwitness.md)** A weak independent mark and exact pure reserve return force matching energy receipts. At 99.404% return, 70% left input flags coexist with 0.035% left energy receipts.
 
 ## Decide what survives
 
