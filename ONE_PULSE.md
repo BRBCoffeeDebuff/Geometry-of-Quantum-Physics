@@ -1929,6 +1929,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Why more switches can save trials](OpticalStates/crowding.md) · A bad split can approach any crowded corner. Redundant patterns of equal delays keep receivers distinguishable at much lower trial cost.
 
+## 409. A whole wave can go wrong while each path looks nearly right
+
+[A whole wave can go wrong while each path looks nearly right](OpticalStates/coherentfault.md) · Exchanging two uniform waves can send all the energy to the wrong bank with small errors on each path. Balanced local phase tests bound even these hidden exchanges.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Why more switches can save trials](OpticalStates/crowding.md) Any two bounded delay patterns crowd together as the path count grows. Redundant binary delays can reduce ideal launch costs from fifth-power to linear growth.
+**Current finding** · [A whole wave can go wrong while each path looks nearly right](OpticalStates/coherentfault.md) A coherent exchange can send a wave entirely to the wrong bank. Balanced delay patterns control the worst error on superpositions under the stated quantum assumptions.
 
 [How much of a quantum state can a surface reveal?](OpticalStates/from-silence.md) A dim reference can separate pure states from arbitrary mixtures under quantum assumptions. The [finite phase test](OpticalStates/eightphases.md) shows what a few settings miss. [Replay Notes 46A–46H](OpticalStates/README.md#replay).
 
@@ -349,6 +349,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [46M · Does reversing the local phase restore square-root precision with unknown retrieval?](OpticalStates/bothways.md) | Yes for calibrated opposite rotations. Changing to the orthogonal optical input alone fails. Upper bounds for general inputs are still loose. |
 | [46N · Can delaying groups of receivers together constrain the whole multipath energy law?](OpticalStates/arcaddress.md) | Two analog profiles suffice at exact probabilities. The exposed points of a convex hull identify the energy destination. Precision degrades quickly. |
 | [46O · How fast must the worst case deteriorate with two patterns?](OpticalStates/crowding.md) | The best two-pattern projection test costs fifth-power launches in path count for a fixed path error. Redundant binary patterns need linear launches under perfect calibration. |
+| [46P · Can coherent combinations still hide major errors?](OpticalStates/coherentfault.md) | Path tests alone can miss an entire exchange. Balanced, separated binary delays control every coherent input at the same asymptotic launch cost. The current constants are impractical. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

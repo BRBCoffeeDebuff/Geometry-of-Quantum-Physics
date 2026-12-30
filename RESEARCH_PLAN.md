@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 46P.** Screen coherent error, dephasing and approximate joint measurement estimates. Do separated phase patterns control the hidden law of all superpositions with the same sensitivity as individual path errors? Test a delocalized coherent fault and distinguish complete from sparse families.
+**Current assignment — Note 46Q.** Screen time-dependent local phase measurements, dwell times, geodesic speed limits and inverse dynamics. If the energy moves during the delay, can the same optical comparisons force a storage history at intermediate times? Check noncommuting evolution, a brief excursion, the difference between a time integral and an instant, and both analog and binary patterns.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 46O](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 46P](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [How much of a quantum state can a surface reveal?](OpticalStates/from-silence.md) A dim reference can separate pure states from arbitrary mixtures under quantum assumptions. The [finite phase test](OpticalStates/eightphases.md) shows what a few settings miss. [Replay Notes 46A–46H](OpticalStates/README.md#replay).
 
@@ -16,14 +16,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 46O |
+| Criterion | Assessment after 46P |
 |---|---|
-| Proof | [Convex separation](OpticalStates/crowding-proof.md) gives matching trial orders for path errors, allowing spill and arbitrary common retrieval. |
-| Simplicity | Binary on or off delays make an energy error visible under many settings. Two analog settings offer poor worst-case precision. |
-| Measurable distinction | [Seventeen paths](OpticalStates/crowding-check.md) need 78,000 trials for one conservative coded comparison at one-in-a-million bias. |
+| Proof | [Coherent inputs](OpticalStates/coherentfault-proof.md) have a uniform transport bound of order the square root of dimension times pooled optical failure, with the product inside the root. |
+| Simplicity | One phase comparison constrains every input. The worst-case proof is much more involved than ordinary quantum calculation. |
+| Measurable distinction | [Thirty-eight launches](OpticalStates/coherentfault-check.md) distinguish one exchange at 16 paths. A general certificate from this bound needs billions and extreme precision. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The strongest bounds so far concern individual path errors. The controls and quantum probabilities are inputs.
+**Current limit.** The fixed budget, calibrated local phase and quantum probability law remain supplied. The next question is moving energy.
 
 ## Progress
 
@@ -567,8 +567,9 @@
 | [46M](OpticalStates/bothways.md) | Does reversing the local phase restore square-root precision with unknown retrieval? | Yes for calibrated opposite rotations. Changing to the orthogonal optical input alone fails. Upper bounds for general inputs are still loose. |
 | [46N](OpticalStates/arcaddress.md) | Can delaying groups of receivers together constrain the whole multipath energy law? | Two analog profiles suffice at exact probabilities. The exposed points of a convex hull identify the energy destination. Precision degrades quickly. |
 | [46O](OpticalStates/crowding.md) | How fast must the worst case deteriorate with two patterns? | The best two-pattern projection test costs fifth-power launches in path count for a fixed path error. Redundant binary patterns need linear launches under perfect calibration. |
-| [46P](#from-a-wave-to-a-detector-record) | Can coherent combinations still hide major errors? | Next |
-| [46Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [46P](OpticalStates/coherentfault.md) | Can coherent combinations still hide major errors? | Path tests alone can miss an entire exchange. Balanced, separated binary delays control every coherent input at the same asymptotic launch cost. The current constants are impractical. |
+| [46Q](#from-a-wave-to-a-detector-record) | Does the light tell us where the energy was throughout a moving storage process? | Next |
+| [46R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2392,7 +2393,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 46O.** More switches avoid precision costs for many paths under the same optical projection.
 
-**Next assignment, 46P.** Screen coherent error, dephasing and approximate joint measurement estimates. Do separated phase patterns control the hidden law of all superpositions with the same sensitivity as individual path errors? Test a delocalized coherent fault and distinguish complete from sparse families.
+**Four hundred and eighty-ninth decision, 30 December 2026.** [46P](OpticalStates/coherentfault.md) bounds the whole energy law uniformly on all inputs by balanced binary phase tests. A rotation between two extended waves defeats basis calibration alone.
+
+**Simplicity check after 46P.** A uniform wave can be completely misplaced even when isolated paths have tiny errors. Coded delays detect the exchange.
+
+**Next assignment, 46Q.** Screen time-dependent local phase measurements, dwell times, geodesic speed limits and inverse dynamics. If the energy moves during the delay, can the same optical comparisons force a storage history at intermediate times? Check noncommuting evolution, a brief excursion, the difference between a time integral and an instant, and both analog and binary patterns.
 
 ## Define what light could minimize
 
@@ -3573,6 +3578,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[46N · Two delays give every receiver a place on a circle](OpticalStates/arcaddress.md)** Whole deposits fall on a circle. Splits land inside it. Two delay patterns suffice with exact quantum measurements but become difficult to read as paths crowd together.
 
 **[46O · Why more switches can save trials](OpticalStates/crowding.md)** Any two bounded delay patterns crowd together as the path count grows. Redundant binary delays can reduce ideal launch costs from fifth-power to linear growth.
+
+**[46P · A whole wave can go wrong while each path looks nearly right](OpticalStates/coherentfault.md)** A coherent exchange can send a wave entirely to the wrong bank. Balanced delay patterns control the worst error on superpositions under the stated quantum assumptions.
 
 ## Decide what survives
 

@@ -2,7 +2,7 @@
 
 [How much of a quantum state can a surface reveal?](from-silence.md) · [Where the geometry of a light pulse works and where it breaks](square-and-record.md) · [What can two counters learn from a wave?](local-light.md) · [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 46O in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 46P in brief.
 
 [Why a dark port can tell us more than a bright one](darkness-and-clicks.md) traces how cancellation constrains single counts, why coincidences need a second argument and what the boundary must explain.
 
@@ -900,6 +900,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## Why more switches can save trials
 
 [See the calculation](crowding.md). A bad split can approach any crowded corner. Redundant patterns of equal delays keep receivers distinguishable at much lower trial cost.
+
+## A whole wave can go wrong while each path looks nearly right
+
+[See the calculation](coherentfault.md). Exchanging two uniform waves can send all the energy to the wrong bank with small errors on each path. Balanced local phase tests bound even these hidden exchanges.
 
 ## Take stock
 
