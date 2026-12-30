@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 50Y.** Screen the worst possible direction lists in a fixed number of modes.
+**Current assignment — Note 50Z.** Screen finite-photon perfect answers on distinct lines.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 50X](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 50Y](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What two chords can tell us about quantum physics](OpticalStates/what-two-chords-test.md) gives a geometric test for one common device. It also shows where planar probabilities exceed the quantum limit and what a time boundary must retain. [Replay Notes 50A–50Q](OpticalStates/README.md#replay).
 
@@ -40,14 +40,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 50X |
+| Criterion | Assessment after 50Y |
 |---|---|
-| Proof | [Derivation](OpticalStates/signspace-proof.md) and boundary of validity. |
-| Simplicity | The closest table of consistent signs predicts approximate answers on dependent and complex directions. |
-| Measurable distinction | [Tests](OpticalStates/signspace-check.md) and [results](OpticalStates/signspace-data.csv). |
+| Proof | [Derivation](OpticalStates/allaxes-proof.md) and boundary of validity. |
+| Simplicity | One random basis replaces a large optimization for unknown directions. |
+| Measurable distinction | [Tests](OpticalStates/allaxes-check.md) and [results](OpticalStates/allaxes-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A one-photon input, fair signs and the quantum measurement rule are assumed. A sign list can grow exponentially in the number of questions.
+**Current limit.** One photon and a record of the continuous basis are required. The average over directions alone is not a measured shot rate.
 
 ## Progress
 
@@ -704,8 +704,9 @@
 | [50V](OpticalStates/paidref.md) | Does any finite phase reference preserve the crossover? | At any finite positive signal and reference power a nonzero phase area costs accuracy. With equal budgets exactly the one-photon sector causes the loss. |
 | [50W](OpticalStates/fourlamps.md) | How should the optical budget be shared? | Half the budget belongs in the reference. A passive four-port mixer reaches the best balanced score. Exact success at mean one requires a definite photon count under the common-vacuum assumptions. |
 | [50X](OpticalStates/signspace.md) | What is the error when perfect sign records are impossible? | The exact one-photon error is a quarter of the squared Bures distance from the weighted mode Gram matrix to the weighted sign correlation polytope. |
-| [50Y](#from-a-wave-to-a-detector-record) | What can one universal receiver guarantee on an entire sphere? | Next |
-| [50Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [50Y](OpticalStates/allaxes.md) | What does one receiver guarantee for every direction? | A randomized passive basis achieves the sharp worst-direction score. A real plane gives 95.02% and a single arbitrary optical phase gives 81.83%. |
+| [50Z](#from-a-wave-to-a-detector-record) | How many photons suffice, and can passive optics always use them? | Next |
+| [51A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2994,7 +2995,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 50X.** The closest table of consistent signs predicts approximate answers on dependent and complex directions.
 
-**Next assignment, 50Y.** Screen the worst possible direction lists in a fixed number of modes.
+**Six hundred and second decision, 30 December 2026.** [50Y](OpticalStates/allaxes.md) solves the uniform and worst-direction sign tasks.
+
+**Simplicity check after 50Y.** One random basis replaces a large optimization for unknown directions.
+
+**Next assignment, 50Z.** Screen finite-photon perfect answers on distinct lines.
 
 ## Define what light could minimize
 
@@ -4401,6 +4406,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[50W · Four lamps and a paid reference](OpticalStates/fourlamps.md)** Half the budget belongs in the reference. A passive four-port mixer reaches the best balanced score. Exact success at mean one requires a definite photon count under the common-vacuum assumptions.
 
 **[50X · A minimum over sign tables](OpticalStates/signspace.md)** The exact one-photon error is a quarter of the squared Bures distance from the weighted mode Gram matrix to the weighted sign correlation polytope.
+
+**[50Y · A receiver for the entire sphere](OpticalStates/allaxes.md)** A randomized passive basis achieves the sharp worst-direction score. A real plane gives 95.02% and a single arbitrary optical phase gives 81.83%.
 
 ## Decide what survives
 

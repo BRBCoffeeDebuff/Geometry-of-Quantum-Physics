@@ -2381,6 +2381,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A minimum over sign tables](OpticalStates/signspace.md) · The exact one-photon error is a quarter of the squared Bures distance from the weighted mode Gram matrix to the weighted sign correlation polytope.
 
+## 522. A receiver for the entire sphere
+
+[A receiver for the entire sphere](OpticalStates/allaxes.md) · A randomized passive basis achieves the sharp worst-direction score. A real plane gives 95.02% and a single arbitrary optical phase gives 81.83%.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

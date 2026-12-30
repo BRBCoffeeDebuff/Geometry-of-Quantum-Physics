@@ -411,7 +411,8 @@ def main():
                        "areatest.py", "areatest_plot.py",
                        "paidref.py", "paidref_plot.py",
                        "fourlamps.py", "fourlamps_plot.py",
-                       "signspace.py", "signspace_plot.py"):
+                       "signspace.py", "signspace_plot.py",
+                       "allaxes.py", "allaxes_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))
