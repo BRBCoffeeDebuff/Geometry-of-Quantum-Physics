@@ -2441,6 +2441,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A cost for a late question](OpticalStates/latepair.md) · A uniformly moving pair of possible times forces errors even at an energy that suffices for perfect early discrimination. The relaxed benchmark gives about 1.66 mistakes per thousand.
 
+## 537. The least energy behind a brightness pattern
+
+[The least energy behind a brightness pattern](OpticalStates/edgeclock.md) · For an evenly spaced clock, the entire sliding probability pattern determines the minimum mean excitation by Carleson’s disk formula. Two waves can have identical fringes and different energies.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

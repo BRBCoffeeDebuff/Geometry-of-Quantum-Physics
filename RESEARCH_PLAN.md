@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 51N.** Screen the least mean excitation for a prescribed periodic record.
+**Current assignment — Note 51O.** Screen the best rate of improvement for opposite times on a periodic clock.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 51M](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 51N](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [How much light does a reliable answer cost?](OpticalStates/a-semicircle-of-light.md) One disk with half its edge dark gives a sharp geometric minimum. Sending the clock inside the message changes the bound. [Replay Notes 51A–51K](OpticalStates/README.md#replay).
 
@@ -44,14 +44,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 51M |
+| Criterion | Assessment after 51N |
 |---|---|
-| Proof | [Derivation](OpticalStates/latepair-proof.md) and boundary of validity. |
-| Simplicity | A single reference time gives a lower bound without choosing the instrument. |
-| Measurable distinction | [Tests](OpticalStates/latepair-check.md) and [results](OpticalStates/latepair-data.csv). |
+| Proof | [Derivation](OpticalStates/edgeclock-proof.md) and boundary of validity. |
+| Simplicity | The least clock energy follows from a boundary brightness alone under a shift symmetry. |
+| Measurable distinction | [Tests](OpticalStates/edgeclock-check.md) and [results](OpticalStates/edgeclock-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The optimized cost is sharp for the relaxed inequality alone. There is no evidence of a deviation from quantum mechanics.
+**Current limit.** Free evolution and the squared-amplitude measurement rule are assumed. The least energy does not identify the actual energy.
 
 ## Progress
 
@@ -723,8 +723,9 @@
 | [51K](OpticalStates/softloop.md) | How much of the three-lamp cost survives imperfect records? | A quantitative overlap bound survives leakage. A sufficient mean error below 2.37 parts per million forces a higher speed than the perfect four-output minimum. |
 | [51L](OpticalStates/clocklaw.md) | Can free time generate a perfect record for a later choice? | One fixed measurement of a freely evolving clock with an energy floor leaves ambiguity for almost every pair separated by a fixed delay. A Poisson integral bounds the change of the whole measured law. |
 | [51M](OpticalStates/latepair.md) | How often must a late answer be wrong? | A uniformly moving pair of possible times forces errors even at an energy that suffices for perfect early discrimination. The relaxed benchmark gives about 1.66 mistakes per thousand. |
-| [51N](#from-a-wave-to-a-detector-record) | Can boundary probabilities give the exact energy of a clock? | Next |
-| [51O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [51N](OpticalStates/edgeclock.md) | How much energy must be hidden in a fringe? | For an evenly spaced clock, the entire sliding probability pattern determines the minimum mean excitation by Carleson’s disk formula. Two waves can have identical fringes and different energies. |
+| [51O](#from-a-wave-to-a-detector-record) | How fast can the error fall as the available clock energy grows? | Next |
+| [51P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3076,7 +3077,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 51M.** A single reference time gives a lower bound without choosing the instrument.
 
-**Next assignment, 51N.** Screen the least mean excitation for a prescribed periodic record.
+**Six hundred and seventeenth decision, 30 December 2026.** [51N](OpticalStates/edgeclock.md) identifies an exact boundary minimum for a covariant clock likelihood and a lower bound for general instruments.
+
+**Simplicity check after 51N.** The least clock energy follows from a boundary brightness alone under a shift symmetry.
+
+**Next assignment, 51O.** Screen the best rate of improvement for opposite times on a periodic clock.
 
 ## Define what light could minimize
 
@@ -4513,6 +4518,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[51L · The common clock reading](OpticalStates/clocklaw.md)** One fixed measurement of a freely evolving clock with an energy floor leaves ambiguity for almost every pair separated by a fixed delay. A Poisson integral bounds the change of the whole measured law.
 
 **[51M · A cost for a late question](OpticalStates/latepair.md)** A uniformly moving pair of possible times forces errors even at an energy that suffices for perfect early discrimination. The relaxed benchmark gives about 1.66 mistakes per thousand.
+
+**[51N · The least energy behind a brightness pattern](OpticalStates/edgeclock.md)** For an evenly spaced clock, the entire sliding probability pattern determines the minimum mean excitation by Carleson’s disk formula. Two waves can have identical fringes and different energies.
 
 ## Decide what survives
 
