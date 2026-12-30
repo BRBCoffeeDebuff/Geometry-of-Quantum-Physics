@@ -2389,6 +2389,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Counting dark directions](OpticalStates/howmany.md) · One photon per two distinct real lines or per one phase line is necessary and sufficient with unrestricted measurements. A fixed passive mixer can fail at every finite count.
 
+## 524. A hexagon with a sharp threshold
+
+[A hexagon with a sharp threshold](OpticalStates/tilted.md) · With three equally spaced axes the exact two-photon imbalance limit is 0.67178876. Zero counting misses the loss of available angular weight.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

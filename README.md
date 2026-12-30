@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Counting dark directions](OpticalStates/howmany.md) One photon per two distinct real lines or per one phase line is necessary and sufficient with unrestricted measurements. A fixed passive mixer can fail at every finite count.
+**Current finding** · [A hexagon with a sharp threshold](OpticalStates/tilted.md) With three equally spaced axes the exact two-photon imbalance limit is 0.67178876. Zero counting misses the loss of available angular weight.
 
 [What can one photon answer?](OpticalStates/what-one-photon-answers.md) tests the distance between light histories against a different minimum over possible sign records. It separates a finite clock, an ideal clock and a definite count. [Replay Notes 50R–50Z](OpticalStates/README.md#replay).
 
@@ -490,6 +490,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [50X · What is the error when perfect sign records are impossible?](OpticalStates/signspace.md) | The exact one-photon error is a quarter of the squared Bures distance from the weighted mode Gram matrix to the weighted sign correlation polytope. |
 | [50Y · What does one receiver guarantee for every direction?](OpticalStates/allaxes.md) | A randomized passive basis achieves the sharp worst-direction score. A real plane gives 95.02% and a single arbitrary optical phase gives 81.83%. |
 | [50Z · How many photons suffice for an exact late answer?](OpticalStates/howmany.md) | One photon per two distinct real lines or per one phase line is necessary and sufficient with unrestricted measurements. A fixed passive mixer can fail at every finite count. |
+| [51A · How much phase imbalance can two photons tolerate?](OpticalStates/tilted.md) | With three equally spaced axes the exact two-photon imbalance limit is 0.67178876. Zero counting misses the loss of available angular weight. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
