@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Three paths can test unlimited harmonics](OpticalStates/threearm.md) One monitored port sees exactly a quarter of the unwanted two-component weight under continuous random settings.
+**Current finding** · [Where one turn can come from](OpticalStates/turnclass.md) At minimum cost a double turn needs three output modes for two inputs. With only two modes a nonconstant ray response forces one turn up to orientation.
 
 [Can the shortest history tell us which detector fires?](OpticalStates/curvature-and-time.md) explains what a boundary minimum can tell us about the meter and why two different readings can follow the same shortest loop.
 
@@ -260,6 +260,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [43R · What turns separate binary responses into exactly one receiving port?](OpticalStates/oneport.md) | One common turn and minimum joint cost force a single shift. Requiring this across bases forces a linear isometry, hence squared weights under the assumed readout. |
 | [43S · Can two fixed mixers replace the random choice of basis?](OpticalStates/twomix.md) | Yes for two inputs with full phase resolution. The average exterior probability detects at least a quarter of the squared nonlinear error. |
 | [43T · Can a few paths per trial expose arbitrarily high harmonics?](OpticalStates/threearm.md) | Yes with fresh continuous random phases. Three paths suffice and a fixed phase grid can fail. |
+| [43U · Can the common turn be deduced from ray geometry?](OpticalStates/turnclass.md) | Ray injectivity at equal dimensions fixes the absolute winding. At minimum cost across all bases the output dimension limits higher windings. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

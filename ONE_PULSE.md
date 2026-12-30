@@ -1637,6 +1637,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Three paths can test unlimited harmonics](OpticalStates/threearm.md) · Two desired patterns cancel at one output. Random increments expose even a shift of several thousand steps.
 
+## 336. Where one turn can come from
+
+[Where one turn can come from](OpticalStates/turnclass.md) · Turning twice at the minimum requires additional output modes. Winding alone leaves many possible meter responses.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
