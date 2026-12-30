@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 43V in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 43W in brief.
 
 [Can the same surface describe a light pulse and an empty channel?](surface-and-vacuum.md) traces the latest result from a missing sign to two possible laws for the same blank power.
 
@@ -608,6 +608,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## A filling can stall
 
 [See the calculation](ballflow.md). Keeping the response length fixed can cancel the entire pull toward a simpler map. A mixture instead loses its distortion.
+
+## What keeps a globe of states from collapsing
+
+[See the calculation](raycost.md). A magnifying lens on the state sphere keeps every point distinct while its cost tends to zero. Centering the output cloud prevents this.
 
 ## Take stock
 

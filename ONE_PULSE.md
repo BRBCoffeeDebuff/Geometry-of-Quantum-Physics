@@ -1645,6 +1645,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A filling can stall](OpticalStates/ballflow.md) · Keeping the response length fixed can cancel the entire pull toward a simpler map. A mixture instead loses its distortion.
 
+## 338. What keeps a globe of states from collapsing
+
+[What keeps a globe of states from collapsing](OpticalStates/raycost.md) · A magnifying lens on the state sphere keeps every point distinct while its cost tends to zero. Centering the output cloud prevents this.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
