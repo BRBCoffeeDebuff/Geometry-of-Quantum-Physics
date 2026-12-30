@@ -1769,6 +1769,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A path test and a phase test](OpticalStates/fourcopies.md) · The number of paths involved in an event and how often its rate oscillates with phase are different. Four equal contributions separate the tests.
 
+## 369. Random tilts expose hidden oscillations
+
+[Random tilts expose hidden oscillations](OpticalStates/tilts.md) · Two pairs can tilt in many ways while their arrows still add to one. Randomize the tilts and count twice independently to check for hidden phase responses.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

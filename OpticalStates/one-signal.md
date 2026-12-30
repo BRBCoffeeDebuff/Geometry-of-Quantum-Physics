@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 45A in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 45B in brief.
 
 [Can the time light spends in a device explain where it comes out?](distance-and-delay.md) connects the shortest delays, the inverse squared distance rule and the failure of a surface to predict a click.
 
@@ -738,6 +738,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## A path test and a phase test
 
 [See the calculation](fourcopies.md). The number of paths involved in an event and how often its rate oscillates with phase are different. Four equal contributions separate the tests.
+
+## Random tilts expose hidden oscillations
+
+[See the calculation](tilts.md). Two pairs can tilt in many ways while their arrows still add to one. Randomize the tilts and count twice independently to check for hidden phase responses.
 
 ## Take stock
 

@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 45B.** Screen robust phase tests for the click bound. Vary two equal and opposite tilt pairs with cosines summing to one half so that four arms still replace one. Can random choices control all higher harmonics without a frequency cutoff? Determine the strongest valid finite-precision statement, include noninterchangeable copies and quantify the number of real launches needed.
+**Current assignment — Note 45C.** Screen coherent addition of two equal weak arms as a substitute for four-path replacement. Vary their common size as well as their opposite phase shifts. Can endpoint consistency force both the first harmonic and its amplitude scaling without assuming the detector sees a squared wave? Derive a finite error budget or show a counterexample.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 45A](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 45B](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 45A |
+| Criterion | Assessment after 45B |
 |---|---|
-| Proof | [Click bound](OpticalStates/fourcopies-proof.md) follows conditionally from path order and exact weak-arm replacement for every pair. |
-| Simplicity | A path test counts alternatives. A phase test controls their oscillations. They answer different questions. |
-| Measurable distinction | [Five paths](OpticalStates/fourcopies-check.md) distinguish two specified phase responses, while high harmonics defeat a tolerance guarantee. |
+| Proof | [Variable tilts](OpticalStates/tilts-proof.md) give a sharp mean-square bound controlling every harmonic except the first. |
+| Simplicity | Two independent batches estimate a squared discrepancy without the detector variance. A finite tilt menu can fail. |
+| Measurable distinction | [Paired counts](OpticalStates/tilts-check.md) give a conservative 1,372,672-launch design to distinguish RMS discrepancies .01 and .10. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Exact equivalence of different paths for a detector is an extra premise. The weak-arm test cannot establish it at arbitrary intensities.
+**Current limit.** No pointwise guarantee follows from an RMS bound. A calibrated response to changes in strength is still missing.
 
 ## Progress
 
@@ -519,8 +519,9 @@
 | [44Y](OpticalStates/teeth.md) | How long does it take to sort a whole frequency comb? | Below one beat period the power curve is unique. At one period the exact lossless alternatives become visible. |
 | [44Z](OpticalStates/fewteeth.md) | How many imperfect tones suffice to infer the middle reading? | With a three-quarter-period deadline, 24 tests at 99.999% bound the halfway error below .89 percentage points. Calibration dominates the trial cost. |
 | [45A](OpticalStates/fourcopies.md) | Does the same time bound hold for a detector click? | Path blocking permits any integer harmonic. One ideal four-arm substitution selects the first but has no uniform tolerance guarantee. |
-| [45B](#from-a-wave-to-a-detector-record) | Can variable tilts give the replacement test a usable tolerance? | Next |
-| [45C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [45B](OpticalStates/tilts.md) | Can variable tilts give the replacement test a usable tolerance? | Yes for mean-square error with continuous random tilts. The worst extra harmonic is the fourth. Every finite menu can fail. |
+| [45C](#from-a-wave-to-a-detector-record) | Can two paths determine how interference scales with strength? | Next |
+| [45D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2180,7 +2181,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 45A.** The detector assumption is visible and testable on weak arms. One fixed tilt cannot protect the inference against unbounded harmonics.
 
-**Next assignment, 45B.** Screen robust phase tests for the click bound. Vary two equal and opposite tilt pairs with cosines summing to one half so that four arms still replace one. Can random choices control all higher harmonics without a frequency cutoff? Determine the strongest valid finite-precision statement, include noninterchangeable copies and quantify the number of real launches needed.
+**Four hundred and forty-ninth decision, 30 December 2026.** [45B](OpticalStates/tilts.md) gives sharp bounds on unwanted harmonics, removes interchangeability by shuffling, and quantifies the cost of independent counting.
+
+**Simplicity check after 45B.** Random tilts replace a cutoff assumption with strong angle control and repeated launches. The experiment determines a waveform property and leaves the record mechanism open.
+
+**Next assignment, 45C.** Screen coherent addition of two equal weak arms as a substitute for four-path replacement. Vary their common size as well as their opposite phase shifts. Can endpoint consistency force both the first harmonic and its amplitude scaling without assuming the detector sees a squared wave? Derive a finite error budget or show a counterexample.
 
 ## Define what light could minimize
 
@@ -3281,6 +3286,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[44Z · How many tones do we really need?](OpticalStates/fewteeth.md)** Twenty-four calibrated tones suffice for a tight power interval with a certified short impulse. A frequency shift gives an unavoidable square-root sensitivity.
 
 **[45A · A path test and a phase test](OpticalStates/fourcopies.md)** A threefold phase response passes every path-blocking contrast. An ideal four-arm replacement excludes it, yet very high multiples can pass approximately.
+
+**[45B · Random tilts expose hidden oscillations](OpticalStates/tilts.md)** Continuous random choices protect average interference against arbitrarily high harmonics. Independent repeats avoid a false discrepancy from detection noise.
 
 ## Decide what survives
 
