@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 43Z.** Screen a finite construction to bound the rotationally averaged 70/30 prediction directly from a few trine shapes. Account for finite calibration, noise, whether the target appears in the assumptions and which tests are truly independent.
+**Current assignment — Note 44A.** Screen whether the stronger assumption of one Euclidean contrast geometry on all settings can turn the square-root error in the 70/30 comparison into a linear error. Identify sharp constants, adversarial tables, and the actual change in calibration effort.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 43Y](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 43Z](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 43Y |
+| Criterion | Assessment after 43Z |
 |---|---|
-| Proof | [Four-setting consistency](OpticalStates/threepoints-proof.md) and one exact average suffice for the qubit rule. Triple consistency alone fails. |
-| Simplicity | A closed triangle replaces a minimum. The reason for exact saturation remains unexplained. |
-| Measurable distinction | [One angle](OpticalStates/threepoints-check.md) distinguishes a single test from a three-copy parity control. A different continuous table fools the angle test. |
+| Proof | [Three trine shapes](OpticalStates/seventyrate-proof.md) force a mean rate under stated four-setting assumptions. The target occurs in two premises. |
+| Simplicity | The finite argument is elementary. Its precision is poor near the ideal calibration. |
+| Measurable distinction | [Calibration budget](OpticalStates/seventyrate-check.md) gives a sufficient design of about 194 billion edge trials for the chosen percent-level target guarantee. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** This is a conditional probability reconstruction. The physical reason for the geometric premise, its saturation and individual events remains open.
+**Current limit.** The finite construction is conditional on local geometry. It describes an averaged binary rate and leaves dynamics and the action scale open.
 
 ## Progress
 
@@ -491,8 +491,9 @@
 | [43W](OpticalStates/raycost.md) | Can the phase cost select a ray map without a common phase reference? | Balanced pure qubit responses at minimum cost preserve all overlaps. A smooth degree-one bijection can have cost arbitrarily near zero without balance. |
 | [43X](OpticalStates/twosides.md) | Can one three-dimensional harmonic problem encode the ray cost? | A prescribed jump across the state sphere gives the measured cost. A direct estimate from one binary event per sampled pair has infinite variance without a cutoff. |
 | [43Y](OpticalStates/threepoints.md) | Can one angle constrain the entire probability table? | The mean binary match rate at 120° fixes the qubit table at its geometric lower bound, given a trine and fourth-direction inequality. Every triple alone can pass a false law. |
-| [43Z](#from-a-wave-to-a-detector-record) | Can finite trine comparisons pin down a 70/30 prediction? | Next |
-| [44A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [43Z](OpticalStates/seventyrate.md) | Can finite trine comparisons pin down a 70/30 prediction? | Three relative shapes suffice for the rotational mean. The target is in two of the premises and the edge calibration becomes expensive. |
+| [44A](#from-a-wave-to-a-detector-record) | How much precision does a single common geometry buy? | Next |
+| [44B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2035,7 +2036,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 43Y.** The trine argument removes a minimization principle. It requires compatibility of binary data across settings and saturation of a calibration.
 
-**Next assignment, 43Z.** Screen a finite construction to bound the rotationally averaged 70/30 prediction directly from a few trine shapes. Account for finite calibration, noise, whether the target appears in the assumptions and which tests are truly independent.
+**Four hundred and twenty-first decision, 30 December 2026.** [43Z](OpticalStates/seventyrate.md) reduces one rotationally averaged target to three trine shapes and quantifies an impractical precision requirement.
+
+**Simplicity check after 43Z.** Three additions recover one average using local geometry. The conventional qubit calculation is shorter and requires no separate edge calibration.
+
+**Next assignment, 44A.** Screen whether the stronger assumption of one Euclidean contrast geometry on all settings can turn the square-root error in the 70/30 comparison into a linear error. Identify sharp constants, adversarial tables, and the actual change in calibration effort.
 
 ## Define what light could minimize
 
@@ -3080,6 +3085,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[43X · Two fields share a jump](OpticalStates/twosides.md)** The best interior and exterior fields recover the ray cost. Weighting individual binary comparisons at all scales can give infinite noise variance.
 
 **[43Y · Three arrows and a fourth question](OpticalStates/threepoints.md)** A measured mean at one angle can force the qubit table under a four-setting condition. A continuous false table fools every three-setting Gram check.
+
+**[43Z · Reaching 70/30 in three steps](OpticalStates/seventyrate.md)** Three trine shapes force one rotationally averaged rate at exact calibration. Its finite precision cost can overwhelm a direct test.
 
 ## Decide what survives
 

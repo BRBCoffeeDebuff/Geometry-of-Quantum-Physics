@@ -1657,6 +1657,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Three arrows and a fourth question](OpticalStates/threepoints.md) · Three arrows close when a mean match rate reaches its lower bound. Their projections onto a fourth arrow force the familiar probability law.
 
+## 341. Reaching 70/30 in three steps
+
+[Reaching 70/30 in three steps](OpticalStates/seventyrate.md) · For a target of 70%, three rows of numbers replace a harmonic expansion. A slight error at the calibration angle can overwhelm the advantage.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
