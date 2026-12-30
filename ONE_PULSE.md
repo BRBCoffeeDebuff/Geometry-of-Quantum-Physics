@@ -2805,6 +2805,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The lamps with the source off](OpticalStates/vacuumvote.md) · One full-support single-count calibration at three or more sites and the vacuum table fix every single-excitation report distribution. Keep the vacuum reports and allocate the silent part by the squared amplitudes.
 
+## 628. A hidden choice of three sites
+
+[A hidden choice of three sites](OpticalStates/blindtriple.md) · Random equal triples of nine sites give a one-photon lower bound of one minus eighteen times a measured error score, even with unknown local responses and shared quantum memory.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

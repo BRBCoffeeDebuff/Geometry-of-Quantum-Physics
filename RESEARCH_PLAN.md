@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 55A.** Screen and test whether passive mixing and vacuum calibration can establish a one-excitation incident sector instead of assuming it. Challenge the inference with multiphoton inputs, loss, detector memory and classical waves at fixed action.
+**Current assignment — Note 55B.** Screen whether passive mixing can remove the single-mode condition. Test arbitrary internal modes and a source with an extra invisible photon. Distinguish exact randomization from a finite list of physical controls.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 54Z](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 55A](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What do three lamps tell us about a wave?](OpticalStates/what-three-lamps-test.md) One calibrated count test and a vacuum run constrain all single-excitation records at three or more isolated sites. A stronger coherent test gives a timing prediction. The input excitation remains assumed. [Replay Notes 54O–54Z](OpticalStates/README.md#replay).
 
@@ -62,14 +62,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 54Z |
+| Criterion | Assessment after 55A |
 |---|---|
-| Proof | [Derivation](OpticalStates/vacuumvote-proof.md) and boundary of validity. |
-| Simplicity | One vacuum table and one reference count test replace a device model for these probabilities. Standard quantum preparation and probability remain inputs. |
-| Measurable distinction | [Tests](OpticalStates/vacuumvote-check.md) and [results](OpticalStates/vacuumvote-data.csv). |
+| Proof | [Derivation](OpticalStates/blindtriple-proof.md) and boundary of validity. |
+| Simplicity | Geometry of three random shares and binary responses replaces detailed detector calibration. The source mode and phase averaging now carry more assumptions. |
+| Measurable distinction | [Tests](OpticalStates/blindtriple-check.md) and [results](OpticalStates/blindtriple-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** No claim of a universal action quantum, a mechanism selecting a single event, or evidence for additional time coordinates.
+**Current limit.** A quantum count model is assumed for the input. Detector efficiency can make the bound vacuous. The argument provides no origin of the action unit.
 
 ## Progress
 
@@ -832,8 +832,9 @@
 | [54X](OpticalStates/thirdport.md) | Can a third populated arm force a simpler channel? | For at least three independent sites, perfect reproduction of one pure single-excitation wave forces transmission mixed with replacement by that wave on the whole subspace. |
 | [54Y](OpticalStates/weakarm.md) | What can imperfect counting on one wave certify about other waves? | With three equal populated paths the chance of any wrong total on any input is bounded by nine times the reference mean squared count error. No reset or pure-output test is required. |
 | [54Z](OpticalStates/vacuumvote.md) | What does a vacuum launch tell us about every other port reading? | One full-support single-count calibration at three or more sites and the vacuum table fix every single-excitation report distribution. Keep the vacuum reports and allocate the silent part by the squared amplitudes. |
-| [55A](#from-a-wave-to-a-detector-record) | Can a measured input condition replace the single-excitation assumption? | Next |
-| [55B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [55A](OpticalStates/blindtriple.md) | Can one certify a single photon without trusting the counters? | Random equal triples of nine sites give a one-photon lower bound of one minus eighteen times a measured error score, even with unknown local responses and shared quantum memory. |
+| [55B](#from-a-wave-to-a-detector-record) | Can unobserved labels hide extra photons from this test? | Next |
+| [55C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3559,7 +3560,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 54Z.** One vacuum table and one reference count test replace a device model for these probabilities. Standard quantum preparation and probability remain inputs.
 
-**Next assignment, 55A.** Screen and test whether passive mixing and vacuum calibration can establish a one-excitation incident sector instead of assuming it. Challenge the inference with multiphoton inputs, loss, detector memory and classical waves at fixed action.
+**Seven hundred and eighth decision, 30 December 2026.** [55A](OpticalStates/blindtriple.md) replaces the assumed one-photon sector with a measurable lower bound under trusted single-mode splitting and hidden phase randomization.
+
+**Simplicity check after 55A.** Geometry of three random shares and binary responses replaces detailed detector calibration. The source mode and phase averaging now carry more assumptions.
+
+**Next assignment, 55B.** Screen whether passive mixing can remove the single-mode condition. Test arbitrary internal modes and a source with an extra invisible photon. Distinguish exact randomization from a finite list of physical controls.
 
 ## Define what light could minimize
 
@@ -5178,6 +5183,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[54Y · Counting on one wave tests the others](OpticalStates/weakarm.md)** With three equal populated paths the chance of any wrong total on any input is bounded by nine times the reference mean squared count error. No reset or pure-output test is required.
 
 **[54Z · The lamps with the source off](OpticalStates/vacuumvote.md)** One full-support single-count calibration at three or more sites and the vacuum table fix every single-excitation report distribution. Keep the vacuum reports and allocate the silent part by the squared amplitudes.
+
+**[55A · A hidden choice of three sites](OpticalStates/blindtriple.md)** Random equal triples of nine sites give a one-photon lower bound of one minus eighteen times a measured error score, even with unknown local responses and shared quantum memory.
 
 ## Decide what survives
 

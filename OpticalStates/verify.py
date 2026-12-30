@@ -517,7 +517,8 @@ def main():
                        "armexchange.py", "armexchange_plot.py",
                        "thirdport.py", "thirdport_plot.py",
                        "weakarm.py", "weakarm_plot.py",
-                       "vacuumvote.py", "vacuumvote_plot.py"):
+                       "vacuumvote.py", "vacuumvote_plot.py",
+                       "blindtriple.py", "blindtriple_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))
