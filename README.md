@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Why the third arrow matters](OpticalStates/bitcut.md) A binary record falls short by at least one launch in 256 at a test setting. Free shared randomness changes the accounting.
+**Current finding** · [The price of separated readers](OpticalStates/separatecut.md) Under the ideal assumptions, separated readers rule out every positive classical share. One decoder can achieve 1/16.
 
 [Can a surface record the answer before the question?](OpticalStates/before-the-choice.md) distinguishes a fixed source from a boundary that must accept an unknown state. One inequality decides when an earlier classical measurement can reproduce all 27 records in the two-axis experiment. [Replay Notes 49U–49Z](OpticalStates/README.md#replay).
 
@@ -464,6 +464,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [50B · What if all three dials move independently?](OpticalStates/allcuts.md) | All rotations need a stored fraction of at least 15/16. Ignoring one input in sixteen cannot attain it across three independent dials. |
 | [50C · Can a three-symbol measurement attain the optimum?](OpticalStates/trinecut.md) | Yes. The exact minimum fraction retaining a qubit is 15/16 for every independent choice of the three ideal equatorial dials taken as one family. |
 | [50D · Would one bit on the early branch work?](OpticalStates/bitcut.md) | Two symbols cannot attain the quantum optimum. The trine is minimal when all common side information is charged. |
+| [50E · Does separating the readers change the optimal quantum fraction?](OpticalStates/separatecut.md) | An unknown qubit and three separate late choices leave zero weight for purely classical storage under the ideal assumptions. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

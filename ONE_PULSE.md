@@ -2301,6 +2301,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Why the third arrow matters](OpticalStates/bitcut.md) · A bit would force the early information onto one line. One perpendicular test requires more.
 
+## 502. The price of separated readers
+
+[The price of separated readers](OpticalStates/separatecut.md) · A half turn rules out any positive classical fraction when the three choices stay separate.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

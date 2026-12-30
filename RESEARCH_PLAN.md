@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 50E.** Screen what changes if the three settings are supplied to separate readers with no communication. Test whether the conditional no-signalling requirement on the classical branch forces the quantum fraction to one. Check exact zeros and a chained family of nearby measurements.
+**Current assignment — Note 50F.** Screen a finite test of the resource gap. Find a way to close the chain with permutations and control exceptional preparations and nonzero dark rates.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 50D](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 50E](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Can a surface record the answer before the question?](OpticalStates/before-the-choice.md) distinguishes a fixed source from a boundary that must accept an unknown state. One inequality decides when an earlier classical measurement can reproduce all 27 records in the two-axis experiment. [Replay Notes 49U–49Z](OpticalStates/README.md#replay).
 
@@ -38,14 +38,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 50D |
+| Criterion | Assessment after 50E |
 |---|---|
-| Proof | [Proof](OpticalStates/bitcut-proof.md) certifies three as the minimum early alphabet at optimal retention. |
-| Simplicity | The classical branch can carry one rough direction but must have at least three possible records. |
-| Measurable distinction | [Checks](OpticalStates/bitcut-check.md) use the direct effects and independent polygon bounds. |
+| Proof | [Proof](OpticalStates/separatecut-proof.md) of zero classical-only weight with separated late choices. |
+| Simplicity | The limit constrains what crosses a time boundary in a trusted model. It supplies no propagation or action law. |
+| Measurable distinction | [Tests](OpticalStates/separatecut-check.md) of the paired probabilities and the role of marginal consistency. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The binary lower bound counts shared classical data and assumes central decoding after the choice.
+**Current limit.** The continuum proof permits exceptional origins and assumes exact zeros.
 
 ## Progress
 
@@ -682,8 +682,9 @@
 | [50B](OpticalStates/allcuts.md) | What if all three dials move independently? | All rotations need a stored fraction of at least 15/16. Ignoring one input in sixteen cannot attain it across three independent dials. |
 | [50C](OpticalStates/trinecut.md) | Can a three-symbol measurement attain the optimum? | Yes. The exact minimum fraction retaining a qubit is 15/16 for every independent choice of the three ideal equatorial dials taken as one family. |
 | [50D](OpticalStates/bitcut.md) | Would one bit on the early branch work? | Two symbols cannot attain the quantum optimum. The trine is minimal when all common side information is charged. |
-| [50E](#from-a-wave-to-a-detector-record) | Does the timing of the choice matter differently when no reader knows the others’ settings? | Next |
-| [50F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [50E](OpticalStates/separatecut.md) | Does separating the readers change the optimal quantum fraction? | An unknown qubit and three separate late choices leave zero weight for purely classical storage under the ideal assumptions. |
+| [50F](#from-a-wave-to-a-detector-record) | Can a finite collection of phase choices force more memory than one decoder needs? | Next |
+| [50G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2890,7 +2891,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 50D.** The missing direction makes the failure of a bit explicit. No arbitrary classical message dimension is needed for the optimum.
 
-**Next assignment, 50E.** Screen what changes if the three settings are supplied to separate readers with no communication. Test whether the conditional no-signalling requirement on the classical branch forces the quantum fraction to one. Check exact zeros and a chained family of nearby measurements.
+**Five hundred and eighty-second decision, 30 December 2026.** [50E](OpticalStates/separatecut.md) proves zero early classical weight using opposite forbidden inputs, a half turn and only conditional pair consistency.
+
+**Simplicity check after 50E.** A half turn and a quadratic dark rate suffice to bound classical memory. The trusted qubit still supplies that rate.
+
+**Next assignment, 50F.** Screen a finite test of the resource gap. Find a way to close the chain with permutations and control exceptional preparations and nonzero dark rates.
 
 ## Define what light could minimize
 
@@ -4257,6 +4262,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[50C · One qubit or one of three arrows](OpticalStates/trinecut.md)** For all three angle choices, a trine message suffices on the launches that do not carry a qubit. The geometric proof is uniform.
 
 **[50D · Why the third arrow matters](OpticalStates/bitcut.md)** A binary record falls short by at least one launch in 256 at a test setting. Free shared randomness changes the accounting.
+
+**[50E · The price of separated readers](OpticalStates/separatecut.md)** Under the ideal assumptions, separated readers rule out every positive classical share. One decoder can achieve 1/16.
 
 ## Decide what survives
 

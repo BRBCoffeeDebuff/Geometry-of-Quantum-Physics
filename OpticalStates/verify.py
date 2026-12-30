@@ -391,7 +391,8 @@ def main():
                        "qubitshare.py", "qubitshare_plot.py",
                        "allcuts.py", "allcuts_plot.py",
                        "trinecut.py", "trinecut_plot.py",
-                       "bitcut.py", "bitcut_plot.py"):
+                       "bitcut.py", "bitcut_plot.py",
+                       "separatecut.py", "separatecut_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))
