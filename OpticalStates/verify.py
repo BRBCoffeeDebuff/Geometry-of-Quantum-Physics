@@ -349,7 +349,8 @@ def main():
                        "collectone.py", "collectone_plot.py",
                        "pairalarm.py", "pairalarm_plot.py",
                        "manyalarm.py", "manyalarm_plot.py",
-                       "slotphase.py", "slotphase_plot.py"):
+                       "slotphase.py", "slotphase_plot.py",
+                       "onein.py", "onein_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

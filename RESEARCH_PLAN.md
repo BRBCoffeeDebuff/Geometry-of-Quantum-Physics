@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 48O.** Screen single-photon certification by coincidence measurements and loss variation. With only one exit and two yes/no detectors, try to bound how often exactly one photon entered. Keep unresolved internal states, unknown pulse lengths and higher occupations.
+**Current assignment — Note 48P.** Screen time-resolved single-port photodetection and inversion. Can retaining the arrival times separate hidden pair correlations from true single photons? Check the smallest extra time record, stability and higher sectors.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 48N](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 48O](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What must a meter remember about a light pulse?](OpticalStates/what-a-meter-remembers.md) links one minimum in time, a hidden record and the qubit that lets three paths interfere again. [Replay Notes 47U–48F](OpticalStates/README.md#replay).
 
@@ -26,14 +26,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 48N |
+| Criterion | Assessment after 48O |
 |---|---|
-| Proof | [Time masks](OpticalStates/slotphase-proof.md) give sharp guarantees for one internal state and unrestricted internal labels. |
-| Simplicity | Independent rotations separate different sets of arrival times. They cannot separate permutations of the same arrivals. |
-| Measurable distinction | [Proposed test](OpticalStates/slotphase-check.md) needs 147 starts to discriminate the two extreme triple hypotheses under the specified calibration. |
+| Proof | [Two yes/no counters](OpticalStates/onein-proof.md) bound the incident single probability even with unknown packet length and unrestricted internal labels. |
+| Simplicity | Multiphoton arrival correlations can survive a random delay that halves the mean for every input. |
+| Measurable distinction | [Trial design](OpticalStates/onein-check.md) tests an 80% input ceiling under calibrated response. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Modulation and number resolution are assumed. Hidden label dimension can matter.
+**Current limit.** Equal exit totals alone can conceal a 40 percentage point difference in incident single weight.
 
 ## Progress
 
@@ -628,8 +628,9 @@
 | [48L](OpticalStates/pairalarm.md) | Can changing a delay phase expose every hidden second photon at one output? | Three random phases match a full scan. For a single polarization in eight slots any multiple input triggers a multiple count at least 13.45% of the time. |
 | [48M](OpticalStates/manyalarm.md) | Does the three-phase mechanism extend to more than two hidden arrivals? | With one phase throughout a pulse, k+1 choices suffice to expose k photons at any duration. The best guaranteed alarm falls fourfold per additional photon. |
 | [48N](OpticalStates/slotphase.md) | Can phase changes within a pulse prevent a row of hidden photons from cancelling? | Changing the delay phase independently by time slot reveals at least one eighth of hidden triples for photons with one internal state. Correlated hidden labels can halve that rate. |
-| [48O](#from-a-wave-to-a-detector-record) | How often did exactly one photon enter? | Next |
-| [48P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [48O](OpticalStates/onein.md) | How often did exactly one photon enter? | Two yes/no counters behind a randomly phased delay bound the chance of a single photon before the delay. Treating average transmission as independent loss can falsely certify singles. |
+| [48P](#from-a-wave-to-a-detector-record) | Can timestamps reveal a hidden pair? | Next |
+| [48Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2662,7 +2663,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 48N.** The sum of time labels orders the surviving terms after ordinary orthogonalization. Hidden exchange signs explain the remaining gap.
 
-**Next assignment, 48O.** Screen single-photon certification by coincidence measurements and loss variation. With only one exit and two yes/no detectors, try to bound how often exactly one photon entered. Keep unresolved internal states, unknown pulse lengths and higher occupations.
+**Five hundred and fortieth decision, 30 December 2026.** [48O](OpticalStates/onein.md) gives a sharp normalized affine bound from two click rates and constructs indistinguishable exit totals with zero versus 40% singles.
+
+**Simplicity check after 48O.** The first two number sectors and a straight line for all higher sectors suffice. A direct splitter would be simpler with access to the input.
+
+**Next assignment, 48P.** Screen time-resolved single-port photodetection and inversion. Can retaining the arrival times separate hidden pair correlations from true single photons? Check the smallest extra time record, stability and higher sectors.
 
 ## Define what light could minimize
 
@@ -3945,6 +3950,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[48M · How three photons can evade three tests](OpticalStates/manyalarm.md)** Four settings expose a third photon with probability at least 3.125% at any length. No common-phase choice raises that uniform floor.
 
 **[48N · Changing the phase inside a pulse](OpticalStates/slotphase.md)** Three photons can hide less easily when different pieces of the pulse see independent phases. The guarantee reaches 12.5% for a single internal state and 6.25% with unrestricted labels.
+
+**[48O · When a delayed pair looks like one photon](OpticalStates/onein.md)** Two sources give identical total counts at one exit for every phase and attenuation. The input single probabilities differ by 40 percentage points.
 
 ## Decide what survives
 

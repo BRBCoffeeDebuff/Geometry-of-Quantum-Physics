@@ -2133,6 +2133,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Changing the phase inside a pulse](OpticalStates/slotphase.md) · Three photons expose a difference between sharing one internal state and allowing correlated labels. Independent phase changes improve both guarantees.
 
+## 460. When a delayed pair looks like one photon
+
+[When a delayed pair looks like one photon](OpticalStates/onein.md) · At one exit even perfect number resolution can hide the difference between two input mixtures. A sharp inequality survives.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
