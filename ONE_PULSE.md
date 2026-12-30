@@ -1605,6 +1605,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A bound without fitting the clock](OpticalStates/foldbound.md) · Near a minimum the same copy prediction can remain reliable without reconstructing a precise clock. Fixing the action alone fails.
 
+## 328. Why measure energy twice?
+
+[Why measure energy twice?](OpticalStates/foldenergy.md) · Control the energy of a waveform before and after changing its clock. Either reading can miss a concentrated pulse.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
