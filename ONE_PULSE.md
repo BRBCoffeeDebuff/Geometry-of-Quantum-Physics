@@ -2497,6 +2497,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Paying for a phase reference](OpticalStates/clockfuel.md) · The two gains both scale by the reference coherence between neighboring orders. Six consecutive levels can beat a common reading with a free reference.
 
+## 551. A clock between two waves
+
+[A clock between two waves](OpticalStates/insideclock.md) · A coherent pair at fixed total two reaches the ideal six-phase score. The same separate order distributions permit chance performance.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

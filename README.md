@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Paying for a phase reference](OpticalStates/clockfuel.md) The two gains both scale by the reference coherence between neighboring orders. Six consecutive levels can beat a common reading with a free reference.
+**Current finding** · [A clock between two waves](OpticalStates/insideclock.md) A coherent pair at fixed total two reaches the ideal six-phase score. The same separate order distributions permit chance performance.
 
 [When does a clock select a ladder of energies?](OpticalStates/what-time-selects.md) A periodic question selects efficient frequencies, even on a continuous spectrum. Two clocks with the same readings can still have different full-wave returns. A six-phase experiment tests what one earlier measurement can tell us. [Replay Notes 51L–51Z](OpticalStates/README.md#replay).
 
@@ -521,6 +521,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [51Y · Does respecting just a half-turn already constrain the detector?](OpticalStates/halfturn.md) | In the three-mode experiment the best three-symbol compression of a half-turn symmetric record has 15.85% error. Without this symmetry the best error is 11.02%. |
 | [51Z · Could one saved reading answer either detector setting?](OpticalStates/sixclock.md) | Six trusted phase inputs give 9.18% ideal error for separate readouts and at least 14.64% for any common earlier measurement. A three-corner chord proves the difference. |
 | [52A · How much reference does a conserving six-phase measurement need?](OpticalStates/clockfuel.md) | The two gains both scale by the reference coherence between neighboring orders. Six consecutive levels can beat a common reading with a free reference. |
+| [52B · Can an internal reference replace a separate phase standard?](OpticalStates/insideclock.md) | A coherent pair at fixed total two reaches the ideal six-phase score. The same separate order distributions permit chance performance. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
