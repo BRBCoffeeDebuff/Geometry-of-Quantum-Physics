@@ -2437,6 +2437,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The common clock reading](OpticalStates/clocklaw.md) · One fixed measurement of a freely evolving clock with an energy floor leaves ambiguity for almost every pair separated by a fixed delay. A Poisson integral bounds the change of the whole measured law.
 
+## 536. A cost for a late question
+
+[A cost for a late question](OpticalStates/latepair.md) · A uniformly moving pair of possible times forces errors even at an energy that suffices for perfect early discrimination. The relaxed benchmark gives about 1.66 mistakes per thousand.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
