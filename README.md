@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [What darkness tells us about a bright port](OpticalStates/darksum.md) Zero events at exact cancellation force a squared law where opposite contributions fit, assuming fixed pair interactions and arbitrarily weak probes. Strong individual paths can evade every cancellation.
+**Current finding** · [When three detectors say more than two](OpticalStates/fourports.md) Three equal outputs can extend the low-transmission law through the full range. A model that passes every two-output comparison can fail to have consistent joint records.
 
 [Can the time light spends in a device explain where it comes out?](OpticalStates/distance-and-delay.md) connects the shortest delays, the inverse squared distance rule and the failure of a surface to predict a click.
 
@@ -305,6 +305,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [45C · Can two paths determine how interference scales with strength?](OpticalStates/twosizes.md) | Two families of equal-arm mergers force linear dependence on the complex contribution, with an RMS error bound on a passive disk. |
 | [45D · Can a path test recover the response to one beam on its own?](OpticalStates/thirdbeam.md) | Two triple families force an affine squared law if the resultant suffices. Seven triples constrain the halfway statistic. |
 | [45E · Can perfect darkness replace the assumption that only the total wave matters?](OpticalStates/darksum.md) | Six paths suffice on the part of the passive domain where cancellations fit. Continuous alternatives survive outside it. |
+| [45F · Does an output splitter remove the remaining amplitude restriction?](OpticalStates/fourports.md) | Three simultaneous ports and agreement of group reports extend the weak law. Even all two-output ratios leave a loophole. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

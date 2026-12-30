@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 45E in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 45F in brief.
 
 [Can the time light spends in a device explain where it comes out?](distance-and-delay.md) connects the shortest delays, the inverse squared distance rule and the failure of a surface to predict a click.
 
@@ -754,6 +754,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## What darkness tells us about a bright port
 
 [See the calculation](darksum.md). An invisible combination cannot make an arbitrarily weak probe give a negative probability. This recovers a squared rule where we can fit the tests.
+
+## When three detectors say more than two
+
+[See the calculation](fourports.md). If two identical receivers together report twice as often as either one, they cannot both have fired. Three allow this fact to extend the weak response.
 
 ## Take stock
 

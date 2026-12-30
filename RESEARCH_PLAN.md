@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 45F.** Screen the weakest output splitting premise that extends the dark-test result to all paths. Compare an observed balanced split, uniform attenuation, no missed records and joint-event consistency. Determine which assumptions force coincidence suppression or introduce it. Try passive and multiphoton controls. Seek a shorter direct proof if the extra premise already implies the answer.
+**Current assignment — Note 45G.** Screen multiple original outputs of a lossless mixer. Determine the least extra premise needed to pass from single-port probabilities to the joint record. Compare invariance of silence, path-order tests for the joint event and local independence of unused outputs. Seek an actual countermodel with every single-port law and splitter test correct. Check whether the dark-list proof can be applied to vector-valued contributions.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 45E](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 45F](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 45E |
+| Criterion | Assessment after 45F |
 |---|---|
-| Proof | [Dark-list theorem](OpticalStates/darksum-proof.md) derives local quadratic response from nonnegative path probabilities, common rotation symmetry and perfect geometrical zeros. |
-| Simplicity | At most six paths suffice, with arbitrarily small contributions. Positive rates forbid a finite interaction with a dark triple when probes fit. |
-| Measurable distinction | [High-amplitude test](OpticalStates/darksum-check.md) compares two responses that agree on every achievable cancellation. |
+| Proof | [Splitter consistency](OpticalStates/fourports-proof.md) extends the cancellation result and forces no multiple records within one split. |
+| Simplicity | A pair of detectors can conceal a contradiction visible when three are read together. Counting a union and adding rates are different operations. |
+| Measurable distinction | [Count comparison](OpticalStates/fourports-check.md) includes dark gates, missed trials and a 10% two-photon alternative. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Strong single paths and pairs can evade all dark tests. The isolated action, joint records and measurement dynamics remain open.
+**Current limit.** Group invariance must be tested. Original ports still need a joint law. The response supplies no universal action scale.
 
 ## Progress
 
@@ -523,8 +523,9 @@
 | [45C](OpticalStates/twosizes.md) | Can two paths determine how interference scales with strength? | Two families of equal-arm mergers force linear dependence on the complex contribution, with an RMS error bound on a passive disk. |
 | [45D](OpticalStates/thirdbeam.md) | Can a path test recover the response to one beam on its own? | Two triple families force an affine squared law if the resultant suffices. Seven triples constrain the halfway statistic. |
 | [45E](OpticalStates/darksum.md) | Can perfect darkness replace the assumption that only the total wave matters? | Six paths suffice on the part of the passive domain where cancellations fit. Continuous alternatives survive outside it. |
-| [45F](#from-a-wave-to-a-detector-record) | Does an output splitter remove the remaining amplitude restriction? | Next |
-| [45G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [45F](OpticalStates/fourports.md) | Does an output splitter remove the remaining amplitude restriction? | Three simultaneous ports and agreement of group reports extend the weak law. Even all two-output ratios leave a loophole. |
+| [45G](#from-a-wave-to-a-detector-record) | Do the separate detector laws force exactly one record across the original outputs? | Next |
+| [45H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2200,7 +2201,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 45E.** A weak-probe argument replaces agreement on every possible resultant by a check on dark lists. It still requires stable pair coefficients across circuits and very weak probes.
 
-**Next assignment, 45F.** Screen the weakest output splitting premise that extends the dark-test result to all paths. Compare an observed balanced split, uniform attenuation, no missed records and joint-event consistency. Determine which assumptions force coincidence suppression or introduce it. Try passive and multiphoton controls. Seek a shorter direct proof if the extra premise already implies the answer.
+**Four hundred and fifty-third decision, 30 December 2026.** [45F](OpticalStates/fourports.md) extends the weak-event prediction by three-port consistency, derives exclusion of multiple reports within one subdivision, and rules out a two-port shortcut.
+
+**Simplicity check after 45F.** Only elementary union bounds are needed after the weak law. Consistency across detector groups is a substantial premise. One-excitation optics remains shorter for known inputs.
+
+**Next assignment, 45G.** Screen multiple original outputs of a lossless mixer. Determine the least extra premise needed to pass from single-port probabilities to the joint record. Compare invariance of silence, path-order tests for the joint event and local independence of unused outputs. Seek an actual countermodel with every single-port law and splitter test correct. Check whether the dark-list proof can be applied to vector-valued contributions.
 
 ## Define what light could minimize
 
@@ -3309,6 +3314,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[45D · Three paths and the response of one beam](OpticalStates/thirdbeam.md)** If the detector sees only the resultant, two blocking tests suffice to fix its full response. A steep continuous edge can defeat one family alone.
 
 **[45E · What darkness tells us about a bright port](OpticalStates/darksum.md)** Zero events at exact cancellation force a squared law where opposite contributions fit, assuming fixed pair interactions and arbitrarily weak probes. Strong individual paths can evade every cancellation.
+
+**[45F · When three detectors say more than two](OpticalStates/fourports.md)** Three equal outputs can extend the low-transmission law through the full range. A model that passes every two-output comparison can fail to have consistent joint records.
 
 ## Decide what survives
 

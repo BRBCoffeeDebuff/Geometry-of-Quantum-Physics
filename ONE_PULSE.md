@@ -1785,6 +1785,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [What darkness tells us about a bright port](OpticalStates/darksum.md) · An invisible combination cannot make an arbitrarily weak probe give a negative probability. This recovers a squared rule where we can fit the tests.
 
+## 373. When three detectors say more than two
+
+[When three detectors say more than two](OpticalStates/fourports.md) · If two identical receivers together report twice as often as either one, they cannot both have fired. Three allow this fact to extend the weak response.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
