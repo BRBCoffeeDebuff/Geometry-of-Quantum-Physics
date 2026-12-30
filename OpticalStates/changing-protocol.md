@@ -35,3 +35,13 @@
 14 site:arxiv.org binomially bounded functions fast Bernoulli factories exact identity Bernstein polynomials coin sequences Keane O Brien
 15 site:arxiv.org predictable quadratic variation stopping rules binomial Pólya likelihood Wald probability sequential sample expected value
 ~~~
+
+## Further screen for the tail question
+
+For the extension from bounded totals to bounded moments compare the finite Dirichlet mixture [Theorems 2, 7 and 12](https://arxiv.org/pdf/2603.21914) and [Beta and Dirichlet kernels, pp. 8–9](https://arxiv.org/pdf/2608.08597#page=8), both consulted as 2026 preprints. The unit shift relation of beta kernels is precisely the addition of a trial. Finite mixtures at fixed mass and identifiability of mixing measures differ from positivity of a possibly continuous representation of the constant with unbounded exponents. No priority claim. This extra check concerns the extension after the finite computations.
+
+~~~text
+16 site:arxiv.org fractional exponents beta mixture derivatives at zero analytic Dirichlet mixture identifiability uniform moments endpoints generalized power series integer support
+17 site:arxiv.org analytic generating function absolutely monotone Laplace transform integer exponents probability generating function positivity at zero discrete lattice support
+18 site:arxiv.org integer power beta mixtures finite support nonidentifiability bounded parameters Dirichlet kernels identifiability 2025 2026
+~~~

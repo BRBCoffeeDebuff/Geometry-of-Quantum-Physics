@@ -1681,6 +1681,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [An amount and a destination from one sweep](OpticalStates/divider.md) · Two readings of an action scale can agree only for whole units and binomial division if the total law is fixed. Centering on the measured mean can give a false positive.
 
+## 347. What conserving the mean can hide
+
+[What conserving the mean can hide](OpticalStates/changing.md) · Conserving just the average can hide fractional totals. A hard cap forces whole readings at equality but need not fix where they go.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

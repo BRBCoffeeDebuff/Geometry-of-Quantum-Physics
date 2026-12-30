@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 44F.** Screen the role of conservation of the whole sum distribution. Can fixed average total alone allow noninteger readings or nonbinomial splits even at optimal statistical speed? Try sequential allocation and positive fractional power expansions. Require finite costs and both endpoints.
+**Current assignment — Note 44G.** Screen whether the return after a phase turn, measured using the same splitter in reverse, can force a unit and its division without postulating statistical efficiency. Compare probability generating functions, root ambiguities and spin coherent states. Separate a physical phase law from a relabeling of probabilities.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 44E](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 44F](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 44E |
+| Criterion | Assessment after 44F |
 |---|---|
-| Proof | [One angular sweep](OpticalStates/divider-proof.md) fixes a unit and a binomial split if the two action scales meet and the total law stays fixed. |
-| Simplicity | A single comparison replaces separate assumptions of a count lattice and its division. The boundary geometry does not prove optimality. |
-| Measurable distinction | [Two-unit test](OpticalStates/divider-check.md) predicts 42% middle readings against zero for whole-pulse routing at 70/30. Both ideal budgets can saturate at different scales. |
+| Proof | [Changing totals](OpticalStates/changing-proof.md) allow fractional amounts despite optimal costs and fixed mean. Hard caps restore discreteness but leave the allocation open. |
+| Simplicity | A fixed histogram is stronger than average energy conservation. Check the total on every trial. |
+| Measurable distinction | [Conservation test](OpticalStates/changing-check.md) compares the frequency of total one at two settings, with a 40 percentage point change in the adaptive control. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Equality, conservation of the total law and a common physical scale require independent justification.
+**Current limit.** A passive supply and fixed total distribution still require physical justification. A limit on incoming light may not bound the meter.
 
 ## Progress
 
@@ -497,8 +497,9 @@
 | [44C](OpticalStates/arcmean.md) | Can a mean small-step miss rate determine the whole table? | A sequence of finite averaged miss rates at the minimum suffices under triangular consistency and perfect opposites. Every finite list of spacings admits a hidden distortion. |
 | [44D](OpticalStates/halfturns.md) | Can a weighted chain predict 70/30 without measuring the target? | Two shorter turns on each side suffice under angular triangles. A single randomized miss rate also controls integrated error. A table that violates the triangles evades it. |
 | [44E](OpticalStates/divider.md) | Can the same splitter geometry force a fixed amount and its destination? | Equal action scales from sensitivity and raw imbalance force whole units and binomial division when the total distribution is conserved. Centered noise fails. |
-| [44F](#from-a-wave-to-a-detector-record) | How much conservation does a splitter need? | Next |
-| [44G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [44F](OpticalStates/changing.md) | How much conservation does a splitter need? | Conserving only the mean admits dependent division and even fractional amounts at equality. Uniform bounds of every moment order force whole readings. A bounded counterexample still defeats conditional allocation. |
+| [44G](#from-a-wave-to-a-detector-record) | Can an equal return after equal wave displacements replace the optimality assumption? | Next |
+| [44H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2066,7 +2067,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 44E.** One sweep from arbitrary external readings fixes scale and allocation conditionally. A conventional number-state prediction still takes fewer steps.
 
-**Next assignment, 44F.** Screen the role of conservation of the whole sum distribution. Can fixed average total alone allow noninteger readings or nonbinomial splits even at optimal statistical speed? Try sequential allocation and positive fractional power expansions. Require finite costs and both endpoints.
+**Four hundred and twenty-seventh decision, 30 December 2026.** [44F](OpticalStates/changing.md) separates the assumptions for whole amounts and for correct division and checks a rare-event counterexample.
+
+**Simplicity check after 44F.** Whole readings and correct division need separate arguments. Conservation of the complete distribution remains a simpler sufficient premise.
+
+**Next assignment, 44G.** Screen whether the return after a phase turn, measured using the same splitter in reverse, can force a unit and its division without postulating statistical efficiency. Compare probability generating functions, root ambiguities and spin coherent states. Separate a physical phase law from a relabeling of probabilities.
 
 ## Define what light could minimize
 
@@ -3123,6 +3128,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[44D · Two midpoint comparisons predict one unmeasured rate](OpticalStates/halfturns.md)** Measure two shorter turns and predict a 70% match under angular triangles. A randomized score can miss a distortion when this geometric assumption fails.
 
 **[44E · An amount and a destination from one sweep](OpticalStates/divider.md)** If two scales agree and a splitter preserves the total distribution, whole amounts and binomial shares follow together. Neither the equality nor the physical value of the unit is established.
+
+**[44F · What conserving the mean can hide](OpticalStates/changing.md)** A bounded stopping rule hides the wrong allocation. Rare, very large totals can even hide fractional readings at the geometric minimum.
 
 ## Decide what survives
 

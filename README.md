@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [An amount and a destination from one sweep](OpticalStates/divider.md) If two scales agree and a splitter preserves the total distribution, whole amounts and binomial shares follow together. Neither the equality nor the physical value of the unit is established.
+**Current finding** · [What conserving the mean can hide](OpticalStates/changing.md) A bounded stopping rule hides the wrong allocation. Rare, very large totals can even hide fractional readings at the geometric minimum.
 
 [How much geometry does a 70/30 prediction need?](OpticalStates/winding-and-selection.md) connects phase winding, the two sides of a state sphere and the fourth setting that exposes a false probability law.
 
@@ -273,6 +273,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [44C · Can a mean small-step miss rate determine the whole table?](OpticalStates/arcmean.md) | A sequence of finite averaged miss rates at the minimum suffices under triangular consistency and perfect opposites. Every finite list of spacings admits a hidden distortion. |
 | [44D · Can a weighted chain predict 70/30 without measuring the target?](OpticalStates/halfturns.md) | Two shorter turns on each side suffice under angular triangles. A single randomized miss rate also controls integrated error. A table that violates the triangles evades it. |
 | [44E · Can the same splitter geometry force a fixed amount and its destination?](OpticalStates/divider.md) | Equal action scales from sensitivity and raw imbalance force whole units and binomial division when the total distribution is conserved. Centered noise fails. |
+| [44F · How much conservation does a splitter need?](OpticalStates/changing.md) | Conserving only the mean admits dependent division and even fractional amounts at equality. Uniform bounds of every moment order force whole readings. A bounded counterexample still defeats conditional allocation. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
