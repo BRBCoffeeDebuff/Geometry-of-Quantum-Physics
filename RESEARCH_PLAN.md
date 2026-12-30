@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 44X.** Minimize the duration by which the entire impulse must have left. Screen sharp Bernstein inequalities, bounded frequency discrimination and quantum clock speed limits. Determine the shortest aperture for two perfect outputs and what it forces at intermediate frequencies. Compare calibrated leakage and excess duration. Distinguish a deadline from a phase derivative.
+**Current assignment — Note 44Y.** Screen repeated cyclic routing of a frequency comb among N orthogonal outputs with a causal passive finite-measure response. Let all endpoint phases be free. Does a minimum duration force a discrete Fourier response and do small duration errors preserve the powers exactly? Compare a finite comb to an infinite one.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 44W](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 44X](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 44W |
+| Criterion | Assessment after 44X |
 |---|---|
-| Proof | [Continuous-time optimum](OpticalStates/lineclock-proof.md) gives inverse squared frequency weights and a certified counterexample to universal equal spacing. |
-| Simplicity | A single resonance achieves the two-frequency group delay minimum with a long tail. A common front delay is a separate calibration. |
-| Measurable distinction | [Held-out frequency](OpticalStates/lineclock-check.md) gives 90% versus 85.36% for two ordinary wave circuits. |
+| Proof | [Deadline theorem](OpticalStates/lastwave-proof.md) gives the power curve and both delays for perfect orthogonal transmission at minimum span. |
+| Simplicity | A hard duration limit selects two paths. A weak late tail can defeat an intermediate prediction. |
+| Measurable distinction | [Test](OpticalStates/lastwave-check.md) separates the two timing objectives at one held-out frequency. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A minimum group delay can have an infinite last arrival. It is not a photon trajectory or a universal time optimization.
+**Current limit.** Circuit design explains these curves. An energy threshold for the last arrival is insufficient.
 
 ## Progress
 
@@ -515,8 +515,9 @@
 | [44U](OpticalStates/twodelays.md) | Can two measured delays determine the entire fringe? | Yes at the minimum for orthogonal endpoints in a passive delay network. An exact residual controls integrated power error, with a narrow resonance refuting uniform stability. |
 | [44V](OpticalStates/fastring.md) | Does the fastest many-port device choose its own equal spacing? | Yes for a passive network with one common delay step and equal prices. At fixed uneven settings the optimum powers obey a normalized inverse squared chord rule. |
 | [44W](OpticalStates/lineclock.md) | Does the chord law survive without a shared clock step? | The line replaces the circle. Inverse squared frequency differences determine the powers. A certified four-point example rules out equal spacing as a universal minimum. |
-| [44X](#from-a-wave-to-a-detector-record) | Does the fastest complete exit select the same fringe? | Next |
-| [44Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [44X](OpticalStates/lastwave.md) | Does the fastest complete exit select the same fringe? | At the shortest span, a passive sorter must use the two-path fringe. Small integrated squared tails alone fail to protect that prediction. |
+| [44Y](#from-a-wave-to-a-detector-record) | How long does it take to sort a whole frequency comb? | Next |
+| [44Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2158,7 +2159,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 44W.** The straight-line distance law avoids a built-in period. Even the best response changes when the physical meaning of shortest time changes.
 
-**Next assignment, 44X.** Minimize the duration by which the entire impulse must have left. Screen sharp Bernstein inequalities, bounded frequency discrimination and quantum clock speed limits. Determine the shortest aperture for two perfect outputs and what it forces at intermediate frequencies. Compare calibrated leakage and excess duration. Distinguish a deadline from a phase derivative.
+**Four hundred and forty-fifth decision, 30 December 2026.** [44X](OpticalStates/lastwave.md) derives a sharp deadline test including slack and losses, and refutes a guarantee based only on squared tail amplitude.
+
+**Simplicity check after 44X.** An angular speed bound explains a sharp two-path fringe. A hard deadline is a different premise from minimizing group delay.
+
+**Next assignment, 44Y.** Screen repeated cyclic routing of a frequency comb among N orthogonal outputs with a causal passive finite-measure response. Let all endpoint phases be free. Does a minimum duration force a discrete Fourier response and do small duration errors preserve the powers exactly? Compare a finite comb to an infinite one.
 
 ## Define what light could minimize
 
@@ -3251,6 +3256,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[44V · The fastest frequency sorter](OpticalStates/fastring.md)** A shortest-delay design fixes all output powers from the distances to its operating points. With three freely chosen settings the marks form a regular triangle.
 
 **[44W · Remove the tick of the clock](OpticalStates/lineclock.md)** The inverse-square formula survives on a frequency line, while universal equal spacing fails. A resonator wins the group-delay contest and has no finite last exit.
+
+**[44X · The shortest complete exit](OpticalStates/lastwave.md)** At the earliest possible final exit the whole power curve is fixed. Even a very faint long echo can defeat the prediction at one tone.
 
 ## Decide what survives
 

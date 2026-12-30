@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Remove the tick of the clock](OpticalStates/lineclock.md) The inverse-square formula survives on a frequency line, while universal equal spacing fails. A resonator wins the group-delay contest and has no finite last exit.
+**Current finding** · [The shortest complete exit](OpticalStates/lastwave.md) At the earliest possible final exit the whole power curve is fixed. Even a very faint long echo can defeat the prediction at one tone.
 
 [What would a geometric detector have to remember?](OpticalStates/clock-and-information.md) connects the light clock, the minimum classical record and a cheaper explanation that fails at 60°. [Replay all nine studies](OpticalStates/README.md#replay).
 
@@ -295,6 +295,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [44U · Can two measured delays determine the entire fringe?](OpticalStates/twodelays.md) | Yes at the minimum for orthogonal endpoints in a passive delay network. An exact residual controls integrated power error, with a narrow resonance refuting uniform stability. |
 | [44V · Does the fastest many-port device choose its own equal spacing?](OpticalStates/fastring.md) | Yes for a passive network with one common delay step and equal prices. At fixed uneven settings the optimum powers obey a normalized inverse squared chord rule. |
 | [44W · Does the chord law survive without a shared clock step?](OpticalStates/lineclock.md) | The line replaces the circle. Inverse squared frequency differences determine the powers. A certified four-point example rules out equal spacing as a universal minimum. |
+| [44X · Does the fastest complete exit select the same fringe?](OpticalStates/lastwave.md) | At the shortest span, a passive sorter must use the two-path fringe. Small integrated squared tails alone fail to protect that prediction. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

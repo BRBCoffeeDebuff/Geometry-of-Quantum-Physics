@@ -1753,6 +1753,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Remove the tick of the clock](OpticalStates/lineclock.md) · A resonator has a smaller summed group delay than two direct paths, although it continues releasing stored energy indefinitely.
 
+## 365. The shortest complete exit
+
+[The shortest complete exit](OpticalStates/lastwave.md) · The last part of the pulse matters. It can carry a large phase effect at one frequency even when it appears very faint.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
