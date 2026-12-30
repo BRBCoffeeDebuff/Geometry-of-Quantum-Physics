@@ -1773,6 +1773,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Random tilts expose hidden oscillations](OpticalStates/tilts.md) · Two pairs can tilt in many ways while their arrows still add to one. Randomize the tilts and count twice independently to check for hidden phase responses.
 
+## 370. Two paths test both angle and strength
+
+[Two paths test both angle and strength](OpticalStates/twosizes.md) · Keep the arrows the same length while turning them, then keep them aligned while dimming them. Both tests matter.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 45C.** Screen coherent addition of two equal weak arms as a substitute for four-path replacement. Vary their common size as well as their opposite phase shifts. Can endpoint consistency force both the first harmonic and its amplitude scaling without assuming the detector sees a squared wave? Derive a finite error budget or show a counterexample.
+**Current assignment — Note 45D.** Screen the isolated event probability. For calibrated complex contributions with total absolute amplitude at most one, assume the chosen record depends only on their sum, with no absolute phase and no postselection. Test whether third differences on a perpendicular cancelling pair plus one path, and on three equal aligned paths, suffice to recover the entire squared law. Derive a uniform noisy bound or find the missing premise.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 45B](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 45C](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 45B |
+| Criterion | Assessment after 45C |
 |---|---|
-| Proof | [Variable tilts](OpticalStates/tilts-proof.md) give a sharp mean-square bound controlling every harmonic except the first. |
-| Simplicity | Two independent batches estimate a squared discrepancy without the detector variance. A finite tilt menu can fail. |
-| Measurable distinction | [Paired counts](OpticalStates/tilts-check.md) give a conservative 1,372,672-launch design to distinguish RMS discrepancies .01 and .10. |
+| Proof | [Two merger families](OpticalStates/twosizes-proof.md) determine the interaction with a reference on a bounded disk. |
+| Simplicity | Linearity follows on the accessible disk by a phase projection and two strength comparisons. Raw rates involve further information. |
+| Measurable distinction | [Held-out collinear test](OpticalStates/twosizes-check.md) separates two calibrated event tables. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** No pointwise guarantee follows from an RMS bound. A calibrated response to changes in strength is still missing.
+**Current limit.** The measured contrast subtracts the probability of the beam on its own. The result cannot yet recover that term.
 
 ## Progress
 
@@ -520,8 +520,9 @@
 | [44Z](OpticalStates/fewteeth.md) | How many imperfect tones suffice to infer the middle reading? | With a three-quarter-period deadline, 24 tests at 99.999% bound the halfway error below .89 percentage points. Calibration dominates the trial cost. |
 | [45A](OpticalStates/fourcopies.md) | Does the same time bound hold for a detector click? | Path blocking permits any integer harmonic. One ideal four-arm substitution selects the first but has no uniform tolerance guarantee. |
 | [45B](OpticalStates/tilts.md) | Can variable tilts give the replacement test a usable tolerance? | Yes for mean-square error with continuous random tilts. The worst extra harmonic is the fourth. Every finite menu can fail. |
-| [45C](#from-a-wave-to-a-detector-record) | Can two paths determine how interference scales with strength? | Next |
-| [45D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [45C](OpticalStates/twosizes.md) | Can two paths determine how interference scales with strength? | Two families of equal-arm mergers force linear dependence on the complex contribution, with an RMS error bound on a passive disk. |
+| [45D](#from-a-wave-to-a-detector-record) | Can a path test recover the response to one beam on its own? | Next |
+| [45E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2185,7 +2186,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 45B.** Random tilts replace a cutoff assumption with strong angle control and repeated launches. The experiment determines a waveform property and leaves the record mechanism open.
 
-**Next assignment, 45C.** Screen coherent addition of two equal weak arms as a substitute for four-path replacement. Vary their common size as well as their opposite phase shifts. Can endpoint consistency force both the first harmonic and its amplitude scaling without assuming the detector sees a squared wave? Derive a finite error budget or show a counterexample.
+**Four hundred and fiftieth decision, 30 December 2026.** [45C](OpticalStates/twosizes.md) reduces a full equal-length addition premise to fixed-radius mergers and aligned doublings, and breaks each separately.
+
+**Simplicity check after 45C.** Two paths plus a reference suffice. The result relocates the problem to what makes paths interchangeable and the probability of a single isolated beam.
+
+**Next assignment, 45D.** Screen the isolated event probability. For calibrated complex contributions with total absolute amplitude at most one, assume the chosen record depends only on their sum, with no absolute phase and no postselection. Test whether third differences on a perpendicular cancelling pair plus one path, and on three equal aligned paths, suffice to recover the entire squared law. Derive a uniform noisy bound or find the missing premise.
 
 ## Define what light could minimize
 
@@ -3288,6 +3293,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[45A · A path test and a phase test](OpticalStates/fourcopies.md)** A threefold phase response passes every path-blocking contrast. An ideal four-arm replacement excludes it, yet very high multiples can pass approximately.
 
 **[45B · Random tilts expose hidden oscillations](OpticalStates/tilts.md)** Continuous random choices protect average interference against arbitrarily high harmonics. Independent repeats avoid a false discrepancy from detection noise.
+
+**[45C · Two paths test both angle and strength](OpticalStates/twosizes.md)** Two merger checks force a signed projection for the interaction with a reference. A five-turn rule passes every fixed-radius check but fails aligned doubling.
 
 ## Decide what survives
 
