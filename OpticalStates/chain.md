@@ -1,6 +1,6 @@
 # What the clock explains and what the detector adds
 
-[How much of a quantum state can a surface reveal?](from-silence.md) · [Where the geometry of a light pulse works and where it breaks](square-and-record.md) · [What can two counters learn from a wave?](local-light.md) · [Short guide through 46Q](one-signal.md) · [Project index](../README.md) · [The distance picture](route.md) · [Proofs, data and code](README.md) · [Live research plan](../RESEARCH_PLAN.md)
+[What can returning light tell us about the inside of a detector?](inside-the-meter.md) · [How much of a quantum state can a surface reveal?](from-silence.md) · [Where the geometry of a light pulse works and where it breaks](square-and-record.md) · [What can two counters learn from a wave?](local-light.md) · [Short guide through 46Q](one-signal.md) · [Project index](../README.md) · [The distance picture](route.md) · [Proofs, data and code](README.md) · [Live research plan](../RESEARCH_PLAN.md)
 
 **We have a geometric comparison of light signals and a conditional reconstruction of optical quantum mechanics. We still lack a physical explanation of why one detector takes one fixed amount of action.** Follow one pulse from its wave shape to a pair of receivers.
 
@@ -581,6 +581,10 @@ Imagine that we know the mean energy of every ordinary coherent wave. [Two sharp
 For a single sharp oscillator we can recover the usual ladder by requiring finite variance on one phase-randomized coherent pulse of positive brightness, together with the mean calibration on all waves. Another way is to require the whole energy law to be invariant under a phase turn of any input. Neither route tells us how many joules correspond to one step. The calibration still supplies that number. A sharp measurement on a complicated receiver need not act like a sharp measurement on its input.
 
 There is also a [split-meter argument](split.md) for sharp and noisy receivers in the reconstructed optical theory. [Reading again on a fresh meter](again.md) helps exclude some random payments. A [retimed pulse with all the harmonics](harmonics.md) checks one common step across a finite band after additional calibrations. The exact clock shape is unnecessary and equal shares give a more sensitive test of the weakest color.
+
+## A minimum that constrains storage
+
+The [two shortest arcs](during.md) concern waves obtained by starting a local phase perturbation at different times. Under ideal calibrated tests the shared budget leaves no room for a detour. A pulse can still visit another receiver briefly while passing any fixed positive tolerance. The [nine-study comparison](inside-the-meter.md) separates the optical method from an actual calorimeter and from the minimum for the original time signal.
 
 ## Where the chain breaks
 

@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Where was the energy while the clock was running?](OpticalStates/during.md) The two shortest arcs use up the phase budget even when the storage device moves. Finite precision only constrains a time average. A complete brief excursion can hide.
 
+[What can returning light tell us about the inside of a detector?](OpticalStates/inside-the-meter.md) Two shortest arcs constrain where energy was held, even during motion. A complete brief exchange can still escape a finite-precision test. [Replay Notes 46I–46Q](OpticalStates/README.md#replay).
+
 [How much of a quantum state can a surface reveal?](OpticalStates/from-silence.md) A dim reference can separate pure states from arbitrary mixtures under quantum assumptions. The [finite phase test](OpticalStates/eightphases.md) shows what a few settings miss. [Replay Notes 46A–46H](OpticalStates/README.md#replay).
 
 [Where the geometry of a light pulse works and where it breaks](OpticalStates/square-and-record.md) connects the monitor sensitivity to the minimum for light over time. Three matches show why this distance cannot describe every preparation. [Replay Notes 45R–45Z](OpticalStates/README.md#replay).
