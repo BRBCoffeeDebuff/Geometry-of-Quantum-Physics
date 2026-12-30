@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [The display is right. Can we put the source back together?](OpticalStates/sumchannel.md) Correct totals and perfect pair contrast can hide zero return. A test with an outside reference gives a sharp leading cost for protecting the complete measurement.
+**Current finding** · [When the longer interval is easier to erase](OpticalStates/sumloop.md) With two leaks the largest recoverable fringe depends on the fraction of the leakage between two times. The longest interval can be easier to erase.
 
 [When can a wave give a definite answer?](OpticalStates/when-a-wave-decides.md) links thermal light, a noisy dial and a test of where an apparent quantum of action comes from. [Replay Notes 47K–47T](OpticalStates/README.md#replay).
 
@@ -397,6 +397,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [48A · Can a single long wave read a sum spread across many different times?](OpticalStates/sumwave.md) | A tapered packet and a uniform momentum circle attain the minimum excitation density. Exact calibration and unbounded label range remain assumptions. |
 | [48B · Does recording just a sum preserve interference between equal totals?](OpticalStates/quietsum.md) | A discarded beam can reveal the schedule. Hiding it at high visibility has an additional cost proportional to the number of possible arrival times. |
 | [48C · Can the same meter preserve an arbitrary superposition inside each total?](OpticalStates/sumchannel.md) | A hidden record and an unnoticed phase can each spoil the source. A reference-sensitive test gives a sharp cost for preserving every input. |
+| [48D · Does keeping the sum in one oscillator remove the cost of erasing time?](OpticalStates/sumloop.md) | It can, if sealed. Where light escapes determines which histories remain distinguishable even with unlimited preparation. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

@@ -2089,6 +2089,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The display is right. Can we put the source back together?](OpticalStates/sumchannel.md) · A hidden record or a phase flip can ruin a correct reading. Check both the source and the meter.
 
+## 449. When the longer interval is easier to erase
+
+[When the longer interval is easier to erase](OpticalStates/sumloop.md) · The relative locations of two kicks in accumulated loss set the timing record that a correction cannot undo.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
