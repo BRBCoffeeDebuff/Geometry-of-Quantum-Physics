@@ -2569,6 +2569,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Five turns to check an interval](OpticalStates/clockwindow.md) · Logan’s theorem makes five common turns necessary and sufficient for a full-contrast nonpositive response outside a total-order half-width of 0.1.
 
+## 569. A one-turn clock can work
+
+[A one-turn clock can work](OpticalStates/shortclock.md) · A continuous antenna window makes one turn informative with more trials. A sign reversal variant loses most of its power.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

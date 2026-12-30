@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 52T.** Screen shorter clocks with smaller contrast or a positive tolerated response outside the interval. Price them in trials.
+**Current assignment — Note 52U.** Screen separate relative and common checks for a lower trial cost. Keep calibration and finite-power failures explicit.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 52S](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 52T](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Can a shortest turn decide how much light a detector gets?](OpticalStates/what-a-turn-pays.md) A minimum on a time boundary selects the usual wave in a calibrated model. Two receivers then take equally short turns and produce opposite energy patterns with identical phase reports. [Replay Notes 52A–52N](OpticalStates/README.md#replay).
 
@@ -48,14 +48,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 52S |
+| Criterion | Assessment after 52T |
 |---|---|
-| Proof | [Derivation](OpticalStates/clockwindow-proof.md) and boundary of validity. |
-| Simplicity | A sine distribution samples the external clock. Its sign constrains a whole interval. |
-| Measurable distinction | [Tests](OpticalStates/clockwindow-check.md) and [results](OpticalStates/clockwindow-data.csv). |
+| Proof | [Derivation](OpticalStates/shortclock-proof.md) and boundary of validity. |
+| Simplicity | Ordinary window design explains the response. The five-turn limit depended on full strength and zero positive leakage. |
+| Measurable distinction | [Tests](OpticalStates/shortclock-check.md) and [results](OpticalStates/shortclock-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Any bounded clock can be fooled about an exact point mass by a sufficiently small change of total order.
+**Current limit.** The optimal absolute response differs from the best bound on positive leakage alone.
 
 ## Progress
 
@@ -759,8 +759,9 @@
 | [52Q](OpticalStates/blankscan.md) | Can the experiment check its own empty path? | Using one continuous phase twice in the same direction restores the sharp pair bound. Any fixed finite menu admits near imitations. |
 | [52R](OpticalStates/spinread.md) | Can relative rotations identify the pair without an absolute clock? | A weighted random splitter gives an exact relative population from one mean bit. The maximal linear score coefficient is two thirds. |
 | [52S](OpticalStates/clockwindow.md) | How much common phase checks a total interval? | Logan’s theorem makes five common turns necessary and sufficient for a full-contrast nonpositive response outside a total-order half-width of 0.1. |
-| [52T](#from-a-wave-to-a-detector-record) | What changes when extra launches can replace long turns? | Next |
-| [52U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [52T](OpticalStates/shortclock.md) | How far can one shorten the common rotation? | A continuous antenna window makes one turn informative with more trials. A sign reversal variant loses most of its power. |
+| [52U](#from-a-wave-to-a-detector-record) | Can a dark control reduce the price of a short clock? | Next |
+| [52V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3243,7 +3244,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 52S.** A sine distribution samples the external clock. Its sign constrains a whole interval.
 
-**Next assignment, 52T.** Screen shorter clocks with smaller contrast or a positive tolerated response outside the interval. Price them in trials.
+**Six hundred and forty-ninth decision, 30 December 2026.** [52T](OpticalStates/shortclock.md) bounds the short-duration contrast and records a failed subtraction test.
+
+**Simplicity check after 52T.** Ordinary window design explains the response. The five-turn limit depended on full strength and zero positive leakage.
+
+**Next assignment, 52U.** Screen separate relative and common checks for a lower trial cost. Keep calibration and finite-power failures explicit.
 
 ## Define what light could minimize
 
@@ -4744,6 +4749,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[52R · Reading a relative pair](OpticalStates/spinread.md)** A weighted random splitter gives an exact relative population from one mean bit. The maximal linear score coefficient is two thirds.
 
 **[52S · Five turns to check an interval](OpticalStates/clockwindow.md)** Logan’s theorem makes five common turns necessary and sufficient for a full-contrast nonpositive response outside a total-order half-width of 0.1.
+
+**[52T · A one-turn clock can work](OpticalStates/shortclock.md)** A continuous antenna window makes one turn informative with more trials. A sign reversal variant loses most of its power.
 
 ## Decide what survives
 
