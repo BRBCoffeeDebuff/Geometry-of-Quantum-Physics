@@ -2645,6 +2645,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The price of a pinned switch](OpticalStates/cheaploop.md) · A single endpoint permits a vanishing surface price for any fixed redirection below unity. A finite speed limit restores a lower bound governed asymptotically by the turning angle.
 
+## 588. One rise and one fall
+
+[One rise and one fall](OpticalStates/onehump.md) · Under one speed budget the redirected intensity is unique and monotone on each half. At half speed and half transfer the optimum lies between .079675 and .079831.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
