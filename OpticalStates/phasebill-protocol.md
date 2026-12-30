@@ -41,3 +41,6 @@ For [43O](phasepair-proof.md) compare an explicitly controlled phase register wi
 20 site:arxiv.org homometric probability distributions characteristic function one-dimensional phase retrieval autocorrelation flipping polynomial roots
 21 site:arxiv.org Fourier phase retrieval convolution with reflected factor ambiguity discrete one dimensional signals Beinert Plonka
 ~~~
+## Additional analytic target before propagation
+
+Also test whether three equally spaced controls attain the maximum discrimination available to a meter that may keep an auxiliary state but must discard the system after **one** controlled preparation at a fixed strength. Compare two arbitrary angular choices and try to saturate the bound. This is a secondary analysis of the same pair, motivated by grouping the Fourier residues. It does not change the primary design.
