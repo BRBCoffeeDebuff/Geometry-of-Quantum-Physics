@@ -1573,6 +1573,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Multiply the pulse profiles](OpticalStates/mixedprobe.md) · The mixed disturbance costs the least squared slope of a filling of the product. A single nonzero overlap with zero limiting coefficient then rules out an entire family of hidden couplings.
 
+## 320. Two separated readings reveal a coupling
+
+[Two separated readings reveal a coupling](OpticalStates/separated.md) · Two signals can lack linear correlation but have correlated squares. The same number governs a change of order when the probes overlap.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

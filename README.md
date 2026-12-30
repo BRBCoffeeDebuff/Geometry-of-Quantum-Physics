@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Multiply the pulse profiles](OpticalStates/mixedprobe.md) One mixed response per pair controls all profiles under the energy and locality assumptions. The exact zero test requires a limit.
+**Current finding** · [Two separated readings reveal a coupling](OpticalStates/separated.md) The mixed coefficient can be read from two disjoint intervals with positive weights. A conventional spin model gives .00827 excess in a normalized fourth moment.
 
 [What can an empty channel tell us about the geometry of light?](OpticalStates/field-and-echo.md) explains how one geometric minimum can describe action and vacuum fluctuations, and why similar boundary costs can hide different physical responses.
 
@@ -240,6 +240,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [43B · Does an energy budget force the free current?](OpticalStates/meanpower.md) | Yes for one local field on a positive-energy vacuum, given the inequality on all superpositions up to two insertions. Absolute gain remains free. |
 | [43C · Does one power limit force independent polarizations?](OpticalStates/twodrives.md) | No. Spin currents match the energy limit, all fixed directions and all second moments. The order of two drives distinguishes them. |
 | [43D · Can one mixed probe certify joint Gaussian behavior?](OpticalStates/mixedprobe.md) | One exact weak-response coefficient per pair suffices under the line hypotheses. The shape is the harmonic cost of the product. A finite angle can hide coupling. |
+| [43E · Can separated readings reveal order dependence?](OpticalStates/separated.md) | Yes. With positive weights the connected correlation between squares measures the mixed coefficient. Its size can be very small. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

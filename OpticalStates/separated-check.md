@@ -1,0 +1,22 @@
+# 43E · Independent calculation with occupied orbitals
+
+[Design](separated-protocol.md) · [Proof](separated-proof.md) · [Solver](separated.py) · [Plot](separated_plot.py) · [Replay](README.md#replay)
+
+## What was compared
+
+On the ring of [43C](twodrives-proof.md) set $f(t)=(1+\cos(\pi t/.65))/2$ on $|t|\le.65$, zero elsewhere and periodically extend. Center $g$ at 1.65, or 2.2 held out. Odd variants multiply the centered profile by the corresponding sine. The piecewise smooth profiles have finite harmonic cost and disjoint supports. Smooth approximation inside disjoint neighborhoods gives the same limit in the kernel and second moments. For spin currents the coefficient $b=\sin^2(\theta)/(8\pi)$ at relative angle $\theta$. Pull (1) back by $x=\tan(t/2)$, cutting the circle outside the two supports. The four derivatives cancel the half-angle cosines, replacing each difference by $2\sin((t-u)/2)$. This compactification is valid for the conventional example. The main theorem concerns the line.
+
+For an independent check let $F$ be multiplication by the first pulse in the Fourier basis. Let $A=F_{+-}$ cross from occupied to empty levels, $D=F_{++}A-AF_{--}$, and use $B,E$ for the second pulse. The state obtained by applying a centered current twice to the sea has a vacuum part, a one-pair part with orbital matrix $D$ and spin matrix $T_a^2$, and a two-pair part formed by antisymmetrizing two copies of $A\otimes T_a$. This follows by moving annihilators through one raised pair. For $H=A^\dagger B$, the two-pair inner product is twice the difference of the squared trace and trace of the square of $H\otimes T_aT_b$. The squared trace cancels the two cross contractions. The result before normalization is
+$$
+ \mathrm{tr}(D^\dagger E)/8-\cos(2\theta)\mathrm{tr}(H^2)/4 ,
+$$
+using $\mathrm{tr}((T_aT_b)^2)=\cos(2\theta)/8$. The variances are $\mathrm{tr}(A^\dagger A)/2$ and its counterpart. No four-point kernel is used in this orbital computation.
+
+* [Cases](separated-data.csv) at depth 384 and quadrature order 48 agree to $5.9\times10^{-12}$ or better, target $10^{-4}$. For the kernel calculation the reference variances use 8192 harmonics of the explicitly integrated profiles. The tilted control halves the excess. The parallel control leaves only the Gaussian correlation. The two odd cases are positive, which the [counterexample in §5](separated-proof.md) shows is not guaranteed with two signed weights.
+* [Cutoff and quadrature](separated-resolution.csv) vary independently. The reported discrepancy against the limiting kernel can include both errors. [An extra lower edge](separated-control.csv) doubles the individual variances and the unnormalized connected moment, halving the normalized signal. [Separation scan](separated-distance.csv) is deterministic. No random seed or trial counts apply to the integrations.
+
+## A conservative design, probably impractical here
+
+Assume a joint projective measurement of the two weighted spin currents on each independently reset sea. This would require two calibrated linear meters addressing disjoint segments before dispersion mixes them. Record the two signed readings including zeros. Use reference ensembles to center and normalize both and measure cross-talk. Take the primary orthogonal setting alone. Compare the sample mean of $S^2T^2$ to $1+.00827024062/2$, assigning an excess to the spin case. Additive independent waves with Gaussian noise and independent quantum currents both give 1. The normalized one-axis marginals are standard normal under both hypotheses. Cauchy–Schwarz bounds the second moment of the product of squares by 105 using eighth moments, even when dependent.
+
+With a hard absolute systematic error of 5% of the contrast on the final mean, known variance at most 105 and independent samples, Cantelli's inequality gives **750,521,565** shots sufficient for either one-sided error below .01. This is a conservative sufficient bound, no claim of necessity. [Sensitivity to bias](separated-sampling.csv) uses no other rejection tests. A stochastic meter needs its own variance ceiling and a failure allocation for calibration. Gain drift, non-Gaussian receiver noise, finite bandwidth and leakage between windows can exceed the contrast. Ordinary instantaneous intensity counters would measure a different statistic. The [74-trial comparison](twodrives-check.md) is more attractive if the four coherent operations are available. Neither design tests all possible conventional models.

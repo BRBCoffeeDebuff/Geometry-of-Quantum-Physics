@@ -209,7 +209,8 @@ def main():
                        "halfalgebra.py", "halfalgebra_plot.py",
                        "meanpower.py", "meanpower_plot.py",
                        "twodrives.py", "twodrives_plot.py",
-                       "mixedprobe.py", "mixedprobe_plot.py"):
+                       "mixedprobe.py", "mixedprobe_plot.py",
+                       "separated.py", "separated_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))
