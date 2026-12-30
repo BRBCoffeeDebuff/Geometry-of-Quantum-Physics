@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 44V.** Screen multiport perfect routing at freely chosen frequencies. Does minimizing total group delay force equal phase spacings and the discrete Fourier interferometer together? Compare matrix interpolation, lossless filter banks, multiport phase estimation and equilibrium of points on a circle. Audit stability and uneven controls.
+**Current assignment — Note 44W.** Remove the common delay step. Screen continuous-time passive transfer functions, two perfect frequencies, group-delay interpolation and frequency sorting. Test whether the minimum and the inverse squared distance law survive, and what happens to the circle and spacing on a fixed bandwidth. Compare a fixed time of flight, arbitrary memory and finite control speed.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 44U](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 44V](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 44U |
+| Criterion | Assessment after 44V |
 |---|---|
-| Proof | [Exact timing budget](OpticalStates/twodelays-proof.md) recovers a two-path response from the shortest sum of group delays at orthogonal outputs. |
-| Simplicity | A two-setting clock comparison gives an inverse result for a family of circuits. Quantum predictions for a known two-path device still need fewer premises. |
-| Measurable distinction | [Power test](OpticalStates/twodelays-check.md) checks an integrated consequence with leakage and a calibrated time reference. |
+| Proof | [Frequency sorter](OpticalStates/fastring-proof.md) derives equal phase spacings and all powers at minimum summed delay. Irregular fixed settings obey a related distance rule. |
+| Simplicity | One circle predicts the relative strengths across many ports. It does not choose a random winner or supply the readout law. |
+| Measurable distinction | [Three-port test](OpticalStates/fastring-check.md) checks the first Fourier component of all launches given independent delay and routing calibration. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The time minimum is a design premise. The integral controls average error but fails to predict every individual frequency at finite slack.
+**Current limit.** Equal delay steps create the circle. Physical delay, measured response and the numerical weight assigned to each setting are distinct premises.
 
 ## Progress
 
@@ -513,8 +513,9 @@
 | [44S](OpticalStates/freerim.md) | Can the same least-action surface choose the binary response? | No. Fixing the true rates near 0° and 180° leaves the scalar minimum free to give 60.13% at 60°, where a qubit gives 75%. |
 | [44T](OpticalStates/passdial.md) | Can a passive phase response replace the unit-arrow assumption? | Only with a reference readout. Bounded analytic transmission and the local contrast cap force one pass. Direct output intensities of a passive network can fail. |
 | [44U](OpticalStates/twodelays.md) | Can two measured delays determine the entire fringe? | Yes at the minimum for orthogonal endpoints in a passive delay network. An exact residual controls integrated power error, with a narrow resonance refuting uniform stability. |
-| [44V](#from-a-wave-to-a-detector-record) | Does the fastest many-port device choose its own equal spacing? | Next |
-| [44W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [44V](OpticalStates/fastring.md) | Does the fastest many-port device choose its own equal spacing? | Yes for a passive network with one common delay step and equal prices. At fixed uneven settings the optimum powers obey a normalized inverse squared chord rule. |
+| [44W](#from-a-wave-to-a-detector-record) | Does the chord law survive without a shared clock step? | Next |
+| [44X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2148,7 +2149,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 44U.** At minimum, two internal wave states coincide. Linear superposition then forces the whole fringe. The forward calculation remains shorter if the layout is known.
 
-**Next assignment, 44V.** Screen multiport perfect routing at freely chosen frequencies. Does minimizing total group delay force equal phase spacings and the discrete Fourier interferometer together? Compare matrix interpolation, lossless filter banks, multiport phase estimation and equilibrium of points on a circle. Audit stability and uneven controls.
+**Four hundred and forty-third decision, 30 December 2026.** [44V](OpticalStates/fastring.md) derives regular placement at the minimum, a weighted chord rule for prescribed settings and a passive realization. The cost controls a circuit, not a single event.
+
+**Simplicity check after 44V.** Inverse squared chord weights give a short power prediction even for unequal phase spacings. The proof needs a time objective and a passive linear circuit.
+
+**Next assignment, 44W.** Remove the common delay step. Screen continuous-time passive transfer functions, two perfect frequencies, group-delay interpolation and frequency sorting. Test whether the minimum and the inverse squared distance law survive, and what happens to the circle and spacing on a fixed bandwidth. Compare a fixed time of flight, arbitrary memory and finite control speed.
 
 ## Define what light could minimize
 
@@ -3237,6 +3242,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[44T · What a reference beam can tell us](OpticalStates/passdial.md)** A matched reference arm with the right local bend gives the cosine. The ordinary intensity readout of a five-delay circuit can have the same bend and a different response.
 
 **[44U · Two readings of a clock](OpticalStates/twodelays.md)** The shortest sum of group delays at two perfectly routed settings determines the whole power fringe. Timing constrains a device, without choosing a detector on an individual trial.
+
+**[44V · The fastest frequency sorter](OpticalStates/fastring.md)** A shortest-delay design fixes all output powers from the distances to its operating points. With three freely chosen settings the marks form a regular triangle.
 
 ## Decide what survives
 

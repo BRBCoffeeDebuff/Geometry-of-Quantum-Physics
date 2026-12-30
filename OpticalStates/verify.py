@@ -252,7 +252,8 @@ def main():
                        "oneside.py", "oneside_plot.py",
                        "freerim.py", "freerim_plot.py",
                        "passdial.py", "passdial_plot.py",
-                       "twodelays.py", "twodelays_plot.py"):
+                       "twodelays.py", "twodelays_plot.py",
+                       "fastring.py", "fastring_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

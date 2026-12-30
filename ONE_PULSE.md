@@ -1745,6 +1745,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Two readings of a clock](OpticalStates/twodelays.md) · Two measured group delays determine a full fringe at their minimum. A 1% excess can still hide a narrow dip.
 
+## 363. The fastest frequency sorter
+
+[The fastest frequency sorter](OpticalStates/fastring.md) · The fastest passive sorter with three freely placed frequencies forms a regular triangle. Distances predict shares, including a nonzero share at the farthest output.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
