@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 43K.** Screen whether harmonic multiplication on a filled ring is operationally equivalent to adding independent copies. Seek the exact algebraic equivalence, limits on the time line, a distinguishing observation and the physical cost.
+**Current assignment — Note 43L.** Screen stability of the winding comparison. Can a measured small excess over minimum phase cost guarantee near agreement of restricted records even when no single smooth reparametrization is close? Check which operations need a bandwidth limit.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 43J](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 43K](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 43J |
+| Criterion | Assessment after 43K |
 |---|---|
-| Proof | [Pulse surface](OpticalStates/pulsecurve-proof.md) connects the curvature at the blank to the response of a repeated circular excitation. |
-| Simplicity | Order sensitivity and a time-profile integral factor the curvature. Independent coupling information is still needed. |
-| Measurable distinction | [Inverse preparation](OpticalStates/pulsecurve-check.md) compares readout probabilities .311 and .217. No departure from conventional quantum mechanics. |
+| Proof | [Winding comparison](OpticalStates/foldcopies-proof.md) identifies when a minimum-cost phase reproduces copy operations on the filled ring. |
+| Simplicity | A single map of the boundary hides multiplicity if all controls and readouts follow that map. |
+| Measurable distinction | [Energy parity](OpticalStates/foldcopies-check.md) distinguishes two copies from double winding. The effect uses known quantum levels. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The curvature measures a relative suppression. It does not determine a particular detection record.
+**Current limit.** The winding comparison uses a specified ring and filled reference. It does not explain the level spacing.
 
 ## Progress
 
@@ -476,8 +476,9 @@
 | [43H](OpticalStates/lowbands.md) | Can the extra energy assumption be removed? | Yes. Individual current relations and mutual locality control every finite sequence, including soft frequencies. The internal brackets have an invariant metric. |
 | [43I](OpticalStates/framecurve.md) | Can a measured interaction determine a curvature? | Yes for the group of internal transformations in a specified metric. Two devices with this same curvature have unequal finite returns. |
 | [43J](OpticalStates/pulsecurve.md) | What curvature do the prepared states have? | At the blank, intrinsic curvature equals three times the normalized repeat deficit. An independent factor comes from the time profile. |
-| [43K](#from-a-wave-to-a-detector-record) | Can changing a pulse imitate extra internal channels? | Next |
-| [43L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [43K](OpticalStates/foldcopies.md) | Can changing a pulse imitate extra internal channels? | Yes. A phase of minimum filling cost at fixed winding reproduces copy records. A calibrated clock can break the match. |
+| [43L](#from-a-wave-to-a-detector-record) | Does near-minimum cost bound the error in copy records? | Next |
+| [43M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1959,7 +1960,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 43J.** One geometric number compares different preparations. Quantum amplitudes, instruments and absolute action units remain inputs.
 
-**Next assignment, 43K.** Screen whether harmonic multiplication on a filled ring is operationally equivalent to adding independent copies. Seek the exact algebraic equivalence, limits on the time line, a distinguishing observation and the physical cost.
+**Four hundred and sixth decision, 30 December 2026.** [43K](OpticalStates/foldcopies.md) connects minimum filling of a clock phase to known winding and Hardy decompositions, and separates absolute energy.
+
+**Simplicity check after 43K.** Separating even and odd levels explains an apparent extra channel. Fixed-clock data expose the physical difference.
+
+**Next assignment, 43L.** Screen stability of the winding comparison. Can a measured small excess over minimum phase cost guarantee near agreement of restricted records even when no single smooth reparametrization is close? Check which operations need a bandwidth limit.
 
 ## Define what light could minimize
 
@@ -2974,6 +2979,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[43I · A curvature assigned to two controls](OpticalStates/framecurve.md)** The measured mixed coefficient determines curvature in the internal group. Equal values give blank probabilities of 1 and .798545 at a finite rotation.
 
 **[43J · Repetition measured by curvature](OpticalStates/pulsecurve.md)** Curvature at the blank equals three times the relative deficit of the repeat vector, under the current hypotheses. In the spin example one and two cycles give 3 and 1.5.
+
+**[43K · One waveform can imitate extra copies](OpticalStates/foldcopies.md)** Folding the time boundary at minimum cost copies a family of current operations exactly. The physical clock distinguishes a uniform double fold by odd excitation energy.
 
 ## Decide what survives
 

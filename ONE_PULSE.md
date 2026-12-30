@@ -1597,6 +1597,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Repetition measured by curvature](OpticalStates/pulsecurve.md) · One spin pair gives a curved two-dimensional family of pulse states. The missing part of the squared repeat length predicts the amount of curvature at the blank.
 
+## 326. One waveform can imitate extra copies
+
+[One waveform can imitate extra copies](OpticalStates/foldcopies.md) · The even and odd ladders act like two copies. The measured energy still remembers which levels were used.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
