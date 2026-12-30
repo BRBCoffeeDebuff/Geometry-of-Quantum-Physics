@@ -2,6 +2,8 @@
 
 [Reader](fivescores.md) · [Design](fivescores-check.md) · [Screen](fivescores-protocol.md)
 
+**Visibility convention.** For compatibility, visibility loss acts inside the target device after the trusted qubit is supplied. The earlier classical measurement has access to that qubit before the loss. If instead both devices receive the same already depolarized state, the common input attenuation multiplies both predictions. It cannot restore exact compatibility at any nonzero attenuation factor when all equatorial inputs are tested. See [the distinction in 49Z](onebound-proof.md).
+
 Use four independent uniformly chosen input directions $u=(\pm1,\pm1)/\sqrt2$ and an independent fair late choice of the two perpendicular axes $n$. Each outcome is assigned a sign $s$ and a predetermined weight $w\in[0,1]$, possibly different for each record and setting. Score
 $$Y=2ws\,u\cdot n+1-\sqrt{1+w^2}.$$
 Then **any** prior measurement on the qubit followed only by classical processing satisfies

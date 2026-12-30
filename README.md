@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A score for all launches](OpticalStates/fivescores.md) A single bounded statistic uses partial and complete records. At .80 registration it gives .02682 excess over an early classical record.
+**Current finding** · [The exact boundary for all 27 records](OpticalStates/onebound.md) For this channel compatibility is equivalent to one scalar inequality. It fails as a sufficient condition for arbitrary reliability levels.
 
 [Can three readers agree without comparing settings?](OpticalStates/one-message.md) A fixed source admits a local description across three complete circles. It needs infinitely many possible instructions with finite average information. [Replay Notes 49O–49T](OpticalStates/README.md#replay).
 
@@ -457,6 +457,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [49W · Do the split votes change the sharp threshold?](OpticalStates/splitvote.md) | Keeping the minority information lowers the compatibility threshold in visibility from .90548 to .90156. |
 | [49X · How much do incomplete records tell us?](OpticalStates/partialsigns.md) | At 90% registration an early classical record can explain complete triples plus blanks but fails when surviving pairs are kept. |
 | [49Y · Can one score use every partial launch?](OpticalStates/fivescores.md) | With fixed simple weights the trusted input test survives .80 efficiency and .995 visibility in the forecast. One surviving sign earns more weight than a split vote. |
+| [49Z · Does a single inequality decide compatibility at every efficiency?](OpticalStates/onebound.md) | Yes for the specified two-axis channel. At full visibility a single earlier measurement works exactly through registration probability .6655393306… per reader. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

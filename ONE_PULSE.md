@@ -2281,6 +2281,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A score for all launches](OpticalStates/fivescores.md) · Weighting one surviving signal above a split vote gives a test that works at lower registration efficiency.
 
+## 497. The exact boundary for all 27 records
+
+[The exact boundary for all 27 records](OpticalStates/onebound.md) · At full visibility one early classical measurement reproduces all 27 records exactly through 66.554% registration probability per reader.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

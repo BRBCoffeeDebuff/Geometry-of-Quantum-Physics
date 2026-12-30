@@ -2,6 +2,8 @@
 
 [Reader](unanimous.md) · [Protocol](unanimous-protocol.md) · [Verification](unanimous-check.md)
 
+**Visibility convention.** For compatibility, visibility loss acts inside the target device after the trusted qubit is supplied. The earlier classical measurement has access to that qubit before the loss. If instead both devices receive the same already depolarized state, the common input attenuation multiplies both predictions. It cannot restore exact compatibility at any nonzero attenuation factor when all equatorial inputs are tested. See [the distinction in 49Z](onebound-proof.md).
+
 Put $x=u\cdot n$ for the projection of the incident equatorial Bloch vector on the common analyzer. With the [49C channel](phaseprice-proof.md) and all three axes equal, the first, pair and triple sign moments are $5x/8,1/2,9x/16$. Thus for majority sign $s$ the probabilities are
 
 | Record | Probability |

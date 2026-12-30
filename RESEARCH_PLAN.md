@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 49Z.** Screen whether the optimized score is necessary and sufficient for this entire lossy two-axis family. Construct a matching parent at the threshold or give a strict counterexample.
+**Current assignment — Note 50A.** Screen how much information must remain quantum across a time cut before an analyzer choice. Compare known incompatibility weight and quantum memory costs with the two rotated readouts. Require an operational definition and a saturating construction before linking this to temporal distance or holographic storage.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 49Y](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 49Z](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Can three readers agree without comparing settings?](OpticalStates/one-message.md) A fixed source admits a local description across three complete circles. It needs infinitely many possible instructions with finite average information. [Replay Notes 49O–49T](OpticalStates/README.md#replay).
 
@@ -36,14 +36,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 49Y |
+| Criterion | Assessment after 49Z |
 |---|---|
-| Proof | [Proof](OpticalStates/fivescores-proof.md) bounds every outcome-dependent weighting of the specified form for a prior classical measurement. |
-| Simplicity | The forecast relies on a quantum source and known readout channel. The inequality allows arbitrary classical decoding. |
-| Measurable distinction | [Design](OpticalStates/fivescores-check.md) forecasts 189,843 launches at .80 efficiency with verified tolerances. |
+| Proof | [Theorem](OpticalStates/onebound-proof.md) proves the whole efficiency and visibility boundary for preserving all 27 records under two late choices. |
+| Simplicity | The scalar criterion classifies when early classical storage suffices. It leaves the origin of qubit geometry and the action unit open. |
+| Measurable distinction | [Check](OpticalStates/onebound-check.md) verifies both 27-outcome marginals, sharp endpoint limits and the independent optimizations. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Independent source calibration and choice isolation are essential. No comparison with a new fundamental prediction has emerged.
+**Current limit.** A counterexample with different contrasts defeats an unrestricted use of the criterion. Device and common input noise have different roles.
 
 ## Progress
 
@@ -675,8 +675,9 @@
 | [49W](OpticalStates/splitvote.md) | Do the split votes change the sharp threshold? | Keeping the minority information lowers the compatibility threshold in visibility from .90548 to .90156. |
 | [49X](OpticalStates/partialsigns.md) | How much do incomplete records tell us? | At 90% registration an early classical record can explain complete triples plus blanks but fails when surviving pairs are kept. |
 | [49Y](OpticalStates/fivescores.md) | Can one score use every partial launch? | With fixed simple weights the trusted input test survives .80 efficiency and .995 visibility in the forecast. One surviving sign earns more weight than a split vote. |
-| [49Z](#from-a-wave-to-a-detector-record) | Can one scalar criterion replace every numerical compatibility search in this family? | Next |
-| [50A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [49Z](OpticalStates/onebound.md) | Does a single inequality decide compatibility at every efficiency? | Yes for the specified two-axis channel. At full visibility a single earlier measurement works exactly through registration probability .6655393306… per reader. |
+| [50A](#from-a-wave-to-a-detector-record) | What fraction of launches must carry quantum information across the time cut? | Next |
+| [50B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2862,7 +2863,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 49Y.** One formula covers registration and contrast without coincidence conditioning. The unit disk still comes from the assumed qubit.
 
-**Next assignment, 49Z.** Screen whether the optimized score is necessary and sufficient for this entire lossy two-axis family. Construct a matching parent at the threshold or give a strict counterexample.
+**Five hundred and seventy-seventh decision, 30 December 2026.** [49Z](OpticalStates/onebound.md) constructs a matching joint measurement across the entire curve and disproves the unrestricted extension.
+
+**Simplicity check after 49Z.** One geometric inequality replaces the numerical search for this entire family. Its unit disk and source dynamics come from the quantum model.
+
+**Next assignment, 50A.** Screen how much information must remain quantum across a time cut before an analyzer choice. Compare known incompatibility weight and quantum memory costs with the two rotated readouts. Require an operational definition and a saturating construction before linking this to temporal distance or holographic storage.
 
 ## Define what light could minimize
 
@@ -4219,6 +4224,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[49X · Partial registrations](OpticalStates/partialsigns.md)** Incomplete launches can decide whether a common classical record works. At .90 efficiency the strongest change comes from keeping two matching signs.
 
 **[49Y · A score for all launches](OpticalStates/fivescores.md)** A single bounded statistic uses partial and complete records. At .80 registration it gives .02682 excess over an early classical record.
+
+**[49Z · The exact boundary for all 27 records](OpticalStates/onebound.md)** For this channel compatibility is equivalent to one scalar inequality. It fails as a sufficient condition for arbitrary reliability levels.
 
 ## Decide what survives
 

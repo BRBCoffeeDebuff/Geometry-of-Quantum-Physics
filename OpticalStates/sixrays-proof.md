@@ -2,6 +2,8 @@
 
 [Picture](sixrays.md) · [Prior work](sixrays-protocol.md) · [Checks](sixrays-check.md)
 
+**Visibility convention.** For compatibility, visibility loss acts inside the target device after the trusted qubit is supplied. The earlier classical measurement has access to that qubit before the loss. If instead both devices receive the same already depolarized state, the common input attenuation multiplies both predictions. It cannot restore exact compatibility at any nonzero attenuation factor when all equatorial inputs are tested. See [the distinction in 49Z](onebound-proof.md).
+
 ## Effective effects
 
 Use [49C's channel](phaseprice-proof.md) with any incident equatorial Bloch vector $u$ of length at most one. Let $a_i$ be the three unit directions with angles $\alpha+(-\pi/3,0,\pi/3)$. Label signs $s_i$ by $b=\sum_i s_i a_i$. The triple term of [49T](allangles-proof.md) vanishes for these axes for every input, since $\sum_i e^{-2i\theta_i}=0$. The pair sum is $(|b|^2-3)/4$, and the singles contribute $5u\cdot b/8$ before dividing by eight. Thus

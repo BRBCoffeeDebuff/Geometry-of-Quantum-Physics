@@ -2,6 +2,8 @@
 
 [Reader](partialsigns.md) · [Checks](partialsigns-check.md) · [Prior work](partialsigns-protocol.md)
 
+**Visibility convention.** For compatibility, visibility loss acts inside the target device after the trusted qubit is supplied. The earlier classical measurement has access to that qubit before the loss. If instead both devices receive the same already depolarized state, the common input attenuation multiplies both predictions. It cannot restore exact compatibility at any nonzero attenuation factor when all equatorial inputs are tested. See [the distinction in 49Z](onebound-proof.md).
+
 Use [49V](unanimous-proof.md) with independent erasure probability $d=1-\eta$ per sign. Summing over the erased positions gives the following input measurement. A category $i$ has rate $r_i$ and a sign whose mean is $V c_i\,u\cdot n$ for unit input direction $u$, input visibility $V$ and choice $n=X$ or $Y$.
 
 | Category | $r_i$ | $c_i$ |

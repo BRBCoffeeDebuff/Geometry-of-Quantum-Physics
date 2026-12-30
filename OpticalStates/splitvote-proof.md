@@ -2,6 +2,8 @@
 
 [Reader](splitvote.md) · [Checks](splitvote-check.md) · [Prior work](splitvote-protocol.md)
 
+**Visibility convention.** For compatibility, visibility loss acts inside the target device after the trusted qubit is supplied. The earlier classical measurement has access to that qubit before the loss. If instead both devices receive the same already depolarized state, the common input attenuation multiplies both predictions. It cannot restore exact compatibility at any nonzero attenuation factor when all equatorial inputs are tested. See [the distinction in 49Z](onebound-proof.md).
+
 Keep [49V's two common perpendicular axes](unanimous-proof.md) and let the transverse visibility be $V$. All signs register. In either basis the measurement reports a sign and a flag, strong with probability $H=5/8$ and weak with probability $L=3/8$. The minority position in a weak result is an independent uniform draw, so keeping both flags and signs is equivalent to keeping all eight outcomes. Write
 $$A=39/64,\quad B=3/64,\quad D=(2H-1)/\sqrt2.$$
 The signed contrasts **per launch** are $AV,BV$. Define
