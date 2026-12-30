@@ -2829,6 +2829,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The spare lamp test](OpticalStates/litshare.md) · Random assignment and one spare bound the mean amount at the lamp that lights, even with entangled memories. At minimum sensitivity a perfect lamp gets everything. At twice that sensitivity an empty site can light.
 
+## 634. Three fringes and one report
+
+[Three fringes and one report](OpticalStates/sparefringe.md) · At perfect counts each pair's contrast is bounded by the report probability on the remaining input. Shared randomness realizes every allowed triple for distinct freely programmable settings.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
