@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [The two receivers can check each other](OpticalStates/selfreference.md) Two local quarter turns and one mean account force whole stationary deposits at perfect comparison. A deceptive retrieval shows how costly the inference can be.
+**Current finding** · [How much energy must a moving memory have held?](OpticalStates/movingmean.md) Two shortest-arc bounds share one conserved total. A bound on the average can then force the same amount every time. Unaccounted drive work defeats the inference.
 
 [What can returning light tell us about the inside of a detector?](OpticalStates/inside-the-meter.md) Two shortest arcs constrain where energy was held, even during motion. A complete brief exchange can still escape a finite-precision test. [Replay Notes 46I–46Q](OpticalStates/README.md#replay).
 
@@ -355,6 +355,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [46Q · Does the light tell us where the energy was throughout a moving storage process?](OpticalStates/during.md) | Two shortest arcs exhaust a sharp control budget. Exact tests imply whole storage almost everywhere. A brief complete exchange defeats pointwise finite-precision inference. |
 | [46R · Can the same boundary clock justify the sharp energy budget used in the shortest-arc argument?](OpticalStates/averageclock.md) | At preparation, yes with a controlled relative phase, positivity and an independent mean cap. An optimized delay gives a sharp bound on mean absolute deviation even with unbounded tails. |
 | [46S · Can the local phase comparisons supply their own energy reference?](OpticalStates/selfreference.md) | In stationary storage two quarter turns and an average energy bound force whole routing at exact optical agreement. Hidden responses can mask errors to fourth order. |
+| [46T · Can a mean budget still constrain the location during motion?](OpticalStates/movingmean.md) | Yes for two receivers when each launch conserves its own total. A worked drive fakes perfect phases even with only 1% of target initially present. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

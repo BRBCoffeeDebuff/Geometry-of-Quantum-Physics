@@ -1945,6 +1945,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The two receivers can check each other](OpticalStates/selfreference.md) · The test needs only a mean energy bound across inputs. A hidden record can align with the intended signal so well that substantial fluctuations are very hard to see.
 
+## 413. How much energy must a moving memory have held?
+
+[How much energy must a moving memory have held?](OpticalStates/movingmean.md) · The mean plus the observed relative phases suffice even when the total varies across trials. A drive that lends energy and takes it back before readout defeats that inference.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
