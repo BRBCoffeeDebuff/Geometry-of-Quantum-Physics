@@ -2297,6 +2297,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One qubit or one of three arrows](OpticalStates/trinecut.md) · The same three arrows cover every set of angles once we keep the input qubit on fifteen launches in sixteen.
 
+## 501. Why the third arrow matters
+
+[Why the third arrow matters](OpticalStates/bitcut.md) · A bit would force the early information onto one line. One perpendicular test requires more.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
