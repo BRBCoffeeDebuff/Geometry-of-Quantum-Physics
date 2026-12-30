@@ -1985,6 +1985,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One moving charge cannot choose a different wave for every observer](OpticalStates/onesky.md) · Different directions retime the same motion. A single charge cannot produce the desired optimal record in every direction.
 
+## 423. When interference disappears, who has the record?
+
+[When interference disappears, who has the record?](OpticalStates/warmstrip.md) · A field can hide a path even while the interference pattern disappears. The partner of a mixed field matters.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
