@@ -2181,6 +2181,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Four arrows can describe a pair](OpticalStates/twoangles.md) · The pair fits through overlap 1/√2. Asking the same rule to respect all preparations, including single photons, lowers the limit to 1/2.
 
+## 472. Five ways to reach the same center
+
+[Five ways to reach the same center](OpticalStates/sixways.md) · The same mixture can be made in five ways. At 65% contrast the implied cost of explaining them with arrows depends strongly on which hidden identities are imposed.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

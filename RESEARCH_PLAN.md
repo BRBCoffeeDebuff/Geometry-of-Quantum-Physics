@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 49A.** Screen finite preparation equivalences and polygon models. Determine how many phases can test mixture consistency of the arrow explanation and how imperfect equivalences affect the test.
+**Current assignment — Note 49B.** Screen phase-covariant cloning, planar correlation bounds and shared optical instructions. Test whether two or three receivers can reveal the hidden mixture differences while maintaining quantum equivalence of a single input. Separate copying a preparation from physically distributing one sample.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 48Z](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 49A](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What changes when we keep the time of arrival?](OpticalStates/what-the-clock-keeps.md) links the minimum over a light history to a list of angles that explains every beam total and fails on a timed pair. [Replay Notes 48S–48Z](OpticalStates/README.md#replay).
 
@@ -30,14 +30,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 48Z |
+| Criterion | Assessment after 49A |
 |---|---|
-| Proof | [Four arrows](OpticalStates/twoangles-proof.md) give a constructive pair limit of 1/√2 and a universal mixture limit of 1/2. |
-| Simplicity | The geometry makes the role of independent choices and the cost of consistency visible. Conventional optics directly gives the probabilities. |
-| Measurable distinction | [Pair test](OpticalStates/twoangles-check.md) reuses the four phases and .062775 predicted excess. No data were taken. |
+| Proof | [Five mixtures](OpticalStates/sixways-proof.md) give a sharp trade between two hidden total variation costs and contrast within the specified response model. |
+| Simplicity | One hexagon shows the five equivalent preparations. The six hidden distributions and sinusoidal response add assumptions. |
+| Measurable distinction | [Six-phase test](OpticalStates/sixways-check.md) predicts .195 versus at most .181244 with the two stipulated costs and calibrated efficiencies. The costs themselves cannot be measured by identical preparation statistics. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A state-dependent construction need not preserve hidden mixtures. The count unit remains an input.
+**Current limit.** A record of interference constrains the hidden instructions conditional on the response law. A universal action scale and an independent derivation of the detector law are missing.
 
 ## Progress
 
@@ -644,8 +644,9 @@
 | [48X](OpticalStates/nocap.md) | What can we recover without assuming a photon ceiling? | Three splitter settings and a finite score give a uniform single-weight bias below .0201 without a photon cap. A nominally better fit fails on bright pulses. |
 | [48Y](OpticalStates/phasecards.md) | Can the one-exit tests be explained by ordinary marks with angles? | One positive list of angles reproduces all un-timed totals for a single spatial input. Timing can rule out the independent sinusoidal routing law above half overlap. |
 | [48Z](OpticalStates/twoangles.md) | Can every pair be routed by angles below the observed harmonic threshold? | Four choices per real component reproduce all pair records through overlap 1/√2. A rule preserving all source mixtures including single photons reaches only 1/2. |
-| [49A](#from-a-wave-to-a-detector-record) | How many ways of preparing the same light must the arrows respect? | Next |
-| [49B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [49A](OpticalStates/sixways.md) | How many ways of preparing the same light must the arrows respect? | Five mixtures of six phases give an exact trade between two hidden differences and the largest fringe. A 65% fringe with identical opposite mixtures requires at least 27.11% variation between the triples. |
+| [49B](#from-a-wave-to-a-detector-record) | Can a second receiver read the hidden difference? | Next |
+| [49C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2728,7 +2729,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 48Z.** Four diagonal directions explain why the pair fringe has a sharp limit. Constructing the arrow list still uses the input density and an assumed discrete response.
 
-**Next assignment, 49A.** Screen finite preparation equivalences and polygon models. Determine how many phases can test mixture consistency of the arrow explanation and how imperfect equivalences affect the test.
+**Five hundred and fifty-second decision, 30 December 2026.** [49A](OpticalStates/sixways.md) recovers two published limits and gives a finite construction with simultaneous bounds on both hidden mixture differences.
+
+**Simplicity check after 49A.** The hexagon separates what is observable from the extra requirement of treating equivalent preparations alike. A quantum calculation still needs fewer rules.
+
+**Next assignment, 49B.** Screen phase-covariant cloning, planar correlation bounds and shared optical instructions. Test whether two or three receivers can reveal the hidden mixture differences while maintaining quantum equivalence of a single input. Separate copying a preparation from physically distributing one sample.
 
 ## Define what light could minimize
 
@@ -4035,6 +4040,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[48Y · What a list of angles explains](OpticalStates/phasecards.md)** Every integrated count can agree with a correlated list of angles. Timed events expose an independent-routing limit.
 
 **[48Z · Four arrows can describe a pair](OpticalStates/twoangles.md)** At overlap .65 every pair can be fitted, but a mixture-preserving assignment including all single photons fails.
+
+**[49A · Five ways to reach the same center](OpticalStates/sixways.md)** With six source phases the same mixed light has five recipes. Allowing two kinds of hidden differences changes the arrow model’s limit.
 
 ## Decide what survives
 

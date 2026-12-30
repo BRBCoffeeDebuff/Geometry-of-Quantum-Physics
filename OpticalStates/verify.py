@@ -361,7 +361,8 @@ def main():
                        "viscost.py", "viscost_plot.py",
                        "nocap.py", "nocap_plot.py",
                        "phasecards.py", "phasecards_plot.py",
-                       "twoangles.py", "twoangles_plot.py"):
+                       "twoangles.py", "twoangles_plot.py",
+                       "sixways.py", "sixways_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))
