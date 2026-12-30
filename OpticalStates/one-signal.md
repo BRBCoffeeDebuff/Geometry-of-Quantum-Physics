@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 42W in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 42X in brief.
 
 [Can the same surface describe a light pulse and an empty channel?](surface-and-vacuum.md) traces the latest result from a missing sign to two possible laws for the same blank power.
 
@@ -508,6 +508,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## A smooth boundary can hide a ladder of frequencies
 
 [See the calculation](ripple.md). Positive reflection makes the cost nearly unique. It can still hide extremely different excitation spectra.
+
+## The blank agrees but the pulse leaves an echo
+
+[See the calculation](samefield.md). Two spectra pass every triangular blank test. Only one produces a delayed response in this comparison.
 
 ## Take stock
 

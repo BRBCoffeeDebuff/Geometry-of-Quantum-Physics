@@ -1545,6 +1545,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A smooth boundary can hide a ladder of frequencies](OpticalStates/ripple.md) · Positive reflection makes the cost nearly unique. It can still hide extremely different excitation spectra.
 
+## 313. The blank agrees but the pulse leaves an echo
+
+[The blank agrees but the pulse leaves an echo](OpticalStates/samefield.md) · Two spectra pass every triangular blank test. Only one produces a delayed response in this comparison.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

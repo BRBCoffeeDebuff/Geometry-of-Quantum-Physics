@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 42X.** Screen the consistency of the reconstructed field with local disjoint-window response, the original boundary variances or calibrated traveling power. Can each select the exact smooth law? Seek a finite real-time check separate from the poor auxiliary-frequency comparison.
+**Current assignment — Note 42Y.** Screen how few physical tests can identify the local smooth field. Start with a single pulse shape, all late delays and an unknown instrument memory. Decide whether exact agreement beyond a finite time suffices, then look for a stable finite-band version or a counterexample at finite precision.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 42W](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 42X](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 42W |
+| Criterion | Assessment after 42X |
 |---|---|
-| Proof | [Sharp ripple bound](OpticalStates/ripple-proof.md) under doubling and derivative reflection limits all auxiliary costs to within 2.620 parts per million of the normalized harmonic minimum. |
-| Simplicity | The smooth sheet estimates the cost closely. The reconstructed frequencies can still be discrete and hard to infer. |
-| Measurable distinction | [Two-band comparison](OpticalStates/ripple-check.md) fails its .005 bias allowance even at infinite sample size. A real-time response test could be more informative. |
+| Proof | [Three consistency tests](OpticalStates/samefield-proof.md) distinguish locality and identification of all linear variances from energy balance, which permits silent bands. |
+| Simplicity | The smooth minimum encodes the noise and action of the ideal local channel. The underlying power calibration and physical interpretation are additional premises. |
+| Measurable distinction | [Delayed probe](OpticalStates/samefield-check.md) gives zero versus −.07692 despite identical single triangular blank distributions at every width. Conventional oscillator memory explains the difference. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The exact underlying spectrum, physical propagation and individual records remain open.
+**Current limit.** A conditional free channel has emerged. The local response premise, physical scale, source, individual records and interactions still need explanation.
 
 ## Progress
 
@@ -463,8 +463,9 @@
 | [42U](OpticalStates/onefilter.md) | Does one lossless phase filter single out the Gaussian boundary law? | Yes given the variance, full scale symmetry, distant independence and invariance for every linear reading. Preserving power alone fails. |
 | [42V](OpticalStates/doubler.md) | Can one filter and time doubling work without a given noise spectrum? | Gaussianity follows with stationarity, finite continuous second moments and clustering. The spectrum can still change between octaves. |
 | [42W](OpticalStates/ripple.md) | How large can a repeating boundary ripple be with positive reflection? | At time doubling, 2.620 parts per million at most. A single reconstructed frequency per octave attains the sharp upper bound. |
-| [42X](#from-a-wave-to-a-detector-record) | What would select the exact smooth spectrum in real time? | Next |
-| [42Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [42X](OpticalStates/samefield.md) | What singles out the smooth free field in real time? | Disjoint-window locality or equality of every auxiliary and physical variance works. Energy balance alone permits frequency gaps. All individual triangular blank tests can agree. |
+| [42Y](#from-a-wave-to-a-detector-record) | Can one pulse with a finite response tail certify the smooth field? | Next |
+| [42Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1892,7 +1893,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 42W.** The ordinary sheet estimates all auxiliary costs closely, although inversion can strongly amplify tiny differences. Additional depth structure has to earn its place with real-time observations.
 
-**Next assignment, 42X.** Screen the consistency of the reconstructed field with local disjoint-window response, the original boundary variances or calibrated traveling power. Can each select the exact smooth law? Seek a finite real-time check separate from the poor auxiliary-frequency comparison.
+**Three hundred and ninety-third decision, 30 December 2026.** [42X](OpticalStates/samefield.md) selects the smooth spectrum by either of two physical premises and refutes sufficiency of energy balance alone.
+
+**Simplicity check after 42X.** Two physical assumptions each suffice. The local free field remains the shorter account when its commutator and passive vacuum are known. The geometry identifies which information the energy comparison misses.
+
+**Next assignment, 42Y.** Screen how few physical tests can identify the local smooth field. Start with a single pulse shape, all late delays and an unknown instrument memory. Decide whether exact agreement beyond a finite time suffices, then look for a stable finite-band version or a counterexample at finite precision.
 
 ## Define what light could minimize
 
@@ -2881,6 +2886,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[42V · Time doubling selects the histogram but leaves the spectrum open](OpticalStates/doubler.md)** One filter and repeated time doubling force Gaussianity with stationarity and clustering. A repeating spectrum can still escape every octave comparison.
 
 **[42W · A smooth boundary can hide a ladder of frequencies](OpticalStates/ripple.md)** Under time doubling and positive derivative reflection every boundary cost lies within 2.620 parts per million of the normalized harmonic cost. The reconstructed frequencies can still be discrete.
+
+**[42X · The blank agrees but the pulse leaves an echo](OpticalStates/samefield.md)** Exact locality selects the familiar smooth spectrum. One drive and a delayed reading separate two channels with identical triangular blank distributions at every width. Energy balance alone misses silent bands.
 
 ## Decide what survives
 

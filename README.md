@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A smooth boundary can hide a ladder of frequencies](OpticalStates/ripple.md) Under time doubling and positive derivative reflection every boundary cost lies within 2.620 parts per million of the normalized harmonic cost. The reconstructed frequencies can still be discrete.
+**Current finding** · [The blank agrees but the pulse leaves an echo](OpticalStates/samefield.md) Exact locality selects the familiar smooth spectrum. One drive and a delayed reading separate two channels with identical triangular blank distributions at every width. Energy balance alone misses silent bands.
 
 [Can the same surface describe a light pulse and an empty channel?](OpticalStates/surface-and-vacuum.md) follows a missing sign to a test that rules out independent random jumps on the surface and to a different law that passes it.
 
@@ -231,6 +231,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [42U · Does one lossless phase filter single out the Gaussian boundary law?](OpticalStates/onefilter.md) | Yes given the variance, full scale symmetry, distant independence and invariance for every linear reading. Preserving power alone fails. |
 | [42V · Can one filter and time doubling work without a given noise spectrum?](OpticalStates/doubler.md) | Gaussianity follows with stationarity, finite continuous second moments and clustering. The spectrum can still change between octaves. |
 | [42W · How large can a repeating boundary ripple be with positive reflection?](OpticalStates/ripple.md) | At time doubling, 2.620 parts per million at most. A single reconstructed frequency per octave attains the sharp upper bound. |
+| [42X · What singles out the smooth free field in real time?](OpticalStates/samefield.md) | Disjoint-window locality or equality of every auxiliary and physical variance works. Energy balance alone permits frequency gaps. All individual triangular blank tests can agree. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
