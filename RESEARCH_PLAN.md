@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 55J.** Screen a composition law for equal increments of action. Does a repeatable phase rotation restore a common harmonic cost and a testable consequence?
+**Current assignment — Note 55K.** Screen whether the time boundary and a physical composition law can force the same calibrated response without already assuming a classical amount at each site. Start with coherent recombination after a division.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 55I](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 55J](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What do three lamps tell us about a wave?](OpticalStates/what-three-lamps-test.md) One calibrated count test and a vacuum run constrain all single-excitation records at three or more isolated sites. A stronger coherent test gives a timing prediction. The input excitation remains assumed. [Replay Notes 54O–54Z](OpticalStates/README.md#replay).
 
@@ -62,14 +62,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 55I |
+| Criterion | Assessment after 55J |
 |---|---|
-| Proof | [Derivation](OpticalStates/pinmeter-proof.md) and boundary of validity. |
-| Simplicity | The wave calculation stays useful. Applying its functional to a freely programmable meter loses control of tested values. |
-| Measurable distinction | [Tests](OpticalStates/pinmeter-check.md) and [results](OpticalStates/pinmeter-data.csv). |
+| Proof | [Derivation](OpticalStates/equalsteps-proof.md) and boundary of validity. |
+| Simplicity | A harmonic surface now gives a short argument for a real overlap. Conventional projectors still explain both half-input responses with fewer physical assumptions. |
+| Measurable distinction | [Tests](OpticalStates/equalsteps-check.md) and [results](OpticalStates/equalsteps-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The closing half of the control cycle is free. No maximum speed, bandwidth or incremental law was assumed.
+**Current limit.** Requires a prior division, ideal report task, rotation law, absolute-order reference and minimum. No universal action or mechanism for an individual record follows.
 
 ## Progress
 
@@ -841,8 +841,9 @@
 | [55G](OpticalStates/sparefringe.md) | Can measured interference replace a worst-case meter calibration? | At perfect counts each pair's contrast is bounded by the report probability on the remaining input. Shared randomness realizes every allowed triple for distinct freely programmable settings. |
 | [55H](OpticalStates/twosteps.md) | Does a geometric cost on the actual meter select whole delivery? | The least squared angle per gap, summed over three inputs, singles out whole delivery for perfect reporting. Counting just the total turn fails. Continuous monitoring can reveal additional cost. |
 | [55I](OpticalStates/pinmeter.md) | Can the same harmonic surface that prices light select a whole deposit? | Isolated calibration settings let a smooth meter give perfect reports on both whole and split inputs at arbitrarily small harmonic cost. A monotone reading changes the split example. |
-| [55J](#from-a-wave-to-a-detector-record) | What happens if each extra amount produces the same rotation wherever the meter started? | Next |
-| [55K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [55J](OpticalStates/equalsteps.md) | Can repeatable increments give the harmonic surface a role at both ends? | With a calibrated rotation for each increment, the minimum harmonic price of reliable reports forces whole delivery and a cosine overlap. The same evolving wave permits 25% or 75% lamp probability at half input. |
+| [55K](#from-a-wave-to-a-detector-record) | Can the input of a meter remain a classical fraction if the alternatives must interfere again? | Next |
+| [55L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3604,7 +3605,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 55I.** The wave calculation stays useful. Applying its functional to a freely programmable meter loses control of tested values.
 
-**Next assignment, 55J.** Screen a composition law for equal increments of action. Does a repeatable phase rotation restore a common harmonic cost and a testable consequence?
+**Seven hundred and seventeenth decision, 30 December 2026.** [55J](OpticalStates/equalsteps.md) recovers a common mathematical price under an additional composition rule. The price fixes the real interference fringe at its minimum and leaves the detector response open.
+
+**Simplicity check after 55J.** A harmonic surface now gives a short argument for a real overlap. Conventional projectors still explain both half-input responses with fewer physical assumptions.
+
+**Next assignment, 55K.** Screen whether the time boundary and a physical composition law can force the same calibrated response without already assuming a classical amount at each site. Start with coherent recombination after a division.
 
 ## Define what light could minimize
 
@@ -5241,6 +5246,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[55H · Two measured turns](OpticalStates/twosteps.md)** The least squared angle per gap, summed over three inputs, singles out whole delivery for perfect reporting. Counting just the total turn fails. Continuous monitoring can reveal additional cost.
 
 **[55I · Why the surface misses a lamp](OpticalStates/pinmeter.md)** Isolated calibration settings let a smooth meter give perfect reports on both whole and split inputs at arbitrarily small harmonic cost. A monotone reading changes the split example.
+
+**[55J · One surface for light and a meter](OpticalStates/equalsteps.md)** With a calibrated rotation for each increment, the minimum harmonic price of reliable reports forces whole delivery and a cosine overlap. The same evolving wave permits 25% or 75% lamp probability at half input.
 
 ## Decide what survives
 

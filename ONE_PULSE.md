@@ -2841,6 +2841,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Why the surface misses a lamp](OpticalStates/pinmeter.md) · Isolated calibration settings let a smooth meter give perfect reports on both whole and split inputs at arbitrarily small harmonic cost. A monotone reading changes the split example.
 
+## 637. One surface for light and a meter
+
+[One surface for light and a meter](OpticalStates/equalsteps.md) · With a calibrated rotation for each increment, the minimum harmonic price of reliable reports forces whole delivery and a cosine overlap. The same evolving wave permits 25% or 75% lamp probability at half input.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
