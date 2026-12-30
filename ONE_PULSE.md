@@ -2773,6 +2773,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [When a count destroys the return](OpticalStates/numberprint.md) · A retained perfect number record and exact pure resource return force the packet and receipt to agree. For the two-mode device even the best informed receiver then passes only 60.26% of trials.
 
+## 620. A sphere of possible records
+
+[A sphere of possible records](OpticalStates/faintprint.md) · In a class of binary carrier devices a minimum average squared distance to the surface marks gives the best joint recovery. At mark overlap one half the two-mode receiver can reach 78.31%.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
