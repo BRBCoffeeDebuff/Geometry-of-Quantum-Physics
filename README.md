@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Three matches that one wave distance cannot explain](OpticalStates/threewaves.md) Each filtered state can match the original 80% of the time while their mutual match is only 36%. This is too low even for a common random mixture of Gaussian histories.
+**Current finding** · [The same lamp can leave different light behind](OpticalStates/keepwave.md) A hidden parity mark changes the joint return at unit strength from about 40% to 23%. No change of the displayed flag is required.
 
 [Where the geometry of a light pulse works and where it breaks](OpticalStates/square-and-record.md) connects the monitor sensitivity to the minimum for light over time. Three matches show why this distance cannot describe every preparation. [Replay Notes 45R–45Z](OpticalStates/README.md#replay).
 
@@ -332,6 +332,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [45X · Can one adjustable filter replace the assumed geometry of the whole state space?](OpticalStates/onesign.md) | Positivity at one setting gives a weaker counting test. Two repeatable models would need negative returns. |
 | [45Y · Why should a reversible filter dim interference by the square root of its power transmission?](OpticalStates/twodimmers.md) | One reciprocal dimmer with an inverse up to loss forces three rates and ideal limiting shutters. A relative phase turn remains independent. |
 | [45Z · Can a common boundary geometry explain the assumed return pairing?](OpticalStates/threewaves.md) | Three returns exclude a universal Gaussian history geometry even with common random mixtures. The coherent-sector law survives. |
+| [46A · Can the boundary geometry determine the action of a filter that distinguishes the blank?](OpticalStates/keepwave.md) | Identical bare phases, repeatable flags and reciprocity allow different returns. Saturated return fixes the output if its scan is positive in the operator sense. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

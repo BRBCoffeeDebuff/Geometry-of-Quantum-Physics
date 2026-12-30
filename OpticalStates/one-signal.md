@@ -2,7 +2,7 @@
 
 [Where the geometry of a light pulse works and where it breaks](square-and-record.md) · [What can two counters learn from a wave?](local-light.md) · [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 45Z in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 46A in brief.
 
 [Why a dark port can tell us more than a bright one](darkness-and-clicks.md) traces how cancellation constrains single counts, why coincidences need a second argument and what the boundary must explain.
 
@@ -840,6 +840,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## Three matches that one wave distance cannot explain
 
 [See the calculation](threewaves.md). Three matches test an entire class of geometric descriptions. Even common mixtures fail for an ideal balanced filter. Ordinary quantum mechanics predicts the result.
+
+## The same lamp can leave different light behind
+
+[See the calculation](keepwave.md). An empty-input filter could leave hidden information even when its lamp always gives the right answer. A second reference wave tests that information.
 
 ## Take stock
 

@@ -1869,6 +1869,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Three matches that one wave distance cannot explain](OpticalStates/threewaves.md) · Three matches test an entire class of geometric descriptions. Even common mixtures fail for an ideal balanced filter. Ordinary quantum mechanics predicts the result.
 
+## 394. The same lamp can leave different light behind
+
+[The same lamp can leave different light behind](OpticalStates/keepwave.md) · An empty-input filter could leave hidden information even when its lamp always gives the right answer. A second reference wave tests that information.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
