@@ -183,7 +183,11 @@ def run(d,full=False,N=35,W=0.,tau=0.,savename='extrasigns',reflect=False):
         if reflect:
             rev=convert((2*np.cumsum(book,axis=-1)-book.sum(axis=-1,keepdims=True))@M.T)
             book=np.concatenate([book,rev]);wt=np.tile(wt/2,2)
-        print('done min',np.min(wt),'maxerr',np.max(abs(orbit(book,idx,n)@wt-b)),flush=True)
+        rawgap=orbit(book,idx,n)@wt-b
+        # The projected reserve is a fair mixture with its angular reflection.
+        # Only the projected right side was constrained in this option.
+        print("projected residual",np.max(abs(P@rawgap)),flush=True)
+        assert np.max(abs(P@rawgap))<1.e-8
         signs=2*np.cumsum(book,axis=2)-book.sum(axis=2,keepdims=True)
         rows=[]
         for triplet,w in zip(signs,wt):

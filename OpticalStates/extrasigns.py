@@ -46,7 +46,7 @@ def ticket_values(name,n):
     return count,changed,v
 
 
-def proof(name="extrasigns",full=False,d=(6,30),reserve=0):
+def proof(name="extrasigns",full=False,d=(6,30),reserve=0,reflected=False):
     v,tag=axes(full,d)
     n=len(v)
     cnt,changed,mass=ticket_values(name,n)
@@ -65,11 +65,36 @@ def proof(name="extrasigns",full=False,d=(6,30),reserve=0):
         return p/(2**len(ids))
     # Reserve seven-row terms on whole inner categories. All readers
     # answer plus outside their assigned category.
+    if reflected:
+        # Minus indicators for the reflection of a single-bit local plan.
+        pivot=2*(n//3)+(5 if full else 3)
+        Y=np.ones((n+1,n+1),np.int64)
+        for i in range(n):
+            Y[i+1]=np.arange(n+1)==1+(pivot-i)%n
+            if i>pivot:Y[i+1]=1-Y[i+1]
+        A=np.ones((n+1,)*3,np.int64)
+        for p in product(range(1,n+1),repeat=3):
+            if set(lab[i] for i in p)=={0,1,2}:A[p]=0
+        reflected_sparse=np.einsum("ia,jb,kc,abc->ijk",Y,Y,Y,A,optimize=True)
     def spent(ids):
         if not reserve:return 0
-        return sum((2**(3-len(ids))-1)*reserve
-                   for order in permutations(range(3))
-                   if all(lab[i]==j for i,j in zip(ids,order)))
+        def contribution(reverse):
+            s=0
+            for k in permutations(range(3)):
+                known=0
+                for i,group in zip(ids,k):
+                    if reverse and i-1>pivot:continue
+                    if lab[i]!=group:break
+                    known+=1
+                else:
+                    s+=2**(3-known)-1
+            return s
+        # Reflection interchanges the two extreme categories. Summing over
+        # all six permutations removes the need to relabel them explicitly.
+        if reflected:
+            pre=reflected_sparse[(0,)*(3-len(ids))+ids]
+            return reserve*(contribution(False)+contribution(True))/2+iv.mpf(int(pre))/10**9
+        return reserve*contribution(False)
     R=np.empty(cnt.shape,object)
     for raw in choose(range(n+1),3):
         ids=tuple(i for i in raw if i)

@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 49R.** Screen interpolation from restored physical endpoints. Test whether the eighteen-label law can reserve positive weight for six independent corrections and whether the endpoint copies can be removed. Quantify the necessary cost of restoring each dark region.
+**Current assignment — Note 49S.** Screen a positive product decomposition by squared differences of local coordinates. Compute the probability it costs and, if needed, change the fixed outside answers of the reserve while preserving all measured probabilities.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 49Q](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 49R](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What a dark spot can tell three readers](OpticalStates/three-readers.md) compares a single-qubit angular limit, a finite list and a countable law for the same optical source. [Replay Notes 49E–49N](OpticalStates/README.md#replay).
 
@@ -34,14 +34,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 49Q |
+| Criterion | Assessment after 49R |
 |---|---|
-| Proof | [General finite sign law](OpticalStates/extrasigns-proof.md) matches the eighteen-label auxiliary table exactly. |
-| Simplicity | Allowing additional switches avoids a provable obstruction at the price of a much longer list. |
-| Measurable distinction | [Checks](OpticalStates/extrasigns-check.md) cover the auxiliary settings. They are not laboratory angles. |
+| Proof | [Theorem](OpticalStates/realends-proof.md) proves a conditional extension and certifies the reserved probability. |
+| Simplicity | Local interpolation connects the regular angles to the dark points. It still requires a low-cost product rule. |
+| Measurable distinction | [Test](OpticalStates/realends-check.md) compares 491 triples with the source calculation, including no records. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** No actual rate has yet been restored by this finite construction.
+**Current limit.** A centrally computed correction is a test of the arithmetic alone.
 
 ## Progress
 
@@ -665,8 +665,9 @@
 | [49O](OpticalStates/darkroots.md) | Where exactly can the sign table vanish? | One cubic identifies every zero even with general projective analyzers. The previous shared law covers the equatorial neighborhoods of all of them. |
 | [49P](OpticalStates/tangentbox.md) | Can one modify only the six groups of problematic corners? | The simple one-switch auxiliary model fails even after removing its negative entries. A finite exact obstruction is available. |
 | [49Q](OpticalStates/extrasigns.md) | Does the finite obstruction survive extra sign changes? | The adjusted 18-label table admits a positive local model with unrestricted signs. The obstruction was specific to one-switch instructions. |
-| [49R](#from-a-wave-to-a-detector-record) | Can the real endpoints replace the duplicate labels? | Next |
-| [49S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [49R](OpticalStates/realends.md) | Can restored endpoints bridge the gaps? | A physical endpoint can be reused after repairing the special arc. The verified table sets aside 1.6 parts per thousand per row. |
+| [49S](#from-a-wave-to-a-detector-record) | Can small squares pay for the whole circle? | Next |
+| [49T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2819,7 +2820,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 49Q.** The local rule is increasingly complex even though the calibrated quantum model has not changed.
 
-**Next assignment, 49R.** Screen interpolation from restored physical endpoints. Test whether the eighteen-label law can reserve positive weight for six independent corrections and whether the endpoint copies can be removed. Quantify the necessary cost of restoring each dark region.
+**Five hundred and sixty-ninth decision, 30 December 2026.** [49R](OpticalStates/realends.md) reduces the whole circle to a bounded product decomposition and checks the finite reserve with reflected signs.
+
+**Simplicity check after 49R.** Reusing physical endpoints saves six labels. The constructive simulation is still far more complicated than direct quantum evaluation.
+
+**Next assignment, 49S.** Screen a positive product decomposition by squared differences of local coordinates. Compute the probability it costs and, if needed, change the fixed outside answers of the reserve while preserving all measured probabilities.
 
 ## Define what light could minimize
 
@@ -4160,6 +4165,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[49P · Fixing impossible probabilities still leaves a problem](OpticalStates/tangentbox.md)** The six-degree construction needs at least 2.04% dilution for the restricted auxiliary sign law. This is a limit of a calculation method.
 
 **[49Q · Allowing extra sign changes](OpticalStates/extrasigns.md)** The modified table is feasible without the single-switch hypothesis. Rare instructions with multiple changes remove the previous obstruction.
+
+**[49R · Reusing a corrected endpoint](OpticalStates/realends.md)** A local correction within each arc suffices if its positive product weights fit. The reserved law and the interpolation are verified separately.
 
 ## Decide what survives
 

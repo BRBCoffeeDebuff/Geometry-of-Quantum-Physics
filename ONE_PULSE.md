@@ -2249,6 +2249,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Allowing extra sign changes](OpticalStates/extrasigns.md) · A small weight of multiple-switch responses allows a table that looked impossible under a one-switch rule.
 
+## 489. Reusing a corrected endpoint
+
+[Reusing a corrected endpoint](OpticalStates/realends.md) · A reader may mix in a repaired endpoint, reducing the remaining task to a cost bound inside six boxes.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
