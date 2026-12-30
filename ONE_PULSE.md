@@ -2581,6 +2581,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Small turns on many paths](OpticalStates/manypaths.md) · Stability against weak independent turns in growing arrays forces integer orders with a consistent first path. A direct full turn tests fixed deviations more efficiently.
 
+## 572. The cheapest two-path wave has the wrong total
+
+[The cheapest two-path wave has the wrong total](OpticalStates/zerocost.md) · At fixed difference two the boundary energy is least for (1, −1). The ordinary pair costs 2 against 4/3 for the signed alternative.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
