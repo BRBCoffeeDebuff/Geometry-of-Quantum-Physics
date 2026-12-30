@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [The least a classical record must remember](OpticalStates/bias.md) For uniform qubit directions, the cosine model reaches an information lower bound. This uses the measured table and does not explain the origin of the probabilities.
+**Current finding** · [The geometry of a minimum record](OpticalStates/lean.md) Recover the hemisphere direction from the receiver's original decision probabilities. Rare extra clues prevent a uniform stability result.
 
 [How do two phase tests constrain the size of a detector reading?](OpticalStates/angles-and-amounts.md) connects light histories and a shared blank event to a conditional derivation of whole amounts. It spells out the phase law that still needs an explanation.
 
@@ -282,6 +282,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [44J · What connects a probability histogram to coherent return?](OpticalStates/armclock.md) | A bounded reversible pointer recovers an average phase but misses the blank probability. A 70/30 half-cycle gives squared pointer one, wave fraction .16 and zero complete classical returns. |
 | [44K · Can a phase-space return event explain the clock rule?](OpticalStates/region.md) | Stationary overlap obeys an established chain bound. A cosine-biased dial escapes and exactly reproduces the single-unit curve. |
 | [44L · What is the least information a classical preparation must carry?](OpticalStates/bias.md) | Rearrangement and an explicit sequence of angular tests match the known 1.208801-bit circle and 1.278652-bit sphere constructions under a uniform input prior. |
+| [44M · Is the cosine hemisphere forced at the information minimum?](OpticalStates/lean.md) | Every minimizing classical record reduces to the same cosine law and hemisphere answer up to null sets and redundant labels. A near-minimum controls averages only. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

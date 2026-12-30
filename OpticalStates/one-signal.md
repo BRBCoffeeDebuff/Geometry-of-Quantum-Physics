@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 44L in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 44M in brief.
 
 [How much geometry does a 70/30 prediction need?](winding-and-selection.md) follows a test from a phase dial to a table of measured binary answers.
 
@@ -674,6 +674,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## The least a classical record must remember
 
 [See the calculation](bias.md). A hemisphere with cosine-weighted directions attains the lowest classical information cost we derive from the given qubit probabilities.
+
+## The geometry of a minimum record
+
+[See the calculation](lean.md). Many classical devices can fit all the probabilities. Only the minimum-information ones have this particular geometry up to redundant labels.
 
 ## Take stock
 

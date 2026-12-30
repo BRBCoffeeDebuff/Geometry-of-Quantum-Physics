@@ -1709,6 +1709,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The least a classical record must remember](OpticalStates/bias.md) · A hemisphere with cosine-weighted directions attains the lowest classical information cost we derive from the given qubit probabilities.
 
+## 354. The geometry of a minimum record
+
+[The geometry of a minimum record](OpticalStates/lean.md) · Many classical devices can fit all the probabilities. Only the minimum-information ones have this particular geometry up to redundant labels.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
