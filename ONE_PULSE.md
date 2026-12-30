@@ -2021,6 +2021,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A pulse with a continuum of frequencies](OpticalStates/openfield.md) · Matched packets constrain a continuous spectrum. The best possible fringe has the same leading energy law.
 
+## 432. When the calibration error is larger than the signal
+
+[When the calibration error is larger than the signal](OpticalStates/thermaltolerance.md) · An off-scale reading still counts in a bounded test. Rare shared errors set the large-array limit.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

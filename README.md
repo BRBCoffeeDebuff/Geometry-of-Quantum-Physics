@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A pulse with a continuum of frequencies](OpticalStates/openfield.md) The sharp energy law survives in an open thermal field. A matched wave packet in each band and a common noise constraint suffice for the two bounds.
+**Current finding** · [When the calibration error is larger than the signal](OpticalStates/thermaltolerance.md) Rare shared errors can set the entire visibility limit. Counting readings in one bounded range gives a separate finite test without trusting unbounded tails.
 
 [What can light remember about a path?](OpticalStates/what-light-records.md) connects the minimum for a light history to interference, readable records and shared errors. [Replay Notes 47A–47J](OpticalStates/README.md#replay).
 
@@ -378,6 +378,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [47J · What fixes the rate at which an interference record fades?](OpticalStates/boxfringe.md) | For fixed entanglement depth and exact single-oscillator thermal states the best log visibility cost grows as the square root of the group count. A confined translation fixes its exact coefficient. |
 | [47K · Does the shape of the pulse matter when the receiver has many frequencies?](OpticalStates/twotones.md) | At fixed finite mode count the best leading cost uses total difference energy for a thermal receiver and the largest single-tone energy for separate calibrations. |
 | [47L · What happens to the best interference when a pulse has a continuum of frequencies?](OpticalStates/openfield.md) | The sharp fixed-depth coefficient survives for an entire locally thermal field with finite difference energy and finite thermal phase variance. |
+| [47M · How precisely would a receiver need to be calibrated?](OpticalStates/thermaltolerance.md) | With allowed local state error the leading log penalty is the smaller of the exact cost and the calibration exponent. Fixed error becomes a contrast floor for the supremum. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
