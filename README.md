@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Three moving dials and seven instructions](OpticalStates/darkcube.md) A shared list can match the complete ideal distribution even with all dials varying within a small cube. The proof keeps all lower moments fixed while changing the triple rate.
 
+[What a dark spot can tell three readers](OpticalStates/three-readers.md) compares a single-qubit angular limit, a finite list and a countable law for the same optical source. [Replay Notes 49E–49M](OpticalStates/README.md#replay).
+
 [One wave, many readers](OpticalStates/one-wave-many-readers.md) connects a minimum over time to the exact phase contrast that can be distributed with a common arrow description. [Replay Notes 49A–49D](OpticalStates/README.md#replay).
 
 [What changes when we keep the time of arrival?](OpticalStates/what-the-clock-keeps.md) links the minimum over a light history to a list of angles that explains every beam total and fails on a timed pair. [Replay Notes 48S–48Z](OpticalStates/README.md#replay).
