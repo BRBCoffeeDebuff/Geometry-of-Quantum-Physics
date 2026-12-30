@@ -2833,6 +2833,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Three fringes and one report](OpticalStates/sparefringe.md) · At perfect counts each pair's contrast is bounded by the report probability on the remaining input. Shared randomness realizes every allowed triple for distinct freely programmable settings.
 
+## 635. Two measured turns
+
+[Two measured turns](OpticalStates/twosteps.md) · The least squared angle per gap, summed over three inputs, singles out whole delivery for perfect reporting. Counting just the total turn fails. Continuous monitoring can reveal additional cost.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

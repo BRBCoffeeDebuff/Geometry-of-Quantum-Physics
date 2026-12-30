@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 55H.** Screen a geometric cost built from measured response angles. Ask whether one budget for the actual prepared state can replace a uniform bound on the generator.
+**Current assignment — Note 55I.** Screen the original harmonic filling cost on the response of a meter. Test whether it can do the same work as squared speed without a new minimization law.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 55G](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 55H](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What do three lamps tell us about a wave?](OpticalStates/what-three-lamps-test.md) One calibrated count test and a vacuum run constrain all single-excitation records at three or more isolated sites. A stronger coherent test gives a timing prediction. The input excitation remains assumed. [Replay Notes 54O–54Z](OpticalStates/README.md#replay).
 
@@ -62,14 +62,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 55G |
+| Criterion | Assessment after 55H |
 |---|---|
-| Proof | [Derivation](OpticalStates/sparefringe-proof.md) and boundary of validity. |
-| Simplicity | The three complex numbers give an exact compatibility check using just a shared random label. Ordinary quantum interference supplies the formula. |
-| Measurable distinction | [Tests](OpticalStates/sparefringe-check.md) and [results](OpticalStates/sparefringe-data.csv). |
+| Proof | [Derivation](OpticalStates/twosteps-proof.md) and boundary of validity. |
+| Simplicity | Two measured angles suffice for the minimum. The direct fringe test is stronger for rejection. The weighted cost still needs a physical reason. |
+| Measurable distinction | [Tests](OpticalStates/twosteps-check.md) and [results](OpticalStates/twosteps-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A fringe test requires coherent access to the same response and a stable assignment. Free controls leave the amount undetermined.
+**Current limit.** The gaps are supplied and this choice of cost is a hypothesis. The count rule and turn-to-action scale remain open.
 
 ## Progress
 
@@ -839,8 +839,9 @@
 | [55E](OpticalStates/shortmark.md) | How far must a local pointer turn to give exactly one report? | At the minimum calibrated peak sensitivity, perfect reports force all the action to the reporting site under a product input assumption. Increasing sensitivity by a factor of 10/7 hides an 80%, 10%, 10% split. |
 | [55F](OpticalStates/litshare.md) | How much action actually reaches a reporting lamp? | Random assignment and one spare bound the mean amount at the lamp that lights, even with entangled memories. At minimum sensitivity a perfect lamp gets everything. At twice that sensitivity an empty site can light. |
 | [55G](OpticalStates/sparefringe.md) | Can measured interference replace a worst-case meter calibration? | At perfect counts each pair's contrast is bounded by the report probability on the remaining input. Shared randomness realizes every allowed triple for distinct freely programmable settings. |
-| [55H](#from-a-wave-to-a-detector-record) | Can a sum of measured squared angles certify a whole deposit? | Next |
-| [55I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [55H](OpticalStates/twosteps.md) | Does a geometric cost on the actual meter select whole delivery? | The least squared angle per gap, summed over three inputs, singles out whole delivery for perfect reporting. Counting just the total turn fails. Continuous monitoring can reveal additional cost. |
+| [55I](#from-a-wave-to-a-detector-record) | Can the time-history surface select a whole receipt using the same cost? | Next |
+| [55J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3594,7 +3595,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 55G.** The three complex numbers give an exact compatibility check using just a shared random label. Ordinary quantum interference supplies the formula.
 
-**Next assignment, 55H.** Screen a geometric cost built from measured response angles. Ask whether one budget for the actual prepared state can replace a uniform bound on the generator.
+**Seven hundred and fifteenth decision, 30 December 2026.** [55H](OpticalStates/twosteps.md) gives a geometric selection principle for replaceable meters with known input fractions. It uses a different cost from the harmonic filling of a time history.
+
+**Simplicity check after 55H.** Two measured angles suffice for the minimum. The direct fringe test is stronger for rejection. The weighted cost still needs a physical reason.
+
+**Next assignment, 55I.** Screen the original harmonic filling cost on the response of a meter. Test whether it can do the same work as squared speed without a new minimization law.
 
 ## Define what light could minimize
 
@@ -5227,6 +5232,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[55F · The spare lamp test](OpticalStates/litshare.md)** Random assignment and one spare bound the mean amount at the lamp that lights, even with entangled memories. At minimum sensitivity a perfect lamp gets everything. At twice that sensitivity an empty site can light.
 
 **[55G · Three fringes and one report](OpticalStates/sparefringe.md)** At perfect counts each pair's contrast is bounded by the report probability on the remaining input. Shared randomness realizes every allowed triple for distinct freely programmable settings.
+
+**[55H · Two measured turns](OpticalStates/twosteps.md)** The least squared angle per gap, summed over three inputs, singles out whole delivery for perfect reporting. Counting just the total turn fails. Continuous monitoring can reveal additional cost.
 
 ## Decide what survives
 
