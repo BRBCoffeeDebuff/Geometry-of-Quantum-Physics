@@ -2517,6 +2517,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The same shortest turn for opposite payments](OpticalStates/pairturn.md) · Both optimal encodings cost arccos(1/√3) in integrated half spectral width. One always splits the photons and the other never does.
 
+## 556. One phase operation falls short
+
+[One phase operation falls short](OpticalStates/phasewall.md) · Even an arbitrary diagonal two-photon phase between passive networks leaves a finite gap to the optimal whole answer.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
