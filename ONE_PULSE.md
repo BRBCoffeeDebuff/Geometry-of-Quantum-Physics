@@ -2045,6 +2045,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One dividing line suffices when we can choose the wave](OpticalStates/oneline.md) · A single dividing line suffices for a freely prepared meter. Three cuts can be much better for an imposed pair of peaks.
 
+## 438. Does a reliable meter force a common unit?
+
+[Does a reliable meter force a common unit?](OpticalStates/alltotals.md) · One needle can read all combinations reliably only on a common scale if it must name the exact total. A fixed tolerance changes the conclusion.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [One dividing line suffices when we can choose the wave](OpticalStates/oneline.md) A speed limit for a moving window on the dial and a wave energy bound settle the joint optimization. With the preparation fixed a single cut can fail badly.
+**Current finding** · [Does a reliable meter force a common unit?](OpticalStates/alltotals.md) Uniformly positive success at naming every sum forces a common step. The same reasoning applies to a classical scale and fails for a fixed tolerance.
 
 [What can light remember about a path?](OpticalStates/what-light-records.md) connects the minimum for a light history to interference, readable records and shared errors. [Replay Notes 47A–47J](OpticalStates/README.md#replay).
 
@@ -384,6 +384,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [47P · Can wave readings alone replace the excitation counter?](OpticalStates/wavecall.md) | A labeled thermal oscillator still gives overlapping readings through Gaussian optics. A confined wave of finite excitation changes that conclusion. |
 | [47Q · Which wave is best for a noisy sign reading?](OpticalStates/softmeter.md) | Add the local sign error to the oscillator potential and tune its weight to the preparation budget. The best shape depends on the actual noise. |
 | [47R · Can a more complicated map of readings improve the answer?](OpticalStates/oneline.md) | The energy price of shaping the wave limits the gain from arbitrary stripes. One line suffices when we can choose the preparation. |
+| [47S · Does reliable readout of all sums require a common step?](OpticalStates/alltotals.md) | One meter with uniformly positive exact naming success needs a common step. Allowing a fixed tolerance removes the conclusion. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
