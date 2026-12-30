@@ -2861,6 +2861,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A budget for every reachable state](OpticalStates/allstates.md) · A uniform bound on all accessible states recovers the single signed response even when the controls interact. A five-dimensional reader passes all words with average cost under one and fails the count 37% of the time.
 
+## 642. Two shorter tests
+
+[Two shorter tests](OpticalStates/smallturns.md) · A multiple-mark check and a destructive interference test on one step bound wrong counts after three steps. Sevenfold phase rates pass identically and disagree between steps.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
