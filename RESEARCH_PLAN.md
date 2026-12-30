@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 46N.** Screen tests of multiple paths by binary group phases, address codes, entanglement verification and compressed optical measurements. Can a logarithmic number of calibrated delays certify whole routing for every input with unknown retrieval? Distinguish the number of controls, preparations and trials, include odd mode counts and test finite sensitivity.
+**Current assignment — Note 46O.** Screen convex approximation and error-correcting codes for the best worst-case sensitivity of these optical comparisons. Can two profiles avoid the crowding penalty? Compare designs with more settings, equal trial budgets and a common calibration threshold.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 46M](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 46N](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [How much of a quantum state can a surface reveal?](OpticalStates/from-silence.md) A dim reference can separate pure states from arbitrary mixtures under quantum assumptions. The [finite phase test](OpticalStates/eightphases.md) shows what a few settings miss. [Replay Notes 46A–46H](OpticalStates/README.md#replay).
 
@@ -16,14 +16,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 46M |
+| Criterion | Assessment after 46N |
 |---|---|
-| Proof | [Opposite local rotations](OpticalStates/bothways-proof.md) give an order-sharp square-root bound on energy-law error despite unknown recovery. |
-| Simplicity | Delaying the complement implements the opposite sign when only two bodies share the budget. Changing the input alone can fail. |
-| Measurable distinction | [Four optical settings](OpticalStates/bothways-check.md) can constrain partial deposits much more tightly on a balanced preparation than on arbitrary ones. No new dynamics. |
+| Proof | [Two local profiles](OpticalStates/arcaddress-proof.md) identify all internal fractions at exact target probabilities when every label is strictly exposed and phase coupling is trusted. |
+| Simplicity | A split lies on a chord. Two delay patterns suffice for arbitrary path count with perfect precision. |
+| Measurable distinction | [Four-path test](OpticalStates/arcaddress-check.md) predicts .621% failures for a specified faulty path. Seventeen paths give only three per million. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The local phase must be coupled to the actual deposited energy. The projectors, energy budget and quantum probabilities remain assumptions.
+**Current limit.** Quantum inputs, joint probabilities, a fixed budget and local controls remain assumptions. The circle gives no action scale.
 
 ## Progress
 
@@ -565,8 +565,9 @@
 | [46K](OpticalStates/twoecho.md) | Can two returns determine whole transfer and the path weights on an input plane? | Yes up to one orientation under a bounded local phase and perfect reversal. Finite errors admit a uniform transport bound, yet an incorrect inverse can fool both tests. |
 | [46L](OpticalStates/threechecks.md) | Can optical tests identify the orientation despite an unknown recovery channel? | A trusted quarter turn and three exact projections suffice, but a tilted storage basis forces fourth-root sensitivity to probability errors. |
 | [46M](OpticalStates/bothways.md) | Does reversing the local phase restore square-root precision with unknown retrieval? | Yes for calibrated opposite rotations. Changing to the orthogonal optical input alone fails. Upper bounds for general inputs are still loose. |
-| [46N](#from-a-wave-to-a-detector-record) | Can delaying groups of receivers together constrain the whole multipath energy law? | Next |
-| [46O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [46N](OpticalStates/arcaddress.md) | Can delaying groups of receivers together constrain the whole multipath energy law? | Two analog profiles suffice at exact probabilities. The exposed points of a convex hull identify the energy destination. Precision degrades quickly. |
+| [46O](#from-a-wave-to-a-detector-record) | How fast must the worst case deteriorate with two patterns? | Next |
+| [46P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2382,7 +2383,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 46M.** The extra setting has a simple physical implementation under a sharp closed budget. The statistical burden remains large.
 
-**Next assignment, 46N.** Screen tests of multiple paths by binary group phases, address codes, entanglement verification and compressed optical measurements. Can a logarithmic number of calibrated delays certify whole routing for every input with unknown retrieval? Distinguish the number of controls, preparations and trials, include odd mode counts and test finite sensitivity.
+**Four hundred and eighty-seventh decision, 30 December 2026.** [46N](OpticalStates/arcaddress.md) identifies a necessary and sufficient geometric criterion under bounded, calibrated local delays and gives two profiles for arbitrarily many paths.
+
+**Simplicity check after 46N.** Two real settings hide many precise controls. Binary settings need only on and off values.
+
+**Next assignment, 46O.** Screen convex approximation and error-correcting codes for the best worst-case sensitivity of these optical comparisons. Can two profiles avoid the crowding penalty? Compare designs with more settings, equal trial budgets and a common calibration threshold.
 
 ## Define what light could minimize
 
@@ -3559,6 +3564,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[46L · Three projections with unknown retrieval](OpticalStates/threechecks.md)** Three ideal optical checks identify the local energy orientation. A ten percent routing error can hide behind one failed projection in ten thousand.
 
 **[46M · Delay each body in turn](OpticalStates/bothways.md)** Conjugate local phases expose hidden routing errors. Under a closed two-body budget one may delay the other body to reverse the relative phase.
+
+**[46N · Two delays give every receiver a place on a circle](OpticalStates/arcaddress.md)** Whole deposits fall on a circle. Splits land inside it. Two delay patterns suffice with exact quantum measurements but become difficult to read as paths crowd together.
 
 ## Decide what survives
 

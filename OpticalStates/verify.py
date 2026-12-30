@@ -296,7 +296,8 @@ def main():
                        "oneclock.py", "oneclock_plot.py",
                        "twoecho.py", "twoecho_plot.py",
                        "threechecks.py", "threechecks_plot.py",
-                       "bothways.py", "bothways_plot.py"):
+                       "bothways.py", "bothways_plot.py",
+                       "arcaddress.py", "arcaddress_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

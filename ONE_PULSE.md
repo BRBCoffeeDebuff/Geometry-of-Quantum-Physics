@@ -1921,6 +1921,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Delay each body in turn](OpticalStates/bothways.md) · The shifted outputs should be perfectly distinguishable. This forces a semicircle condition on the stored energy and improves sensitivity to path errors.
 
+## 407. Two delays give every receiver a place on a circle
+
+[Two delays give every receiver a place on a circle](OpticalStates/arcaddress.md) · The phase coordinates of a split lie on a chord. Two measurements plus a baseline can force a unique assignment, although small errors rapidly limit this conclusion.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

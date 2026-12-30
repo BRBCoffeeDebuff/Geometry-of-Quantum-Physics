@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Delay each body in turn](OpticalStates/bothways.md) Conjugate local phases expose hidden routing errors. Under a closed two-body budget one may delay the other body to reverse the relative phase.
+**Current finding** · [Two delays give every receiver a place on a circle](OpticalStates/arcaddress.md) Whole deposits fall on a circle. Splits land inside it. Two delay patterns suffice with exact quantum measurements but become difficult to read as paths crowd together.
 
 [How much of a quantum state can a surface reveal?](OpticalStates/from-silence.md) A dim reference can separate pure states from arbitrary mixtures under quantum assumptions. The [finite phase test](OpticalStates/eightphases.md) shows what a few settings miss. [Replay Notes 46A–46H](OpticalStates/README.md#replay).
 
@@ -347,6 +347,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [46K · Can two returns determine whole transfer and the path weights on an input plane?](OpticalStates/twoecho.md) | Yes up to one orientation under a bounded local phase and perfect reversal. Finite errors admit a uniform transport bound, yet an incorrect inverse can fool both tests. |
 | [46L · Can optical tests identify the orientation despite an unknown recovery channel?](OpticalStates/threechecks.md) | A trusted quarter turn and three exact projections suffice, but a tilted storage basis forces fourth-root sensitivity to probability errors. |
 | [46M · Does reversing the local phase restore square-root precision with unknown retrieval?](OpticalStates/bothways.md) | Yes for calibrated opposite rotations. Changing to the orthogonal optical input alone fails. Upper bounds for general inputs are still loose. |
+| [46N · Can delaying groups of receivers together constrain the whole multipath energy law?](OpticalStates/arcaddress.md) | Two analog profiles suffice at exact probabilities. The exposed points of a convex hull identify the energy destination. Precision degrades quickly. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
