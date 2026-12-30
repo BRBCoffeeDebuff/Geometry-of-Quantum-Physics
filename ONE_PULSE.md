@@ -2165,6 +2165,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Two meanings of a fading fringe](OpticalStates/visibility.md) · A random phase reproduces a fading fringe but can miss an entire family of count correlations. A timing bit helps recover them.
 
+## 468. A little timing protects a fragile inference
+
+[A little timing protects a fragile inference](OpticalStates/viscost.md) · As the paths become harder to mark, the missing fourth-order contribution sets a gentler error exponent for an alternating clock.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

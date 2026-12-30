@@ -357,7 +357,8 @@ def main():
                        "darkmode.py", "darkmode_plot.py",
                        "shortmix.py", "shortmix_plot.py",
                        "missingterm.py", "missingterm_plot.py",
-                       "visibility.py", "visibility_plot.py"):
+                       "visibility.py", "visibility_plot.py",
+                       "viscost.py", "viscost_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

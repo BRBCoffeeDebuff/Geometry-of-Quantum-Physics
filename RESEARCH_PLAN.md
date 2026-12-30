@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 48W.** Screen visibility extrapolation and moment stability. Quantify the bias amplification when one cannot separate the paths fully. Can retaining one timing bit reduce the penalty, and can a simpler physical control do better?
+**Current assignment — Note 48X.** Screen cap-free photon inference, analytic continuation and unstable inverse thinning. Remove the hard number ceiling and separate identifiability from stable estimation with finite overlap settings. Seek a bounded statistic and a rigorous tail control without a source model.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 48V](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 48W](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [From a shortest wave to a single count](OpticalStates/from-a-push-to-a-count.md) connects the minimum over time, a finite energy store and two sources that agree on every timestamp at either exit. [Replay Notes 48G–48R](OpticalStates/README.md#replay).
 
@@ -28,14 +28,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 48V |
+| Criterion | Assessment after 48W |
 |---|---|
-| Proof | [Visibility settings](OpticalStates/visibility-proof.md) cost one per two photons for total counts and one per four for two time groups, plus one for the constant term. |
-| Simplicity | The same optical contrast can conceal different correlations. Independent path marks remove exchanges that survive common phase noise. |
-| Measurable distinction | [Proposed comparison](OpticalStates/visibility-check.md) gives a .410 percentage point single-count gap for a half overlap. |
+| Proof | [Calibration exponents](OpticalStates/viscost-proof.md) hold at every fixed photon cap under arbitrary unresolved labels. |
+| Simplicity | A hidden cancellation costs two photons to fool a total and four to fool the timing record. |
+| Measurable distinction | [Precision example](OpticalStates/viscost-check.md) compares the table accuracy needed to protect a .05 change in incident single probability. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Distinct overlap counts exclude the fully marked case and do not include independent phase patterns. Precision matters.
+**Current limit.** The calculation prices calibration error in TV. It gives no general trial count or guarantee on unbounded sources.
 
 ## Progress
 
@@ -638,8 +638,9 @@
 | [48T](OpticalStates/shortmix.md) | Can a short optical delay replace a full coherent inverse? | Two times at a sixty-degree phase reveal the difference that escaped every clock. The best single output shape across all times is the image of the smoothest input. |
 | [48U](OpticalStates/missingterm.md) | How much of the matched wave follows from the geometry alone? | The smoothest wave fails on another pair. For three times and at most four photons one extra probability fixes what the clock missed, even with hidden labels. |
 | [48V](OpticalStates/visibility.md) | Can a single adjustable link replace a coherent temporal processor? | Path marking and phase noise can match one-photon visibility and disagree on counting. Keeping odd and even counts halves the leading setting cost for number recovery. |
-| [48W](#from-a-wave-to-a-detector-record) | How stable is number recovery when every allowed setting leaves interference? | Next |
-| [48X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [48W](OpticalStates/viscost.md) | How stable is number recovery when every allowed setting leaves interference? | A timing bit halves the leading power of noise amplification when the marker range narrows. Even the improved inversion can still be ill-conditioned. |
+| [48X](#from-a-wave-to-a-detector-record) | What can we recover without assuming a photon ceiling? | Next |
+| [48Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2705,7 +2706,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 48V.** A quartic identity explains how a timing bit reduces the visibility settings needed. A fully marked path remains simpler if allowed.
 
-**Next assignment, 48W.** Screen visibility extrapolation and moment stability. Quantify the bias amplification when one cannot separate the paths fully. Can retaining one timing bit reduce the penalty, and can a simpler physical control do better?
+**Five hundred and forty-eighth decision, 30 December 2026.** [48W](OpticalStates/viscost.md) proves the timing and total error exponents, including physical lower examples and a sharp Chebyshev bound for the fully marked histogram.
+
+**Simplicity check after 48W.** The multiplicity of one quartic identity sets the noise exponent. Perfect data and a stable laboratory inference remain different claims.
+
+**Next assignment, 48X.** Screen cap-free photon inference, analytic continuation and unstable inverse thinning. Remove the hard number ceiling and separate identifiability from stable estimation with finite overlap settings. Seek a bounded statistic and a rigorous tail control without a source model.
 
 ## Define what light could minimize
 
@@ -4004,6 +4009,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[48U · When the smoothest shape fails](OpticalStates/missingterm.md)** An isolated central input corrects a missing number coefficient. A prepared counterexample defeats the entire smooth-mode histogram.
 
 **[48V · Two meanings of a fading fringe](OpticalStates/visibility.md)** With unknown hidden labels and strictly positive marker overlaps, a single timing bit cuts the leading number of distinct overlap settings in half.
+
+**[48W · A little timing protects a fragile inference](OpticalStates/viscost.md)** A narrow control range amplifies errors. One timing bit reduces the exponent from the number of pairs to the number of groups of four.
 
 ## Decide what survives
 
