@@ -2157,6 +2157,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [When the smoothest wave reveals a hidden difference](OpticalStates/shortmix.md) · A sixty-degree phase exposes the difference. Across four times the smoothest wave wins for a particular pair of inputs.
 
+## 466. When the smoothest shape fails
+
+[When the smoothest shape fails](OpticalStates/missingterm.md) · Different preparations defeat the smoothest wave. One extra statistic works for a three-time clock with a four-photon cap.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

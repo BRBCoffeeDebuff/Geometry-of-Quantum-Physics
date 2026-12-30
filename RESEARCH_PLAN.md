@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 48U.** Screen the link between maximum transmission and maximum distinguishability. Test all input mixtures that defeat the full clock in the smallest three-time device. Check whether multi-mode total counting or a fourth input time breaks the coincidence.
+**Current assignment — Note 48V.** Screen incident-number recovery with an adjustable splitter and finite visibility. Ask how many independent settings are necessary for arbitrary lengths, hidden internal states and a photon cap. Separate an ideal solution from a stable one with restricted controls.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 48T](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 48U](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [From a shortest wave to a single count](OpticalStates/from-a-push-to-a-count.md) connects the minimum over time, a finite energy store and two sources that agree on every timestamp at either exit. [Replay Notes 48G–48R](OpticalStates/README.md#replay).
 
@@ -28,14 +28,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 48T |
+| Criterion | Assessment after 48U |
 |---|---|
-| Proof | [Matching the smoothest wave](OpticalStates/shortmix-proof.md) is optimal for one-mode counting on the two hidden-label sources. |
-| Simplicity | Only the fourth moment differs. The optimal output is the image of the least-loss input. |
-| Measurable distinction | [One-port comparison](OpticalStates/shortmix-check.md) passes the .001 rate allowance across four times but fails across two. |
+| Proof | [The missing coefficient](OpticalStates/missingterm-proof.md) identifies a sufficient extra statistic and the necessity of cancelling an outside time for a fixed projection. |
+| Simplicity | Recombining remote times can introduce an unknown hidden exchange. Cancelling one of those times avoids it. |
+| Measurable distinction | [Three-time inverse](OpticalStates/missingterm-check.md) recovers all 110 columns but fails the laboratory bias budget. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Optimality here is specific to one measurement class and the specified sources.
+**Current limit.** The result assumes a four-photon cap. A fourth input time defeats this particular projection.
 
 ## Progress
 
@@ -636,8 +636,9 @@
 | [48R](OpticalStates/fullclock.md) | Does a complete arrival record restore number information when internal states are hidden? | Two unresolved polarizations suffice to make every timestamp distribution at either exit identical for sources with different single probabilities. Access to both exits on each launch separates them. |
 | [48S](OpticalStates/darkmode.md) | Can coherent access to one boundary recover what every timestamp misses? | Sorting the wave and equalizing its transmitted modes recovers the incident number distribution in principle. The faintest direction sets the worst-case price. |
 | [48T](OpticalStates/shortmix.md) | Can a short optical delay replace a full coherent inverse? | Two times at a sixty-degree phase reveal the difference that escaped every clock. The best single output shape across all times is the image of the smoothest input. |
-| [48U](#from-a-wave-to-a-detector-record) | How much of the matched wave follows from the geometry alone? | Next |
-| [48V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [48U](OpticalStates/missingterm.md) | How much of the matched wave follows from the geometry alone? | The smoothest wave fails on another pair. For three times and at most four photons one extra probability fixes what the clock missed, even with hidden labels. |
+| [48V](#from-a-wave-to-a-detector-record) | Can a single adjustable link replace a coherent temporal processor? | Next |
+| [48W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2695,7 +2696,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 48T.** The smoothest input gives an optimal output mode for this particular discrimination. A direct joint count is still less demanding.
 
-**Next assignment, 48U.** Screen the link between maximum transmission and maximum distinguishability. Test all input mixtures that defeat the full clock in the smallest three-time device. Check whether multi-mode total counting or a fourth input time breaks the coincidence.
+**Five hundred and forty-sixth decision, 30 December 2026.** [48U](OpticalStates/missingterm.md) characterizes the single missing direction in the clock data, supplies the optimal one-mode completion by response strength and refutes universality of the smoothest wave.
+
+**Simplicity check after 48U.** The best known pair test need not recover the input weights universally. Removing one exchange ambiguity fixes the deficit at a high noise cost.
+
+**Next assignment, 48V.** Screen incident-number recovery with an adjustable splitter and finite visibility. Ask how many independent settings are necessary for arbitrary lengths, hidden internal states and a photon cap. Separate an ideal solution from a stable one with restricted controls.
 
 ## Define what light could minimize
 
@@ -3990,6 +3995,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[48S · The faintest wave sets the price](OpticalStates/darkmode.md)** The weakest direction gives an exact worst-case experiment. Uniform attenuation leaves the two test sources much too close at the stated precision.
 
 **[48T · When the smoothest wave reveals a hidden difference](OpticalStates/shortmix.md)** For the specified preparations a sixty-degree shift suffices. A matched half sine maximizes the difference for one projected mode.
+
+**[48U · When the smoothest shape fails](OpticalStates/missingterm.md)** An isolated central input corrects a missing number coefficient. A prepared counterexample defeats the entire smooth-mode histogram.
 
 ## Decide what survives
 

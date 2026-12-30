@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [When the smoothest wave reveals a hidden difference](OpticalStates/shortmix.md) For the specified preparations a sixty-degree shift suffices. A matched half sine maximizes the difference for one projected mode.
+**Current finding** · [When the smoothest shape fails](OpticalStates/missingterm.md) An isolated central input corrects a missing number coefficient. A prepared counterexample defeats the entire smooth-mode histogram.
 
 [From a shortest wave to a single count](OpticalStates/from-a-push-to-a-count.md) connects the minimum over time, a finite energy store and two sources that agree on every timestamp at either exit. [Replay Notes 48G–48R](OpticalStates/README.md#replay).
 
@@ -418,6 +418,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [48R · Does a complete arrival record restore number information when internal states are hidden?](OpticalStates/fullclock.md) | Two unresolved polarizations suffice to make every timestamp distribution at either exit identical for sources with different single probabilities. Access to both exits on each launch separates them. |
 | [48S · Can coherent access to one boundary recover what every timestamp misses?](OpticalStates/darkmode.md) | Sorting the wave and equalizing its transmitted modes recovers the incident number distribution in principle. The faintest direction sets the worst-case price. |
 | [48T · Can a short optical delay replace a full coherent inverse?](OpticalStates/shortmix.md) | Two times at a sixty-degree phase reveal the difference that escaped every clock. The best single output shape across all times is the image of the smoothest input. |
+| [48U · How much of the matched wave follows from the geometry alone?](OpticalStates/missingterm.md) | The smoothest wave fails on another pair. For three times and at most four photons one extra probability fixes what the clock missed, even with hidden labels. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
