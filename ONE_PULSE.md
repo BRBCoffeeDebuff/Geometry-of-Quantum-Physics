@@ -2033,6 +2033,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A hint about the noise can permit a certain answer](OpticalStates/raretag.md) · A single yes-or-no fact about the background can permit exact decisions. One mistaken tag can undo the guarantee.
 
+## 435. When a wave can give a certain answer
+
+[When a wave can give a certain answer](OpticalStates/wavecall.md) · A thermal tail can rule out certainty. A sharp edge permits it at finite mean energy yet loses to a squeezed wave under the tested noise.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

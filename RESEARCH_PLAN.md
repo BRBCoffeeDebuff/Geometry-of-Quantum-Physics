@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 47P.** Screen Gaussian versus non-Gaussian unambiguous discrimination, steering and thermal pure-state decompositions. Can a receiver with a classical preparation record reach exact certainty using only continuous wave quadratures? Compare access to a quantum partner and account for the origin of discrete measurements.
+**Current assignment — Note 47Q.** Screen binary displacement detection, noisy homodyne, variational probe design and receiver optimization. At the same seed energy can one derive a better wave for finite resolution and certify what part of the design is optimal?
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 47O](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 47P](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What can light remember about a path?](OpticalStates/what-light-records.md) connects the minimum for a light history to interference, readable records and shared errors. [Replay Notes 47A–47J](OpticalStates/README.md#replay).
 
@@ -22,14 +22,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 47O |
+| Criterion | Assessment after 47P |
 |---|---|
-| Proof | [Side-information limit](OpticalStates/raretag-proof.md) allows arbitrary quantum assistance independent of the sign. |
-| Simplicity | The support of one common label explains the successful decision. |
-| Measurable distinction | [Shuffled label control](OpticalStates/raretag-check.md) tests an ideal correlation under standard quantum theory. |
+| Proof | [Theorem](OpticalStates/wavecall-proof.md) gives a thermal obstruction and a unique minimum balanced cost after removing thermal preparation. |
+| Simplicity | The confined oscillator price is a quantum variational prediction. |
+| Measurable distinction | [Test](OpticalStates/wavecall-check.md) fails at the registered bias allowance. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Exact occupation information and a counter remain supplied. The repeated signal cost diverges as the label information falls.
+**Current limit.** Exact compact support is a strong premise and a position result is assumed.
 
 ## Progress
 
@@ -599,8 +599,9 @@
 | [47M](OpticalStates/thermaltolerance.md) | How precisely would a receiver need to be calibrated? | With allowed local state error the leading log penalty is the smaller of the exact cost and the calibration exponent. Fixed error becomes a contrast floor for the supremum. |
 | [47N](OpticalStates/warmdecision.md) | Can an ordinary warm pulse write a certain sign? | Fresh thermal probes cannot declare an error-free sign at any finite round. The stopped difference energy has an information lower bound, approached in leading order by a pilot and count test. |
 | [47O](OpticalStates/raretag.md) | Can a hint about the background make an exact record possible? | A binary tag can unlock conclusive signs at unchanged thermal marginal. Even a general quantum side system cannot improve the leading log enhancement at small mutual information. |
-| [47P](#from-a-wave-to-a-detector-record) | Can wave readings alone replace the excitation counter? | Next |
-| [47Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [47P](OpticalStates/wavecall.md) | Can wave readings alone replace the excitation counter? | A labeled thermal oscillator still gives overlapping readings through Gaussian optics. A confined wave of finite excitation changes that conclusion. |
+| [47Q](#from-a-wave-to-a-detector-record) | Which wave is best for a noisy sign reading? | Next |
+| [47R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2531,7 +2532,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 47O.** A binary label attains the leading log gain. It assumes the very kind of exact threshold a detector theory needs to explain.
 
-**Next assignment, 47P.** Screen Gaussian versus non-Gaussian unambiguous discrimination, steering and thermal pure-state decompositions. Can a receiver with a classical preparation record reach exact certainty using only continuous wave quadratures? Compare access to a quantum partner and account for the origin of discrete measurements.
+**Five hundred and fifteenth decision, 30 December 2026.** [47P](OpticalStates/wavecall.md) bounds the seed and displacement cost of exact position decisions and rules out conclusive Gaussian readings of classically labeled thermal preparations.
+
+**Simplicity check after 47P.** An interval replaces the optimization over decision regions. The energy law and position probability remain inputs.
+
+**Next assignment, 47Q.** Screen binary displacement detection, noisy homodyne, variational probe design and receiver optimization. At the same seed energy can one derive a better wave for finite resolution and certify what part of the design is optimal?
 
 ## Define what light could minimize
 
@@ -3764,6 +3769,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[47N · Can a warm pulse write a certain sign?](OpticalStates/warmdecision.md)** Fresh thermal pulses cannot certify an exact sign in finite rounds. A pilot and photon check can approach the leading energy bound for very small error.
 
 **[47O · A hint about the noise can permit a certain answer](OpticalStates/raretag.md)** A threshold label can reach the leading gain of arbitrary side information while leaving the local thermal background unchanged. Many more attempts are needed as the label gets rarer.
+
+**[47P · When a wave can give a certain answer](OpticalStates/wavecall.md)** A confined seed costs finite energy and separates two ideal readings. The edge loses its advantage against a squeezed wave in the planned noisy test.
 
 ## Decide what survives
 
