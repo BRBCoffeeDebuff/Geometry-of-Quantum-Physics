@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A half-turn and two chords](OpticalStates/halfturn.md) In the three-mode experiment the best three-symbol compression of a half-turn symmetric record has 15.85% error. Without this symmetry the best error is 11.02%.
+**Current finding** · [A six-phase test of one earlier record](OpticalStates/sixclock.md) Six trusted phase inputs give 9.18% ideal error for separate readouts and at least 14.64% for any common earlier measurement. A three-corner chord proves the difference.
 
 [How much light does a reliable answer cost?](OpticalStates/a-semicircle-of-light.md) One disk with half its edge dark gives a sharp geometric minimum. Sending the clock inside the message changes the bound. [Replay Notes 51A–51K](OpticalStates/README.md#replay).
 
@@ -517,6 +517,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [51W · Can a three-mode detector rule out the single-angle reduction?](OpticalStates/triplet.md) | A three-mode Fourier reader achieves 11.02% error where any three-symbol compression of one covariant angle at the same mean exceeds 15.4%. A finite test includes all missed and coincident gates. |
 | [51X · Which rotations must an intermediate reading respect?](OpticalStates/polyclock.md) | With three occupied orders the best three-symbol record is fixed by a regular polygon sum for any cyclic symmetry of order at least three. Common rotations of additional angles cannot beat the full covariance bound. |
 | [51Y · Does respecting just a half-turn already constrain the detector?](OpticalStates/halfturn.md) | In the three-mode experiment the best three-symbol compression of a half-turn symmetric record has 15.85% error. Without this symmetry the best error is 11.02%. |
+| [51Z · Could one saved reading answer either detector setting?](OpticalStates/sixclock.md) | Six trusted phase inputs give 9.18% ideal error for separate readouts and at least 14.64% for any common earlier measurement. A three-corner chord proves the difference. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

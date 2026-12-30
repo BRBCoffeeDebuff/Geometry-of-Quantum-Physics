@@ -2489,6 +2489,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A half-turn and two chords](OpticalStates/halfturn.md) · In the three-mode experiment the best three-symbol compression of a half-turn symmetric record has 15.85% error. Without this symmetry the best error is 11.02%.
 
+## 549. A six-phase test of one earlier record
+
+[A six-phase test of one earlier record](OpticalStates/sixclock.md) · Six trusted phase inputs give 9.18% ideal error for separate readouts and at least 14.64% for any common earlier measurement. A three-corner chord proves the difference.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
