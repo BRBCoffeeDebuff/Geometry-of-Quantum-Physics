@@ -3163,7 +3163,7 @@ Run separatecut.py and separatecut_plot.py per [Replay](#replay). Two tables and
 
 ## 50F · Can fixed finite settings close the resource gap?
 
-30 December 2026 UTC · [Source 56e7868](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/56e78686ac7d46f4e240a8ce45845c5db633983f) · [Frozen comparison 3d1ca76](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3d1ca7612dd36a6b9a77dbf4f1e43e3239fe6c15) · [Closest result and search log](turncut-protocol.md) · [Finding, derivation and test](turncut.md) · [Data](turncut-data.csv) · [Solver](turncut.py) · [Plot](turncut_plot.py)
+30 December 2026 UTC · [Source 56e7868](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/56e78686ac7d46f4e240a8ce45845c5db633983f) · [Frozen comparison 3d1ca76](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3d1ca7612dd36a6b9a77dbf4f1e43e3239fe6c15) · [Closest result and search log](turncut-protocol.md) · [Finding, derivation and test](turncut.md) · [Data](turncut-rates.csv) · [Solver](turncut.py) · [Plot](turncut_plot.py)
 
 [Proof](turncut-proof.md), [checks](turncut-check.md), [settings](turncut-rates.csv). Next price a rejection test.
 
