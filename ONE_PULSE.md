@@ -2485,6 +2485,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A triangle, a square and a full turn](OpticalStates/polyclock.md) · With three occupied orders the best three-symbol record is fixed by a regular polygon sum for any cyclic symmetry of order at least three. Common rotations of additional angles cannot beat the full covariance bound.
 
+## 548. A half-turn and two chords
+
+[A half-turn and two chords](OpticalStates/halfturn.md) · In the three-mode experiment the best three-symbol compression of a half-turn symmetric record has 15.85% error. Without this symmetry the best error is 11.02%.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

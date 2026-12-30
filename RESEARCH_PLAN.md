@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 51Y.** Screen the exceptional half-turn symmetry and compatibility of two three-symbol readouts.
+**Current assignment — Note 51Z.** Screen whether the symmetry assumption can be replaced by two alternative measurement settings and a test of a common earlier record.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 51X](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 51Y](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [How much light does a reliable answer cost?](OpticalStates/a-semicircle-of-light.md) One disk with half its edge dark gives a sharp geometric minimum. Sending the clock inside the message changes the bound. [Replay Notes 51A–51K](OpticalStates/README.md#replay).
 
@@ -44,14 +44,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 51X |
+| Criterion | Assessment after 51Y |
 |---|---|
-| Proof | [Derivation](OpticalStates/polyclock-proof.md) and boundary of validity. |
-| Simplicity | The first oscillation becomes an arrow. Grouping neighboring arrows gives exact risks. |
-| Measurable distinction | [Tests](OpticalStates/polyclock-check.md) and [results](OpticalStates/polyclock-data.csv). |
+| Proof | [Derivation](OpticalStates/halfturn-proof.md) and boundary of validity. |
+| Simplicity | Even and odd components reduce the measurement problem to two chords or a regular triangle. |
+| Measurable distinction | [Tests](OpticalStates/halfturn-check.md) and [results](OpticalStates/halfturn-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Only the full-rotation argument allows arbitrary nonnegative orders. The finite polygon formula uses three levels.
+**Current limit.** A failed shortcut missed a genuine three-edge improvement for some fixed inputs. The optimized comparison requires a trusted three-order input.
 
 ## Progress
 
@@ -734,8 +734,9 @@
 | [51V](OpticalStates/anglebins.md) | Is the best direct detector just a compressed phase reading? | Among single shift-covariant angles compressed to a finite record, equal bins are optimal. Every finite positive budget permits a strictly better direct measurement for the same number of outcomes. |
 | [51W](OpticalStates/triplet.md) | Can a three-mode detector rule out the single-angle reduction? | A three-mode Fourier reader achieves 11.02% error where any three-symbol compression of one covariant angle at the same mean exceeds 15.4%. A finite test includes all missed and coincident gates. |
 | [51X](OpticalStates/polyclock.md) | Which rotations must an intermediate reading respect? | With three occupied orders the best three-symbol record is fixed by a regular polygon sum for any cyclic symmetry of order at least three. Common rotations of additional angles cannot beat the full covariance bound. |
-| [51Y](#from-a-wave-to-a-detector-record) | Can just a half-turn already rule out the ideal three-output detector? | Next |
-| [51Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [51Y](OpticalStates/halfturn.md) | Does respecting just a half-turn already constrain the detector? | In the three-mode experiment the best three-symbol compression of a half-turn symmetric record has 15.85% error. Without this symmetry the best error is 11.02%. |
+| [51Z](#from-a-wave-to-a-detector-record) | Can the same three-mode comparison test the existence of a common stored reading without assuming an internal rotation mechanism? | Next |
+| [52A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3131,7 +3132,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 51X.** The first oscillation becomes an arrow. Grouping neighboring arrows gives exact risks.
 
-**Next assignment, 51Y.** Screen the exceptional half-turn symmetry and compatibility of two three-symbol readouts.
+**Six hundred and twenty-eighth decision, 30 December 2026.** [51Y](OpticalStates/halfturn.md) resolves the exceptional twofold symmetry by optimizing both the two-edge and three-edge branches of a triangle.
+
+**Simplicity check after 51Y.** Even and odd components reduce the measurement problem to two chords or a regular triangle.
+
+**Next assignment, 51Z.** Screen whether the symmetry assumption can be replaced by two alternative measurement settings and a test of a common earlier record.
 
 ## Define what light could minimize
 
@@ -4590,6 +4595,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[51W · Three exits test one hidden angle](OpticalStates/triplet.md)** A three-mode Fourier reader achieves 11.02% error where any three-symbol compression of one covariant angle at the same mean exceeds 15.4%. A finite test includes all missed and coincident gates.
 
 **[51X · A triangle, a square and a full turn](OpticalStates/polyclock.md)** With three occupied orders the best three-symbol record is fixed by a regular polygon sum for any cyclic symmetry of order at least three. Common rotations of additional angles cannot beat the full covariance bound.
+
+**[51Y · A half-turn and two chords](OpticalStates/halfturn.md)** In the three-mode experiment the best three-symbol compression of a half-turn symmetric record has 15.85% error. Without this symmetry the best error is 11.02%.
 
 ## Decide what survives
 
