@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Phase and time expose a hidden exchange](OpticalStates/armexchange.md) A timing chord and two arm calibrations predict the reserve return, misses and coincidences. With 70/30 incidence, a phase reversal gives 100% or 16% return at identical local rates.
+**Current finding** · [What a third path forces](OpticalStates/thirdport.md) For at least three independent sites, perfect reproduction of one pure single-excitation wave forces transmission mixed with replacement by that wave on the whole subspace.
 
 [Does a fixed receipt mean a whole packet travelled?](OpticalStates/what-the-receiver-keeps.md) A reusable receiver can keep exactly three quarters of a field unit while a separate field counter sees only zero or one. The local spectrum and shared preparation matter. [Replay Notes 54F–54N](OpticalStates/README.md#replay).
 
@@ -609,6 +609,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [54U · How much wrong-port transfer can a finite reserve hide?](OpticalStates/portprice.md) | At half diversion a simple energy ladder passes the joint return test at most 75% of the time at any width. An extra label beats the one-tick ceiling of 50%. |
 | [54V · Can an arbitrarily complicated store evade the cost of a changed receipt?](OpticalStates/levelmemory.md) | Matching lists of local choices beat the 75% simple-ladder limit at two ticks. A finite optimization gives the exact supremum with arbitrary memory. |
 | [54W · Can a phase scan expose a hidden exchange of light?](OpticalStates/armexchange.md) | A timing chord and two arm calibrations predict the reserve return, misses and coincidences. With 70/30 incidence, a phase reversal gives 100% or 16% return at identical local rates. |
+| [54X · Can a third populated arm force a simpler channel?](OpticalStates/thirdport.md) | For at least three independent sites, perfect reproduction of one pure single-excitation wave forces transmission mixed with replacement by that wave on the whole subspace. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

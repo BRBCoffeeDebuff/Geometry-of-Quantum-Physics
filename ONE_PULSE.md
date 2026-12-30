@@ -2793,6 +2793,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Phase and time expose a hidden exchange](OpticalStates/armexchange.md) · A timing chord and two arm calibrations predict the reserve return, misses and coincidences. With 70/30 incidence, a phase reversal gives 100% or 16% return at identical local rates.
 
+## 625. What a third path forces
+
+[What a third path forces](OpticalStates/thirdport.md) · For at least three independent sites, perfect reproduction of one pure single-excitation wave forces transmission mixed with replacement by that wave on the whole subspace.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
