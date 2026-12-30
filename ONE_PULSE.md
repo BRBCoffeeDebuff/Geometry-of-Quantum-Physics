@@ -2293,6 +2293,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The failure of blind discarding](OpticalStates/allcuts.md) · Two aligned readers and a perpendicular third leave too little freedom to discard one input in sixteen.
 
+## 500. One qubit or one of three arrows
+
+[One qubit or one of three arrows](OpticalStates/trinecut.md) · The same three arrows cover every set of angles once we keep the input qubit on fifteen launches in sixteen.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
