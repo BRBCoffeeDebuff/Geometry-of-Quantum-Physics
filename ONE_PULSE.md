@@ -2781,6 +2781,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A weak mark and a strong reset](OpticalStates/portwitness.md) · A weak independent mark and exact pure reserve return force matching energy receipts. At 99.404% return, 70% left input flags coexist with 0.035% left energy receipts.
 
+## 622. A sharp price for changing ports
+
+[A sharp price for changing ports](OpticalStates/portprice.md) · At half diversion a simple energy ladder passes the joint return test at most 75% of the time at any width. An extra label beats the one-tick ceiling of 50%.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

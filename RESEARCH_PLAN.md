@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 54U.** Screen how tightly finite reserve width limits the probability of a changed port. Start with a known incident arm and exactly one terminal energy receipt. Test whether extra states at the same energy change the bound.
+**Current assignment — Note 54V.** Screen finite shared memories and approximate entanglement extraction. Remove the restriction of one state per energy level while keeping the energy width and right receipt rate fixed.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 54T](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 54U](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Does a fixed receipt mean a whole packet travelled?](OpticalStates/what-the-receiver-keeps.md) A reusable receiver can keep exactly three quarters of a field unit while a separate field counter sees only zero or one. The local spectrum and shared preparation matter. [Replay Notes 54F–54N](OpticalStates/README.md#replay).
 
@@ -60,14 +60,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 54T |
+| Criterion | Assessment after 54U |
 |---|---|
-| Proof | [Derivation](OpticalStates/portwitness-proof.md) and boundary of validity. |
-| Simplicity | Conservation at the two extreme levels replaces a full receiver model in the exact limit. |
-| Measurable distinction | [Tests](OpticalStates/portwitness-check.md) and [results](OpticalStates/portwitness-data.csv). |
+| Proof | [Derivation](OpticalStates/portprice-proof.md) and boundary of validity. |
+| Simplicity | A single path of nonnegative amplitudes suffices for the simple ladder even when the reader can choose any subset. |
+| Measurable distinction | [Tests](OpticalStates/portprice-check.md) and [results](OpticalStates/portprice-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Assumes the incoming sectors and a quantum probability rule. A screen mark or pointer bit alone is no calorimeter.
+**Current limit.** Known left arrival, independent local operations, pure shared reserve only, two exhaustive terminal energy outcomes.
 
 ## Progress
 
@@ -824,8 +824,9 @@
 | [54R](OpticalStates/numberprint.md) | Can an external surface retain the exact travelling energy? | A retained perfect number record and exact pure resource return force the packet and receipt to agree. For the two-mode device even the best informed receiver then passes only 60.26% of trials. |
 | [54S](OpticalStates/faintprint.md) | What does a partly readable mark cost? | In a class of binary carrier devices a minimum average squared distance to the surface marks gives the best joint recovery. At mark overlap one half the two-mode receiver can reach 78.31%. |
 | [54T](OpticalStates/portwitness.md) | Does a detector have to retain the energy that reached it? | A weak independent mark and exact pure reserve return force matching energy receipts. At 99.404% return, 70% left input flags coexist with 0.035% left energy receipts. |
-| [54U](#from-a-wave-to-a-detector-record) | How much wrong-port transfer can a finite reserve hide? | Next |
-| [54V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [54U](OpticalStates/portprice.md) | How much wrong-port transfer can a finite reserve hide? | At half diversion a simple energy ladder passes the joint return test at most 75% of the time at any width. An extra label beats the one-tick ceiling of 50%. |
+| [54V](#from-a-wave-to-a-detector-record) | Can an arbitrarily complicated store evade the cost of a changed receipt? | Next |
+| [54W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3526,7 +3527,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 54T.** Conservation at the two extreme levels replaces a full receiver model in the exact limit.
 
-**Next assignment, 54U.** Screen how tightly finite reserve width limits the probability of a changed port. Start with a known incident arm and exactly one terminal energy receipt. Test whether extra states at the same energy change the bound.
+**Seven hundred and second decision, 30 December 2026.** [54U](OpticalStates/portprice.md) reduces all permitted choices of levels to one path and identifies a failure of the fixed-width result with an additional state.
+
+**Simplicity check after 54U.** A single path of nonnegative amplitudes suffices for the simple ladder even when the reader can choose any subset.
+
+**Next assignment, 54V.** Screen finite shared memories and approximate entanglement extraction. Remove the restriction of one state per energy level while keeping the energy width and right receipt rate fixed.
 
 ## Define what light could minimize
 
@@ -5133,6 +5138,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[54S · A sphere of possible records](OpticalStates/faintprint.md)** In a class of binary carrier devices a minimum average squared distance to the surface marks gives the best joint recovery. At mark overlap one half the two-mode receiver can reach 78.31%.
 
 **[54T · A weak mark and a strong reset](OpticalStates/portwitness.md)** A weak independent mark and exact pure reserve return force matching energy receipts. At 99.404% return, 70% left input flags coexist with 0.035% left energy receipts.
+
+**[54U · A sharp price for changing ports](OpticalStates/portprice.md)** At half diversion a simple energy ladder passes the joint return test at most 75% of the time at any width. An extra label beats the one-tick ceiling of 50%.
 
 ## Decide what survives
 
