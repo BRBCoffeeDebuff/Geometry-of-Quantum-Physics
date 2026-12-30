@@ -2325,6 +2325,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [What averages hide](OpticalStates/freecurves.md) · The same averages permit a whole disk of devices. Optimizing the weakest direction selects one table.
 
+## 508. Where positive geometry forces quantum amplitudes
+
+[Where positive geometry forces quantum amplitudes](OpticalStates/trineface.md) · Contact with the triangle bound forces a quantum realization across a whole interval. The argument ends when contact is lost.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
