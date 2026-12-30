@@ -2853,6 +2853,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Three patterns predict a separate count](OpticalStates/threephases.md) · Positive controls adding to one and perfect reading force the usual three-arm orbit, even without commutativity. A coherent binary test then has one mark. Unseen common phase or signed rates can give two or three.
 
+## 640. One turn without a supplied total
+
+[One turn without a supplied total](OpticalStates/oneorder.md) · For commuting controls the least mean absolute phase rate forces a single signed turn, even with a continuous spectrum. Interacting controls can hide unbounded rates off the initial state and evade the result.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
