@@ -2,7 +2,7 @@
 
 [What can two counters learn from a wave?](local-light.md) · [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 45V in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 45W in brief.
 
 [Why a dark port can tell us more than a bright one](darkness-and-clicks.md) traces how cancellation constrains single counts, why coincidences need a second argument and what the boundary must explain.
 
@@ -824,6 +824,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## Can the drawing tell us how to set a detector?
 
 [See the calculation](matchcost.md). A weak monitor with about 18% effective efficiency tests how much the two arms can tell apart without random phase controls. The number comes from a square in wave space.
+
+## A record with an invisible extra answer
+
+[See the calculation](branchreturn.md). Reading a group of paths and then testing return reveals whether the group kept its internal coherence. Repeating the group label alone misses this.
 
 ## Take stock
 

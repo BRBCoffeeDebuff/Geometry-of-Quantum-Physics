@@ -1853,6 +1853,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Can the drawing tell us how to set a detector?](OpticalStates/matchcost.md) · A weak monitor with about 18% effective efficiency tests how much the two arms can tell apart without random phase controls. The number comes from a square in wave space.
 
+## 390. A record with an invisible extra answer
+
+[A record with an invisible extra answer](OpticalStates/branchreturn.md) · Reading a group of paths and then testing return reveals whether the group kept its internal coherence. Repeating the group label alone misses this.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
