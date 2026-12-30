@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 44V in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 44W in brief.
 
 [What would a geometric detector have to remember?](clock-and-information.md) shows how a cheaper model passes every nearby question and fails at a distance.
 
@@ -716,6 +716,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## The fastest frequency sorter
 
 [See the calculation](fastring.md). The fastest passive sorter with three freely placed frequencies forms a regular triangle. Distances predict shares, including a nonzero share at the farthest output.
+
+## Remove the tick of the clock
+
+[See the calculation](lineclock.md). A resonator has a smaller summed group delay than two direct paths, although it continues releasing stored energy indefinitely.
 
 ## Take stock
 

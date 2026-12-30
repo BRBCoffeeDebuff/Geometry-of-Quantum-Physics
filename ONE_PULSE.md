@@ -1749,6 +1749,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The fastest frequency sorter](OpticalStates/fastring.md) · The fastest passive sorter with three freely placed frequencies forms a regular triangle. Distances predict shares, including a nonzero share at the farthest output.
 
+## 364. Remove the tick of the clock
+
+[Remove the tick of the clock](OpticalStates/lineclock.md) · A resonator has a smaller summed group delay than two direct paths, although it continues releasing stored energy indefinitely.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
