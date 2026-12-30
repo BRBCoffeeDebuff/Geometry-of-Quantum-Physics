@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 47Q.** Screen binary displacement detection, noisy homodyne, variational probe design and receiver optimization. At the same seed energy can one derive a better wave for finite resolution and certify what part of the design is optimal?
+**Current assignment — Note 47R.** Screen rearrangement, total variation under translation and variational receiver design. Can a decision map with several separate regions and a different finite-energy seed improve on the single-threshold theorem?
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 47P](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 47Q](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What can light remember about a path?](OpticalStates/what-light-records.md) connects the minimum for a light history to interference, readable records and shared errors. [Replay Notes 47A–47J](OpticalStates/README.md#replay).
 
@@ -22,14 +22,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 47P |
+| Criterion | Assessment after 47Q |
 |---|---|
-| Proof | [Theorem](OpticalStates/wavecall-proof.md) gives a thermal obstruction and a unique minimum balanced cost after removing thermal preparation. |
-| Simplicity | The confined oscillator price is a quantum variational prediction. |
-| Measurable distinction | [Test](OpticalStates/wavecall-check.md) fails at the registered bias allowance. |
+| Proof | [Theorem](OpticalStates/softmeter-proof.md) optimizes the wave and one threshold at fixed preparation energy. |
+| Simplicity | The ground state is also the conventional variational solution. |
+| Measurable distinction | [Test](OpticalStates/softmeter-check.md) needs finer calibration than the registered design. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Exact compact support is a strong premise and a position result is assumed.
+**Current limit.** A known detector response and oscillator energy remain inputs.
 
 ## Progress
 
@@ -600,8 +600,9 @@
 | [47N](OpticalStates/warmdecision.md) | Can an ordinary warm pulse write a certain sign? | Fresh thermal probes cannot declare an error-free sign at any finite round. The stopped difference energy has an information lower bound, approached in leading order by a pilot and count test. |
 | [47O](OpticalStates/raretag.md) | Can a hint about the background make an exact record possible? | A binary tag can unlock conclusive signs at unchanged thermal marginal. Even a general quantum side system cannot improve the leading log enhancement at small mutual information. |
 | [47P](OpticalStates/wavecall.md) | Can wave readings alone replace the excitation counter? | A labeled thermal oscillator still gives overlapping readings through Gaussian optics. A confined wave of finite excitation changes that conclusion. |
-| [47Q](#from-a-wave-to-a-detector-record) | Which wave is best for a noisy sign reading? | Next |
-| [47R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [47Q](OpticalStates/softmeter.md) | Which wave is best for a noisy sign reading? | Add the local sign error to the oscillator potential and tune its weight to the preparation budget. The best shape depends on the actual noise. |
+| [47R](#from-a-wave-to-a-detector-record) | Can a more complicated map of readings improve the answer? | Next |
+| [47S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2536,7 +2537,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 47P.** An interval replaces the optimization over decision regions. The energy law and position probability remain inputs.
 
-**Next assignment, 47Q.** Screen binary displacement detection, noisy homodyne, variational probe design and receiver optimization. At the same seed energy can one derive a better wave for finite resolution and certify what part of the design is optimal?
+**Five hundred and sixteenth decision, 30 December 2026.** [47Q](OpticalStates/softmeter.md) derives the best seed and single threshold at positive Gaussian blur and checks how noise mismatch reverses the ordering.
+
+**Simplicity check after 47Q.** A single ground equation gives the full tradeoff. It takes a definite position reading as given.
+
+**Next assignment, 47R.** Screen rearrangement, total variation under translation and variational receiver design. Can a decision map with several separate regions and a different finite-energy seed improve on the single-threshold theorem?
 
 ## Define what light could minimize
 
@@ -3771,6 +3776,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[47O · A hint about the noise can permit a certain answer](OpticalStates/raretag.md)** A threshold label can reach the leading gain of arbitrary side information while leaving the local thermal background unchanged. Many more attempts are needed as the label gets rarer.
 
 **[47P · When a wave can give a certain answer](OpticalStates/wavecall.md)** A confined seed costs finite energy and separates two ideal readings. The edge loses its advantage against a squeezed wave in the planned noisy test.
+
+**[47Q · A wave shaped by the danger of a wrong reading](OpticalStates/softmeter.md)** Charging the starting wave for the chance of a sign mistake yields the best single-threshold design. Noise mismatch can reverse the gain.
 
 ## Decide what survives
 

@@ -2037,6 +2037,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [When a wave can give a certain answer](OpticalStates/wavecall.md) · A thermal tail can rule out certainty. A sharp edge permits it at finite mean energy yet loses to a squeezed wave under the tested noise.
 
+## 436. A wave shaped by the danger of a wrong reading
+
+[A wave shaped by the danger of a wrong reading](OpticalStates/softmeter.md) · The best shape changes with the meter noise. A wave designed for the wrong noise can lose to simple squeezing.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
