@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [How many witnesses heard the same noise?](OpticalStates/onenote.md) A single squeezed coordinate can preserve interference in an arbitrarily large thermal array. Even an optimal reader cannot average away the shared error.
+**Current finding** · [How many receivers must share entanglement?](OpticalStates/depth.md) The collective variance excludes groups of five or fewer in the sixteen-mode design. A common random number can fool a Gaussian inference from interference.
 
 [Can a clock check that light deposited a whole unit?](OpticalStates/what-a-clock-weighs.md) A known mean can suffice with calibrated control. A drive that borrows energy can fool the clock. [Replay Notes 46R–46Z](OpticalStates/README.md#replay).
 
@@ -371,6 +371,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [47E · How much energy does a readable copy cost?](OpticalStates/copyheat.md) | Independent thermal receivers have a sharp minimum signal price at fixed visibility. A shared source can change the price at unchanged local temperature. |
 | [47F · Can sharing a little noise pay for itself?](OpticalStates/softnoise.md) | Yes in an ideal reversible protocol. A unique optimum saves 1.38% for the example pair. Strong mixing loses the benefit. |
 | [47G · Can many readers keep the interference alive?](OpticalStates/onenote.md) | Yes with collective squeezing and shared errors. The sharp Gaussian contrast limit stays positive with arbitrarily many fixed-temperature receivers. |
+| [47H · How many receivers must share entanglement?](OpticalStates/depth.md) | A sharp noise bound works for arbitrary mixtures. A separable number mixture can fool the shortcut using fringe visibility. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

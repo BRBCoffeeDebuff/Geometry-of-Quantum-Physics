@@ -2001,6 +2001,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [How many witnesses heard the same noise?](OpticalStates/onenote.md) · The same error can survive every observer combining their readings.
 
+## 427. How many receivers must share entanglement?
+
+[How many receivers must share entanglement?](OpticalStates/depth.md) · The full noise budget detects a minimum group size where a single fringe can mislead us.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
