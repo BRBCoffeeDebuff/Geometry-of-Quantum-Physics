@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [One lamp can hide two different energy accounts](OpticalStates/splitloss.md) Even conserving devices with identical light and lamp records can differ by 42 percentage points in local single-excitation gain.
+**Current finding** · [A clock for partial deposits](OpticalStates/oneclock.md) A full-turn interference test is blind to the choice of endpoint and sensitive to every partial value under an exact energy cap.
 
 [How much of a quantum state can a surface reveal?](OpticalStates/from-silence.md) A dim reference can separate pure states from arbitrary mixtures under quantum assumptions. The [finite phase test](OpticalStates/eightphases.md) shows what a few settings miss. [Replay Notes 46A–46H](OpticalStates/README.md#replay).
 
@@ -343,6 +343,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [46G · Can a single reference strength separate a pure target from any mixture?](OpticalStates/dimsphere.md) | Yes below a sharp threshold under quantum positivity and trace calibration. A rank-d mixture can agree at threshold. |
 | [46H · Can a few phase settings certify a single excitation in a known pulse?](OpticalStates/eightphases.md) | A continuous phase average suffices. Eight exact matches to the predicted probabilities force at least 99.9787% target population. No finite list gives exact uniqueness without extra premises. |
 | [46I · Can a certified input and all optical outputs fix the energy gained by one meter?](OpticalStates/splitloss.md) | No. Holding the full optical instrument fixed leaves every admissible positive subdivision of each energy-transfer block available with sufficient auxiliary levels. |
+| [46J · Can a local clock phase reveal how much energy entered the named body?](OpticalStates/oneclock.md) | With controlled time and bounded deposits one full period detects every partial value. Half a period can distinguish full from empty. The clock coupling must be independently calibrated. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

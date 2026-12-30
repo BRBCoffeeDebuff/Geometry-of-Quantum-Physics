@@ -1905,6 +1905,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One lamp can hide two different energy accounts](OpticalStates/splitloss.md) · The optical output and a total-loss flag stay fixed while the meter and its support can exchange roles. Only the total follows from the specified optical process.
 
+## 403. A clock for partial deposits
+
+[A clock for partial deposits](OpticalStates/oneclock.md) · One clock cycle responds to partial deposits and stays silent at either endpoint. Additional cycles can hide a partial transfer.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
