@@ -2369,6 +2369,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A conditional laboratory test](OpticalStates/areatest.md) · A 40,000-launch design needs at least 29,254 correct signs. One sufficient source calibration costs over seven million additional launches.
 
+## 519. A finite optical clock
+
+[A finite optical clock](OpticalStates/paidref.md) · At any finite positive signal and reference power a nonzero phase area costs accuracy. With equal budgets exactly the one-photon sector causes the loss.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
