@@ -2513,6 +2513,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [When the answer must receive both photons](OpticalStates/pairpay.md) · A balanced two-exit device attains the sharp passive ceiling of 19/32. Joint control permits 90.82% whole and correct.
 
+## 555. The same shortest turn for opposite payments
+
+[The same shortest turn for opposite payments](OpticalStates/pairturn.md) · Both optimal encodings cost arccos(1/√3) in integrated half spectral width. One always splits the photons and the other never does.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

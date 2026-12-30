@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 52F.** Screen the least additional interaction needed to concentrate a pair while reading its phase optimally.
+**Current assignment — Note 52G.** Screen the use of one nonlinear phase operation as a physically restricted way to reach the whole-pair optimum.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 52E](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 52F](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [When does a clock select a ladder of energies?](OpticalStates/what-time-selects.md) A periodic question selects efficient frequencies, even on a continuous spectrum. Two clocks with the same readings can still have different full-wave returns. A six-phase experiment tests what one earlier measurement can tell us. [Replay Notes 51L–51Z](OpticalStates/README.md#replay).
 
@@ -46,14 +46,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 52E |
+| Criterion | Assessment after 52F |
 |---|---|
-| Proof | [Derivation](OpticalStates/pairpay-proof.md) and boundary of validity. |
-| Simplicity | The passive result follows from two samples of one wave. It cannot explain their assumed number. |
-| Measurable distinction | [Tests](OpticalStates/pairpay-check.md) and [results](OpticalStates/pairpay-data.csv). |
+| Proof | [Derivation](OpticalStates/pairturn-proof.md) and boundary of validity. |
+| Simplicity | The same largest angle sets two minimum times. It does not select the energy pattern. |
+| Measurable distinction | [Tests](OpticalStates/pairturn-check.md) and [results](OpticalStates/pairturn-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The source must be the aligned two-photon state. Misses count as failures.
+**Current limit.** Only a specified control metric, arbitrary number-conserving interactions and three designated single-mode receivers were covered.
 
 ## Progress
 
@@ -743,8 +743,9 @@
 | [52C](OpticalStates/weighclock.md) | Can a phase decision certify a definite amount on individual runs? | A sharp error bound certifies weight in an energy interval. At any nonzero tolerance a source with no atom at two can approach the ideal. |
 | [52D](OpticalStates/pairmixer.md) | Can passive optics read the best internal clock and deliver a whole pair? | Two number-conserving receivers agree on every phase report and disagree on every energy pattern. A fixed passive network cannot attain the ideal phase score. |
 | [52E](OpticalStates/pairpay.md) | How often can passive routing make one whole correct payment? | A balanced two-exit device attains the sharp passive ceiling of 19/32. Joint control permits 90.82% whole and correct. |
-| [52F](#from-a-wave-to-a-detector-record) | What is the shortest interaction beyond passive mixing that makes every payment whole? | Next |
-| [52G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [52F](OpticalStates/pairturn.md) | What is the shortest interaction beyond passive mixing that makes every payment whole? | Both optimal encodings cost arccos(1/√3) in integrated half spectral width. One always splits the photons and the other never does. |
+| [52G](#from-a-wave-to-a-detector-record) | Can a single nonlinear phase operation perform the shortest whole-pair readout? | Next |
+| [52H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3170,7 +3171,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 52E.** The passive result follows from two samples of one wave. It cannot explain their assumed number.
 
-**Next assignment, 52F.** Screen the least additional interaction needed to concentrate a pair while reading its phase optimally.
+**Six hundred and thirty-fifth decision, 30 December 2026.** [52F](OpticalStates/pairturn.md) solves the passive-subspace distance and constructs both optimal phase instruments at the same shortest length.
+
+**Simplicity check after 52F.** The same largest angle sets two minimum times. It does not select the energy pattern.
+
+**Next assignment, 52G.** Screen the use of one nonlinear phase operation as a physically restricted way to reach the whole-pair optimum.
 
 ## Define what light could minimize
 
@@ -4643,6 +4648,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[52D · One report and two opposite energy patterns](OpticalStates/pairmixer.md)** Two number-conserving receivers agree on every phase report and disagree on every energy pattern. A fixed passive network cannot attain the ideal phase score.
 
 **[52E · When the answer must receive both photons](OpticalStates/pairpay.md)** A balanced two-exit device attains the sharp passive ceiling of 19/32. Joint control permits 90.82% whole and correct.
+
+**[52F · The same shortest turn for opposite payments](OpticalStates/pairturn.md)** Both optimal encodings cost arccos(1/√3) in integrated half spectral width. One always splits the photons and the other never does.
 
 ## Decide what survives
 
