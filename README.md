@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A shortest loop can still miss both intended outputs](OpticalStates/phaseedge.md) A 70/30 loop keeps its geometric minimum yet sends 6.912% to other shifts. A stricter speed and phase condition gives sharp bounds.
+**Current finding** · [One receiving port and the right odds](OpticalStates/oneport.md) A single common phase turn plus the least joint cost forces one shift. Changing input bases detects hidden changes to the odds.
 
 [Can the shortest history tell us which detector fires?](OpticalStates/curvature-and-time.md) explains what a boundary minimum can tell us about the meter and why two different readings can follow the same shortest loop.
 
@@ -257,6 +257,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [43O · What extra phase information determines a signed repeat?](OpticalStates/phasepair.md) | Oriented triples suffice. Even the whole Berry field plus all distances can fail. |
 | [43P · Can one coherently controlled pulse expose the hidden sign and fix an action unit?](OpticalStates/phasebill.md) | Three paths can expose the sign perfectly. A harmonic minimum fixes a median reference while the physical scale stays free. |
 | [43Q · Which minimum, if any, forces two adjacent shifts at fixed loop phase?](OpticalStates/phaseedge.md) | Squared projective speed at constant phase connection does. Shortest length and harmonic cost together can still leave 6.912% elsewhere. |
+| [43R · What turns separate binary responses into exactly one receiving port?](OpticalStates/oneport.md) | One common turn and minimum joint cost force a single shift. Requiring this across bases forces a linear isometry, hence squared weights under the assumed readout. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

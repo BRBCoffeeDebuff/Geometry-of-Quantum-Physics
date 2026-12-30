@@ -1625,6 +1625,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A shortest loop can still miss both intended outputs](OpticalStates/phaseedge.md) · A shortest loop and minimum filling can give extra readings. Speed and reference phase control how many.
 
+## 333. One receiving port and the right odds
+
+[One receiving port and the right odds](OpticalStates/oneport.md) · A fixed basis can hide a change from 70% to 84.48%. Testing all input bases forces a common preparation to be linear.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

@@ -56,4 +56,4 @@ Is that enough to explain repeated excitation from geometry alone? We weakened t
 
 **Physical difference.** None established. The tests above distinguish preparations, readouts and assumptions within conventional physics. The register, phase protocol and quantum probability rule enter explicitly. An action scale, irreversible record, general interactions and a complete account of spacetime remain open.
 
-The next question is whether several phase turns select one occupied detector jointly. The first check should identify exactly where one unit of total transfer and the calibrated gains enter. A proof that starts with those facts cannot claim to have obtained them from a shortest path.
+**[Follow-up · One receiving port and the right odds](oneport.md)** considers several phase turns together. A prescribed common turn fixes one unit of signed shift. Minimizing the sum of absolute shifts then selects exactly one port. A single basis can still hide an arbitrary change of the weights. Testing all input bases constrains the preparation to be linear, under an explicitly assumed coherent register and squared-norm rule.

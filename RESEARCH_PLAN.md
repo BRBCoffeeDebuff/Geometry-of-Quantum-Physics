@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 43R.** Screen a multiport version using independent phase turns and simultaneous shifts. Does a one-turn law in each coordinate plus common phase covariance force exactly one occupied port? Challenge the calibration of the loop phases against the squared gains and quantify any implication for imperfect meters.
+**Current assignment — Note 43S.** Screen how few input mixers suffice to force the joint single-shift rule to imply linear preparation. Start with two ports and two fixed incompatible bases. Check exact rigidity, stability across all harmonics, phase aliasing and the cost of testing a continuum of inputs.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 43Q](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 43R](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 43Q |
+| Criterion | Assessment after 43R |
 |---|---|
-| Proof | [A two-port guarantee](OpticalStates/phaseedge-proof.md) uses mean squared speed and phase calibration. Retiming defeats length alone. |
-| Simplicity | A Fourier identity explains the extra readings. The loop still imports its phase and the meter supplies the steps. |
-| Measurable distinction | [An eight-path test](OpticalStates/phaseedge-check.md) predicts 7.135% exterior readings versus zero for a uniform loop under standard coherent evolution. |
+| Proof | [Joint phase test](OpticalStates/oneport-proof.md) connects a minimum to a single shift and bounds deviations from complex linearity across bases. |
+| Simplicity | The single-port argument uses integer addition. For the full weight law, assuming a linear device from the outset remains simpler. |
+| Measurable distinction | [Changing the mixer](OpticalStates/oneport-check.md) can separate two programmed devices perfectly in conventional coherent optics. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Two adjacent readings on one meter need not imply a single occupied port in a joint measurement.
+**Current limit.** The common turn fixes a signed total. Register discreteness, the intensity rule, an action scale and a record mechanism still require physical input.
 
 ## Progress
 
@@ -483,8 +483,9 @@
 | [43O](OpticalStates/phasepair.md) | What extra phase information determines a signed repeat? | Oriented triples suffice. Even the whole Berry field plus all distances can fail. |
 | [43P](OpticalStates/phasebill.md) | Can one coherently controlled pulse expose the hidden sign and fix an action unit? | Three paths can expose the sign perfectly. A harmonic minimum fixes a median reference while the physical scale stays free. |
 | [43Q](OpticalStates/phaseedge.md) | Which minimum, if any, forces two adjacent shifts at fixed loop phase? | Squared projective speed at constant phase connection does. Shortest length and harmonic cost together can still leave 6.912% elsewhere. |
-| [43R](#from-a-wave-to-a-detector-record) | What turns separate binary responses into exactly one receiving port? | Next |
-| [43S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [43R](OpticalStates/oneport.md) | What turns separate binary responses into exactly one receiving port? | One common turn and minimum joint cost force a single shift. Requiring this across bases forces a linear isometry, hence squared weights under the assumed readout. |
+| [43S](#from-a-wave-to-a-detector-record) | Can two fixed mixers replace the random choice of basis? | Next |
+| [43T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1995,7 +1996,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 43Q.** A squared-speed excess bounds unintended shifts by a simple integer inequality. A shortest path alone is insufficient.
 
-**Next assignment, 43R.** Screen a multiport version using independent phase turns and simultaneous shifts. Does a one-turn law in each coordinate plus common phase covariance force exactly one occupied port? Challenge the calibration of the loop phases against the squared gains and quantify any implication for imperfect meters.
+**Four hundred and thirteenth decision, 30 December 2026.** [43R](OpticalStates/oneport.md) proves a joint single-shift condition and bounds the nonlinear part of a preparation from changes of input basis.
+
+**Simplicity check after 43R.** The least absolute sum rules out compensating shifts. Linearity still needs evidence across bases.
+
+**Next assignment, 43S.** Screen how few input mixers suffice to force the joint single-shift rule to imply linear preparation. Start with two ports and two fixed incompatible bases. Check exact rigidity, stability across all harmonics, phase aliasing and the cost of testing a continuum of inputs.
 
 ## Define what light could minimize
 
@@ -3024,6 +3029,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[43P · Three paths can reveal a missing sign](OpticalStates/phasebill.md)** A three-path meter can distinguish the mirrors perfectly. The smoothest choice of phase reference puts zero at a median of the shifts.
 
 **[43Q · A shortest loop can still miss both intended outputs](OpticalStates/phaseedge.md)** A 70/30 loop keeps its geometric minimum yet sends 6.912% to other shifts. A stricter speed and phase condition gives sharp bounds.
+
+**[43R · One receiving port and the right odds](OpticalStates/oneport.md)** A single common phase turn plus the least joint cost forces one shift. Changing input bases detects hidden changes to the odds.
 
 ## Decide what survives
 
