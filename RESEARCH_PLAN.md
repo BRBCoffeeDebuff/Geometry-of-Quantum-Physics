@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 50J.** Screen the role of the assumed marginal laws. Free all 78 moment coefficients, retain averaged pair and transmission scores, and identify which biases and symmetries remain possible at equality.
+**Current assignment — Note 50K.** Screen the complete set of planar responses saturating the trine bound. Compare the entire set with quantum channels, then test the first score where saturation fails.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 50I](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 50J](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Can a surface record the answer before the question?](OpticalStates/before-the-choice.md) distinguishes a fixed source from a boundary that must accept an unknown state. One inequality decides when an earlier classical measurement can reproduce all 27 records in the two-axis experiment. [Replay Notes 49U–49Z](OpticalStates/README.md#replay).
 
@@ -38,14 +38,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 50I |
+| Criterion | Assessment after 50J |
 |---|---|
-| Proof | [Proof](OpticalStates/trineforce-proof.md) of uniqueness at the calibrated planar optimum. |
-| Simplicity | This recovers the conventional sign probabilities from a short geometric argument within a restricted projection model. |
-| Measurable distinction | [Checks](OpticalStates/trineforce-check.md) against independent quantum propagation and a nonlinear control. |
+| Proof | [Proof](OpticalStates/freecurves-proof.md) of the full two-parameter family at the optimal average. |
+| Simplicity | All optimal planar tables at this score have ordinary quantum realizations. |
+| Measurable distinction | [Certificate](OpticalStates/freecurves-check.md) with [pivot rows](OpticalStates/freecurves-pivots.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The derivation presupposes binary answers and optimal phase transfer. No universal action follows.
+**Current limit.** Averaging hides variation between axes. The derivation still requires optimality and the projection rules.
 
 ## Progress
 
@@ -687,8 +687,9 @@
 | [50G](OpticalStates/triadtrial.md) | How many launches would a calibrated comparison require? | With a one-degree input cap, 22 counted events or fewer out of 250,000 reject the pointwise null under the isolation conditions. |
 | [50H](OpticalStates/phasepolygon.md) | How much of the memory comparison needs a qubit? | Twenty-four marked points and a mixture premise suffice. Recording the preparation label escapes the conclusion. |
 | [50I](OpticalStates/trineforce.md) | Can geometry force all eight sign rates? | At fixed cosine pair law and optimal contrast, positivity and linear dial responses uniquely give the full quantum sign table. |
-| [50J](#from-a-wave-to-a-detector-record) | Can the individual and pair response laws themselves be derived? | Next |
-| [50K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [50J](OpticalStates/freecurves.md) | What remains after freeing every marginal response curve? | At optimal average contrast all readers agree in their response laws but two directional parameters remain. Optimizing the worst direction selects the isotropic table. |
+| [50K](#from-a-wave-to-a-detector-record) | Does every planar table on the optimal face admit a quantum realization? | Next |
+| [50L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2915,7 +2916,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 50I.** A triangle and a square replace a matrix optimization for the planar sign law. Maximal contrast and the marginal laws are still hypotheses.
 
-**Next assignment, 50J.** Screen the role of the assumed marginal laws. Free all 78 moment coefficients, retain averaged pair and transmission scores, and identify which biases and symmetries remain possible at equality.
+**Five hundred and eighty-seventh decision, 30 December 2026.** [50J](OpticalStates/freecurves.md) classifies all optimal planar sign tables at C = 1/2 by a nonzero minor and a disk of explicit quantum channels.
+
+**Simplicity check after 50J.** A worst-direction criterion replaces assumed response curves. The general classification uses an exact 75-column rank certificate.
+
+**Next assignment, 50K.** Screen the complete set of planar responses saturating the trine bound. Compare the entire set with quantum channels, then test the first score where saturation fails.
 
 ## Define what light could minimize
 
@@ -4292,6 +4297,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[50H · Mixing marked points](OpticalStates/phasepolygon.md)** The gap survives with affine record laws on a polygon. A classical surface that remembers the recipe evades it.
 
 **[50I · A probability cannot pass through zero](OpticalStates/trineforce.md)** A triangle and a zero slope fix the previously unknown three-way correlation. Nonlinear joint responses evade uniqueness.
+
+**[50J · What averages hide](OpticalStates/freecurves.md)** A zero mean bias leaves two directional parameters. A worst-direction optimum fixes the complete planar table.
 
 ## Decide what survives
 

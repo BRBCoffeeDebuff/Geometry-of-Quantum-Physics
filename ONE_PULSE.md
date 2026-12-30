@@ -2321,6 +2321,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A probability cannot pass through zero](OpticalStates/trineforce.md) · Dark answers force level tangents. Those slopes determine the last unknown moment.
 
+## 507. What averages hide
+
+[What averages hide](OpticalStates/freecurves.md) · The same averages permit a whole disk of devices. Optimizing the weakest direction selects one table.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

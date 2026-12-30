@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A probability cannot pass through zero](OpticalStates/trineforce.md) A triangle and a zero slope fix the previously unknown three-way correlation. Nonlinear joint responses evade uniqueness.
+**Current finding** · [What averages hide](OpticalStates/freecurves.md) A zero mean bias leaves two directional parameters. A worst-direction optimum fixes the complete planar table.
 
 [Can a surface record the answer before the question?](OpticalStates/before-the-choice.md) distinguishes a fixed source from a boundary that must accept an unknown state. One inequality decides when an earlier classical measurement can reproduce all 27 records in the two-axis experiment. [Replay Notes 49U–49Z](OpticalStates/README.md#replay).
 
@@ -469,6 +469,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [50G · How many launches would a calibrated comparison require?](OpticalStates/triadtrial.md) | With a one-degree input cap, 22 counted events or fewer out of 250,000 reject the pointwise null under the isolation conditions. |
 | [50H · How much of the memory comparison needs a qubit?](OpticalStates/phasepolygon.md) | Twenty-four marked points and a mixture premise suffice. Recording the preparation label escapes the conclusion. |
 | [50I · Can geometry force all eight sign rates?](OpticalStates/trineforce.md) | At fixed cosine pair law and optimal contrast, positivity and linear dial responses uniquely give the full quantum sign table. |
+| [50J · What remains after freeing every marginal response curve?](OpticalStates/freecurves.md) | At optimal average contrast all readers agree in their response laws but two directional parameters remain. Optimizing the worst direction selects the isotropic table. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
