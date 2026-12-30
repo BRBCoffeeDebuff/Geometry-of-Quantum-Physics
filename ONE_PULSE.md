@@ -2557,6 +2557,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Which way did the wave turn?](OpticalStates/signedbit.md) · One setting gives 87.5% bright for the ordinary pair and at most 78.125% for any competing sector with a true blank. An occupied path can fake it.
 
+## 566. One shared phase checks the blank
+
+[One shared phase checks the blank](OpticalStates/blankscan.md) · Using one continuous phase twice in the same direction restores the sharp pair bound. Any fixed finite menu admits near imitations.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

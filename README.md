@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Which way did the wave turn?](OpticalStates/signedbit.md) One setting gives 87.5% bright for the ordinary pair and at most 78.125% for any competing sector with a true blank. An occupied path can fake it.
+**Current finding** · [One shared phase checks the blank](OpticalStates/blankscan.md) Using one continuous phase twice in the same direction restores the sharp pair bound. Any fixed finite menu admits near imitations.
 
 [Can a shortest turn decide how much light a detector gets?](OpticalStates/what-a-turn-pays.md) A minimum on a time boundary selects the usual wave in a calibrated model. Two receivers then take equally short turns and produce opposite energy patterns with identical phase reports. [Replay Notes 52A–52N](OpticalStates/README.md#replay).
 
@@ -538,6 +538,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [52N · Can a phase comparison test the assumed order space without presupposing a meter that resolves it?](OpticalStates/returnarm.md) | A controlled 75/25 turn removes the need to measure the tested wave. An idle control can fake perfect agreement. |
 | [52O · Can one controlled turn bound the incoming order without a ceiling?](OpticalStates/orderbit.md) | A quarter turn and partial mixing give a sharp lower bound on ordinary pair weight. A reversed winding passes the same test. |
 | [52P · Can one reading check a signed order and its rotation law?](OpticalStates/signedbit.md) | One setting gives 87.5% bright for the ordinary pair and at most 78.125% for any competing sector with a true blank. An occupied path can fake it. |
+| [52Q · Can the experiment check its own empty path?](OpticalStates/blankscan.md) | Using one continuous phase twice in the same direction restores the sharp pair bound. Any fixed finite menu admits near imitations. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
