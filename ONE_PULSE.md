@@ -1761,6 +1761,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One beat period sets the limit](OpticalStates/teeth.md) · A perfect reading is flat at its peak or trough. That gives two pieces of information at each tone. One extra delay lets a new curve hide between them.
 
+## 367. How many tones do we really need?
+
+[How many tones do we really need?](OpticalStates/fewteeth.md) · The unresolved slope near a peak sets the accuracy. More tones alone do not remove a common frequency offset.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

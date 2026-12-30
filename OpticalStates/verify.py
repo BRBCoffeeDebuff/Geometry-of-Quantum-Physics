@@ -256,7 +256,8 @@ def main():
                        "fastring.py", "fastring_plot.py",
                        "lineclock.py", "lineclock_plot.py",
                        "lastwave.py", "lastwave_plot.py",
-                       "teeth.py", "teeth_plot.py"):
+                       "teeth.py", "teeth_plot.py",
+                       "fewteeth.py", "fewteeth_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

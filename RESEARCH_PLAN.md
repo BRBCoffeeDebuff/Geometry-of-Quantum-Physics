@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 44Z.** Screen finite derivative interpolation with noisy extrema and a gap below the critical span. Replace the ideal infinite comb by finitely many imperfect calibration tones. Seek a certified error bar on the held-out port and a failure example if the duration gap closes.
+**Current assignment — Note 45A.** Return from average power to actual detector records. Screen higher-order interference, path blocking, phase harmonics and optical reconstruction. Can the lack of three-path interference force the duration bound on click probabilities without assuming a square-law readout? Test a higher harmonic and require a physically explicit refinement or recombination rule. Keep missed events.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 44Y](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 44Z](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 44Y |
+| Criterion | Assessment after 44Z |
 |---|---|
-| Proof | [Whole-comb theorem](OpticalStates/teeth-proof.md) fixes powers below one beat period and gives the full family at equality. |
-| Simplicity | A repeated assignment to output ports recovers the regular chord rule, even for continuous delays. |
-| Measurable distinction | [Test](OpticalStates/teeth-check.md) compares two lossless networks identical at every integer tone. |
+| Proof | [Finite calibration theorem](OpticalStates/fewteeth-proof.md) bounds the unmeasured power and gives a counterexample to linear error scaling. |
+| Simplicity | A repeating assignment and verified span explain intermediate power. Exact routing at infinitely many settings is dispensable for approximate inference. |
+| Measurable distinction | [Decision](OpticalStates/fewteeth-check.md) separates two ordinary devices and includes the expense of certifying the inputs. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A finite set of tones alone does not imply this exact reconstruction at positive slack. Ordinary interference gives the same powers.
+**Current limit.** A power measurement alone does not supply a rule for detector clicks. The deadline remains an independently verified physical premise.
 
 ## Progress
 
@@ -517,8 +517,9 @@
 | [44W](OpticalStates/lineclock.md) | Does the chord law survive without a shared clock step? | The line replaces the circle. Inverse squared frequency differences determine the powers. A certified four-point example rules out equal spacing as a universal minimum. |
 | [44X](OpticalStates/lastwave.md) | Does the fastest complete exit select the same fringe? | At the shortest span, a passive sorter must use the two-path fringe. Small integrated squared tails alone fail to protect that prediction. |
 | [44Y](OpticalStates/teeth.md) | How long does it take to sort a whole frequency comb? | Below one beat period the power curve is unique. At one period the exact lossless alternatives become visible. |
-| [44Z](#from-a-wave-to-a-detector-record) | How many imperfect tones suffice to infer the middle reading? | Next |
-| [45A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [44Z](OpticalStates/fewteeth.md) | How many imperfect tones suffice to infer the middle reading? | With a three-quarter-period deadline, 24 tests at 99.999% bound the halfway error below .89 percentage points. Calibration dominates the trial cost. |
+| [45A](#from-a-wave-to-a-detector-record) | Does the same time bound hold for a detector click? | Next |
+| [45B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2168,7 +2169,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 44Y.** The comb removes an assumed clock step and a timing objective at the price of infinitely many perfect calibrations. A finite list can fail.
 
-**Next assignment, 44Z.** Screen finite derivative interpolation with noisy extrema and a gap below the critical span. Replace the ideal infinite comb by finitely many imperfect calibration tones. Seek a certified error bar on the held-out port and a failure example if the duration gap closes.
+**Four hundred and forty-seventh decision, 30 December 2026.** [44Z](OpticalStates/fewteeth.md) bounds the unmeasured slopes and the finite truncation error, and proves that square-root sensitivity to calibration errors is necessary.
+
+**Simplicity check after 44Z.** The ideal infinite comb has a finite replacement for approximate powers. The cost of proving a short response and low loss is high. The ordinary interferometer still gives a shorter calculation for a known circuit.
+
+**Next assignment, 45A.** Return from average power to actual detector records. Screen higher-order interference, path blocking, phase harmonics and optical reconstruction. Can the lack of three-path interference force the duration bound on click probabilities without assuming a square-law readout? Test a higher harmonic and require a physically explicit refinement or recombination rule. Keep missed events.
 
 ## Define what light could minimize
 
@@ -3265,6 +3270,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[44X · The shortest complete exit](OpticalStates/lastwave.md)** At the earliest possible final exit the whole power curve is fixed. Even a very faint long echo can defeat the prediction at one tone.
 
 **[44Y · One beat period sets the limit](OpticalStates/teeth.md)** A passive device sorting every tone cyclically must give the Fourier powers until a full beat period fits. At that boundary one extra shape survives.
+
+**[44Z · How many tones do we really need?](OpticalStates/fewteeth.md)** Twenty-four calibrated tones suffice for a tight power interval with a certified short impulse. A frequency shift gives an unavoidable square-root sensitivity.
 
 ## Decide what survives
 
