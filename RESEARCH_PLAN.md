@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 50R.** Return to the temporal and holographic premise. Screen which boundary consistency principle could imply joint-state positivity. Start by holding the minimum wave distance, mixed inputs and all individual detector rates fixed while varying the joint response. Test whether conventional and enlarged geometries already coexist at the same cost.
+**Current assignment — Note 50S.** Screen the actual phase information in four coherent optical pulses with a common reference. Compare their optimal parity response with a phase qubit and the known-wave controller.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 50Q](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 50R](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What two chords can tell us about quantum physics](OpticalStates/what-two-chords-test.md) gives a geometric test for one common device. It also shows where planar probabilities exceed the quantum limit and what a time boundary must retain. [Replay Notes 50A–50Q](OpticalStates/README.md#replay).
 
@@ -40,14 +40,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 50Q |
+| Criterion | Assessment after 50R |
 |---|---|
-| Proof | [Derivation](OpticalStates/crossingtrial-proof.md) of the four-preparation inequality. |
-| Simplicity | This would test consistency of the preparation and the two output records under conventional quantum assumptions. |
-| Measurable distinction | [Settings](OpticalStates/crossingtrial-draw.csv) and [calibration](OpticalStates/crossingtrial-check.md). |
+| Proof | [Derivation](OpticalStates/maskwave-proof.md) and boundary of validity. |
+| Simplicity | Two diameters recover the known qubit limit. Neither the time norm nor the individual rates determines the joint coefficients. |
+| Measurable distinction | [Tests](OpticalStates/maskwave-check.md) and [results](OpticalStates/maskwave-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The new score does not derive joint-state positivity or predict a departure for a known apparatus.
+**Current limit.** A wave label, an unknown qubit and a physical coherent field are distinct resources.
 
 ## Progress
 
@@ -697,8 +697,9 @@
 | [50O](OpticalStates/oneslot.md) | Can a separate valid state for every input still fail to fit one device? | Yes. One missing two-reader correlation has disjoint permitted means for two mixtures at the same disk center. |
 | [50P](OpticalStates/crossing.md) | Do crossing chords recognize a common quantum device? | Yes for one planar input and two planar qubit readers. Every obstruction has a four-preparation witness, and the worst half-gap equals the exact affine fitting error. |
 | [50Q](OpticalStates/crossingtrial.md) | Can the missing correlation be tested using only measured signs? | A registered score with four preparations and two local axes separates the mathematical alternative by 0.3073 percentage points before errors. |
-| [50R](#from-a-wave-to-a-detector-record) | Can the distance assigned to a light history enforce the crossing rule or does it leave the joint detector law free? | Next |
-| [50S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [50R](OpticalStates/maskwave.md) | Does the minimum assigned to a light history enforce the crossing rule? | Identical minimum distances and individual readings allow two joint laws on opposite sides of the qubit bound. |
+| [50S](#from-a-wave-to-a-detector-record) | How much can a pulse really tell two readers about its phase? | Next |
+| [50T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2959,7 +2960,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 50Q.** The crossing condition yields a direct score without measuring the hidden axis. Its physical origin remains open.
 
-**Next assignment, 50R.** Return to the temporal and holographic premise. Screen which boundary consistency principle could imply joint-state positivity. Start by holding the minimum wave distance, mixed inputs and all individual detector rates fixed while varying the joint response. Test whether conventional and enlarged geometries already coexist at the same cost.
+**Five hundred and ninety-fifth decision, 30 December 2026.** [50R](OpticalStates/maskwave.md) breaks sufficiency of the scalar boundary minimum with fixed marginals and a known measurement compatibility limit.
+
+**Simplicity check after 50R.** Two diameters recover the known qubit limit. Neither the time norm nor the individual rates determines the joint coefficients.
+
+**Next assignment, 50S.** Screen the actual phase information in four coherent optical pulses with a common reference. Compare their optimal parity response with a phase qubit and the known-wave controller.
 
 ## Define what light could minimize
 
@@ -4352,6 +4357,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[50P · The crossing rule](OpticalStates/crossing.md)** Two chords meet at the same mixture. Their possible hidden correlations must agree there. Checking every crossing is sufficient in the two-reader model.
 
 **[50Q · Testing the invisible correlation](OpticalStates/crossingtrial.md)** A score from two visible axes challenges the geometric counterexample. Calibration dominates the example trial budget.
+
+**[50R · One harmonic, two readers](OpticalStates/maskwave.md)** Identical minimum distances and individual readings allow two joint laws on opposite sides of the qubit bound.
 
 ## Decide what survives
 

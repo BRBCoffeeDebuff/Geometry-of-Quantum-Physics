@@ -2353,6 +2353,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Testing the invisible correlation](OpticalStates/crossingtrial.md) · Only the visible records enter the count. The specified toy law fails the common-channel bound.
 
+## 515. One harmonic, two readers
+
+[One harmonic, two readers](OpticalStates/maskwave.md) · Identical minimum distances and individual readings allow two joint laws on opposite sides of the qubit bound.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
