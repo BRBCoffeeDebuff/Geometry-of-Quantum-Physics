@@ -2213,6 +2213,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Two parts in a million](OpticalStates/neardark.md) · A dark configuration suggests where to add private angular resolution. The resulting finite list can reproduce an entire optical scan with two random replacements per million.
 
+## 480. How far can one turn move the odds?
+
+[How far can one turn move the odds?](OpticalStates/dialrate.md) · A geometric speed rule on private responses is enough to force a circle. Three independent local readers cannot all keep that rule.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

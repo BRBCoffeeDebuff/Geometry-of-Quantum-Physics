@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 49I.** Screen bounds on the angular sensitivity of a local response. Test whether a finite change of dials can rule out a common angular metric without fixing the hidden distribution. Distinguish a test of that metric from locality.
+**Current assignment — Note 49J.** Screen the geometry of zeros for statistical speed limits on conditional responses. Test whether shrinking a rectangle of two dial settings forces arbitrarily large local sensitivity and how background changes this claim.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 49H](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 49I](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [One wave, many readers](OpticalStates/one-wave-many-readers.md) connects a minimum over time to the exact phase contrast that can be distributed with a common arrow description. [Replay Notes 49A–49D](OpticalStates/README.md#replay).
 
@@ -32,14 +32,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 49H |
+| Criterion | Assessment after 49I |
 |---|---|
-| Proof | [Angular bracket](OpticalStates/neardark-proof.md) and exact shared law for the mixed source at 99.9998% visibility. |
-| Simplicity | The local construction buys agreement with many more moving parts. |
-| Measurable distinction | [All signs](OpticalStates/neardark-check.md) coincide, including independent erasures. The ideal limit remains open. |
+| Proof | [Conditional speed](OpticalStates/dialrate-proof.md) must sometimes exceed the single-qubit scale for an independent-reader explanation. |
+| Simplicity | The four angles avoid postulating a sinusoid. The independence assumption is substantial. |
+| Measurable distinction | [Random reversal experiment](OpticalStates/dialrate-check.md) uses 95,520 launches at .90 efficiency under the stated error controls. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** There is no deduction of a single payment or of a new spacetime geometry.
+**Current limit.** The bound tests hidden conditional response rates. Unlimited sharp switches and a quantum joint state are outside it.
 
 ## Progress
 
@@ -654,8 +654,9 @@
 | [49F](OpticalStates/localdial.md) | Can a local explanation survive arbitrary nonlinear responses? | A finite list fits the 27 three-axis configurations exactly. No finite shared alphabet with any private randomness fits the continuous equatorial scan. Infinite shared support remains open. |
 | [49G](OpticalStates/switches.md) | Can a continuous supply of shared switching angles explain the three-receiver scan? | An exact finite local model with private switching angles reproduces every sign for 98% visibility, while the arrow test still fails. Full visibility is unresolved. |
 | [49H](OpticalStates/neardark.md) | Can angular refinement close the gap to the ideal surface? | A local law reproduces all sign probabilities exactly at 99.9998% visibility. A convergent bracket still leaves the ideal case open. |
-| [49I](#from-a-wave-to-a-detector-record) | How sensitive must each local reader be? | Next |
-| [49J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [49I](OpticalStates/dialrate.md) | Can a local reader keep the angular scale of a single quantum? | Random independent reversals turn a four-setting angular bound into the earlier disk test. The three-reader score forces a violation in at least 5/48 of ideal reader assignments. |
+| [49J](#from-a-wave-to-a-detector-record) | Does a smooth dark feature force singular hidden responses? | Next |
+| [49K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2771,7 +2772,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 49H.** The matrix needs fewer instructions than this local simulation. The new theorem narrows where the two could differ.
 
-**Next assignment, 49I.** Screen bounds on the angular sensitivity of a local response. Test whether a finite change of dials can rule out a common angular metric without fixing the hidden distribution. Distinguish a test of that metric from locality.
+**Five hundred and sixtieth decision, 30 December 2026.** [49I](OpticalStates/dialrate.md) derives the disk exactly from four statistical distances and quantifies the necessary violation without assuming hidden projections.
+
+**Simplicity check after 49I.** The circle now follows from four measured-setting distances inside the model. Applying that single-system geometry separately to each hidden reader fails.
+
+**Next assignment, 49J.** Screen the geometry of zeros for statistical speed limits on conditional responses. Test whether shrinking a rectangle of two dial settings forces arbitrarily large local sensitivity and how background changes this claim.
 
 ## Define what light could minimize
 
@@ -4094,6 +4099,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[49G · A smooth fringe from local switches](OpticalStates/switches.md)** At two percent replacement noise a shared list of 82 rows and private switches predicts the entire equatorial experiment. The projected-arrow picture still fails.
 
 **[49H · Two parts in a million](OpticalStates/neardark.md)** Putting more directions near a dark setting permits an exact local fit over all angles at 99.9998% visibility.
+
+**[49I · How far can one turn move the odds?](OpticalStates/dialrate.md)** Randomized reversals recover a disk bound on each local reader. The required three-site correlations cannot be reached by unit-speed readers.
 
 ## Decide what survives
 
