@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 54E.** Screen the minimum history information for the full angular family when an incoming qubit is unknown and must be preserved, rather than chosen from four labels. Compare programmable operations and information disturbance first.
+**Current assignment — Note 54F.** Screen the cost of resetting the history when it was encoded alongside light. Compare reversible uncomputation with a genuinely discarded record and look for any necessity for a fixed action per use.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 54D](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 54E](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What has to pass from one part of a light path to the next?](OpticalStates/what-crosses-the-cut.md) A phase angle beats a small list of labels. Positive paths can explain a square and miss a dark port. [Replay Notes 53U–53Z](OpticalStates/README.md#replay).
 
@@ -56,14 +56,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 54D |
+| Criterion | Assessment after 54E |
 |---|---|
-| Proof | [Derivation](OpticalStates/paritymark-proof.md) and boundary of validity. |
-| Simplicity | A separate yes-or-no mark and one ordinary controlled rotation simulate the apparent extra direction. This is simpler than modifying quantum physics. |
-| Measurable distinction | [Tests](OpticalStates/paritymark-check.md) and [results](OpticalStates/paritymark-data.csv). |
+| Proof | [Derivation](OpticalStates/turnprogram-proof.md) and boundary of validity. |
+| Simplicity | The phase and a binary memory already give a compact implementation. Exact recovery and history inference use conventional quantum channels. |
+| Measurable distinction | [Tests](OpticalStates/turnprogram-check.md) and [results](OpticalStates/turnprogram-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A constructed distinction between state summaries. There is no new observed effect and no universal action spacing.
+**Current limit.** The ideal answer is conditional on trusted inputs. No universal amount of light follows from this information requirement.
 
 ## Progress
 
@@ -804,8 +804,9 @@
 | [54B](OpticalStates/tworeadings.md) | Can the measured fringe force a round shape? | With at most two affine coordinates, 582 settings determine nearly 62 billion means. The allowed shape lies between two polygons. One extra coordinate passes all 582 checks and can reverse a held-out answer. |
 | [54C](OpticalStates/localvolume.md) | Can a dozen readings expose the extra coordinate? | A known volume test applied to the hidden-coordinate example gives 5.1832 against zero for a fixed plane and at most 3.0793 for a full Euclidean ball. The wave predicts zero. |
 | [54D](OpticalStates/paritymark.md) | What must a quantum copy of the extra coordinate remember? | A four-level quantum device reproduces the whole hidden-turn example and three levels cannot. Even with unrestricted dimension, two visible mixtures must be distinguishable to a quantum receiver with at least 94.18% success under equal priors. |
-| [54E](#from-a-wave-to-a-detector-record) | If the wave reaches the switch in an unknown state, how much hidden history must cross the boundary? | Next |
-| [54F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [54E](OpticalStates/turnprogram.md) | Does passing an unknown qubit force a perfect record? | If the unknown input is a trusted qubit, four reader choices force an ideal quantum copy to retain both that qubit and a perfectly distinguishable history bit. A source label defeats the inference. |
+| [54F](#from-a-wave-to-a-detector-record) | Does removal of a history bit ever require a fixed unit of action, or only an entropy budget? | Next |
+| [54G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3440,7 +3441,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 54D.** A separate yes-or-no mark and one ordinary controlled rotation simulate the apparent extra direction. This is simpler than modifying quantum physics.
 
-**Next assignment, 54E.** Screen the minimum history information for the full angular family when an incoming qubit is unknown and must be preserved, rather than chosen from four labels. Compare programmable operations and information disturbance first.
+**Six hundred and eighty-sixth decision, 30 December 2026.** [54E](OpticalStates/turnprogram.md) turns one hypothetical extra coordinate into a precise requirement for a quantum simulation. The distinction survives sufficiently small mean error.
+
+**Simplicity check after 54E.** The phase and a binary memory already give a compact implementation. Exact recovery and history inference use conventional quantum channels.
+
+**Next assignment, 54F.** Screen the cost of resetting the history when it was encoded alongside light. Compare reversible uncomputation with a genuinely discarded record and look for any necessity for a fixed action per use.
 
 ## Define what light could minimize
 
@@ -5015,6 +5020,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[54C · A dozen readings expose a reversal](OpticalStates/localvolume.md)** A known volume test applied to the hidden-coordinate example gives 5.1832 against zero for a fixed plane and at most 3.0793 for a full Euclidean ball. The wave predicts zero.
 
 **[54D · A quantum copy must keep a mark](OpticalStates/paritymark.md)** A four-level quantum device reproduces the whole hidden-turn example and three levels cannot. Even with unrestricted dimension, two visible mixtures must be distinguishable to a quantum receiver with at least 94.18% success under equal priors.
+
+**[54E · A switch that must remember one bit](OpticalStates/turnprogram.md)** If the unknown input is a trusted qubit, four reader choices force an ideal quantum copy to retain both that qubit and a perfectly distinguishable history bit. A source label defeats the inference.
 
 ## Decide what survives
 

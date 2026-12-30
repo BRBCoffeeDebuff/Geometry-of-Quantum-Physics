@@ -2717,6 +2717,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A quantum copy must keep a mark](OpticalStates/paritymark.md) · A four-level quantum device reproduces the whole hidden-turn example and three levels cannot. Even with unrestricted dimension, two visible mixtures must be distinguishable to a quantum receiver with at least 94.18% success under equal priors.
 
+## 606. A switch that must remember one bit
+
+[A switch that must remember one bit](OpticalStates/turnprogram.md) · If the unknown input is a trusted qubit, four reader choices force an ideal quantum copy to retain both that qubit and a perfectly distinguishable history bit. A source label defeats the inference.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

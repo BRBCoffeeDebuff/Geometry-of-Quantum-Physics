@@ -495,7 +495,8 @@ def main():
                        "fringeplane.py", "fringeplane_plot.py",
                        "tworeadings.py", "tworeadings_plot.py",
                        "localvolume.py", "localvolume_plot.py",
-                       "paritymark.py", "paritymark_plot.py"):
+                       "paritymark.py", "paritymark_plot.py",
+                       "turnprogram.py", "turnprogram_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))
