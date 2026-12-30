@@ -30,3 +30,12 @@ Try retaining at least 95% of each binomial marginal with the pair density at le
 10 site:arxiv.org nonclassical light detection agnostic unbalanced multiplexed click-counting correlation hierarchy detectors Hanbury Brown Twiss nonclassicality 2026 prior
 11 site:arxiv.org detection independent single-photon sources characterization threshold detector auto-correlation Sekatski benchmarking single photon 2026 multiport
 ~~~
+
+### Inference refinement after preliminary calculations
+
+For 200,000 ordinary launches the initial shortcut of scoring every multiple as eight reports lost the entire inference at 0.5% pair contamination. Keep that negative control. As a separate prospective design use the actual counts and the established [bounded-mean betting method of Waudby-Smith and Ramdas, introduction p. 3](https://arxiv.org/pdf/2010.09686#page=3), arXiv version. Fix a factor of one plus the excess over the null mean divided by 700 to keep the factors positive over the full score range. Test a 10% single-photon null with bias allowance 0.005, rejection at product 100. Evaluate the expected log and a variance bound for independent trials before proposing this design. This is an adaptation on theoretical controls. No physical data have been inspected.
+
+~~~text
+12 site:arxiv.org estimating means bounded random variables by betting Waudby Smith Ramdas wealth process equation Kelly confidence interval bounded mean
+13 site:arxiv.org inverse confidence sequences bounded random variables betting fraction test supermartingale mean 2024 2025
+~~~
