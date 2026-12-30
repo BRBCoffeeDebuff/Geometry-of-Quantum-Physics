@@ -1977,6 +1977,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [How to separate two neighboring receivers](OpticalStates/randomgroups.md) · A random partition separates a neighbor from the target about half the time. An optical pair suffices to check it, although the general guarantee is weak.
 
+## 421. A lasting record in the radiation?
+
+[A lasting record in the radiation?](OpticalStates/softrecord.md) · Two signed pulses with the same energy can carry different path information. Returning a charged source to its start imposes an extra constraint.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
