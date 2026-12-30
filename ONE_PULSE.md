@@ -1781,6 +1781,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Three paths and the response of one beam](OpticalStates/thirdbeam.md) · Add two sideways arrows that cancel, then use three aligned arrows to test the whole range. The crucial assumption is what the detector forgets.
 
+## 372. What darkness tells us about a bright port
+
+[What darkness tells us about a bright port](OpticalStates/darksum.md) · An invisible combination cannot make an arbitrarily weak probe give a negative probability. This recovers a squared rule where we can fit the tests.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

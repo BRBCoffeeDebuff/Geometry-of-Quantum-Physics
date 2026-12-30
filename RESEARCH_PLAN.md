@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 45E.** Screen preclusion, decoherence functionals and optical cancellation. Drop the assumption that a detector only sees the resultant. Instead require zero selected events at exact cancellation, independent common phase, path-order two, consistent contributions and nonnegative rates within the passive budget. Does insensitivity to arbitrary dark additions follow? Count the path multiplicity and accessible amplitude domain. Look for finite-resource counterexamples.
+**Current assignment — Note 45F.** Screen the weakest output splitting premise that extends the dark-test result to all paths. Compare an observed balanced split, uniform attenuation, no missed records and joint-event consistency. Determine which assumptions force coincidence suppression or introduce it. Try passive and multiphoton controls. Seek a shorter direct proof if the extra premise already implies the answer.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 45D](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 45E](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 45D |
+| Criterion | Assessment after 45E |
 |---|---|
-| Proof | [Two triple families](OpticalStates/thirdbeam-proof.md) force the calibrated squared law under a common resultant response. |
-| Simplicity | Cancellation produces a right triangle. Aligned tests extend the argument to full amplitude. Path-order tests alone can miss a different response. |
-| Measurable distinction | [One-excitation and coherent tests](OpticalStates/thirdbeam-check.md) differ despite identical endpoints in conventional quantum optics. |
+| Proof | [Dark-list theorem](OpticalStates/darksum-proof.md) derives local quadratic response from nonnegative path probabilities, common rotation symmetry and perfect geometrical zeros. |
+| Simplicity | At most six paths suffice, with arbitrarily small contributions. Positive rates forbid a finite interaction with a dark triple when probes fit. |
+| Measurable distinction | [High-amplitude test](OpticalStates/darksum-check.md) compares two responses that agree on every achievable cancellation. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The assumption that the detector forgets the path decomposition is unproved. No individual action scale follows.
+**Current limit.** Strong single paths and pairs can evade all dark tests. The isolated action, joint records and measurement dynamics remain open.
 
 ## Progress
 
@@ -522,8 +522,9 @@
 | [45B](OpticalStates/tilts.md) | Can variable tilts give the replacement test a usable tolerance? | Yes for mean-square error with continuous random tilts. The worst extra harmonic is the fourth. Every finite menu can fail. |
 | [45C](OpticalStates/twosizes.md) | Can two paths determine how interference scales with strength? | Two families of equal-arm mergers force linear dependence on the complex contribution, with an RMS error bound on a passive disk. |
 | [45D](OpticalStates/thirdbeam.md) | Can a path test recover the response to one beam on its own? | Two triple families force an affine squared law if the resultant suffices. Seven triples constrain the halfway statistic. |
-| [45E](#from-a-wave-to-a-detector-record) | Can perfect darkness replace the assumption that only the total wave matters? | Next |
-| [45F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [45E](OpticalStates/darksum.md) | Can perfect darkness replace the assumption that only the total wave matters? | Six paths suffice on the part of the passive domain where cancellations fit. Continuous alternatives survive outside it. |
+| [45F](#from-a-wave-to-a-detector-record) | Does an output splitter remove the remaining amplitude restriction? | Next |
+| [45G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2195,7 +2196,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 45D.** A right triangle reduces the probability problem to addition, provided detector responses to different realizations of the same wave agree. That premise needs an independent test.
 
-**Next assignment, 45E.** Screen preclusion, decoherence functionals and optical cancellation. Drop the assumption that a detector only sees the resultant. Instead require zero selected events at exact cancellation, independent common phase, path-order two, consistent contributions and nonnegative rates within the passive budget. Does insensitivity to arbitrary dark additions follow? Count the path multiplicity and accessible amplitude domain. Look for finite-resource counterexamples.
+**Four hundred and fifty-second decision, 30 December 2026.** [45E](OpticalStates/darksum.md) derives a local squared response from darkness and nonnegativity with six paths, and exhibits the exact budget obstruction.
+
+**Simplicity check after 45E.** A weak-probe argument replaces agreement on every possible resultant by a check on dark lists. It still requires stable pair coefficients across circuits and very weak probes.
+
+**Next assignment, 45F.** Screen the weakest output splitting premise that extends the dark-test result to all paths. Compare an observed balanced split, uniform attenuation, no missed records and joint-event consistency. Determine which assumptions force coincidence suppression or introduce it. Try passive and multiphoton controls. Seek a shorter direct proof if the extra premise already implies the answer.
 
 ## Define what light could minimize
 
@@ -3302,6 +3307,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[45C · Two paths test both angle and strength](OpticalStates/twosizes.md)** Two merger checks force a signed projection for the interaction with a reference. A five-turn rule passes every fixed-radius check but fails aligned doubling.
 
 **[45D · Three paths and the response of one beam](OpticalStates/thirdbeam.md)** If the detector sees only the resultant, two blocking tests suffice to fix its full response. A steep continuous edge can defeat one family alone.
+
+**[45E · What darkness tells us about a bright port](OpticalStates/darksum.md)** Zero events at exact cancellation force a squared law where opposite contributions fit, assuming fixed pair interactions and arbitrarily weak probes. Strong individual paths can evade every cancellation.
 
 ## Decide what survives
 
