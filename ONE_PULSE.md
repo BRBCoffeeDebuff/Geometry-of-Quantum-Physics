@@ -2457,6 +2457,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A ladder from the question](OpticalStates/foldclock.md) · For a clock with any spectrum above a floor, a late periodic question over many hidden cycles has the same optimal curve as an integer ladder. Exact limiting efficiency of a fixed input requires integer support.
 
+## 541. An exact clock threshold
+
+[An exact clock threshold](OpticalStates/clocktest.md) · At half a level spacing the ideal periodic binary error is between 10.44% and 10.45% by rational arithmetic. A preset finite experiment under explicit calibration assumptions retains an 8% floor.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
