@@ -1969,6 +1969,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [When a finite list of angles is enough](OpticalStates/finiteclock.md) · When little energy is misplaced there is less freedom to bend the response between samples. The finite construction is costly.
 
+## 419. One small clock instead of a trillion angles
+
+[One small clock instead of a trillion angles](OpticalStates/phasewitness.md) · One coherent switch makes the phase relative to a known reference observable. A growing number of receivers still limits spatial resolution.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

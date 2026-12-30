@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 46Z.** Screen coherent control of the two phase patterns with a bypass. Can one added phase reference replace the fine grid and the trusted optical decoder? Get a quantitative amount and location bound if possible. Account for control costs and compare a known fault.
+**Current assignment — Note 47A.** Screen random partitions, separating codes and controlled energy measurements. Can one on or off pattern drawn per launch remove the resolution penalty without an extra physical reference? Compare with directly choosing the intended body. Then reassess how to generate a deposit rather than certify it.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 46Y](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 46Z](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What can returning light tell us about the inside of a detector?](OpticalStates/inside-the-meter.md) Two shortest arcs constrain where energy was held, even during motion. A complete brief exchange can still escape a finite-precision test. [Replay Notes 46I–46Q](OpticalStates/README.md#replay).
 
@@ -18,14 +18,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 46Y |
+| Criterion | Assessment after 46Z |
 |---|---|
-| Proof | [A finite grid](OpticalStates/finiteclock-proof.md) suffices at ideal probabilities for the original two profiles and an average budget. |
-| Simplicity | The error itself limits the curvature that could conceal it. The number of sufficient settings is very large. |
-| Measurable distinction | [Two grid comparisons](OpticalStates/finiteclock-check.md) fail at the registered calibration precision. |
+| Proof | [Two controlled arcs](OpticalStates/phasewitness-proof.md) bound errors in amount and location during motion with only a conserved total and a calibrated mean budget in the stated model. |
+| Simplicity | A physical reference makes the missing phase observable, at the price of a trusted interaction. |
+| Measurable distinction | [Clock comparison](OpticalStates/phasewitness-check.md) predicts .411% failures on a specified device invisible to the original optical test. Nearby recipients can remain practically indistinguishable. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Exact probabilities and a fine grid do not yield an economical practical test. The action scale remains given.
+**Current limit.** The test checks a calibrated quantum memory. It supplies no reason for a universal action unit, a particular outcome or a lasting record.
 
 ## Progress
 
@@ -579,8 +579,9 @@
 | [46W](OpticalStates/randomstrength.md) | Can a distribution of delays replace the derivative at zero? | A random signed strength suffices under a uniform mean and conservation. The first modest precision test fails. |
 | [46X](OpticalStates/windowclock.md) | Do the random angles have to be unlimited or signed? | A positive bounded interval suffices. Phase order affects the precision. A uniform test separates the named 49-path fault. |
 | [46Y](OpticalStates/finiteclock.md) | Can finitely many strengths ever suffice exactly? | Yes under conserved motion with a mean cap. A proof with a trillion settings for 49 paths has little practical force. |
-| [46Z](#from-a-wave-to-a-detector-record) | How much does a coherent phase reference simplify the test? | Next |
-| [47A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [46Z](OpticalStates/phasewitness.md) | How much does a coherent phase reference simplify the test? | One calibrated switch and two quarter-turn profiles directly constrain total and misplaced energy. Nearby labels leave a sharp resolution limit. |
+| [47A](#from-a-wave-to-a-detector-record) | Can randomized groups of receivers replace precise analog phase patterns? | Next |
+| [47B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2445,7 +2446,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 46Y.** A finite exact inference exists but a very large grid is poor experimental design. Compare changing the control itself.
 
-**Next assignment, 46Z.** Screen coherent control of the two phase patterns with a bypass. Can one added phase reference replace the fine grid and the trusted optical decoder? Get a quantitative amount and location bound if possible. Account for control costs and compare a known fault.
+**Four hundred and ninety-ninth decision, 30 December 2026.** [46Z](OpticalStates/phasewitness.md) uses a real coherent bypass and two shifted arcs to bound both total and misplaced energy. Symmetric sharing between neighbors proves the order of the resolution loss.
+
+**Simplicity check after 46Z.** Two shifted arcs give both energy tests. The shorter proof requires a genuine coherent control arm, and locations crowd together as the number of paths grows.
+
+**Next assignment, 47A.** Screen random partitions, separating codes and controlled energy measurements. Can one on or off pattern drawn per launch remove the resolution penalty without an extra physical reference? Compare with directly choosing the intended body. Then reassess how to generate a deposit rather than certify it.
 
 ## Define what light could minimize
 
@@ -3646,6 +3651,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[46X · A clock that only turns forward](OpticalStates/windowclock.md)** Positive bounded angles suffice in principle. Uniform sampling on one radian distinguishes a named 49-path fault more readily than concentrating near zero.
 
 **[46Y · When a finite list of angles is enough](OpticalStates/finiteclock.md)** A relative error bound closes the gap between samples. A trillion settings suffice in our 49-path example, with no claim that this is necessary.
+
+**[46Z · One small clock instead of a trillion angles](OpticalStates/phasewitness.md)** Adding a coherent switch removes the optical grid. Two shortest-arc comparisons bound amount and location, but near neighbors can almost cancel.
 
 ## Decide what survives
 
