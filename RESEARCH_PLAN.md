@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 51Q.** Screen removal of the equally spaced spectrum from the late clock test.
+**Current assignment — Note 51R.** Screen a certified finite-window rejection rule and independently check numerical roundoff.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 51P](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 51Q](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [How much light does a reliable answer cost?](OpticalStates/a-semicircle-of-light.md) One disk with half its edge dark gives a sharp geometric minimum. Sending the clock inside the message changes the bound. [Replay Notes 51A–51K](OpticalStates/README.md#replay).
 
@@ -44,14 +44,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 51P |
+| Criterion | Assessment after 51Q |
 |---|---|
-| Proof | [Derivation](OpticalStates/clockarc-proof.md) and boundary of validity. |
-| Simplicity | The arbitrary list of decisions reduces to a single arc, even though the wave has harmonics of only one sign. |
-| Measurable distinction | [Tests](OpticalStates/clockarc-check.md) and [results](OpticalStates/clockarc-data.csv). |
+| Proof | [Derivation](OpticalStates/foldclock-proof.md) and boundary of validity. |
+| Simplicity | A periodic question and a spectral floor suffice to select the efficient frequencies. The chosen period sets their scale. |
+| Measurable distinction | [Tests](OpticalStates/foldclock-check.md) and [results](OpticalStates/foldclock-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The timing mechanism is periodic. An external phase reference, energy units and measurement probabilities remain premises.
+**Current limit.** This is conditional optimality for one task. It does not explain the action in a single detector event or assert that real sources optimize.
 
 ## Progress
 
@@ -726,8 +726,9 @@
 | [51N](OpticalStates/edgeclock.md) | How much energy must be hidden in a fringe? | For an evenly spaced clock, the entire sliding probability pattern determines the minimum mean excitation by Carleson’s disk formula. Two waves can have identical fringes and different energies. |
 | [51O](OpticalStates/clockrate.md) | What does each further digit of reliability cost? | For a periodic clock and a late list of m equally spaced possibilities the optimal large-energy error exponent is 2π tan(π/(2m)) per mean excitation. |
 | [51P](OpticalStates/clockarc.md) | What is the best error at every energy? | For a late list of equally spaced clock times, one arc and one eigenvalue describe the optimum at every finite mean. The binary error at half a level spacing is about 10.45%. |
-| [51Q](#from-a-wave-to-a-detector-record) | Is the ladder of levels an input or a consequence of asking for a periodic record? | Next |
-| [51R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [51Q](OpticalStates/foldclock.md) | Can a periodic question select a ladder without a periodic Hamiltonian? | For a clock with any spectrum above a floor, a late periodic question over many hidden cycles has the same optimal curve as an integer ladder. Exact limiting efficiency of a fixed input requires integer support. |
+| [51R](#from-a-wave-to-a-detector-record) | What would a real trial have to show to reject the clock comparison? | Next |
+| [51S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3091,7 +3092,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 51P.** The arbitrary list of decisions reduces to a single arc, even though the wave has harmonics of only one sign.
 
-**Next assignment, 51Q.** Screen removal of the equally spaced spectrum from the late clock test.
+**Six hundred and twentieth decision, 30 December 2026.** [51Q](OpticalStates/foldclock.md) removes a postulated periodic Hamiltonian from the long-run optimum by a finite-window comparison of complete records.
+
+**Simplicity check after 51Q.** A periodic question and a spectral floor suffice to select the efficient frequencies. The chosen period sets their scale.
+
+**Next assignment, 51R.** Screen a certified finite-window rejection rule and independently check numerical roundoff.
 
 ## Define what light could minimize
 
@@ -4534,6 +4539,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[51O · The price of a late clock reading](OpticalStates/clockrate.md)** For a periodic clock and a late list of m equally spaced possibilities the optimal large-energy error exponent is 2π tan(π/(2m)) per mean excitation.
 
 **[51P · One connected arc suffices](OpticalStates/clockarc.md)** For a late list of equally spaced clock times, one arc and one eigenvalue describe the optimum at every finite mean. The binary error at half a level spacing is about 10.45%.
+
+**[51Q · A ladder from the question](OpticalStates/foldclock.md)** For a clock with any spectrum above a floor, a late periodic question over many hidden cycles has the same optimal curve as an integer ladder. Exact limiting efficiency of a fixed input requires integer support.
 
 ## Decide what survives
 

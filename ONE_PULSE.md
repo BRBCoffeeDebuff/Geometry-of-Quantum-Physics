@@ -2453,6 +2453,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One connected arc suffices](OpticalStates/clockarc.md) · For a late list of equally spaced clock times, one arc and one eigenvalue describe the optimum at every finite mean. The binary error at half a level spacing is about 10.45%.
 
+## 540. A ladder from the question
+
+[A ladder from the question](OpticalStates/foldclock.md) · For a clock with any spectrum above a floor, a late periodic question over many hidden cycles has the same optimal curve as an integer ladder. Exact limiting efficiency of a fixed input requires integer support.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
