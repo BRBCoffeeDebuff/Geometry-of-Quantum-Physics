@@ -2073,6 +2073,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Hearing the sign and missing the time](OpticalStates/losttime.md) · Two staircases with equal final height are cheap to confuse. Their timing can stay uncertain even as the sign error falls.
 
+## 445. One long wave can replace a bank of readers
+
+[One long wave can replace a bank of readers](OpticalStates/onepacket.md) · A flat wave with gentle ends can read the sign at the least possible starting cost. It needs a sensitive parity detector.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
