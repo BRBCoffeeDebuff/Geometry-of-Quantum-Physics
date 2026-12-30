@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Counting dark directions](OpticalStates/howmany.md) One photon per two distinct real lines or per one phase line is necessary and sufficient with unrestricted measurements. A fixed passive mixer can fail at every finite count.
 
+[What can one photon answer?](OpticalStates/what-one-photon-answers.md) tests the distance between light histories against a different minimum over possible sign records. It separates a finite clock, an ideal clock and a definite count. [Replay Notes 50R–50Z](OpticalStates/README.md#replay).
+
 [What two chords can tell us about quantum physics](OpticalStates/what-two-chords-test.md) gives a geometric test for one common device. It also shows where planar probabilities exceed the quantum limit and what a time boundary must retain. [Replay Notes 50A–50Q](OpticalStates/README.md#replay).
 
 [Can a surface record the answer before the question?](OpticalStates/before-the-choice.md) distinguishes a fixed source from a boundary that must accept an unknown state. One inequality decides when an earlier classical measurement can reproduce all 27 records in the two-axis experiment. [Replay Notes 49U–49Z](OpticalStates/README.md#replay).
