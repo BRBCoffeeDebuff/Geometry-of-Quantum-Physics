@@ -2409,6 +2409,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [An entire curve from one boundary problem](OpticalStates/softprice.md) · One harmonic energy with a cost for the wrong half recovers the full external-clock optimum. With a fully counted clock the best low-budget advantage instead grows linearly with mean photons.
 
+## 529. Paying for the whole pulse
+
+[Paying for the whole pulse](OpticalStates/paidcurve.md) · Mix adjacent counts. Through two mean photons the proof is independent. Above two, optimality over arbitrary decision sets uses a preliminary circle theorem.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
