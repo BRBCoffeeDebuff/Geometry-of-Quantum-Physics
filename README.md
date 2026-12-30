@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [What a very small turn reveals](OpticalStates/darkturn.md) A small change from a dark setting can force very sharp conditional responses even when the observable probability is smooth.
+**Current finding** · [One preparation at every magnification](OpticalStates/manyturns.md) The necessary root sensitivity grows with the number of tested scales. A matching list breaks on unequal angles.
 
 [One wave, many readers](OpticalStates/one-wave-many-readers.md) connects a minimum over time to the exact phase contrast that can be distributed with a common arrow description. [Replay Notes 49A–49D](OpticalStates/README.md#replay).
 
@@ -438,6 +438,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [49H · Can angular refinement close the gap to the ideal surface?](OpticalStates/neardark.md) | A local law reproduces all sign probabilities exactly at 99.9998% visibility. A convergent bracket still leaves the ideal case open. |
 | [49I · Can a local reader keep the angular scale of a single quantum?](OpticalStates/dialrate.md) | Random independent reversals turn a four-setting angular bound into the earlier disk test. The three-reader score forces a violation in at least 5/48 of ideal reader assignments. |
 | [49J · How sharply must a local reader respond near darkness?](OpticalStates/darkturn.md) | Four unconditional probabilities and one single rate force unbounded angular sensitivity in the ideal limit. At one resolution two hidden assignments suffice for those five readings. |
+| [49K · Can the same local instructions be sharp at every resolution?](OpticalStates/manyturns.md) | One fixed preparation cannot attain the single-scale rate uniformly. The sharp cost grows as the fourth root of the number of halvings for five rates per scale. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

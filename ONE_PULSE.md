@@ -2221,6 +2221,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [What a very small turn reveals](OpticalStates/darkturn.md) · When either of two small changes brightens a dark event, their combined effect constrains how sharply local readers must change their probabilities.
 
+## 482. One preparation at every magnification
+
+[One preparation at every magnification](OpticalStates/manyturns.md) · A list fixed before the settings must spread its probability across scales. The explicit imitation fails on unequal dial movements.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

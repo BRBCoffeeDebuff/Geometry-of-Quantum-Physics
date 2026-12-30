@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 49K.** Screen simultaneous regularity at several angular scales. Test if a single shared law can achieve the sharp one-step rate on every scale. Look for an explicit limiting counterexample or a finite-scale sum rule.
+**Current assignment — Note 49L.** Screen exact nonnegative factorizations near a quadratic zero. Try to reproduce all signs on an open two-dial neighborhood with one fixed countable shared law, including unequal steps. Track entropy and angular regularity.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 49J](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 49K](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [One wave, many readers](OpticalStates/one-wave-many-readers.md) connects a minimum over time to the exact phase contrast that can be distributed with a common arrow description. [Replay Notes 49A–49D](OpticalStates/README.md#replay).
 
@@ -32,14 +32,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 49J |
+| Criterion | Assessment after 49K |
 |---|---|
-| Proof | [Finite rectangle bound](OpticalStates/darkturn-proof.md) diverges as the inverse square root of the dial change at perfect visibility. |
-| Simplicity | A square-root distance replaces assumptions on derivatives. Sharpness on one rectangle uses only two shared alternatives. |
-| Measurable distinction | [Precision estimate](OpticalStates/darkturn-check.md) costs about 431 million launches with extremely tight dark calibration. Prefer the reversal comparison for unit speed. |
+| Proof | [Multiscale constraint](OpticalStates/manyturns-proof.md) forces fourth-root growth and is attainable up to constants for the specified matched steps. |
+| Simplicity | The geometric argument combines many different small dial changes into a single bound on shared instructions. |
+| Measurable distinction | [Unequal turns](OpticalStates/manyturns-check.md) break the specific list, predicting 244 instead of 171 per million launches. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Small uniform replacement stops the divergence. Independent local losses retain the ideal exponent.
+**Current limit.** The matched-step result neither excludes all local explanations nor supplies the probabilities for all signs.
 
 ## Progress
 
@@ -656,8 +656,9 @@
 | [49H](OpticalStates/neardark.md) | Can angular refinement close the gap to the ideal surface? | A local law reproduces all sign probabilities exactly at 99.9998% visibility. A convergent bracket still leaves the ideal case open. |
 | [49I](OpticalStates/dialrate.md) | Can a local reader keep the angular scale of a single quantum? | Random independent reversals turn a four-setting angular bound into the earlier disk test. The three-reader score forces a violation in at least 5/48 of ideal reader assignments. |
 | [49J](OpticalStates/darkturn.md) | How sharply must a local reader respond near darkness? | Four unconditional probabilities and one single rate force unbounded angular sensitivity in the ideal limit. At one resolution two hidden assignments suffice for those five readings. |
-| [49K](#from-a-wave-to-a-detector-record) | Can one local law be sharp at every resolution? | Next |
-| [49L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [49K](OpticalStates/manyturns.md) | Can the same local instructions be sharp at every resolution? | One fixed preparation cannot attain the single-scale rate uniformly. The sharp cost grows as the fourth root of the number of halvings for five rates per scale. |
+| [49L](#from-a-wave-to-a-detector-record) | Can the hidden construction survive unequal angles near the zero? | Next |
+| [49M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2781,7 +2782,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 49J.** Five readings expose a cost to an explanation by independent hidden responses. The ordinary joint state is smooth.
 
-**Next assignment, 49K.** Screen simultaneous regularity at several angular scales. Test if a single shared law can achieve the sharp one-step rate on every scale. Look for an explicit limiting counterexample or a finite-scale sum rule.
+**Five hundred and sixty-second decision, 30 December 2026.** [49K](OpticalStates/manyturns.md) proves a summability inequality and gives a matching construction whose failure at unequal steps is observable.
+
+**Simplicity check after 49K.** One joint amplitude formula predicts unequal settings without additional entries. A per-scale model loses this advantage.
+
+**Next assignment, 49L.** Screen exact nonnegative factorizations near a quadratic zero. Try to reproduce all signs on an open two-dial neighborhood with one fixed countable shared law, including unequal steps. Track entropy and angular regularity.
 
 ## Define what light could minimize
 
@@ -4108,6 +4113,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[49I · How far can one turn move the odds?](OpticalStates/dialrate.md)** Randomized reversals recover a disk bound on each local reader. The required three-site correlations cannot be reached by unit-speed readers.
 
 **[49J · What a very small turn reveals](OpticalStates/darkturn.md)** A small change from a dark setting can force very sharp conditional responses even when the observable probability is smooth.
+
+**[49K · One preparation at every magnification](OpticalStates/manyturns.md)** The necessary root sensitivity grows with the number of tested scales. A matching list breaks on unequal angles.
 
 ## Decide what survives
 
