@@ -1557,6 +1557,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A current can be forced to be Gaussian](OpticalStates/shortcomm.md) · The order of two short probes can fix a whole family of correlations. Their mean response alone gives less information.
 
+## 316. A variance condition can suffice at one cut
+
+[A variance condition can suffice at one cut](OpticalStates/halfalgebra.md) · A geometric change of scale comes from a cut, provided the field and opposite bounded operations are compatible.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

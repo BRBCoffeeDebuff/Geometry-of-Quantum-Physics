@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 42Z in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 43A in brief.
 
 [Can the same surface describe a light pulse and an empty channel?](surface-and-vacuum.md) traces the latest result from a missing sign to two possible laws for the same blank power.
 
@@ -520,6 +520,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## A current can be forced to be Gaussian
 
 [See the calculation](shortcomm.md). The order of two short probes can fix a whole family of correlations. Their mean response alone gives less information.
+
+## A variance condition can suffice at one cut
+
+[See the calculation](halfalgebra.md). A geometric change of scale comes from a cut, provided the field and opposite bounded operations are compatible.
 
 ## Take stock
 

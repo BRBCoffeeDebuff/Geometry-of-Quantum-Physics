@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 43A.** Screen whether a two-point bound alone can replace the commutator-vector condition on a local positive-energy field. Examine a Jost–Schroer route, positivity of ordered four-point kernels and counterexamples without a conformal group. Keep cases with an additional premise separate.
+**Current assignment — Note 43B.** Screen whether the mean-wave energy inequality alone can replace the short-distance and strong algebra conditions for a local current. Compare integrated mean power with excitation energy on a specified set of states, test gaps, gain errors and unattained equality, and locate the first physical calibration.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 42Z](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 43A](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 42Z |
+| Criterion | Assessment after 43A |
 |---|---|
-| Proof | [One pulse and its derivative](OpticalStates/shortcomm-proof.md) give a sufficient condition for the ordinary current law without assuming Gaussianity or continuous scaling. |
-| Simplicity | This route removes the passive-filter premise but assumes a positive Hilbert space, operator locality, a unique vacuum and an ultraviolet condition. |
-| Measurable distinction | [Blank test](OpticalStates/shortcomm-check.md) separates two identical variances with mean cosine .135 versus .355. It does not establish the commutator bound. |
+| Proof | [One-cut argument](OpticalStates/halfalgebra-proof.md) replaces a fourth-order short-distance bound by one on a variance when the opposite algebra acts on the field domains. |
+| Simplicity | Scale symmetry is recovered on just the needed states. The Hilbert space and local bounded operations are real additional structure. |
+| Measurable distinction | [Two sign probes](OpticalStates/halfalgebra-check.md) predict .419 versus .5 for independent marginals. The same numbers have a classical Gaussian explanation. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A local quantum current is characterized conditionally. The quantum state space, physical scale and actual records still need explanations.
+**Current limit.** Local quantum structure is still an input. A physical energy inequality may reduce the extra structure needed for this conclusion.
 
 ## Progress
 
@@ -466,8 +466,9 @@
 | [42X](OpticalStates/samefield.md) | What singles out the smooth free field in real time? | Disjoint-window locality or equality of every auxiliary and physical variance works. Energy balance alone permits frequency gaps. All individual triangular blank tests can agree. |
 | [42Y](OpticalStates/echotail.md) | Can one pulse with an exactly finite response tail certify the smooth field? | Yes under discrete scaling, even with unknown compact instrument memory. No fixed nonzero precision suffices for the full triangular delay family. |
 | [42Z](OpticalStates/shortcomm.md) | Can locality and positive energy replace the Gaussian premise? | Yes for one chiral Wightman field with unique vacuum and one short-distance commutator bound. One exact doubling symmetry suffices for the bound. |
-| [43A](#from-a-wave-to-a-detector-record) | Can one short-pulse variance replace a four-point condition? | Next |
-| [43B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [43A](OpticalStates/halfalgebra.md) | Can one variance condition replace the fourth-order bound? | Yes if one cut has compatible bounded local operations. A half-line symmetry then scales the vacuum vectors for two successive fields. |
+| [43B](#from-a-wave-to-a-detector-record) | Does an energy budget force the free current? | Next |
+| [43C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1908,7 +1909,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 42Z.** No filter statistics or conformal group enter this argument. It starts from a local quantum field and uses a norm involving four-point functions.
 
-**Next assignment, 43A.** Screen whether a two-point bound alone can replace the commutator-vector condition on a local positive-energy field. Examine a Jost–Schroer route, positivity of ordered four-point kernels and counterexamples without a conformal group. Keep cases with an additional premise separate.
+**Three hundred and ninety-sixth decision, 30 December 2026.** [43A](OpticalStates/halfalgebra.md) uses a standard algebra at one cut to carry the scale symmetry of one-field vectors to two-field vectors.
+
+**Simplicity check after 43A.** This exchanges one ultraviolet hypothesis for stronger operator locality. A simpler physical input may be a limit on how much energy a mean field can carry.
+
+**Next assignment, 43B.** Screen whether the mean-wave energy inequality alone can replace the short-distance and strong algebra conditions for a local current. Compare integrated mean power with excitation energy on a specified set of states, test gaps, gain errors and unattained equality, and locate the first physical calibration.
 
 ## Define what light could minimize
 
@@ -2903,6 +2908,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[42Y · An exactly silent tail is strong evidence in the ideal model](OpticalStates/echotail.md)** A single compact drive and a nonzero compact readout suffice for exact late-time rigidity. At finite precision every equal-width triangular test can miss an 80% spectral modulation.
 
 **[42Z · A current can be forced to be Gaussian](OpticalStates/shortcomm.md)** The familiar single current follows from chiral locality, a unique positive-energy vacuum and a short-distance bound on one commutator. This still assumes a quantum field.
+
+**[43A · A variance condition can suffice at one cut](OpticalStates/halfalgebra.md)** A short-pulse variance bound forces Gaussian correlations if the field is compatible with bounded local operations on either side of one cut.
 
 ## Decide what survives
 
