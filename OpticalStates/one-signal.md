@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 43X in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 43Y in brief.
 
 [Can the same surface describe a light pulse and an empty channel?](surface-and-vacuum.md) traces the latest result from a missing sign to two possible laws for the same blank power.
 
@@ -616,6 +616,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## Two fields share a jump
 
 [See the calculation](twosides.md). Two fields meeting at a sphere of controls give the same answer as a phase scan. Very close input pairs dominate the difficulty of measuring it.
+
+## Three arrows and a fourth question
+
+[See the calculation](threepoints.md). Three arrows close when a mean match rate reaches its lower bound. Their projections onto a fourth arrow force the familiar probability law.
 
 ## Take stock
 

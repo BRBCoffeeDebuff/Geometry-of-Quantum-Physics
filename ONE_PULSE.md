@@ -1653,6 +1653,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Two fields share a jump](OpticalStates/twosides.md) · Two fields meeting at a sphere of controls give the same answer as a phase scan. Very close input pairs dominate the difficulty of measuring it.
 
+## 340. Three arrows and a fourth question
+
+[Three arrows and a fourth question](OpticalStates/threepoints.md) · Three arrows close when a mean match rate reaches its lower bound. Their projections onto a fourth arrow force the familiar probability law.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

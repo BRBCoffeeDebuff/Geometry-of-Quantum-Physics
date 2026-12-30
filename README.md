@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Two fields share a jump](OpticalStates/twosides.md) The best interior and exterior fields recover the ray cost. Weighting individual binary comparisons at all scales can give infinite noise variance.
+**Current finding** · [Three arrows and a fourth question](OpticalStates/threepoints.md) A measured mean at one angle can force the qubit table under a four-setting condition. A continuous false table fools every three-setting Gram check.
 
 [Can the shortest history tell us which detector fires?](OpticalStates/curvature-and-time.md) explains what a boundary minimum can tell us about the meter and why two different readings can follow the same shortest loop.
 
@@ -264,6 +264,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [43V · Can a boundary relaxation law select the minimum?](OpticalStates/ballflow.md) | A four-ball filling gives the cost. Relaxation can stall at a purely cubic response. |
 | [43W · Can the phase cost select a ray map without a common phase reference?](OpticalStates/raycost.md) | Balanced pure qubit responses at minimum cost preserve all overlaps. A smooth degree-one bijection can have cost arbitrarily near zero without balance. |
 | [43X · Can one three-dimensional harmonic problem encode the ray cost?](OpticalStates/twosides.md) | A prescribed jump across the state sphere gives the measured cost. A direct estimate from one binary event per sampled pair has infinite variance without a cutoff. |
+| [43Y · Can one angle constrain the entire probability table?](OpticalStates/threepoints.md) | The mean binary match rate at 120° fixes the qubit table at its geometric lower bound, given a trine and fourth-direction inequality. Every triple alone can pass a false law. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
