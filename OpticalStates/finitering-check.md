@@ -1,0 +1,14 @@
+# How to check the finite store
+
+[Guide](finitering.md) · [Proof](finitering-proof.md) · [Registration](finitering-protocol.md)
+
+Run `python3 -B finitering.py` and `python3 -B finitering_plot.py` here with Python 3.12.14 and [pinned versions](README.md#replay). [Code](finitering.py) · [Plot](finitering_plot.py). Three tables and one figure reproduced byte for byte. Deterministic.
+
+* [Small systems](finitering-check.csv) compare exponentiating spin matrices with expanding the two mode polynomials, through $N=17$. Maximum discrepancy below $2\times10^{-14}$, target $10^{-8}$. The common invariant matrix space is one dimensional at nominal settings and larger in both broken controls. The full entangled partner and a separate filled-store trial have distinct input states. For three excitations the filled store gives probabilities .17716 of no transfer, .41483 of one and .40801 of more than one. The table's numerical gap is supplemented by an exact bound for the primary size.
+* [Growing systems](finitering-data.csv) use sparse exponential action on the initial state and independently compute each mean gain by rotation of the first moments. Check the variance bound and compare the integrated gains to $10^{-8}$. In the figure the balanced control is a fixed-number spin coherent state with binomial amplitudes. Phase adjustments cancel mean rotations, without a fit. The filled store uses zero correction. These curves show attainable returns and impose no upper bound on the best possible return. The scaled planar misses at 4,096 and 8,192 are .481 and .484, consistent with the proved upper order.
+
+## One blind dimension check
+
+Prepare a balanced coherent three-path control with an isolated joint count of three in two equal-frequency modes. Run the calibrated path-dependent mixers. Withhold both optical modes and bring the message to the correction, reverse the path preparation and count failures to return on every start. Count missing events as failures. Check independently the initial total, phase noise, source preparation, mixer angles, path-dependent loss, memory fidelity, detection errors and the actual boundary on quantum access. Other coherent links would invalidate the dimension inference.
+
+At most two coherent levels imply a miss probability over $1.75/36$. An ideal four-level partner prepared as the full paired state gives zero. Require a combined absolute bias at most .001 including preparation and readout. In [137 independent starts](finitering-test.csv), fewer than two failures challenge the limited-message model and two or more challenge the ideal full implementation with that bias. Endpoint risks .00983 and .00852 or less. A failure of the two-level restriction would also be compatible with some larger memory or a leakage path. No counts were taken. The test checks restoration, not the number transferred in the separate filled-store calculation.

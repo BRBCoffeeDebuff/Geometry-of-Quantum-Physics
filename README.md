@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [One qubit changes the answer](OpticalStates/turnmemory.md) At half a turn one qubit raises the possible return from two thirds to nearly one. The limiting dimension is the denominator of the phase fraction.
+**Current finding** · [What changes when the push has to come from somewhere?](OpticalStates/finitering.md) Exact correction can need every energy split. Near equal sharing one phase per path can approach perfect return, with an initial spread larger than the mean gain.
 
 [What must a meter remember about a light pulse?](OpticalStates/what-a-meter-remembers.md) links one minimum in time, a hidden record and the qubit that lets three paths interfere again. [Replay Notes 47U–48F](OpticalStates/README.md#replay).
 
@@ -402,6 +402,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [48D · Does keeping the sum in one oscillator remove the cost of erasing time?](OpticalStates/sumloop.md) | It can, if sealed. Where light escapes determines which histories remain distinguishable even with unlimited preparation. |
 | [48E · Can one erase histories in both quadratures when the lost field has just one mode?](OpticalStates/turnerase.md) | Any pair can approach perfect recovery. Three alternatives with a half-turn rectangle have a two-thirds ceiling under one classical phase correction. |
 | [48F · How large a coherent memory is needed to erase three histories?](OpticalStates/turnmemory.md) | At a rational phase in turns, its denominator is the least message dimension for asymptotically perfect recovery. A finite test cannot identify an exact denominator. |
+| [48G · Does the area rule survive when a finite optical store supplies the kicks?](OpticalStates/finitering.md) | At finite total excitation, exact correction can require every possible occupation. Near equal sharing, phase adjustments alone can approach perfect return. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

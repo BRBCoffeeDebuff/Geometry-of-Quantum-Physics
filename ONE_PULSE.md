@@ -2101,6 +2101,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One qubit changes the answer](OpticalStates/turnmemory.md) · A qubit kept coherent can reverse a phase failure no classical message can fully repair. The oscillator preparation still costs energy.
 
+## 452. What changes when the push has to come from somewhere?
+
+[What changes when the push has to come from somewhere?](OpticalStates/finitering.md) · A broad uncertainty in how two modes share their energy can hide a large mean transfer.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

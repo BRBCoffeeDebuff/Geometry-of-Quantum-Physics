@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 48G.** Screen finite optical references, energy-conserving two-mode exchange, oscillator contraction and assisted recovery. Replace external kicks by passive mixing with a finite store. Check whether the memory rule survives actual redistribution of energy and distinguish fixed total excitation from a derived quantum of action.
+**Current assignment — Note 48H.** Screen large-spin limits, approximate translations and state-dependent dimension bounds. Fix the initial fractional imbalance. Derive or break the area rule for asymptotic correction and test whether a mean imbalance is enough.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 48F](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 48G](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What must a meter remember about a light pulse?](OpticalStates/what-a-meter-remembers.md) links one minimum in time, a hidden record and the qubit that lets three paths interfere again. [Replay Notes 47U–48F](OpticalStates/README.md#replay).
 
@@ -26,14 +26,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 48F |
+| Criterion | Assessment after 48G |
 |---|---|
-| Proof | [Coherent dimension](OpticalStates/turnmemory-proof.md) · A phase fraction in lowest terms determines the least coherent message dimension for arbitrarily accurate correction. |
-| Simplicity | Even and odd wave peaks explain the half turn. The geometry still assumes quantum phase and an external drive. |
-| Measurable distinction | [One qubit](OpticalStates/turnmemory-check.md) · The 17-peak example predicts .96084 return against the classical ceiling of two thirds. |
+| Proof | [Finite store](OpticalStates/finitering-proof.md) · Exact correction needs a full partner for generic mixers. Planar squeezing defeats a universal asymptotic memory cost. |
+| Simplicity | A sphere of occupation differences and relative phase explains why the starting energy balance matters. |
+| Measurable distinction | [Three excitations](OpticalStates/finitering-check.md) · Fewer than two misses in 137 starts challenge the calibrated two-level model. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** An area rule constrains a correction. It determines neither a delivered action nor the origin of the commutator.
+**Current limit.** The two modes exchange energy but a number ladder and path-controlled mixing are supplied. An average increase does not establish an individual deposit.
 
 ## Progress
 
@@ -620,8 +620,9 @@
 | [48D](OpticalStates/sumloop.md) | Does keeping the sum in one oscillator remove the cost of erasing time? | It can, if sealed. Where light escapes determines which histories remain distinguishable even with unlimited preparation. |
 | [48E](OpticalStates/turnerase.md) | Can one erase histories in both quadratures when the lost field has just one mode? | Any pair can approach perfect recovery. Three alternatives with a half-turn rectangle have a two-thirds ceiling under one classical phase correction. |
 | [48F](OpticalStates/turnmemory.md) | How large a coherent memory is needed to erase three histories? | At a rational phase in turns, its denominator is the least message dimension for asymptotically perfect recovery. A finite test cannot identify an exact denominator. |
-| [48G](#from-a-wave-to-a-detector-record) | Does the area rule survive when a finite optical store supplies the kicks? | Next |
-| [48H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [48G](OpticalStates/finitering.md) | Does the area rule survive when a finite optical store supplies the kicks? | At finite total excitation, exact correction can require every possible occupation. Near equal sharing, phase adjustments alone can approach perfect return. |
+| [48H](#from-a-wave-to-a-detector-record) | Does a specified energy split determine which coherent message can repair the three histories? | Next |
+| [48I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2622,7 +2623,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 48F.** A shift and a sign on even and odd peaks explain how to correct the two wave components. The test wave and control work remain substantial.
 
-**Next assignment, 48G.** Screen finite optical references, energy-conserving two-mode exchange, oscillator contraction and assisted recovery. Replace external kicks by passive mixing with a finite store. Check whether the memory rule survives actual redistribution of energy and distinguish fixed total excitation from a derived quantum of action.
+**Five hundred and thirty-second decision, 30 December 2026.** [48G](OpticalStates/finitering.md) separates the exact correction cost of a finite store from the much lower asymptotic cost with balanced planar squeezing.
+
+**Simplicity check after 48G.** Two optical modes replace an external kick, explaining the role of the initial energy split. The action ladder and controls remain assumptions.
+
+**Next assignment, 48H.** Screen large-spin limits, approximate translations and state-dependent dimension bounds. Fix the initial fractional imbalance. Derive or break the area rule for asymptotic correction and test whether a mean imbalance is enough.
 
 ## Define what light could minimize
 
@@ -3889,6 +3894,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[48E · Three histories that cannot all be erased in the same way](OpticalStates/turnerase.md)** Every pair alone can recover. At half a phase turn the best common return is two thirds if the correction uses a classical message.
 
 **[48F · One qubit changes the answer](OpticalStates/turnmemory.md)** At half a turn one qubit raises the possible return from two thirds to nearly one. The limiting dimension is the denominator of the phase fraction.
+
+**[48G · What changes when the push has to come from somewhere?](OpticalStates/finitering.md)** Exact correction can need every energy split. Near equal sharing one phase per path can approach perfect return, with an initial spread larger than the mean gain.
 
 ## Decide what survives
 
