@@ -2005,6 +2005,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [How many receivers must share entanglement?](OpticalStates/depth.md) · The full noise budget detects a minimum group size where a single fringe can mislead us.
 
+## 428. Can a single fringe rule out small groups?
+
+[Can a single fringe rule out small groups?](OpticalStates/thinfringe.md) · A calibrated fringe can exclude small groups even when local measurements alone cannot.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

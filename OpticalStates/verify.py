@@ -317,7 +317,8 @@ def main():
                        "copyheat.py", "copyheat_plot.py",
                        "softnoise.py", "softnoise_plot.py",
                        "onenote.py", "onenote_plot.py",
-                       "depth.py", "depth_plot.py"):
+                       "depth.py", "depth_plot.py",
+                       "thinfringe.py", "thinfringe_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))
