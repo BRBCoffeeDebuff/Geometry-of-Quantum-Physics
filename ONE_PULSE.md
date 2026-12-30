@@ -2337,6 +2337,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One input already fails](OpticalStates/statecut.md) · Each pair can be quantum. A positive score shows that the triples cannot all come from one quantum state.
 
+## 511. What a rotating experiment needs
+
+[What a rotating experiment needs](OpticalStates/phasecompletion.md) · Averaging five aligned states restores the quantum scores even if invisible coordinates originally varied independently.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
