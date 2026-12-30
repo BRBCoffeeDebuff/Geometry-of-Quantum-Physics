@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 52A.** Screen the conservation cost of the two-setting measurement when the clock and mixer cannot borrow an unlimited phase reference.
+**Current assignment — Note 52B.** Screen joint preparation at fixed total cost and test which conclusions require a separate reference.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 51Z](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 52A](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [When does a clock select a ladder of energies?](OpticalStates/what-time-selects.md) A periodic question selects efficient frequencies, even on a continuous spectrum. Two clocks with the same readings can still have different full-wave returns. A six-phase experiment tests what one earlier measurement can tell us. [Replay Notes 51L–51Z](OpticalStates/README.md#replay).
 
@@ -46,14 +46,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 51Z |
+| Criterion | Assessment after 52A |
 |---|---|
-| Proof | [Derivation](OpticalStates/sixclock-proof.md) and boundary of validity. |
-| Simplicity | A single chord replaces the intermediate detector model. The six-state proof fixes the reward meaning and uses the standard measurement rule. |
-| Measurable distinction | [Tests](OpticalStates/sixclock-check.md) and [results](OpticalStates/sixclock-data.csv). |
+| Proof | [Derivation](OpticalStates/clockfuel-proof.md) and boundary of validity. |
+| Simplicity | Two polar alignments suffice because the score ignores the third edge. |
+| Measurable distinction | [Tests](OpticalStates/clockfuel-check.md) and [results](OpticalStates/clockfuel-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The bound assumes a trusted input, and an exact phase side channel defeats it. This is a compatibility witness, with no evidence for a new action law.
+**Current limit.** The reference can be consumed and the action unit is assumed.
 
 ## Progress
 
@@ -738,8 +738,9 @@
 | [51X](OpticalStates/polyclock.md) | Which rotations must an intermediate reading respect? | With three occupied orders the best three-symbol record is fixed by a regular polygon sum for any cyclic symmetry of order at least three. Common rotations of additional angles cannot beat the full covariance bound. |
 | [51Y](OpticalStates/halfturn.md) | Does respecting just a half-turn already constrain the detector? | In the three-mode experiment the best three-symbol compression of a half-turn symmetric record has 15.85% error. Without this symmetry the best error is 11.02%. |
 | [51Z](OpticalStates/sixclock.md) | Could one saved reading answer either detector setting? | Six trusted phase inputs give 9.18% ideal error for separate readouts and at least 14.64% for any common earlier measurement. A three-corner chord proves the difference. |
-| [52A](#from-a-wave-to-a-detector-record) | How little physical phase reference suffices to rule out one earlier record while conserving the total generator? | Next |
-| [52B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [52A](OpticalStates/clockfuel.md) | How much reference does a conserving six-phase measurement need? | The two gains both scale by the reference coherence between neighboring orders. Six consecutive levels can beat a common reading with a free reference. |
+| [52B](#from-a-wave-to-a-detector-record) | Can an internal phase replace the separate clock? | Next |
+| [52C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3145,7 +3146,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 51Z.** A single chord replaces the intermediate detector model. The six-state proof fixes the reward meaning and uses the standard measurement rule.
 
-**Next assignment, 52A.** Screen the conservation cost of the two-setting measurement when the clock and mixer cannot borrow an unlimited phase reference.
+**Six hundred and thirtieth decision, 30 December 2026.** [52A](OpticalStates/clockfuel.md) prices both interfering pairs under additive conservation and an independent fresh reference.
+
+**Simplicity check after 52A.** Two polar alignments suffice because the score ignores the third edge.
+
+**Next assignment, 52B.** Screen joint preparation at fixed total cost and test which conclusions require a separate reference.
 
 ## Define what light could minimize
 
@@ -4608,6 +4613,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[51Y · A half-turn and two chords](OpticalStates/halfturn.md)** In the three-mode experiment the best three-symbol compression of a half-turn symmetric record has 15.85% error. Without this symmetry the best error is 11.02%.
 
 **[51Z · A six-phase test of one earlier record](OpticalStates/sixclock.md)** Six trusted phase inputs give 9.18% ideal error for separate readouts and at least 14.64% for any common earlier measurement. A three-corner chord proves the difference.
+
+**[52A · Paying for a phase reference](OpticalStates/clockfuel.md)** The two gains both scale by the reference coherence between neighboring orders. Six consecutive levels can beat a common reading with a free reference.
 
 ## Decide what survives
 

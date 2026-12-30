@@ -2493,6 +2493,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A six-phase test of one earlier record](OpticalStates/sixclock.md) · Six trusted phase inputs give 9.18% ideal error for separate readouts and at least 14.64% for any common earlier measurement. A three-corner chord proves the difference.
 
+## 550. Paying for a phase reference
+
+[Paying for a phase reference](OpticalStates/clockfuel.md) · The two gains both scale by the reference coherence between neighboring orders. Six consecutive levels can beat a common reading with a free reference.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
