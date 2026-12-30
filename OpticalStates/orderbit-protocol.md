@@ -10,7 +10,7 @@ A fit that cannot separate high orders at **finite precision** is a failed witne
 
 ## Earlier results
 
-* [Gleyzes and collaborators' cavity research, progressive field collapse](https://doi.org/10.1038/nature06057), [Fig. 1 and the discussion of the clock reading modulo twice the denominator](https://arxiv.org/pdf/0707.3880#page=2), uses dispersive Ramsey atoms. [Adaptive generalized parity preprint, §II](https://arxiv.org/pdf/2606.01341#page=2) uses multiple measurements. Modular ambiguity is established work.
+* [Guerlin and collaborators' cavity research, progressive field collapse](https://doi.org/10.1038/nature06057), [Fig. 1 and the discussion of the clock reading modulo twice the denominator](https://arxiv.org/pdf/0707.3880#page=2), uses dispersive Ramsey atoms. [Adaptive generalized parity preprint, §II](https://arxiv.org/pdf/2606.01341#page=2) uses multiple measurements. Modular ambiguity is established work.
 * [Rossi, Olivares and Paris, Eq. 1](https://arxiv.org/pdf/quant-ph/0405139#page=1), [PRA](https://doi.org/10.1103/PhysRevA.70.055801), give the real generating function for no-click probabilities. [Multiplexed limits, linear program (9)](https://arxiv.org/pdf/2503.17480#page=3), [published](https://doi.org/10.1103/49wr-wgf7), optimize photon probabilities over the feasible set. A single bounded score and mixture inequalities are special cases of that general method.
 * [52N's interferometric prior work](returnarm-protocol.md) supplies the trace measurement. [46R](averageclock-proof.md) uses an independent mean cap to control phase wrapping. This test allows arbitrarily high orders and uses the phase of a coherent **interior** return. The indexed searches below do not establish priority.
 

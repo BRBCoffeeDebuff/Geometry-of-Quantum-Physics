@@ -2549,6 +2549,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One interference bit checks the wave](OpticalStates/returnarm.md) · A controlled 75/25 turn removes the need to measure the tested wave. An idle control can fake perfect agreement.
 
+## 564. A clock with a second path
+
+[A clock with a second path](OpticalStates/orderbit.md) · A quarter turn and partial mixing give a sharp lower bound on ordinary pair weight. A reversed winding passes the same test.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
