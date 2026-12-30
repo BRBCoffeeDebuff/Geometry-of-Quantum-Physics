@@ -2873,6 +2873,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Can the dial miss a faster wave?](OpticalStates/randomdial.md) · Two averaged checks fix three arms at all times on one input under the law of equal time increments. A smooth change of drive defeats the inference.
 
+## 645. One dark port can test many arms
+
+[One dark port can test many arms](OpticalStates/twogroups.md) · One comparison bounds a fresh wrong-count rate by sixteen times the port rate for any number of arms on even dials of size at least four. The constant is sharp.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

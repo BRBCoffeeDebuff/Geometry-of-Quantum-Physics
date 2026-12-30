@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 55R.** Screen a randomized final mark using opposite phases at unknown starting points. Try to remove the law of equal time increments and test a discrete dial directly.
+**Current assignment — Note 55S.** Screen harmonic minima on random signed sweeps of a real wave. Ask whether a common quarter-turn can be recovered without specifying an orientation.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 55Q](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 55R](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Does one flash mean all the light arrived there?](OpticalStates/what-one-lamp-means.md) A common surface cost selects whole delivery under a calibrated rotation law. Two meters at the minimum still give 25% and 75% on the same half input. [Replay Notes 55A–55J](OpticalStates/README.md#replay).
 
@@ -64,14 +64,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 55Q |
+| Criterion | Assessment after 55R |
 |---|---|
-| Proof | [Derivation](OpticalStates/randomdial-proof.md) and boundary of validity. |
-| Simplicity | The clock law and a trusted orientation replace a frequency bound. The true times must cover a continuous interval. |
-| Measurable distinction | [Tests](OpticalStates/randomdial-check.md) and [results](OpticalStates/randomdial-data.csv). |
+| Proof | [Derivation](OpticalStates/twogroups-proof.md) and boundary of validity. |
+| Simplicity | A single filter and a random split give a dimension-independent bound. Access to whole preparations replaces a model of individual controls. |
+| Measurable distinction | [Tests](OpticalStates/twogroups-check.md) and [results](OpticalStates/twogroups-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The reference supplies a phase rate. No absolute action, source or outcome law follows.
+**Current limit.** The bound is on a controlled reading averaged over starts. It does not imply a photon count, a value of action or a trajectory.
 
 ## Progress
 
@@ -851,8 +851,9 @@
 | [55O](OpticalStates/smallturns.md) | Can small finite rotations certify the number of later marks? | A multiple-mark check and a destructive interference test on one step bound wrong counts after three steps. Sevenfold phase rates pass identically and disagree between steps. |
 | [55P](OpticalStates/steporder.md) | Can two short marks certify three long ones when the steps interact? | An interference check and ordered pairs in both directions suffice on the prepared wave. Forward pairs alone miss a device with 35% error. |
 | [55Q](OpticalStates/randomdial.md) | Can a random clock determine the motion between ticks? | Two averaged checks fix three arms at all times on one input under the law of equal time increments. A smooth change of drive defeats the inference. |
-| [55R](#from-a-wave-to-a-detector-record) | Can random starting points replace the constant-rate law? | Next |
-| [55S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [55R](OpticalStates/twogroups.md) | Can two random groups test a wave without a clock law? | One comparison bounds a fresh wrong-count rate by sixteen times the port rate for any number of arms on even dials of size at least four. The constant is sharp. |
+| [55S](#from-a-wave-to-a-detector-record) | Can the same geometric cost produce a quarter-turn without assuming complex amplitudes? | Next |
+| [55T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3647,7 +3648,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 55Q.** The clock law and a trusted orientation replace a frequency bound. The true times must cover a continuous interval.
 
-**Next assignment, 55R.** Screen a randomized final mark using opposite phases at unknown starting points. Try to remove the law of equal time increments and test a discrete dial directly.
+**Seven hundred and twenty-fifth decision, 30 December 2026.** [55R](OpticalStates/twogroups.md) replaces a generator and repeated steps by coherent access to full settings. A binary dial and a fixed starting point each defeat the stronger claim.
+
+**Simplicity check after 55R.** A single filter and a random split give a dimension-independent bound. Access to whole preparations replaces a model of individual controls.
+
+**Next assignment, 55S.** Screen harmonic minima on random signed sweeps of a real wave. Ask whether a common quarter-turn can be recovered without specifying an orientation.
 
 ## Define what light could minimize
 
@@ -5300,6 +5305,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[55P · Why turn one arm backwards?](OpticalStates/steporder.md)** An interference check and ordered pairs in both directions suffice on the prepared wave. Forward pairs alone miss a device with 35% error.
 
 **[55Q · Can the dial miss a faster wave?](OpticalStates/randomdial.md)** Two averaged checks fix three arms at all times on one input under the law of equal time increments. A smooth change of drive defeats the inference.
+
+**[55R · One dark port can test many arms](OpticalStates/twogroups.md)** One comparison bounds a fresh wrong-count rate by sixteen times the port rate for any number of arms on even dials of size at least four. The constant is sharp.
 
 ## Decide what survives
 
