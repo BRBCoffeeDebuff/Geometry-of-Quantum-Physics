@@ -2797,6 +2797,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [What a third path forces](OpticalStates/thirdport.md) · For at least three independent sites, perfect reproduction of one pure single-excitation wave forces transmission mixed with replacement by that wave on the whole subspace.
 
+## 626. Counting on one wave tests the others
+
+[Counting on one wave tests the others](OpticalStates/weakarm.md) · With three equal populated paths the chance of any wrong total on any input is bounded by nine times the reference mean squared count error. No reset or pure-output test is required.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
