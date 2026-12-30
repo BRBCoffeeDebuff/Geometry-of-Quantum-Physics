@@ -216,7 +216,8 @@ def main():
                        "lowbands.py", "lowbands_plot.py",
                        "framecurve.py", "framecurve_plot.py",
                        "pulsecurve.py", "pulsecurve_plot.py",
-                       "foldcopies.py", "foldcopies_plot.py"):
+                       "foldcopies.py", "foldcopies_plot.py",
+                       "foldbound.py", "foldbound_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

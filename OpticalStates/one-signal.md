@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 43K in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 43L in brief.
 
 [Can the same surface describe a light pulse and an empty channel?](surface-and-vacuum.md) traces the latest result from a missing sign to two possible laws for the same blank power.
 
@@ -564,6 +564,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## One waveform can imitate extra copies
 
 [See the calculation](foldcopies.md). The even and odd ladders act like two copies. The measured energy still remembers which levels were used.
+
+## A bound without fitting the clock
+
+[See the calculation](foldbound.md). Near a minimum the same copy prediction can remain reliable without reconstructing a precise clock. Fixing the action alone fails.
 
 ## Take stock
 

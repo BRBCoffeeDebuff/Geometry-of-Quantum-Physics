@@ -1601,6 +1601,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One waveform can imitate extra copies](OpticalStates/foldcopies.md) · The even and odd ladders act like two copies. The measured energy still remembers which levels were used.
 
+## 327. A bound without fitting the clock
+
+[A bound without fitting the clock](OpticalStates/foldbound.md) · Near a minimum the same copy prediction can remain reliable without reconstructing a precise clock. Fixing the action alone fails.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

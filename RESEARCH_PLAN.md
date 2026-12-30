@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 43L.** Screen stability of the winding comparison. Can a measured small excess over minimum phase cost guarantee near agreement of restricted records even when no single smooth reparametrization is close? Check which operations need a bandwidth limit.
+**Current assignment — Note 43M.** Screen an error guarantee for restricted records using template and folded physical energies in place of maximum sensitivity. Try to disprove each one-energy version, including a monotone but nonuniform clock, and separate amplitude, action and energy.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 43K](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 43L](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 43K |
+| Criterion | Assessment after 43L |
 |---|---|
-| Proof | [Winding comparison](OpticalStates/foldcopies-proof.md) identifies when a minimum-cost phase reproduces copy operations on the filled ring. |
-| Simplicity | A single map of the boundary hides multiplicity if all controls and readouts follow that map. |
-| Measurable distinction | [Energy parity](OpticalStates/foldcopies-check.md) distinguishes two copies from double winding. The effect uses known quantum levels. |
+| Proof | [Count stability](OpticalStates/foldbound-proof.md) bounds measurement error by excess phase cost and control sensitivity. |
+| Simplicity | The count bound bypasses fitting the analytic map. Fast probes require independent control information. |
+| Measurable distinction | [Rapid probe](OpticalStates/foldbound-check.md) gives an 8.35-point blank discrepancy for a specified warp, predicted by standard dynamics. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The winding comparison uses a specified ring and filled reference. It does not explain the level spacing.
+**Current limit.** The error estimate depends on control sensitivity. A physically measured energy limit may be more useful.
 
 ## Progress
 
@@ -477,8 +477,9 @@
 | [43I](OpticalStates/framecurve.md) | Can a measured interaction determine a curvature? | Yes for the group of internal transformations in a specified metric. Two devices with this same curvature have unequal finite returns. |
 | [43J](OpticalStates/pulsecurve.md) | What curvature do the prepared states have? | At the blank, intrinsic curvature equals three times the normalized repeat deficit. An independent factor comes from the time profile. |
 | [43K](OpticalStates/foldcopies.md) | Can changing a pulse imitate extra internal channels? | Yes. A phase of minimum filling cost at fixed winding reproduces copy records. A calibrated clock can break the match. |
-| [43L](#from-a-wave-to-a-detector-record) | Does near-minimum cost bound the error in copy records? | Next |
-| [43M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [43L](OpticalStates/foldbound.md) | Does near-minimum cost bound the error in copy records? | Yes for templates with bounded sensitivity. Fixed harmonic action alone permits an 8.35-point blank error at vanishing cost excess. |
+| [43M](#from-a-wave-to-a-detector-record) | Can measured energy certify agreement without a pointwise speed limit? | Next |
+| [43N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -1964,7 +1965,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 43K.** Separating even and odd levels explains an apparent extra channel. Fixed-clock data expose the physical difference.
 
-**Next assignment, 43L.** Screen stability of the winding comparison. Can a measured small excess over minimum phase cost guarantee near agreement of restricted records even when no single smooth reparametrization is close? Check which operations need a bandwidth limit.
+**Four hundred and seventh decision, 30 December 2026.** [43L](OpticalStates/foldbound.md) bounds copy probabilities directly and exhibits a sharp exponent and a fast-pulse counterexample.
+
+**Simplicity check after 43L.** The bound uses a change of basis in wave space. No exact fit to the clock profile is needed.
+
+**Next assignment, 43M.** Screen an error guarantee for restricted records using template and folded physical energies in place of maximum sensitivity. Try to disprove each one-energy version, including a monotone but nonuniform clock, and separate amplitude, action and energy.
 
 ## Define what light could minimize
 
@@ -2981,6 +2986,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[43J · Repetition measured by curvature](OpticalStates/pulsecurve.md)** Curvature at the blank equals three times the relative deficit of the repeat vector, under the current hypotheses. In the spin example one and two cycles give 3 and 1.5.
 
 **[43K · One waveform can imitate extra copies](OpticalStates/foldcopies.md)** Folding the time boundary at minimum cost copies a family of current operations exactly. The physical clock distinguishes a uniform double fold by odd excitation energy.
+
+**[43L · A bound without fitting the clock](OpticalStates/foldbound.md)** A small phase cost excess controls particle and hole counts at bounded sensitivity. Fast pulses can preserve a finite error.
 
 ## Decide what survives
 
