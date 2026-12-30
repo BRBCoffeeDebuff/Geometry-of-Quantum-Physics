@@ -359,7 +359,8 @@ def main():
                        "missingterm.py", "missingterm_plot.py",
                        "visibility.py", "visibility_plot.py",
                        "viscost.py", "viscost_plot.py",
-                       "nocap.py", "nocap_plot.py"):
+                       "nocap.py", "nocap_plot.py",
+                       "phasecards.py", "phasecards_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

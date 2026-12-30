@@ -2173,6 +2173,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Without a brightness ceiling](OpticalStates/nocap.md) · A three-setting statistical ruler covers unbounded photon numbers but needs an overflow class. A six-setting fit fails on a bright test.
 
+## 470. What a list of angles explains
+
+[What a list of angles explains](OpticalStates/phasecards.md) · A common list of frequency angles explains totals across delays. Arrival records expose an independence assumption.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
