@@ -2117,6 +2117,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Can a better starting split make one step certain?](OpticalStates/onemove.md) · The chance of a single net step stays below 38% for all initial splits at the 32-excitation setting. The limit is one over e.
 
+## 456. A surface can miss a second photon
+
+[A surface can miss a second photon](OpticalStates/collectone.md) · At eight times, one photon gives 96.98% single counts and a suitable pair gives 94.15%. The time minimum still identifies the best pulse.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
