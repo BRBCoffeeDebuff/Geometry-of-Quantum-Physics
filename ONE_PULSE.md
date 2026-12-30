@@ -2689,6 +2689,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Why a square can still miss a dark port](OpticalStates/darkseam.md) · Counting paths gives squares in one symmetric basis. A fixed positive two-coordinate insertion misses interference by at least 10.35 percentage points across five preparations, even after arbitrary common normalization.
 
+## 599. How many labels remember phase?
+
+[How many labels remember phase?](OpticalStates/delaypolygon.md) · Over 16 periods a fixed continuous jump process on at most 32 states scores at most 0.2285 against 0.5 for two rotating components. The state cost grows at least linearly with the number of periods at any fixed positive score.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
