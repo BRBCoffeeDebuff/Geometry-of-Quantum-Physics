@@ -2329,6 +2329,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Where positive geometry forces quantum amplitudes](OpticalStates/trineface.md) · Contact with the triangle bound forces a quantum realization across a whole interval. The argument ends when contact is lost.
 
+## 509. A place where geometry predicts too much
+
+[A place where geometry predicts too much](OpticalStates/zeropair.md) · The triangle agreement cannot be universal. An explicit positive table exceeds a quantum ceiling.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 50L.** Screen zero pair correlation where the trine line cannot be attained. Compare maximal projection-model contrast with a sharp quantum bound under identical phase tests. Look for a separating rate.
+**Current assignment — Note 50M.** Screen whether a valid three-reader state at a single known input already rules out the planar counterexample. Compare arbitrary individual completions, affine dependence and one physical channel.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 50K](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 50L](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Can a surface record the answer before the question?](OpticalStates/before-the-choice.md) distinguishes a fixed source from a boundary that must accept an unknown state. One inequality decides when an earlier classical measurement can reproduce all 27 records in the two-axis experiment. [Replay Notes 49U–49Z](OpticalStates/README.md#replay).
 
@@ -38,14 +38,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 50K |
+| Criterion | Assessment after 50L |
 |---|---|
-| Proof | [Proof](OpticalStates/trineface-proof.md) for all saturating sign probabilities. |
-| Simplicity | The same probabilities follow from planar geometry and ordinary channels across the entire equality family. |
-| Measurable distinction | [Checks](OpticalStates/trineface-check.md) span both endpoints and deliberately impossible continuations. |
+| Proof | [Proof](OpticalStates/zeropair-proof.md) of a strict geometric excess and two sharp contrast bounds. |
+| Simplicity | The larger optimum is a property of a mathematical relaxation. No device attaining it is known. |
+| Measurable distinction | [Checks](OpticalStates/zeropair-check.md) and [quantitative gap](OpticalStates/zeropair-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Physical optimization, binary readout, composition and an action scale are still inputs.
+**Current limit.** At zero pair score the projection model needs an additional composition rule to recover quantum mechanics.
 
 ## Progress
 
@@ -689,8 +689,9 @@
 | [50I](OpticalStates/trineforce.md) | Can geometry force all eight sign rates? | At fixed cosine pair law and optimal contrast, positivity and linear dial responses uniquely give the full quantum sign table. |
 | [50J](OpticalStates/freecurves.md) | What remains after freeing every marginal response curve? | At optimal average contrast all readers agree in their response laws but two directional parameters remain. Optimizing the worst direction selects the isotropic table. |
 | [50K](OpticalStates/trineface.md) | Does local geometry recover the full quantum equality family? | Every planar table saturating the triangle bound has a quantum realization. The pair-score range is exactly 2/7 to 2/3. |
-| [50L](#from-a-wave-to-a-detector-record) | Does geometric positivity give quantum predictions away from the optimal face? | Next |
-| [50M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [50L](OpticalStates/zeropair.md) | Does positive planar geometry suffice at zero average pair product? | No. The sharp contrast is 0.474624 for planar projections and 0.462475 for a quantum channel. |
+| [50M](#from-a-wave-to-a-detector-record) | At what point does the geometric table fail as a physical state? | Next |
+| [50N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2925,7 +2926,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 50K.** Three real coefficients remain. Two positivity tests force their matrix to be positive, giving conventional amplitudes.
 
-**Next assignment, 50L.** Screen zero pair correlation where the trine line cannot be attained. Compare maximal projection-model contrast with a sharp quantum bound under identical phase tests. Look for a separating rate.
+**Five hundred and eighty-ninth decision, 30 December 2026.** [50L](OpticalStates/zeropair.md) gives a right-angle counterexample, proves both sharp bounds and identifies a separating binary score.
+
+**Simplicity check after 50L.** A right angle suffices to disprove global equivalence. Positive local projections alone admit too many correlations.
+
+**Next assignment, 50M.** Screen whether a valid three-reader state at a single known input already rules out the planar counterexample. Compare arbitrary individual completions, affine dependence and one physical channel.
 
 ## Define what light could minimize
 
@@ -4306,6 +4311,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[50J · What averages hide](OpticalStates/freecurves.md)** A zero mean bias leaves two directional parameters. A worst-direction optimum fixes the complete planar table.
 
 **[50K · Where positive geometry forces quantum amplitudes](OpticalStates/trineface.md)** Two choices of the dials force a positive sum of squared amplitudes for every table that reaches the triangle ceiling.
+
+**[50L · A place where geometry predicts too much](OpticalStates/zeropair.md)** A short, everywhere positive formula beats a quantum bound. This is a counterexample to equivalence of two model classes.
 
 ## Decide what survives
 
