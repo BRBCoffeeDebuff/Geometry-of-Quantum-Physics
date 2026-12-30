@@ -2,22 +2,22 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 45M.** Screen whether a finite expected number of local response changes rules out finite common information even without a dump. Quantify the finite precision tradeoff. Test whether repeated traversals of a passive temporal device or a measured bandwidth can actually impose the needed regularity.
+**Current assignment — Note 45N.** Screen a smooth alternative to counting reversals. Compare the Fisher length and squared speed of local response probabilities conditional on the pre-existing state to the fraction of blank or double records along a splitter rotation. Test a sharp bound, check conventional counters and identify what a measured average can really certify.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 45L](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 45M](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 45L |
+| Criterion | Assessment after 45M |
 |---|---|
-| Proof | [Full versus attenuated splits](OpticalStates/onecut-proof.md) separate a two-bit classical simulation from a grid cost growing without bound at perfect efficiency. |
-| Simplicity | Checking a single amount of loss at neighboring settings replaces the full triangle in the perfect case. |
-| Measurable distinction | [Comparison designs](OpticalStates/onecut-check.md) separate a 20-launch test of a specific imitation from a 2.6-million-launch test of an entire class. |
+| Proof | [Bounded switching hierarchy](OpticalStates/reversals-proof.md) gives different information costs for mean and uniform limits on changes of the local answer. |
+| Simplicity | The common record saves information by placing many reversals in rare instructions. A measured average does not bound such reversals. |
+| Measurable distinction | [The frozen-controller test](OpticalStates/reversals-check.md) separates a digit rule from a monotone response. A repeated photon preparation cannot replay a hidden instruction. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The response rules can be arbitrarily irregular. Actual detector dynamics and the amount of a lasting record still need an explanation.
+**Current limit.** The physical origin of any conditional response bound, of one enduring mark and of an action unit is open.
 
 ## Progress
 
@@ -532,8 +532,9 @@
 | [45J](OpticalStates/swapped.md) | Can an independent blank measurement explain the joint path rule? | At constant total marginal rate, transferring the blank is identical to transferring the coincidence. Random input swaps reduce calibration bias. |
 | [45K](OpticalStates/quietshare.md) | Can a local absorption rule make the shared blank inevitable? | Independent subdivisions recover the known exponential. Under arbitrary two-arm attenuation, exact one-photon records cost a pair of local simulators at least 1.168 bits at 80% efficiency. |
 | [45L](OpticalStates/onecut.md) | Does keeping all the light hide the cost of coordination? | Yes at perfect efficiency. Two bits suffice for every full split. On an eight-step grid, adding settings with a fixed one-eighth dump raises the minimum from 1.75 bits to three. |
-| [45M](#from-a-wave-to-a-detector-record) | Does a finite number of response reversals remove the digit loophole? | Next |
-| [45N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [45M](OpticalStates/reversals.md) | Does a finite number of response reversals remove the digit loophole? | Yes in the exact continuum. The minimum correlation on fine grids grows with repeated logarithms for a fixed mean budget. A uniform bound is stronger. |
+| [45N](#from-a-wave-to-a-detector-record) | Can finite sensitivity of a local detector prevent perfect exclusion? | Next |
+| [45O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2238,7 +2239,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 45L.** The new comparison is a simple test for an artificial rule. The general information test demands much higher precision than ordinary optical source characterization.
 
-**Next assignment, 45M.** Screen whether a finite expected number of local response changes rules out finite common information even without a dump. Quantify the finite precision tradeoff. Test whether repeated traversals of a passive temporal device or a measured bandwidth can actually impose the needed regularity.
+**Four hundred and sixtieth decision, 30 December 2026.** [45M](OpticalStates/reversals.md) derives an information hierarchy for bounded local switching and rejects average bandwidth as a substitute for a per-instruction bound.
+
+**Simplicity check after 45M.** Bounding the average and bounding each launch have sharply different consequences. Conditional switching remains hard to observe in a destructive experiment.
+
+**Next assignment, 45N.** Screen a smooth alternative to counting reversals. Compare the Fisher length and squared speed of local response probabilities conditional on the pre-existing state to the fraction of blank or double records along a splitter rotation. Test a sharp bound, check conventional counters and identify what a measured average can really certify.
 
 ## Define what light could minimize
 
@@ -3361,6 +3366,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[45K · The cost of agreeing which lamp lights](OpticalStates/quietshare.md)** Allowing the unused light to leave through a third port exposes a precise minimum amount of pre-existing correlation in a local model.
 
 **[45L · Why discarding light can tell us more](OpticalStates/onecut.md)** The full-split test permits a compact binary rule. Adding one amount of loss at several settings forces an ordered threshold at perfect efficiency.
+
+**[45M · A lamp that changes its mind](OpticalStates/reversals.md)** Rare instructions can reverse often as power increases. The correlation cost still diverges at perfect precision under any fixed mean allowance.
 
 ## Decide what survives
 

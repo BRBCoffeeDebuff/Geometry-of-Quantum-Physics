@@ -1813,6 +1813,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Why discarding light can tell us more](OpticalStates/onecut.md) · Each lamp can infer the setting of the other when nothing is lost. Sending a fixed small fraction to a dump changes that.
 
+## 380. A lamp that changes its mind
+
+[A lamp that changes its mind](OpticalStates/reversals.md) · One extra reversal on average can save many bits, while a fixed limit still rules out a finite-information exact account of all fractions.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
