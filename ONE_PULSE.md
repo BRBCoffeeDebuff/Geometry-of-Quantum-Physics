@@ -2261,6 +2261,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Three complete circles](OpticalStates/allangles.md) · The exact local representation covers three complete circles with no visibility loss. An infinite list can have finite average information.
 
+## 492. A record made too early
+
+[A record made too early](OpticalStates/sixrays.md) · Changing when the phase becomes available changes the result. Two arrangements rule out one measurement made early on an unknown qubit.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

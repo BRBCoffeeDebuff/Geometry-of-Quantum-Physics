@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 49U.** Screen measurement compatibility when the phase is unknown. Test one classical message obtained by measuring the incident qubit before the three dial settings are chosen. Use all eight records, including those with little phase information.
+**Current assignment — Note 49V.** Screen a simpler unknown-input experiment with three aligned dials. Test unanimity and majority, keeping every launch. Compare the effect size and required precision with the six-direction readout.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 49T](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 49U](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Can three readers agree without comparing settings?](OpticalStates/one-message.md) A fixed source admits a local description across three complete circles. It needs infinitely many possible instructions with finite average information. [Replay Notes 49O–49T](OpticalStates/README.md#replay).
 
@@ -36,14 +36,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 49T |
+| Criterion | Assessment after 49U |
 |---|---|
-| Proof | [Theorem](OpticalStates/allangles-proof.md) proves exact locality with finite shared entropy and necessarily infinite support for the full three-circle sign table. |
-| Simplicity | The construction is tied to the known preparation. A classical message obtained from an unknown qubit is a separate physical claim. |
-| Measurable distinction | [Test](OpticalStates/allangles-check.md) checks the complete distribution and separately evaluates the local response functions with a controlled tail. |
+| Proof | [Proof](OpticalStates/sixrays-proof.md) distinguishes a fixed source from a classical message extracted from an unknown qubit. |
+| Simplicity | This test uses a trusted input and arbitrary classical processing after one measurement. Even unlimited classical memory is insufficient. |
+| Measurable distinction | [Design](OpticalStates/sixrays-check.md) uses two analyzer choices and four input phases. The ideal score gap is .02981. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** This is a representation of fixed-source records. Neither energy spacing nor a general dynamical origin follows.
+**Current limit.** A qubit or a supplied phase label can evade the classical-record restriction. No departure from standard physics is predicted.
 
 ## Progress
 
@@ -670,8 +670,9 @@
 | [49R](OpticalStates/realends.md) | Can restored endpoints bridge the gaps? | A physical endpoint can be reused after repairing the special arc. The verified table sets aside 1.6 parts per thousand per row. |
 | [49S](OpticalStates/cutprice.md) | Can a pair of random cuts cover the dark regions? | A squared difference is the area where two marks fall between two points. Countably many local products produce the full rate for less than .002. |
 | [49T](OpticalStates/allangles.md) | Is the complete ideal three-reader table local with finite shared entropy? | Yes for this fixed phase and three equatorial readers. The countable source has entropy below 16.27 bits. No finite shared support works. |
-| [49U](#from-a-wave-to-a-detector-record) | Can the same source replace an unknown quantum input by a classical record? | Next |
-| [49V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [49U](OpticalStates/sixrays.md) | Can one earlier classical measurement encode the unknown incident qubit? | Two dial triples 30 degrees apart demand incompatible measurements of the input. A decoder with an arbitrary classical record fails. |
+| [49V](#from-a-wave-to-a-detector-record) | Can aligned dials give a stronger test with fewer angular calibrations? | Next |
+| [49W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2837,7 +2838,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 49T.** The quantum state and three projectors are shorter. The new explanation classifies what the surface record alone can certify about a fixed source.
 
-**Next assignment, 49U.** Screen measurement compatibility when the phase is unknown. Test one classical message obtained by measuring the incident qubit before the three dial settings are chosen. Use all eight records, including those with little phase information.
+**Five hundred and seventy-second decision, 30 December 2026.** [49U](OpticalStates/sixrays.md) derives six directional effects and two scalar ones and proves their sharp two-orientation visibility threshold.
+
+**Simplicity check after 49U.** The simple geometry of two hexagons exposes the cost of assuming access to an input phase. Conventional quantum mechanics predicts the effect.
+
+**Next assignment, 49V.** Screen a simpler unknown-input experiment with three aligned dials. Test unanimity and majority, keeping every launch. Compare the effect size and required precision with the six-direction readout.
 
 ## Define what light could minimize
 
@@ -4184,6 +4189,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[49S · Two marks on a ruler](OpticalStates/cutprice.md)** A positive product expansion costs .001882. The original reserve falls short. An outside-answer variant is promising.
 
 **[49T · Three complete circles](OpticalStates/allangles.md)** One countable local law reproduces the full equatorial table exactly. A finite alphabet is impossible. The conclusion concerns one known input.
+
+**[49U · A record made too early](OpticalStates/sixrays.md)** An earlier measurement followed only by classical processing cannot reproduce the rotated six-direction records for one unknown qubit.
 
 ## Decide what survives
 
