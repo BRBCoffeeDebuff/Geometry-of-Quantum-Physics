@@ -2597,6 +2597,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The cheapest reliable path mark](OpticalStates/pathmark.md) · With three or more paths, a perfectly phase-insensitive label at minimum uniform cost has one unit of absolute order. Either winding gives the ordinary path probabilities.
 
+## 576. How a small calibration error can change every report
+
+[How a small calibration error can change every report](OpticalStates/softmark.md) · The wave is stable under simultaneous small cost and calibration errors. A reader can nevertheless move a whole superposition to the wrong group as the array grows.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
