@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Three paths can reveal a missing sign](OpticalStates/phasebill.md) A three-path meter can distinguish the mirrors perfectly. The smoothest choice of phase reference puts zero at a median of the shifts.
+**Current finding** · [A shortest loop can still miss both intended outputs](OpticalStates/phaseedge.md) A 70/30 loop keeps its geometric minimum yet sends 6.912% to other shifts. A stricter speed and phase condition gives sharp bounds.
 
 [What can two wave directions tell us about each other?](OpticalStates/currents-and-order.md) links the order of two controls, the correlation of separated readings and a limit on repeated excitation.
 
@@ -254,6 +254,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [43N · Does a full map of pulse distances fix which circular combination repeats?](OpticalStates/signedcurve.md) | No. Two mirrors agree on all distances, Gaussian marginals and excitation energies but reverse the signed response. |
 | [43O · What extra phase information determines a signed repeat?](OpticalStates/phasepair.md) | Oriented triples suffice. Even the whole Berry field plus all distances can fail. |
 | [43P · Can one coherently controlled pulse expose the hidden sign and fix an action unit?](OpticalStates/phasebill.md) | Three paths can expose the sign perfectly. A harmonic minimum fixes a median reference while the physical scale stays free. |
+| [43Q · Which minimum, if any, forces two adjacent shifts at fixed loop phase?](OpticalStates/phaseedge.md) | Squared projective speed at constant phase connection does. Shortest length and harmonic cost together can still leave 6.912% elsewhere. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

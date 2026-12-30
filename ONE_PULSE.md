@@ -1621,6 +1621,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Three paths can reveal a missing sign](OpticalStates/phasebill.md) · A pair of mirrors invisible to distance measurements sends a coherent three-path control to opposite ports.
 
+## 332. A shortest loop can still miss both intended outputs
+
+[A shortest loop can still miss both intended outputs](OpticalStates/phaseedge.md) · A shortest loop and minimum filling can give extra readings. Speed and reference phase control how many.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
