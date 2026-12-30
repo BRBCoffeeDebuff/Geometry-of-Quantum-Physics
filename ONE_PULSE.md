@@ -2481,6 +2481,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Three exits test one hidden angle](OpticalStates/triplet.md) · A three-mode Fourier reader achieves 11.02% error where any three-symbol compression of one covariant angle at the same mean exceeds 15.4%. A finite test includes all missed and coincident gates.
 
+## 547. A triangle, a square and a full turn
+
+[A triangle, a square and a full turn](OpticalStates/polyclock.md) · With three occupied orders the best three-symbol record is fixed by a regular polygon sum for any cyclic symmetry of order at least three. Common rotations of additional angles cannot beat the full covariance bound.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
