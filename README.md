@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A cheaper ruler made from overlapping waves](OpticalStates/foldedruler.md) The signs of overlapping waves can cancel at every integer shift. At spacing two the minimum preparation excitation drops from .79846 to about .16974 with coherent measurement.
+**Current finding** · [Can more energy repair a lost part of a record?](OpticalStates/lostdial.md) An equivalent coherent pulse gives a sharp error floor even for unlimited initial energy. Returning the missing port permits an exact reading at finite energy.
 
 [When can a wave give a definite answer?](OpticalStates/when-a-wave-decides.md) links thermal light, a noisy dial and a test of where an apparent quantum of action comes from. [Replay Notes 47K–47T](OpticalStates/README.md#replay).
 
@@ -388,6 +388,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [47R · Can a more complicated map of readings improve the answer?](OpticalStates/oneline.md) | The energy price of shaping the wave limits the gain from arbitrary stripes. One line suffices when we can choose the preparation. |
 | [47S · Does reliable readout of all sums require a common step?](OpticalStates/alltotals.md) | One meter with uniformly positive exact naming success needs a common step. Allowing a fixed tolerance removes the conclusion. |
 | [47T · Can a coherent meter read every step more cheaply?](OpticalStates/foldedruler.md) | A uniform distribution around a momentum circle replaces infinitely many orthogonality conditions. Its minimum energy is strictly below that of perfectly separated position readings. |
+| [47U · Can a little loss be overcome by preparing a more energetic pointer?](OpticalStates/lostdial.md) | A simulated light pulse bounds the readable signal even with a retained partner. Both binary and full-ladder limits need diverging energy to approach. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

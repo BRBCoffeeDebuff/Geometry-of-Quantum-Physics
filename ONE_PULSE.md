@@ -2053,6 +2053,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A cheaper ruler made from overlapping waves](OpticalStates/foldedruler.md) · A momentum circle makes every pair of integer shifts distinguishable. The ideal coherent test costs less preparation energy than position readout.
 
+## 440. Can more energy repair a lost part of a record?
+
+[Can more energy repair a lost part of a record?](OpticalStates/lostdial.md) · A small coherent pulse in the unused port can reproduce everything the observer receives. That limits even an entangled pointer.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

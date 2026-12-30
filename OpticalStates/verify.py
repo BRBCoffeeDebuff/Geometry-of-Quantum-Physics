@@ -329,7 +329,8 @@ def main():
                        "softmeter.py", "softmeter_plot.py",
                        "oneline.py", "oneline_plot.py",
                        "alltotals.py", "alltotals_plot.py",
-                       "foldedruler.py", "foldedruler_plot.py"):
+                       "foldedruler.py", "foldedruler_plot.py",
+                       "lostdial.py", "lostdial_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))
