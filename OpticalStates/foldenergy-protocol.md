@@ -30,3 +30,6 @@ Continue [43L](foldbound-proof.md) with the same count distribution, degree $d$,
 9 site:arxiv.org Nag Sullivan H1/2 circle quasisymmetric bounded pullback operator Weil Petersson
 10 site:arxiv.org fermion full counting statistics product independent Bernoulli probabilities noninteracting fermions Abanov Ivanov
 ~~~
+## Numerical settings selected before propagation
+
+For the primary comparison choose one winding with $B=M_a(e^{-i\psi(t)})$, $M_a(z)=(z-a)/(1-az)$, $a=.90$, $\psi(t)=t+.25(\sin 2t-2\sin t)$. Use a spin rotation of angle $2\Re M_a^{-1}(z)$ and compare the full blank frequency to an undeformed copy. Check a held-out coefficient $-.10$ and a perpendicular second rotation at identical amplitude. The complementary thin-step limit uses an analytic estimate. Test the energy bound on both the primary profiles and a low-strength family at fixed bandwidth.
