@@ -2537,6 +2537,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The missing harmonic is unstable](OpticalStates/weakline.md) · Equal weights on separated frequency scales can suppress the minus-one line uniformly while the interior overlap tends to zero.
 
+## 561. Returning the whole wave
+
+[Returning the whole wave](OpticalStates/orbitreturn.md) · The ordinary wave uniquely maximizes mean full-state return and minimizes the harmonic extension cost. A deficit bounds higher spins without a bandwidth cutoff.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
