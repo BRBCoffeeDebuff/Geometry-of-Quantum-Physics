@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Two pulses can keep a common record](OpticalStates/twopulse.md) Exact purity ceilings for nine clock widths survive independent tests. Reusing a drive turns a 4.99% coincidence rate into zero with identical single-pulse states.
+**Current finding** · [A longer signal cannot supply its own time origin](OpticalStates/morepulses.md) A fixed independent clock limits discrimination of aligned light from one common random shift, even with unlimited pulses. Frequency gaps can make a small clock completely blind.
 
 [Does a detector rate reveal how light travelled?](OpticalStates/what-one-port-knows.md) Keeping one detector isolated while mixing the other outputs already constrains the probabilities. Different whole waves still give identical path records. [Replay Notes 53A–53J](OpticalStates/README.md#replay).
 
@@ -571,6 +571,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [53Q · What is the cheapest clock for two gated readings?](OpticalStates/dualclock.md) | The specified spectrum and two gated totals require exactly five consecutive coherent drive levels. A shaped time gate and a spectral score suffice for the exclusion. |
 | [53R · What if the meter uses the same drive?](OpticalStates/commonclock.md) | One sharp input energy for each part suffices with joint access. A bound on entanglement survives if every off-sector incident is counted. |
 | [53S · Can two outgoing pulses reveal the clock without a timed gate?](OpticalStates/twopulse.md) | Exact purity ceilings for nine clock widths survive independent tests. Reusing a drive turns a 4.99% coincidence rate into zero with identical single-pulse states. |
+| [53T · Can more pulses replace a timing standard?](OpticalStates/morepulses.md) | A fixed independent clock limits discrimination of aligned light from one common random shift, even with unlimited pulses. Frequency gaps can make a small clock completely blind. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

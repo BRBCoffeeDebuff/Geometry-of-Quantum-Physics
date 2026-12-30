@@ -2673,6 +2673,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Two pulses can keep a common record](OpticalStates/twopulse.md) · Exact purity ceilings for nine clock widths survive independent tests. Reusing a drive turns a 4.99% coincidence rate into zero with identical single-pulse states.
 
+## 595. A longer signal cannot supply its own time origin
+
+[A longer signal cannot supply its own time origin](OpticalStates/morepulses.md) · A fixed independent clock limits discrimination of aligned light from one common random shift, even with unlimited pulses. Frequency gaps can make a small clock completely blind.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
