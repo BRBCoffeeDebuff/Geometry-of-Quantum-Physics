@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [How far the colour moves](OpticalStates/spectralprice.md) A surface cost is the mean absolute sideband shift. In a reversible positive-frequency example the first moment is reliable at high carrier, while squared shifts can miss by a factor of two.
+**Current finding** · [A colour spectrum can forget the clock](OpticalStates/gateclock.md) For one nine-tone target the exact spectrum and first time gate need three initially occupied clock levels with energy-dependent coupling. The usual uniform shift cannot match the gate at finite width.
 
 [Does a detector rate reveal how light travelled?](OpticalStates/what-one-port-knows.md) Keeping one detector isolated while mixing the other outputs already constrains the probabilities. Different whole waves still give identical path records. [Replay Notes 53A–53J](OpticalStates/README.md#replay).
 
@@ -567,6 +567,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [53M · Is the cheapest finite-speed history unique?](OpticalStates/onehump.md) | Under one speed budget the redirected intensity is unique and monotone on each half. At half speed and half transfer the optimum lies between .079675 and .079831. |
 | [53N · What could a detector read near the minimum?](OpticalStates/switchgate.md) | A smooth gate must accept between 30.217% and 32.800% of the entire pulse at the optimum. A slower switch with the same total gives a third. |
 | [53O · Which physical quantity matches the disk cost?](OpticalStates/spectralprice.md) | A surface cost is the mean absolute sideband shift. In a reversible positive-frequency example the first moment is reliable at high carrier, while squared shifts can miss by a factor of two. |
+| [53P · Can identical spectra hide different timing resources?](OpticalStates/gateclock.md) | For one nine-tone target the exact spectrum and first time gate need three initially occupied clock levels with energy-dependent coupling. The usual uniform shift cannot match the gate at finite width. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

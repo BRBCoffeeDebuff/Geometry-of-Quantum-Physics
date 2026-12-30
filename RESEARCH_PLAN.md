@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 53P.** Screen the time reference that a physical frequency-changing switch must supply. Test whether identical spectral costs can conceal different gated records under exact energy conservation.
+**Current assignment — Note 53Q.** Screen a sharp clock-width test for two simultaneous gates and the same spectrum. Try an analytic inequality or a certified finite cone bound with an explicit control.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 53O](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 53P](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Does a detector rate reveal how light travelled?](OpticalStates/what-one-port-knows.md) Keeping one detector isolated while mixing the other outputs already constrains the probabilities. Different whole waves still give identical path records. [Replay Notes 53A–53J](OpticalStates/README.md#replay).
 
@@ -52,14 +52,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 53O |
+| Criterion | Assessment after 53P |
 |---|---|
-| Proof | [Derivation](OpticalStates/spectralprice-proof.md) and boundary of validity. |
-| Simplicity | Count frequency steps in both directions. This gives the disk a physical readout while retaining an explicit drive. |
-| Measurable distinction | [Tests](OpticalStates/spectralprice-check.md) and [results](OpticalStates/spectralprice-data.csv). |
+| Proof | [Derivation](OpticalStates/gateclock-proof.md) and boundary of validity. |
+| Simplicity | A single gate can be reproduced by using up a short clock. A claim of an unlimited clock depended on the coupling. |
+| Measurable distinction | [Tests](OpticalStates/gateclock-check.md) and [results](OpticalStates/gateclock-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Absolute shift is distinct from net work. A fixed energy per photon remains a premise.
+**Current limit.** This conditional resource count assumes energy conservation, a known source and isolation of the external timing reference.
 
 ## Progress
 
@@ -785,8 +785,9 @@
 | [53M](OpticalStates/onehump.md) | Is the cheapest finite-speed history unique? | Under one speed budget the redirected intensity is unique and monotone on each half. At half speed and half transfer the optimum lies between .079675 and .079831. |
 | [53N](OpticalStates/switchgate.md) | What could a detector read near the minimum? | A smooth gate must accept between 30.217% and 32.800% of the entire pulse at the optimum. A slower switch with the same total gives a third. |
 | [53O](OpticalStates/spectralprice.md) | Which physical quantity matches the disk cost? | A surface cost is the mean absolute sideband shift. In a reversible positive-frequency example the first moment is reliable at high carrier, while squared shifts can miss by a factor of two. |
-| [53P](#from-a-wave-to-a-detector-record) | Does seeing the right spectrum guarantee the predicted time gate if the driver is a physical quantum system? | Next |
-| [53Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [53P](OpticalStates/gateclock.md) | Can identical spectra hide different timing resources? | For one nine-tone target the exact spectrum and first time gate need three initially occupied clock levels with energy-dependent coupling. The usual uniform shift cannot match the gate at finite width. |
+| [53Q](#from-a-wave-to-a-detector-record) | Can any three-level drive fit both timed readings of the specified nine-tone wave? | Next |
+| [53R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3359,7 +3360,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 53O.** Count frequency steps in both directions. This gives the disk a physical readout while retaining an explicit drive.
 
-**Next assignment, 53P.** Screen the time reference that a physical frequency-changing switch must supply. Test whether identical spectral costs can conceal different gated records under exact energy conservation.
+**Six hundred and seventy-first decision, 30 December 2026.** [53P](OpticalStates/gateclock.md) constructs a three-level match, proves two fail and tests a second gate.
+
+**Simplicity check after 53P.** A single gate can be reproduced by using up a short clock. A claim of an unlimited clock depended on the coupling.
+
+**Next assignment, 53Q.** Screen a sharp clock-width test for two simultaneous gates and the same spectrum. Try an analytic inequality or a certified finite cone bound with an explicit control.
 
 ## Define what light could minimize
 
@@ -4904,6 +4909,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[53N · A meter that listens hardest in the middle](OpticalStates/switchgate.md)** A smooth gate must accept between 30.217% and 32.800% of the entire pulse at the optimum. A slower switch with the same total gives a third.
 
 **[53O · How far the colour moves](OpticalStates/spectralprice.md)** A surface cost is the mean absolute sideband shift. In a reversible positive-frequency example the first moment is reliable at high carrier, while squared shifts can miss by a factor of two.
+
+**[53P · A colour spectrum can forget the clock](OpticalStates/gateclock.md)** For one nine-tone target the exact spectrum and first time gate need three initially occupied clock levels with energy-dependent coupling. The usual uniform shift cannot match the gate at finite width.
 
 ## Decide what survives
 

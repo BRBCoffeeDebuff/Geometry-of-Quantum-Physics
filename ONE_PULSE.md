@@ -2657,6 +2657,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [How far the colour moves](OpticalStates/spectralprice.md) · A surface cost is the mean absolute sideband shift. In a reversible positive-frequency example the first moment is reliable at high carrier, while squared shifts can miss by a factor of two.
 
+## 591. A colour spectrum can forget the clock
+
+[A colour spectrum can forget the clock](OpticalStates/gateclock.md) · For one nine-tone target the exact spectrum and first time gate need three initially occupied clock levels with energy-dependent coupling. The usual uniform shift cannot match the gate at finite width.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
