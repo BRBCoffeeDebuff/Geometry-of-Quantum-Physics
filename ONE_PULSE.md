@@ -2425,6 +2425,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Four lamps on a circle](OpticalStates/raydial.md) · A perfect late record costs at least one unit of mean squared projective speed. Four programmed ports attain it. Classical square-root probabilities obey the same bound.
 
+## 533. The hexagon of opposite inputs
+
+[The hexagon of opposite inputs](OpticalStates/hexloop.md) · Perfect three-record discrimination costs at least 9/8 in mean squared projective speed. Winding persists under background contamination even as the cost tends to zero.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
