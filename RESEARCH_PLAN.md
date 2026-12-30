@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 46I.** Return to action exchange. Read 37E, 38L and 39V, then screen quantum calorimetry, absorption and energy conservation for a way to connect a certified pulse to a single measured deposit. Separate control work, unobserved exits, bandwidth and readout error. Try an indistinguishable pair of instruments first.
+**Current assignment — Note 46J.** Screen energy counting by interferometry, local clock shifts and echoes. Test whether one controlled delay on a named meter can reveal the missing transfer without resolving its energy levels directly. Distinguish ordinary optical feedback from coherent control of the hidden body.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 46H](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 46I](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [How much of a quantum state can a surface reveal?](OpticalStates/from-silence.md) A dim reference can separate pure states from arbitrary mixtures under quantum assumptions. The [finite phase test](OpticalStates/eightphases.md) shows what a few settings miss. [Replay Notes 46A–46H](OpticalStates/README.md#replay).
 
@@ -16,14 +16,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 46H |
+| Criterion | Assessment after 46I |
 |---|---|
-| Proof | [Eight phases](OpticalStates/eightphases-proof.md) give a sharp one-excitation population bound, including arbitrary higher components. Any finite set misses some states. |
-| Simplicity | The one-excitation test needs one matched shape and one phase dial. Quantum optics supplies the same short calculation. |
-| Measurable distinction | [6,993 launches](OpticalStates/eightphases-check.md) compare an ideal target with population at most half under calibration bounds. No departure from quantum mechanics. |
+| Proof | [The loss decomposition](OpticalStates/splitloss-proof.md) fixes the total transfer, while its split between a meter and a support can remain arbitrary. |
+| Simplicity | Rotating hidden paths preserves all exterior probabilities. A local energy calibration supplies independent information. |
+| Measurable distinction | [106 launches](OpticalStates/splitloss-check.md) distinguish two ordinary conserving devices with the same visible instrument under the stated calibration. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** This test recognizes a state under quantum assumptions. It cannot establish the action deposited in an individual detector.
+**Current limit.** A lamp recording disappearance from the optical path need not record energy retained by the named absorber.
 
 ## Progress
 
@@ -560,8 +560,9 @@
 | [46F](OpticalStates/oneshell.md) | Does a single reference brightness determine the full joint wave? | Exact pure scans are fixed in two or more modes. Mixtures can agree, and the cost of seeing a sign can grow exponentially. |
 | [46G](OpticalStates/dimsphere.md) | Can a single reference strength separate a pure target from any mixture? | Yes below a sharp threshold under quantum positivity and trace calibration. A rank-d mixture can agree at threshold. |
 | [46H](OpticalStates/eightphases.md) | Can a few phase settings certify a single excitation in a known pulse? | A continuous phase average suffices. Eight exact matches to the predicted probabilities force at least 99.9787% target population. No finite list gives exact uniqueness without extra premises. |
-| [46I](#from-a-wave-to-a-detector-record) | Can a certified input and measurements of the outgoing light determine the action deposited in one detector? | Next |
-| [46J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [46I](OpticalStates/splitloss.md) | Can a certified input and all optical outputs fix the energy gained by one meter? | No. Holding the full optical instrument fixed leaves every admissible positive subdivision of each energy-transfer block available with sufficient auxiliary levels. |
+| [46J](#from-a-wave-to-a-detector-record) | Can a local clock phase reveal which body gained energy? | Next |
+| [46K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2357,7 +2358,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 46H.** One common phase replaces a surface scan for this target. Conventional phase averaging gives the same explanation.
 
-**Next assignment, 46I.** Return to action exchange. Read 37E, 38L and 39V, then screen quantum calorimetry, absorption and energy conservation for a way to connect a certified pulse to a single measured deposit. Separate control work, unobserved exits, bandwidth and readout error. Try an indistinguishable pair of instruments first.
+**Four hundred and eighty-second decision, 30 December 2026.** [46I](OpticalStates/splitloss.md) separates total energy loss from an arbitrary hidden division of that loss among bodies.
+
+**Simplicity check after 46I.** A rotation of two hidden exits explains the ambiguity. Conventional energy conservation already fixes the total under a closed account.
+
+**Next assignment, 46J.** Screen energy counting by interferometry, local clock shifts and echoes. Test whether one controlled delay on a named meter can reveal the missing transfer without resolving its energy levels directly. Distinguish ordinary optical feedback from coherent control of the hidden body.
 
 ## Define what light could minimize
 
@@ -3524,6 +3529,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[46G · Dim reference light can rule out mixtures](OpticalStates/dimsphere.md)** Below a sharp strength an optical sphere separates every pure state from all positive competitors. The trace is essential. Even the blank loses its guarantee at the threshold.
 
 **[46H · One wave shape and eight phases](OpticalStates/eightphases.md)** Eight settings put a sharp bound on a single excitation in a known wave shape. The bound presumes the quantum projection rule and does not measure a deposit.
+
+**[46I · One lamp can hide two different energy accounts](OpticalStates/splitloss.md)** Even conserving devices with identical light and lamp records can differ by 42 percentage points in local single-excitation gain.
 
 ## Decide what survives
 

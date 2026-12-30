@@ -2,7 +2,7 @@
 
 [How much of a quantum state can a surface reveal?](from-silence.md) · [Where the geometry of a light pulse works and where it breaks](square-and-record.md) · [What can two counters learn from a wave?](local-light.md) · [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 46H in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 46I in brief.
 
 [Why a dark port can tell us more than a bright one](darkness-and-clicks.md) traces how cancellation constrains single counts, why coincidences need a second argument and what the boundary must explain.
 
@@ -872,6 +872,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## One wave shape and eight phases
 
 [See the calculation](eightphases.md). The best reference brightness for the continuous comparison gives equal weight to the two nearest competitors. A discrete phase dial admits exact counterexamples.
+
+## One lamp can hide two different energy accounts
+
+[See the calculation](splitloss.md). The optical output and a total-loss flag stay fixed while the meter and its support can exchange roles. Only the total follows from the specified optical process.
 
 ## Take stock
 

@@ -1901,6 +1901,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One wave shape and eight phases](OpticalStates/eightphases.md) · The best reference brightness for the continuous comparison gives equal weight to the two nearest competitors. A discrete phase dial admits exact counterexamples.
 
+## 402. One lamp can hide two different energy accounts
+
+[One lamp can hide two different energy accounts](OpticalStates/splitloss.md) · The optical output and a total-loss flag stay fixed while the meter and its support can exchange roles. Only the total follows from the specified optical process.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
