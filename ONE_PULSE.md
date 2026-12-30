@@ -2025,6 +2025,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [When the calibration error is larger than the signal](OpticalStates/thermaltolerance.md) · An off-scale reading still counts in a bounded test. Rare shared errors set the large-array limit.
 
+## 433. Can a warm pulse write a certain sign?
+
+[Can a warm pulse write a certain sign?](OpticalStates/warmdecision.md) · A warm canceled wave can still produce counts. Confidence and certainty require distinct assumptions.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 47N.** Return to the formation of a stable sign. Screen sequential quantum discrimination, displaced thermal states and thermodynamic measurement bounds. Can a receiver obtain a zero-error sign in finite time from ordinary warm pulses? Quantify the price of approximate certainty, including stopping and every failed trial. Check how the temporal surface enters.
+**Current assignment — Note 47O.** Screen unambiguous discrimination with a preparation tag, thermal correlations and monitoring of a bath. Can very little side information make an exact declaration possible at unchanged local temperature? Account for all attempts, noise sensitivity and preparation resources.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 47M](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 47N](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What can light remember about a path?](OpticalStates/what-light-records.md) connects the minimum for a light history to interference, readable records and shared errors. [Replay Notes 47A–47J](OpticalStates/README.md#replay).
 
@@ -22,14 +22,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 47M |
+| Criterion | Assessment after 47N |
 |---|---|
-| Proof | [Calibration theorem](OpticalStates/thermaltolerance-proof.md) gives the leading rate at finite state tolerance. |
-| Simplicity | One position interval bounds the effect of unknown tails. |
-| Measurable distinction | [Two-stage test](OpticalStates/thermaltolerance-check.md) challenges separability under trusted displacements, with ordinary quantum predictions. |
+| Proof | [Stopped energy bound](OpticalStates/warmdecision-proof.md) counts fresh probes including rejected attempts. |
+| Simplicity | A free boundary quantifies how much evidence a signed reading carries. |
+| Measurable distinction | [Counting test](OpticalStates/warmdecision-check.md) checks thermal errors hidden by ideal cancellation, within ordinary quantum mechanics. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Unknown high energy on rare trials can dominate contrast. This does not yet explain a stable outcome.
+**Current limit.** The source sign and the counter were supplied. No formation or permanence of a single outcome follows.
 
 ## Progress
 
@@ -597,8 +597,9 @@
 | [47K](OpticalStates/twotones.md) | Does the shape of the pulse matter when the receiver has many frequencies? | At fixed finite mode count the best leading cost uses total difference energy for a thermal receiver and the largest single-tone energy for separate calibrations. |
 | [47L](OpticalStates/openfield.md) | What happens to the best interference when a pulse has a continuum of frequencies? | The sharp fixed-depth coefficient survives for an entire locally thermal field with finite difference energy and finite thermal phase variance. |
 | [47M](OpticalStates/thermaltolerance.md) | How precisely would a receiver need to be calibrated? | With allowed local state error the leading log penalty is the smaller of the exact cost and the calibration exponent. Fixed error becomes a contrast floor for the supremum. |
-| [47N](#from-a-wave-to-a-detector-record) | Can an ordinary warm pulse write a certain sign? | Next |
-| [47O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [47N](OpticalStates/warmdecision.md) | Can an ordinary warm pulse write a certain sign? | Fresh thermal probes cannot declare an error-free sign at any finite round. The stopped difference energy has an information lower bound, approached in leading order by a pilot and count test. |
+| [47O](#from-a-wave-to-a-detector-record) | Can a hint about the background make an exact record possible? | Next |
+| [47P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2521,7 +2522,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 47M.** A single bounded question eliminates an unmeasurable tail assumption for a weaker finite test. Exact asymptotic claims still demand extreme calibration.
 
-**Next assignment, 47N.** Return to the formation of a stable sign. Screen sequential quantum discrimination, displaced thermal states and thermodynamic measurement bounds. Can a receiver obtain a zero-error sign in finite time from ordinary warm pulses? Quantify the price of approximate certainty, including stopping and every failed trial. Check how the temporal surface enters.
+**Five hundred and thirteenth decision, 30 December 2026.** [47N](OpticalStates/warmdecision.md) relates stopped evidence to the free-edge strip and gives an elementary high-confidence construction for hot oscillator probes.
+
+**Simplicity check after 47N.** The free-edge surface gives precisely the information clock for matched Gaussian readings. An optimal counting receiver needs additional physical assumptions.
+
+**Next assignment, 47O.** Screen unambiguous discrimination with a preparation tag, thermal correlations and monitoring of a bath. Can very little side information make an exact declaration possible at unchanged local temperature? Account for all attempts, noise sensitivity and preparation resources.
 
 ## Define what light could minimize
 
@@ -3750,6 +3755,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[47L · A pulse with a continuum of frequencies](OpticalStates/openfield.md)** The sharp energy law survives in an open thermal field. A matched wave packet in each band and a common noise constraint suffice for the two bounds.
 
 **[47M · When the calibration error is larger than the signal](OpticalStates/thermaltolerance.md)** Rare shared errors can set the entire visibility limit. Counting readings in one bounded range gives a separate finite test without trusting unbounded tails.
+
+**[47N · Can a warm pulse write a certain sign?](OpticalStates/warmdecision.md)** Fresh thermal pulses cannot certify an exact sign in finite rounds. A pilot and photon check can approach the leading energy bound for very small error.
 
 ## Decide what survives
 
