@@ -1841,6 +1841,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Turn each phase separately](OpticalStates/separate.md) · When both phases are independently randomized, two number histograms fix a sharp limit for separate coherent waves. With a common phase the receivers can exploit relative coherence.
 
+## 387. Can occasional bright flashes fool two counters?
+
+[Can occasional bright flashes fool two counters?](OpticalStates/pulsebudget.md) · Two strengths can beat a single fixed pulse of the same mean. Even a cap on the average of clipped intensities gives a quantitative test.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

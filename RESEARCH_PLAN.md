@@ -2,24 +2,24 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 45T.** Screen whether any useful coincidence bound survives a fluctuating coherent input with only its average action known. Allow classical pulse labels shared with the receivers independently of the setting. Compare the exact extremum with the fixed-input calculation and a robust test without fitting a fluctuation law.
+**Current assignment — Note 45U.** Screen whether one calibrated on/off optical measurement can replace the capped mean assumption. Use a physical routing or tap model, keep all trials and include its cost for the photon reference. Seek a bound for arbitrary brightness distributions, with finite phase control and no per-pulse number measurement by the experimenter.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 45S](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 45T](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What can two counters learn from a wave?](OpticalStates/local-light.md) compares separable input waves, shared detector memories and a split photon. [Reproduce Notes 45K–45Q](OpticalStates/README.md#replay).
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 45S |
+| Criterion | Assessment after 45T |
 |---|---|
-| Proof | [Extremal coupling and count thresholds](OpticalStates/separate-proof.md) suffice for a sharp coincidence test of independently randomized coherent arms. |
-| Simplicity | Fifteen pairs of thresholds replace the earlier operator proof for this modified experiment. The number law is imported. |
-| Measurable distinction | [2,250 launch design](OpticalStates/separate-check.md) uses 18 independent phase choices per arm. A common phase can evade the ideal bound. |
+| Proof | [Proof with arbitrary intensity fluctuations](OpticalStates/pulsebudget-proof.md) encloses a minimum of the joint report probability within two billionths. |
+| Simplicity | One straight line replaces a model of the intensity distribution. The required calibration has not yet been derived from a physical monitor. |
+| Measurable distinction | [2,400 launches after calibration](OpticalStates/pulsebudget-check.md) use 24 phase choices per arm. With no brightness information high-power waves can reproduce low coincidence rates. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A calibrated coherent preparation has been assumed. Ordinary quantum optics already describes the photon and wave records. Deriving an individual action and record remains open.
+**Current limit.** The controlled experiment still assumes a photon-number law for coherent waves. The boundary minimum alone supplies neither the amount nor an individual outcome.
 
 ## Progress
 
@@ -541,8 +541,9 @@
 | [45Q](OpticalStates/quantumready.md) | Can a shared quantum memory defeat the local wave test? | The sharp 8.625% floor survives arbitrary entangled memories at the specified overlap and rates. The full curve remains open. |
 | [45R](OpticalStates/vacuumtest.md) | How much can a quiet vacuum add to the two-wave test? | Removing the vacuum vector gives the exact quiet limit. At action 3.8, 80% full rates and perfect darkness, the double rate is at least 7.33%. |
 | [45S](OpticalStates/separate.md) | Can independent phase randomization simplify the two-receiver test? | Yes. At action 3.8 and .8 full rates the sharp floor is .155625. A common phase fails. |
-| [45T](#from-a-wave-to-a-detector-record) | What if the coherent pulse changes on every launch? | Next |
-| [45U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [45T](OpticalStates/pulsebudget.md) | What if the coherent pulse changes on every launch? | A capped mean of 3.8 and 80% full rates force 15.2342% doubles under independent phase averaging. A fixed-strength substitution is wrong. |
+| [45U](#from-a-wave-to-a-detector-record) | Can one trusted on/off measurement remove the mean budget? | Next |
+| [45V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2276,7 +2277,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 45S.** After independent phase averaging only two number histograms and a shared random threshold are needed. This uses the conventional coherent-state number law and two more controls.
 
-**Next assignment, 45T.** Screen whether any useful coincidence bound survives a fluctuating coherent input with only its average action known. Allow classical pulse labels shared with the receivers independently of the setting. Compare the exact extremum with the fixed-input calculation and a robust test without fitting a fluctuation law.
+**Four hundred and sixty-seventh decision, 30 December 2026.** [45T](OpticalStates/pulsebudget.md) bounds intensity mixtures with shared labels, gives a two-strength counterexample to the fixed-pulse formula and isolates the need for brightness calibration.
+
+**Simplicity check after 45T.** A line above all fixed-intensity curves controls arbitrary mixtures without a distribution fit. The number law and an independent action calibration still enter.
+
+**Next assignment, 45U.** Screen whether one calibrated on/off optical measurement can replace the capped mean assumption. Use a physical routing or tap model, keep all trials and include its cost for the photon reference. Seek a bound for arbitrary brightness distributions, with finite phase control and no per-pulse number measurement by the experimenter.
 
 ## Define what light could minimize
 
@@ -3413,6 +3418,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[45R · What does a quiet detector tell us?](OpticalStates/vacuumtest.md)** A counter silent on the vacuum can see only the part of each probe perpendicular to it. A small dark probability instead permits interference at the amplitude scale.
 
 **[45S · Turn each phase separately](OpticalStates/separate.md)** At normalized action 3.8 the two independent phase controls give a sharp continuous-phase minimum of 15.56% doubles for 80% full readings. A common rotation preserves relative information.
+
+**[45T · Can occasional bright flashes fool two counters?](OpticalStates/pulsebudget.md)** Even when the receivers know each intensity, a capped average of 3.8 and full readings averaging 80% force at least 15.23% doubles with independently randomized continuous phases.
 
 ## Decide what survives
 

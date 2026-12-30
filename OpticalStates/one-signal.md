@@ -2,7 +2,7 @@
 
 [What can two counters learn from a wave?](local-light.md) · [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 45S in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 45T in brief.
 
 [Why a dark port can tell us more than a bright one](darkness-and-clicks.md) traces how cancellation constrains single counts, why coincidences need a second argument and what the boundary must explain.
 
@@ -812,6 +812,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## Turn each phase separately
 
 [See the calculation](separate.md). When both phases are independently randomized, two number histograms fix a sharp limit for separate coherent waves. With a common phase the receivers can exploit relative coherence.
+
+## Can occasional bright flashes fool two counters?
+
+[See the calculation](pulsebudget.md). Two strengths can beat a single fixed pulse of the same mean. Even a cap on the average of clipped intensities gives a quantitative test.
 
 ## Take stock
 

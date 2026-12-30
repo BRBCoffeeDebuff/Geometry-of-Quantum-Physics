@@ -276,7 +276,8 @@ def main():
                        "halfway.py", "halfway_plot.py",
                        "quantumready.py", "quantumready_plot.py",
                        "vacuumtest.py", "vacuumtest_plot.py",
-                       "separate.py", "separate_plot.py"):
+                       "separate.py", "separate_plot.py",
+                       "pulsebudget.py", "pulsebudget_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))
