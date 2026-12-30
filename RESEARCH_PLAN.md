@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 52P.** Screen one fixed splitter and phase against all signed input orders and all rotation sectors, retaining a blank arm.
+**Current assignment — Note 52Q.** Screen whether an unknown blank can be eliminated using phase averaging. Check if any fixed finite menu can succeed at finite precision.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 52O](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 52P](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Can a shortest turn decide how much light a detector gets?](OpticalStates/what-a-turn-pays.md) A minimum on a time boundary selects the usual wave in a calibrated model. Two receivers then take equally short turns and produce opposite energy patterns with identical phase reports. [Replay Notes 52A–52N](OpticalStates/README.md#replay).
 
@@ -48,14 +48,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 52O |
+| Criterion | Assessment after 52P |
 |---|---|
-| Proof | [Derivation](OpticalStates/orderbit-proof.md) and boundary of validity. |
-| Simplicity | An interior overlap suppresses high aliases. Finite lists of phase turns lack this stability. |
-| Measurable distinction | [Tests](OpticalStates/orderbit-check.md) and [results](OpticalStates/orderbit-data.csv). |
+| Proof | [Derivation](OpticalStates/signedbit-proof.md) and boundary of validity. |
+| Simplicity | A sixth turn and a fixed splitter check the phase order and the rotation law together. |
+| Measurable distinction | [Tests](OpticalStates/signedbit-check.md) and [results](OpticalStates/signedbit-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Nonnegative orders, an empty auxiliary path and a calibrated control remain assumptions.
+**Current limit.** A determinant shift changes both orders while passing this one check.
 
 ## Progress
 
@@ -755,8 +755,9 @@
 | [52M](OpticalStates/singleturn.md) | Can one calibrated beam splitter certify the ordinary order-two orbit? | At 75% transmission the ordinary pair has a 56.25% zero-arm rate. Every pure higher spin has at most 17.80%. A balanced control fails. |
 | [52N](OpticalStates/returnarm.md) | Can a phase comparison test the assumed order space without presupposing a meter that resolves it? | A controlled 75/25 turn removes the need to measure the tested wave. An idle control can fake perfect agreement. |
 | [52O](OpticalStates/orderbit.md) | Can one controlled turn bound the incoming order without a ceiling? | A quarter turn and partial mixing give a sharp lower bound on ordinary pair weight. A reversed winding passes the same test. |
-| [52P](#from-a-wave-to-a-detector-record) | Can one reading check the order and the ordinary rotation law together? | Next |
-| [52Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [52P](OpticalStates/signedbit.md) | Can one reading check a signed order and its rotation law? | One setting gives 87.5% bright for the ordinary pair and at most 78.125% for any competing sector with a true blank. An occupied path can fake it. |
+| [52Q](#from-a-wave-to-a-detector-record) | Can the experiment check its own empty path? | Next |
+| [52R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3223,7 +3224,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 52O.** An interior overlap suppresses high aliases. Finite lists of phase turns lack this stability.
 
-**Next assignment, 52P.** Screen one fixed splitter and phase against all signed input orders and all rotation sectors, retaining a blank arm.
+**Six hundred and forty-fifth decision, 30 December 2026.** [52P](OpticalStates/signedbit.md) proves a sharp gap over all signed orders when one path is empty.
+
+**Simplicity check after 52P.** A sixth turn and a fixed splitter check the phase order and the rotation law together.
+
+**Next assignment, 52Q.** Screen whether an unknown blank can be eliminated using phase averaging. Check if any fixed finite menu can succeed at finite precision.
 
 ## Define what light could minimize
 
@@ -4716,6 +4721,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[52N · One interference bit checks the wave](OpticalStates/returnarm.md)** A controlled 75/25 turn removes the need to measure the tested wave. An idle control can fake perfect agreement.
 
 **[52O · A clock with a second path](OpticalStates/orderbit.md)** A quarter turn and partial mixing give a sharp lower bound on ordinary pair weight. A reversed winding passes the same test.
+
+**[52P · Which way did the wave turn?](OpticalStates/signedbit.md)** One setting gives 87.5% bright for the ordinary pair and at most 78.125% for any competing sector with a true blank. An occupied path can fake it.
 
 ## Decide what survives
 

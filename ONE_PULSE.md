@@ -2553,6 +2553,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A clock with a second path](OpticalStates/orderbit.md) · A quarter turn and partial mixing give a sharp lower bound on ordinary pair weight. A reversed winding passes the same test.
 
+## 565. Which way did the wave turn?
+
+[Which way did the wave turn?](OpticalStates/signedbit.md) · One setting gives 87.5% bright for the ordinary pair and at most 78.125% for any competing sector with a true blank. An occupied path can fake it.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
