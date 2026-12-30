@@ -2,7 +2,7 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Clock and light](chain.md) · [Research record, code and data](README.md)
 
-**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 44O in brief.
+**A geometric comparison of light pulses works. We still cannot derive the amount an individual detector receives from that comparison.** Here is the evidence through 44P in brief.
 
 [How much geometry does a 70/30 prediction need?](winding-and-selection.md) follows a test from a phase dial to a table of measured binary answers.
 
@@ -686,6 +686,10 @@ The apparatus sends a wave back into the line. The angle between the mode it hea
 ## Finite settings constrain a classical record
 
 [See the calculation](fewaxes.md). A common grid of just 128 directions on each side already excludes a one-bit classical simulation of ideal qubit probabilities.
+
+## Transmitting a sequence of arrows
+
+[See the calculation](sendbits.md). A short message can require an enormous search. The theorem charges only the words actually sent.
 
 ## Take stock
 

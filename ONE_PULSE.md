@@ -1721,6 +1721,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Finite settings constrain a classical record](OpticalStates/fewaxes.md) · A common grid of just 128 directions on each side already excludes a one-bit classical simulation of ideal qubit probabilities.
 
+## 357. Transmitting a sequence of arrows
+
+[Transmitting a sequence of arrows](OpticalStates/sendbits.md) · A short message can require an enormous search. The theorem charges only the words actually sent.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

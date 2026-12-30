@@ -2,20 +2,20 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 44P.** Screen simulation rates for independent copies of a qubit with independently variable binary analyzers. Compare information cost with expected classical message length under unlimited shared randomness. Separate independent parallel from entangled measurements.
+**Current assignment — Note 44Q.** Screen whether minimizing classical information with perfect matching, opposition, rotational symmetry and a calibrated short-angle response selects the full qubit table. Challenge the triangle premise of 44B. Try to preserve whole neighborhoods of the endpoints, including with observational noise.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 44O](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 44P](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
-| Criterion | Assessment after 44O |
+| Criterion | Assessment after 44P |
 |---|---|
-| Proof | [Finite apparatus](OpticalStates/fewaxes-proof.md) guarantees over 1.261 bits on a finite grid and prior. |
-| Simplicity | The qubit overlap still gives the shortest direct prediction. Angular geometry helps quantify a competing classical explanation. |
-| Measurable distinction | [One-bit test](OpticalStates/fewaxes-check.md) uses 128 directions per side and all binary records with an explicit systematic error budget. |
+| Proof | [Communication cost](OpticalStates/sendbits-proof.md) matches a known upper rate for separate questions using the proposed record inequality. |
+| Simplicity | The known simulation becomes optimal in rate under these resources. The code is costly and the overlap rule is shorter. |
+| Measurable distinction | [Communication test](OpticalStates/sendbits-check.md) compares one independent score per block with an audited expected message budget. |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** This is a bound on information under causal assumptions. Its interpretation as a message rate needs a separate proof.
+**Current limit.** A classical rate for imitating the qubit table leaves its physical origin unexplained.
 
 ## Progress
 
@@ -507,8 +507,9 @@
 | [44M](OpticalStates/lean.md) | Is the cosine hemisphere forced at the information minimum? | Every minimizing classical record reduces to the same cosine law and hemisphere answer up to null sets and redundant labels. A near-minimum controls averages only. |
 | [44N](OpticalStates/contrastcost.md) | How much information is required when the target probabilities are noisy? | A matching lower bound and construction cover all isotropic contrasts. At .95 visibility the full sphere requires 1.072465 bits of mutual information. |
 | [44O](OpticalStates/fewaxes.md) | Can a finite apparatus witness the information cost? | With 2,048 directions on each side a finite test guarantees over 1.261 bits of classical information for the ideal qubit table. |
-| [44P](#from-a-wave-to-a-detector-record) | Can we translate the mutual information bound into a communication cost? | Next |
-| [44Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [44P](OpticalStates/sendbits.md) | Can we translate the mutual information bound into a communication cost? | The rate for independent pure qubits and separate binary queries is 1.278652 bits per system under the stated classical resources. The simple code has exponential search cost. |
+| [44Q](#from-a-wave-to-a-detector-record) | Does least information predict the missing angles? | Next |
+| [44R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2117,7 +2118,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 44O.** A finite list and a single score replace an entire response surface as a test of a resource bound.
 
-**Next assignment, 44P.** Screen simulation rates for independent copies of a qubit with independently variable binary analyzers. Compare information cost with expected classical message length under unlimited shared randomness. Separate independent parallel from entangled measurements.
+**Four hundred and thirty-seventh decision, 30 December 2026.** [44P](OpticalStates/sendbits.md) matches a known upper bound using the 44L converse, distinguishes search from communication and retains a failed capped search.
+
+**Simplicity check after 44P.** The calculation quantifies what it costs to imitate a state using a different resource. It still assumes the answer table.
+
+**Next assignment, 44Q.** Screen whether minimizing classical information with perfect matching, opposition, rotational symmetry and a calibrated short-angle response selects the full qubit table. Challenge the triangle premise of 44B. Try to preserve whole neighborhoods of the endpoints, including with observational noise.
 
 ## Define what light could minimize
 
@@ -3194,6 +3199,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[44N · Information at imperfect visibility](OpticalStates/contrastcost.md)** Randomizing some of the ideal arrows uniformly is less economical than changing the entire preparation density. Both give identical rates.
 
 **[44O · Finite settings constrain a classical record](OpticalStates/fewaxes.md)** A worst-angle calculation misses a one-bit threshold at 128 directions. Charging the average rounding loss recovers it.
+
+**[44P · Transmitting a sequence of arrows](OpticalStates/sendbits.md)** The optimal rate under independent preparations and separate questions follows from the record bound and known shared-randomness coding. A faster truncated implementation fails.
 
 ## Decide what survives
 
