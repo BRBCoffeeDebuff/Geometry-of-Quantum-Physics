@@ -17,6 +17,10 @@ Compare one fixed nonzero setting to an open interval of positive visibilities. 
 
 Illustrative single estimation task is half-width .05 at 99% coverage under .0001 absolute bias on each expectation, every launch retained. Report the sufficient sample size if feasible. Show the effect of a worse detector model or saturation. Do not treat sensitivity for an unconstrained source as a count of physical trials already run.
 
+## Fallback before the second optimization
+
+The first few generating-function weights are large and the coarse silence-only solver does not always converge. Keep those outcomes. Test a finite score per registered count with one overflow symbol scored zero. Minimize the sum across settings of the maximum absolute score. Keep the same uniform tolerance and the same bias budget on each **unit-normalized** expectation. Credit the linear functional program of Theorem 4 above. Compare [click-based reconstruction](https://arxiv.org/abs/1706.00949) and [discrete functional estimation](https://arxiv.org/abs/1406.6956), abstracts. This is an alternate design, not an independent experimental hypothesis.
+
 ## Queries
 
 ~~~text
@@ -32,4 +36,6 @@ Illustrative single estimation task is half-width .05 at 99% coverage under .000
 10 site:arxiv.org bivariate photocount photon detection probability generating function two variable attenuation joint distribution reconstruction maximum likelihood cutoff
 11 site:arxiv.org multiphoton detector decoy method bounding single photon pair yields linear programming truncation exponential tail channel inversion QKD source probing intensity counts
 12 site:arxiv.org unbounded photon number detector efficiency photon pair estimate no click inverse bound estimation few attenuator settings photon number tomography direct joint reconstruction
+13 site:arxiv.org minimax estimation of linear functionals discrete mixtures population recovery minimum norm bounded statistic smoothing finite support dual counts sample complexity
+14 site:arxiv.org finite click histogram estimation single photon projection upper lower bound arbitrary states linear programming photon number detector saturation truncation calibrated detector response
 ~~~
