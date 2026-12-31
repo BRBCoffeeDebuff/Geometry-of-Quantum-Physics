@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 66M.** Screen a causal finite resonant implementation of the five-band test. Count storage modes, check channel thresholds and price the time required for scattering and record survival.
+**Current assignment — Note 66N.** Screen how the same stationary link responds when the input number is not fixed. Keep the one-excitation calibration, compare two-excitation and coherent preparations, and retain all missed and multiple records.
 
 ## Current assessment
 
@@ -156,14 +156,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 66L |
+| Criterion | Assessment after 66M |
 |---|---|
-| Proof | [66L](LocalExchange/fivefringe.md) A stationary receiver with calibrated small residual energy and about 60% activation must show at least 47.49 percentage points of contrast under the specified phase reversal. |
-| Simplicity | Four overlaps and an energy reading suffice. A polynomial certificate eliminates the unknown response curve. |
-| Measurable distinction | [Design](LocalExchange/fivefringe-protocol.md) and [simulations](LocalExchange/fivefringe-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [66M](LocalExchange/sidepair.md) Two side resonances and a charge-changing link meet the finite phase test without a shutter. The calculated contrast is 64.55 percentage points. |
+| Simplicity | A single local scattering law gives the outgoing field, deposited energy and phase test. The link encodes the size of the change. |
+| Measurable distinction | [Design](LocalExchange/sidepair-protocol.md) and [simulations](LocalExchange/sidepair-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The incident clock, energy calibration and probability rule are supplied. The ideal spectral masks require a physical test.
+**Current limit.** The source supplies one excitation and the contact supplies a bit with a specified gap. Narrow resonances and long coherence are physical costs.
 
 ## Progress
 
@@ -1224,8 +1224,9 @@
 | [66J](LocalExchange/turncost.md) | How little can escape on the launches that raised a mark? | For orthogonal whole-step delays, a fixed paid mark with activation p leaves at least p/2 energy units per success outside it. Near this minimum a large phase contrast is forced. |
 | [66K](LocalExchange/fewturns.md) | What residual energy is certified by a finite number of delays? | At three fifths activation, five orthogonal launches force at least .12 energy units per trigger outside a successful mark. The limit is sharp. Uneven bands beat the simple comb at one half. |
 | [66L](LocalExchange/fivefringe.md) | Can four overlap checks predict a phase response from the outgoing energy? | A stationary receiver with calibrated small residual energy and about 60% activation must show at least 47.49 percentage points of contrast under the specified phase reversal. |
-| [66M](#from-a-wave-to-a-detector-record) | Screen a causal finite resonant implementation of the five-band test. Count storage modes, check channel thresholds and price the time required for scattering and record survival. | Next |
-| [66N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [66M](LocalExchange/sidepair.md) | Can a fixed local Hamiltonian realize the finite phase test with positive outgoing energies? | Two side resonances and a charge-changing link meet the finite phase test without a shutter. The calculated contrast is 64.55 percentage points. |
+| [66N](#from-a-wave-to-a-detector-record) | Screen how the same stationary link responds when the input number is not fixed. Keep the one-excitation calibration, compare two-excitation and coherent preparations, and retain all missed and multiple records. | Next |
+| [66O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5182,7 +5183,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 66L.** Four overlaps and an energy reading suffice. A polynomial certificate eliminates the unknown response curve.
 
-**Next assignment, 66M.** Screen a causal finite resonant implementation of the five-band test. Count storage modes, check channel thresholds and price the time required for scattering and record survival.
+**Decision 1006, 31 December 2026.** [66M](LocalExchange/sidepair.md) Two side resonances and a charge-changing link meet the finite phase test without a shutter. The calculated contrast is 64.55 percentage points. The source supplies one excitation and the contact supplies a bit with a specified gap. Narrow resonances and long coherence are physical costs.
+
+**Simplicity check after 66M.** A single local scattering law gives the outgoing field, deposited energy and phase test. The link encodes the size of the change.
+
+**Next assignment, 66N.** Screen how the same stationary link responds when the input number is not fixed. Keep the one-excitation calibration, compare two-excitation and coherent preparations, and retain all missed and multiple records.
 
 ## Define what light could minimize
 
@@ -7397,6 +7402,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[66K · When five delays cost less than a whole clock](LocalExchange/fewturns.md)** At three fifths activation, five orthogonal launches force at least .12 energy units per trigger outside a successful mark. The limit is sharp. Uneven bands beat the simple comb at one half.
 
 **[66L · Four delay checks predict the direction of interference](LocalExchange/fivefringe.md)** A stationary receiver with calibrated small residual energy and about 60% activation must show at least 47.49 percentage points of contrast under the specified phase reversal.
+
+**[66M · A fixed link that pays for a material mark](LocalExchange/sidepair.md)** Two side resonances and a charge-changing link meet the finite phase test without a shutter. The calculated contrast is 64.55 percentage points.
 
 ## Decide what survives
 
