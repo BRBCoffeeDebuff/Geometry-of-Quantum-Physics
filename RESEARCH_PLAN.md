@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 70X.** Screen whether bounded quadrature readings can resolve the scale without assuming moment determinacy, and test stability against rare gains.
+**Current assignment — Note 70Y.** Screen whether sharp local spectral measurements alone force a common scale law for bounded readings, even with unbounded gains.
 
 ## Current assessment
 
@@ -192,14 +192,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 70W |
+| Criterion | Assessment after 70X |
 |---|---|
-| Proof | [70W](LocalExchange/onecenter.md) With the Maxwell two-point matrix and local cyclicity, central vacuum fluctuations reduce at all polynomial orders to one nonnegative scale. Clustering of one squared probe fixes it. |
-| Simplicity | A finite-dimensional cone of local contacts replaces a separate choice of amplitude for each direction. |
-| Measurable distinction | [Design](LocalExchange/onecenter-protocol.md) and [simulations](LocalExchange/onecenter-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [70X](LocalExchange/samepowers.md) Two lognormal perturbations preserve every polynomial field expectation and give mean cosines of .194 and .631. Rare gains also defeat a finite-precision fourth-moment bound. |
+| Simplicity | A bounded statistic reveals a missing detector assumption more directly than another higher moment. |
+| Measurable distinction | [Design](LocalExchange/samepowers-protocol.md) and [simulations](LocalExchange/samepowers-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** This describes moments. Measurement laws for unbounded operators and control of rare events require care.
+**Current limit.** The detector examples use compressed spectral measures. Strong locality of sharp measurements has yet to be imposed.
 
 ## Progress
 
@@ -1375,8 +1375,9 @@
 | [70U](LocalExchange/travelfrequency.md) | Do the two traveling polarizations have equal vacuum weight? | Positivity and locality of the magnetic self bracket fix the two traveling weights and the Maxwell two-point matrix up to one common coefficient. A hidden directional bias produces a forbidden response between separated probes. |
 | [70V](LocalExchange/twovacua.md) | Do pair measurements force the higher correlations? | The free-field pairing rule follows with operator locality, local cyclicity and a unique invariant vector. A two-sector example preserves every ordered pair and changes the normalized fourth moment from 3 to 4.6875. |
 | [70W](LocalExchange/onecenter.md) | Can different directions hide different vacuum scales? | With the Maxwell two-point matrix and local cyclicity, central vacuum fluctuations reduce at all polynomial orders to one nonnegative scale. Clustering of one squared probe fixes it. |
-| [70X](#from-a-wave-to-a-detector-record) | Screen whether bounded quadrature readings can resolve the scale without assuming moment determinacy, and test stability against rare gains. | Next |
-| [70Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [70X](LocalExchange/samepowers.md) | Can a bounded reading disagree when all polynomial tests agree? | Two lognormal perturbations preserve every polynomial field expectation and give mean cosines of .194 and .631. Rare gains also defeat a finite-precision fourth-moment bound. |
+| [70Y](#from-a-wave-to-a-detector-record) | Screen whether sharp local spectral measurements alone force a common scale law for bounded readings, even with unbounded gains. | Next |
+| [70Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5809,7 +5810,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 70W.** A finite-dimensional cone of local contacts replaces a separate choice of amplitude for each direction.
 
-**Next assignment, 70X.** Screen whether bounded quadrature readings can resolve the scale without assuming moment determinacy, and test stability against rare gains.
+**Decision 1121, 31 December 2026.** [70X](LocalExchange/samepowers.md) Two lognormal perturbations preserve every polynomial field expectation and give mean cosines of .194 and .631. Rare gains also defeat a finite-precision fourth-moment bound. The detector examples use compressed spectral measures. Strong locality of sharp measurements has yet to be imposed.
+
+**Simplicity check after 70X.** A bounded statistic reveals a missing detector assumption more directly than another higher moment.
+
+**Next assignment, 70Y.** Screen whether sharp local spectral measurements alone force a common scale law for bounded readings, even with unbounded gains.
 
 ## Define what light could minimize
 
@@ -8254,6 +8259,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[70V · Why a pair can hide a fluctuating scale](LocalExchange/twovacua.md)** The free-field pairing rule follows with operator locality, local cyclicity and a unique invariant vector. A two-sector example preserves every ordered pair and changes the normalized fourth moment from 3 to 4.6875.
 
 **[70W · One hidden scale for the whole field](LocalExchange/onecenter.md)** With the Maxwell two-point matrix and local cyclicity, central vacuum fluctuations reduce at all polynomial orders to one nonnegative scale. Clustering of one squared probe fixes it.
+
+**[70X · All powers agree but a bounded reading differs](LocalExchange/samepowers.md)** Two lognormal perturbations preserve every polynomial field expectation and give mean cosines of .194 and .631. Rare gains also defeat a finite-precision fourth-moment bound.
 
 ## Decide what survives
 
