@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 64Y.** Screen approximate energy measurements and time discrimination. Bound success using a finite response calibration without assuming diagonal effects.
+**Current assignment — Note 64Z.** Screen uniqueness at maximal phase and date scores. Test which measured effects are forced by saturation and how stable that inference is.
 
 ## Current assessment
 
@@ -128,14 +128,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 64X |
+| Criterion | Assessment after 64Y |
 |---|---|
-| Proof | [64X](LocalExchange/guessdate.md) With eight orthogonal dates and 64 calibrated uniform energy bins, the probability of a correct date is at most .17099 even for an arbitrary time decoder. |
-| Simplicity | Only the number of frequency candidates per reading and their RMS error enter the angular bound. |
-| Measurable distinction | [Design](LocalExchange/guessdate-protocol.md) and [simulations](LocalExchange/guessdate-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [64Y](LocalExchange/datepairs.md) The known phase and path tradeoff can be read with pairs of delayed pulses and an arbitrary second label. A hidden preparation bit can fake a large excess. |
+| Simplicity | Two rank-one projections give the bound. No spectral kernel is needed. |
+| Measurable distinction | [Design](LocalExchange/datepairs-protocol.md) and [simulations](LocalExchange/datepairs-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The result requires the calibrated diagonal label law. The eight date histograms cannot verify it.
+**Current limit.** There are 120 distinct input preparations at eight dates. The second number need not correspond to any transferred energy.
 
 ## Progress
 
@@ -1156,8 +1156,9 @@
 | [64V](LocalExchange/clockloop.md) | Can one randomized mixer comparison expose every departure from a sinusoidal clock? | A weighted difference of two clock histograms gives exactly the part beyond a constant and one beat. The tagged comparison then bounds the bright half. |
 | [64W](LocalExchange/paymentclock.md) | Can a clock report both the time and a sharp payment? | A time marginal that follows every delay can coexist with a diagonal energy record exactly when its conditional laws have one common dominating measure. This excludes any sharp positive component of the recorded action. |
 | [64X](LocalExchange/guessdate.md) | How many dates can a detector tell apart while reporting energy? | With eight orthogonal dates and 64 calibrated uniform energy bins, the probability of a correct date is at most .17099 even for an arbitrary time decoder. |
-| [64Y](#from-a-wave-to-a-detector-record) | Screen approximate energy measurements and time discrimination. Bound success using a finite response calibration without assuming diagonal effects. | Next |
-| [64Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [64Y](LocalExchange/datepairs.md) | Can a finite superposition test replace the entire spectral calibration? | The known phase and path tradeoff can be read with pairs of delayed pulses and an arbitrary second label. A hidden preparation bit can fake a large excess. |
+| [64Z](#from-a-wave-to-a-detector-record) | Screen uniqueness at maximal phase and date scores. Test which measured effects are forced by saturation and how stable that inference is. | Next |
+| [65A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4948,7 +4949,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 64X.** Only the number of frequency candidates per reading and their RMS error enter the angular bound.
 
-**Next assignment, 64Y.** Screen approximate energy measurements and time discrimination. Bound success using a finite response calibration without assuming diagonal effects.
+**Decision 966, 31 December 2026.** [64Y](LocalExchange/datepairs.md) The known phase and path tradeoff can be read with pairs of delayed pulses and an arbitrary second label. A hidden preparation bit can fake a large excess. There are 120 distinct input preparations at eight dates. The second number need not correspond to any transferred energy.
+
+**Simplicity check after 64Y.** Two rank-one projections give the bound. No spectral kernel is needed.
+
+**Next assignment, 64Z.** Screen uniqueness at maximal phase and date scores. Test which measured effects are forced by saturation and how stable that inference is.
 
 ## Define what light could minimize
 
@@ -7083,6 +7088,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[64W · Which energy readings can share a clock?](LocalExchange/paymentclock.md)** A time marginal that follows every delay can coexist with a diagonal energy record exactly when its conditional laws have one common dominating measure. This excludes any sharp positive component of the recorded action.
 
 **[64X · How much timing is left after an energy reading?](LocalExchange/guessdate.md)** With eight orthogonal dates and 64 calibrated uniform energy bins, the probability of a correct date is at most .17099 even for an arbitrary time decoder.
+
+**[64Y · Two dates at a time replace a full spectral calibration](LocalExchange/datepairs.md)** The known phase and path tradeoff can be read with pairs of delayed pulses and an arbitrary second label. A hidden preparation bit can fake a large excess.
 
 ## Decide what survives
 
