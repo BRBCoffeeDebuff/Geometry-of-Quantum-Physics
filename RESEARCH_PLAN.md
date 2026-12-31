@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 70O.** Screen an observable finite set of calibrations that can replace the infinite wavelength limit and quantify uncertainty.
+**Current assignment — Note 70P.** Screen whether a small number of spatial directions can certify all directions without assuming isotropy.
 
 ## Current assessment
 
@@ -189,14 +189,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 70N |
+| Criterion | Assessment after 70O |
 |---|---|
-| Proof | [70N](LocalExchange/fullspeed.md) For an even normalized positive response supported in the signal cone, concentration of all long-wave speed weight at c forces a single frequency magnitude at every wave number. A second moment does not suffice. |
-| Simplicity | A nonnegative interpolation sum replaces a list of analytic dispersion branches. |
-| Measurable distinction | [Design](LocalExchange/fullspeed-protocol.md) and [simulations](LocalExchange/fullspeed-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [70O](LocalExchange/onequarter.md) One exact quarter-period zero determines every visible frequency on that direction under a stationary uniform mode, a local cone and normalized positive weights. An explicit error bound holds uniformly at shorter wavelengths. |
+| Simplicity | One finite reading replaces the long-wave limit and separate branch fits. |
+| Measurable distinction | [Design](LocalExchange/onequarter-protocol.md) and [simulations](LocalExchange/onequarter-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The spectral condition concerns the full visible weight at infinite wavelength and the measured response itself must be local.
+**Current limit.** An oscillating uniform mode can give a false zero. Much longer waves can evade a finite-error guarantee.
 
 ## Progress
 
@@ -1363,8 +1363,9 @@
 | [70L](LocalExchange/jitterwave.md) | Can a bounded random delay give a stable line test? | Continuous timing variation converts a near-maximal finite boundary score into a bound on the spectral weight near a single straight dispersion law. A correction handles continuous radial distributions. |
 | [70M](LocalExchange/causalfront.md) | Does a finite signal front force the light law? | Finite support of one scalar impulse response at arbitrarily short times leaves the Klein–Gordon family. A massive wave has the same front and fails maximal boundary coherence. |
 | [70N](LocalExchange/fullspeed.md) | Can the behavior of very long waves determine every visible frequency? | For an even normalized positive response supported in the signal cone, concentration of all long-wave speed weight at c forces a single frequency magnitude at every wave number. A second moment does not suffice. |
-| [70O](#from-a-wave-to-a-detector-record) | Screen an observable finite set of calibrations that can replace the infinite wavelength limit and quantify uncertainty. | Next |
-| [70P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [70O](LocalExchange/onequarter.md) | Can one quarter-period reading constrain every wavelength? | One exact quarter-period zero determines every visible frequency on that direction under a stationary uniform mode, a local cone and normalized positive weights. An explicit error bound holds uniformly at shorter wavelengths. |
+| [70P](#from-a-wave-to-a-detector-record) | Screen whether a small number of spatial directions can certify all directions without assuming isotropy. | Next |
+| [70Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5760,7 +5761,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 70N.** A nonnegative interpolation sum replaces a list of analytic dispersion branches.
 
-**Next assignment, 70O.** Screen an observable finite set of calibrations that can replace the infinite wavelength limit and quantify uncertainty.
+**Decision 1112, 31 December 2026.** [70O](LocalExchange/onequarter.md) One exact quarter-period zero determines every visible frequency on that direction under a stationary uniform mode, a local cone and normalized positive weights. An explicit error bound holds uniformly at shorter wavelengths. An oscillating uniform mode can give a false zero. Much longer waves can evade a finite-error guarantee.
+
+**Simplicity check after 70O.** One finite reading replaces the long-wave limit and separate branch fits.
+
+**Next assignment, 70P.** Screen whether a small number of spatial directions can certify all directions without assuming isotropy.
 
 ## Define what light could minimize
 
@@ -8187,6 +8192,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[70M · Two waves with the same leading edge](LocalExchange/causalfront.md)** Finite support of one scalar impulse response at arbitrarily short times leaves the Klein–Gordon family. A massive wave has the same front and fails maximal boundary coherence.
 
 **[70N · When long waves fix every visible frequency](LocalExchange/fullspeed.md)** For an even normalized positive response supported in the signal cone, concentration of all long-wave speed weight at c forces a single frequency magnitude at every wave number. A second moment does not suffice.
+
+**[70O · A single quarter turn constrains shorter waves](LocalExchange/onequarter.md)** One exact quarter-period zero determines every visible frequency on that direction under a stationary uniform mode, a local cone and normalized positive weights. An explicit error bound holds uniformly at shorter wavelengths.
 
 ## Decide what survives
 
