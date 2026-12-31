@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 60Q.** Screen what a whole phase scan determines if the source phase wanders, including the cost of detecting higher harmonics.
+**Current assignment — Note 60R.** Screen what lower bound survives with arbitrary coherences between matched occupations, without a common phase law.
 
 ## Current assessment
 
@@ -98,14 +98,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 60P |
+| Criterion | Assessment after 60Q |
 |---|---|
-| Proof | [60P](LocalExchange/paired.md) Balanced aligned analyzers maximize the distinction between coherent pairs and their complete occupation dephasing for one on/off counter per side. Two clicks change from 2.45% to 4.61% in the design. |
-| Simplicity | A single conjugate overlap controls all four cells. Relative phase calibration is still required. |
-| Measurable distinction | [Design](LocalExchange/paired-protocol.md) and [simulations](LocalExchange/paired-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [60Q](LocalExchange/fading.md) An exact phase scan recovers the drift law and twirled negativity for calibrated equal squeezed pairs. The best uniform error exponent is the ratio of logarithms of two radii. |
+| Simplicity | The same circular modes describe the source and the fringe. The counter attenuates them more strongly than the source does. |
+| Measurable distinction | [Design](LocalExchange/fading-protocol.md) and [simulations](LocalExchange/fading-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A fringe excludes one matched alternative. It cannot identify an arbitrary source.
+**Current limit.** Arbitrary total-dependent coherences need not follow this law. Even a noiseless finite phase grid can miss a signal.
 
 ## Progress
 
@@ -1014,8 +1014,9 @@
 | [60N](LocalExchange/continuous.md) | Can a wave with continuously variable energy pass the same calibration test? | Circular Gaussian waves give exactly the same calibration constants and optimal settings as thermal bosonic modes. Even unconditional counting can coincide. |
 | [60O](LocalExchange/idler.md) | Which extra record distinguishes two preparations with identical signal light? | An earlier reference distinguishes two sources with identical signal states in a standard counting test. A separable number mixture also passes, and an electronic veto can fake the violation. |
 | [60P](LocalExchange/paired.md) | How much of a pair phase can two yes/no counters see? | Balanced aligned analyzers maximize the distinction between coherent pairs and their complete occupation dephasing for one on/off counter per side. Two clicks change from 2.45% to 4.61% in the design. |
-| [60Q](#from-a-wave-to-a-detector-record) | Screen what a whole phase scan determines if the source phase wanders, including the cost of detecting higher harmonics. | Next |
-| [60R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [60Q](LocalExchange/fading.md) | How well can a phase scan measure coherence when the phase drifts? | An exact phase scan recovers the drift law and twirled negativity for calibrated equal squeezed pairs. The best uniform error exponent is the ratio of logarithms of two radii. |
+| [60R](#from-a-wave-to-a-detector-record) | Screen what lower bound survives with arbitrary coherences between matched occupations, without a common phase law. | Next |
+| [60S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4343,7 +4344,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 60P.** A single conjugate overlap controls all four cells. Relative phase calibration is still required.
 
-**Next assignment, 60Q.** Screen what a whole phase scan determines if the source phase wanders, including the cost of detecting higher harmonics.
+**Decision 854, 31 December 2026.** [60Q](LocalExchange/fading.md) An exact phase scan recovers the drift law and twirled negativity for calibrated equal squeezed pairs. The best uniform error exponent is the ratio of logarithms of two radii. Arbitrary total-dependent coherences need not follow this law. Even a noiseless finite phase grid can miss a signal.
+
+**Simplicity check after 60Q.** The same circular modes describe the source and the fringe. The counter attenuates them more strongly than the source does.
+
+**Next assignment, 60R.** Screen what lower bound survives with arbitrary coherences between matched occupations, without a common phase law.
 
 ## Define what light could minimize
 
@@ -6254,6 +6259,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[60O · Identical signal light can hide a different preparation](LocalExchange/idler.md)** An earlier reference distinguishes two sources with identical signal states in a standard counting test. A separable number mixture also passes, and an electronic veto can fake the violation.
 
 **[60P · The best pair of directions](LocalExchange/paired.md)** Balanced aligned analyzers maximize the distinction between coherent pairs and their complete occupation dephasing for one on/off counter per side. Two clicks change from 2.45% to 4.61% in the design.
+
+**[60Q · Two radii and a disappearing fringe](LocalExchange/fading.md)** An exact phase scan recovers the drift law and twirled negativity for calibrated equal squeezed pairs. The best uniform error exponent is the ratio of logarithms of two radii.
 
 ## Decide what survives
 

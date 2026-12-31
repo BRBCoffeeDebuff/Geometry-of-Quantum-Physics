@@ -8,9 +8,9 @@ Notes 60A–60G start from an empty receiver and a calibrated maximum step. Note
 
 **[Short guide · Does the quickest wave always pay the same amount?](what-a-contact-fixes.md)**
 
-[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md)
+[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md)
 
-**Next assignment 60Q** · Screen what a whole phase scan determines if the source phase wanders, including the cost of detecting higher harmonics.
+**Next assignment 60R** · Screen what lower bound survives with arbitrary coherences between matched occupations, without a common phase law.
 
 ## Replay
 
@@ -21,7 +21,7 @@ python3 -m pip install -r LocalExchange/requirements.txt
 python3 -B LocalExchange/verify.py
 ~~~
 
-The [checker](verify.py) copies the programs into temporary storage and compares 34 tables and 16 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
+The [checker](verify.py) copies the programs into temporary storage and compares 36 tables and 17 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
 
 Each note gives its own design and prior search, code, data, controls, tolerances and decision. The scripts share only the output conventions in [common.py](common.py). Time evolutions use the stated inverse angular frequency. In the later studies the meter reading is calibrated independently from the time generator. Grid points are deterministic. The hypotheses concern unitary models and assume the Born readout. Statistical rules below are alternative, individually specified experiments. Choose the test before collecting data. If running several for a single claim, divide the desired family error by the number of tests and recalculate the stated sample sizes. Include missing records in the worst direction. Calibration failures require a separate error allocation.
 
@@ -186,3 +186,13 @@ A single conjugate overlap controls all four cells. Relative phase calibration i
 [Source 4468397c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4468397c76709919372893b78f5a10abd37e5303) · [Protocol 75a445a7](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/75a445a7c3e5dfba01469a35f31008dcba6de122) · [Prior work and test design](paired-protocol.md) · [Program](paired.py) · [Data](paired-data.csv) · [Controls](paired-tests.csv) · [Replay](README.md#replay)
 
 Next step at this checkpoint — Screen what a whole phase scan determines if the source phase wanders, including the cost of detecting higher harmonics.
+
+### [60Q · Two radii and a disappearing fringe](fading.md)
+
+How well can a phase scan measure coherence when the phase drifts? An exact phase scan recovers the drift law and twirled negativity for calibrated equal squeezed pairs. The best uniform error exponent is the ratio of logarithms of two radii.
+
+The same circular modes describe the source and the fringe. The counter attenuates them more strongly than the source does. Arbitrary total-dependent coherences need not follow this law. Even a noiseless finite phase grid can miss a signal.
+
+[Source f19fecee](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f19fecee81f6558c5acf393fd4ff2d121aecd32d) · [Protocol ffacb6ea](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ffacb6ea7e176090824d3dc67bd48ca25b93d606) · [Prior work and test design](fading-protocol.md) · [Program](fading.py) · [Data](fading-data.csv) · [Checks](fading-tests.csv) · [Replay](README.md#replay)
+
+Next step at this checkpoint — Screen what lower bound survives with arbitrary coherences between matched occupations, without a common phase law.
