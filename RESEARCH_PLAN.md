@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 65D.** Screen the mean waiting time of causal clocks. Can a rare very long delay beat the sharp cost of a fixed deadline at the same average storage?
+**Current assignment — Note 65E.** Screen an energy-conserving model of the two prepared bands in 64W. Bound the beat from independently measured deposits on those trials and include the energy and timing reference of the receiver.
 
 ## Current assessment
 
@@ -146,14 +146,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 65C |
+| Criterion | Assessment after 65D |
 |---|---|
-| Proof | [65C](LocalExchange/dialdeadline.md) A four-position clock needs a maximum added delay of at least 26 slots to reach a combined score of 1.49. A forward optical network attains the bound. |
-| Simplicity | One matrix gives the deadline, the best score and the splitter settings. |
-| Measurable distinction | [Design](LocalExchange/dialdeadline-protocol.md) and [simulations](LocalExchange/dialdeadline-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [65D](LocalExchange/dialmean.md) For a four-position dial the sharp large-mean score loss is about 1.578 divided by mean delay squared in slots. A capped test keeps late reports. |
+| Simplicity | A periodic weight and the known Airy profile price an arbitrary causal delay distribution. A single matrix still gives the finite design. |
+| Measurable distinction | [Design](LocalExchange/dialmean-protocol.md) and [simulations](LocalExchange/dialmean-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The slots are orthogonal modes. A mixer port reports phase and needs an independent calibration to indicate energy.
+**Current limit.** The cap controls sampling uncertainty but does not measure the full mean. The angle reports interference and supplies no independent energy receipt.
 
 ## Progress
 
@@ -1179,8 +1179,9 @@
 | [65A](LocalExchange/cycledate.md) | What does it cost to identify the visit to the same dial position? | For four positions, reading the visit perfectly costs .13335 in the sum of the two window scores. The two-path estimate gives only .0625. |
 | [65B](LocalExchange/dialwidth.md) | How wide must a translating clock become near the optimal dial score? | A four-position dial approaching its best phase and date score has a sharp asymptotic cost of 5/24 for timestamp variance times score loss in slot units. |
 | [65C](LocalExchange/dialdeadline.md) | How long must a causal clock wait? | A four-position clock needs a maximum added delay of at least 26 slots to reach a combined score of 1.49. A forward optical network attains the bound. |
-| [65D](#from-a-wave-to-a-detector-record) | Screen the mean waiting time of causal clocks. Can a rare very long delay beat the sharp cost of a fixed deadline at the same average storage? | Next |
-| [65E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [65D](LocalExchange/dialmean.md) | Can a few very late reports buy a better clock? | For a four-position dial the sharp large-mean score loss is about 1.578 divided by mean delay squared in slots. A capped test keeps late reports. |
+| [65E](#from-a-wave-to-a-detector-record) | Screen an energy-conserving model of the two prepared bands in 64W. Bound the beat from independently measured deposits on those trials and include the energy and timing reference of the receiver. | Next |
+| [65F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4992,7 +4993,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 65C.** One matrix gives the deadline, the best score and the splitter settings.
 
-**Next assignment, 65D.** Screen the mean waiting time of causal clocks. Can a rare very long delay beat the sharp cost of a fixed deadline at the same average storage?
+**Decision 971, 31 December 2026.** [65D](LocalExchange/dialmean.md) For a four-position dial the sharp large-mean score loss is about 1.578 divided by mean delay squared in slots. A capped test keeps late reports. The cap controls sampling uncertainty but does not measure the full mean. The angle reports interference and supplies no independent energy receipt.
+
+**Simplicity check after 65D.** A periodic weight and the known Airy profile price an arbitrary causal delay distribution. A single matrix still gives the finite design.
+
+**Next assignment, 65E.** Screen an energy-conserving model of the two prepared bands in 64W. Bound the beat from independently measured deposits on those trials and include the energy and timing reference of the receiver.
 
 ## Define what light could minimize
 
@@ -7137,6 +7142,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[65B · The price of a dial in actual timestamp spread](LocalExchange/dialwidth.md)** A four-position dial approaching its best phase and date score has a sharp asymptotic cost of 5/24 for timestamp variance times score loss in slot units.
 
 **[65C · How long must the longest path be?](LocalExchange/dialdeadline.md)** A four-position clock needs a maximum added delay of at least 26 slots to reach a combined score of 1.49. A forward optical network attains the bound.
+
+**[65D · What if only the average wait matters?](LocalExchange/dialmean.md)** For a four-position dial the sharp large-mean score loss is about 1.578 divided by mean delay squared in slots. A capped test keeps late reports.
 
 ## Decide what survives
 
