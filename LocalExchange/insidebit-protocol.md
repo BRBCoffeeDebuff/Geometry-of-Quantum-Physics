@@ -15,6 +15,10 @@ Compare the original equilibrium table $q=.5,e=.125,z=5/64,w=1/32$ using the [65
 
 Check raw transition rates, a tilted generator for change counts, survival by stopping the process on its first display change and independent stochastic paths including repeated switches. Refine the derivative increment and sampling separately. Target deterministic discrepancies below $10^{-7}$. Use 100,000 independent blocks per estimated probability, .006 combined bias and seed 65026. Set an early rejection threshold from the proof before generating simulations. Distinguish exclusion of a stationary rate model from a lower bound on heat.
 
+## Fixed comparison after the proof and before simulation
+
+Set $g(x)=(1-x^{1/4})/(1-x)$, $u=1/8$, $\beta=g'(u)$ and $\alpha=g(u)-(1+u)\beta$. Use independent estimates of endpoint change at a quarter, one and two intervals. Reject homogeneous continuous reversible rates for $\alpha\widehat D_1+\beta\widehat D_2-\widehat D_{1/4}>.025$. Give invalid launches the unfavorable binary value in each group and log them. Use no scans or path counts in the primary decision.
+
 ## Search log
 
 ~~~text
