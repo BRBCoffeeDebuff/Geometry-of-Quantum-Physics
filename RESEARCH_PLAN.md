@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 62Y.** Screen whether one projection in a moving frame gives the sharp worst-case signal and a shorter proof of the disk threshold. Compare times by guaranteed separation rather than phase alone.
+**Current assignment — Note 62Z.** Screen whether a second input direction hidden from the interaction extends the identifiable time. Compare transfer of both transverse components and attempt to make the entire bit channels identical.
 
 ## Current assessment
 
@@ -114,14 +114,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 62X |
+| Criterion | Assessment after 62Y |
 |---|---|
-| Proof | [62X](LocalExchange/meridian.md) A shortest path to a direction gives the exact first ambiguity time for one prepared bit and a final read. For the example it is 2π/17 in the chosen units. |
-| Simplicity | Two reflected paths reduce an unknown quantum environment to a disk and two explicitly rotating fields. |
-| Measurable distinction | [Design](LocalExchange/meridian-protocol.md) and [simulations](LocalExchange/meridian-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [62Y](LocalExchange/frame.md) For a fixed input the largest guaranteed final probability difference has a closed form. The optimal wait is half the first positive ambiguity time. |
+| Simplicity | A moving measurement axis gives both the lower bound and a pair of physical drives attaining it, with no bath reconstruction. |
+| Measurable distinction | [Design](LocalExchange/frame-protocol.md) and [simulations](LocalExchange/frame-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The two hypotheses permit different disturbances. A known common disturbance, intermediate readouts and changed preparations are different experiments.
+**Current limit.** The least favorable drives are allowed to differ between frequency hypotheses. The test uses one known input and the bit alone.
 
 ## Progress
 
@@ -1090,8 +1090,9 @@
 | [62V](LocalExchange/axis.md) | Can the bit reveal an unknown interaction direction as well as its gap? | Cancel the integrated turning contributions across experiments to identify a shared interaction direction and the gap. One duration can admit another frequency. |
 | [62W](LocalExchange/disk.md) | How far can a hidden interaction move the two visible spin components? | Even with unknown quantum modes, transverse perturbations have the same projected speed limit as a controlled single spin. A short wait separates two gap frequencies with a single final direction. |
 | [62X](LocalExchange/meridian.md) | When can two different detector frequencies give the same final spin? | A shortest path to a direction gives the exact first ambiguity time for one prepared bit and a final read. For the example it is 2π/17 in the chosen units. |
-| [62Y](#from-a-wave-to-a-detector-record) | Screen whether one projection in a moving frame gives the sharp worst-case signal and a shorter proof of the disk threshold. Compare times by guaranteed separation rather than phase alone. | Next |
-| [62Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [62Y](LocalExchange/frame.md) | Which single end reading gives the largest guaranteed separation? | For a fixed input the largest guaranteed final probability difference has a closed form. The optimal wait is half the first positive ambiguity time. |
+| [62Z](#from-a-wave-to-a-detector-record) | Screen whether a second input direction hidden from the interaction extends the identifiable time. Compare transfer of both transverse components and attempt to make the entire bit channels identical. | Next |
+| [62[ onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4667,7 +4668,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 62X.** Two reflected paths reduce an unknown quantum environment to a disk and two explicitly rotating fields.
 
-**Next assignment, 62Y.** Screen whether one projection in a moving frame gives the sharp worst-case signal and a shorter proof of the disk threshold. Compare times by guaranteed separation rather than phase alone.
+**Decision 914, 31 December 2026.** [62Y](LocalExchange/frame.md) For a fixed input the largest guaranteed final probability difference has a closed form. The optimal wait is half the first positive ambiguity time. The least favorable drives are allowed to differ between frequency hypotheses. The test uses one known input and the bit alone.
+
+**Simplicity check after 62Y.** A moving measurement axis gives both the lower bound and a pair of physical drives attaining it, with no bath reconstruction.
+
+**Next assignment, 62Z.** Screen whether a second input direction hidden from the interaction extends the identifiable time. Compare transfer of both transverse components and attempt to make the entire bit channels identical.
 
 ## Define what light could minimize
 
@@ -6698,6 +6703,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[62W · A disk bounds hidden disturbances of a detector](LocalExchange/disk.md)** Even with unknown quantum modes, transverse perturbations have the same projected speed limit as a controlled single spin. A short wait separates two gap frequencies with a single final direction.
 
 **[62X · The first time two different gaps can look identical](LocalExchange/meridian.md)** A shortest path to a direction gives the exact first ambiguity time for one prepared bit and a final read. For the example it is 2π/17 in the chosen units.
+
+**[62Y · A right triangle gives the best waiting time](LocalExchange/frame.md)** For a fixed input the largest guaranteed final probability difference has a closed form. The optimal wait is half the first positive ambiguity time.
 
 ## Decide what survives
 
