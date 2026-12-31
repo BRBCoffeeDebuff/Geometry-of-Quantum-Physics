@@ -10,9 +10,9 @@ Notes 60A–60G start from an empty receiver and a calibrated maximum step. Note
 
 **[Short guide · Does the quickest wave always pay the same amount?](what-a-contact-fixes.md)**
 
-[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md) · [60X](filters.md) · [60Y](angles-filter.md) · [60Z](profiles.md)
+[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md) · [60X](filters.md) · [60Y](angles-filter.md) · [60Z](profiles.md) · [61A](shutters.md)
 
-**Next assignment 61A** · Screen whether a finite collection of selective shutters can exclude the entire class of monotone temporal receivers when their resolution is unknown.
+**Next assignment 61B** · Screen a quantitative lower bound on polarization movement in time for arbitrary monotone profile receivers that violate the dimming inequality.
 
 ## Replay
 
@@ -23,7 +23,7 @@ python3 -m pip install -r LocalExchange/requirements.txt
 python3 -B LocalExchange/verify.py
 ~~~
 
-The [checker](verify.py) copies the programs into temporary storage and compares 55 tables and 26 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
+The [checker](verify.py) copies the programs into temporary storage and compares 58 tables and 27 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
 
 Each note gives its own design and prior search, code, data, controls, tolerances and decision. The scripts share only the output conventions in [common.py](common.py). Time evolutions use the stated inverse angular frequency. In the later studies the meter reading is calibrated independently from the time generator. Grid points are deterministic. The hypotheses concern unitary models and assume the Born readout. Statistical rules below are alternative, individually specified experiments. Choose the test before collecting data. If running several for a single claim, divide the desired family error by the number of tests and recalculate the stated sample sizes. Include missing records in the worst direction. Calibration failures require a separate error allocation.
 
@@ -288,3 +288,13 @@ Convexity extends the geometric proof without discretizing the wave. The alterna
 [Source 71b1118f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/71b1118fcc42a41fda273686bf7210be4f5c0c72) · [Protocol 29b184b8](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/29b184b89429a1b948c36eb0146fe6c762244355) · [Prior work and test design](profiles-protocol.md) · [Program](profiles.py) · [Data](profiles-data.csv) · [Checks](profiles-tests.csv) · [Replay](README.md#replay)
 
 Next step at this checkpoint — Screen whether a finite collection of selective shutters can exclude the entire class of monotone temporal receivers when their resolution is unknown.
+
+### [61A · Why another shutter can fail](shutters.md)
+
+Can a finite library of temporal shutters certify that the receiver integrates each pulse? Any prescribed finite span of scalar shutters admits an exact classical imitation within the twelve-setting comparison. Equal division costs at most twice the span dimension in cuts per laboratory.
+
+The standard bucket prediction uses one temporal integral. The imitation adds a synchronized partition and three integrals without any gain in predictive reach. The construction allows polarization jumps and arbitrarily fine resolution. It has no universal exact partition for all measurable shutters.
+
+[Source c404659a](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c404659a707046d19620e94d9834f66b1450b3b2) · [Protocol 20d27ba2](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/20d27ba2c4ca821dfa555ea79dbfc9c429c0dba6) · [Prior work and test design](shutters-protocol.md) · [Program](shutters.py) · [Data](shutters-data.csv) · [Tests](shutters-tests.csv) · [Cuts](shutters-cuts.csv) · [Replay](README.md#replay)
+
+Next step at this checkpoint — Screen a quantitative lower bound on polarization movement in time for arbitrary monotone profile receivers that violate the dimming inequality.
