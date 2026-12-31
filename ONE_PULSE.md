@@ -2925,6 +2925,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Four preparations tell us what an empty input must produce](OpticalStates/seenblank.md) · Absolute strengths from four vacuum and one-photon superpositions give a sharp blank photon floor at just the collected outputs, even for a nonlinear device. An exactly dark blank forces the two mean responses to be quarter-turns.
 
+## 658. Four phase settings and one quiet output
+
+[Four phase settings and one quiet output](OpticalStates/darkcarry.md) · A bound on mean blank photons and a phase response imply sharp delivery and entanglement guarantees. Rare bright outputs defeat replacing the mean by a nonempty fraction.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
