@@ -3041,6 +3041,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Where a false click enters](OpticalStates/softinterval.md) · As the background falls, the least local overlap cost grows logarithmically. Two random endpoints attain the leading coefficient. Independent false clicks added afterward cannot smooth the earlier record.
 
+## 687. One sphere for every binary choice
+
+[One sphere for every binary choice](OpticalStates/spherepair.md) · A single cosine distribution on a hemisphere matches the best quantum decision for any two pure inputs at all prior odds. Its sharp overlap has the same logarithmic cost as ideal cancellation.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

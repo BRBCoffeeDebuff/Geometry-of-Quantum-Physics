@@ -576,7 +576,8 @@ def main():
                        "movecost.py", "movecost_plot.py",
                        "twonulls.py", "twonulls_plot.py",
                        "nearzeros.py", "nearzeros_plot.py",
-                       "softinterval.py", "softinterval_plot.py"):
+                       "softinterval.py", "softinterval_plot.py",
+                       "spherepair.py", "spherepair_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

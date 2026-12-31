@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 57H.** Screen whether the known hemisphere model of a two-state quantum system also minimizes the statistical distance for every pair of pure inputs at once. Compare its local cost with optical nulling and check whether larger measurement menus break it.
+**Current assignment — Note 57I.** Screen the three-output trine analyzer for this same record. Seek a finite set of inputs that can refute even an arbitrary stochastic three-way reader and determine the sharp visibility threshold.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 57G](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 57H](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Can we record a light pulse before choosing what to cancel?](OpticalStates/what-darkness-costs.md) Two late choices test a common classical record. A random interval fits every ideal cancellation and shows how its geometry differs from the wave’s. [Replay Notes 56Y–57G](OpticalStates/README.md#replay).
 
@@ -74,14 +74,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 57G |
+| Criterion | Assessment after 57H |
 |---|---|
-| Proof | [Derivation](OpticalStates/softinterval-proof.md) and boundary of validity. |
-| Simplicity | The same coverage follows by multiplying two survival probabilities. The endpoint distribution is chosen to reproduce the law. |
-| Measurable distinction | [Tests](OpticalStates/softinterval-check.md) and [results](OpticalStates/softinterval-data.csv). |
+| Proof | [Derivation](OpticalStates/spherepair-proof.md) and boundary of validity. |
+| Simplicity | The optimal decision at every prior is another great circle. A weighted pair calculation replaces an optimization over all possible records. |
+| Measurable distinction | [Tests](OpticalStates/spherepair-check.md) and [results](OpticalStates/spherepair-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The model has unbounded signed endpoints with infinite second moment. No readout of the specified rates can decide where the noise enters.
+**Current limit.** All binary rates agree with quantum mechanics. A physical calibration of action and a detector mechanism remain absent.
 
 ## Progress
 
@@ -903,8 +903,9 @@
 | [57E](OpticalStates/twonulls.md) | Can a classical record preserve wave overlap for two later cancellation choices? | At the design point the wave overlap is 0.607. Either test alone permits 0.702, while a common classical record permits at most 0.513. |
 | [57F](OpticalStates/nearzeros.md) | Could any smooth classical record answer every late cancellation with perfect darkness? | Exact ideal darkness forces a logarithmically divergent cost relative to squared input distance. Two random endpoints match the leading cost and all the click rates. |
 | [57G](OpticalStates/softinterval.md) | How smoothly can one classical record reproduce all late cancellations at small positive background? | As the background falls, the least local overlap cost grows logarithmically. Two random endpoints attain the leading coefficient. Independent false clicks added afterward cannot smooth the earlier record. |
-| [57H](#from-a-wave-to-a-detector-record) | Can one sphere give the least distinguishable classical record for every pair of light paths? | Next |
-| [57I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [57H](OpticalStates/spherepair.md) | Can the same hemisphere achieve the largest common overlap for every pure two-path pair? | A single cosine distribution on a hemisphere matches the best quantum decision for any two pure inputs at all prior odds. Its sharp overlap has the same logarithmic cost as ideal cancellation. |
+| [57I](#from-a-wave-to-a-detector-record) | Can the same classical direction answer a single three-way question? | Next |
+| [57J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3872,7 +3873,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 57G.** The same coverage follows by multiplying two survival probabilities. The endpoint distribution is chosen to reproduce the law.
 
-**Next assignment, 57H.** Screen whether the known hemisphere model of a two-state quantum system also minimizes the statistical distance for every pair of pure inputs at once. Compare its local cost with optical nulling and check whether larger measurement menus break it.
+**Seven hundred and sixty-seventh decision, 31 December 2026.** [57H](OpticalStates/spherepair.md) extends the known equal-prior calculation to the weighted testing curve and computes the simultaneous pairwise affinity optimum.
+
+**Simplicity check after 57H.** The optimal decision at every prior is another great circle. A weighted pair calculation replaces an optimization over all possible records.
+
+**Next assignment, 57I.** Screen the three-output trine analyzer for this same record. Seek a finite set of inputs that can refute even an arbitrary stochastic three-way reader and determine the sharp visibility threshold.
 
 ## Define what light could minimize
 
@@ -5609,6 +5614,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[57F · The price of a perfect dark setting](OpticalStates/nearzeros.md)** Exact ideal darkness forces a logarithmically divergent cost relative to squared input distance. Two random endpoints match the leading cost and all the click rates.
 
 **[57G · Where a false click enters](OpticalStates/softinterval.md)** As the background falls, the least local overlap cost grows logarithmically. Two random endpoints attain the leading coefficient. Independent false clicks added afterward cannot smooth the earlier record.
+
+**[57H · One sphere for every binary choice](OpticalStates/spherepair.md)** A single cosine distribution on a hemisphere matches the best quantum decision for any two pure inputs at all prior odds. Its sharp overlap has the same logarithmic cost as ideal cancellation.
 
 ## Decide what survives
 
