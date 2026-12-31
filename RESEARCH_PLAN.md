@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 63P.** Screen whether positive frequency makes the extra phase setting unnecessary and quantify what a finite delay scan would miss.
+**Current assignment — Note 63Q.** Screen whether minimizing waveform distance over unknown time translations predicts the accessible information, keeping both power spectra identical.
 
 ## Current assessment
 
@@ -118,14 +118,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 63O |
+| Criterion | Assessment after 63P |
 |---|---|
-| Proof | [63O](LocalExchange/coherence.md) Independent delay scans and relative arrivals separate exactly the states distinguishable by any invariant receiver. Connected coherence differences suffice for three-copy recovery. A filled power spectrum alone permits arbitrarily long ambiguities. |
-| Simplicity | A single phase function on the nonzero coherence differences summarizes what a missing launch clock hides. |
-| Measurable distinction | [Design](LocalExchange/coherence-protocol.md) and [simulations](LocalExchange/coherence-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [63P](LocalExchange/quadrature.md) One real delay scan per channel suffices at positive frequencies. Finite scans can be arbitrarily insensitive, or exactly blind without an upper cutoff. |
+| Simplicity | Frequency sign recovers the missing quadrature, provided delays act on the optical carrier. |
+| Measurable distinction | [Design](LocalExchange/quadrature-protocol.md) and [simulations](LocalExchange/quadrature-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Completeness concerns an entire table of probabilities. It gives no guarantee of a fast single-shot measurement or stable inversion.
+**Current limit.** An entire ideal scan and a finite precision instrument have different capabilities. No rule for elementary detector payments follows.
 
 ## Progress
 
@@ -1111,8 +1111,9 @@
 | [63M](LocalExchange/third.md) | Do three copies suffice for a mixed boundary pulse without a launch clock? | Three matched preparations suffice for tomography of an arbitrary compact scalar one-excitation density operator up to translation. Two fail in general, even with unrestricted invariant measurements. |
 | [63N](LocalExchange/twobands.md) | Can a fixed number of returns recover the phase of two separated frequency bands? | With two equal flat bands the first copy count exposing a relative sign exceeds the separation in band widths by the smallest possible positive amount. No fixed number works universally, even for pure positive-frequency pulses. |
 | [63O](LocalExchange/coherence.md) | Do relative timestamps and passive delays exhaust the information in every measurement without a clock? | Independent delay scans and relative arrivals separate exactly the states distinguishable by any invariant receiver. Connected coherence differences suffice for three-copy recovery. A filled power spectrum alone permits arbitrarily long ambiguities. |
-| [63P](#from-a-wave-to-a-detector-record) | Screen whether positive frequency makes the extra phase setting unnecessary and quantify what a finite delay scan would miss. | Next |
-| [63Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [63P](LocalExchange/quadrature.md) | Can positive frequency replace the second phase plate, and at what delay cost? | One real delay scan per channel suffices at positive frequencies. Finite scans can be arbitrarily insensitive, or exactly blind without an upper cutoff. |
+| [63Q](#from-a-wave-to-a-detector-record) | Screen whether minimizing waveform distance over unknown time translations predicts the accessible information, keeping both power spectra identical. | Next |
+| [63R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4758,7 +4759,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 63O.** A single phase function on the nonzero coherence differences summarizes what a missing launch clock hides.
 
-**Next assignment, 63P.** Screen whether positive frequency makes the extra phase setting unnecessary and quantify what a finite delay scan would miss.
+**Decision 931, 31 December 2026.** [63P](LocalExchange/quadrature.md) One real delay scan per channel suffices at positive frequencies. Finite scans can be arbitrarily insensitive, or exactly blind without an upper cutoff. An entire ideal scan and a finite precision instrument have different capabilities. No rule for elementary detector payments follows.
+
+**Simplicity check after 63P.** Frequency sign recovers the missing quadrature, provided delays act on the optical carrier.
+
+**Next assignment, 63Q.** Screen whether minimizing waveform distance over unknown time translations predicts the accessible information, keeping both power spectra identical.
 
 ## Define what light could minimize
 
@@ -6823,6 +6828,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[63N · When two bands first reveal a phase](LocalExchange/twobands.md)** With two equal flat bands the first copy count exposing a relative sign exceeds the separation in band widths by the smallest possible positive amount. No fixed number works universally, even for pure positive-frequency pulses.
 
 **[63O · Which frequencies stay coherent?](LocalExchange/coherence.md)** Independent delay scans and relative arrivals separate exactly the states distinguishable by any invariant receiver. Connected coherence differences suffice for three-copy recovery. A filled power spectrum alone permits arbitrarily long ambiguities.
+
+**[63P · One phase setting and the cost of a short scan](LocalExchange/quadrature.md)** One real delay scan per channel suffices at positive frequencies. Finite scans can be arbitrarily insensitive, or exactly blind without an upper cutoff.
 
 ## Decide what survives
 
