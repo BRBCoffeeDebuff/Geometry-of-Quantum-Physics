@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · Can the geometry of a wave tell us when it arrives?](what-a-boundary-predicts.md)**
+**[New guide · What do two copies of a record prove?](what-two-records-prove.md)**
+
+Notes 65P–65T separate readable information from reversibility and test the energy supply. [Disagreement](separatereaders.md) · [Invisible phase](hiddenphase.md) · [Payment](paidcopies.md) · [Joint table](supplytable.md) · [Direct exchange](oneexchange.md)
+
+**[Previous guide · Can the geometry of a wave tell us when it arrives?](what-a-boundary-predicts.md)**
 
 Notes 65K–65O connect the energy left outside a store with timing, and test the fastest causal response. [One counter](balanceprobe.md) · [Time and energy](timeleft.md) · [The harmonic surface](thresholdlag.md) · [A second pulse](otherpulse.md) · [Change the analyzer](whichbasis.md)
 
@@ -75,6 +79,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 65U** · Screen whether equal phase geometry, equal record accuracy and equal mean energy paid imply the same retention time. Compare a reversible memory with a thermal memory and identify an independent delayed test.
 
 ## Replay
+
+**31 December 2026 check through 65T.** From the [65O checkpoint](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/83010828a8a8bf86583caa06f0e4099e71fb5e78) through [65T](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/437995b712812bdde56c8de88f0c6bd36f3dbcc3), five studies added 17 tables and five figures. The full isolated run through 65S reproduced 467 tables and 149 figures byte for byte. A separate run of the same checker with the final 65T program and common utilities reproduced its four tables and one figure. The [guide and combined error budget](what-two-records-prove.md) compare the five designs. All trials are simulated.
 
 **31 December 2026 check through 65O.** From the [65J checkpoint](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/eb4d4b1a5dafab7bf64506b5c7827d9d97d065d3) through [65O](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1b80a52d594068e3df59e076254ba7311d9825f7), five programs added 18 tables and five figures. The isolated replay through 65N reproduced all 451 tables and 144 figures byte for byte. A second run of the same checker on 65O reproduced its three tables and one figure. The [guide and error budget](what-a-boundary-predicts.md) compare the five proposals. The time and energy product and the linear wave sorter use different assumptions. All data are simulated.
 

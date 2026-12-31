@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[What do two copies of a record prove?](LocalExchange/what-two-records-prove.md) Two memories can agree on every direct test and differ in how much interference we can restore. A joint energy reading and one exchange pulse test a hidden phase relation. [Proofs and replay](LocalExchange/README.md).
+
 [Can the geometry of a wave tell us when it arrives?](LocalExchange/what-a-boundary-predicts.md) Two arrows bound the early part of a flash. One timing measurement can predict a second pulse. A change of analyzer breaks the proposed fastest rule. [Proofs and replay](LocalExchange/README.md).
 
 [What does a clock spend when it reads light?](LocalExchange/what-the-clock-spends.md) A clock loses its starting phase while it can still compare neighboring pulses. Two receivers can make identical comparisons and store different energies. [Proofs and replay](LocalExchange/README.md).
