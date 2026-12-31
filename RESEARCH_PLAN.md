@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 67I.** Screen what meter range is needed to cover a simultaneous payment and refill, then retest with the original failure case.
+**Current assignment — Note 67J.** Screen whether genuine bright-port payments and a known mean source energy can replace a lower response bound on the mixer monitors.
 
 ## Current assessment
 
@@ -164,14 +164,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 67H |
+| Criterion | Assessment after 67I |
 |---|---|
-| Proof | [67H](LocalExchange/equalfeed.md) With a half-unit reserve, perfect cancellation is compatible with independent reports up to 68.75% over sixteen gates and two thirds in the long run. |
-| Simplicity | Half a unit per sole mark plus half for the next mark at the same lamp gives the exact common bill when each store holds half a unit. |
-| Measurable distinction | [Design](LocalExchange/equalfeed-protocol.md) and [simulations](LocalExchange/equalfeed-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [67I](LocalExchange/refillcap.md) A bright range of three units covers a half-unit store for this inequality. A two-unit range can miss a refill. |
+| Simplicity | One incoming gate can pay one mark and fill the whole store. |
+| Measurable distinction | [Design](LocalExchange/refillcap-protocol.md) and [simulations](LocalExchange/refillcap-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Withdraw the clipped test. A middle pulse can both fund a mark and fill the store, and the proposed meter misses that extra energy.
+**Current limit.** A nominal 95% counting efficiency does not guarantee the uniform meter response. Ordinary clipped Poisson counts can miss that bound.
 
 ## Progress
 
@@ -1254,8 +1254,9 @@
 | [67F](LocalExchange/twodark.md) | Can two full marks be paid while the other output of a recombiner stays dark? | At the example repeat rate a unit split wave needs a dark flag on at least 2.38% of mixer trials. The noisy photon calculation gives 0.55%. |
 | [67G](LocalExchange/bothlight.md) | Can both mixer energies replace exact unit inputs in the two-gate payment test? | With half-unit stores and unit mean energy, perfect cancellation can fund independent symmetric two-gate reports up to 82.84% efficiency. Above that it fails. |
 | [67H](LocalExchange/equalfeed.md) | How often can equal waves pay a whole sequence, and can one surprise probe test the bill? | With a half-unit reserve, perfect cancellation is compatible with independent reports up to 68.75% over sixteen gates and two thirds in the long run. |
-| [67I](#from-a-wave-to-a-detector-record) | Screen what meter range is needed to cover a simultaneous payment and refill, then retest with the original failure case. | Next |
-| [67J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [67I](LocalExchange/refillcap.md) | What meter range covers a mark and the refill it can hide? | A bright range of three units covers a half-unit store for this inequality. A two-unit range can miss a refill. |
+| [67J](#from-a-wave-to-a-detector-record) | Screen whether genuine bright-port payments and a known mean source energy can replace a lower response bound on the mixer monitors. | Next |
+| [67K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5304,7 +5305,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 67H.** Half a unit per sole mark plus half for the next mark at the same lamp gives the exact common bill when each store holds half a unit.
 
-**Next assignment, 67I.** Screen what meter range is needed to cover a simultaneous payment and refill, then retest with the original failure case.
+**Decision 1028, 31 December 2026.** [67I](LocalExchange/refillcap.md) A bright range of three units covers a half-unit store for this inequality. A two-unit range can miss a refill. A nominal 95% counting efficiency does not guarantee the uniform meter response. Ordinary clipped Poisson counts can miss that bound.
+
+**Simplicity check after 67I.** One incoming gate can pay one mark and fill the whole store.
+
+**Next assignment, 67J.** Screen whether genuine bright-port payments and a known mean source energy can replace a lower response bound on the mixer monitors.
 
 ## Define what light could minimize
 
@@ -7563,6 +7568,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[67G · Two meter readings can replace a fixed input](LocalExchange/bothlight.md)** With half-unit stores and unit mean energy, perfect cancellation can fund independent symmetric two-gate reports up to 82.84% efficiency. Above that it fails.
 
 **[67H · One surprise probe and the cost of a long record](LocalExchange/equalfeed.md)** With a half-unit reserve, perfect cancellation is compatible with independent reports up to 68.75% over sixteen gates and two thirds in the long run.
+
+**[67I · What the meter has to cover](LocalExchange/refillcap.md)** A bright range of three units covers a half-unit store for this inequality. A two-unit range can miss a refill.
 
 ## Decide what survives
 
