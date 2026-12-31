@@ -14,6 +14,10 @@ The nearest results remain the probability norm extrema of [Sakai & Iwata, Theor
 
 Try to minimize the average contribution of one report after removing its overall intensity. Where symmetry allows, reduce the conjecture to an inequality on that vector. Compare direct evaluation across all face choices, an independent optimization over mixtures and nonuniform candidate reports. Check singularities at dark subsets. Use five through eight paths, hold out a larger dimension, and deliberately compare one- and two-support and nearly tied cases. Retain failed steps of any extremum argument. Reject the conjecture for a verified feasible cheaper device. Target absolute numerical tolerance $10^{-9}$ on exact comparisons. Different input groups share one set of likelihoods. Their calibration is the main issue in a device test.
 
+## Additional method screen before numerical tests
+
+A route via random ranks suggested a second search. [Pitman & Tran, Bernoulli 2015, Proposition 5](https://arxiv.org/pdf/1210.7856#page=6), [DOI](https://doi.org/10.3150/14-BEJ652), credit the exponential representation of size-biased order to Perman, Pitman and Yor. [Saha & Gopalan, manuscript, subset feedback model](https://arxiv.org/pdf/1810.10321#page=4) use the same Plackett–Luce restriction to a subset. [Barrera & Fontbona, Ann. Appl. Probab. 2010, Remark 3.1 and Theorem 3.1](https://doi.org/10.1214/09-AAP635) study search cost under size-biased ordering. The rank construction, the pairwise calculation of mean search cost and decomposition of decreasing masses into uniform prefixes are treated as prior tools. A random ordering here would couple many counterfactual subsets for a proof. It would supply no physical selector.
+
 ## Queries
 
 ~~~text
@@ -23,4 +27,8 @@ Try to minimize the average contribution of one report after removing its overal
 4 site:arxiv.org limiting q-ary erasure channel subset distribution revelation lower bound fixed Bhattacharyya parameter q-ary entropy symmetric channels list channel
 5 site:arxiv.org extremal symmetric functions simplex merging two smallest probabilities inequality Renyi entropy support two unequal components convex concave
 6 site:arxiv.org pairwise information geometry Lai Robbins random subset channel conditional purity noisy labels symmetric experiment discrimination minimax worst case prior equiangular unknown subset
+7 site:arxiv.org size biased permutation decreasing expectations exponential order statistics mean rank sum p_i p_j/(p_i+p_j) search cost move to front Fill Pitman Tran
+8 site:arxiv.org size biased permutation search cost mean move-to-front Hellinger Renyi guessing square roots optimal order expected rank stationary distribution
+9 site:arxiv.org decreasing discrete probability distribution mixture of discrete uniform distributions prefix monotone mixture Grenander Williamson
+10 site:arxiv.org choice Plackett Luce random subsets winner expected probability collision purity size biased permutation extreme support harmonic mean subset ranking
 ~~~
