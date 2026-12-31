@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 63W.** Screen how accurately a finite series of imperfect delays constrains additivity, including unresolved nearby colors. Check whether ever more stages can backfire.
+**Current assignment — Note 63X.** Screen whether the remaining exponential spectral preference could be ordinary causal filtering, or harmonic continuation to a different depth. Separate probabilities, phases, losses and delay.
 
 ## Current assessment
 
@@ -120,14 +120,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 63V |
+| Criterion | Assessment after 63W |
 |---|---|
-| Proof | [63V](LocalExchange/onepath.md) One delay with one empty input fixes the action integral under time shifts, collinear boosts and a stability bound on every band. |
-| Simplicity | Separation of colors replaces both a quadratic-form postulate and a second illuminated input. No event probabilities enter. |
-| Measurable distinction | [Design](LocalExchange/onepath-protocol.md) and [simulations](LocalExchange/onepath-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [63W](LocalExchange/limitsplit.md) Separated bands admit a finite error bound. For arbitrarily close bands a 40% additivity failure can coexist with arbitrarily good conservation per energy at one delay. |
+| Simplicity | The direct comparison of two colors separately and together can replace an enormous cascade for a specified rival. |
+| Measurable distinction | [Design](LocalExchange/limitsplit-protocol.md) and [simulations](LocalExchange/limitsplit-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Exact conservation for arbitrary inputs and stability on very weak signals do substantial work. The scale and a count law remain open.
+**Current limit.** Finite spectral resolution and calibration on faint fields limit what the exact uniqueness result establishes.
 
 ## Progress
 
@@ -1120,8 +1120,9 @@
 | [63T](LocalExchange/erasetag.md) | Can a remote choice remove the common frequency bias without assuming the answer? | Complete nominal steering with symmetric anticorrelation excludes the tilt. No-signalling alone permits a changed source assignment. A filter achieves the exact minimum failure fraction for the conditional rate test. |
 | [63U](LocalExchange/scaled.md) | Does a change of observer eliminate the remaining exponential bias? | A frequency rescaling removes the exponential bias for a meter with no transforming reference. A detector with its own velocity permits any slope. |
 | [63V](LocalExchange/onepath.md) | Can one empty port and one delay force the action of a wave? | One delay with one empty input fixes the action integral under time shifts, collinear boosts and a stability bound on every band. |
-| [63W](#from-a-wave-to-a-detector-record) | Screen how accurately a finite series of imperfect delays constrains additivity, including unresolved nearby colors. Check whether ever more stages can backfire. | Next |
-| [63X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [63W](LocalExchange/limitsplit.md) | What does a finite precision conservation test really exclude? | Separated bands admit a finite error bound. For arbitrarily close bands a 40% additivity failure can coexist with arbitrarily good conservation per energy at one delay. |
+| [63X](#from-a-wave-to-a-detector-record) | Screen whether the remaining exponential spectral preference could be ordinary causal filtering, or harmonic continuation to a different depth. Separate probabilities, phases, losses and delay. | Next |
+| [63Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4796,7 +4797,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 63V.** Separation of colors replaces both a quadratic-form postulate and a second illuminated input. No event probabilities enter.
 
-**Next assignment, 63W.** Screen how accurately a finite series of imperfect delays constrains additivity, including unresolved nearby colors. Check whether ever more stages can backfire.
+**Decision 938, 31 December 2026.** [63W](LocalExchange/limitsplit.md) Separated bands admit a finite error bound. For arbitrarily close bands a 40% additivity failure can coexist with arbitrarily good conservation per energy at one delay. Finite spectral resolution and calibration on faint fields limit what the exact uniqueness result establishes.
+
+**Simplicity check after 63W.** The direct comparison of two colors separately and together can replace an enormous cascade for a specified rival.
+
+**Next assignment, 63X.** Screen whether the remaining exponential spectral preference could be ordinary causal filtering, or harmonic continuation to a different depth. Separate probabilities, phases, losses and delay.
 
 ## Define what light could minimize
 
@@ -6875,6 +6880,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[63U · What changes when a light pulse speeds up?](LocalExchange/scaled.md)** A frequency rescaling removes the exponential bias for a meter with no transforming reference. A detector with its own velocity permits any slope.
 
 **[63V · Why one delay can single out action](LocalExchange/onepath.md)** One delay with one empty input fixes the action integral under time shifts, collinear boosts and a stability bound on every band.
+
+**[63W · How a 40% error can escape a precise delay test](LocalExchange/limitsplit.md)** Separated bands admit a finite error bound. For arbitrarily close bands a 40% additivity failure can coexist with arbitrarily good conservation per energy at one delay.
 
 ## Decide what survives
 
