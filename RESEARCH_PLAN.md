@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 58M.** Screen the causal meaning of normalization. Send an early component past a recorder before choosing the later share exposed to a gain operation. Compare physical rescaling of the entire light history with a conditional description of an unchanged past. Test full unconditional early statistics, timing and joint records against ordinary quantum measurement.
+**Current assignment — Note 58N.** Screen the converse for a noisy early receiver. Suppose it uses the same response law on the late-conditioned early share and the initial share. Does a single fixed informative future probe plus causal invariance force binary recordings, with what finite tolerance?
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 58L](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 58M](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What does a third port tell us about the Born rule?](OpticalStates/what-the-third-port-fixes.md) A second meter left undisturbed fixes the probabilities of a local gain probe under stated assumptions. Two ports alone miss a fourth-power alternative. [Replay Notes 58E–58L](OpticalStates/README.md#replay).
 
@@ -82,14 +82,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 58L |
+| Criterion | Assessment after 58M |
 |---|---|
-| Proof | [Derivation](OpticalStates/faintport-proof.md) and boundary of validity. |
-| Simplicity | One local comparison forces squared probabilities within the model. Continuous gains still require random reports, a common wave normalization and an action scale. |
-| Measurable distinction | [Tests](OpticalStates/faintport-check.md) and [results](OpticalStates/faintport-data.csv). |
+| Proof | [Derivation](OpticalStates/earlierrecord-proof.md) and boundary of validity. |
+| Simplicity | The posterior explains changing estimates without backwards transport. The joint occupation table needs no phase geometry once the responses are supplied. |
+| Measurable distinction | [Tests](OpticalStates/earlierrecord-check.md) and [results](OpticalStates/earlierrecord-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** This is a conditional derivation with no observed departure from quantum mechanics or physical selection mechanism.
+**Current limit.** This excludes a literal rule for completed readings. It does not prohibit storing the pulse before adjusting it or explain why one event occurs.
 
 ## Progress
 
@@ -942,8 +942,9 @@
 | [58J](OpticalStates/gainlaw.md) | Can local calibration supply the random gain law? | Affine report frequencies and unbiased power force Bayesian gain probabilities. Resolving labels avoids an ill-conditioned calibration. |
 | [58K](OpticalStates/quietneighbor.md) | Can a second untouched meter determine the noise law? | With two occupied and two empty directions, preserving the neighbor's unconditional report frequencies forces affine gain probabilities and zero mean bias for an informative common rule. |
 | [58L](OpticalStates/faintport.md) | Does the same rule follow for one wave? | Three ports force the usual gain probabilities under an informative rule active at arbitrarily faint inputs. Two ports allow a fourth-power alternative. A threshold gives another exception. |
-| [58M](#from-a-wave-to-a-detector-record) | Can normalized gain feedback physically rescale the past of a pulse? | Next |
-| [58N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [58M](OpticalStates/earlierrecord.md) | Can normalized gain feedback physically rescale the past of a pulse? | Literal rescaling would change an earlier variance from zero to 0.09. The normalized share works as a conditional probability with no change in the registered past. |
+| [58N](#from-a-wave-to-a-detector-record) | Can causality and the conditional wave force a binary reading? | Next |
+| [58O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4039,7 +4040,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 58L.** One local comparison forces squared probabilities within the model. Continuous gains still require random reports, a common wave normalization and an action scale.
 
-**Next assignment, 58M.** Screen the causal meaning of normalization. Send an early component past a recorder before choosing the later share exposed to a gain operation. Compare physical rescaling of the entire light history with a conditional description of an unchanged past. Test full unconditional early statistics, timing and joint records against ordinary quantum measurement.
+**Seven hundred and ninety-eighth decision, 31 December 2026.** [58M](OpticalStates/earlierrecord.md) rejects physical rescaling of a sealed early history and verifies the complete conditional table by forward quantum and classical calculations.
+
+**Simplicity check after 58M.** The posterior explains changing estimates without backwards transport. The joint occupation table needs no phase geometry once the responses are supplied.
+
+**Next assignment, 58N.** Screen the converse for a noisy early receiver. Suppose it uses the same response law on the late-conditioned early share and the initial share. Does a single fixed informative future probe plus causal invariance force binary recordings, with what finite tolerance?
 
 ## Define what light could minimize
 
@@ -5838,6 +5843,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[58K · The meter next door](OpticalStates/quietneighbor.md)** With two occupied and two empty directions, preserving the neighbor's unconditional report frequencies forces affine gain probabilities and zero mean bias for an informative common rule.
 
 **[58L · The third port matters](OpticalStates/faintport.md)** Three ports force the usual gain probabilities under an informative rule active at arbitrarily faint inputs. Two ports allow a fourth-power alternative. A threshold gives another exception.
+
+**[58M · A gain after the file closes](OpticalStates/earlierrecord.md)** Literal rescaling would change an earlier variance from zero to 0.09. The normalized share works as a conditional probability with no change in the registered past.
 
 ## Decide what survives
 

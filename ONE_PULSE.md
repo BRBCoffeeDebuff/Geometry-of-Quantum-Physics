@@ -3165,6 +3165,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The third port matters](OpticalStates/faintport.md) · Three ports force the usual gain probabilities under an informative rule active at arbitrarily faint inputs. Two ports allow a fourth-power alternative. A threshold gives another exception.
 
+## 718. A gain after the file closes
+
+[A gain after the file closes](OpticalStates/earlierrecord.md) · Literal rescaling would change an earlier variance from zero to 0.09. The normalized share works as a conditional probability with no change in the registered past.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
