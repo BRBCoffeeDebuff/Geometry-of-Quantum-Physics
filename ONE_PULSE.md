@@ -3125,6 +3125,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One extra turn can replace a blank](OpticalStates/fouronly.md) · With the ideal six pair frequencies and only four modes, a 45-degree turn makes the double rate equal to an aligned variance divided by twice the square root of three. A zero rate suffices. Single-setting sufficiency remains open without an extra premise.
 
+## 708. What a delayed pulse can rule out
+
+[What a delayed pulse can rule out](OpticalStates/delaycusp.md) · A response curve with a sharp onset can have finite surface cost. For a fixed finite-energy pulse the squared action distance to a translated copy is sublinear in delay. A bounded response to that distance would close the four-mode inference.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

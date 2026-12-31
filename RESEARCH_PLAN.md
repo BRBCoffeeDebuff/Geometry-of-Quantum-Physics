@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 58C.** Screen whether the time-history minimum or finite physical control cost can supply the missing smoothness in 58B. Test a square-root onset on the boundary against finite Dirichlet cost and finite speed. Distinguish an apparatus setting from elapsed time and an output probability from a field amplitude.
+**Current assignment — Note 58D.** Screen whether a physically specified readout can supply the needed small-shift suppression without postulating a bound on double probabilities. Compare noise with full support, finite edges, a stable signal with a threshold and the standard quantum overlap. Keep exact silence and imperfect calibration distinct.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 58B](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 58C](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [When does one fluctuation fix a common amount?](OpticalStates/what-one-fluctuation-fixes.md) A surface selects a direction. Repeated readings test whether all occupied modes must carry the same amount. [Replay Notes 57Q–57X](OpticalStates/README.md#replay).
 
@@ -78,14 +78,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 58B |
+| Criterion | Assessment after 58C |
 |---|---|
-| Proof | [Derivation](OpticalStates/fouronly-proof.md) and boundary of validity. |
-| Simplicity | A measurable extra turn replaces a spare mode. A smooth expectation also suffices but is an added premise. |
-| Measurable distinction | [Tests](OpticalStates/fouronly-check.md) and [results](OpticalStates/fouronly-data.csv). |
+| Proof | [Derivation](OpticalStates/delaycusp-proof.md) and boundary of validity. |
+| Simplicity | The same surface norm measures a pulse difference and integrates to energy over translations. The conversion to detector probabilities is still extra. |
+| Measurable distinction | [Tests](OpticalStates/delaycusp-check.md) and [results](OpticalStates/delaycusp-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The ideal six rates and full consistency remain assumed. No construction or impossibility yet for the exact four-mode, single-setting case without further regularity.
+**Current limit.** No delay-only implementation or universal detector sensitivity has been derived. A conventional coherent pulse uses the action scale as input.
 
 ## Progress
 
@@ -928,8 +928,9 @@
 | [57Z](OpticalStates/noiseshape.md) | Can finitely many aligned calibrations cover every direction? | For two occupied modes and two or more blanks, three axis variances bound the noise in every occupied direction. Two four-port settings or one five-port setting determine all first and second moments. One four-port histogram can conceal different fluctuations. |
 | [58A](OpticalStates/wholeframe.md) | When does observing just two whole readings force the entire two-mode law? | With an accessible spare blank, four tetrahedral meters restricted to two whole readings per trial force all projection determinant probabilities under the conservation and consistency assumptions. Even the six initial pair rates follow. |
 | [58B](OpticalStates/fouronly.md) | Can the spare blank in the perfect tetrahedron test be removed? | With the ideal six pair frequencies and only four modes, a 45-degree turn makes the double rate equal to an aligned variance divided by twice the square root of three. A zero rate suffices. Single-setting sufficiency remains open without an extra premise. |
-| [58C](#from-a-wave-to-a-detector-record) | Does the geometric cost rule out the required cusp? | Next |
-| [58D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [58C](OpticalStates/delaycusp.md) | Can finite wave action exclude the sharp onset needed for hidden fluctuations? | A response curve with a sharp onset can have finite surface cost. For a fixed finite-energy pulse the squared action distance to a translated copy is sublinear in delay. A bounded response to that distance would close the four-mode inference. |
+| [58D](#from-a-wave-to-a-detector-record) | Can an ordinary reader suppress a sharp onset and still have genuinely dark events? | Next |
+| [58E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3983,7 +3984,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 58B.** A measurable extra turn replaces a spare mode. A smooth expectation also suffices but is an added premise.
 
-**Next assignment, 58C.** Screen whether the time-history minimum or finite physical control cost can supply the missing smoothness in 58B. Test a square-root onset on the boundary against finite Dirichlet cost and finite speed. Distinguish an apparatus setting from elapsed time and an output probability from a field amplitude.
+**Seven hundred and eighty-eighth decision, 31 December 2026.** [58C](OpticalStates/delaycusp.md) shows why a single finite disk cost fails and gives a conditional logarithmic energy requirement for a time-delay control pulse. A classical threshold defeats the sensitivity bound.
+
+**Simplicity check after 58C.** The same surface norm measures a pulse difference and integrates to energy over translations. The conversion to detector probabilities is still extra.
+
+**Next assignment, 58D.** Screen whether a physically specified readout can supply the needed small-shift suppression without postulating a bound on double probabilities. Compare noise with full support, finite edges, a stable signal with a threshold and the standard quantum overlap. Keep exact silence and imperfect calibration distinct.
 
 ## Define what light could minimize
 
@@ -5762,6 +5767,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[58A · When one pattern fixes all pair rates](OpticalStates/wholeframe.md)** With an accessible spare blank, four tetrahedral meters restricted to two whole readings per trial force all projection determinant probabilities under the conservation and consistency assumptions. Even the six initial pair rates follow.
 
 **[58B · One extra turn can replace a blank](OpticalStates/fouronly.md)** With the ideal six pair frequencies and only four modes, a 45-degree turn makes the double rate equal to an aligned variance divided by twice the square root of three. A zero rate suffices. Single-setting sufficiency remains open without an extra premise.
+
+**[58C · What a delayed pulse can rule out](OpticalStates/delaycusp.md)** A response curve with a sharp onset can have finite surface cost. For a fixed finite-energy pulse the squared action distance to a translated copy is sublinear in delay. A bounded response to that distance would close the four-mode inference.
 
 ## Decide what survives
 
