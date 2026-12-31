@@ -6,9 +6,9 @@ We watch an initially empty receiver draw energy from a neighboring source. Whic
 
 **[Short guide · Does the quickest wave always pay the same amount?](what-a-contact-fixes.md)**
 
-[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md)
+[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md)
 
-**Next assignment 60N** · Screen whether continuous classical waves give the same optimal prediction test and what observation could distinguish the two descriptions.
+**Next assignment 60O** · Screen a bounded counting comparison using the same thermal signal but different early reference correlations. Retain all trials and calibrate counter failures.
 
 ## Replay
 
@@ -19,7 +19,7 @@ python3 -m pip install -r LocalExchange/requirements.txt
 python3 -B LocalExchange/verify.py
 ~~~
 
-The [checker](verify.py) copies the programs into temporary storage and compares 27 tables and 13 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
+The [checker](verify.py) copies the programs into temporary storage and compares 29 tables and 14 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
 
 Each note gives its own design and prior search, code, data, controls, tolerances and decision. The scripts share only the output conventions in [common.py](common.py). All times use the stated inverse angular frequency, and energies are relative to the initially empty receiver. Grid points are deterministic. The hypotheses concern unitary models and assume the Born readout. Statistical rules below are alternative, individually specified experiments. Choose the test before collecting data. If running several for a single claim, divide the desired family error by the number of tests and recalculate the stated sample sizes. Include missing records in the worst direction. Calibration failures require a separate error allocation.
 
@@ -154,3 +154,13 @@ The number of settings depends on the number of physical modes. It need not grow
 [Source c24dfda8](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c24dfda8f747eec36fcf9a7cbc717185415fd5d3) · [Protocol 57cb95e0](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/57cb95e0bbcfa0c5fdaa3c369785783ff3ab5b18) · [Prior work and test design](bases-protocol.md) · [Program](bases.py) · [Data](bases-data.csv) · [Bosonic checks](bases-tests.csv) · [Replay](README.md#replay)
 
 Next step at this checkpoint — Screen whether continuous classical waves give the same optimal prediction test and what observation could distinguish the two descriptions.
+
+### [60N · Continuous waves choose the same splitter](continuous.md)
+
+Can a wave with continuously variable energy pass the same calibration test? Circular Gaussian waves give exactly the same calibration constants and optimal settings as thermal bosonic modes. Even unconditional counting can coincide.
+
+Both calculations reduce to a power of one squared overlap. The shared geometry cannot select a discrete intensity law. Equality concerns the calibration test and stated marginal statistics. A correlated preparation record may distinguish physical models.
+
+[Source a5386f57](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a5386f57579e08755c0c2dbeb63133c0ba8b6d8a) · [Protocol d507e199](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d507e19925ab603cee7d0430107c08171133dfec) · [Prior work and test design](continuous-protocol.md) · [Program](continuous.py) · [Data](continuous-data.csv) · [Quadrature](continuous-tests.csv) · [Replay](README.md#replay)
+
+Next step at this checkpoint — Screen a bounded counting comparison using the same thermal signal but different early reference correlations. Retain all trials and calibrate counter failures.

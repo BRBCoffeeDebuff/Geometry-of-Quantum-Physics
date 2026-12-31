@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 60N.** Screen whether continuous classical waves give the same optimal prediction test and what observation could distinguish the two descriptions.
+**Current assignment — Note 60O.** Screen a bounded counting comparison using the same thermal signal but different early reference correlations. Retain all trials and calibrate counter failures.
 
 ## Current assessment
 
@@ -96,14 +96,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 60M |
+| Criterion | Assessment after 60N |
 |---|---|
-| Proof | [60M](LocalExchange/bases.md) The worst calibration error is controlled by two small overlap matrices. A projective 2-design gives the best possible gap, (m−1)/(m+1), even for arbitrary occupation-dependent meter responses. |
-| Simplicity | The number of settings depends on the number of physical modes. It need not grow with the largest occupation. |
-| Measurable distinction | [Design](LocalExchange/bases-protocol.md) and [simulations](LocalExchange/bases-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [60N](LocalExchange/continuous.md) Circular Gaussian waves give exactly the same calibration constants and optimal settings as thermal bosonic modes. Even unconditional counting can coincide. |
+| Simplicity | Both calculations reduce to a power of one squared overlap. The shared geometry cannot select a discrete intensity law. |
+| Measurable distinction | [Design](LocalExchange/continuous-protocol.md) and [simulations](LocalExchange/continuous-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The symmetry of the settings is known geometry. Its value for calibration does not explain why the input has a discrete number basis.
+**Current limit.** Equality concerns the calibration test and stated marginal statistics. A correlated preparation record may distinguish physical models.
 
 ## Progress
 
@@ -1009,8 +1009,9 @@
 | [60K](LocalExchange/scramble.md) | How strong can a late resonant test be on two equal clocks? | On matching finite ladders a uniform redistribution within each total gives the optimal gap of two thirds for three or more labels. A common quadratic error attains it. |
 | [60L](LocalExchange/prism.md) | Can three passive settings test every occupation of two modes? | One passive mixer at 21.13% transmission with three late phase settings attains the sharp two-mode calibration gap of one third. A balanced phase scan gives one quarter. |
 | [60M](LocalExchange/bases.md) | How many optical settings suffice when there are more than two modes? | The worst calibration error is controlled by two small overlap matrices. A projective 2-design gives the best possible gap, (m−1)/(m+1), even for arbitrary occupation-dependent meter responses. |
-| [60N](#from-a-wave-to-a-detector-record) | Screen whether continuous classical waves give the same optimal prediction test and what observation could distinguish the two descriptions. | Next |
-| [60O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [60N](LocalExchange/continuous.md) | Can a wave with continuously variable energy pass the same calibration test? | Circular Gaussian waves give exactly the same calibration constants and optimal settings as thermal bosonic modes. Even unconditional counting can coincide. |
+| [60O](#from-a-wave-to-a-detector-record) | Screen a bounded counting comparison using the same thermal signal but different early reference correlations. Retain all trials and calibrate counter failures. | Next |
+| [60P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4325,7 +4326,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 60M.** The number of settings depends on the number of physical modes. It need not grow with the largest occupation.
 
-**Next assignment, 60N.** Screen whether continuous classical waves give the same optimal prediction test and what observation could distinguish the two descriptions.
+**Decision 851, 31 December 2026.** [60N](LocalExchange/continuous.md) Circular Gaussian waves give exactly the same calibration constants and optimal settings as thermal bosonic modes. Even unconditional counting can coincide. Equality concerns the calibration test and stated marginal statistics. A correlated preparation record may distinguish physical models.
+
+**Simplicity check after 60N.** Both calculations reduce to a power of one squared overlap. The shared geometry cannot select a discrete intensity law.
+
+**Next assignment, 60O.** Screen a bounded counting comparison using the same thermal signal but different early reference correlations. Retain all trials and calibrate counter failures.
 
 ## Define what light could minimize
 
@@ -6230,6 +6235,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[60L · Three directions check the whole ladder](LocalExchange/prism.md)** One passive mixer at 21.13% transmission with three late phase settings attains the sharp two-mode calibration gap of one third. A balanced phase scan gives one quarter.
 
 **[60M · How to test many meters with a few settings](LocalExchange/bases.md)** The worst calibration error is controlled by two small overlap matrices. A projective 2-design gives the best possible gap, (m−1)/(m+1), even for arbitrary occupation-dependent meter responses.
+
+**[60N · Continuous waves choose the same splitter](LocalExchange/continuous.md)** Circular Gaussian waves give exactly the same calibration constants and optimal settings as thermal bosonic modes. Even unconditional counting can coincide.
 
 ## Decide what survives
 
