@@ -15,6 +15,12 @@ Prepare photons in $I/2$, record every setting, heat by receiver, and total disc
 
 Enumerate short records independently by forward field propagation and check all hidden-state transitions for small examples to $10^{-9}$. Compare simulated frequencies, including repeated and blank events, over 100,000 or more independent trajectories with seed 67026. Require agreement within five sampling errors. Try physical random swaps with the same unadapted input policy, clearing the stores, and revealing their location. Predict at least one effect analytically before simulation. Use a separate rejection rule for the explicit mechanism and a universal bound only if proved. Keep the [67X](aiming.md) design as the primary practical comparison for the routed class.
 
+## Specific predictions before computing
+
+Use the balanced two-setting pair. Both lamps pay one whenever their locally available sum reaches one. The source aims at the lamp holding .5, guessing the current basis fairly. In a matched basis, physical swapping heats the other lamp and leaves the store in place. In a mismatched basis it heats the prepared lamp and flips the store. Therefore after a swapped gate, the location of the remaining .5 is always **opposite** to the paid lamp. A following unswapped gate must heat that opposite lamp. Mere software relabeling preserves independence. Clearing the initial reserve without changing the prepared aim should leave half the first gates blank.
+
+Use 128 consecutive nonoverlapping pairs, two independently fair swap choices per pair, retain every pair. Count a physical swap then no swap with the same single withdrawal twice. Predict zero ideally for this rule, $1/8$ for perfect independent photons. Conditional on at most .001 probability per pair of a false success in the specified wave mechanism, reject at four or more. For photons allow .95 independent absorption, probability .998 of a single photon per gate and at most .001 absolute loss per pair of otherwise valid successes. Require .001 false and .05 miss. This is a specification test of one response mechanism. Check its performance separately from the universal theorem.
+
 ## Search log
 
 ~~~text
