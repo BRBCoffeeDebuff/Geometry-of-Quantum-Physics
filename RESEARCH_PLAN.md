@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 65H.** Screen comparison of each sign with its predecessor. Can a receiver using only a two-level memory sustain relative phase readings while it pays each meter on time?
+**Current assignment — Note 65I.** Screen adaptive and stationary long trains. Can routing on the observed receipt improve the repeated-angle relative sign score, and what limit survives arbitrary memory?
 
 ## Current assessment
 
@@ -146,14 +146,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 65G |
+| Criterion | Assessment after 65H |
 |---|---|
-| Proof | [65G](LocalExchange/clockreuse.md) With a two-level reference and secret independent signs, the best cumulative contrast grows as the square root of the number of pulses. The clock populations can stay exactly unchanged. |
-| Simplicity | One angle prices both the current contrast and the remaining coherence, even with degenerate memory. |
-| Measurable distinction | [Design](LocalExchange/clockreuse-protocol.md) and [simulations](LocalExchange/clockreuse-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [65H](LocalExchange/nextsign.md) Two immediate comparisons on three pulses allow 72.00% mean accuracy. A stationary initial memory still permits 69.24% indefinitely on relative signs. |
+| Simplicity | One exchange angle controls both the comparison with the past and the phase written for the next arrival. |
+| Measurable distinction | [Design](LocalExchange/nextsign-protocol.md) and [simulations](LocalExchange/nextsign-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The clock is the only reusable energy store and the input signs stay hidden. Fresh phase references change the answer.
+**Current limit.** Overlapping comparisons are correlated. The best indefinitely sustainable contrast with general memory is unresolved.
 
 ## Progress
 
@@ -1183,8 +1183,9 @@
 | [65E](LocalExchange/tworeceipts.md) | How much beat can two measured deposits leave? | With three equally populated reference levels and 10% exchanges on each pure input, the sharp beat contrast is 47.61%. Multiplying the separate limits gives a false 40% ceiling. |
 | [65F](LocalExchange/depositpolygon.md) | What can two separate energy histograms tell us together? | The four-level example permits 48.94% contrast jointly, compared with 59.45% from the stronger separate limit. The binary decision polygon is established prior work. |
 | [65G](LocalExchange/clockreuse.md) | Can an unchanged ladder keep reading phase indefinitely? | With a two-level reference and secret independent signs, the best cumulative contrast grows as the square root of the number of pulses. The clock populations can stay exactly unchanged. |
-| [65H](#from-a-wave-to-a-detector-record) | Screen comparison of each sign with its predecessor. Can a receiver using only a two-level memory sustain relative phase readings while it pays each meter on time? | Next |
-| [65I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [65H](LocalExchange/nextsign.md) | Can each pulse supply the phase for the next one? | Two immediate comparisons on three pulses allow 72.00% mean accuracy. A stationary initial memory still permits 69.24% indefinitely on relative signs. |
+| [65I](#from-a-wave-to-a-detector-record) | Screen adaptive and stationary long trains. Can routing on the observed receipt improve the repeated-angle relative sign score, and what limit survives arbitrary memory? | Next |
+| [65J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5012,7 +5013,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 65G.** One angle prices both the current contrast and the remaining coherence, even with degenerate memory.
 
-**Next assignment, 65H.** Screen comparison of each sign with its predecessor. Can a receiver using only a two-level memory sustain relative phase readings while it pays each meter on time?
+**Decision 975, 31 December 2026.** [65H](LocalExchange/nextsign.md) Two immediate comparisons on three pulses allow 72.00% mean accuracy. A stationary initial memory still permits 69.24% indefinitely on relative signs. Overlapping comparisons are correlated. The best indefinitely sustainable contrast with general memory is unresolved.
+
+**Simplicity check after 65H.** One exchange angle controls both the comparison with the past and the phase written for the next arrival.
+
+**Next assignment, 65I.** Screen adaptive and stationary long trains. Can routing on the observed receipt improve the repeated-angle relative sign score, and what limit survives arbitrary memory?
 
 ## Define what light could minimize
 
@@ -7165,6 +7170,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[65F · Two energy histograms give one polygon](LocalExchange/depositpolygon.md)** The four-level example permits 48.94% contrast jointly, compared with 59.45% from the stronger separate limit. The binary decision polygon is established prior work.
 
 **[65G · A clock can lose phase without losing mean energy](LocalExchange/clockreuse.md)** With a two-level reference and secret independent signs, the best cumulative contrast grows as the square root of the number of pulses. The clock populations can stay exactly unchanged.
+
+**[65H · Each pulse can supply the phase for its successor](LocalExchange/nextsign.md)** Two immediate comparisons on three pulses allow 72.00% mean accuracy. A stationary initial memory still permits 69.24% indefinitely on relative signs.
 
 ## Decide what survives
 
