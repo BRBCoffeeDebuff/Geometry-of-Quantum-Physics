@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 63A.** Screen the best guaranteed multi-input probability difference, including use of an external reference. Close or disprove the gap between the conservative signal and the explicit pairs at time 0.5.
+**Current assignment — Note 63B.** Screen whether a passive, energy-conserving probe can distinguish the two energy splits while keeping the memory record intact. Compare access to a stable record with access only during passage and count what the probe must supply.
 
 ## Current assessment
 
@@ -114,14 +114,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 62Z |
+| Criterion | Assessment after 63A |
 |---|---|
-| Proof | [62Z](LocalExchange/private.md) For the example, four random transverse preparations double the first possible ambiguity time. At that boundary two allowed devices agree on the entire bit channel. |
-| Simplicity | The square root of a measured coherence obeys the previous disk speed law at half speed. A single signed result per trial suffices. |
-| Measurable distinction | [Design](LocalExchange/private-protocol.md) and [simulations](LocalExchange/private-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [63A](LocalExchange/product.md) For a bit with bounded transverse disturbance and an independent preparation, a single angle gives the exact one-use probability difference for $gT\le\pi/4$. At time 0.5 in the example the difference is 0.07726. |
+| Simplicity | One rotating projection replaces an optimization over hidden systems and joint measurements. Four random directions and one binary read per trial suffice. |
+| Measurable distinction | [Design](LocalExchange/product-protocol.md) and [simulations](LocalExchange/product-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The proof needs an input-independent initial environment and a bound on transverse interaction. The speed estimate for the square root is established only up to gT = π/4.
+**Current limit.** Separating two frequencies assumes the calibrated bit. It leaves open the amount of action exchanged on a particular launch.
 
 ## Progress
 
@@ -1092,8 +1092,9 @@
 | [62X](LocalExchange/meridian.md) | When can two different detector frequencies give the same final spin? | A shortest path to a direction gives the exact first ambiguity time for one prepared bit and a final read. For the example it is 2π/17 in the chosen units. |
 | [62Y](LocalExchange/frame.md) | Which single end reading gives the largest guaranteed separation? | For a fixed input the largest guaranteed final probability difference has a closed form. The optimal wait is half the first positive ambiguity time. |
 | [62Z](LocalExchange/private.md) | Does a hidden choice of input postpone the first ambiguity? | For the example, four random transverse preparations double the first possible ambiguity time. At that boundary two allowed devices agree on the entire bit channel. |
-| [63A](#from-a-wave-to-a-detector-record) | Screen the best guaranteed multi-input probability difference, including use of an external reference. Close or disprove the gap between the conservative signal and the explicit pairs at time 0.5. | Next |
-| [63B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [63A](LocalExchange/product.md) | Can an entangled reference improve the private input guarantee? | For a bit with bounded transverse disturbance and an independent preparation, a single angle gives the exact one-use probability difference for $gT\le\pi/4$. At time 0.5 in the example the difference is 0.07726. |
+| [63B](#from-a-wave-to-a-detector-record) | Screen whether a passive, energy-conserving probe can distinguish the two energy splits while keeping the memory record intact. Compare access to a stable record with access only during passage and count what the probe must supply. | Next |
+| [63C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4677,7 +4678,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 62Z.** The square root of a measured coherence obeys the previous disk speed law at half speed. A single signed result per trial suffices.
 
-**Next assignment, 63A.** Screen the best guaranteed multi-input probability difference, including use of an external reference. Close or disprove the gap between the conservative signal and the explicit pairs at time 0.5.
+**Decision 916, 31 December 2026.** [63A](LocalExchange/product.md) For a bit with bounded transverse disturbance and an independent preparation, a single angle gives the exact one-use probability difference for $gT\le\pi/4$. At time 0.5 in the example the difference is 0.07726. Separating two frequencies assumes the calibrated bit. It leaves open the amount of action exchanged on a particular launch.
+
+**Simplicity check after 63A.** One rotating projection replaces an optimization over hidden systems and joint measurements. Four random directions and one binary read per trial suffice.
+
+**Next assignment, 63B.** Screen whether a passive, energy-conserving probe can distinguish the two energy splits while keeping the memory record intact. Compare access to a stable record with access only during passage and count what the probe must supply.
 
 ## Define what light could minimize
 
@@ -6712,6 +6717,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[62Y · A right triangle gives the best waiting time](LocalExchange/frame.md)** For a fixed input the largest guaranteed final probability difference has a closed form. The optimal wait is half the first positive ambiguity time.
 
 **[62Z · Keeping the input choice private delays complete imitation](LocalExchange/private.md)** For the example, four random transverse preparations double the first possible ambiguity time. At that boundary two allowed devices agree on the entire bit channel.
+
+**[63A · Four simple probes match the best guarantee with an entangled reference](LocalExchange/product.md)** For a bit with bounded transverse disturbance and an independent preparation, a single angle gives the exact one-use probability difference for $gT\le\pi/4$. At time 0.5 in the example the difference is 0.07726.
 
 ## Decide what survives
 
