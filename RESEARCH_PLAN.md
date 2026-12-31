@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 66Z.** Screen whether an arbitrarily short relative path delay lets a fully causal classical receiver recover the complete timing record.
+**Current assignment — Note 67A.** Screen whether phase switches during the pulse can restore identical histories up to a deadline while preserving all launches in the test.
 
 ## Current assessment
 
@@ -160,14 +160,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 66Y |
+| Criterion | Assessment after 66Z |
 |---|---|
-| Proof | [66Y](LocalExchange/timedpair.md) A clue with 55% guessing accuracy permits 72.67% pair disagreement for shifted uniform windows but only 70% for shifted Gaussians. |
-| Simplicity | An optimal three-lamp strategy can always fix one lamp and solve two binary tests. |
-| Measurable distinction | [Design](LocalExchange/timedpair-protocol.md) and [simulations](LocalExchange/timedpair-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [66Z](LocalExchange/earlypiece.md) With perfect resolution, any positive delay lets classical readers infer the tapped fraction and reproduce all three ideal one-photon arrival laws. Exact alignment forbids this at the selected splitter. |
+| Simplicity | A shared interval gives a causal counterexample. Two waveform differences quantify its required sensitivity. |
+| Measurable distinction | [Design](LocalExchange/earlypiece-protocol.md) and [simulations](LocalExchange/earlypiece-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A copy of the private delay restores perfect identification. The Gaussian result includes a rational interval certificate.
+**Current limit.** No action unit follows. Even very smooth probability curves can conceal arbitrarily sensitive decisions.
 
 ## Progress
 
@@ -1241,8 +1241,9 @@
 | [66W](LocalExchange/watchedtap.md) | Does a fixed classical wave pass the shutter comparison after the paths rejoin? | A fixed wave with complementary thresholds reproduces every two-lamp record in a passive interferometer. Reading a single tap too realizes the three-pair obstruction even for phase-sensitive lamps. |
 | [66X](LocalExchange/tapefficiency.md) | How much loss lets local lamps reproduce every phase and tap setting? | The exact equal-efficiency cutoff is 2/3 for an untouched fraction of one quarter and 1/√2 for one half. A single maximum also handles unequal counters. |
 | [66Y](LocalExchange/timedpair.md) | How much can three lamps gain from a blurred clue about their partner? | A clue with 55% guessing accuracy permits 72.67% pair disagreement for shifted uniform windows but only 70% for shifted Gaussians. |
-| [66Z](#from-a-wave-to-a-detector-record) | Screen whether an arbitrarily short relative path delay lets a fully causal classical receiver recover the complete timing record. | Next |
-| [67A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [66Z](LocalExchange/earlypiece.md) | Can a short relative delay restore every count and arrival time with local classical waves? | With perfect resolution, any positive delay lets classical readers infer the tapped fraction and reproduce all three ideal one-photon arrival laws. Exact alignment forbids this at the selected splitter. |
+| [67A](#from-a-wave-to-a-detector-record) | Screen whether phase switches during the pulse can restore identical histories up to a deadline while preserving all launches in the test. | Next |
+| [67B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5253,7 +5254,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 66Y.** An optimal three-lamp strategy can always fix one lamp and solve two binary tests.
 
-**Next assignment, 66Z.** Screen whether an arbitrarily short relative path delay lets a fully causal classical receiver recover the complete timing record.
+**Decision 1019, 31 December 2026.** [66Z](LocalExchange/earlypiece.md) With perfect resolution, any positive delay lets classical readers infer the tapped fraction and reproduce all three ideal one-photon arrival laws. Exact alignment forbids this at the selected splitter. No action unit follows. Even very smooth probability curves can conceal arbitrarily sensitive decisions.
+
+**Simplicity check after 66Z.** A shared interval gives a causal counterexample. Two waveform differences quantify its required sensitivity.
+
+**Next assignment, 67A.** Screen whether phase switches during the pulse can restore identical histories up to a deadline while preserving all launches in the test.
 
 ## Define what light could minimize
 
@@ -7494,6 +7499,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[66X · How much loss hides a local explanation?](LocalExchange/tapefficiency.md)** The exact equal-efficiency cutoff is 2/3 for an untouched fraction of one quarter and 1/√2 for one half. A single maximum also handles unequal counters.
 
 **[66Y · When a small timing clue gives a sure answer](LocalExchange/timedpair.md)** A clue with 55% guessing accuracy permits 72.67% pair disagreement for shifted uniform windows but only 70% for shifted Gaussians.
+
+**[66Z · What the leading edge gives away](LocalExchange/earlypiece.md)** With perfect resolution, any positive delay lets classical readers infer the tapped fraction and reproduce all three ideal one-photon arrival laws. Exact alignment forbids this at the selected splitter.
 
 ## Decide what survives
 
