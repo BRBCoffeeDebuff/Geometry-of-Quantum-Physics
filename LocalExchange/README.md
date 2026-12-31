@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · Why swapping the wires matters](what-swapping-changes.md)**
+**[New guide · What the source knows before the switch](what-the-source-knows.md)**
+
+Notes 68A–68G distinguish an isolated source from one with feedback. [Independent pulses](freshpulse.md) · [Exact half](halfstore.md) · [Ten letters](shortwords.md) · [Tilted analyzer](tiltedports.md) · [Groups of four](runpacking.md) · [Entire runs](wholeword.md) · [Common preparation](oneprogram.md)
+
+**[Previous guide · Why swapping the wires matters](what-swapping-changes.md)**
 
 Notes 67S–67Z test what repeated payments reveal. [Large array](repeatheat.md) · [Peaks](phasepeaks.md) · [Pulse limit](metered.md) · [Two lamps](twolamps.md) · [Partial heat](heatchord.md) · [Feedback](aiming.md) · [Shared directions](rayshare.md) · [Physical swaps](bankswap.md)
 
@@ -115,6 +119,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 68H** · Screen the cost of a shared reserve between neighboring runs. Determine whether the product of the two best individual counts can be attained, starting with lengths eight and seven.
 
 ## Replay
+
+**31 December 2026 check through 68G.** From [67Z guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/7b9a69816c91022ecbb647c1be2cb149e59c019f) through [68G](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/91d8239ad69b3d5d156e5e4fd667f1ea19a3b2ff), isolated replays of 68A–68F together and 68G separately reproduced 33 tables and seven figures byte for byte. Together with previous passes this covers 748 tables and 215 figures. The [guide](what-the-source-knows.md) gives the current primary rule, calibration requirements, failed triple bonus and remaining shared-reserve problem.
 
 **31 December 2026 check through 67Z.** From [67R](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/67ba1dcddc4c749bebc7f529c488e12d45ed2119) through [67Z](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/8911ab094696c4c6122bbd26f3bf6b22ec590843), an isolated joint replay of the eight new programs reproduced 40 tables and eight figures byte for byte. Together with the two previous passes this covers 715 tables and 208 figures. The [guide](what-swapping-changes.md) distinguishes the two-gate test of one mechanism from the larger class of locally supplied waves.
 

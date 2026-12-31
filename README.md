@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [One preparation for all the settings](LocalExchange/oneprogram.md) The exact single-run count falls from a pairwise upper bound of 20 to 11 for ten payments. At 95% clean launches the sufficient size falls to 4,545. The target of halving 7,620 was missed. [Limits and next step](LocalExchange/README.md#research-record)
 
+[What the source knows before the switch](LocalExchange/what-the-source-knows.md) A record of 15 heat payments can test what a source knew before the optical switch. The proposed comparison uses 4,545 launches. [Studies and replay](LocalExchange/README.md).
+
 [Why swapping the wires matters](LocalExchange/what-swapping-changes.md) Half a unit stored in one lamp can hide a history of divisible transfers. Physically swapping outputs changes the test. [Proofs and replay](LocalExchange/README.md).
 
 [How much heat can a wave concentrate?](LocalExchange/what-one-receiver-gets.md) The hottest receiver gives a test at 50% absorption. A control fools every three-way phase check. [Tests and replay](LocalExchange/README.md).
