@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 57K.** Screen the tetrahedral four-output analyzer. Test whether the whole hemisphere record can exceed projective mixtures and bound its exact visibility.
+**Current assignment — Note 57L.** Screen a general criterion for a qubit analyzer to be readable from the cosine record using projected weighted medians. Assess whether the trine is the most difficult measurement once visibility is allowed to vary.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 57J](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 57K](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Can we record a light pulse before choosing what to cancel?](OpticalStates/what-darkness-costs.md) Two late choices test a common classical record. A random interval fits every ideal cancellation and shows how its geometry differs from the wave’s. [Replay Notes 56Y–57G](OpticalStates/README.md#replay).
 
@@ -74,14 +74,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 57J |
+| Criterion | Assessment after 57K |
 |---|---|
-| Proof | [Derivation](OpticalStates/threecircles-proof.md) and boundary of validity. |
-| Simplicity | A common point gives the random mixture and a missing intersection gives a separating experiment. |
-| Measurable distinction | [Tests](OpticalStates/threecircles-check.md) and [results](OpticalStates/threecircles-data.csv). |
+| Proof | [Derivation](OpticalStates/fourcorners-proof.md) and boundary of validity. |
+| Simplicity | The size of the gap comes from the mean width of the octahedron formed by adding pairs of vertices. |
+| Measurable distinction | [Tests](OpticalStates/fourcorners-check.md) and [results](OpticalStates/fourcorners-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The equivalence is restricted to the specified classical record and three output labels. It does not calibrate the amount transferred.
+**Current limit.** Counting one percent invalid launches at the worst score already hides the nominal gap for this proposed design.
 
 ## Progress
 
@@ -906,8 +906,9 @@
 | [57H](OpticalStates/spherepair.md) | Can the same hemisphere achieve the largest common overlap for every pure two-path pair? | A single cosine distribution on a hemisphere matches the best quantum decision for any two pure inputs at all prior odds. Its sharp overlap has the same logarithmic cost as ideal cancellation. |
 | [57I](OpticalStates/sixtrine.md) | Does the hemisphere record serve a single three-output trine analyzer? | Six input directions give a sharp score ceiling of 0.2500 for every reader of the cosine record. The ideal trine gives 0.2887. Counting invalid trials makes high efficiency essential. |
 | [57J](OpticalStates/threecircles.md) | Can a three-output analyzer read more from the sphere than a mixture of binary measurements? | Three disks intersect exactly when the classical hemisphere can reproduce a three-output qubit analyzer. A separating triangle supplies at most six test inputs. |
-| [57K](#from-a-wave-to-a-detector-record) | Does the three-disk limitation survive a fourth lamp? | Next |
-| [57L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [57K](OpticalStates/fourcorners.md) | Does a fourth output separate the sphere from randomized binary tests? | The optimal sphere reader chooses between the two highest tetrahedral projections. It reaches 95.98% visibility against 81.65% for random binary tests and 100% for the ideal quantum analyzer. |
+| [57L](#from-a-wave-to-a-detector-record) | How much noise makes every analyzer readable on one classical sphere? | Next |
+| [57M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3887,7 +3888,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 57J.** A common point gives the random mixture and a missing intersection gives a separating experiment.
 
-**Next assignment, 57K.** Screen the tetrahedral four-output analyzer. Test whether the whole hemisphere record can exceed projective mixtures and bound its exact visibility.
+**Seven hundred and seventieth decision, 31 December 2026.** [57K](OpticalStates/fourcorners.md) disproves extension of the three-output equivalence and bounds every reader of the cosine record from just twelve edge preparations.
+
+**Simplicity check after 57K.** The size of the gap comes from the mean width of the octahedron formed by adding pairs of vertices.
+
+**Next assignment, 57L.** Screen a general criterion for a qubit analyzer to be readable from the cosine record using projected weighted medians. Assess whether the trine is the most difficult measurement once visibility is allowed to vary.
 
 ## Define what light could minimize
 
@@ -5630,6 +5635,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[57I · A three-lamp test of the sphere](OpticalStates/sixtrine.md)** Six input directions give a sharp score ceiling of 0.2500 for every reader of the cosine record. The ideal trine gives 0.2887. Counting invalid trials makes high efficiency essential.
 
 **[57J · Three disks for three outputs](OpticalStates/threecircles.md)** Three disks intersect exactly when the classical hemisphere can reproduce a three-output qubit analyzer. A separating triangle supplies at most six test inputs.
+
+**[57K · Four lamps and an octahedron](OpticalStates/fourcorners.md)** The optimal sphere reader chooses between the two highest tetrahedral projections. It reaches 95.98% visibility against 81.65% for random binary tests and 100% for the ideal quantum analyzer.
 
 ## Decide what survives
 

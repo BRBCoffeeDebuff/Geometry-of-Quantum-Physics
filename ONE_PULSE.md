@@ -3053,6 +3053,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Three disks for three outputs](OpticalStates/threecircles.md) · Three disks intersect exactly when the classical hemisphere can reproduce a three-output qubit analyzer. A separating triangle supplies at most six test inputs.
 
+## 690. Four lamps and an octahedron
+
+[Four lamps and an octahedron](OpticalStates/fourcorners.md) · The optimal sphere reader chooses between the two highest tetrahedral projections. It reaches 95.98% visibility against 81.65% for random binary tests and 100% for the ideal quantum analyzer.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
