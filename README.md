@@ -6,7 +6,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A third filter predicts the return](LocalExchange/backfilter.md) Three single-pass means sharply constrain survival through two ideal projections. Redirecting a pass can preserve all three means while violating the bound. [Limits and next step](LocalExchange/README.md#research-record)
+**Current finding** · [Unequal light imitates a reset](LocalExchange/biasedbeam.md) A single biased beam gives every reset reading with ordinary projections. A scaled purity check can protect the earlier score. [Limits and next step](LocalExchange/README.md#research-record)
 
 [What a shortest turn explains](LocalExchange/what-a-shortest-turn-explains.md) One completely dark direction and an angle bound force a copy of the two-mode wave up to conjugation. Three filters test the assumptions. [Studies and replay](LocalExchange/README.md).
 
@@ -1067,6 +1067,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [68L · Can a local curvature bound explain a global law for the returning wave?](LocalExchange/capfield.md) | A positive curvature bounded by one reference turn forces an exact split into stationary and ordinary components. A two-loop average has a sharp error bound. |
 | [68M · Can a preparation that never enlarges angles be forced to copy a two-mode ray?](LocalExchange/meridians.md) | An angle limit and one dark direction force a copy of the entire two-mode ray, up to conjugation. Passive filtering can break the limit. |
 | [68N · What does approximate angular agreement predict for an unmeasured return?](LocalExchange/backfilter.md) | Three single-pass means sharply constrain survival through two ideal projections. Redirecting a pass can preserve all three means while violating the bound. |
+| [68O · Can uneven illumination imitate the return from a reset?](LocalExchange/biasedbeam.md) | A single biased beam gives every reset reading with ordinary projections. A scaled purity check can protect the earlier score. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

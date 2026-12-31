@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 68O.** Screen how far equal illumination can be weakened. Begin with calibrated preparation purity or a shared source bias and test if the two-pass distinction survives.
+**Current assignment — Note 68P.** Screen complementary exit records for a reset test that cancels unknown illumination, including failures and both paths.
 
 ## Current assessment
 
@@ -174,14 +174,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 68N |
+| Criterion | Assessment after 68O |
 |---|---|
-| Proof | [68N](LocalExchange/backfilter.md) Three single-pass means sharply constrain survival through two ideal projections. Redirecting a pass can preserve all three means while violating the bound. |
-| Simplicity | A single randomized statistic avoids calibrating an entire sphere. |
-| Measurable distinction | [Design](LocalExchange/backfilter-protocol.md) and [simulations](LocalExchange/backfilter-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [68O](LocalExchange/biasedbeam.md) A single biased beam gives every reset reading with ordinary projections. A scaled purity check can protect the earlier score. |
+| Simplicity | Three directions suffice for the false positive. |
+| Measurable distinction | [Design](LocalExchange/biasedbeam-protocol.md) and [simulations](LocalExchange/biasedbeam-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The test assumes equal illumination, exact projection on success and controlled losses. It does not distinguish standard quantum and wave predictions.
+**Current limit.** A matched source or even commuting filters do not ensure equal illumination.
 
 ## Progress
 
@@ -1296,8 +1296,9 @@
 | [68L](LocalExchange/capfield.md) | Can a local curvature bound explain a global law for the returning wave? | A positive curvature bounded by one reference turn forces an exact split into stationary and ordinary components. A two-loop average has a sharp error bound. |
 | [68M](LocalExchange/meridians.md) | Can a preparation that never enlarges angles be forced to copy a two-mode ray? | An angle limit and one dark direction force a copy of the entire two-mode ray, up to conjugation. Passive filtering can break the limit. |
 | [68N](LocalExchange/backfilter.md) | What does approximate angular agreement predict for an unmeasured return? | Three single-pass means sharply constrain survival through two ideal projections. Redirecting a pass can preserve all three means while violating the bound. |
-| [68O](#from-a-wave-to-a-detector-record) | Screen how far equal illumination can be weakened. Begin with calibrated preparation purity or a shared source bias and test if the two-pass distinction survives. | Next |
-| [68P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [68O](LocalExchange/biasedbeam.md) | Can uneven illumination imitate the return from a reset? | A single biased beam gives every reset reading with ordinary projections. A scaled purity check can protect the earlier score. |
+| [68P](#from-a-wave-to-a-detector-record) | Screen complementary exit records for a reset test that cancels unknown illumination, including failures and both paths. | Next |
+| [68Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5479,7 +5480,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 68N.** A single randomized statistic avoids calibrating an entire sphere.
 
-**Next assignment, 68O.** Screen how far equal illumination can be weakened. Begin with calibrated preparation purity or a shared source bias and test if the two-pass distinction survives.
+**Decision 1060, 31 December 2026.** [68O](LocalExchange/biasedbeam.md) A single biased beam gives every reset reading with ordinary projections. A scaled purity check can protect the earlier score. A matched source or even commuting filters do not ensure equal illumination.
+
+**Simplicity check after 68O.** Three directions suffice for the false positive.
+
+**Next assignment, 68P.** Screen complementary exit records for a reset test that cancels unknown illumination, including failures and both paths.
 
 ## Define what light could minimize
 
@@ -7802,6 +7807,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[68M · What a dark direction forces](LocalExchange/meridians.md)** An angle limit and one dark direction force a copy of the entire two-mode ray, up to conjugation. Passive filtering can break the limit.
 
 **[68N · A third filter predicts the return](LocalExchange/backfilter.md)** Three single-pass means sharply constrain survival through two ideal projections. Redirecting a pass can preserve all three means while violating the bound.
+
+**[68O · Unequal light imitates a reset](LocalExchange/biasedbeam.md)** A single biased beam gives every reset reading with ordinary projections. A scaled purity check can protect the earlier score.
 
 ## Decide what survives
 
