@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 62B.** Screen a finite-error replacement for exact conservation. Find the least off-resonant transition strength needed to remove every dark input and test whether an autonomous detuned contact can attain it.
+**Current assignment — Note 62C.** Screen the smallest bare-energy change including failed launches. Check whether unitarity forces an additional cost and whether a reciprocal, time-independent contact can reach the lower limit.
 
 ## Current assessment
 
@@ -110,14 +110,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 62A |
+| Criterion | Assessment after 62B |
 |---|---|
-| Proof | [62A](LocalExchange/shells.md) Count the allowed pairs of starting and accepted states at matching energy. When this count just fits the input space, a positive success floor and a common mean force one payment at any crossing speed. |
-| Simplicity | Counting the allowed transitions removes an optimization assumption. Heating alone selects neither the spectrum nor the duration. |
-| Measurable distinction | [Design](LocalExchange/shells-protocol.md) and [simulations](LocalExchange/shells-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [62B](LocalExchange/detuned.md) For the split four-mode contact at a flat one-in-eight success rate, half of successes must change the total bare energy. The two changes cancel in the mean. |
+| Simplicity | Sorting the energy differences gives a finite-resolution test without exact conservation. |
+| Measurable distinction | [Design](LocalExchange/detuned-protocol.md) and [simulations](LocalExchange/detuned-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The claim assumes exact bare-energy conservation, a prepared empty meter and a verified count of all accepted states. The energy scale remains free.
+**Current limit.** The comparison counts only changes on accepted trials and assumes the physical output dimension and minimum efficiency are certified.
 
 ## Progress
 
@@ -1063,8 +1063,9 @@
 | [61Y](LocalExchange/unread.md) | Can a return reveal how many different payments occurred? | Resolving the meter energy can lower a full return from one to one half. Light alone can return perfectly for exactly the same two payments. A common partial return still gives a one-sided test. |
 | [61Z](LocalExchange/half-turn.md) | What can a single phase setting tell us about the spread of the energy? | One controlled phase and a known energy band give a sharp interval for the energy spread, including the change to a three-energy maximum and the full-turn ambiguity. |
 | [62A](LocalExchange/shells.md) | Can heating the receiver select the optimal crossing? | Count the allowed pairs of starting and accepted states at matching energy. When this count just fits the input space, a positive success floor and a common mean force one payment at any crossing speed. |
-| [62B](#from-a-wave-to-a-detector-record) | Screen a finite-error replacement for exact conservation. Find the least off-resonant transition strength needed to remove every dark input and test whether an autonomous detuned contact can attain it. | Next |
-| [62C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [62B](LocalExchange/detuned.md) | What bare-energy mismatch is unavoidable when all waves must be seen? | For the split four-mode contact at a flat one-in-eight success rate, half of successes must change the total bare energy. The two changes cancel in the mean. |
+| [62C](#from-a-wave-to-a-detector-record) | Screen the smallest bare-energy change including failed launches. Check whether unitarity forces an additional cost and whether a reciprocal, time-independent contact can reach the lower limit. | Next |
+| [62D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4546,7 +4547,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 62A.** Counting the allowed transitions removes an optimization assumption. Heating alone selects neither the spectrum nor the duration.
 
-**Next assignment, 62B.** Screen a finite-error replacement for exact conservation. Find the least off-resonant transition strength needed to remove every dark input and test whether an autonomous detuned contact can attain it.
+**Decision 891, 31 December 2026.** [62B](LocalExchange/detuned.md) For the split four-mode contact at a flat one-in-eight success rate, half of successes must change the total bare energy. The two changes cancel in the mean. The comparison counts only changes on accepted trials and assumes the physical output dimension and minimum efficiency are certified.
+
+**Simplicity check after 62B.** Sorting the energy differences gives a finite-resolution test without exact conservation.
+
+**Next assignment, 62C.** Screen the smallest bare-energy change including failed launches. Check whether unitarity forces an additional cost and whether a reciprocal, time-independent contact can reach the lower limit.
 
 ## Define what light could minimize
 
@@ -6531,6 +6536,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[61Z · How much can one interference fringe hide?](LocalExchange/half-turn.md)** One controlled phase and a known energy band give a sharp interval for the energy spread, including the change to a three-energy maximum and the full-turn ambiguity.
 
 **[62A · Which starting states can share a finish?](LocalExchange/shells.md)** Count the allowed pairs of starting and accepted states at matching energy. When this count just fits the input space, a positive success floor and a common mean force one payment at any crossing speed.
+
+**[62B · How often must the parts change their total energy?](LocalExchange/detuned.md)** For the split four-mode contact at a flat one-in-eight success rate, half of successes must change the total bare energy. The two changes cancel in the mean.
 
 ## Decide what survives
 
