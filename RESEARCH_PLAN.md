@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 67W.** Screen whether using ordinary partial records can avoid the exponentially rare full run in a fixed two-lamp experiment.
+**Current assignment — Note 67X.** Screen a rigorous optimization over adaptive phase choices to replace the unattainable polygon envelope. Check the same heat score and risk targets.
 
 ## Current assessment
 
@@ -168,14 +168,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 67V |
+| Criterion | Assessment after 67W |
 |---|---|
-| Proof | [67V](LocalExchange/twolamps.md) For an even number of equally spaced phases, a divisible wave with any fixed finite reserve can reproduce the specified ideal heat law exactly up to efficiency two divided by the phase count. Above it some finite sequence distinguishes the laws. |
-| Simplicity | Two receivers suffice. The numerical threshold matches a known measurement incompatibility result while the reserve affects the waiting time. |
-| Measurable distinction | [Design](LocalExchange/twolamps-protocol.md) and [simulations](LocalExchange/twolamps-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [67W](LocalExchange/heatchord.md) Partial heating reduces the sufficient sample from 99,556 to 52,882 blocks on the same risk criteria. The factor of two target failed. |
+| Simplicity | Polygon chord lengths bound the heat of an adaptive wave through an ordinary sum of independent draws. |
+| Measurable distinction | [Design](LocalExchange/heatchord-protocol.md) and [simulations](LocalExchange/heatchord-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Ideal accounting is essential. A qualifying sequence can take longer than any practical experiment and a mere flag has no certified heat cost.
+**Current limit.** The comparison distribution combines incompatible optimal directions. Even the best partial score still needs at least eleven hits for guaranteed credit.
 
 ## Progress
 
@@ -1272,8 +1272,9 @@
 | [67T](LocalExchange/phasepeaks.md) | Can random quarter-turns replace a uniformly random mixer in the repeat test? | A fixed mixer and sufficiently independent quarter-turns preserve the repeat test. Four-wise independence alone admits a false positive even with an exact energy audit. |
 | [67U](LocalExchange/metered.md) | Can a bound on the energy of each pulse replace thousands of modes? | A verified 1.02 energy ceiling per launch reduces the finite example to 32 receivers and ten launches. The block success bounds are 1.02% for the wave versus at least 28.59% for the photon model at 50% absorption. |
 | [67V](LocalExchange/twolamps.md) | Can two receivers distinguish every finite reserve, and is there an exact loss threshold? | For an even number of equally spaced phases, a divisible wave with any fixed finite reserve can reproduce the specified ideal heat law exactly up to efficiency two divided by the phase count. Above it some finite sequence distinguishes the laws. |
-| [67W](#from-a-wave-to-a-detector-record) | Screen whether using ordinary partial records can avoid the exponentially rare full run in a fixed two-lamp experiment. | Next |
-| [67X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [67W](LocalExchange/heatchord.md) | Can a partial heat record do better than a full run? | Partial heating reduces the sufficient sample from 99,556 to 52,882 blocks on the same risk criteria. The factor of two target failed. |
+| [67X](#from-a-wave-to-a-detector-record) | Screen a rigorous optimization over adaptive phase choices to replace the unattainable polygon envelope. Check the same heat score and risk targets. | Next |
+| [67Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5380,7 +5381,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 67V.** Two receivers suffice. The numerical threshold matches a known measurement incompatibility result while the reserve affects the waiting time.
 
-**Next assignment, 67W.** Screen whether using ordinary partial records can avoid the exponentially rare full run in a fixed two-lamp experiment.
+**Decision 1042, 31 December 2026.** [67W](LocalExchange/heatchord.md) Partial heating reduces the sufficient sample from 99,556 to 52,882 blocks on the same risk criteria. The factor of two target failed. The comparison distribution combines incompatible optimal directions. Even the best partial score still needs at least eleven hits for guaranteed credit.
+
+**Simplicity check after 67W.** Polygon chord lengths bound the heat of an adaptive wave through an ordinary sum of independent draws.
+
+**Next assignment, 67X.** Screen a rigorous optimization over adaptive phase choices to replace the unattainable polygon envelope. Check the same heat score and risk targets.
 
 ## Define what light could minimize
 
@@ -7667,6 +7672,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[67U · A ceiling on each launch](LocalExchange/metered.md)** A verified 1.02 energy ceiling per launch reduces the finite example to 32 receivers and ten launches. The block success bounds are 1.02% for the wave versus at least 28.59% for the photon model at 50% absorption.
 
 **[67V · Two lamps and an exact efficiency threshold](LocalExchange/twolamps.md)** For an even number of equally spaced phases, a divisible wave with any fixed finite reserve can reproduce the specified ideal heat law exactly up to efficiency two divided by the phase count. Above it some finite sequence distinguishes the laws.
+
+**[67W · A regular polygon prices partial records](LocalExchange/heatchord.md)** Partial heating reduces the sufficient sample from 99,556 to 52,882 blocks on the same risk criteria. The factor of two target failed.
 
 ## Decide what survives
 
