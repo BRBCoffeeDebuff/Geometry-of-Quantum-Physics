@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 66I.** Screen a stationary transition that leaves a material mark and account for the outgoing radiation required by scattering.
+**Current assignment — Note 66J.** Screen and bound the energy that must escape on successful activation when pulse delays are distinguishable. Separate a full clock from finitely many tested shifts.
 
 ## Current assessment
 
@@ -156,14 +156,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 66H |
+| Criterion | Assessment after 66I |
 |---|---|
-| Proof | [66H](LocalExchange/tailcount.md) Two resonances retain 40.55% after an equal wait. A sum of late fractions of orthogonal inputs cannot exceed the number of internal amplitudes. |
-| Simplicity | The same output histogram tests two ages of a pulse. Orthogonality explains why the sum counts storage directions. |
-| Measurable distinction | [Design](LocalExchange/tailcount-protocol.md) and [simulations](LocalExchange/tailcount-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [66I](LocalExchange/redexit.md) A lower-frequency exit can pay for a material change. Two coherent inputs activate it with probabilities .89845 and .67234. Halving the gap at fixed rates preserves both. |
+| Simplicity | A circle of phases bounds the contrast directly from the fraction accepted. A two-channel scattering calculation closes the energy balance. |
+| Measurable distinction | [Design](LocalExchange/redexit-protocol.md) and [simulations](LocalExchange/redexit-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Uncalibrated propagation time can mimic storage. All the light eventually leaves this model.
+**Current limit.** The level spacing, photon, stable state and probability rule are supplied. No individual selection principle follows.
 
 ## Progress
 
@@ -1220,8 +1220,9 @@
 | [66F](LocalExchange/samecontact.md) | Can a fixed thermal contact write the same mark as a programmed swap? | A matched exchange drops from 45% marked to 9% on repetition. Under a fixed symmetric thermal generator the rate cannot fall from a thermal blank. The three-setting threshold also costs more states. |
 | [66G](LocalExchange/holdpulse.md) | Can a fixed resonant contact load a pulse and keep it for another pulse length? | One fixed resonance can keep at most one quarter after a wait as long as the drive. An equal-power phase change can leave zero. |
 | [66H](LocalExchange/tailcount.md) | How many internal modes does one late histogram require? | Two resonances retain 40.55% after an equal wait. A sum of late fractions of orthogonal inputs cannot exceed the number of internal amplitudes. |
-| [66I](#from-a-wave-to-a-detector-record) | Screen a stationary transition that leaves a material mark and account for the outgoing radiation required by scattering. | Next |
-| [66J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [66I](LocalExchange/redexit.md) | When the material keeps a mark, what happens to the photon? | A lower-frequency exit can pay for a material change. Two coherent inputs activate it with probabilities .89845 and .67234. Halving the gap at fixed rates preserves both. |
+| [66J](#from-a-wave-to-a-detector-record) | Screen and bound the energy that must escape on successful activation when pulse delays are distinguishable. Separate a full clock from finitely many tested shifts. | Next |
+| [66K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5162,7 +5163,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 66H.** The same output histogram tests two ages of a pulse. Orthogonality explains why the sum counts storage directions.
 
-**Next assignment, 66I.** Screen a stationary transition that leaves a material mark and account for the outgoing radiation required by scattering.
+**Decision 1002, 31 December 2026.** [66I](LocalExchange/redexit.md) A lower-frequency exit can pay for a material change. Two coherent inputs activate it with probabilities .89845 and .67234. Halving the gap at fixed rates preserves both. The level spacing, photon, stable state and probability rule are supplied. No individual selection principle follows.
+
+**Simplicity check after 66I.** A circle of phases bounds the contrast directly from the fraction accepted. A two-channel scattering calculation closes the energy balance.
+
+**Next assignment, 66J.** Screen and bound the energy that must escape on successful activation when pulse delays are distinguishable. Separate a full clock from finitely many tested shifts.
 
 ## Define what light could minimize
 
@@ -7369,6 +7374,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[66G · A pulse, an equal wait and a quarter left](LocalExchange/holdpulse.md)** One fixed resonance can keep at most one quarter after a wait as long as the drive. An equal-power phase change can leave zero.
 
 **[66H · Counting storage modes from one late histogram](LocalExchange/tailcount.md)** Two resonances retain 40.55% after an equal wait. A sum of late fractions of orthogonal inputs cannot exceed the number of internal amplitudes.
+
+**[66I · What leaves when the atom keeps a mark?](LocalExchange/redexit.md)** A lower-frequency exit can pay for a material change. Two coherent inputs activate it with probabilities .89845 and .67234. Halving the gap at fixed rates preserves both.
 
 ## Decide what survives
 
