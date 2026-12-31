@@ -1,5 +1,7 @@
 # One pulse, two possible times, one detector record
 
+[How many states can hide behind one mark?](LocalExchange/what-one-mark-hides.md) Three pairs of time slots and three phases test how much a single counter reading can conceal. The proof explains why eight preparations can miss it. [Proofs, controls and replay](LocalExchange/README.md).
+
 [Where did the phase of the first flash go?](LocalExchange/what-two-flashes-test.md) Four timed flashes expose a limit of three grouped readings. A sum of powers and a coherent receiver agree until one sign is reversed. [Proofs, controls and replay](LocalExchange/README.md).
 
 [Why would a counter fire when we put a filter in?](LocalExchange/what-the-open-path-tests.md) A 15-card local model fits all 36 predictions of a photon experiment. The geometry of delayed pulses shows which additional detector assumption the comparison tests. [Proofs, controls and replay](LocalExchange/README.md).

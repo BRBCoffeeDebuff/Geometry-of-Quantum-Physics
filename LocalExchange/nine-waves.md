@@ -75,7 +75,7 @@ Therefore $(\operatorname{Tr}B)^3>\operatorname{Tr}B^2$ and $\operatorname{Tr}\s
 ## Attempts to fool it
 
 * The [hidden sign receiver](dark-train.md) uses the vector $(1,1,1,-1)/\sqrt8$ for absorption. It matches the old grouped test. On the nine waves it gives the triple $0,3/16,3/16$ three times.
-* Even every real input can be fooled. Take $E'=(I_2\otimes\begin{smallmatrix}1&i\\-i&1\end{smallmatrix})/8$, meaning two identical diagonal blocks and zero between blocks. Both nonzero eigenvalues are $1/4$. The trace square root is one and all real unit inputs give $1/8$. Complex phases reveal the discrepancy. A common rephasing of both mode coordinates and probe descriptions changes none of the predictions.
+* Even every real input can be fooled. Take $E'$ block diagonal with two identical blocks, each with diagonal entries $1/8$ and off-diagonal entries $i/8,-i/8$. Both nonzero eigenvalues are $1/4$. The trace square root is one and all real unit inputs give $1/8$. Complex phases reveal the discrepancy. A common rephasing of both mode coordinates and probe descriptions changes none of the predictions.
 * An effect with $I_3/8$ on the tested space and zero on the fourth mode gives the same nine answers as $I_4/8$. The measurement therefore says nothing about flatness on the entire space. It does exclude one accepting direction in both cases.
 
 ## An experiment with a single decision
