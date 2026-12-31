@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 68Q.** Screen the full two-projector record for a converse. Determine when a classical sequence reproduces it and what further setting would expose a physical distinction.
+**Current assignment — Note 68R.** Screen a third setting and an order test for fixed internal angles versus projection that changes the surviving components.
 
 ## Current assessment
 
@@ -174,14 +174,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 68P |
+| Criterion | Assessment after 68Q |
 |---|---|
-| Proof | [68P](LocalExchange/twoexits.md) The two arms must leak equally on a prepared input. A bypass gives a source-independent error bound and a 3,600-launch design. |
-| Simplicity | The cancellation uses one vector sum and eliminates the third filter and equal illumination. |
-| Measurable distinction | [Design](LocalExchange/twoexits-protocol.md) and [simulations](LocalExchange/twoexits-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [68Q](LocalExchange/missingbits.md) Every ideal alternating record has a fixed random repeat probability per trial. With erasures, a finite convex criterion characterizes compatibility. |
+| Simplicity | An incomplete four-answer record can still fix its repeat count. |
+| Measurable distinction | [Design](LocalExchange/missingbits-protocol.md) and [simulations](LocalExchange/missingbits-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Loss can imitate a one-arm reset. Matched changes on both arms can escape detection.
+**Current limit.** The equivalence concerns labeled records with no recombination. It supplies no physical source of individual outcomes.
 
 ## Progress
 
@@ -1298,8 +1298,9 @@
 | [68N](LocalExchange/backfilter.md) | What does approximate angular agreement predict for an unmeasured return? | Three single-pass means sharply constrain survival through two ideal projections. Redirecting a pass can preserve all three means while violating the bound. |
 | [68O](LocalExchange/biasedbeam.md) | Can uneven illumination imitate the return from a reset? | A single biased beam gives every reset reading with ordinary projections. A scaled purity check can protect the earlier score. |
 | [68P](LocalExchange/twoexits.md) | Can the two exits of one filter replace the source calibration? | The two arms must leak equally on a prepared input. A bypass gives a source-independent error bound and a 3,600-launch design. |
-| [68Q](#from-a-wave-to-a-detector-record) | Screen the full two-projector record for a converse. Determine when a classical sequence reproduces it and what further setting would expose a physical distinction. | Next |
-| [68R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [68Q](LocalExchange/missingbits.md) | What can the complete record of two alternating filters ever distinguish? | Every ideal alternating record has a fixed random repeat probability per trial. With erasures, a finite convex criterion characterizes compatibility. |
+| [68R](#from-a-wave-to-a-detector-record) | Screen a third setting and an order test for fixed internal angles versus projection that changes the surviving components. | Next |
+| [68S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5489,7 +5490,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 68P.** The cancellation uses one vector sum and eliminates the third filter and equal illumination.
 
-**Next assignment, 68Q.** Screen the full two-projector record for a converse. Determine when a classical sequence reproduces it and what further setting would expose a physical distinction.
+**Decision 1062, 31 December 2026.** [68Q](LocalExchange/missingbits.md) Every ideal alternating record has a fixed random repeat probability per trial. With erasures, a finite convex criterion characterizes compatibility. The equivalence concerns labeled records with no recombination. It supplies no physical source of individual outcomes.
+
+**Simplicity check after 68Q.** An incomplete four-answer record can still fix its repeat count.
+
+**Next assignment, 68R.** Screen a third setting and an order test for fixed internal angles versus projection that changes the surviving components.
 
 ## Define what light could minimize
 
@@ -7816,6 +7821,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[68O · Unequal light imitates a reset](LocalExchange/biasedbeam.md)** A single biased beam gives every reset reading with ordinary projections. A scaled purity check can protect the earlier score.
 
 **[68P · Keep both exits](LocalExchange/twoexits.md)** The two arms must leak equally on a prepared input. A bypass gives a source-independent error bound and a 3,600-launch design.
+
+**[68Q · Two analyzers and one hidden coin](LocalExchange/missingbits.md)** Every ideal alternating record has a fixed random repeat probability per trial. With erasures, a finite convex criterion characterizes compatibility.
 
 ## Decide what survives
 
