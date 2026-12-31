@@ -2945,6 +2945,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Calibrate the counters using just vacuum and one photon](OpticalStates/freeclick.md) · Matched count-dependent responses calibrated only on vacuum and one photon suffice. Three and four photons instead of zero and one can fake half the ideal bright signal at a silent dark port.
 
+## 663. Three readers and ten ways to divide the light
+
+[Three readers and ten ways to divide the light](OpticalStates/threereaders.md) · A random complex direction and three independent copies of any count response give a sharp lower bound of one tenth mean squared error for every photon number except one.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
