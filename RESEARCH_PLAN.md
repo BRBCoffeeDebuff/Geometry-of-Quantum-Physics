@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 67S.** Screen whether repeated payments to one randomly chosen output can test arbitrary finite storage and positive absorption in sufficiently many modes.
+**Current assignment — Note 67T.** Screen whether independent phase turns and a fixed mixer give the needed tail bound for every finite reserve, and test what limited independence can guarantee.
 
 ## Current assessment
 
@@ -168,14 +168,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 67R |
+| Criterion | Assessment after 67S |
 |---|---|
-| Proof | [67R](LocalExchange/quartermix.md) Four-wise independence of phase choices suffices for a robust wave bound. An explicit control passes every triple check but focuses all energy in two ports. |
-| Simplicity | One fixed mixer and relative turns suffice. Equal thirds work too, so a unique fourfold rule has not been derived. |
-| Measurable distinction | [Design](LocalExchange/quartermix-protocol.md) and [simulations](LocalExchange/quartermix-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [67S](LocalExchange/repeatheat.md) For each finite local reserve and positive absorption, a growing random mixer can separate the wave bound and photon prediction. With one unit saved the example gives below .50% versus 42.57% per block. |
+| Simplicity | The largest block heat and total audit replace gate-level thermal selection. Ordinary repeated destinations give the photon comparison. |
+| Measurable distinction | [Design](LocalExchange/repeatheat-protocol.md) and [simulations](LocalExchange/repeatheat-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The phase statistics must hold physically after the inputs are committed. The instantaneous test fails for stores large enough to pay an entire mark.
+**Current limit.** The mode count can become enormous. The proof needs genuine local withdrawals, a complete budget and independent random mixing.
 
 ## Progress
 
@@ -1268,8 +1268,9 @@
 | [67P](LocalExchange/brightest.md) | Can randomizing the optical basis tolerate half the light escaping? | A randomized 31-mode calculation separates a locally funded wave from the photon prediction at 50% absorption. The conservative excess is .02621 per launch. |
 | [67Q](LocalExchange/phasemixer.md) | Can one fixed mixer and changing phases replace 32 different routes? | A fixed Fourier mixer with changing phases can retain the 50% absorption comparison. A frozen phase control passes every separate input intensity test and can fake the result. |
 | [67R](LocalExchange/quartermix.md) | How much randomness does the quarter-turn experiment need? | Four-wise independence of phase choices suffices for a robust wave bound. An explicit control passes every triple check but focuses all energy in two ports. |
-| [67S](#from-a-wave-to-a-detector-record) | Screen whether repeated payments to one randomly chosen output can test arbitrary finite storage and positive absorption in sufficiently many modes. | Next |
-| [67T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [67S](LocalExchange/repeatheat.md) | Can repeated heating test every finite reserve at any positive absorption? | For each finite local reserve and positive absorption, a growing random mixer can separate the wave bound and photon prediction. With one unit saved the example gives below .50% versus 42.57% per block. |
+| [67T](#from-a-wave-to-a-detector-record) | Screen whether independent phase turns and a fixed mixer give the needed tail bound for every finite reserve, and test what limited independence can guarantee. | Next |
+| [67U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5360,7 +5361,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 67R.** One fixed mixer and relative turns suffice. Equal thirds work too, so a unique fourfold rule has not been derived.
 
-**Next assignment, 67S.** Screen whether repeated payments to one randomly chosen output can test arbitrary finite storage and positive absorption in sufficiently many modes.
+**Decision 1038, 31 December 2026.** [67S](LocalExchange/repeatheat.md) For each finite local reserve and positive absorption, a growing random mixer can separate the wave bound and photon prediction. With one unit saved the example gives below .50% versus 42.57% per block. The mode count can become enormous. The proof needs genuine local withdrawals, a complete budget and independent random mixing.
+
+**Simplicity check after 67S.** The largest block heat and total audit replace gate-level thermal selection. Ordinary repeated destinations give the photon comparison.
+
+**Next assignment, 67T.** Screen whether independent phase turns and a fixed mixer give the needed tail bound for every finite reserve, and test what limited independence can guarantee.
 
 ## Define what light could minimize
 
@@ -7639,6 +7644,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[67Q · One mixer and 31 phase patterns](LocalExchange/phasemixer.md)** A fixed Fourier mixer with changing phases can retain the 50% absorption comparison. A frozen phase control passes every separate input intensity test and can fake the result.
 
 **[67R · Random quarter-turns and a hidden correlation](LocalExchange/quartermix.md)** Four-wise independence of phase choices suffices for a robust wave bound. An explicit control passes every triple check but focuses all energy in two ports.
+
+**[67S · Repeated heating and finite storage](LocalExchange/repeatheat.md)** For each finite local reserve and positive absorption, a growing random mixer can separate the wave bound and photon prediction. With one unit saved the example gives below .50% versus 42.57% per block.
 
 ## Decide what survives
 
