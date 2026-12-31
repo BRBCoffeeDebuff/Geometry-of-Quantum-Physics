@@ -33,7 +33,7 @@ Write $i\le j$ when $H_j-H_i$ is positive semidefinite. Equivalently, setting $j
 For any ordered string fill the slots as follows.
 
 1. Leave column $i$ dark if $b_i=0$. For a row $j$ set $Q_j=H_j$ if $b_j=0$ and $Q_j=0$ otherwise.
-2. For every remaining slot $(j,i)$ there is a unit Jones vector $v$ with $a=v^\dagger H_i v>b=v^\dagger Q_j v\ge0$. When $Q_j=0$ this follows from $H_i\ne0$. Otherwise $H_i\preceq H_j$ would contradict the chosen bits. A positive eigenvector of the difference suffices.
+2. For every remaining slot $(j,i)$ there is a unit Jones vector $v$ with $a=v^\dagger H_i v>b=v^\dagger Q_j v\ge0$. When $Q_j=0$ this follows from $H_i\ne0$. Otherwise $H_i\preceq H_j$ would contradict the chosen bits. An eigenvector with a positive eigenvalue of the difference suffices.
 3. Put energy $2/(a+b)$ in that slot in direction $v$. Setting $i$ sees $2a/(a+b)>1$. If $j$ should be silent it sees $2b/(a+b)<1$ there.
 
 Every firing choice passes in its own column in every row. Every silent choice fails throughout its own row. All zeros use darkness. Nonoverlapping smooth pulses of unit integrated shape suffice within slots. For a finite list the total energy is finite. If the smallest positive top eigenvalue among required differences is $\gamma$, $2m^2/\gamma$ energy units suffice. This loose estimate says nothing about fixed laboratory power or bandwidth limits.

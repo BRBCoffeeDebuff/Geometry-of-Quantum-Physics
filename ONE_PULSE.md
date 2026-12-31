@@ -1,5 +1,7 @@
 # One pulse, two possible times, one detector record
 
+[Why would a counter fire when we put a filter in?](LocalExchange/what-the-open-path-tests.md) A 15-card local model fits all 36 predictions of a photon experiment. The geometry of delayed pulses shows which additional detector assumption the comparison tests. [Proofs, controls and replay](LocalExchange/README.md).
+
 [What can a shutter miss?](LocalExchange/what-the-shutter-misses.md) Three count rates test an integrating receiver. A receiver that remembers dark intervals can match the quantum table even as the filters change. [Proofs, controls and replay](LocalExchange/README.md).
 
 [What can two counters tell us about one pair?](LocalExchange/what-the-counters-know.md) Six directions bound a single-pair contribution with calibrated counters. A classical wave and a different detector law match all twelve settings. [Proofs, controls and replay](LocalExchange/README.md).
