@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 61I.** Screen the finite-gate and reset cost of preserving optical order. Separate the receiver's actual initial state from the memory inferred by a late observer.
+**Current assignment — Note 61J.** Screen whether a coherent wave memory can enforce the same ordering before detection. Identify the minimum number of independent temporal modes.
 
 ## Current assessment
 
@@ -104,14 +104,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 61H |
+| Criterion | Assessment after 61I |
 |---|---|
-| Proof | [61H](LocalExchange/memory.md) With unknown extra lag up to D and filtered transmission w, a causal linear power response protecting every monotone decision has mean lag at least D√w/(1−w). A staircase attains it. |
-| Simplicity | At 98% transmission a single exponential is within 0.002% of the minimum mean lag. Its decay rate gives a simpler calibration. |
-| Measurable distinction | [Design](LocalExchange/memory-protocol.md) and [simulations](LocalExchange/memory-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [61I](LocalExchange/remaining.md) After 100 maximum-delay intervals at 98% throughput, the stationary response must retain at least 13.26% of its area. A common additive past cancels in the ordering test. |
+| Simplicity | One folded interval gives the sharp tail at any chosen deadline. A clocked reset can preserve comparisons within a gate. |
+| Measurable distinction | [Design](LocalExchange/remaining-protocol.md) and [simulations](LocalExchange/remaining-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The guarantee requires a common linear stage before the nonlinear decision and fails for an advance or a hard cutoff over unlimited observation times.
+**Current limit.** The remaining area measures neither reset energy nor a probability of spurious clicks. The common-past argument assumes addition of powers.
 
 ## Progress
 
@@ -1038,8 +1038,9 @@
 | [61F](LocalExchange/exceptions.md) | What fraction of local instructions must violate optical order? | Exactly 0.63767% of the weak model’s local instruction pairs must violate optical order at minimum, to five decimal places in percent. A four-group criterion checks full compatibility. |
 | [61G](LocalExchange/delayed.md) | Can the distance between time histories limit an apparent enhancement? | A translated pulse train attains the overlap bound on excess energy. A strict throughput margin gives quadratic sensitivity to small delays with bounded gain. An abrupt gate defeats any receiver-independent guarantee. |
 | [61H](LocalExchange/memory.md) | How fast can a causal receiver protect optical order against an unknown delay? | With unknown extra lag up to D and filtered transmission w, a causal linear power response protecting every monotone decision has mean lag at least D√w/(1−w). A staircase attains it. |
-| [61I](#from-a-wave-to-a-detector-record) | Screen the finite-gate and reset cost of preserving optical order. Separate the receiver's actual initial state from the memory inferred by a late observer. | Next |
-| [61J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [61I](LocalExchange/remaining.md) | How much of the response has to outlast the gate? | After 100 maximum-delay intervals at 98% throughput, the stationary response must retain at least 13.26% of its area. A common additive past cancels in the ordering test. |
+| [61J](#from-a-wave-to-a-detector-record) | Screen whether a coherent wave memory can enforce the same ordering before detection. Identify the minimum number of independent temporal modes. | Next |
+| [61K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4442,7 +4443,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 61H.** At 98% transmission a single exponential is within 0.002% of the minimum mean lag. Its decay rate gives a simpler calibration.
 
-**Next assignment, 61I.** Screen the finite-gate and reset cost of preserving optical order. Separate the receiver's actual initial state from the memory inferred by a late observer.
+**Decision 872, 31 December 2026.** [61I](LocalExchange/remaining.md) After 100 maximum-delay intervals at 98% throughput, the stationary response must retain at least 13.26% of its area. A common additive past cancels in the ordering test. The remaining area measures neither reset energy nor a probability of spurious clicks. The common-past argument assumes addition of powers.
+
+**Simplicity check after 61I.** One folded interval gives the sharp tail at any chosen deadline. A clocked reset can preserve comparisons within a gate.
+
+**Next assignment, 61J.** Screen whether a coherent wave memory can enforce the same ordering before detection. Identify the minimum number of independent temporal modes.
 
 ## Define what light could minimize
 
@@ -6389,6 +6394,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[61G · How much can a slight delay change the optical test?](LocalExchange/delayed.md)** A translated pulse train attains the overlap bound on excess energy. A strict throughput margin gives quadratic sensitivity to small delays with bounded gain. An abrupt gate defeats any receiver-independent guarantee.
 
 **[61H · How fast can a receiver forget the pulse?](LocalExchange/memory.md)** With unknown extra lag up to D and filtered transmission w, a causal linear power response protecting every monotone decision has mean lag at least D√w/(1−w). A staircase attains it.
+
+**[61I · How much of a pulse survives the gate?](LocalExchange/remaining.md)** After 100 maximum-delay intervals at 98% throughput, the stationary response must retain at least 13.26% of its area. A common additive past cancels in the ordering test.
 
 ## Decide what survives
 
