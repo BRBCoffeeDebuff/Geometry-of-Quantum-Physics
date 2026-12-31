@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 67T.** Screen whether independent phase turns and a fixed mixer give the needed tail bound for every finite reserve, and test what limited independence can guarantee.
+**Current assignment — Note 67U.** Screen whether recorded upper bounds on block or launch energy can reduce the required number of receivers while retaining arbitrary finite local reserves.
 
 ## Current assessment
 
@@ -168,14 +168,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 67S |
+| Criterion | Assessment after 67T |
 |---|---|
-| Proof | [67S](LocalExchange/repeatheat.md) For each finite local reserve and positive absorption, a growing random mixer can separate the wave bound and photon prediction. With one unit saved the example gives below .50% versus 42.57% per block. |
-| Simplicity | The largest block heat and total audit replace gate-level thermal selection. Ordinary repeated destinations give the photon comparison. |
-| Measurable distinction | [Design](LocalExchange/repeatheat-protocol.md) and [simulations](LocalExchange/repeatheat-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [67T](LocalExchange/phasepeaks.md) A fixed mixer and sufficiently independent quarter-turns preserve the repeat test. Four-wise independence alone admits a false positive even with an exact energy audit. |
+| Simplicity | A high moment replaces a uniformly random mixer. The same low moment used for the average test cannot protect this tail. |
+| Measurable distinction | [Design](LocalExchange/phasepeaks-protocol.md) and [simulations](LocalExchange/phasepeaks-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The mode count can become enormous. The proof needs genuine local withdrawals, a complete budget and independent random mixing.
+**Current limit.** Many phase controls and precise relative powers are required. The broken model can exploit bright bursts.
 
 ## Progress
 
@@ -1269,8 +1269,9 @@
 | [67Q](LocalExchange/phasemixer.md) | Can one fixed mixer and changing phases replace 32 different routes? | A fixed Fourier mixer with changing phases can retain the 50% absorption comparison. A frozen phase control passes every separate input intensity test and can fake the result. |
 | [67R](LocalExchange/quartermix.md) | How much randomness does the quarter-turn experiment need? | Four-wise independence of phase choices suffices for a robust wave bound. An explicit control passes every triple check but focuses all energy in two ports. |
 | [67S](LocalExchange/repeatheat.md) | Can repeated heating test every finite reserve at any positive absorption? | For each finite local reserve and positive absorption, a growing random mixer can separate the wave bound and photon prediction. With one unit saved the example gives below .50% versus 42.57% per block. |
-| [67T](#from-a-wave-to-a-detector-record) | Screen whether independent phase turns and a fixed mixer give the needed tail bound for every finite reserve, and test what limited independence can guarantee. | Next |
-| [67U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [67T](LocalExchange/phasepeaks.md) | Can random quarter-turns replace a uniformly random mixer in the repeat test? | A fixed mixer and sufficiently independent quarter-turns preserve the repeat test. Four-wise independence alone admits a false positive even with an exact energy audit. |
+| [67U](#from-a-wave-to-a-detector-record) | Screen whether recorded upper bounds on block or launch energy can reduce the required number of receivers while retaining arbitrary finite local reserves. | Next |
+| [67V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5365,7 +5366,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 67S.** The largest block heat and total audit replace gate-level thermal selection. Ordinary repeated destinations give the photon comparison.
 
-**Next assignment, 67T.** Screen whether independent phase turns and a fixed mixer give the needed tail bound for every finite reserve, and test what limited independence can guarantee.
+**Decision 1039, 31 December 2026.** [67T](LocalExchange/phasepeaks.md) A fixed mixer and sufficiently independent quarter-turns preserve the repeat test. Four-wise independence alone admits a false positive even with an exact energy audit. Many phase controls and precise relative powers are required. The broken model can exploit bright bursts.
+
+**Simplicity check after 67T.** A high moment replaces a uniformly random mixer. The same low moment used for the average test cannot protect this tail.
+
+**Next assignment, 67U.** Screen whether recorded upper bounds on block or launch energy can reduce the required number of receivers while retaining arbitrary finite local reserves.
 
 ## Define what light could minimize
 
@@ -7646,6 +7651,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[67R · Random quarter-turns and a hidden correlation](LocalExchange/quartermix.md)** Four-wise independence of phase choices suffices for a robust wave bound. An explicit control passes every triple check but focuses all energy in two ports.
 
 **[67S · Repeated heating and finite storage](LocalExchange/repeatheat.md)** For each finite local reserve and positive absorption, a growing random mixer can separate the wave bound and photon prediction. With one unit saved the example gives below .50% versus 42.57% per block.
+
+**[67T · Rare peaks under random quarter-turns](LocalExchange/phasepeaks.md)** A fixed mixer and sufficiently independent quarter-turns preserve the repeat test. Four-wise independence alone admits a false positive even with an exact energy audit.
 
 ## Decide what survives
 
