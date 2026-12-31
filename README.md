@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [One meter for unknown inputs](OpticalStates/anyinput.md) For three and four paths short lists minimize worst total share movement. Dividing by the full reveal price admits every calibrated mask family.
+**Current finding** · [One meter across overlapping groups](OpticalStates/overlapcost.md) A common random order proves the exact minimum worst cost for any finite path count. Short lists attain it and beat occasional full revelation whenever more than two paths partly decohere.
 
 [What can an earlier wave tell us about later answers?](OpticalStates/what-the-record-predicts.md) Writing errors and hidden meter noise have different physical effects. One sealed reading and two later signs test a shared plan. [Replay Notes 58U–58Z](OpticalStates/README.md#replay).
 
@@ -747,6 +747,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [59C · Will a biased input still favor a single sudden change?](OpticalStates/biasedjump.md) | The known unambiguous receiver also minimizes share movement for known bias. A fixed binary meter minimizing worst-case cost instead reveals the path occasionally. |
 | [59D · Can ruling out paths cost less than picking a winner?](OpticalStates/shortlist.md) | At half coherence on three equal paths an exclusion costs one sixth while occasional whole revelation costs one third. Nested lists attain the sharp bound at every deadline. |
 | [59E · Does the best meter for unknown input have to reveal a whole path?](OpticalStates/anyinput.md) | For three and four paths short lists minimize worst total share movement. Dividing by the full reveal price admits every calibrated mask family. |
+| [59F · Can overlapping groups of illuminated paths close the gap?](OpticalStates/overlapcost.md) | A common random order proves the exact minimum worst cost for any finite path count. Short lists attain it and beat occasional full revelation whenever more than two paths partly decohere. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

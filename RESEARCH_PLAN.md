@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 59F.** Screen the unresolved larger case. Test whether averaging over overlapping input faces gives a sharp universal lower bound or a counterexample.
+**Current assignment — Note 59G.** Screen whether the physical act of splitting a path and coherently putting it back constrains the meter enough to force whole-path records. Quantify the tradeoff with cheaper partial reports, allow finite errors, and separate the cost of a record from a universal action scale.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 59E](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 59F](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What can an earlier wave tell us about later answers?](OpticalStates/what-the-record-predicts.md) Writing errors and hidden meter noise have different physical effects. One sealed reading and two later signs test a shared plan. [Replay Notes 58U–58Z](OpticalStates/README.md#replay).
 
@@ -86,14 +86,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 59E |
+| Criterion | Assessment after 59F |
 |---|---|
-| Proof | [Derivation](OpticalStates/anyinput-proof.md) and boundary of validity. |
-| Simplicity | A pairwise convexity argument reduces a continuous family of inputs to a finite choice of support size. |
-| Measurable distinction | [Tests](OpticalStates/anyinput-check.md) and [results](OpticalStates/anyinput-data.csv). |
+| Proof | [Derivation](OpticalStates/overlapcost-proof.md) and boundary of validity. |
+| Simplicity | A size-biased ordering evaluates all overlapping groups at once. The construction is a proof device. |
+| Measurable distinction | [Tests](OpticalStates/overlapcost-check.md) and [results](OpticalStates/overlapcost-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The meter can be independent of the input while the posterior display still requires its prior.
+**Current limit.** Phase-preserving efficiency and fixed-height recording remain inputs. This result constrains estimates, leaving irreversible marks and quantization open.
 
 ## Progress
 
@@ -965,8 +965,9 @@
 | [59C](OpticalStates/biasedjump.md) | Will a biased input still favor a single sudden change? | The known unambiguous receiver also minimizes share movement for known bias. A fixed binary meter minimizing worst-case cost instead reveals the path occasionally. |
 | [59D](OpticalStates/shortlist.md) | Can ruling out paths cost less than picking a winner? | At half coherence on three equal paths an exclusion costs one sixth while occasional whole revelation costs one third. Nested lists attain the sharp bound at every deadline. |
 | [59E](OpticalStates/anyinput.md) | Does the best meter for unknown input have to reveal a whole path? | For three and four paths short lists minimize worst total share movement. Dividing by the full reveal price admits every calibrated mask family. |
-| [59F](#from-a-wave-to-a-detector-record) | Can overlapping groups of illuminated paths close the gap? | Next |
-| [59G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [59F](OpticalStates/overlapcost.md) | Can overlapping groups of illuminated paths close the gap? | A common random order proves the exact minimum worst cost for any finite path count. Short lists attain it and beat occasional full revelation whenever more than two paths partly decohere. |
+| [59G](#from-a-wave-to-a-detector-record) | How accurately must a split path recombine to rule out the cheapest lists? | Next |
+| [59H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4140,7 +4141,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 59E.** A pairwise convexity argument reduces a continuous family of inputs to a finite choice of support size.
 
-**Next assignment, 59F.** Screen the unresolved larger case. Test whether averaging over overlapping input faces gives a sharp universal lower bound or a counterexample.
+**Eight hundred and seventeenth decision, 31 December 2026.** [59F](OpticalStates/overlapcost.md) closes the higher-dimensional minimax problem for fixed positive diagonal instruments. Its optimal lists conflict with exact regrouping.
+
+**Simplicity check after 59F.** A size-biased ordering evaluates all overlapping groups at once. The construction is a proof device.
+
+**Next assignment, 59G.** Screen whether the physical act of splitting a path and coherently putting it back constrains the meter enough to force whole-path records. Quantify the tradeoff with cheaper partial reports, allow finite errors, and separate the cost of a record from a universal action scale.
 
 ## Define what light could minimize
 
@@ -5977,6 +5982,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[59D · When a shorter list costs less](OpticalStates/shortlist.md)** At half coherence on three equal paths an exclusion costs one sixth while occasional whole revelation costs one third. Nested lists attain the sharp bound at every deadline.
 
 **[59E · One meter for unknown inputs](OpticalStates/anyinput.md)** For three and four paths short lists minimize worst total share movement. Dividing by the full reveal price admits every calibrated mask family.
+
+**[59F · One meter across overlapping groups](OpticalStates/overlapcost.md)** A common random order proves the exact minimum worst cost for any finite path count. Short lists attain it and beat occasional full revelation whenever more than two paths partly decohere.
 
 ## Decide what survives
 

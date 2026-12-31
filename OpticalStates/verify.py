@@ -626,7 +626,8 @@ def main():
                        "fairscale.py", "fairscale_plot.py",
                        "biasedjump.py", "biasedjump_plot.py",
                        "shortlist.py", "shortlist_plot.py",
-                       "anyinput.py", "anyinput_plot.py"):
+                       "anyinput.py", "anyinput_plot.py",
+                       "overlapcost.py", "overlapcost_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

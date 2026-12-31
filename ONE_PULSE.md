@@ -3241,6 +3241,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One meter for unknown inputs](OpticalStates/anyinput.md) · For three and four paths short lists minimize worst total share movement. Dividing by the full reveal price admits every calibrated mask family.
 
+## 737. One meter across overlapping groups
+
+[One meter across overlapping groups](OpticalStates/overlapcost.md) · A common random order proves the exact minimum worst cost for any finite path count. Short lists attain it and beat occasional full revelation whenever more than two paths partly decohere.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
