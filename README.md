@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Does a first answer last?](OpticalStates/firstlabel.md) A first-path audit bounds every later loss of confidence under nondemolition. A rotating probe can hide complete tick dependence from cumulative timing tests.
 
+[What can one path announcement prove?](OpticalStates/what-an-answer-proves.md) An independent check can certify the outgoing wave. The time of its first announcement can still hide a rotating control. [Replay Notes 59G–59L](OpticalStates/README.md#replay).
+
 [Can the cheapest wave record explain a single outcome?](OpticalStates/what-a-record-selects.md) Three paths give a direct counterexample. A fixed meter can minimize its worst cost by returning a list of paths. [Replay Notes 59A–59F](OpticalStates/README.md#replay).
 
 [What can an earlier wave tell us about later answers?](OpticalStates/what-the-record-predicts.md) Writing errors and hidden meter noise have different physical effects. One sealed reading and two later signs test a shared plan. [Replay Notes 58U–58Z](OpticalStates/README.md#replay).
