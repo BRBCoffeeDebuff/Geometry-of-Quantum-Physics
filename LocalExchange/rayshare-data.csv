@@ -1,0 +1,7 @@
+case,directions,minimum,feasible
+duplicate,3,0.9,1
+shared,5,1,1
+above,5,1.05,0
+separate,6,1,1
+rotated,5,1,1
+unequal,5,0.95,1
