@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 60I.** Screen whether one factorized exchange operator at a carrier forces one meter increment, and how to recognize weaker sufficient conditions.
+**Current assignment — Note 60J.** Screen whether two readings on randomized inputs bound both meter uncertainty and departures from one action scale, including hidden levels.
 
 ## Current assessment
 
@@ -96,14 +96,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 60H |
+| Criterion | Assessment after 60I |
 |---|---|
-| Proof | [60H](LocalExchange/carrier.md) A single resonant carrier and all common drive and clock controls leave two fastest contacts with different distributions of a separately conserved reading. |
-| Simplicity | One three-dimensional evolution explains every common-control mean. Resolving a pair of hidden levels distinguishes the contacts. |
-| Measurable distinction | [Design](LocalExchange/carrier-protocol.md) and [simulations](LocalExchange/carrier-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [60I](LocalExchange/cross.md) One extra allowed transition forces two meter increments to agree if the total is conserved on that extra input. Full factorization suffices and is unnecessary. |
+| Simplicity | A crossed preparation tests a connection invisible from the empty receiver. |
+| Measurable distinction | [Design](LocalExchange/cross-protocol.md) and [simulations](LocalExchange/cross-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The meter is an independent additive charge. Equating it with physical energy already needs an energy–clock relation.
+**Current limit.** A weak link can hide a large discrepancy. Exact reasoning assumed sharp local readings and conservation beyond the usual launch.
 
 ## Progress
 
@@ -1004,8 +1004,9 @@
 | [60F](LocalExchange/early.md) | How many receipts can already exceed the step at an early time? | With no direct launch coupling past the threshold the crossing probability is at most the fourth power of a sine. One interior equality fixes the wave spectrum. |
 | [60G](LocalExchange/race.md) | Is the earliest finisher ahead at every earlier stop? | At three steps a different contact delivers 44.44% by a fixed stop compared with 42.19% for the earliest finisher. The sharp general bound reduces to approximating one rotating phase. |
 | [60H](LocalExchange/carrier.md) | Can one resonant carrier remove the fast fork? | A single resonant carrier and all common drive and clock controls leave two fastest contacts with different distributions of a separately conserved reading. |
-| [60I](#from-a-wave-to-a-detector-record) | Screen whether one factorized exchange operator at a carrier forces one meter increment, and how to recognize weaker sufficient conditions. | Next |
-| [60J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [60I](LocalExchange/cross.md) | Can one extra preparation certify one increment at a single pitch? | One extra allowed transition forces two meter increments to agree if the total is conserved on that extra input. Full factorization suffices and is unnecessary. |
+| [60J](#from-a-wave-to-a-detector-record) | Screen whether two readings on randomized inputs bound both meter uncertainty and departures from one action scale, including hidden levels. | Next |
+| [60K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4300,7 +4301,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 60H.** One three-dimensional evolution explains every common-control mean. Resolving a pair of hidden levels distinguishes the contacts.
 
-**Next assignment, 60I.** Screen whether one factorized exchange operator at a carrier forces one meter increment, and how to recognize weaker sufficient conditions.
+**Decision 846, 31 December 2026.** [60I](LocalExchange/cross.md) One extra allowed transition forces two meter increments to agree if the total is conserved on that extra input. Full factorization suffices and is unnecessary. A weak link can hide a large discrepancy. Exact reasoning assumed sharp local readings and conservation beyond the usual launch.
+
+**Simplicity check after 60I.** A crossed preparation tests a connection invisible from the empty receiver.
+
+**Next assignment, 60J.** Screen whether two readings on randomized inputs bound both meter uncertainty and departures from one action scale, including hidden levels.
 
 ## Define what light could minimize
 
@@ -6195,6 +6200,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[60G · The first to finish can be behind early](LocalExchange/race.md)** At three steps a different contact delivers 44.44% by a fixed stop compared with 42.19% for the earliest finisher. The sharp general bound reduces to approximating one rotating phase.
 
 **[60H · One pitch still allows a fork](LocalExchange/carrier.md)** A single resonant carrier and all common drive and clock controls leave two fastest contacts with different distributions of a separately conserved reading.
+
+**[60I · Preload one step to compare two prices](LocalExchange/cross.md)** One extra allowed transition forces two meter increments to agree if the total is conserved on that extra input. Full factorization suffices and is unnecessary.
 
 ## Decide what survives
 

@@ -6,9 +6,9 @@ We watch an initially empty receiver draw energy from a neighboring source. Whic
 
 **[Short guide · Does the quickest wave always pay the same amount?](what-a-contact-fixes.md)**
 
-[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md)
+[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md)
 
-**Next assignment 60I** · Screen whether one factorized exchange operator at a carrier forces one meter increment, and how to recognize weaker sufficient conditions.
+**Next assignment 60J** · Screen whether two readings on randomized inputs bound both meter uncertainty and departures from one action scale, including hidden levels.
 
 ## Replay
 
@@ -19,7 +19,7 @@ python3 -m pip install -r LocalExchange/requirements.txt
 python3 -B LocalExchange/verify.py
 ~~~
 
-The [checker](verify.py) copies the programs into temporary storage and compares 17 tables and 8 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
+The [checker](verify.py) copies the programs into temporary storage and compares 19 tables and 9 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
 
 Each note gives its own design and prior search, code, data, controls, tolerances and decision. The scripts share only the output conventions in [common.py](common.py). All times use the stated inverse angular frequency, and energies are relative to the initially empty receiver. Grid points are deterministic. The hypotheses concern unitary models and assume the Born readout. Statistical rules below are alternative, individually specified experiments. Choose the test before collecting data. If running several for a single claim, divide the desired family error by the number of tests and recalculate the stated sample sizes. Include missing records in the worst direction. Calibration failures require a separate error allocation.
 
@@ -104,3 +104,13 @@ One three-dimensional evolution explains every common-control mean. Resolving a 
 [Source 3f99bac5](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3f99bac5b94ec55fa89de5e04ed884acff718f5b) · [Protocol 384ce0d5](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/384ce0d54da41c2f885d5b93360d9ca66dc8f671) · [Prior work and test design](carrier-protocol.md) · [Program](carrier.py) · [Data](carrier-data.csv) · [Controls](carrier-tests.csv) · [Replay](README.md#replay)
 
 Next step at this checkpoint — Screen whether one factorized exchange operator at a carrier forces one meter increment, and how to recognize weaker sufficient conditions.
+
+### [60I · Preload one step to compare two prices](cross.md)
+
+Can one extra preparation certify one increment at a single pitch? One extra allowed transition forces two meter increments to agree if the total is conserved on that extra input. Full factorization suffices and is unnecessary.
+
+A crossed preparation tests a connection invisible from the empty receiver. A weak link can hide a large discrepancy. Exact reasoning assumed sharp local readings and conservation beyond the usual launch.
+
+[Source 8a8fbfee](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/8a8fbfee6498794d0913e60ad733333099ed4d07) · [Protocol 427e2102](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/427e21027f388686382bec0967f3446f2bdd43f5) · [Prior work and test design](cross-protocol.md) · [Program](cross.py) · [Data](cross-data.csv) · [Controls](cross-tests.csv) · [Replay](README.md#replay)
+
+Next step at this checkpoint — Screen whether two readings on randomized inputs bound both meter uncertainty and departures from one action scale, including hidden levels.
