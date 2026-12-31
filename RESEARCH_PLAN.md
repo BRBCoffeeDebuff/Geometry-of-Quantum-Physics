@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 58O.** Screen a physical substitute for conditional sufficiency. Compare two fresh calibrated probes of the late reserve with ordinary occupation monitoring. Bound visible fractional action from the joint table and test disturbance or shared noise as alternative causes of agreement.
+**Current assignment — Note 58P.** Screen a sequence of calibrated occupancy probes. Determine the least cumulative movement needed to reproduce the whole record from one initial fraction and compare with physical tracking of the posterior.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 58N](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 58O](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What does a third port tell us about the Born rule?](OpticalStates/what-the-third-port-fixes.md) A second meter left undisturbed fixes the probabilities of a local gain probe under stated assumptions. Two ports alone miss a fourth-power alternative. [Replay Notes 58E–58L](OpticalStates/README.md#replay).
 
@@ -82,14 +82,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 58N |
+| Criterion | Assessment after 58O |
 |---|---|
-| Proof | [Derivation](OpticalStates/wholepast-proof.md) and boundary of validity. |
-| Simplicity | A single future comparison over variable preparations forces the law only if the inferred share suffices to describe the earlier meter. |
-| Measurable distinction | [Tests](OpticalStates/wholepast-check.md) and [results](OpticalStates/wholepast-data.csv). |
+| Proof | [Derivation](OpticalStates/twolate-proof.md) and boundary of validity. |
+| Simplicity | Multiplying two likelihoods suffices for the quantum prediction. Two hidden budgets enter the alternative. |
+| Measurable distinction | [Tests](OpticalStates/twolate-check.md) and [results](OpticalStates/twolate-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The same conditional response is an additional premise. The proof supplies no physical action scale or trigger.
+**Current limit.** The endpoint calibrations alone leave a nonlinear imitation.
 
 ## Progress
 
@@ -944,8 +944,9 @@
 | [58L](OpticalStates/faintport.md) | Does the same rule follow for one wave? | Three ports force the usual gain probabilities under an informative rule active at arbitrarily faint inputs. Two ports allow a fourth-power alternative. A threshold gives another exception. |
 | [58M](OpticalStates/earlierrecord.md) | Can normalized gain feedback physically rescale the past of a pulse? | Literal rescaling would change an earlier variance from zero to 0.09. The normalized share works as a conditional probability with no change in the registered past. |
 | [58N](OpticalStates/wholepast.md) | Can causality and the conditional wave force a binary reading? | A calibrated bounded receiver using the same rule on conditional shares must read zero or one. At 1% one-step discrepancy the sharp mean distance score at half input is 7.39%. |
-| [58O](#from-a-wave-to-a-detector-record) | Can two late probes establish how much really remained? | Next |
-| [58P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [58O](OpticalStates/twolate.md) | How much was really left after the early gate? | Two meters distinguish a fixed half from a mixture of empty and full when disturbance and shared noise are bounded. A move of 0.30 suffices to hide the difference. |
+| [58P](#from-a-wave-to-a-detector-record) | How much movement can all the labels force? | Next |
+| [58Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4049,7 +4050,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 58N.** A single future comparison over variable preparations forces the law only if the inferred share suffices to describe the earlier meter.
 
-**Next assignment, 58O.** Screen a physical substitute for conditional sufficiency. Compare two fresh calibrated probes of the late reserve with ordinary occupation monitoring. Bound visible fractional action from the joint table and test disturbance or shared noise as alternative causes of agreement.
+**Eight hundredth decision, 31 December 2026.** [58O](OpticalStates/twolate.md) obtains the sharp agreement bound with priced movement and response errors.
+
+**Simplicity check after 58O.** Multiplying two likelihoods suffices for the quantum prediction. Two hidden budgets enter the alternative.
+
+**Next assignment, 58P.** Screen a sequence of calibrated occupancy probes. Determine the least cumulative movement needed to reproduce the whole record from one initial fraction and compare with physical tracking of the posterior.
 
 ## Define what light could minimize
 
@@ -5852,6 +5857,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[58M · A gain after the file closes](OpticalStates/earlierrecord.md)** Literal rescaling would change an earlier variance from zero to 0.09. The normalized share works as a conditional probability with no change in the registered past.
 
 **[58N · When a conditional wave forces whole readings](OpticalStates/wholepast.md)** A calibrated bounded receiver using the same rule on conditional shares must read zero or one. At 1% one-step discrepancy the sharp mean distance score at half input is 7.39%.
+
+**[58O · Two late probes](OpticalStates/twolate.md)** Two meters distinguish a fixed half from a mixture of empty and full when disturbance and shared noise are bounded. A move of 0.30 suffices to hide the difference.
 
 ## Decide what survives
 

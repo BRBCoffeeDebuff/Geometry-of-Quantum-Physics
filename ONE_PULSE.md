@@ -3173,6 +3173,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [When a conditional wave forces whole readings](OpticalStates/wholepast.md) · A calibrated bounded receiver using the same rule on conditional shares must read zero or one. At 1% one-step discrepancy the sharp mean distance score at half input is 7.39%.
 
+## 720. Two late probes
+
+[Two late probes](OpticalStates/twolate.md) · Two meters distinguish a fixed half from a mixture of empty and full when disturbance and shared noise are bounded. A move of 0.30 suffices to hide the difference.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

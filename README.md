@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [When a conditional wave forces whole readings](OpticalStates/wholepast.md) A calibrated bounded receiver using the same rule on conditional shares must read zero or one. At 1% one-step discrepancy the sharp mean distance score at half input is 7.39%.
+**Current finding** · [Two late probes](OpticalStates/twolate.md) Two meters distinguish a fixed half from a mixture of empty and full when disturbance and shared noise are bounded. A move of 0.30 suffices to hide the difference.
 
 [What does a third port tell us about the Born rule?](OpticalStates/what-the-third-port-fixes.md) A second meter left undisturbed fixes the probabilities of a local gain probe under stated assumptions. Two ports alone miss a fourth-power alternative. [Replay Notes 58E–58L](OpticalStates/README.md#replay).
 
@@ -726,6 +726,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [58L · Does the same rule follow for one wave?](OpticalStates/faintport.md) | Three ports force the usual gain probabilities under an informative rule active at arbitrarily faint inputs. Two ports allow a fourth-power alternative. A threshold gives another exception. |
 | [58M · Can normalized gain feedback physically rescale the past of a pulse?](OpticalStates/earlierrecord.md) | Literal rescaling would change an earlier variance from zero to 0.09. The normalized share works as a conditional probability with no change in the registered past. |
 | [58N · Can causality and the conditional wave force a binary reading?](OpticalStates/wholepast.md) | A calibrated bounded receiver using the same rule on conditional shares must read zero or one. At 1% one-step discrepancy the sharp mean distance score at half input is 7.39%. |
+| [58O · How much was really left after the early gate?](OpticalStates/twolate.md) | Two meters distinguish a fixed half from a mixture of empty and full when disturbance and shared noise are bounded. A move of 0.30 suffices to hide the difference. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
