@@ -2961,6 +2961,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Three equal outputs](OpticalStates/fixedthree.md) · One equal split guarantees single-photon weight of at least one minus six times the count error. The transfer bound survives without phase averaging at a cost in precision.
 
+## 667. The cost of real balance
+
+[The cost of real balance](OpticalStates/realbalance.md) · The geometric mean of three measured fractions gives an exact imbalance factor. A mean-energy limit or one weak monitor controls the loss of confidence.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 56N.** Screen whether the fixed test can tolerate a real splitter imbalance without knowing the highest occupation. Compare independent weak monitoring with a physical bound on pulse energy.
+**Current assignment — Note 56O.** Return to the physical boundary. Screen whether composing two temporal regions with minimum surface energy can select the vacuum and an action scale, or whether changing the boundary noise preserves every optical calibration.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 56M](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 56N](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What a blank input tells us about phase](OpticalStates/what-a-blank-tells-us.md) Ordinary optical geometry relates a change of routing to light emitted with the signal blocked. Four calibrated probes give a visible-output bound even with hidden exits. The quantum vacuum and action scale are inputs. [Replay Notes 55U–56D](OpticalStates/README.md#replay).
 
@@ -68,14 +68,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 56M |
+| Criterion | Assessment after 56N |
 |---|---|
-| Proof | [Derivation](OpticalStates/fixedthree-proof.md) and boundary of validity. |
-| Simplicity | A fixed equal split shortens the optical experiment. The proof uses conventional occupation statistics, a finite integer check and normal approximation. |
-| Measurable distinction | [Tests](OpticalStates/fixedthree-check.md) and [results](OpticalStates/fixedthree-data.csv). |
+| Proof | [Derivation](OpticalStates/realbalance-proof.md) and boundary of validity. |
+| Simplicity | Use an existing mean-energy bound where available. Otherwise one extra measured rate can protect the joint test under a specified monitor response. |
+| Measurable distinction | [Tests](OpticalStates/realbalance-check.md) and [results](OpticalStates/realbalance-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** An arbitrarily small persistent imbalance can fool the test with sufficiently bright input and unrestricted reader response.
+**Current limit.** A saturating monitor can falsely certify a source. No calibration in photon units derives the photon.
 
 ## Progress
 
@@ -877,8 +877,9 @@
 | [56K](OpticalStates/continuousports.md) | Can a classical wave divided continuously always make one report? | The best common local rule on the uniform triangle lights above three sevenths. Even then the mean squared count error is one seventh. |
 | [56L](OpticalStates/onecurve.md) | Can the same readers test both source and transfer without calibrating any photon response? | Below 0.10 mean count error, the single-photon share is at least one minus seven times that error. The same readers bound phase-preserving transfer from two marginal rates. |
 | [56M](OpticalStates/fixedthree.md) | Can a single equal splitter replace a continuous sweep of mixer settings? | One equal split guarantees single-photon weight of at least one minus six times the count error. The transfer bound survives without phase averaging at a cost in precision. |
-| [56N](#from-a-wave-to-a-detector-record) | Can we close the imbalance loophole without assuming a photon cutoff? | Next |
-| [56O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [56N](OpticalStates/realbalance.md) | How much splitter imbalance can the source and transfer check tolerate? | The geometric mean of three measured fractions gives an exact imbalance factor. A mean-energy limit or one weak monitor controls the loss of confidence. |
+| [56O](#from-a-wave-to-a-detector-record) | Can one rule for composing adjacent time regions predict both a vacuum and a count? | Next |
+| [56P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3763,7 +3764,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 56M.** A fixed equal split shortens the optical experiment. The proof uses conventional occupation statistics, a finite integer check and normal approximation.
 
-**Next assignment, 56N.** Screen whether the fixed test can tolerate a real splitter imbalance without knowing the highest occupation. Compare independent weak monitoring with a physical bound on pulse energy.
+**Seven hundred and forty-seventh decision, 31 December 2026.** [56N](OpticalStates/realbalance.md) establishes an imbalance bound and an alternative based on overlapping random transmissions while exposing the failure of a finite menu.
+
+**Simplicity check after 56N.** Use an existing mean-energy bound where available. Otherwise one extra measured rate can protect the joint test under a specified monitor response.
+
+**Next assignment, 56O.** Return to the physical boundary. Screen whether composing two temporal regions with minimum surface energy can select the vacuum and an action scale, or whether changing the boundary noise preserves every optical calibration.
 
 ## Define what light could minimize
 
@@ -5460,6 +5465,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[56L · One source and two routes](OpticalStates/onecurve.md)** Below 0.10 mean count error, the single-photon share is at least one minus seven times that error. The same readers bound phase-preserving transfer from two marginal rates.
 
 **[56M · Three equal outputs](OpticalStates/fixedthree.md)** One equal split guarantees single-photon weight of at least one minus six times the count error. The transfer bound survives without phase averaging at a cost in precision.
+
+**[56N · The cost of real balance](OpticalStates/realbalance.md)** The geometric mean of three measured fractions gives an exact imbalance factor. A mean-energy limit or one weak monitor controls the loss of confidence.
 
 ## Decide what survives
 

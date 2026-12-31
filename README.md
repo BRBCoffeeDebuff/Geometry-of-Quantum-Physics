@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Three equal outputs](OpticalStates/fixedthree.md) One equal split guarantees single-photon weight of at least one minus six times the count error. The transfer bound survives without phase averaging at a cost in precision.
+**Current finding** · [The cost of real balance](OpticalStates/realbalance.md) The geometric mean of three measured fractions gives an exact imbalance factor. A mean-energy limit or one weak monitor controls the loss of confidence.
 
 [What a blank input tells us about phase](OpticalStates/what-a-blank-tells-us.md) Ordinary optical geometry relates a change of routing to light emitted with the signal blocked. Four calibrated probes give a visible-output bound even with hidden exits. The quantum vacuum and action scale are inputs. [Replay Notes 55U–56D](OpticalStates/README.md#replay).
 
@@ -659,6 +659,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [56K · Can a classical wave divided continuously always make one report?](OpticalStates/continuousports.md) | The best common local rule on the uniform triangle lights above three sevenths. Even then the mean squared count error is one seventh. |
 | [56L · Can the same readers test both source and transfer without calibrating any photon response?](OpticalStates/onecurve.md) | Below 0.10 mean count error, the single-photon share is at least one minus seven times that error. The same readers bound phase-preserving transfer from two marginal rates. |
 | [56M · Can a single equal splitter replace a continuous sweep of mixer settings?](OpticalStates/fixedthree.md) | One equal split guarantees single-photon weight of at least one minus six times the count error. The transfer bound survives without phase averaging at a cost in precision. |
+| [56N · How much splitter imbalance can the source and transfer check tolerate?](OpticalStates/realbalance.md) | The geometric mean of three measured fractions gives an exact imbalance factor. A mean-energy limit or one weak monitor controls the loss of confidence. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
