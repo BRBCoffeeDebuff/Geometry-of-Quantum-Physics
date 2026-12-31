@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Where a false click enters](OpticalStates/softinterval.md) As the background falls, the least local overlap cost grows logarithmically. Two random endpoints attain the leading coefficient. Independent false clicks added afterward cannot smooth the earlier record.
 
+[Can we record a light pulse before choosing what to cancel?](OpticalStates/what-darkness-costs.md) Two late choices test a common classical record. A random interval fits every ideal cancellation and shows how its geometry differs from the wave’s. [Replay Notes 56Y–57G](OpticalStates/README.md#replay).
+
 [Can a surface tell a detector how many marks to make?](OpticalStates/what-the-sheet-knows.md) A minimum over time histories helps explain a wave. Its noisy surface misses a two-count test. Matching the histogram needs a further rule for writing information. [Replay Notes 56O–56X](OpticalStates/README.md#replay).
 
 [How far can one source and three readers take us?](OpticalStates/what-one-source-tests.md) One three-way count and a two-path phase comparison test the input and the device under quantum assumptions. Their common geometry still needs a physical action scale. [Replay Notes 56E–56N](OpticalStates/README.md#replay).
