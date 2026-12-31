@@ -1,0 +1,4 @@
+case,trials,short_both,long_minus,forbidden,max_excess
+random,20000,0.7392,0.58145,0,-6.720255432449e-06
+passive,20000,0.7129,0.51915,0,-8.820991311528e-06
+unmatched,20000,0,0.677,0.677,355347.8079087
