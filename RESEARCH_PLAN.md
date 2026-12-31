@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 63G.** Screen whether a stationary contact and a passing wave can replace the timed exchanges. Test the full outgoing waveform, missed marks and any cost of preparing it.
+**Current assignment — Note 63H.** Screen the minimum duration for simultaneous emptying and orthogonal reflected waveforms. Check whether the derivative construction is necessary and whether smoothing changes the result.
 
 ## Current assessment
 
@@ -116,14 +116,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 63F |
+| Criterion | Assessment after 63G |
 |---|---|
-| Proof | [63F](LocalExchange/shelf.md) A third marked direction and two simultaneous inversions per phase step permit exact return, perfect binary distinction and a 25% peak cap with finite strength. |
-| Simplicity | The cap follows from the total weight allowed into one coupled pair. The exchange phases pay for part of the sensing time. |
-| Measurable distinction | [Design](LocalExchange/shelf-protocol.md) and [simulations](LocalExchange/shelf-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [63G](LocalExchange/scatter.md) A shaped incident pulse resets a stationary one-port resonance at two detunings. Its responses have identical time intensities and zero complex overlap. |
+| Simplicity | Two perpendicular real pulse components give a binary read by one coherent projection. No timed contact is needed. |
+| Measurable distinction | [Design](LocalExchange/scatter-protocol.md) and [simulations](LocalExchange/scatter-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The controls use a calibrated clock and an auxiliary energy. A 0.05 gap error violates the cap despite a nearly correct final signal.
+**Current limit.** The prepared probe, one excitation, ideal envelope bandwidth and coherent receiver are supplied. The mark can disappear during passage.
 
 ## Progress
 
@@ -1100,8 +1100,9 @@
 | [63D](LocalExchange/arc.md) | What is the least integrated absence at a fixed duration and readout contrast? | The complex overlap of two responses gives a sharp time and integrated-absence tradeoff with ideal end rotations. At duration $2\pi$ and unit separation perfect contrast costs 1.00770. |
 | [63E](LocalExchange/peak.md) | How soon can two gaps be distinguished if a mark must remain reliable at every time? | Two intersecting disks bound how fast the response overlap can shrink. The 25% cap requires at least 4.73906 scaled time units for perfect contrast in the ideal limit. |
 | [63F](LocalExchange/shelf.md) | Can a finite probe obey the peak cap through the entire return? | A third marked direction and two simultaneous inversions per phase step permit exact return, perfect binary distinction and a 25% peak cap with finite strength. |
-| [63G](#from-a-wave-to-a-detector-record) | Screen whether a stationary contact and a passing wave can replace the timed exchanges. Test the full outgoing waveform, missed marks and any cost of preparing it. | Next |
-| [63H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [63G](LocalExchange/scatter.md) | Can a passing wave distinguish the gaps and return the mark with no timed control at the contact? | A shaped incident pulse resets a stationary one-port resonance at two detunings. Its responses have identical time intensities and zero complex overlap. |
+| [63H](#from-a-wave-to-a-detector-record) | Screen the minimum duration for simultaneous emptying and orthogonal reflected waveforms. Check whether the derivative construction is necessary and whether smoothing changes the result. | Next |
+| [63I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4710,7 +4711,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 63F.** The cap follows from the total weight allowed into one coupled pair. The exchange phases pay for part of the sensing time.
 
-**Next assignment, 63G.** Screen whether a stationary contact and a passing wave can replace the timed exchanges. Test the full outgoing waveform, missed marks and any cost of preparing it.
+**Decision 922, 31 December 2026.** [63G](LocalExchange/scatter.md) A shaped incident pulse resets a stationary one-port resonance at two detunings. Its responses have identical time intensities and zero complex overlap. The prepared probe, one excitation, ideal envelope bandwidth and coherent receiver are supplied. The mark can disappear during passage.
+
+**Simplicity check after 63G.** Two perpendicular real pulse components give a binary read by one coherent projection. No timed contact is needed.
+
+**Next assignment, 63H.** Screen the minimum duration for simultaneous emptying and orthogonal reflected waveforms. Check whether the derivative construction is necessary and whether smoothing changes the result.
 
 ## Define what light could minimize
 
@@ -6757,6 +6762,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[63E · A cap on temporary erasure imposes a minimum time](LocalExchange/peak.md)** Two intersecting disks bound how fast the response overlap can shrink. The 25% cap requires at least 4.73906 scaled time units for perfect contrast in the ideal limit.
 
 **[63F · A finite probe can keep the mark within the cap](LocalExchange/shelf.md)** A third marked direction and two simultaneous inversions per phase step permit exact return, perfect binary distinction and a 25% peak cap with finite strength.
+
+**[63G · Equal time histograms can hide perpendicular waves](LocalExchange/scatter.md)** A shaped incident pulse resets a stationary one-port resonance at two detunings. Its responses have identical time intensities and zero complex overlap.
 
 ## Decide what survives
 
