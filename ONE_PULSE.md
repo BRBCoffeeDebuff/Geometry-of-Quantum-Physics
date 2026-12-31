@@ -2985,6 +2985,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A number written into the surface](OpticalStates/writtenpower.md) · One hidden Gaussian coordinate attains the sharp unlimited-direction price at every power. Its displacement already contains the desired detector response.
 
+## 673. Choose the efficiency later
+
+[Choose the efficiency later](OpticalStates/lateefficiency.md) · An interval of detector efficiencies forces a quadratic relation between action and one scalar message under the stated Gaussian model. A finite rational menu admits a different construction.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

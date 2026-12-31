@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 56T.** Screen whether one fixed scalar message written before a late efficiency choice can supply the entire family of quiet rates. Try to separate approximate tests from exact analytic identities.
+**Current assignment — Note 56U.** Screen whether a single common count distribution can be read from any finite Gaussian displacement, including nonlinear interior writing. Compare extreme tails and finite saturation.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 56S](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 56T](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [How far can one source and three readers take us?](OpticalStates/what-one-source-tests.md) One three-way count and a two-path phase comparison test the input and the device under quantum assumptions. Their common geometry still needs a physical action scale. [Replay Notes 56E–56N](OpticalStates/README.md#replay).
 
@@ -70,14 +70,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 56S |
+| Criterion | Assessment after 56T |
 |---|---|
-| Proof | [Derivation](OpticalStates/writtenpower-proof.md) and boundary of validity. |
-| Simplicity | A single nonlinear coordinate can be cheaper than linear writing. The curve supplied to the writer has simply moved the detector assumption upstream. |
-| Measurable distinction | [Tests](OpticalStates/writtenpower-check.md) and [results](OpticalStates/writtenpower-data.csv). |
+| Proof | [Derivation](OpticalStates/lateefficiency-proof.md) and boundary of validity. |
+| Simplicity | One common number works for an interval at a higher cost, yet the assumed response probabilities still enter the reader. |
+| Measurable distinction | [Tests](OpticalStates/lateefficiency-check.md) and [results](OpticalStates/lateefficiency-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** This concerns additive shifts at nonzero dark rate. No universal action law or physical detector has been derived.
+**Current limit.** Exact analytic classification needs an unlimited family of input directions. No finite experiment establishes incommensurate settings.
 
 ## Progress
 
@@ -885,8 +885,9 @@
 | [56Q](OpticalStates/sheetstrength.md) | Can time locality tie the noise powers of all the wave modes together? | Disjoint temporal comparisons in an infinitesimal layer fix relative noise on a cycle. In continuous time one finite sharp average also excludes local derivative noise. |
 | [56R](OpticalStates/extralight.md) | Can a reader of the entire Gaussian sheet reproduce efficient detection of weak light? | The harmonic interior adds no information to the observed edge. Two opposite weak pulses separate the best classical sheet reader from a standard photon counter. A linear hidden signal has a sharp cost for matching the full response. |
 | [56S](OpticalStates/writtenpower.md) | Can a nonlinear change inside the surface imitate a counter more cheaply? | One hidden Gaussian coordinate attains the sharp unlimited-direction price at every power. Its displacement already contains the desired detector response. |
-| [56T](#from-a-wave-to-a-detector-record) | Can a source that does not know the detector choice still use one scalar brightness signal? | Next |
-| [56U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [56T](OpticalStates/lateefficiency.md) | Can one scalar signal answer different questions after preparation? | An interval of detector efficiencies forces a quadratic relation between action and one scalar message under the stated Gaussian model. A finite rational menu admits a different construction. |
+| [56U](#from-a-wave-to-a-detector-record) | Can any finite extra shift reproduce all the counts of two coherent inputs? | Next |
+| [56V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3796,7 +3797,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 56S.** A single nonlinear coordinate can be cheaper than linear writing. The curve supplied to the writer has simply moved the detector assumption upstream.
 
-**Next assignment, 56T.** Screen whether one fixed scalar message written before a late efficiency choice can supply the entire family of quiet rates. Try to separate approximate tests from exact analytic identities.
+**Seven hundred and fifty-third decision, 31 December 2026.** [56T](OpticalStates/lateefficiency.md) classifies common scalar encodings and shows how a finite efficiency menu can evade the full-interval bound.
+
+**Simplicity check after 56T.** One common number works for an interval at a higher cost, yet the assumed response probabilities still enter the reader.
+
+**Next assignment, 56U.** Screen whether a single common count distribution can be read from any finite Gaussian displacement, including nonlinear interior writing. Compare extreme tails and finite saturation.
 
 ## Define what light could minimize
 
@@ -5505,6 +5510,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[56R · The cost of hiding more light](OpticalStates/extralight.md)** The harmonic interior adds no information to the observed edge. Two opposite weak pulses separate the best classical sheet reader from a standard photon counter. A linear hidden signal has a sharp cost for matching the full response.
 
 **[56S · A number written into the surface](OpticalStates/writtenpower.md)** One hidden Gaussian coordinate attains the sharp unlimited-direction price at every power. Its displacement already contains the desired detector response.
+
+**[56T · Choose the efficiency later](OpticalStates/lateefficiency.md)** An interval of detector efficiencies forces a quadratic relation between action and one scalar message under the stated Gaussian model. A finite rational menu admits a different construction.
 
 ## Decide what survives
 

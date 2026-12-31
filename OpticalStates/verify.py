@@ -562,7 +562,8 @@ def main():
                        "localblank.py", "localblank_plot.py",
                        "sheetstrength.py", "sheetstrength_plot.py",
                        "extralight.py", "extralight_plot.py",
-                       "writtenpower.py", "writtenpower_plot.py"):
+                       "writtenpower.py", "writtenpower_plot.py",
+                       "lateefficiency.py", "lateefficiency_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))
