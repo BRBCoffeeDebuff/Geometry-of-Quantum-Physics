@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Press the same button twice](LocalExchange/samecontact.md) A matched exchange drops from 45% marked to 9% on repetition. Under a fixed symmetric thermal generator the rate cannot fall from a thermal blank. The three-setting threshold also costs more states. [Limits and next step](LocalExchange/README.md#research-record)
 
+[Can the wave choose a detector and pay for the mark?](LocalExchange/what-raises-a-mark.md) A second button press can reduce the marked fraction from 45% to 9%. A separate test shows how a small bias hidden inside a blank display can imitate a coherent receiver. [Proofs and replay](LocalExchange/README.md).
+
 [Did the detector keep its answer?](LocalExchange/what-a-record-keeps.md) Two detectors agree on every pattern of three readings. One kept its answer throughout 62% of intervals and the other only 34%. A triangle tests when a thermal model is possible. [Proofs and replay](LocalExchange/README.md).
 
 [What do two copies of a record prove?](LocalExchange/what-two-records-prove.md) Two memories can agree on every direct test and differ in how much interference we can restore. A joint energy reading and one exchange pulse test a hidden phase relation. [Proofs and replay](LocalExchange/README.md).

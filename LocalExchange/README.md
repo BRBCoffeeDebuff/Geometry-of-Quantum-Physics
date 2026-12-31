@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · Did the detector keep its answer?](what-a-record-keeps.md)**
+**[New guide · Can the wave choose a detector and pay for the mark?](what-raises-a-mark.md)**
+
+Notes 66A–66F test how one visible symbol forms. [First switch](firstheat.md) · [Shared blank](sharedblank.md) · [Coherence](secondport.md) · [Hidden capacity](pricedport.md) · [Preparation](tiltedblank.md) · [Two presses](samecontact.md)
+
+**[Previous guide · Did the detector keep its answer?](what-a-record-keeps.md)**
 
 Notes 65U–65Z test the lifetime and cost of a detector record. [Memory](keptbit.md) · [Three readings](restingbit.md) · [Continuous thermal cost](continuousbit.md) · [Triangle](threebits.md) · [Later changes](laterbit.md) · [Hidden switches](insidebit.md)
 
@@ -83,6 +87,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 66G** · Screen a passive resonant absorber driven by an actual incoming wave packet. Compare equal-action pulses of different shape, track outgoing energy and test whether the receiver can select and retain one mark without a prescribed timing gate.
 
 ## Replay
+
+**31 December 2026 check through 66F.** From [65Z](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/333099ceea5f916f97e4fffba958936d621270b9) through [66F](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/68e53733a5e7bd562bd31fd2fd37ef336a1f06e7), six studies added 20 tables and six figures. A full isolated run through 66D reproduced 507 tables and 160 figures byte for byte. Separate clean runs of the same checker for 66E and 66F each reproduced three tables and one figure. The [reader guide and error budget](what-raises-a-mark.md) distinguish a thermal receiver from a theory of one outcome. All samples are simulated.
 
 **31 December 2026 check through 65Z.** From the [65T checkpoint](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/117f45c05cfbb0fb5b14421f252776a4e80ecf73) through [65Z](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/724e5fdca63fd6017de5830ba8d3aa5a55b9af29), six studies added 22 tables and six figures. A full isolated replay through 65X reproduced 485 tables and 154 figures byte for byte. Separate runs of the same checker on 65Y and 65Z each reproduced four tables and one figure. Those last two programs were verified in isolated copies while the larger replay was running. The [guide and combined error budget](what-a-record-keeps.md) distinguish thermal modeling from a theory of the first outcome. All data are simulated.
 
