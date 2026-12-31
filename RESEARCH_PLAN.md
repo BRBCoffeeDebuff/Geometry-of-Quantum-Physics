@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 68B.** Screen the exact two-basis law with arbitrary prearranged pulses and a total reserve of half a unit. Check all setting histories and short patterns of repeated and alternating lamps.
+**Current assignment — Note 68C.** Screen a short unconditional sequence inequality that debits failed gates. Determine what survives finite efficiency, calibration error and arbitrary preprogramming.
 
 ## Current assessment
 
@@ -170,14 +170,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 68A |
+| Criterion | Assessment after 68B |
 |---|---|
-| Proof | [68A](LocalExchange/freshpulse.md) Independent pulses recover the one-ray count with fixed connections and arbitrary finite reserves. A source that keeps one random aim without feedback fools the finite test. |
-| Simplicity | The product estimate is short but independence is a physical preparation assumption. |
-| Measurable distinction | [Design](LocalExchange/freshpulse-protocol.md) and [simulations](LocalExchange/freshpulse-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [68B](LocalExchange/halfstore.md) An isolated but arbitrarily correlated source cannot reproduce perfect independent photon payments in two fixed unbiased bases with at most half a unit stored in total. Long runs force excess alternating triples. |
+| Simplicity | The hidden fractional balance is determined by a rotation modulo one. A conditional sequence of payments tests the role of feedback. |
+| Measurable distinction | [Design](LocalExchange/halfstore-protocol.md) and [simulations](LocalExchange/halfstore-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Isolation alone does not imply independence. The fixed-aim example fails to reproduce the full record.
+**Current limit.** The proof assumes every setting sequence pays exactly once on every gate. Finite losses need a separate bound.
 
 ## Progress
 
@@ -1279,8 +1279,9 @@
 | [67Y](LocalExchange/rayshare.md) | Which optical directions have to be counted separately? | With physical output routing, the exact condition is that the largest demands per distinct ray add to at most one. Sharing one direction between two three-port bases gives a 60% boundary. |
 | [67Z](LocalExchange/bankswap.md) | Can two fixed receivers use stored energy to imitate independent photon records? | For m distinct binary bases, finite reserves permit exact fair photon records through absorption 2/m with fixed connections and 1/m with physical swaps. The two-basis construction pays every gate. |
 | [68A](LocalExchange/freshpulse.md) | What if the pulses are independent as well as isolated? | Independent pulses recover the one-ray count with fixed connections and arbitrary finite reserves. A source that keeps one random aim without feedback fools the finite test. |
-| [68B](#from-a-wave-to-a-detector-record) | Screen the exact two-basis law with arbitrary prearranged pulses and a total reserve of half a unit. Check all setting histories and short patterns of repeated and alternating lamps. | Next |
-| [68C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [68B](LocalExchange/halfstore.md) | Can an isolated source hide a split with half a unit in reserve? | An isolated but arbitrarily correlated source cannot reproduce perfect independent photon payments in two fixed unbiased bases with at most half a unit stored in total. Long runs force excess alternating triples. |
+| [68C](#from-a-wave-to-a-detector-record) | Screen a short unconditional sequence inequality that debits failed gates. Determine what survives finite efficiency, calibration error and arbitrary preprogramming. | Next |
+| [68D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5408,7 +5409,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 68A.** The product estimate is short but independence is a physical preparation assumption.
 
-**Next assignment, 68B.** Screen the exact two-basis law with arbitrary prearranged pulses and a total reserve of half a unit. Check all setting histories and short patterns of repeated and alternating lamps.
+**Decision 1047, 31 December 2026.** [68B](LocalExchange/halfstore.md) An isolated but arbitrarily correlated source cannot reproduce perfect independent photon payments in two fixed unbiased bases with at most half a unit stored in total. Long runs force excess alternating triples. The proof assumes every setting sequence pays exactly once on every gate. Finite losses need a separate bound.
+
+**Simplicity check after 68B.** The hidden fractional balance is determined by a rotation modulo one. A conditional sequence of payments tests the role of feedback.
+
+**Next assignment, 68C.** Screen a short unconditional sequence inequality that debits failed gates. Determine what survives finite efficiency, calibration error and arbitrary preprogramming.
 
 ## Define what light could minimize
 
@@ -7705,6 +7710,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[67Z · A half-unit store can hide the whole history](LocalExchange/bankswap.md)** For m distinct binary bases, finite reserves permit exact fair photon records through absorption 2/m with fixed connections and 1/m with physical swaps. The two-basis construction pays every gate.
 
 **[68A · Fresh pulses and a prearranged aim](LocalExchange/freshpulse.md)** Independent pulses recover the one-ray count with fixed connections and arbitrary finite reserves. A source that keeps one random aim without feedback fools the finite test.
+
+**[68B · A half-unit reserve leaves a trace in the sequence](LocalExchange/halfstore.md)** An isolated but arbitrarily correlated source cannot reproduce perfect independent photon payments in two fixed unbiased bases with at most half a unit stored in total. Long runs force excess alternating triples.
 
 ## Decide what survives
 
