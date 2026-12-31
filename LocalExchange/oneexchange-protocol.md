@@ -19,6 +19,10 @@ Start with the rational certificate in 65S. Seek a linear penalty on *all* level
 
 Compare matrix exponentiation on full excitation sectors against the analytic result to $10^{-10}$. Use random mixtures, a phase error, sign switching failure and a duration scan as controls. Check the infinite tail analytically. Seed 65020. Plan 2 million independent triggers each for populations and signed readings with a combined bias limit .003. Aim for false rejection below .001 and missed detection below .01 at the specified target. Set the numeric threshold from the analytic ranges before generating trials. Report failure if this budget is insufficient.
 
+## Threshold fixed after the analytic calculation and before simulated trials
+
+At total excitation $n$ take $w_n=\sin(\pi\sqrt n/4)$. Draw sign $s=\pm1$ independently for each pulse. Score $s$ times the final reference inversion, excited minus ground, using the convention of positive rotation from $|n,0\rangle$ to $|n-1,1\rangle$. For the table use weights $(.392,2.44,.058,.392)$ in the first column on physical levels 2 to 5 and the reverse in the second, weight 8 elsewhere. Reject separability when the sample mean pulse score minus mean table weight exceeds .015. No other setting enters the primary decision. These rounded weights come from the sharp coefficients of 65S with extra allowance for the two boundary edges. Keeping the original restricted weights and ignoring the outside states is unsafe. The dispersion and gap calculations are given in the note.
+
 ## Search log
 
 ~~~text
