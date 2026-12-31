@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 67D.** Screen the cost of full local marks with inefficient counters and finite stores, even where the three-lamp count table admits a local explanation.
+**Current assignment — Note 67E.** Screen how much trial-to-trial variation in the incoming split is necessary to pay for independent full marks if only mean power is fixed.
 
 ## Current assessment
 
@@ -162,14 +162,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 67C |
+| Criterion | Assessment after 67D |
 |---|---|
-| Proof | [67C](LocalExchange/erasepath.md) The best filter retains 87.5% for an ideal rectangular pulse over a quarter-width delay range. For frequencies bounded below, exact matching over an interval forces zero transmission. |
-| Simplicity | To erase a field difference, remove its direction. This can also remove all of the desired field. |
-| Measurable distinction | [Design](LocalExchange/erasepath-protocol.md) and [simulations](LocalExchange/erasepath-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [67D](LocalExchange/paidpairs.md) At 50% efficiency, every single-launch count table in the three settings admits a local rule. With a one-unit store per lamp, 84.21% of 64-launch photon records exceed the split-wave budget. |
+| Simplicity | Add each lamp’s bills over any interval and compare them with the incoming halves plus one full store. |
+| Measurable distinction | [Design](LocalExchange/paidpairs-protocol.md) and [simulations](LocalExchange/paidpairs-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The ideal time slots in 67A and 67B cannot be exact complex prefixes of distinct positive-frequency pulses.
+**Current limit.** The test needs independent bounds on per-trial inputs and the energy consumed by a real mark. An externally powered flag escapes it.
 
 ## Progress
 
@@ -1247,8 +1247,9 @@
 | [67A](LocalExchange/beforetail.md) | Can switches during a pulse close the leading-edge loophole without discarding late trials? | Switching removes the early clue. With eight slots the noisy disagreement prediction is 77.14% against a local ceiling of 66.67%. |
 | [67B](LocalExchange/decaytrain.md) | How small can the late tail be while the three earlier histories still match? | Three slots give 72.40% predicted disagreement with losses, versus 68.66% in the original flat train. |
 | [67C](LocalExchange/erasepath.md) | How much light survives a filter that removes the delay clue? | The best filter retains 87.5% for an ideal rectangular pulse over a quarter-width delay range. For frequencies bounded below, exact matching over an interval forces zero transmission. |
-| [67D](#from-a-wave-to-a-detector-record) | Screen the cost of full local marks with inefficient counters and finite stores, even where the three-lamp count table admits a local explanation. | Next |
-| [67E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [67D](LocalExchange/paidpairs.md) | When an inefficient local reader can imitate the counts, can it pay for the whole record? | At 50% efficiency, every single-launch count table in the three settings admits a local rule. With a one-unit store per lamp, 84.21% of 64-launch photon records exceed the split-wave budget. |
+| [67E](#from-a-wave-to-a-detector-record) | Screen how much trial-to-trial variation in the incoming split is necessary to pay for independent full marks if only mean power is fixed. | Next |
+| [67F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5276,7 +5277,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 67C.** To erase a field difference, remove its direction. This can also remove all of the desired field.
 
-**Next assignment, 67D.** Screen the cost of full local marks with inefficient counters and finite stores, even where the three-lamp count table admits a local explanation.
+**Decision 1023, 31 December 2026.** [67D](LocalExchange/paidpairs.md) At 50% efficiency, every single-launch count table in the three settings admits a local rule. With a one-unit store per lamp, 84.21% of 64-launch photon records exceed the split-wave budget. The test needs independent bounds on per-trial inputs and the energy consumed by a real mark. An externally powered flag escapes it.
+
+**Simplicity check after 67D.** Add each lamp’s bills over any interval and compare them with the incoming halves plus one full store.
+
+**Next assignment, 67E.** Screen how much trial-to-trial variation in the incoming split is necessary to pay for independent full marks if only mean power is fixed.
 
 ## Define what light could minimize
 
@@ -7525,6 +7530,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[67B · How fast the pulse can fade](LocalExchange/decaytrain.md)** Three slots give 72.40% predicted disagreement with losses, versus 68.66% in the original flat train.
 
 **[67C · The price of hiding a delay](LocalExchange/erasepath.md)** The best filter retains 87.5% for an ideal rectangular pulse over a quarter-width delay range. For frequencies bounded below, exact matching over an interval forces zero transmission.
+
+**[67D · Can each lamp pay for its marks?](LocalExchange/paidpairs.md)** At 50% efficiency, every single-launch count table in the three settings admits a local rule. With a one-unit store per lamp, 84.21% of 64-launch photon records exceed the split-wave budget.
 
 ## Decide what survives
 
