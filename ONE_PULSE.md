@@ -3205,6 +3205,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Noise with a memory](OpticalStates/freshnoise.md) · Two scores drawn across many delays force growing action with fresh probes. A shared list can reproduce every sign statistic at bounded recording cost and positive contrast.
 
+## 728. A hidden plan with blurry hints
+
+[A hidden plan with blurry hints](OpticalStates/softlook.md) · A meter sharing future noise passes exact report calibration and can approach the ideal phase at bounded recording action for every fixed positive error. Reusing the blur matters.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
