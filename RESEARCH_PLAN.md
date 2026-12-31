@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 56Z.** Screen how the cost of a finite display scales with brightness after control stops. Compare full counts, fixed caps and caps that grow with strength.
+**Current assignment — Note 57A.** Screen a simpler physical requirement. Mix two independently prepared copies on a balanced splitter. Can a source change the noise to imitate counting while the difference port remains indistinguishable from blank?
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 56Y](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 56Z](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Can a surface tell a detector how many marks to make?](OpticalStates/what-the-sheet-knows.md) A minimum over time histories helps explain a wave. Its noisy surface misses a two-count test. Matching the histogram needs a further rule for writing information. [Replay Notes 56O–56X](OpticalStates/README.md#replay).
 
@@ -72,14 +72,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 56Y |
+| Criterion | Assessment after 56Z |
 |---|---|
-| Proof | [Derivation](OpticalStates/allthresholds-proof.md) and boundary of validity. |
-| Simplicity | Multiple thresholds need one joint calculation. The best apparatus for two specified preparations uses only a scalar axis, but may require random reporting. |
-| Measurable distinction | [Tests](OpticalStates/allthresholds-check.md) and [results](OpticalStates/allthresholds-data.csv). |
+| Proof | [Derivation](OpticalStates/brightlimit-proof.md) and boundary of validity. |
+| Simplicity | Extra brightness can conceal the very effect being tested. Keep the weak-pulse comparison and challenge the freedom of the writer. |
+| Measurable distinction | [Tests](OpticalStates/brightlimit-check.md) and [results](OpticalStates/brightlimit-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** One pair of inputs. A different pair may require changing the reader. The proof assumes terminal access only.
+**Current limit.** Fixed positive background and late fraction. A pairwise optimal device can depend on the preparations.
 
 ## Progress
 
@@ -893,8 +893,9 @@
 | [56W](OpticalStates/manymarks.md) | How cheaply can an arbitrary added pattern support all counts? | Any independent additive writer against Gaussian noise needs at least the Poisson relative entropy in model action units. One occupied coordinate in a bank of indicators attains the leading cost for exact counts at all strengths. |
 | [56X](OpticalStates/lastnoise.md) | What does a final uncontrolled disturbance cost? | Causal feedback reaches the information bound when it runs until the reading. Independent noise after control stops adds a sharp cost for any terminal event, already attained with a single straight threshold. |
 | [56Y](OpticalStates/allthresholds.md) | What is the cost of one terminal reader for an entire pair of count laws? | One line of thresholds with randomized reporting suffices for two specified count laws. At 25% late noise, costs of 2.164 or less for each binary question become 2.667 for one three-bin display. |
-| [56Z](#from-a-wave-to-a-detector-record) | When can a finite detector conceal the cost of an unlimited count law? | Next |
-| [57A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [56Z](OpticalStates/brightlimit.md) | When does saturation hide the cost of matching a bright pulse? | For positive late noise, the exact cost per mean count stays bounded up to a cap of order mean divided by log mean. At fixed cap even the total cost can stay bounded when a small absolute error is allowed. |
+| [57A](#from-a-wave-to-a-detector-record) | Does destructive interference remove the freedom to write a count distribution into fluctuations? | Next |
+| [57B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3829,7 +3830,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 56Y.** Multiple thresholds need one joint calculation. The best apparatus for two specified preparations uses only a scalar axis, but may require random reporting.
 
-**Next assignment, 56Z.** Screen how the cost of a finite display scales with brightness after control stops. Compare full counts, fixed caps and caps that grow with strength.
+**Seven hundred and fifty-ninth decision, 31 December 2026.** [56Z](OpticalStates/brightlimit.md) shows how the high-brightness cost depends on count resolution and why exponentially rare misses are a poor test.
+
+**Simplicity check after 56Z.** Extra brightness can conceal the very effect being tested. Keep the weak-pulse comparison and challenge the freedom of the writer.
+
+**Next assignment, 57A.** Screen a simpler physical requirement. Mix two independently prepared copies on a balanced splitter. Can a source change the noise to imitate counting while the difference port remains indistinguishable from blank?
 
 ## Define what light could minimize
 
@@ -5550,6 +5555,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[56X · When the writing stops](OpticalStates/lastnoise.md)** Causal feedback reaches the information bound when it runs until the reading. Independent noise after control stops adds a sharp cost for any terminal event, already attained with a single straight threshold.
 
 **[56Y · Three bins make a stronger test](OpticalStates/allthresholds.md)** One line of thresholds with randomized reporting suffices for two specified count laws. At 25% late noise, costs of 2.164 or less for each binary question become 2.667 for one three-bin display.
+
+**[56Z · A brighter pulse can tell us less](OpticalStates/brightlimit.md)** For positive late noise, the exact cost per mean count stays bounded up to a cap of order mean divided by log mean. At fixed cap even the total cost can stay bounded when a small absolute error is allowed.
 
 ## Decide what survives
 

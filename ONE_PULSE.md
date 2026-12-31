@@ -3009,6 +3009,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Three bins make a stronger test](OpticalStates/allthresholds.md) · One line of thresholds with randomized reporting suffices for two specified count laws. At 25% late noise, costs of 2.164 or less for each binary question become 2.667 for one three-bin display.
 
+## 679. A brighter pulse can tell us less
+
+[A brighter pulse can tell us less](OpticalStates/brightlimit.md) · For positive late noise, the exact cost per mean count stays bounded up to a cap of order mean divided by log mean. At fixed cap even the total cost can stay bounded when a small absolute error is allowed.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
