@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Four preparations tell us what an empty input must produce](OpticalStates/seenblank.md) Absolute strengths from four vacuum and one-photon superpositions give a sharp blank photon floor at just the collected outputs, even for a nonlinear device. An exactly dark blank forces the two mean responses to be quarter-turns.
 
+[What a blank input tells us about phase](OpticalStates/what-a-blank-tells-us.md) Ordinary optical geometry relates a change of routing to light emitted with the signal blocked. Four calibrated probes give a visible-output bound even with hidden exits. The quantum vacuum and action scale are inputs. [Replay Notes 55U–56D](OpticalStates/README.md#replay).
+
 [How far can a surface take us from a wave to one mark?](OpticalStates/what-a-circle-selects.md) A centered real wave of unit length that minimizes the average disk cost on all input circles must respond linearly. Even perfect linearity leaves the physical phase planes open. [Replay Notes 55K–55T](OpticalStates/README.md#replay).
 
 [Does one flash mean all the light arrived there?](OpticalStates/what-one-lamp-means.md) A common surface cost selects whole delivery under a calibrated rotation law. Two meters at the minimum still give 25% and 75% on the same half input. [Replay Notes 55A–55J](OpticalStates/README.md#replay).
