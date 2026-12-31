@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 70G.** Screen how much spatial isotropy of the squared match fixes about the underlying distribution of wave vectors.
+**Current assignment — Note 70H.** Screen whether an observable speed constraint and one extremal time match select the light dispersion relation. Separate a spectral bound from a causal speed.
 
 ## Current assessment
 
@@ -186,14 +186,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 70F |
+| Criterion | Assessment after 70G |
 |---|---|
-| Proof | [70F](LocalExchange/bandtime.md) Controlled spectral tails suffice for a projective translation law. Compact support of the match spectrum forces bounded commuting generators on the orbit span. |
-| Simplicity | A condition on the measured spectrum replaces a bound on hidden dimension. |
-| Measurable distinction | [Design](LocalExchange/bandtime-protocol.md) and [simulations](LocalExchange/bandtime-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [70G](LocalExchange/roundwave.md) For compact spectra, isotropic matches at every delay force joint rotational symmetry after removal of a common carrier. A Poisson sum defeats the unrestricted inference. |
+| Simplicity | A family of one-dimensional projections fixes the rotational symmetry of an entire joint spectrum. |
+| Measurable distinction | [Design](LocalExchange/roundwave-protocol.md) and [simulations](LocalExchange/roundwave-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A Gaussian displacement plane can retain a square phase. No light dispersion law follows from stationarity alone.
+**Current limit.** The absolute carrier remains invisible. Equal-time data alone can miss a preferred frequency axis.
 
 ## Progress
 
@@ -1352,8 +1352,9 @@
 | [70D](LocalExchange/sharedtime.md) | Can every distance look stationary without one common law of time? | Three histories in three modes can pass every two-time pair check yet have no common generator. One phase rate per independent cycle completes the exact comparison. |
 | [70E](LocalExchange/onehistory.md) | Can one moving reference impose the same clock on every preparation? | Exact stationary matches to one finite spanning reference force every continuous pure probe in its span to follow the same generator. Frequency gaps may repeat. |
 | [70F](LocalExchange/bandtime.md) | Can a continuous range of frequencies still force a common shift law? | Controlled spectral tails suffice for a projective translation law. Compact support of the match spectrum forces bounded commuting generators on the orbit span. |
-| [70G](#from-a-wave-to-a-detector-record) | Screen how much spatial isotropy of the squared match fixes about the underlying distribution of wave vectors. | Next |
-| [70H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [70G](LocalExchange/roundwave.md) | Does an isotropic match require a spherically symmetric wave spectrum? | For compact spectra, isotropic matches at every delay force joint rotational symmetry after removal of a common carrier. A Poisson sum defeats the unrestricted inference. |
+| [70H](#from-a-wave-to-a-detector-record) | Screen whether an observable speed constraint and one extremal time match select the light dispersion relation. Separate a spectral bound from a causal speed. | Next |
+| [70I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5716,7 +5717,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 70F.** A condition on the measured spectrum replaces a bound on hidden dimension.
 
-**Next assignment, 70G.** Screen how much spatial isotropy of the squared match fixes about the underlying distribution of wave vectors.
+**Decision 1104, 31 December 2026.** [70G](LocalExchange/roundwave.md) For compact spectra, isotropic matches at every delay force joint rotational symmetry after removal of a common carrier. A Poisson sum defeats the unrestricted inference. The absolute carrier remains invisible. Equal-time data alone can miss a preferred frequency axis.
+
+**Simplicity check after 70G.** A family of one-dimensional projections fixes the rotational symmetry of an entire joint spectrum.
+
+**Next assignment, 70H.** Screen whether an observable speed constraint and one extremal time match select the light dispersion relation. Separate a spectral bound from a causal speed.
 
 ## Define what light could minimize
 
@@ -8127,6 +8132,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[70E · One moving reference can impose a common clock](LocalExchange/onehistory.md)** Exact stationary matches to one finite spanning reference force every continuous pure probe in its span to follow the same generator. Frequency gaps may repeat.
 
 **[70F · A clock with a continuum of frequencies](LocalExchange/bandtime.md)** Controlled spectral tails suffice for a projective translation law. Compact support of the match spectrum forces bounded commuting generators on the orbit span.
+
+**[70G · When a round pattern implies a round spectrum](LocalExchange/roundwave.md)** For compact spectra, isotropic matches at every delay force joint rotational symmetry after removal of a common carrier. A Poisson sum defeats the unrestricted inference.
 
 ## Decide what survives
 
