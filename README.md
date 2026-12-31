@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [The third port matters](OpticalStates/faintport.md) Three ports force the usual gain probabilities under an informative rule active at arbitrarily faint inputs. Two ports allow a fourth-power alternative. A threshold gives another exception.
 
+[What does a third port tell us about the Born rule?](OpticalStates/what-the-third-port-fixes.md) A second meter left undisturbed fixes the probabilities of a local gain probe under stated assumptions. Two ports alone miss a fourth-power alternative. [Replay Notes 58E–58L](OpticalStates/README.md#replay).
+
 [What can four meters settle?](OpticalStates/what-four-meters-settle.md) A binary pattern can fix all pair probabilities under strict conditions. A delayed control pulse tests the required sensitivity. [Replay Notes 57Y–58D](OpticalStates/README.md#replay).
 
 [When does one fluctuation fix a common amount?](OpticalStates/what-one-fluctuation-fixes.md) A surface selects a direction. Repeated readings test whether all occupied modes must carry the same amount. [Replay Notes 57Q–57X](OpticalStates/README.md#replay).
