@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 62C.** Screen the smallest bare-energy change including failed launches. Check whether unitarity forces an additional cost and whether a reciprocal, time-independent contact can reach the lower limit.
+**Current assignment — Note 62D.** Screen the equality condition for a time-independent three-mode contact with fixed diagonal energies. Test whether the reciprocal lower limit can be attained at a nonzero split without local shifts, and how the excess scales.
 
 ## Current assessment
 
@@ -110,14 +110,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 62B |
+| Criterion | Assessment after 62C |
 |---|---|
-| Proof | [62B](LocalExchange/detuned.md) For the split four-mode contact at a flat one-in-eight success rate, half of successes must change the total bare energy. The two changes cancel in the mean. |
-| Simplicity | Sorting the energy differences gives a finite-resolution test without exact conservation. |
-| Measurable distinction | [Design](LocalExchange/detuned-protocol.md) and [simulations](LocalExchange/detuned-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [62C](LocalExchange/failed.md) Even failed launches must sometimes change bare energy. In a four-to-one ready mixture at 15% guaranteed success the all-launch minimum is 9.19%, rising to 12% with reciprocal transmission. |
+| Simplicity | Orthogonality of complete waves links failed transfers to an established three-port limit and binary discrimination. |
+| Measurable distinction | [Design](LocalExchange/failed-protocol.md) and [simulations](LocalExchange/failed-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The comparison counts only changes on accepted trials and assumes the physical output dimension and minimum efficiency are certified.
+**Current limit.** The minima assume that failures occupy only the two original energy blocks. A static contact with fixed bare detuning can have additional constraints.
 
 ## Progress
 
@@ -1064,8 +1064,9 @@
 | [61Z](LocalExchange/half-turn.md) | What can a single phase setting tell us about the spread of the energy? | One controlled phase and a known energy band give a sharp interval for the energy spread, including the change to a three-energy maximum and the full-turn ambiguity. |
 | [62A](LocalExchange/shells.md) | Can heating the receiver select the optimal crossing? | Count the allowed pairs of starting and accepted states at matching energy. When this count just fits the input space, a positive success floor and a common mean force one payment at any crossing speed. |
 | [62B](LocalExchange/detuned.md) | What bare-energy mismatch is unavoidable when all waves must be seen? | For the split four-mode contact at a flat one-in-eight success rate, half of successes must change the total bare energy. The two changes cancel in the mean. |
-| [62C](#from-a-wave-to-a-detector-record) | Screen the smallest bare-energy change including failed launches. Check whether unitarity forces an additional cost and whether a reciprocal, time-independent contact can reach the lower limit. | Next |
-| [62D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [62C](LocalExchange/failed.md) | Do failed launches force extra energy changes? | Even failed launches must sometimes change bare energy. In a four-to-one ready mixture at 15% guaranteed success the all-launch minimum is 9.19%, rising to 12% with reciprocal transmission. |
+| [62D](#from-a-wave-to-a-detector-record) | Screen the equality condition for a time-independent three-mode contact with fixed diagonal energies. Test whether the reciprocal lower limit can be attained at a nonzero split without local shifts, and how the excess scales. | Next |
+| [62E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4551,7 +4552,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 62B.** Sorting the energy differences gives a finite-resolution test without exact conservation.
 
-**Next assignment, 62C.** Screen the smallest bare-energy change including failed launches. Check whether unitarity forces an additional cost and whether a reciprocal, time-independent contact can reach the lower limit.
+**Decision 892, 31 December 2026.** [62C](LocalExchange/failed.md) Even failed launches must sometimes change bare energy. In a four-to-one ready mixture at 15% guaranteed success the all-launch minimum is 9.19%, rising to 12% with reciprocal transmission. The minima assume that failures occupy only the two original energy blocks. A static contact with fixed bare detuning can have additional constraints.
+
+**Simplicity check after 62C.** Orthogonality of complete waves links failed transfers to an established three-port limit and binary discrimination.
+
+**Next assignment, 62D.** Screen the equality condition for a time-independent three-mode contact with fixed diagonal energies. Test whether the reciprocal lower limit can be attained at a nonzero split without local shifts, and how the excess scales.
 
 ## Define what light could minimize
 
@@ -6538,6 +6543,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[62A · Which starting states can share a finish?](LocalExchange/shells.md)** Count the allowed pairs of starting and accepted states at matching energy. When this count just fits the input space, a positive success floor and a common mean force one payment at any crossing speed.
 
 **[62B · How often must the parts change their total energy?](LocalExchange/detuned.md)** For the split four-mode contact at a flat one-in-eight success rate, half of successes must change the total bare energy. The two changes cancel in the mean.
+
+**[62C · Energy changes on launches that leave no mark](LocalExchange/failed.md)** Even failed launches must sometimes change bare energy. In a four-to-one ready mixture at 15% guaranteed success the all-launch minimum is 9.19%, rising to 12% with reciprocal transmission.
 
 ## Decide what survives
 

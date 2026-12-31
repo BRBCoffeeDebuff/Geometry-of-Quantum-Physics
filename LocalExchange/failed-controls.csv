@@ -1,0 +1,3 @@
+model,floor,peak,accepted_changes,failed_changes,total,signed,free_min,balanced_min
+static detuned,0.125,0.125,0.0625,0.01329517096893,0.07579517096894,0.004431723656308,0.07322330470335,0.07523603827418
+extra outputs,0.125,0.125,0,0,0,0,,
