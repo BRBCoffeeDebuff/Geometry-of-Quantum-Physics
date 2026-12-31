@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 62O.** Screen whether the infinite array can hide the coherence of two input alternatives from every fixed finite observer while a reversible experiment can still retrieve it. Compare paid and degenerate bits.
+**Current assignment — Note 62P.** Screen whether a symmetric junction can generate a definite common mark energy and the squared branching weights in one autonomous experiment. Remove the symmetry and test what survives.
 
 ## Current assessment
 
@@ -112,14 +112,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 62N |
+| Criterion | Assessment after 62O |
 |---|---|
-| Proof | [62N](LocalExchange/prefix.md) Every fixed group can settle with finite total energy while the entire row has zero completion probability at each finite time. The inverse-square remaining budget has critical coefficient 1/4. |
-| Simplicity | One half-line inequality tests every finite truncation and the infinite limit. |
-| Measurable distinction | [Design](LocalExchange/prefix-protocol.md) and [simulations](LocalExchange/prefix-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [62O](LocalExchange/veil.md) For equal opposite inputs and coherent access to position, the best probability difference is the square root of the chance the first inaccessible bit is still blank in the writing branch. |
+| Simplicity | A single probability of a missing record replaces an optimization over all final binary measurements. |
+| Measurable distinction | [Design](LocalExchange/veil-protocol.md) and [simulations](LocalExchange/veil-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Infinitely many initialized, isolated bits with vanishing gaps cost more in preparation than the model accounts for. The record has no fixed nonzero spacing.
+**Current limit.** Discarding position can hide a trapped component. Losing access to phase does not produce one actual outcome.
 
 ## Progress
 
@@ -1078,8 +1078,9 @@
 | [62L](LocalExchange/step.md) | How much energy can one lasting mark cost? | For a flip on bond m the sharp gap limit in hopping units is 2 − 2 cos(π/(2m+1)). Equality still permits eventual reliable reading. |
 | [62M](LocalExchange/stairs.md) | Can individually affordable copies trap the wave together? | A finite matrix counts trapped modes for any list of nonnegative costs. Equal consecutive costs have a critical value asymptotic to 7.83735 divided by the cube of the count. |
 | [62N](LocalExchange/prefix.md) | Can every finite group of bits settle at finite total energy? | Every fixed group can settle with finite total energy while the entire row has zero completion probability at each finite time. The inverse-square remaining budget has critical coefficient 1/4. |
-| [62O](#from-a-wave-to-a-detector-record) | Screen whether the infinite array can hide the coherence of two input alternatives from every fixed finite observer while a reversible experiment can still retrieve it. Compare paid and degenerate bits. | Next |
-| [62P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [62O](LocalExchange/veil.md) | Which missing record hides the phase of a superposition? | For equal opposite inputs and coherent access to position, the best probability difference is the square root of the chance the first inaccessible bit is still blank in the writing branch. |
+| [62P](#from-a-wave-to-a-detector-record) | Screen whether a symmetric junction can generate a definite common mark energy and the squared branching weights in one autonomous experiment. Remove the symmetry and test what survives. | Next |
+| [62Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4614,7 +4615,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 62N.** One half-line inequality tests every finite truncation and the infinite limit.
 
-**Next assignment, 62O.** Screen whether the infinite array can hide the coherence of two input alternatives from every fixed finite observer while a reversible experiment can still retrieve it. Compare paid and degenerate bits.
+**Decision 904, 31 December 2026.** [62O](LocalExchange/veil.md) For equal opposite inputs and coherent access to position, the best probability difference is the square root of the chance the first inaccessible bit is still blank in the writing branch. Discarding position can hide a trapped component. Losing access to phase does not produce one actual outcome.
+
+**Simplicity check after 62O.** A single probability of a missing record replaces an optimization over all final binary measurements.
+
+**Next assignment, 62P.** Screen whether a symmetric junction can generate a definite common mark energy and the squared branching weights in one autonomous experiment. Remove the symmetry and test what survives.
 
 ## Define what light could minimize
 
@@ -6625,6 +6630,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[62M · Two affordable marks can fail together](LocalExchange/stairs.md)** A finite matrix counts trapped modes for any list of nonnegative costs. Equal consecutive costs have a critical value asymptotic to 7.83735 divided by the cube of the count.
 
 **[62N · What an endless row can remember](LocalExchange/prefix.md)** Every fixed group can settle with finite total energy while the entire row has zero completion probability at each finite time. The inverse-square remaining budget has critical coefficient 1/4.
+
+**[62O · The first missing bit bounds recoverable phase](LocalExchange/veil.md)** For equal opposite inputs and coherent access to position, the best probability difference is the square root of the chance the first inaccessible bit is still blank in the writing branch.
 
 ## Decide what survives
 
