@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 66D.** Screen the energy cost of this comparison for arbitrary energy-conserving contacts. Can a different unitary keep the excess with a much larger gap?
+**Current assignment — Note 66E.** Screen and bound the hidden preparation bias needed to imitate the cyclic result with protected stochastic contacts.
 
 ## Current assessment
 
@@ -154,14 +154,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 66C |
+| Criterion | Assessment after 66D |
 |---|---|
-| Proof | [66C](LocalExchange/secondport.md) A protected stochastic blank scores at most one third for the second mark in three cyclic orders. An energy-conserving coherent model scores .35902 with a 32-level bath. |
-| Simplicity | One terminal reading implements a known temporal correlation comparison without a halfway observation. |
-| Measurable distinction | [Design](LocalExchange/secondport-protocol.md) and [simulations](LocalExchange/secondport-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [66D](LocalExchange/pricedport.md) With a two-dimensional blank the thermal activation cap must exceed .84530 to beat one third. At a gap of kBT log 3, three states per symbol and a growing bath attain .34875. |
+| Simplicity | Counting the available states and just five projection sums gives a sharp threshold for the minimal coherent receiver. |
+| Measurable distinction | [Design](LocalExchange/pricedport-protocol.md) and [simulations](LocalExchange/pricedport-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A label fault can fake the effect. Both the fixed charge and the coherent operation are supplied.
+**Current limit.** The input spectrum, fresh baths, controls and blank preparation are resources. No universal spacing follows.
 
 ## Progress
 
@@ -1213,8 +1213,9 @@
 | [66A](LocalExchange/firstheat.md) | Can thermal activation explain which port gets one amount? | Thermal barriers can copy squared port fractions for aligned pulses by assuming linear rates. Reversing two pulses changes the first A probability from .67957 to .41670 without changing either final histogram. |
 | [66B](LocalExchange/sharedblank.md) | Can one shared blank remove the dependence on pulse order? | The earlier port gains exactly the overlap of two activation profiles in a reversed comparison. With fixed supports, order independence caps equal solo efficiencies at one half. |
 | [66C](LocalExchange/secondport.md) | Can a single final port expose coherent geometry in a thermal receiver? | A protected stochastic blank scores at most one third for the second mark in three cyclic orders. An energy-conserving coherent model scores .35902 with a 32-level bath. |
-| [66D](#from-a-wave-to-a-detector-record) | Screen the energy cost of this comparison for arbitrary energy-conserving contacts. Can a different unitary keep the excess with a much larger gap? | Next |
-| [66E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [66D](LocalExchange/pricedport.md) | How large a charge can a coherent three-setting receiver raise? | With a two-dimensional blank the thermal activation cap must exceed .84530 to beat one third. At a gap of kBT log 3, three states per symbol and a growing bath attain .34875. |
+| [66E](#from-a-wave-to-a-detector-record) | Screen and bound the hidden preparation bias needed to imitate the cyclic result with protected stochastic contacts. | Next |
+| [66F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5134,7 +5135,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 66C.** One terminal reading implements a known temporal correlation comparison without a halfway observation.
 
-**Next assignment, 66D.** Screen the energy cost of this comparison for arbitrary energy-conserving contacts. Can a different unitary keep the excess with a much larger gap?
+**Decision 997, 31 December 2026.** [66D](LocalExchange/pricedport.md) With a two-dimensional blank the thermal activation cap must exceed .84530 to beat one third. At a gap of kBT log 3, three states per symbol and a growing bath attain .34875. The input spectrum, fresh baths, controls and blank preparation are resources. No universal spacing follows.
+
+**Simplicity check after 66D.** Counting the available states and just five projection sums gives a sharp threshold for the minimal coherent receiver.
+
+**Next assignment, 66E.** Screen and bound the hidden preparation bias needed to imitate the cyclic result with protected stochastic contacts.
 
 ## Define what light could minimize
 
@@ -7331,6 +7336,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[66B · What does one shared blank buy?](LocalExchange/sharedblank.md)** The earlier port gains exactly the overlap of two activation profiles in a reversed comparison. With fixed supports, order independence caps equal solo efficiencies at one half.
 
 **[66C · Can the final mark reveal a coherent blank?](LocalExchange/secondport.md)** A protected stochastic blank scores at most one third for the second mark in three cyclic orders. An energy-conserving coherent model scores .35902 with a 32-level bath.
+
+**[66D · How many ways can a mark store the same energy?](LocalExchange/pricedport.md)** With a two-dimensional blank the thermal activation cap must exceed .84530 to beat one third. At a gap of kBT log 3, three states per symbol and a growing bath attain .34875.
 
 ## Decide what survives
 
