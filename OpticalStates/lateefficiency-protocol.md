@@ -8,7 +8,7 @@ Preserve the scalar version of [56S](writtenpower-proof.md). The source writes o
 
 ## Precedents
 
-* [Stefanski, introduction and §2](https://repository.lib.ncsu.edu/server/api/core/bitstreams/83305d4c-ecd2-4c06-87d8-6387d46fbd16/content) (institutional manuscript) treats unbiased estimators of functions of a normal mean. Gaussian convolution restrictions are established. [Eremenko and Fryntov, p. 1](https://arxiv.org/pdf/2106.14078) (preprint) recall rigidity of zero-free characteristic functions. Elementary finite-order factorization will suffice if the detector family has no common zeros.
+* [Stefanski, abstract](https://repository.lib.ncsu.edu/server/api/core/bitstreams/83305d4c-ecd2-4c06-87d8-6387d46fbd16/content) ([published](https://doi.org/10.1080/03610928908830159), indexed manuscript abstract inspected, full repository access was blocked by bot detection) treats unbiased estimators of functions of a normal mean. Gaussian convolution restrictions are established. [Eremenko and Fryntov, p. 1](https://arxiv.org/pdf/2106.14078) (preprint) recall rigidity of zero-free characteristic functions. Elementary finite-order factorization will suffice if the detector family has no common zeros.
 * [56R](extralight-protocol.md) gives the exact Gaussian response and references for a **linear encoding of the whole signal**, [56S](writtenpower-protocol.md) covers a single arbitrary nonlinear encoding and one question. The remaining issue here is simultaneous representation of several detector responses compressed to a common scalar. Searches covered normal-mean estimation, zeros of characteristic functions, positive phase-space models and optical calibration. Accessible records only. No priority claim.
 
 ## Checks
