@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 69A.** Screen whether the hidden pair of axes is still forced with fresh unobserved outputs and whether a local sign error bounds the state of an entire interior interval.
+**Current assignment — Note 69B.** Screen whether an outside reader can attain the interval guessing estimate. Seek a sharp trade-off with a fixed mean rate of negative signs and test coherent and incoherent records.
 
 ## Current assessment
 
@@ -176,14 +176,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 68Z |
+| Criterion | Assessment after 69A |
 |---|---|
-| Proof | [68Z](LocalExchange/onecorrelation.md) A faithful start and a fixed binary isometry with no other outlet force a two-dimensional factor and a common residual unitary if XZX is always positive. A stationary start then fixes every outgoing train. |
-| Simplicity | Equal splitting and a pair of anticommuting reflections follow from one sign product. The hidden dimension need not be guessed. |
-| Measurable distinction | [Design](LocalExchange/onecorrelation-protocol.md) and [simulations](LocalExchange/onecorrelation-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [69A](LocalExchange/outlet.md) At stationarity a fresh private outlet can couple only to the residual factor when every XZX sign is positive. Separately the average sign error bounds correlations of an interior interval with any outside record. |
+| Simplicity | Two discarded sites on each end suffice to remove arbitrary edge information. The finite bound needs no specific source model. |
+| Measurable distinction | [Design](LocalExchange/outlet-protocol.md) and [simulations](LocalExchange/outlet-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The local quarter-turn reverses under a reflection. Exact factorization need not follow from arbitrarily good finite precision.
+**Current limit.** The comparison assumes trusted coherent qubits. A transient state can write an initial flag, and edge systems must be withheld.
 
 ## Progress
 
@@ -1310,8 +1310,9 @@
 | [68X](LocalExchange/oddlevels.md) | Can the outgoing pair reveal degeneracy in an equilibrium memory? | For a stationary energy-conserving interaction a doublet can give an antisymmetric pair half the time. A triplet is limited to three eighths. |
 | [68Y](LocalExchange/firstfour.md) | How many outgoing pulses are needed to exclude fluctuating phases or arbitrary mixtures of product states? | In a sector-uniform controlled memory the first two pulses admit correlated phases and the first three admit product mixtures. A single cell reaches both shortest separations. |
 | [68Z](LocalExchange/onecorrelation.md) | Can one perfect correlation force the visible part of a hidden interaction? | A faithful start and a fixed binary isometry with no other outlet force a two-dimensional factor and a common residual unitary if XZX is always positive. A stationary start then fixes every outgoing train. |
-| [69A](#from-a-wave-to-a-detector-record) | Screen whether the hidden pair of axes is still forced with fresh unobserved outputs and whether a local sign error bounds the state of an entire interior interval. | Next |
-| [69B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [69A](LocalExchange/outlet.md) | Does a perfect triple still identify the memory if each use can leak a private signal? | At stationarity a fresh private outlet can couple only to the residual factor when every XZX sign is positive. Separately the average sign error bounds correlations of an interior interval with any outside record. |
+| [69B](#from-a-wave-to-a-detector-record) | Screen whether an outside reader can attain the interval guessing estimate. Seek a sharp trade-off with a fixed mean rate of negative signs and test coherent and incoherent records. | Next |
+| [69C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5542,7 +5543,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 68Z.** Equal splitting and a pair of anticommuting reflections follow from one sign product. The hidden dimension need not be guessed.
 
-**Next assignment, 69A.** Screen whether the hidden pair of axes is still forced with fresh unobserved outputs and whether a local sign error bounds the state of an entire interior interval.
+**Decision 1072, 31 December 2026.** [69A](LocalExchange/outlet.md) At stationarity a fresh private outlet can couple only to the residual factor when every XZX sign is positive. Separately the average sign error bounds correlations of an interior interval with any outside record. The comparison assumes trusted coherent qubits. A transient state can write an initial flag, and edge systems must be withheld.
+
+**Simplicity check after 69A.** Two discarded sites on each end suffice to remove arbitrary edge information. The finite bound needs no specific source model.
+
+**Next assignment, 69B.** Screen whether an outside reader can attain the interval guessing estimate. Seek a sharp trade-off with a fixed mean rate of negative signs and test coherent and incoherent records.
 
 ## Define what light could minimize
 
@@ -7889,6 +7894,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[68Y · The third pulse tests the phase story and the fourth tests entanglement](LocalExchange/firstfour.md)** In a sector-uniform controlled memory the first two pulses admit correlated phases and the first three admit product mixtures. A single cell reaches both shortest separations.
 
 **[68Z · One perfect triple fixes a hidden pair of axes](LocalExchange/onecorrelation.md)** A faithful start and a fixed binary isometry with no other outlet force a two-dimensional factor and a common residual unitary if XZX is always positive. A stationary start then fixes every outgoing train.
+
+**[69A · A fresh outlet and four protected interior pulses](LocalExchange/outlet.md)** At stationarity a fresh private outlet can couple only to the residual factor when every XZX sign is positive. Separately the average sign error bounds correlations of an interior interval with any outside record.
 
 ## Decide what survives
 
