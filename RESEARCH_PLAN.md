@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 69P.** Screen whether changing pairings or using freely chosen directions can remove the independence assumption. Test what is identifiable if the whole source shares a random action scale.
+**Current assignment — Note 69Q.** Screen the helicity geometry of propagation directions. Ask whether polarization transport, angular momentum and topology can fix an action scale or an indivisible receipt.
 
 ## Current assessment
 
@@ -180,14 +180,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 69O |
+| Criterion | Assessment after 69P |
 |---|---|
-| Proof | [69O](LocalExchange/crossedpairs.md) Covariance lets the momentum per cycle fluctuate. For two independent opposite signals on each of two axes, perfect sign readout conserving the full four-vector forces one common ratio. |
-| Simplicity | Two lines intersect only at zero total spatial momentum. A single sign comparison can replace the assumed level count. |
-| Measurable distinction | [Design](LocalExchange/crossedpairs-protocol.md) and [simulations](LocalExchange/crossedpairs-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [69P](LocalExchange/latepair.md) Random partners test agreement inside a batch even with correlated labels. A common random action passes every such comparison. |
+| Simplicity | A count of unequal pairs replaces a product assumption within each batch. |
+| Measurable distinction | [Design](LocalExchange/latepair-protocol.md) and [simulations](LocalExchange/latepair-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** This assumes a one-excitation label and tightly limited physical recoil. Shared fluctuations pass perfectly.
+**Current limit.** An independently supported correlation bound on the relevant local charges is still needed to exclude shared fluctuations.
 
 ## Progress
 
@@ -1329,8 +1329,9 @@
 | [69M](LocalExchange/boundarykicks.md) | Can a boundary count the charge levels of a single frequency? | One fixed register projection bounds how much charge lies outside D short intervals in a calibrated band. A shared compensating reference or a folded spectrum can hide every fluctuation. |
 | [69N](LocalExchange/twinkick.md) | Can a single two-path comparison avoid an assumed maximum charge? | A continuous choice of bounded phase turns gives a band-independent spread test with two copies. Any countable menu can miss widely separated values. |
 | [69O](LocalExchange/crossedpairs.md) | Can two different axes rule out a fluctuating momentum per cycle? | Covariance lets the momentum per cycle fluctuate. For two independent opposite signals on each of two axes, perfect sign readout conserving the full four-vector forces one common ratio. |
-| [69P](#from-a-wave-to-a-detector-record) | Screen whether changing pairings or using freely chosen directions can remove the independence assumption. Test what is identifiable if the whole source shares a random action scale. | Next |
-| [69Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [69P](LocalExchange/latepair.md) | If we choose partners late, can we drop source independence? | Random partners test agreement inside a batch even with correlated labels. A common random action passes every such comparison. |
+| [69Q](#from-a-wave-to-a-detector-record) | Screen the helicity geometry of propagation directions. Ask whether polarization transport, angular momentum and topology can fix an action scale or an indivisible receipt. | Next |
+| [69R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5623,7 +5624,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 69O.** Two lines intersect only at zero total spatial momentum. A single sign comparison can replace the assumed level count.
 
-**Next assignment, 69P.** Screen whether changing pairings or using freely chosen directions can remove the independence assumption. Test what is identifiable if the whole source shares a random action scale.
+**Decision 1087, 31 December 2026.** [69P](LocalExchange/latepair.md) Random partners test agreement inside a batch even with correlated labels. A common random action passes every such comparison. An independently supported correlation bound on the relevant local charges is still needed to exclude shared fluctuations.
+
+**Simplicity check after 69P.** A count of unequal pairs replaces a product assumption within each batch.
+
+**Next assignment, 69Q.** Screen the helicity geometry of propagation directions. Ask whether polarization transport, angular momentum and topology can fix an action scale or an indivisible receipt.
 
 ## Define what light could minimize
 
@@ -8000,6 +8005,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[69N · A dark port that compares two copies](LocalExchange/twinkick.md)** A continuous choice of bounded phase turns gives a band-independent spread test with two copies. Any countable menu can miss widely separated values.
 
 **[69O · Two axes and one possible balance](LocalExchange/crossedpairs.md)** Covariance lets the momentum per cycle fluctuate. For two independent opposite signals on each of two axes, perfect sign readout conserving the full four-vector forces one common ratio.
+
+**[69P · What choosing partners late can certify](LocalExchange/latepair.md)** Random partners test agreement inside a batch even with correlated labels. A common random action passes every such comparison.
 
 ## Decide what survives
 
