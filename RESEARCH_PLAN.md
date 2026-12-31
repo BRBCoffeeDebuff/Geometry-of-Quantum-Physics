@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 57G.** Screen whether the cheapest smooth record at small positive background costs a logarithm or a power of the inverse dark rate. Look for simpler geometry with the same calibrated response.
+**Current assignment — Note 57H.** Screen whether the known hemisphere model of a two-state quantum system also minimizes the statistical distance for every pair of pure inputs at once. Compare its local cost with optical nulling and check whether larger measurement menus break it.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 57F](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 57G](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Can a surface tell a detector how many marks to make?](OpticalStates/what-the-sheet-knows.md) A minimum over time histories helps explain a wave. Its noisy surface misses a two-count test. Matching the histogram needs a further rule for writing information. [Replay Notes 56O–56X](OpticalStates/README.md#replay).
 
@@ -72,14 +72,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 57F |
+| Criterion | Assessment after 57G |
 |---|---|
-| Proof | [Derivation](OpticalStates/nearzeros-proof.md) and boundary of validity. |
-| Simplicity | The interval fits every real displaced vacuum test. Both the ordinary wave overlap and any fixed finite metric scale fail on a classical record with exact zeros. |
-| Measurable distinction | [Tests](OpticalStates/nearzeros-check.md) and [results](OpticalStates/nearzeros-data.csv). |
+| Proof | [Derivation](OpticalStates/softinterval-proof.md) and boundary of validity. |
+| Simplicity | The same coverage follows by multiplying two survival probabilities. The endpoint distribution is chosen to reproduce the law. |
+| Measurable distinction | [Tests](OpticalStates/softinterval-check.md) and [results](OpticalStates/softinterval-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Any positive uniform background permits finite statistical speed. Estimating a divergence with finitely many samples is impossible.
+**Current limit.** The model has unbounded signed endpoints with infinite second moment. No readout of the specified rates can decide where the noise enters.
 
 ## Progress
 
@@ -900,8 +900,9 @@
 | [57D](OpticalStates/movecost.md) | Can a test use only the distance between two distributions? | Five times the blank rate plus one tenth of the scaled squared transport bounds every pulse event after Gaussian smoothing, regardless of mode count. The ideal geometry budget gives 16.43% versus 18.95% for coherent counting. |
 | [57E](OpticalStates/twonulls.md) | Can a classical record preserve wave overlap for two later cancellation choices? | At the design point the wave overlap is 0.607. Either test alone permits 0.702, while a common classical record permits at most 0.513. |
 | [57F](OpticalStates/nearzeros.md) | Could any smooth classical record answer every late cancellation with perfect darkness? | Exact ideal darkness forces a logarithmically divergent cost relative to squared input distance. Two random endpoints match the leading cost and all the click rates. |
-| [57G](#from-a-wave-to-a-detector-record) | How does a small background limit what a surface has to remember? | Next |
-| [57H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [57G](OpticalStates/softinterval.md) | How smoothly can one classical record reproduce all late cancellations at small positive background? | As the background falls, the least local overlap cost grows logarithmically. Two random endpoints attain the leading coefficient. Independent false clicks added afterward cannot smooth the earlier record. |
+| [57H](#from-a-wave-to-a-detector-record) | Can one sphere give the least distinguishable classical record for every pair of light paths? | Next |
+| [57I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3864,7 +3865,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 57F.** The interval fits every real displaced vacuum test. Both the ordinary wave overlap and any fixed finite metric scale fail on a classical record with exact zeros.
 
-**Next assignment, 57G.** Screen whether the cheapest smooth record at small positive background costs a logarithm or a power of the inverse dark rate. Look for simpler geometry with the same calibrated response.
+**Seven hundred and sixty-sixth decision, 31 December 2026.** [57G](OpticalStates/softinterval.md) separates a background in the recording law from a forced electronic click and bounds the best possible smooth cost for all real displacement settings.
+
+**Simplicity check after 57G.** The same coverage follows by multiplying two survival probabilities. The endpoint distribution is chosen to reproduce the law.
+
+**Next assignment, 57H.** Screen whether the known hemisphere model of a two-state quantum system also minimizes the statistical distance for every pair of pure inputs at once. Compare its local cost with optical nulling and check whether larger measurement menus break it.
 
 ## Define what light could minimize
 
@@ -5599,6 +5604,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[57E · Two choices of what to cancel](OpticalStates/twonulls.md)** At the design point the wave overlap is 0.607. Either test alone permits 0.702, while a common classical record permits at most 0.513.
 
 **[57F · The price of a perfect dark setting](OpticalStates/nearzeros.md)** Exact ideal darkness forces a logarithmically divergent cost relative to squared input distance. Two random endpoints match the leading cost and all the click rates.
+
+**[57G · Where a false click enters](OpticalStates/softinterval.md)** As the background falls, the least local overlap cost grows logarithmically. Two random endpoints attain the leading coefficient. Independent false clicks added afterward cannot smooth the earlier record.
 
 ## Decide what survives
 

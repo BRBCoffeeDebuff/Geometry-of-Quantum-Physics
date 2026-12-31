@@ -3037,6 +3037,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The price of a perfect dark setting](OpticalStates/nearzeros.md) · Exact ideal darkness forces a logarithmically divergent cost relative to squared input distance. Two random endpoints match the leading cost and all the click rates.
 
+## 686. Where a false click enters
+
+[Where a false click enters](OpticalStates/softinterval.md) · As the background falls, the least local overlap cost grows logarithmically. Two random endpoints attain the leading coefficient. Independent false clicks added afterward cannot smooth the earlier record.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
