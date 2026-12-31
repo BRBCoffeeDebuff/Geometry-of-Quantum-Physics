@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[Can interference and full marks come from the same wave?](LocalExchange/what-interference-costs.md) One switch and a running count of paid marks give a test even when the pulse energy varies. A clipped-meter version failed. [Tests and replay](LocalExchange/README.md).
+
 [A signal and the energy to write it](LocalExchange/what-a-mark-spends.md) Three full marks cost more than three half payments and one spare unit. A running total catches longer deficits even when every individual launch looks right. [Tests and replay](LocalExchange/README.md).
 
 [Can the first part of a pulse give away the setting?](LocalExchange/what-arrives-first.md) A slight delay lets an ideal reader imitate single-photon records. Switching phases in a gap can hide the clue until the answers are fixed. [Tests, limits and replay](LocalExchange/README.md).
