@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 60R.** Screen what lower bound survives with arbitrary coherences between matched occupations, without a common phase law.
+**Current assignment — Note 60S.** Screen whether independent phase scans and measured mismatches can replace the perfect-source assumption.
 
 ## Current assessment
 
@@ -98,14 +98,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 60Q |
+| Criterion | Assessment after 60R |
 |---|---|
-| Proof | [60Q](LocalExchange/fading.md) An exact phase scan recovers the drift law and twirled negativity for calibrated equal squeezed pairs. The best uniform error exponent is the ratio of logarithms of two radii. |
-| Simplicity | The same circular modes describe the source and the fringe. The counter attenuates them more strongly than the source does. |
-| Measurable distinction | [Design](LocalExchange/fading-protocol.md) and [simulations](LocalExchange/fading-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [60R](LocalExchange/weights.md) For arbitrary matched occupation states the sharp ideal threshold weight at harmonic k peaks at k² photons per side. Cancellation defeats exact inversion. |
+| Simplicity | A binomial random walk replaces optimization over every photon sector. Its weights also control aliased scans. |
+| Measurable distinction | [Design](LocalExchange/weights-protocol.md) and [simulations](LocalExchange/weights-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Arbitrary total-dependent coherences need not follow this law. Even a noiseless finite phase grid can miss a signal.
+**Current limit.** Exact matching remains a source premise. A flat fringe can hide an entangled state.
 
 ## Progress
 
@@ -1015,8 +1015,9 @@
 | [60O](LocalExchange/idler.md) | Which extra record distinguishes two preparations with identical signal light? | An earlier reference distinguishes two sources with identical signal states in a standard counting test. A separable number mixture also passes, and an electronic veto can fake the violation. |
 | [60P](LocalExchange/paired.md) | How much of a pair phase can two yes/no counters see? | Balanced aligned analyzers maximize the distinction between coherent pairs and their complete occupation dephasing for one on/off counter per side. Two clicks change from 2.45% to 4.61% in the design. |
 | [60Q](LocalExchange/fading.md) | How well can a phase scan measure coherence when the phase drifts? | An exact phase scan recovers the drift law and twirled negativity for calibrated equal squeezed pairs. The best uniform error exponent is the ratio of logarithms of two radii. |
-| [60R](#from-a-wave-to-a-detector-record) | Screen what lower bound survives with arbitrary coherences between matched occupations, without a common phase law. | Next |
-| [60S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [60R](LocalExchange/weights.md) | What remains if each occupation has its own phase? | For arbitrary matched occupation states the sharp ideal threshold weight at harmonic k peaks at k² photons per side. Cancellation defeats exact inversion. |
+| [60S](#from-a-wave-to-a-detector-record) | Screen whether independent phase scans and measured mismatches can replace the perfect-source assumption. | Next |
+| [60T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4348,7 +4349,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 60Q.** The same circular modes describe the source and the fringe. The counter attenuates them more strongly than the source does.
 
-**Next assignment, 60R.** Screen what lower bound survives with arbitrary coherences between matched occupations, without a common phase law.
+**Decision 855, 31 December 2026.** [60R](LocalExchange/weights.md) For arbitrary matched occupation states the sharp ideal threshold weight at harmonic k peaks at k² photons per side. Cancellation defeats exact inversion. Exact matching remains a source premise. A flat fringe can hide an entangled state.
+
+**Simplicity check after 60R.** A binomial random walk replaces optimization over every photon sector. Its weights also control aliased scans.
+
+**Next assignment, 60S.** Screen whether independent phase scans and measured mismatches can replace the perfect-source assumption.
 
 ## Define what light could minimize
 
@@ -6261,6 +6266,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[60P · The best pair of directions](LocalExchange/paired.md)** Balanced aligned analyzers maximize the distinction between coherent pairs and their complete occupation dephasing for one on/off counter per side. Two clicks change from 2.45% to 4.61% in the design.
 
 **[60Q · Two radii and a disappearing fringe](LocalExchange/fading.md)** An exact phase scan recovers the drift law and twirled negativity for calibrated equal squeezed pairs. The best uniform error exponent is the ratio of logarithms of two radii.
+
+**[60R · How much can one harmonic hide?](LocalExchange/weights.md)** For arbitrary matched occupation states the sharp ideal threshold weight at harmonic k peaks at k² photons per side. Cancellation defeats exact inversion.
 
 ## Decide what survives
 

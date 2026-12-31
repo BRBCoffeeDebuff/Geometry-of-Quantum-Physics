@@ -8,9 +8,9 @@ Notes 60A–60G start from an empty receiver and a calibrated maximum step. Note
 
 **[Short guide · Does the quickest wave always pay the same amount?](what-a-contact-fixes.md)**
 
-[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md)
+[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md)
 
-**Next assignment 60R** · Screen what lower bound survives with arbitrary coherences between matched occupations, without a common phase law.
+**Next assignment 60S** · Screen whether independent phase scans and measured mismatches can replace the perfect-source assumption.
 
 ## Replay
 
@@ -21,7 +21,7 @@ python3 -m pip install -r LocalExchange/requirements.txt
 python3 -B LocalExchange/verify.py
 ~~~
 
-The [checker](verify.py) copies the programs into temporary storage and compares 36 tables and 17 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
+The [checker](verify.py) copies the programs into temporary storage and compares 38 tables and 18 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
 
 Each note gives its own design and prior search, code, data, controls, tolerances and decision. The scripts share only the output conventions in [common.py](common.py). Time evolutions use the stated inverse angular frequency. In the later studies the meter reading is calibrated independently from the time generator. Grid points are deterministic. The hypotheses concern unitary models and assume the Born readout. Statistical rules below are alternative, individually specified experiments. Choose the test before collecting data. If running several for a single claim, divide the desired family error by the number of tests and recalculate the stated sample sizes. Include missing records in the worst direction. Calibration failures require a separate error allocation.
 
@@ -196,3 +196,13 @@ The same circular modes describe the source and the fringe. The counter attenuat
 [Source f19fecee](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f19fecee81f6558c5acf393fd4ff2d121aecd32d) · [Protocol ffacb6ea](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ffacb6ea7e176090824d3dc67bd48ca25b93d606) · [Prior work and test design](fading-protocol.md) · [Program](fading.py) · [Data](fading-data.csv) · [Checks](fading-tests.csv) · [Replay](README.md#replay)
 
 Next step at this checkpoint — Screen what lower bound survives with arbitrary coherences between matched occupations, without a common phase law.
+
+### [60R · How much can one harmonic hide?](weights.md)
+
+What remains if each occupation has its own phase? For arbitrary matched occupation states the sharp ideal threshold weight at harmonic k peaks at k² photons per side. Cancellation defeats exact inversion.
+
+A binomial random walk replaces optimization over every photon sector. Its weights also control aliased scans. Exact matching remains a source premise. A flat fringe can hide an entangled state.
+
+[Source 22951275](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/229512752314d94c65080402970731da14c368da) · [Protocol f50d1b37](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f50d1b37f4355c193e616a8c7e687964f765bffc) · [Prior work and test design](weights-protocol.md) · [Program](weights.py) · [Data](weights-data.csv) · [Checks](weights-tests.csv) · [Replay](README.md#replay)
+
+Next step at this checkpoint — Screen whether independent phase scans and measured mismatches can replace the perfect-source assumption.
