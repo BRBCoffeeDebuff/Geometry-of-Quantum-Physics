@@ -10,19 +10,21 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 66V | What would advance the explanation |
+| Link in the argument | What survived through 67B | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [A surface of least squared slope](LocalExchange/what-one-delay-fixes.md) represents continuous action. [Harmonic extension](LocalExchange/thresholdlag.md) also predicts a timing limit from spectral sorting. | Explain why a universal spacing should survive rescaling the wave. A boundary description alone allows continuous amplitudes. |
 | Wave and probabilities | [Phase balance](LocalExchange/fourphases.md) can force quadratic means. The [finite precision counterexample](LocalExchange/tinyripple.md) prevents assuming this from near balance alone. | Derive the physical balance and predict the probabilities of zero, one and multiple records with independently fixed couplings. |
 | Clock and energy | [One coherent counter](LocalExchange/balanceprobe.md) preserves phase when measuring an energy difference. [A translating timestamp](LocalExchange/timeleft.md) limits the amount a passive store can keep. | Derive a causal contact and account for hidden energy, reset and the supply scale. |
-| Outcome and record | [Continuous routing](PhaseRouting/FollowUp/README.md) admits splits. [One photon](LocalExchange/tallmark.md) cannot calibrate a second transfer. [A uniform simplex](LocalExchange/simplexloss.md) can give the exact sole-mark ratios while allowing coincidences. | Require the same apparatus to predict blanks, single marks, coincidences and record energies with a shutter and a recombiner. |
+| Outcome and record | [Continuous routing](PhaseRouting/FollowUp/README.md) admits splits. [A slight delay](LocalExchange/earlypiece.md) lets a local rule imitate even photon arrival times. [Matched histories](LocalExchange/beforetail.md) defeat this rule. | Establish what real detectors can learn by their decision times. Predict the energy of every mark with the same apparatus. |
 
-**Decision after 66V.** Keep the [boundary calculation](LocalExchange/what-a-boundary-predicts.md) for timing and [outgoing energy](LocalExchange/what-leaves.md) for transfer. [The same observed fractions](LocalExchange/what-seventy-means.md) have different explanations. A joint comparison with a shutter is simpler than reconstructing the entire detector response. Next test whether fixing source action can preserve both interference and local records.
+**Decision after 67B.** Keep the [boundary calculation](LocalExchange/what-a-boundary-predicts.md) for timing and [outgoing energy](LocalExchange/what-leaves.md) for transfer. [The first piece of the wave](LocalExchange/what-arrives-first.md) can make a radical difference to a local explanation, even for identical count rates. Test whether erasing the information costs too much light. Then return to the energy required for a record.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[Can the first part of a pulse give away the setting?](LocalExchange/what-arrives-first.md) A slight delay lets an ideal reader imitate single-photon records. Switching phases in a gap can hide the clue until the answers are fixed. [Tests, limits and replay](LocalExchange/README.md).
 
 [What does a 70/30 result actually tell us?](LocalExchange/what-seventy-means.md) A uniform split of detector efficiency can reproduce every fraction among single marks. Counting blanks and coincidences exposes the difference. [Tests, limits and replay](LocalExchange/README.md).
 
@@ -1348,6 +1350,7 @@ This is the project's “time space” hypothesis. Its strongest form says the g
 | **Can heat turn the wave into one fixed mark?** | [66A–66F](LocalExchange/what-raises-a-mark.md) separate the first switch, the final symbol and the energy supplier. A bias in the blank can imitate all six orders. | Use an actual incident field, measure what escapes and distinguish transient absorption from a stable deposit. |
 | **Can the incoming field pay for the mark?** | [66G–66M](LocalExchange/what-leaves.md) distinguish delayed light from a charged record and derive a phase test from the energy that escapes. | Test whether identical one-excitation scattering determines what the bit does on brighter or number-uncertain inputs. |
 | **Does the fraction of sole marks identify a destination?** | [66N–66V](LocalExchange/what-seventy-means.md) find distinct count laws behind the same apparent split and derive a coincidence bound from a dim arm. | Keep the dim arm fixed, audit every pulse and recombine paths without giving a local detector the remote settings. |
+| **Can the local history identify the chosen pair?** | [66W–67B](LocalExchange/what-arrives-first.md) give a causal imitation when one path is delayed and a three-setting obstruction when the repeated fields match through the deadline. | Check residual tags before claiming a distinction. Distinguish a rule that assigns marks from one that pays for them. |
 | **Possible common explanation** | The same rule for composing adjacent regions predicts a phase, a causal response, a probability and a unit of action. | Write the map in both directions, identify what gets discarded, and exhibit a held-out test. Count all assumptions about the Hilbert space, probability, calibration, state, boundary clock, geometry and constants. Retire any claimed derivation that puts the answer into the encoding. |
 
 **Update after 44Z.** A prescribed waveform on a boundary and a table of chances require different data. [Minimizing the surface cost directly on the chances](OpticalStates/freerim.md) fails at 60°. Conversely, the [comb reconstruction](OpticalStates/teeth-proof.md) can determine every power while losing phase and timing information. Preserve a phase-sensitive comparison in any proposed physical encoding. [Distance and delay](OpticalStates/distance-and-delay.md) gives the worked examples.

@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · What does a 70/30 result actually tell us?](what-seventy-means.md)**
+**[New guide · Can the first part of a pulse give away the setting?](what-arrives-first.md)**
+
+Notes 66W–67B test how much a local reader can learn before deciding. [Third lamp](watchedtap.md) · [Efficiency](tapefficiency.md) · [Timing clue](timedpair.md) · [Leading edge](earlypiece.md) · [Switching](beforetail.md) · [Pulse shape](decaytrain.md)
+
+**[Previous guide · What does a 70/30 result actually tell us?](what-seventy-means.md)**
 
 Notes 66N–66V compare detector capacity and the records behind the same fractions. [Capacity](tallmark.md) · [Pair](blockedpair.md) · [Coherent light](blankcurve.md) · [Brightness](splitodds.md) · [Angles](onebrightness.md) · [Three ports](threepowers.md) · [Shared drift](samegain.md) · [Simplex](simplexloss.md) · [Shutter](dimarm.md)
 
@@ -95,6 +99,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 67C** · Screen whether a passive filter can erase residual waveform differences before the three latches and quantify the price in lost light.
 
 ## Replay
+
+**31 December 2026 check through 67B.** From [66V](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/661efe02589d5c086faac497be68677e84a505c7) through [67B](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c0e4bca19a78513e5eba6bc2a4ad00e9a07bc974), six studies added 22 tables and six figures. A clean run through 66Z reproduced 590 tables and 182 figures byte for byte. Separate clean runs of 67A and 67B added three tables and one figure apiece. See the [guide and combined error budget](what-arrives-first.md).
 
 **31 December 2026 check through 66V.** From [66M](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/28b05d6dc286c3d3db8f7982581ac46643083e7a) through [66V](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/78f3624fae6c9ba4ebee6c242b154029c92dd088), nine studies added 35 tables and nine figures. A clean run through 66P reproduced 551 tables and 172 figures byte for byte. A second pass rebuilt 66Q with its 66P input. Separate clean passes through 66R, 66S, 66T, 66U and 66V added four tables and one figure each. The [guide and combined error budget](what-seventy-means.md) distinguish simulated counts from analytic limits. The alphabetical replay rebuilds blankcurve-sectors.csv before splitodds.py.
 

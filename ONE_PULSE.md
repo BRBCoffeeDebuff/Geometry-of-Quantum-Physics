@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[Can the first part of a pulse give away the setting?](LocalExchange/what-arrives-first.md) A slight delay lets an ideal reader imitate single-photon records. Switching phases in a gap can hide the clue until the answers are fixed. [Tests, limits and replay](LocalExchange/README.md).
+
 [What does a 70/30 result actually tell us?](LocalExchange/what-seventy-means.md) A uniform split of detector efficiency can reproduce every fraction among single marks. Counting blanks and coincidences exposes the difference. [Tests, limits and replay](LocalExchange/README.md).
 
 [What comes out when light leaves a mark?](LocalExchange/what-leaves.md) A softer outgoing photon can pay for a material change. Four checks on the incident pulse and an energy budget predict which of two phases should write more often. [Proofs and replay](LocalExchange/README.md).
