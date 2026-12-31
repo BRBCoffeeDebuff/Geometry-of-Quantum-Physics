@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 69F.** Screen whether a sequence of unreadable markers supplies its own reference under exact energy conservation.
+**Current assignment — Note 69G.** Screen how many ordinary bits a clockless reader can extract from a fair binary train.
 
 ## Current assessment
 
@@ -178,14 +178,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 69E |
+| Criterion | Assessment after 69F |
 |---|---|
-| Proof | [69E](LocalExchange/supplyphase.md) With identical pulses and energy deposits the best clocked four-route guess is 8.536% after consumption and 6.823% with four usable shift levels. An invariant reader of one such marker gets 6.25%. |
-| Simplicity | One matrix of overlaps gives the optimum for an entire ladder of shifts. |
-| Measurable distinction | [Design](LocalExchange/supplyphase-protocol.md) and [simulations](LocalExchange/supplyphase-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [69F](LocalExchange/relativebits.md) A single supply can leave a parity readable with 68.75% success even though every individual route stays hidden from any joint measurement. Independent supplies give 50%. |
+| Simplicity | Only alternatives with the same total energy interfere. |
+| Measurable distinction | [Design](LocalExchange/relativebits-protocol.md) and [simulations](LocalExchange/relativebits-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Equal shifts are an apparatus assumption and the clock is a resource.
+**Current limit.** Quantum information about many words need not all be readable in a single measurement.
 
 ## Progress
 
@@ -1317,8 +1317,9 @@
 | [69C](LocalExchange/routebits.md) | How much information about all the routes can a private meter contain? | At 0.15% negative triples the outside information about four middle routes is at most 0.0532 bits. Pure meter states reach this quantum information bound. |
 | [69D](LocalExchange/meterenergy.md) | How much energy must a pure route marker hold? | The same four-route information and identical pulse state allow mean excitations of 0.015770 and 0.056149 spacings on one ladder. Ordered spectra give the least mean under pure controlled writing. |
 | [69E](LocalExchange/supplyphase.md) | What can the marker tell us when a finite source supplies its energy? | With identical pulses and energy deposits the best clocked four-route guess is 8.536% after consumption and 6.823% with four usable shift levels. An invariant reader of one such marker gets 6.25%. |
-| [69F](#from-a-wave-to-a-detector-record) | Screen whether a sequence of unreadable markers supplies its own reference under exact energy conservation. | Next |
-| [69G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [69F](LocalExchange/relativebits.md) | Can unreadable markers together give a usable record without a clock? | A single supply can leave a parity readable with 68.75% success even though every individual route stays hidden from any joint measurement. Independent supplies give 50%. |
+| [69G](#from-a-wave-to-a-detector-record) | Screen how many ordinary bits a clockless reader can extract from a fair binary train. | Next |
+| [69H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5570,7 +5571,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 69E.** One matrix of overlaps gives the optimum for an entire ladder of shifts.
 
-**Next assignment, 69F.** Screen whether a sequence of unreadable markers supplies its own reference under exact energy conservation.
+**Decision 1077, 31 December 2026.** [69F](LocalExchange/relativebits.md) A single supply can leave a parity readable with 68.75% success even though every individual route stays hidden from any joint measurement. Independent supplies give 50%. Quantum information about many words need not all be readable in a single measurement.
+
+**Simplicity check after 69F.** Only alternatives with the same total energy interfere.
+
+**Next assignment, 69G.** Screen how many ordinary bits a clockless reader can extract from a fair binary train.
 
 ## Define what light could minimize
 
@@ -7927,6 +7932,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[69D · What the same record can cost](LocalExchange/meterenergy.md)** The same four-route information and identical pulse state allow mean excitations of 0.015770 and 0.056149 spacings on one ladder. Ordered spectra give the least mean under pure controlled writing.
 
 **[69E · What the energy source keeps](LocalExchange/supplyphase.md)** With identical pulses and energy deposits the best clocked four-route guess is 8.536% after consumption and 6.823% with four usable shift levels. An invariant reader of one such marker gets 6.25%.
+
+**[69F · When two unreadable records answer a question](LocalExchange/relativebits.md)** A single supply can leave a parity readable with 68.75% success even though every individual route stays hidden from any joint measurement. Independent supplies give 50%.
 
 ## Decide what survives
 
