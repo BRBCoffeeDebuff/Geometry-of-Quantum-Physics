@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 65L.** Screen the energy cost of a translating time record when only a mean loss is known. Does a support limit on the retained energy force a sharp product of mean energy left over and timing spread?
+**Current assignment — Note 65M.** Screen causality of a passive energy label. Does the threshold at each positive retained energy forbid it for real-time filters, and what survives a finite leakage tolerance?
 
 ## Current assessment
 
@@ -148,14 +148,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 65K |
+| Criterion | Assessment after 65L |
 |---|---|
-| Proof | [65K](LocalExchange/balanceprobe.md) A coherent counter with bins dividing the clock gap preserves the old history and continuing state. Subtract measured escape to bound each retained gain if unmeasured heat has a hard limit. |
-| Simplicity | An energy shift on two systems reduces to one shift on the outputs that leave. |
-| Measurable distinction | [Design](LocalExchange/balanceprobe-protocol.md) and [simulations](LocalExchange/balanceprobe-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [65L](LocalExchange/timeleft.md) The sharp lower bound for the product of mean incident energy left outside the measured store and time spread is 1.37608 times the assumed action scale. It needs a translating time marginal and no excess payment at any frequency. |
+| Simplicity | Subtracting a measured energy threshold from each spectrum turns a joint measurement into the familiar half-line problem. |
+| Measurable distinction | [Design](LocalExchange/timeleft-protocol.md) and [simulations](LocalExchange/timeleft-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A hidden heat channel can imitate the entire record. The source scale, counter control and heat bound remain inputs.
+**Current limit.** Mean conservation alone fails even at each frequency. The ideal attaining filters have exact spectral thresholds and no implementation has been assumed.
 
 ## Progress
 
@@ -1189,8 +1189,9 @@
 | [65I](LocalExchange/relaylimit.md) | What can an arbitrarily long train of adjacent comparisons sustain? | Two directions at each of two energies beat the best repeated angle. An exact example reaches 69.317% accuracy and the long-run ceiling for general memory is 70.20%. |
 | [65J](LocalExchange/missingheat.md) | Can phase measurements force an amount of stored energy? | The original and adjacent sign limits survive energy loss with only one persistent gap. The complete observed histories and continuing clock can agree when the stored energies are 1, .25 or zero in gap units. |
 | [65K](LocalExchange/balanceprobe.md) | Can we bound a single deposit without destroying the next phase comparison? | A coherent counter with bins dividing the clock gap preserves the old history and continuing state. Subtract measured escape to bound each retained gain if unmeasured heat has a hard limit. |
-| [65L](#from-a-wave-to-a-detector-record) | Screen the energy cost of a translating time record when only a mean loss is known. Does a support limit on the retained energy force a sharp product of mean energy left over and timing spread? | Next |
-| [65M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [65L](LocalExchange/timeleft.md) | How much energy has to remain outside a precisely timed deposit? | The sharp lower bound for the product of mean incident energy left outside the measured store and time spread is 1.37608 times the assumed action scale. It needs a translating time marginal and no excess payment at any frequency. |
+| [65M](#from-a-wave-to-a-detector-record) | Screen causality of a passive energy label. Does the threshold at each positive retained energy forbid it for real-time filters, and what survives a finite leakage tolerance? | Next |
+| [65N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5035,7 +5036,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 65K.** An energy shift on two systems reduces to one shift on the outputs that leave.
 
-**Next assignment, 65L.** Screen the energy cost of a translating time record when only a mean loss is known. Does a support limit on the retained energy force a sharp product of mean energy left over and timing spread?
+**Decision 979, 31 December 2026.** [65L](LocalExchange/timeleft.md) The sharp lower bound for the product of mean incident energy left outside the measured store and time spread is 1.37608 times the assumed action scale. It needs a translating time marginal and no excess payment at any frequency. Mean conservation alone fails even at each frequency. The ideal attaining filters have exact spectral thresholds and no implementation has been assumed.
+
+**Simplicity check after 65L.** Subtracting a measured energy threshold from each spectrum turns a joint measurement into the familiar half-line problem.
+
+**Next assignment, 65M.** Screen causality of a passive energy label. Does the threshold at each positive retained energy forbid it for real-time filters, and what survives a finite leakage tolerance?
 
 ## Define what light could minimize
 
@@ -7196,6 +7201,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[65J · Identical phase histories can hide different stored energies](LocalExchange/missingheat.md)** The original and adjacent sign limits survive energy loss with only one persistent gap. The complete observed histories and continuing clock can agree when the stored energies are 1, .25 or zero in gap units.
 
 **[65K · One subtraction preserves the next phase reading](LocalExchange/balanceprobe.md)** A coherent counter with bins dividing the clock gap preserves the old history and continuing state. Subtract measured escape to bound each retained gain if unmeasured heat has a hard limit.
+
+**[65L · A timestamp needs energy outside the measured store](LocalExchange/timeleft.md)** The sharp lower bound for the product of mean incident energy left outside the measured store and time spread is 1.37608 times the assumed action scale. It needs a translating time marginal and no excess payment at any frequency.
 
 ## Decide what survives
 
