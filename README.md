@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [When the writing stops](OpticalStates/lastnoise.md) Causal feedback reaches the information bound when it runs until the reading. Independent noise after control stops adds a sharp cost for any terminal event, already attained with a single straight threshold.
 
+[Can a surface tell a detector how many marks to make?](OpticalStates/what-the-sheet-knows.md) A minimum over time histories helps explain a wave. Its noisy surface misses a two-count test. Matching the histogram needs a further rule for writing information. [Replay Notes 56O–56X](OpticalStates/README.md#replay).
+
 [How far can one source and three readers take us?](OpticalStates/what-one-source-tests.md) One three-way count and a two-path phase comparison test the input and the device under quantum assumptions. Their common geometry still needs a physical action scale. [Replay Notes 56E–56N](OpticalStates/README.md#replay).
 
 [What a blank input tells us about phase](OpticalStates/what-a-blank-tells-us.md) Ordinary optical geometry relates a change of routing to light emitted with the signal blocked. Four calibrated probes give a visible-output bound even with hidden exits. The quantum vacuum and action scale are inputs. [Replay Notes 55U–56D](OpticalStates/README.md#replay).
