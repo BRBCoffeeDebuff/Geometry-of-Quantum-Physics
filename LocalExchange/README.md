@@ -10,9 +10,9 @@ Notes 60A–60G start from an empty receiver and a calibrated maximum step. Note
 
 **[Short guide · Does the quickest wave always pay the same amount?](what-a-contact-fixes.md)**
 
-[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md)
+[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md) · [60X](filters.md)
 
-**Next assignment 60X** · Screen whether any finite, independently calibrated attenuation test can defeat all monotone intensity responses for the same boundary fields, or construct a family that survives it.
+**Next assignment 60Y** · Screen a direct geometric proof, calibration margin and practical trial count for the three-term comparison.
 
 ## Replay
 
@@ -23,7 +23,7 @@ python3 -m pip install -r LocalExchange/requirements.txt
 python3 -B LocalExchange/verify.py
 ~~~
 
-The [checker](verify.py) copies the programs into temporary storage and compares 48 tables and 23 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
+The [checker](verify.py) copies the programs into temporary storage and compares 51 tables and 24 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
 
 Each note gives its own design and prior search, code, data, controls, tolerances and decision. The scripts share only the output conventions in [common.py](common.py). Time evolutions use the stated inverse angular frequency. In the later studies the meter reading is calibrated independently from the time generator. Grid points are deterministic. The hypotheses concern unitary models and assume the Born readout. Statistical rules below are alternative, individually specified experiments. Choose the test before collecting data. If running several for a single claim, divide the desired family error by the number of tests and recalculate the stated sample sizes. Include missing records in the worst direction. Calibration failures require a separate error allocation.
 
@@ -258,3 +258,13 @@ The proof uses two three-component Stokes vectors and a sorting inequality. The 
 [Source 63cd2a3c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/63cd2a3cd87562a2b37ae5516a180018fae23658) · [Protocol 38dbd478](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/38dbd478fe43f38d23004a00326c47772616bc34) · [Prior work and test design](response-protocol.md) · [Program](response.py) · [Data](response-data.csv) · [Controls](response-tests.csv) · [Replay](README.md#replay)
 
 Next step at this checkpoint — Screen whether any finite, independently calibrated attenuation test can defeat all monotone intensity responses for the same boundary fields, or construct a family that survives it.
+
+### [60X · Two dimmers expose a limit of the classical imitation](filters.md)
+
+Can a finite set of neutral filters defeat every monotone classical counter in 60W? A classical mixture exactly fits every full and half-power cell on both sides. Quarter power on both sides or unequal filters at 17% and 50% yield certified inequalities violated by the weak quantum prediction.
+
+A finite ordering argument covers every monotone intensity response. The resulting inequalities are much shorter than the enumeration. The field must have the same Stokes geometry across choices. A monotone response cannot depend separately on the filter label.
+
+[Source 92c989c4](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/92c989c44b9e94586eafde5deb5eee813b2d1a4c) · [Protocol a7dde742](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a7dde7424a105556119f1d5df8cbe03cb23df48d) · [Prior work and test design](filters-protocol.md) · [Program](filters.py) · [Data](filters-data.csv) · [Mixtures](filters-mixture.csv) · [Checks](filters-tests.csv) · [Replay](README.md#replay)
+
+Next step at this checkpoint — Screen a direct geometric proof, calibration margin and practical trial count for the three-term comparison.

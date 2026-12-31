@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 60X.** Screen whether any finite, independently calibrated attenuation test can defeat all monotone intensity responses for the same boundary fields, or construct a family that survives it.
+**Current assignment — Note 60Y.** Screen a direct geometric proof, calibration margin and practical trial count for the three-term comparison.
 
 ## Current assessment
 
@@ -100,14 +100,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 60W |
+| Criterion | Assessment after 60X |
 |---|---|
-| Proof | [60W](LocalExchange/response.md) Monotone detectors with nonincreasing probability per intensity obey a classical three-axis bound. A steep response matches every cell of the twelve-setting benchmark. Half power separates this specific fit. |
-| Simplicity | The proof uses two three-component Stokes vectors and a sorting inequality. The detector response assumption does essential work. |
-| Measurable distinction | [Design](LocalExchange/response-protocol.md) and [simulations](LocalExchange/response-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [60X](LocalExchange/filters.md) A classical mixture exactly fits every full and half-power cell on both sides. Quarter power on both sides or unequal filters at 17% and 50% yield certified inequalities violated by the weak quantum prediction. |
+| Simplicity | A finite ordering argument covers every monotone intensity response. The resulting inequalities are much shorter than the enumeration. |
+| Measurable distinction | [Design](LocalExchange/filters-protocol.md) and [simulations](LocalExchange/filters-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A single attenuation comparison excludes one fitted law. It leaves other steep responses open and supplies no quantum of action.
+**Current limit.** The field must have the same Stokes geometry across choices. A monotone response cannot depend separately on the filter label.
 
 ## Progress
 
@@ -1023,8 +1023,9 @@
 | [60U](LocalExchange/octahedron.md) | Can a choice of signs certify both a single pair and contamination by extra photons? | A three-axis threshold test gives sharp lower bounds on the Bell projection with exactly one photon on each side, or on trials with three or more photons in one lab, depending on signs. |
 | [60V](LocalExchange/two-counters.md) | Can one on/off counter per lab certify a Bell component before loss? | The sharp penalty for crossed coincidences in the input Bell test is five minus twice the weaker efficiency. Using the ideal penalty after loss can give a false positive. |
 | [60W](LocalExchange/response.md) | Could a classical boundary field pass the two-counter test? | Monotone detectors with nonincreasing probability per intensity obey a classical three-axis bound. A steep response matches every cell of the twelve-setting benchmark. Half power separates this specific fit. |
-| [60X](#from-a-wave-to-a-detector-record) | Screen whether any finite, independently calibrated attenuation test can defeat all monotone intensity responses for the same boundary fields, or construct a family that survives it. | Next |
-| [60Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [60X](LocalExchange/filters.md) | Can a finite set of neutral filters defeat every monotone classical counter in 60W? | A classical mixture exactly fits every full and half-power cell on both sides. Quarter power on both sides or unequal filters at 17% and 50% yield certified inequalities violated by the weak quantum prediction. |
+| [60Y](#from-a-wave-to-a-detector-record) | Screen a direct geometric proof, calibration margin and practical trial count for the three-term comparison. | Next |
+| [60Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4381,7 +4382,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 60W.** The proof uses two three-component Stokes vectors and a sorting inequality. The detector response assumption does essential work.
 
-**Next assignment, 60X.** Screen whether any finite, independently calibrated attenuation test can defeat all monotone intensity responses for the same boundary fields, or construct a family that survives it.
+**Decision 861, 31 December 2026.** [60X](LocalExchange/filters.md) A classical mixture exactly fits every full and half-power cell on both sides. Quarter power on both sides or unequal filters at 17% and 50% yield certified inequalities violated by the weak quantum prediction. The field must have the same Stokes geometry across choices. A monotone response cannot depend separately on the filter label.
+
+**Simplicity check after 60X.** A finite ordering argument covers every monotone intensity response. The resulting inequalities are much shorter than the enumeration.
+
+**Next assignment, 60Y.** Screen a direct geometric proof, calibration margin and practical trial count for the three-term comparison.
 
 ## Define what light could minimize
 
@@ -6306,6 +6311,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[60V · One yes/no counter in each laboratory](LocalExchange/two-counters.md)** The sharp penalty for crossed coincidences in the input Bell test is five minus twice the weaker efficiency. Using the ideal penalty after loss can give a false positive.
 
 **[60W · How a classical field can imitate the whole table](LocalExchange/response.md)** Monotone detectors with nonincreasing probability per intensity obey a classical three-axis bound. A steep response matches every cell of the twelve-setting benchmark. Half power separates this specific fit.
+
+**[60X · Two dimmers expose a limit of the classical imitation](LocalExchange/filters.md)** A classical mixture exactly fits every full and half-power cell on both sides. Quarter power on both sides or unequal filters at 17% and 50% yield certified inequalities violated by the weak quantum prediction.
 
 ## Decide what survives
 
