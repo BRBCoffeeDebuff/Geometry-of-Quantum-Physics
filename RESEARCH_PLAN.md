@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 60G.** Screen whether the fastest complete crossing also maximizes the early delivered fraction for three or more steps.
+**Current assignment — Note 60H.** Screen whether a measured source oscillation and a stationary resonant contact can tie the allowed energy step to that oscillation without assuming a quantum of action.
 
 ## Current assessment
 
@@ -94,14 +94,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 60F |
+| Criterion | Assessment after 60G |
 |---|---|
-| Proof | [60F](LocalExchange/early.md) With no direct launch coupling past the threshold the crossing probability is at most the fourth power of a sine. One interior equality fixes the wave spectrum. |
-| Simplicity | A straight line subtracted from a rotating phase gives a sharp bound without inferring the whole internal generator. |
-| Measurable distinction | [Design](LocalExchange/early-protocol.md) and [simulations](LocalExchange/early-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [60G](LocalExchange/race.md) At three steps a different contact delivers 44.44% by a fixed stop compared with 42.19% for the earliest finisher. The sharp general bound reduces to approximating one rotating phase. |
+| Simplicity | The two-step sine law fails at higher distances. A polynomial approximation replaces a search over devices. |
+| Measurable distinction | [Design](LocalExchange/race-protocol.md) and [simulations](LocalExchange/race-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** This test uses an independently bounded spectrum and an energy threshold. Both the line and fork pass.
+**Current limit.** Fastest completion, largest early fraction and largest mean are different objectives. None yet identifies nature’s choice.
 
 ## Progress
 
@@ -1000,8 +1000,9 @@
 | [60D](LocalExchange/angles.md) | Can the whole distance history and power curve identify optimality? | Identical ray distances, spectrum, exchange cap and power can conceal a 0.4608-step difference in the possible average. A three-time interference product separates the two models. |
 | [60E](LocalExchange/fastest.md) | Does the fastest possible transfer to a distant band fix the receipt? | The earliest certain crossing of n steps takes nπ divided by the occupied frequency width. Equality fixes binomial band probabilities at every time and permits different individual receipts. |
 | [60F](LocalExchange/early.md) | How many receipts can already exceed the step at an early time? | With no direct launch coupling past the threshold the crossing probability is at most the fourth power of a sine. One interior equality fixes the wave spectrum. |
-| [60G](#from-a-wave-to-a-detector-record) | Screen whether the fastest complete crossing also maximizes the early delivered fraction for three or more steps. | Next |
-| [60H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [60G](LocalExchange/race.md) | Is the earliest finisher ahead at every earlier stop? | At three steps a different contact delivers 44.44% by a fixed stop compared with 42.19% for the earliest finisher. The sharp general bound reduces to approximating one rotating phase. |
+| [60H](#from-a-wave-to-a-detector-record) | Screen whether a measured source oscillation and a stationary resonant contact can tie the allowed energy step to that oscillation without assuming a quantum of action. | Next |
+| [60I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4287,7 +4288,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 60F.** A straight line subtracted from a rotating phase gives a sharp bound without inferring the whole internal generator.
 
-**Next assignment, 60G.** Screen whether the fastest complete crossing also maximizes the early delivered fraction for three or more steps.
+**Decision 844, 31 December 2026.** [60G](LocalExchange/race.md) At three steps a different contact delivers 44.44% by a fixed stop compared with 42.19% for the earliest finisher. The sharp general bound reduces to approximating one rotating phase. Fastest completion, largest early fraction and largest mean are different objectives. None yet identifies nature’s choice.
+
+**Simplicity check after 60G.** The two-step sine law fails at higher distances. A polynomial approximation replaces a search over devices.
+
+**Next assignment, 60H.** Screen whether a measured source oscillation and a stationary resonant contact can tie the allowed energy step to that oscillation without assuming a quantum of action.
 
 ## Define what light could minimize
 
@@ -6178,6 +6183,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[60E · The fastest crossing fixes a band](LocalExchange/fastest.md)** The earliest certain crossing of n steps takes nπ divided by the occupied frequency width. Equality fixes binomial band probabilities at every time and permits different individual receipts.
 
 **[60F · One launch in four at half time](LocalExchange/early.md)** With no direct launch coupling past the threshold the crossing probability is at most the fourth power of a sine. One interior equality fixes the wave spectrum.
+
+**[60G · The first to finish can be behind early](LocalExchange/race.md)** At three steps a different contact delivers 44.44% by a fixed stop compared with 42.19% for the earliest finisher. The sharp general bound reduces to approximating one rotating phase.
 
 ## Decide what survives
 

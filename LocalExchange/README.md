@@ -77,3 +77,13 @@ A straight line subtracted from a rotating phase gives a sharp bound without inf
 [Source 5e2f9e20](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5e2f9e20b7ef12b66886c99b6ff03f36abd78035) · [Protocol cfe5a92e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/cfe5a92e8e279a38a1f38c31dd608b3c18239b9d) · [Prior work and test design](early-protocol.md) · [Program](early.py) · [Data](early-data.csv) · [Controls](early-tests.csv) · [Search](early-search.csv) · [Replay](README.md#replay)
 
 Next step — Screen whether the fastest complete crossing also maximizes the early delivered fraction for three or more steps.
+
+### [60G · The first to finish can be behind early](race.md)
+
+Is the earliest finisher ahead at every earlier stop? At three steps a different contact delivers 44.44% by a fixed stop compared with 42.19% for the earliest finisher. The sharp general bound reduces to approximating one rotating phase.
+
+The two-step sine law fails at higher distances. A polynomial approximation replaces a search over devices. Fastest completion, largest early fraction and largest mean are different objectives. None yet identifies nature’s choice.
+
+[Source 5171a1bb](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5171a1bbbf0a77991433921173aafe119bfc0186) · [Protocol 93389787](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/93389787e3afd91c024d0f9696a3a3597acfb8b9) · [Prior work and test design](race-protocol.md) · [Program](race.py) · [Data](race-data.csv) · [Controls](race-tests.csv) · [Replay](README.md#replay)
+
+Next step — Screen whether a measured source oscillation and a stationary resonant contact can tie the allowed energy step to that oscillation without assuming a quantum of action.
