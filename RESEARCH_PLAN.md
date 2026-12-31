@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 68K.** Screen a single half-area measurement under a near-minimal variance budget and compare it with the 65-setting design.
+**Current assignment — Note 68L.** Screen whether local bounds on phase response imply the least-cost rule, then test the physical meaning of one turn.
 
 ## Current assessment
 
@@ -172,14 +172,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 68J |
+| Criterion | Assessment after 68K |
 |---|---|
-| Proof | [68J](LocalExchange/manyclocks.md) With bounded rate variance a fractional mean turn forces a loss of visibility even at unknown dimension. |
-| Simplicity | The proof compares two accumulated phases and one derivative budget. |
-| Measurable distinction | [Design](LocalExchange/manyclocks-protocol.md) and [simulations](LocalExchange/manyclocks-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [68K](LocalExchange/midfringe.md) The maximum halfway visibility is exact at any variance budget. The illustrative comparison needs 600 readings instead of 520,000. |
+| Simplicity | Two groups of clocks attain the limit even when arbitrarily many are allowed. |
+| Measurable distinction | [Design](LocalExchange/midfringe-protocol.md) and [simulations](LocalExchange/midfringe-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Fast winding defeats finite sampling. A full trace still cannot certify the budget.
+**Current limit.** The whole variation budget and the mean turn require independent calibration.
 
 ## Progress
 
@@ -1290,8 +1290,9 @@
 | [68H](LocalExchange/carryover.md) | Can one finite reserve attain both individual run counts? | Eight payments then seven allow 66 setting lists. The reverse order allows 72. |
 | [68I](LocalExchange/twocaps.md) | Does an unambiguous phase around a two-mode shape fix the action? | A single area phase requires integer action in supplied units. Ordinary continuous pulses need no such phase. |
 | [68J](LocalExchange/manyclocks.md) | Can hidden internal clocks hide a fractional turn in a nearly perfect fringe? | With bounded rate variance a fractional mean turn forces a loss of visibility even at unknown dimension. |
-| [68K](#from-a-wave-to-a-detector-record) | Screen a single half-area measurement under a near-minimal variance budget and compare it with the 65-setting design. | Next |
-| [68L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [68K](LocalExchange/midfringe.md) | Can one half-area loop replace an entire scan of visibility? | The maximum halfway visibility is exact at any variance budget. The illustrative comparison needs 600 readings instead of 520,000. |
+| [68L](#from-a-wave-to-a-detector-record) | Screen whether local bounds on phase response imply the least-cost rule, then test the physical meaning of one turn. | Next |
+| [68M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5456,7 +5457,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 68J.** The proof compares two accumulated phases and one derivative budget.
 
-**Next assignment, 68K.** Screen a single half-area measurement under a near-minimal variance budget and compare it with the 65-setting design.
+**Decision 1056, 31 December 2026.** [68K](LocalExchange/midfringe.md) The maximum halfway visibility is exact at any variance budget. The illustrative comparison needs 600 readings instead of 520,000. The whole variation budget and the mean turn require independent calibration.
+
+**Simplicity check after 68K.** Two groups of clocks attain the limit even when arbitrarily many are allowed.
+
+**Next assignment, 68L.** Screen whether local bounds on phase response imply the least-cost rule, then test the physical meaning of one turn.
 
 ## Define what light could minimize
 
@@ -7771,6 +7776,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[68I · Two descriptions of one loop](LocalExchange/twocaps.md)** A single area phase requires integer action in supplied units. Ordinary continuous pulses need no such phase.
 
 **[68J · How many clocks can hide a turn?](LocalExchange/manyclocks.md)** With bounded rate variance a fractional mean turn forces a loss of visibility even at unknown dimension.
+
+**[68K · One measurement halfway through](LocalExchange/midfringe.md)** The maximum halfway visibility is exact at any variance budget. The illustrative comparison needs 600 readings instead of 520,000.
 
 ## Decide what survives
 
