@@ -26,9 +26,9 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 
 **[Short guide · Does the quickest wave always pay the same amount?](what-a-contact-fixes.md)**
 
-[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md) · [60X](filters.md) · [60Y](angles-filter.md) · [60Z](profiles.md) · [61A](shutters.md) · [61B](motion.md) · [61C](leakage.md) · [61D](ordering.md) · [61E](open.md) · [61F](exceptions.md) · [61G](delayed.md) · [61H](memory.md) · [61I](remaining.md) · [61J](coherent.md) · [61K](purity.md) · [61L](two-windows.md) · [61M](budget.md) · [61N](volume.md) · [61O](dark-train.md) · [61P](after-click.md) · [61Q](mixed-ready.md) · [61R](nine-waves.md) · [61S](smallest.md) · [61T](range.md) · [61U](capacity.md) · [61V](one-link.md) · [61W](two-minima.md) · [61X](near-minimum.md) · [61Y](unread.md) · [61Z](half-turn.md) · [62A](shells.md) · [62B](detuned.md) · [62C](failed.md) · [62D](late.md) · [62E](strength.md) · [62F](spectrum.md) · [62G](two-times.md) · [62H](ceiling.md) · [62I](trapped.md) · [62J](release.md)
+[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md) · [60X](filters.md) · [60Y](angles-filter.md) · [60Z](profiles.md) · [61A](shutters.md) · [61B](motion.md) · [61C](leakage.md) · [61D](ordering.md) · [61E](open.md) · [61F](exceptions.md) · [61G](delayed.md) · [61H](memory.md) · [61I](remaining.md) · [61J](coherent.md) · [61K](purity.md) · [61L](two-windows.md) · [61M](budget.md) · [61N](volume.md) · [61O](dark-train.md) · [61P](after-click.md) · [61Q](mixed-ready.md) · [61R](nine-waves.md) · [61S](smallest.md) · [61T](range.md) · [61U](capacity.md) · [61V](one-link.md) · [61W](two-minima.md) · [61X](near-minimum.md) · [61Y](unread.md) · [61Z](half-turn.md) · [62A](shells.md) · [62B](detuned.md) · [62C](failed.md) · [62D](late.md) · [62E](strength.md) · [62F](spectrum.md) · [62G](two-times.md) · [62H](ceiling.md) · [62I](trapped.md) · [62J](release.md) · [62K](marker.md)
 
-**Next assignment 62K** · Screen a local memory bit flipped by a passing wave. Test whether it can retain a mark under a fixed reversible coupling while all finite sets of sites empty.
+**Next assignment 62L** · Screen the cost of a positive memory gap for one flip at distance m. Locate the threshold for a trapped component and test the critical case.
 
 ## Replay
 
@@ -39,7 +39,7 @@ python3 -m pip install -r LocalExchange/requirements.txt
 python3 -B LocalExchange/verify.py
 ~~~
 
-The [checker](verify.py) copies the programs into temporary storage and compares 171 tables and 62 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
+The [checker](verify.py) copies the programs into temporary storage and compares 174 tables and 63 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
 
 Each note gives its own design and prior search, code, data, controls, tolerances and decision. Scripts share output conventions in [common.py](common.py). For 62E generate [62D's designs](late.py) first. For 62C and 62D first generate [62B's detuned couplings](detuned.py). For 61F, run [61E](open.py) first to generate the [exact inputs](open-cells.csv) for [61F](exceptions.py). The checker does this automatically. Time evolutions use the stated inverse angular frequency. In the later studies the meter reading is calibrated independently from the time generator. Grid points are deterministic. The hypotheses concern unitary models and assume the Born readout. Statistical rules below are alternative, individually specified experiments. Choose the test before collecting data. If running several for a single claim, divide the desired family error by the number of tests and recalculate the stated sample sizes. Include missing records in the worst direction. Calibration failures require a separate error allocation.
 
@@ -664,3 +664,13 @@ One overlap identity relates a short reference to a late measurement, without fi
 [Source 3d76a228](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3d76a2280bc5f55d51bc200d98b513523708d07d) · [Protocol 1f0bdc18](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1f0bdc18a392996b30d0b04708254fe2d0c53b07) · [Prior work and test design](release-protocol.md) · [Program](release.py) · [Data](release-data.csv) · [Checks](release-tests.csv) · [Probes](release-probes.csv) · [Refinement](release-steps.csv) · [Replay](README.md#replay)
 
 Next step at this checkpoint — Screen a local memory bit flipped by a passing wave. Test whether it can retain a mark under a fixed reversible coupling while all finite sets of sites empty.
+
+### [62K · A passing wave can set a local bit](marker.md)
+
+Can a passing wave leave one local bit set? A standard reversible gate on one bond leaves a readable memory while the nearby sites empty. Reflection can erase the mark.
+
+A position-dependent change of basis gives the exact result for any gate on the link. The bit starts ready, its two energies coincide and the outcome rule remains an input.
+
+[Source 4796bda5](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4796bda5a0ba3e2b299047a6fb43740b7c3b8122) · [Protocol 0b02827b](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/0b02827bcefe6f679abe0beb8e1e4e092e10b18b) · [Prior work and test design](marker-protocol.md) · [Program](marker.py) · [Data](marker-data.csv) · [Checks](marker-probes.csv) · [Refinement](marker-steps.csv) · [Replay](README.md#replay)
+
+Next step at this checkpoint — Screen the cost of a positive memory gap for one flip at distance m. Locate the threshold for a trapped component and test the critical case.
