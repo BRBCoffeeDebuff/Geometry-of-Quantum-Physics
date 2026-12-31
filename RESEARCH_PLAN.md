@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 57D.** Screen a mode-independent comparison. Can the total squared displacement from blank replace the number of accessible modes, including changes in noise and no phase hiding?
+**Current assignment — Note 57E.** Screen a direct comparison of the wave overlap with the least distinguishable common classical record that can answer two later choices of detector setting. Examine coherent null tests and realistic errors.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 57C](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 57D](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Can a surface tell a detector how many marks to make?](OpticalStates/what-the-sheet-knows.md) A minimum over time histories helps explain a wave. Its noisy surface misses a two-count test. Matching the histogram needs a further rule for writing information. [Replay Notes 56O–56X](OpticalStates/README.md#replay).
 
@@ -72,14 +72,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 57C |
+| Criterion | Assessment after 57D |
 |---|---|
-| Proof | [Derivation](OpticalStates/oneattenuator-proof.md) and boundary of validity. |
-| Simplicity | An on/off detector and one splitter suffice. The calculation still assumes which variables are carried by the splitter. |
-| Measurable distinction | [Tests](OpticalStates/oneattenuator-check.md) and [results](OpticalStates/oneattenuator-data.csv). |
+| Proof | [Derivation](OpticalStates/movecost-proof.md) and boundary of validity. |
+| Simplicity | No need to count modes or hide the phase. A complete transport budget remains a strong assumption that visible light alone cannot verify. |
+| Measurable distinction | [Tests](OpticalStates/movecost-check.md) and [results](OpticalStates/movecost-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Complete passive transformation of the specified phase pairs and an independent Gaussian blank are required.
+**Current limit.** Independent Gaussian smoothing on all routes is essential. The cost is a distance between input distributions.
 
 ## Progress
 
@@ -897,8 +897,9 @@
 | [57A](OpticalStates/copyblank.md) | Can random fluctuations imitate a count while independent copies still cancel? | For additive independent signals of calibrated mean, the worked two-count rate requires at least 0.7843 units of extra difference-port mean square. A shared random amplitude defeats the test. |
 | [57B](OpticalStates/averagepulse.md) | Can arbitrary input fluctuations survive passive averaging at fixed amplitude? | Sixteen independent copies and a fresh Gaussian blank bound the two-count rate by 14.71% at ideal calibration versus 20.57% in ordinary coherent optics. The pulse law may be singular. |
 | [57C](OpticalStates/oneattenuator.md) | Can one splitter and a random phase replace independent copies? | A single attenuated input of arbitrary law gives a click ceiling of 11.09% with a hidden uniform phase and a calibrated classical pair. Ordinary coherent counting predicts 18.95%. |
-| [57D](#from-a-wave-to-a-detector-record) | Can a geometry of distance from blank bound all readers without counting hidden modes? | Next |
-| [57E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [57D](OpticalStates/movecost.md) | Can a test use only the distance between two distributions? | Five times the blank rate plus one tenth of the scaled squared transport bounds every pulse event after Gaussian smoothing, regardless of mode count. The ideal geometry budget gives 16.43% versus 18.95% for coherent counting. |
+| [57E](#from-a-wave-to-a-detector-record) | Can the same geometry measure the separation of waves and a common classical record, without specifying the recording mechanism? | Next |
+| [57F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3849,7 +3850,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 57C.** An on/off detector and one splitter suffice. The calculation still assumes which variables are carried by the splitter.
 
-**Next assignment, 57D.** Screen a mode-independent comparison. Can the total squared displacement from blank replace the number of accessible modes, including changes in noise and no phase hiding?
+**Seven hundred and sixty-third decision, 31 December 2026.** [57D](OpticalStates/movecost.md) bounds all positive readers for arbitrary blank and pulse input laws and identifies the sharp envelope over those laws.
+
+**Simplicity check after 57D.** No need to count modes or hide the phase. A complete transport budget remains a strong assumption that visible light alone cannot verify.
+
+**Next assignment, 57E.** Screen a direct comparison of the wave overlap with the least distinguishable common classical record that can answer two later choices of detector setting. Examine coherent null tests and realistic errors.
 
 ## Define what light could minimize
 
@@ -5578,6 +5583,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[57B · Average the noise and keep the wave](OpticalStates/averagepulse.md)** Sixteen independent copies and a fresh Gaussian blank bound the two-count rate by 14.71% at ideal calibration versus 20.57% in ordinary coherent optics. The pulse law may be singular.
 
 **[57C · One splitter and one lamp](OpticalStates/oneattenuator.md)** A single attenuated input of arbitrary law gives a click ceiling of 11.09% with a hidden uniform phase and a calibrated classical pair. Ordinary coherent counting predicts 18.95%.
+
+**[57D · How far must a pulse move a recording?](OpticalStates/movecost.md)** Five times the blank rate plus one tenth of the scaled squared transport bounds every pulse event after Gaussian smoothing, regardless of mode count. The ideal geometry budget gives 16.43% versus 18.95% for coherent counting.
 
 ## Decide what survives
 

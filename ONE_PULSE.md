@@ -3025,6 +3025,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One splitter and one lamp](OpticalStates/oneattenuator.md) · A single attenuated input of arbitrary law gives a click ceiling of 11.09% with a hidden uniform phase and a calibrated classical pair. Ordinary coherent counting predicts 18.95%.
 
+## 683. How far must a pulse move a recording?
+
+[How far must a pulse move a recording?](OpticalStates/movecost.md) · Five times the blank rate plus one tenth of the scaled squared transport bounds every pulse event after Gaussian smoothing, regardless of mode count. The ideal geometry budget gives 16.43% versus 18.95% for coherent counting.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
