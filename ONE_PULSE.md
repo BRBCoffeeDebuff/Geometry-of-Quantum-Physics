@@ -2933,6 +2933,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One sign can test an entire two-state message](OpticalStates/onesignmode.md) · Uniform phase sampling and a sign of the field give sharp transfer bounds without blank-energy estimates. Four evenly spaced settings alone can mistake five photons for one.
 
+## 660. One photon, a bypass and two ordinary counters
+
+[One photon, a bypass and two ordinary counters](OpticalStates/splitbit.md) · A finite bypass reproduces the normalized sign test. Two threshold counters give a stronger gap at unit efficiency, but their simple difference loses the guarantee at and below 58.58%.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
