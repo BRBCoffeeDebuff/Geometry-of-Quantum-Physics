@@ -30,7 +30,7 @@ A wave is a useful probe. There can be other preparations that look very differe
 
 ## Replay
 
-The [58M–58S verifier](verify_monitored.py) reproduced ten tables and seven figures byte for byte in a disposable directory. [Read the guide](what-the-probe-moves.md).
+The [58M–58T verifier](verify_monitored.py) reproduced eleven tables and eight figures byte for byte in a disposable directory. [Read the guide](what-the-probe-moves.md).
 
 ~~~sh
 python3 -B OpticalStates/verify_monitored.py

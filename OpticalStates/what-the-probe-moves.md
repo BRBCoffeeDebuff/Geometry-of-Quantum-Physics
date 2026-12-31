@@ -35,6 +35,12 @@ Keep the duration fixed. Make the probes individually weaker while preserving to
 
 [The surface construction](../ActionScale/boundary.md) minimizes the integrated squared slope of a sheet with a time history drawn along its edge. It gives the action of a real traveling wave. Suppose another wave must write the changing estimate as the mean height in each time bin. With the full ideal report law and ideal random-time phase check, [the minimum mean action of that recording](recordedge.md) grows logarithmically with time resolution. Constraining only isolated points loses this conclusion. So does treating the numbers as calculations with no additional wave.
 
+## Can we test it with a few measurements?
+
+There is a trap. The two averages that bound movement are insufficient to price the recording wave. A controller can set the new amount from the last sign alone and use the clock to fade the fringe. It matches all neighboring tables and the average interference at every time. Its recording action stays bounded.
+
+[One adjustable mixer exposes the copy](edgecheck.md). Set it from the reports so far to make one output dark for the predicted wave. At a random interruption in the 64-bin calculation, the copy sends 23.98% of the input there on average. The ideal instrument sends zero. This dark fraction together with one statistic of the uninterrupted histories bounds recording action even when the actual probabilities of the strings are unknown. With the stated calibration budget the example works at 64 bins and loses sensitivity at 1,024.
+
 ## Where this leaves the end-to-end explanation
 
 |What we supplied|What it explains|What remains open|
@@ -54,4 +60,4 @@ From the repository root with the [recorded Python environment](README.md#replay
 python3 -B OpticalStates/verify_monitored.py
 ~~~
 
-The verifier regenerates ten tables and seven figures in a temporary folder and checks them byte for byte. Each reader page links its literature screen, proof, data and controls.
+The verifier regenerates eleven tables and eight figures in a temporary folder and checks them byte for byte. Each reader page links its literature screen, proof, data and controls.
