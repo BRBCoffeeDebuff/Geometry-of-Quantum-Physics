@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 65V.** Screen for a delayed test that does not assume equilibrium within each recorded bit. Bound the cost of an unknown hidden preparation using independent thermal readings.
+**Current assignment — Note 65W.** Screen the continuous-time obstruction. Can a reversible thermal rate model approach the discrete minimum with arbitrary hidden levels, or do the same measurements force a strictly larger cost?
 
 ## Current assessment
 
@@ -152,14 +152,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 65U |
+| Criterion | Assessment after 65V |
 |---|---|
-| Proof | [65U](LocalExchange/keptbit.md) Identical writing and even the entire first contact map allow 66.875% or 57.5% accuracy at the next delay. A closed hidden gate can also defeat the equilibrium test. |
-| Simplicity | One squared length bounds delayed accuracy without a model of each relaxation rate. |
-| Measurable distinction | [Design](LocalExchange/keptbit-protocol.md) and [simulations](LocalExchange/keptbit-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [65V](LocalExchange/restingbit.md) Three stationary bit readings and one delayed written bit give a sharp minimum hidden free energy for a reversible step. The worked bound rises from .22034 to .35688 in thermal units. |
+| Simplicity | One conditional variance captures information missed by ordinary change rates. |
+| Measurable distinction | [Design](LocalExchange/restingbit-protocol.md) and [simulations](LocalExchange/restingbit-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A written bit can disturb unobserved states. A failed bound alone cannot distinguish coherent reuse from a thermal gate.
+**Current limit.** A disturbing verifier can supply the hidden preparation. The saturating step cannot arise from finite continuous-time rates.
 
 ## Progress
 
@@ -1203,8 +1203,9 @@
 | [65S](LocalExchange/supplytable.md) | Can the measured energy histogram replace a hidden width assumption? | A sharp separable bound for a family of four-level tables detects entanglement in a model state with positive partial transpose. One contrast and joint energies suffice, with an allowance for higher levels. |
 | [65T](LocalExchange/oneexchange.md) | Can one resonant pulse test the joint preparation directly? | One resonant pulse with randomized sign and a coarse energy table detect the four-level entangled example even allowing arbitrary extra levels. A product state with 0.45% outside the table defeats a comparison ignoring those events. |
 | [65U](LocalExchange/keptbit.md) | Do a wave, a writing cost and one delay fix how long a bit lasts? | Identical writing and even the entire first contact map allow 66.875% or 57.5% accuracy at the next delay. A closed hidden gate can also defeat the equilibrium test. |
-| [65V](#from-a-wave-to-a-detector-record) | Screen for a delayed test that does not assume equilibrium within each recorded bit. Bound the cost of an unknown hidden preparation using independent thermal readings. | Next |
-| [65W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [65V](LocalExchange/restingbit.md) | Can three resting readings price a hidden disturbance after writing? | Three stationary bit readings and one delayed written bit give a sharp minimum hidden free energy for a reversible step. The worked bound rises from .22034 to .35688 in thermal units. |
+| [65W](#from-a-wave-to-a-detector-record) | Screen the continuous-time obstruction. Can a reversible thermal rate model approach the discrete minimum with arbitrary hidden levels, or do the same measurements force a strictly larger cost? | Next |
+| [65X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5091,7 +5092,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 65U.** One squared length bounds delayed accuracy without a model of each relaxation rate.
 
-**Next assignment, 65V.** Screen for a delayed test that does not assume equilibrium within each recorded bit. Bound the cost of an unknown hidden preparation using independent thermal readings.
+**Decision 989, 31 December 2026.** [65V](LocalExchange/restingbit.md) Three stationary bit readings and one delayed written bit give a sharp minimum hidden free energy for a reversible step. The worked bound rises from .22034 to .35688 in thermal units. A disturbing verifier can supply the hidden preparation. The saturating step cannot arise from finite continuous-time rates.
+
+**Simplicity check after 65V.** One conditional variance captures information missed by ordinary change rates.
+
+**Next assignment, 65W.** Screen the continuous-time obstruction. Can a reversible thermal rate model approach the discrete minimum with arbitrary hidden levels, or do the same measurements force a strictly larger cost?
 
 ## Define what light could minimize
 
@@ -7272,6 +7277,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[65T · One pulse can reveal a shared phase relation](LocalExchange/oneexchange.md)** One resonant pulse with randomized sign and a coarse energy table detect the four-level entangled example even allowing arbitrary extra levels. A product state with 0.45% outside the table defeats a comparison ignoring those events.
 
 **[65U · How long does a detector remember?](LocalExchange/keptbit.md)** Identical writing and even the entire first contact map allow 66.875% or 57.5% accuracy at the next delay. A closed hidden gate can also defeat the equilibrium test.
+
+**[65V · Three resting readings reveal a hidden preparation cost](LocalExchange/restingbit.md)** Three stationary bit readings and one delayed written bit give a sharp minimum hidden free energy for a reversible step. The worked bound rises from .22034 to .35688 in thermal units.
 
 ## Decide what survives
 
