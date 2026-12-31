@@ -10,9 +10,9 @@ Notes 60A–60G start from an empty receiver and a calibrated maximum step. Note
 
 **[Short guide · Does the quickest wave always pay the same amount?](what-a-contact-fixes.md)**
 
-[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md) · [60X](filters.md) · [60Y](angles-filter.md) · [60Z](profiles.md) · [61A](shutters.md) · [61B](motion.md)
+[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md) · [60X](filters.md) · [60Y](angles-filter.md) · [60Z](profiles.md) · [61A](shutters.md) · [61B](motion.md) · [61C](leakage.md)
 
-**Next assignment 61C** · Screen whether a measured energy in unwanted temporal modes and a calibrated response to weak extra light can replace the per-pulse angular bound.
+**Next assignment 61D** · Screen whether ordering optical powers for every possible polarization can constrain the record without a detector gain bound. Compare with ordinary locality on the same settings.
 
 ## Replay
 
@@ -23,7 +23,7 @@ python3 -m pip install -r LocalExchange/requirements.txt
 python3 -B LocalExchange/verify.py
 ~~~
 
-The [checker](verify.py) copies the programs into temporary storage and compares 60 tables and 28 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
+The [checker](verify.py) copies the programs into temporary storage and compares 62 tables and 29 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
 
 Each note gives its own design and prior search, code, data, controls, tolerances and decision. The scripts share only the output conventions in [common.py](common.py). Time evolutions use the stated inverse angular frequency. In the later studies the meter reading is calibrated independently from the time generator. Grid points are deterministic. The hypotheses concern unitary models and assume the Born readout. Statistical rules below are alternative, individually specified experiments. Choose the test before collecting data. If running several for a single claim, divide the desired family error by the number of tests and recalculate the stated sample sizes. Include missing records in the worst direction. Calibration failures require a separate error allocation.
 
@@ -308,3 +308,13 @@ Each failure requires the same Stokes path to visit two specified regions. No te
 [Source 78b09035](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/78b09035f8b25dcd072f7a6ae38ce4d1d09920e9) · [Protocol e2f0b1a5](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e2f0b1a5b710d66ba0f2212bcfb28c98ed4acf24) · [Prior work and test design](motion-protocol.md) · [Program](motion.py) · [Data](motion-data.csv) · [Checks](motion-tests.csv) · [Replay](README.md#replay)
 
 Next step at this checkpoint — Screen whether a measured energy in unwanted temporal modes and a calibrated response to weak extra light can replace the per-pulse angular bound.
+
+### [61C · How much can a faint part of the pulse change the answer?](leakage.md)
+
+Can unwanted wave energy replace an unobservable per-pulse angle? A strict optical margin and a uniform detector gain bound make the error linear in unwanted energy. Without a gain bound the score can stay at one half as that energy vanishes.
+
+One two-dimensional square completion replaces a direction measurement at each instant. A uniform incremental gain bound over hidden detector states is stronger than a calibration on typical pulses.
+
+[Source 2f65bd73](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/2f65bd73f21c59d644c1e9a3210f0da426b49d9c) · [Protocol 9a979b9d](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9a979b9d5902d1255666b5bb77739db852d22ec2) · [Prior work and test design](leakage-protocol.md) · [Program](leakage.py) · [Data](leakage-data.csv) · [Controls](leakage-tests.csv) · [Replay](README.md#replay)
+
+Next step at this checkpoint — Screen whether ordering optical powers for every possible polarization can constrain the record without a detector gain bound. Compare with ordinary locality on the same settings.
