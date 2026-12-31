@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 68X.** Screen energy-conserving contacts with a thermal memory. Determine how degeneracy and energy gaps change the joint purity bound and whether a mark has been stored.
+**Current assignment — Note 68Y.** Screen whether a train of pulses can exclude every mixture of fluctuating independent route phases. Seek the shortest train and an all-launches readout.
 
 ## Current assessment
 
@@ -176,14 +176,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 68W |
+| Criterion | Assessment after 68X |
 |---|---|
-| Proof | [68W](LocalExchange/trainpurity.md) A fully mixed ring of k two-level cells can mimic fresh dephasing through exactly 2k balanced pulses. A joint purity measurement detects the limit without reading the memory. |
-| Simplicity | The missing purity is the room left in the memory and its correlations with an untouched reference. |
-| Measurable distinction | [Design](LocalExchange/trainpurity-protocol.md) and [simulations](LocalExchange/trainpurity-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [68X](LocalExchange/oddlevels.md) For a stationary energy-conserving interaction a doublet can give an antisymmetric pair half the time. A triplet is limited to three eighths. |
+| Simplicity | A single determinant constraint explains the gap. Recording one exchange sign suffices under the hypotheses. |
+| Measurable distinction | [Design](LocalExchange/oddlevels-protocol.md) and [simulations](LocalExchange/oddlevels-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A maximally mixed memory can hide phase while retaining no readable route. The comparison needs independent copies and a closed boundary.
+**Current limit.** The thermal memory can remain completely ignorant of the route. A changing phase can mimic the maximum.
 
 ## Progress
 
@@ -1307,8 +1307,9 @@
 | [68U](LocalExchange/readtwice.md) | If a second coherent reading equals a copy of the first, how close is the device to a projection? | For a complete two-output coherent splitter the minimum mean squared error to complementary projections is bounded by four times one measured difference power. This constant is sharp. |
 | [68V](LocalExchange/privateread.md) | What survives when the splitter keeps a private record? | A hidden reset defeats the repeat test. For balanced routes and uniform signal output a perfectly readable fresh record forces at least 14.64% difference power. |
 | [68W](LocalExchange/trainpurity.md) | How long can a reused memory look like a fresh dephaser? | A fully mixed ring of k two-level cells can mimic fresh dephasing through exactly 2k balanced pulses. A joint purity measurement detects the limit without reading the memory. |
-| [68X](#from-a-wave-to-a-detector-record) | Screen energy-conserving contacts with a thermal memory. Determine how degeneracy and energy gaps change the joint purity bound and whether a mark has been stored. | Next |
-| [68Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [68X](LocalExchange/oddlevels.md) | Can the outgoing pair reveal degeneracy in an equilibrium memory? | For a stationary energy-conserving interaction a doublet can give an antisymmetric pair half the time. A triplet is limited to three eighths. |
+| [68Y](#from-a-wave-to-a-detector-record) | Screen whether a train of pulses can exclude every mixture of fluctuating independent route phases. Seek the shortest train and an all-launches readout. | Next |
+| [68Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5527,7 +5528,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 68W.** The missing purity is the room left in the memory and its correlations with an untouched reference.
 
-**Next assignment, 68X.** Screen energy-conserving contacts with a thermal memory. Determine how degeneracy and energy gaps change the joint purity bound and whether a mark has been stored.
+**Decision 1069, 31 December 2026.** [68X](LocalExchange/oddlevels.md) For a stationary energy-conserving interaction a doublet can give an antisymmetric pair half the time. A triplet is limited to three eighths. The thermal memory can remain completely ignorant of the route. A changing phase can mimic the maximum.
+
+**Simplicity check after 68X.** A single determinant constraint explains the gap. Recording one exchange sign suffices under the hypotheses.
+
+**Next assignment, 68Y.** Screen whether a train of pulses can exclude every mixture of fluctuating independent route phases. Seek the shortest train and an all-launches readout.
 
 ## Define what light could minimize
 
@@ -7868,6 +7873,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[68V · How much can a fresh private record reveal?](LocalExchange/privateread.md)** A hidden reset defeats the repeat test. For balanced routes and uniform signal output a perfectly readable fresh record forces at least 14.64% difference power.
 
 **[68W · Two pulses can hide a reused memory](LocalExchange/trainpurity.md)** A fully mixed ring of k two-level cells can mimic fresh dephasing through exactly 2k balanced pulses. A joint purity measurement detects the limit without reading the memory.
+
+**[68X · An odd number of states limits an exchange signal](LocalExchange/oddlevels.md)** For a stationary energy-conserving interaction a doublet can give an antisymmetric pair half the time. A triplet is limited to three eighths.
 
 ## Decide what survives
 
