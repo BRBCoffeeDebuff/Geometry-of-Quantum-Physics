@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 70N.** Screen whether a gapless response and a tight causal front still force a straight law with several positive branches.
+**Current assignment — Note 70O.** Screen an observable finite set of calibrations that can replace the infinite wavelength limit and quantify uncertainty.
 
 ## Current assessment
 
@@ -189,14 +189,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 70M |
+| Criterion | Assessment after 70N |
 |---|---|
-| Proof | [70M](LocalExchange/causalfront.md) Finite support of one scalar impulse response at arbitrarily short times leaves the Klein–Gordon family. A massive wave has the same front and fails maximal boundary coherence. |
-| Simplicity | Measuring the uniform-mode frequency closes the scalar problem once a single pair of frequencies is assumed. |
-| Measurable distinction | [Design](LocalExchange/causalfront-protocol.md) and [simulations](LocalExchange/causalfront-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [70N](LocalExchange/fullspeed.md) For an even normalized positive response supported in the signal cone, concentration of all long-wave speed weight at c forces a single frequency magnitude at every wave number. A second moment does not suffice. |
+| Simplicity | A nonnegative interpolation sum replaces a list of analytic dispersion branches. |
+| Measurable distinction | [Design](LocalExchange/fullspeed-protocol.md) and [simulations](LocalExchange/fullspeed-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A causal impulse uses both signs. Hidden branches remain possible.
+**Current limit.** The spectral condition concerns the full visible weight at infinite wavelength and the measured response itself must be local.
 
 ## Progress
 
@@ -1362,8 +1362,9 @@
 | [70K](LocalExchange/shelltimes.md) | Can finitely many delays replace an infinite boundary scan? | Finitely many ideal delays identify linear dispersion for known positive shells by an exact extremum, even with unrestricted temporal spectra. Ten suffice in the three-shell example. |
 | [70L](LocalExchange/jitterwave.md) | Can a bounded random delay give a stable line test? | Continuous timing variation converts a near-maximal finite boundary score into a bound on the spectral weight near a single straight dispersion law. A correction handles continuous radial distributions. |
 | [70M](LocalExchange/causalfront.md) | Does a finite signal front force the light law? | Finite support of one scalar impulse response at arbitrarily short times leaves the Klein–Gordon family. A massive wave has the same front and fails maximal boundary coherence. |
-| [70N](#from-a-wave-to-a-detector-record) | Screen whether a gapless response and a tight causal front still force a straight law with several positive branches. | Next |
-| [70O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [70N](LocalExchange/fullspeed.md) | Can the behavior of very long waves determine every visible frequency? | For an even normalized positive response supported in the signal cone, concentration of all long-wave speed weight at c forces a single frequency magnitude at every wave number. A second moment does not suffice. |
+| [70O](#from-a-wave-to-a-detector-record) | Screen an observable finite set of calibrations that can replace the infinite wavelength limit and quantify uncertainty. | Next |
+| [70P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5755,7 +5756,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 70M.** Measuring the uniform-mode frequency closes the scalar problem once a single pair of frequencies is assumed.
 
-**Next assignment, 70N.** Screen whether a gapless response and a tight causal front still force a straight law with several positive branches.
+**Decision 1111, 31 December 2026.** [70N](LocalExchange/fullspeed.md) For an even normalized positive response supported in the signal cone, concentration of all long-wave speed weight at c forces a single frequency magnitude at every wave number. A second moment does not suffice. The spectral condition concerns the full visible weight at infinite wavelength and the measured response itself must be local.
+
+**Simplicity check after 70N.** A nonnegative interpolation sum replaces a list of analytic dispersion branches.
+
+**Next assignment, 70O.** Screen an observable finite set of calibrations that can replace the infinite wavelength limit and quantify uncertainty.
 
 ## Define what light could minimize
 
@@ -8180,6 +8185,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[70L · What random delays can resolve](LocalExchange/jitterwave.md)** Continuous timing variation converts a near-maximal finite boundary score into a bound on the spectral weight near a single straight dispersion law. A correction handles continuous radial distributions.
 
 **[70M · Two waves with the same leading edge](LocalExchange/causalfront.md)** Finite support of one scalar impulse response at arbitrarily short times leaves the Klein–Gordon family. A massive wave has the same front and fails maximal boundary coherence.
+
+**[70N · When long waves fix every visible frequency](LocalExchange/fullspeed.md)** For an even normalized positive response supported in the signal cone, concentration of all long-wave speed weight at c forces a single frequency magnitude at every wave number. A second moment does not suffice.
 
 ## Decide what survives
 
