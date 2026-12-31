@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · Can a pulse read a mark and leave it intact?](what-a-return-costs.md)**
+**[New guide · What gets lost when we slide two waves together?](what-sliding-loses.md)**
+
+Notes 63J–63Q compare a complete phase-sensitive receiver with fixed optics and relative timestamps. A pair of equally close waveforms exposes the limit of a shortest-distance rule. [Matched example and proof](closest.md) · [Numerical checks](closest-steps.csv) · [Integer certificate](checks/closest_bound.py).
+
+**[Previous guide · Can a pulse read a mark and leave it intact?](what-a-return-costs.md)**
 
 Notes 63B–63I bound the time a mark must be at risk. Two returning waves of identical power can be perfectly distinguished by a coherent receiver. The last test accounts for finite experimental errors.
 
@@ -43,6 +47,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 63R** · Screen whether independent preparation and consistent grouping of spectral intervals fix the weights of total-frequency sectors without assuming a quadratic detection law. Compare the earlier optical reconstruction and retain counterexamples.
 
 ## Replay
+
+**31 December 2026 check through 63Q.** From [63I guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f37c91f0495087e0c5f8a1499d1eb86350d8cb97) through [63Q](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/469a3076b0c27326145c3d1fcc07dd570aa1cac4), eight programs added 24 tables and eight figures. The isolated replay reproduced all 284 tables and 95 figures byte for byte. Separately, **python3 -B LocalExchange/checks/closest_bound.py** verifies the 63Q percentage with integer bounds. The [reader guide](what-sliding-loses.md) separates this mathematical result from the proposed laboratory comparison. No measured data were used.
 
 **31 December 2026 check through 63I.** From [the previous checkpoint](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/66ec2cc45851d0694366418bbda5c53d04fc111b) through [63I](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/342b5d7bb197f8ff942087ff7134952a9e6acb99), eight new programs added 31 tables and eight figures. An isolated replay of the full chapter reproduced all 260 tables and 87 figures byte for byte. The four-rate rejection example is prospective. No instrument was operated.
 

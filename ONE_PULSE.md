@@ -1,5 +1,7 @@
 # One pulse, two possible times, one detector record
 
+[What gets lost when we slide two waves together?](LocalExchange/what-sliding-loses.md) Two changes have the same minimum distance and the same power spectrum. Without a shared launch clock one is invisible to a pair measurement and the other is detectable. [Proofs and replay](LocalExchange/README.md).
+
 [Can a pulse read a mark and leave it intact?](LocalExchange/what-a-return-costs.md) A fixed contact returns two waves with identical intensity histories and zero overlap. A beam equation gives the shortest duration, and four error rates test a faster claim. [Proofs and replay](LocalExchange/README.md).
 
 [How much energy did the detector keep?](LocalExchange/what-a-bit-can-tell.md) Two switches with different energy costs give identical wave histories. A separate phase measurement can distinguish them, even with the link active. [Proofs and replay](LocalExchange/README.md).
