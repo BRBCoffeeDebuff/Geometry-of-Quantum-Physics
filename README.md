@@ -6,7 +6,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Counting all the heat](LocalExchange/alltheheat.md) A measured total can replace an assumed mean source energy. Counting only the energy attached to reports gives a false positive. [Limits and next step](LocalExchange/README.md#research-record)
+**Current finding** · [A lower bound on needed reserves](LocalExchange/reserve.md) Continuous withdrawals yield a lower confidence bound on the largest reserve a divisible wave would need. The simulated example gives .803 units, but a meter with correct averages can fake the effect. [Limits and next step](LocalExchange/README.md#research-record)
 
 [Can interference and full marks come from the same wave?](LocalExchange/what-interference-costs.md) One switch and a running count of paid marks give a test even when the pulse energy varies. A clipped-meter version failed. [Tests and replay](LocalExchange/README.md).
 
@@ -1031,6 +1031,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [67J · Can randomized routing and actual payments replace the mixer response calibration?](LocalExchange/paidchoice.md) | The noisy photon score is .90125. Divisible waves with half-unit stores and at most one input unit on average are bounded by .87268. |
 | [67K · Which switch bias maximizes the difference, and when can no choice work?](LocalExchange/switchcurve.md) | A circle gives the exact long-run separation criterion for this score. With one-unit stores, the example favors 23.82% direct settings. |
 | [67L · Can the measured outputs replace a bound on the source?](LocalExchange/alltheheat.md) | A measured total can replace an assumed mean source energy. Counting only the energy attached to reports gives a false positive. |
+| [67M · How much stored energy would a divisible wave need to explain a heat record?](LocalExchange/reserve.md) | Continuous withdrawals yield a lower confidence bound on the largest reserve a divisible wave would need. The simulated example gives .803 units, but a meter with correct averages can fake the effect. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
