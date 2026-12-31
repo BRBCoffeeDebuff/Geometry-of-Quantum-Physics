@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 65T.** Screen whether a single resonant exchange and an energy reading can check the relation without the two-bit writer. Include unresolved excitation levels and independent phase calibration.
+**Current assignment — Note 65U.** Screen whether equal phase geometry, equal record accuracy and equal mean energy paid imply the same retention time. Compare a reversible memory with a thermal memory and identify an independent delayed test.
 
 ## Current assessment
 
@@ -150,14 +150,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 65S |
+| Criterion | Assessment after 65T |
 |---|---|
-| Proof | [65S](LocalExchange/supplytable.md) A sharp separable bound for a family of four-level tables detects entanglement in a model state with positive partial transpose. One contrast and joint energies suffice, with an allowance for higher levels. |
-| Simplicity | A measured histogram replaces a hard upper cutoff. A certificate with three rational weights is sufficient for the worked example. |
-| Measurable distinction | [Design](LocalExchange/supplytable-protocol.md) and [simulations](LocalExchange/supplytable-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [65T](LocalExchange/oneexchange.md) One resonant pulse with randomized sign and a coarse energy table detect the four-level entangled example even allowing arbitrary extra levels. A product state with 0.45% outside the table defeats a comparison ignoring those events. |
+| Simplicity | The direct test removes the writer, its two memories and a recovery. It trades them for a calibrated coupling and a second preparation setting. |
+| Measurable distinction | [Design](LocalExchange/oneexchange-protocol.md) and [simulations](LocalExchange/oneexchange-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Both tests assume calibrated writing and recovery, the energy gap and the usual quantum readout. Neither explains which outcome occurs.
+**Current limit.** One pulse weights the levels differently and misses an entire coherent pair. It still assumes the measurement rule and energy spectrum.
 
 ## Progress
 
@@ -1199,8 +1199,9 @@
 | [65Q](LocalExchange/hiddenphase.md) | Can full agreement on the written records conceal a different recovery? | Identical path states for every displayed string can hide optimal single-memory contrasts from .60 to .80. Full coherent reversal succeeds in the closed model even when neither bit alone helps. |
 | [65R](LocalExchange/paidcopies.md) | Can the source that pays for two records affect their reversal? | For two initially occupied supply levels a paired source and reference restore contrast .70 versus a separable ceiling of .627872. Returning the spent source changes the accessible information. |
 | [65S](LocalExchange/supplytable.md) | Can the measured energy histogram replace a hidden width assumption? | A sharp separable bound for a family of four-level tables detects entanglement in a model state with positive partial transpose. One contrast and joint energies suffice, with an allowance for higher levels. |
-| [65T](#from-a-wave-to-a-detector-record) | Screen whether a single resonant exchange and an energy reading can check the relation without the two-bit writer. Include unresolved excitation levels and independent phase calibration. | Next |
-| [65U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [65T](LocalExchange/oneexchange.md) | Can one resonant pulse test the joint preparation directly? | One resonant pulse with randomized sign and a coarse energy table detect the four-level entangled example even allowing arbitrary extra levels. A product state with 0.45% outside the table defeats a comparison ignoring those events. |
+| [65U](#from-a-wave-to-a-detector-record) | Screen whether equal phase geometry, equal record accuracy and equal mean energy paid imply the same retention time. Compare a reversible memory with a thermal memory and identify an independent delayed test. | Next |
+| [65V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5078,7 +5079,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 65S.** A measured histogram replaces a hard upper cutoff. A certificate with three rational weights is sufficient for the worked example.
 
-**Next assignment, 65T.** Screen whether a single resonant exchange and an energy reading can check the relation without the two-bit writer. Include unresolved excitation levels and independent phase calibration.
+**Decision 987, 31 December 2026.** [65T](LocalExchange/oneexchange.md) One resonant pulse with randomized sign and a coarse energy table detect the four-level entangled example even allowing arbitrary extra levels. A product state with 0.45% outside the table defeats a comparison ignoring those events. One pulse weights the levels differently and misses an entire coherent pair. It still assumes the measurement rule and energy spectrum.
+
+**Simplicity check after 65T.** The direct test removes the writer, its two memories and a recovery. It trades them for a calibrated coupling and a second preparation setting.
+
+**Next assignment, 65U.** Screen whether equal phase geometry, equal record accuracy and equal mean energy paid imply the same retention time. Compare a reversible memory with a thermal memory and identify an independent delayed test.
 
 ## Define what light could minimize
 
@@ -7255,6 +7260,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[65R · The source that paid for the bits can remember them](LocalExchange/paidcopies.md)** For two initially occupied supply levels a paired source and reference restore contrast .70 versus a separable ceiling of .627872. Returning the spent source changes the accessible information.
 
 **[65S · What an energy table and one interference reading can reveal](LocalExchange/supplytable.md)** A sharp separable bound for a family of four-level tables detects entanglement in a model state with positive partial transpose. One contrast and joint energies suffice, with an allowance for higher levels.
+
+**[65T · One pulse can reveal a shared phase relation](LocalExchange/oneexchange.md)** One resonant pulse with randomized sign and a coarse energy table detect the four-level entangled example even allowing arbitrary extra levels. A product state with 0.45% outside the table defeats a comparison ignoring those events.
 
 ## Decide what survives
 
