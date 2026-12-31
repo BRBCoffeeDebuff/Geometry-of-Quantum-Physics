@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 65P.** Screen whether independently readable copies of an exit record can single out its physical basis. Include imperfect copies, energy accounting and a comparison with coherent recombination before a mark is written.
+**Current assignment — Note 65Q.** Screen how much phase can be recovered by controlling some copies when other fragments have left. Determine which full records distinguish coherent writing from irreversible erasure.
 
 ## Current assessment
 
@@ -150,14 +150,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 65O |
+| Criterion | Assessment after 65P |
 |---|---|
-| Proof | [65O](LocalExchange/whichbasis.md) Only a constant causal column attains the timing ceiling in every basis. Positivity and rank of a symmetrized matrix decide whether even the lowest analyzer ceiling can be reached. |
-| Simplicity | Two measured coherence matrices expose a negative direction that separate counts cannot detect. |
-| Measurable distinction | [Design](LocalExchange/whichbasis-protocol.md) and [simulations](LocalExchange/whichbasis-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [65P](LocalExchange/separatereaders.md) When two readers are each right 80% of the time and disagree on 35% of launches, the best separate phase answer is 80% correct. Perfect records exclude a second perfectly recorded nonparallel axis. |
+| Simplicity | Two adjacent vote magnitudes and a vector length suffice for the exact tradeoff at any number of readers and any angle. |
+| Measurable distinction | [Design](LocalExchange/separatereaders-protocol.md) and [simulations](LocalExchange/separatereaders-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The test needs a causal linear transfer, a delay-free analyzer and knowledge of the available internal directions. It explains neither an individual outcome nor a universal action.
+**Current limit.** The selected axis is defined by calibrated preparations. Shared mistakes, reversible copying and externally charged records are all possible.
 
 ## Progress
 
@@ -1195,8 +1195,9 @@
 | [65M](LocalExchange/thresholdlag.md) | How much of a frequency-sorted pulse must emerge late? | For opposite 99% and 1% exit rates on the two calibrated frequency halves, at most 19.90% of the rising pulse has emerged by cutoff. Exact positive payment thresholds fail in this linear filter model. |
 | [65N](LocalExchange/otherpulse.md) | Can one fast probe fix the response to a different wave? | Equality on one growing probe fixes the separate group waveforms up to constant directions. At near equality a sum of squares bounds the error on a different probe. |
 | [65O](LocalExchange/whichbasis.md) | Can a fastest response select a physical exit basis? | Only a constant causal column attains the timing ceiling in every basis. Positivity and rank of a symmetrized matrix decide whether even the lowest analyzer ceiling can be reached. |
-| [65P](#from-a-wave-to-a-detector-record) | Screen whether independently readable copies of an exit record can single out its physical basis. Include imperfect copies, energy accounting and a comparison with coherent recombination before a mark is written. | Next |
-| [65Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [65P](LocalExchange/separatereaders.md) | Which exit basis do imperfect copies pick out? | When two readers are each right 80% of the time and disagree on 35% of launches, the best separate phase answer is 80% correct. Perfect records exclude a second perfectly recorded nonparallel axis. |
+| [65Q](#from-a-wave-to-a-detector-record) | Screen how much phase can be recovered by controlling some copies when other fragments have left. Determine which full records distinguish coherent writing from irreversible erasure. | Next |
+| [65R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5058,7 +5059,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 65O.** Two measured coherence matrices expose a negative direction that separate counts cannot detect.
 
-**Next assignment, 65P.** Screen whether independently readable copies of an exit record can single out its physical basis. Include imperfect copies, energy accounting and a comparison with coherent recombination before a mark is written.
+**Decision 983, 31 December 2026.** [65P](LocalExchange/separatereaders.md) When two readers are each right 80% of the time and disagree on 35% of launches, the best separate phase answer is 80% correct. Perfect records exclude a second perfectly recorded nonparallel axis. The selected axis is defined by calibrated preparations. Shared mistakes, reversible copying and externally charged records are all possible.
+
+**Simplicity check after 65P.** Two adjacent vote magnitudes and a vector length suffice for the exact tradeoff at any number of readers and any angle.
+
+**Next assignment, 65Q.** Screen how much phase can be recovered by controlling some copies when other fragments have left. Determine which full records distinguish coherent writing from irreversible erasure.
 
 ## Define what light could minimize
 
@@ -7227,6 +7232,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[65N · One fast reading predicts a second pulse](LocalExchange/otherpulse.md)** Equality on one growing probe fixes the separate group waveforms up to constant directions. At near equality a sum of squares bounds the error on a different probe.
 
 **[65O · The fastest rule fails under a change of analyzer](LocalExchange/whichbasis.md)** Only a constant causal column attains the timing ceiling in every basis. Positivity and rank of a symmetrized matrix decide whether even the lowest analyzer ceiling can be reached.
+
+**[65P · How often do two copies disagree?](LocalExchange/separatereaders.md)** When two readers are each right 80% of the time and disagree on 35% of launches, the best separate phase answer is 80% correct. Perfect records exclude a second perfectly recorded nonparallel axis.
 
 ## Decide what survives
 

@@ -1,0 +1,7 @@
+setting,first,square,other,score,sharp,continuous
+calibrated,0.6,0.65,0.6,1,0.6,0.6679474875721
+independent,0.6,0.68,0.64,0.992,0.64,0.68599434057
+common mistake,0.6,1,0.8,0.64,0.8,0.8
+perfect copy,1,1,0,0.8,6.123233995737e-17,0
+no copy,0,0.5,1,0.2,1,1
+basis leak,0.6,0.65,0.66,1.06,0.6,0.6679474875721

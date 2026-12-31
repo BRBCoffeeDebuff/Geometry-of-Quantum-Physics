@@ -1,0 +1,193 @@
+setting,basis,sign,reader1,reader2,other,probability
+calibrated,exit,1,1,1,1,0.3125
+calibrated,exit,-1,1,1,1,0
+calibrated,exit,1,1,1,-1,0
+calibrated,exit,-1,1,1,-1,0.0125
+calibrated,exit,1,1,-1,1,0.0875
+calibrated,exit,-1,1,-1,1,0
+calibrated,exit,1,1,-1,-1,0
+calibrated,exit,-1,1,-1,-1,0.0875
+calibrated,exit,1,-1,1,1,0.0875
+calibrated,exit,-1,-1,1,1,0
+calibrated,exit,1,-1,1,-1,0
+calibrated,exit,-1,-1,1,-1,0.0875
+calibrated,exit,1,-1,-1,1,0.0125
+calibrated,exit,-1,-1,-1,1,0
+calibrated,exit,1,-1,-1,-1,0
+calibrated,exit,-1,-1,-1,-1,0.3125
+calibrated,phase,1,1,1,1,0.1125
+calibrated,phase,-1,1,1,1,0.05
+calibrated,phase,1,1,1,-1,0.05
+calibrated,phase,-1,1,1,-1,0.1125
+calibrated,phase,1,1,-1,1,0.0875
+calibrated,phase,-1,1,-1,1,2.920881291203e-37
+calibrated,phase,1,1,-1,-1,2.920881291203e-37
+calibrated,phase,-1,1,-1,-1,0.0875
+calibrated,phase,1,-1,1,1,0.0875
+calibrated,phase,-1,-1,1,1,2.920881291203e-37
+calibrated,phase,1,-1,1,-1,2.920881291203e-37
+calibrated,phase,-1,-1,1,-1,0.0875
+calibrated,phase,1,-1,-1,1,0.1125
+calibrated,phase,-1,-1,-1,1,0.05
+calibrated,phase,1,-1,-1,-1,0.05
+calibrated,phase,-1,-1,-1,-1,0.1125
+independent,exit,1,1,1,1,0.32
+independent,exit,-1,1,1,1,0
+independent,exit,1,1,1,-1,0
+independent,exit,-1,1,1,-1,0.02
+independent,exit,1,1,-1,1,0.08
+independent,exit,-1,1,-1,1,0
+independent,exit,1,1,-1,-1,0
+independent,exit,-1,1,-1,-1,0.08
+independent,exit,1,-1,1,1,0.08
+independent,exit,-1,-1,1,1,0
+independent,exit,1,-1,1,-1,0
+independent,exit,-1,-1,1,-1,0.08
+independent,exit,1,-1,-1,1,0.02
+independent,exit,-1,-1,-1,1,0
+independent,exit,1,-1,-1,-1,0
+independent,exit,-1,-1,-1,-1,0.32
+independent,phase,1,1,1,1,0.125
+independent,phase,-1,1,1,1,0.045
+independent,phase,1,1,1,-1,0.045
+independent,phase,-1,1,1,-1,0.125
+independent,phase,1,1,-1,1,0.08
+independent,phase,-1,1,-1,1,4.824219838848e-36
+independent,phase,1,1,-1,-1,4.824219838848e-36
+independent,phase,-1,1,-1,-1,0.08
+independent,phase,1,-1,1,1,0.08
+independent,phase,-1,-1,1,1,4.824219838848e-36
+independent,phase,1,-1,1,-1,4.824219838848e-36
+independent,phase,-1,-1,1,-1,0.08
+independent,phase,1,-1,-1,1,0.125
+independent,phase,-1,-1,-1,1,0.045
+independent,phase,1,-1,-1,-1,0.045
+independent,phase,-1,-1,-1,-1,0.125
+common mistake,exit,1,1,1,1,0.4
+common mistake,exit,-1,1,1,1,0
+common mistake,exit,1,1,1,-1,0
+common mistake,exit,-1,1,1,-1,0.1
+common mistake,exit,1,1,-1,1,0
+common mistake,exit,-1,1,-1,1,0
+common mistake,exit,1,1,-1,-1,0
+common mistake,exit,-1,1,-1,-1,0
+common mistake,exit,1,-1,1,1,0
+common mistake,exit,-1,-1,1,1,0
+common mistake,exit,1,-1,1,-1,0
+common mistake,exit,-1,-1,1,-1,0
+common mistake,exit,1,-1,-1,1,0.1
+common mistake,exit,-1,-1,-1,1,0
+common mistake,exit,1,-1,-1,-1,0
+common mistake,exit,-1,-1,-1,-1,0.4
+common mistake,phase,1,1,1,1,0.225
+common mistake,phase,-1,1,1,1,0.025
+common mistake,phase,1,1,1,-1,0.025
+common mistake,phase,-1,1,1,-1,0.225
+common mistake,phase,1,1,-1,1,0
+common mistake,phase,-1,1,-1,1,0
+common mistake,phase,1,1,-1,-1,0
+common mistake,phase,-1,1,-1,-1,0
+common mistake,phase,1,-1,1,1,0
+common mistake,phase,-1,-1,1,1,0
+common mistake,phase,1,-1,1,-1,0
+common mistake,phase,-1,-1,1,-1,0
+common mistake,phase,1,-1,-1,1,0.225
+common mistake,phase,-1,-1,-1,1,0.025
+common mistake,phase,1,-1,-1,-1,0.025
+common mistake,phase,-1,-1,-1,-1,0.225
+perfect copy,exit,1,1,1,1,0.5
+perfect copy,exit,-1,1,1,1,0
+perfect copy,exit,1,1,1,-1,0
+perfect copy,exit,-1,1,1,-1,0
+perfect copy,exit,1,1,-1,1,0
+perfect copy,exit,-1,1,-1,1,0
+perfect copy,exit,1,1,-1,-1,0
+perfect copy,exit,-1,1,-1,-1,0
+perfect copy,exit,1,-1,1,1,0
+perfect copy,exit,-1,-1,1,1,0
+perfect copy,exit,1,-1,1,-1,0
+perfect copy,exit,-1,-1,1,-1,0
+perfect copy,exit,1,-1,-1,1,0
+perfect copy,exit,-1,-1,-1,1,0
+perfect copy,exit,1,-1,-1,-1,0
+perfect copy,exit,-1,-1,-1,-1,0.5
+perfect copy,phase,1,1,1,1,0.125
+perfect copy,phase,-1,1,1,1,0.125
+perfect copy,phase,1,1,1,-1,0.125
+perfect copy,phase,-1,1,1,-1,0.125
+perfect copy,phase,1,1,-1,1,0
+perfect copy,phase,-1,1,-1,1,0
+perfect copy,phase,1,1,-1,-1,0
+perfect copy,phase,-1,1,-1,-1,0
+perfect copy,phase,1,-1,1,1,0
+perfect copy,phase,-1,-1,1,1,0
+perfect copy,phase,1,-1,1,-1,0
+perfect copy,phase,-1,-1,1,-1,0
+perfect copy,phase,1,-1,-1,1,0.125
+perfect copy,phase,-1,-1,-1,1,0.125
+perfect copy,phase,1,-1,-1,-1,0.125
+perfect copy,phase,-1,-1,-1,-1,0.125
+no copy,exit,1,1,1,1,0.125
+no copy,exit,-1,1,1,1,0
+no copy,exit,1,1,1,-1,0
+no copy,exit,-1,1,1,-1,0.125
+no copy,exit,1,1,-1,1,0.125
+no copy,exit,-1,1,-1,1,0
+no copy,exit,1,1,-1,-1,0
+no copy,exit,-1,1,-1,-1,0.125
+no copy,exit,1,-1,1,1,0.125
+no copy,exit,-1,-1,1,1,0
+no copy,exit,1,-1,1,-1,0
+no copy,exit,-1,-1,1,-1,0.125
+no copy,exit,1,-1,-1,1,0.125
+no copy,exit,-1,-1,-1,1,0
+no copy,exit,1,-1,-1,-1,0
+no copy,exit,-1,-1,-1,-1,0.125
+no copy,phase,1,1,1,1,0.125
+no copy,phase,-1,1,1,1,6.255850584582e-35
+no copy,phase,1,1,1,-1,6.255850584582e-35
+no copy,phase,-1,1,1,-1,0.125
+no copy,phase,1,1,-1,1,0.125
+no copy,phase,-1,1,-1,1,6.255850584582e-35
+no copy,phase,1,1,-1,-1,6.255850584582e-35
+no copy,phase,-1,1,-1,-1,0.125
+no copy,phase,1,-1,1,1,0.125
+no copy,phase,-1,-1,1,1,6.255850584582e-35
+no copy,phase,1,-1,1,-1,6.255850584582e-35
+no copy,phase,-1,-1,1,-1,0.125
+no copy,phase,1,-1,-1,1,0.125
+no copy,phase,-1,-1,-1,1,6.255850584582e-35
+no copy,phase,1,-1,-1,-1,6.255850584582e-35
+no copy,phase,-1,-1,-1,-1,0.125
+basis leak,exit,1,1,1,1,0.3125
+basis leak,exit,-1,1,1,1,0
+basis leak,exit,1,1,1,-1,0
+basis leak,exit,-1,1,1,-1,0.0125
+basis leak,exit,1,1,-1,1,0.0875
+basis leak,exit,-1,1,-1,1,0
+basis leak,exit,1,1,-1,-1,0
+basis leak,exit,-1,1,-1,-1,0.0875
+basis leak,exit,1,-1,1,1,0.0875
+basis leak,exit,-1,-1,1,1,0
+basis leak,exit,1,-1,1,-1,0
+basis leak,exit,-1,-1,1,-1,0.0875
+basis leak,exit,1,-1,-1,1,0.0125
+basis leak,exit,-1,-1,-1,1,0
+basis leak,exit,1,-1,-1,-1,0
+basis leak,exit,-1,-1,-1,-1,0.3125
+basis leak,phase,1,1,1,1,0.2075
+basis leak,phase,-1,1,1,1,0.0425
+basis leak,phase,1,1,1,-1,0.0425
+basis leak,phase,-1,1,1,-1,0.2075
+basis leak,phase,1,1,-1,1,0
+basis leak,phase,-1,1,-1,1,0
+basis leak,phase,1,1,-1,-1,0
+basis leak,phase,-1,1,-1,-1,0
+basis leak,phase,1,-1,1,1,0
+basis leak,phase,-1,-1,1,1,0
+basis leak,phase,1,-1,1,-1,0
+basis leak,phase,-1,-1,1,-1,0
+basis leak,phase,1,-1,-1,1,0.2075
+basis leak,phase,-1,-1,-1,1,0.0425
+basis leak,phase,1,-1,-1,-1,0.0425
+basis leak,phase,-1,-1,-1,-1,0.2075

@@ -1,0 +1,7 @@
+setting,first,square,other,score,reject
+calibrated,0.60155,0.65077,0.60272,1.005208,0
+independent,0.600235,0.679465,0.63995,0.99337,0
+common mistake,0.59829,1,0.80231,0.638206,0
+perfect copy,1,1,-0.00073,0.79927,0
+no copy,-0.000815,0.499315,1,0.19914,0
+basis leak,0.5992,0.64892,0.66059,1.060398,1
