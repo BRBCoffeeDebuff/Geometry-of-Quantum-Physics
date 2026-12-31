@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 64D.** Screen a simpler test using the shape of the measured energy spectrum on exactly one count. Try a single bounded comparison with an independently calibrated log-frequency profile, including resolution and unseen losses.
+**Current assignment — Note 64E.** Screen a single joint inequality including silent energy and groups of reports, with no presupposed Poisson single-count calibration. Test if an optimum really certifies one payment.
 
 ## Current assessment
 
@@ -122,14 +122,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 64C |
+| Criterion | Assessment after 64D |
 |---|---|
-| Proof | [64C](LocalExchange/twoprices.md) Two bounded averages at suitably separated scales certify a common action in the calorimetric model. A mixture at 0.05, 0.5 and 40 can exactly mimic one unit at the usual ratio two. |
-| Simplicity | The spectral range gives a sufficient score ratio. The inference uses one pulse without resolving its individual colors. |
-| Measurable distinction | [Design](LocalExchange/twoprices-protocol.md) and [simulations](LocalExchange/twoprices-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [64D](LocalExchange/logmatch.md) A calibrated one-count energy profile gives a sharp single-score bound on random action. The largest false match can occur a whole color spacing away. |
+| Simplicity | A squared distance between shifted profiles replaces reconstruction of the payment law. Selective erasure cannot improve the score per launch. |
+| Measurable distinction | [Design](LocalExchange/logmatch-protocol.md) and [simulations](LocalExchange/logmatch-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** An accurately known mean would already rule out the wide-band impostor. Uniform tail bounds need substantially higher precision than a comparison of two models.
+**Current limit.** This requires certified single counts and a known energy response. Silent transfer and false labels need separate controls.
 
 ## Progress
 
@@ -1129,8 +1129,9 @@
 | [64A](LocalExchange/pairedmark.md) | Can a quiet bit and a continuous reading certify one payment per count? | A quiet flag paired with a continuous reading tests a fixed amount per Poisson mark using four bounded averages. Even perfect separate histograms can miss half the associations. |
 | [64B](LocalExchange/colorcost.md) | What energy law survives a fixed delay when a change of observer changes energy? | With energy transforming like frequency, a fixed delay and calibrated Poisson counts give an action-weighted mixture of frequencies times a common random payment, plus possible silent energy. |
 | [64C](LocalExchange/twoprices.md) | Can one broadband pulse test a single action without measuring individual colors? | Two bounded averages at suitably separated scales certify a common action in the calorimetric model. A mixture at 0.05, 0.5 and 40 can exactly mimic one unit at the usual ratio two. |
-| [64D](#from-a-wave-to-a-detector-record) | Screen a simpler test using the shape of the measured energy spectrum on exactly one count. Try a single bounded comparison with an independently calibrated log-frequency profile, including resolution and unseen losses. | Next |
-| [64E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [64D](LocalExchange/logmatch.md) | Can one comparison test a common action by sliding the energy spectrum? | A calibrated one-count energy profile gives a sharp single-score bound on random action. The largest false match can occur a whole color spacing away. |
+| [64E](#from-a-wave-to-a-detector-record) | Screen a single joint inequality including silent energy and groups of reports, with no presupposed Poisson single-count calibration. Test if an optimum really certifies one payment. | Next |
+| [64F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4834,7 +4835,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 64C.** The spectral range gives a sufficient score ratio. The inference uses one pulse without resolving its individual colors.
 
-**Next assignment, 64D.** Screen a simpler test using the shape of the measured energy spectrum on exactly one count. Try a single bounded comparison with an independently calibrated log-frequency profile, including resolution and unseen losses.
+**Decision 945, 31 December 2026.** [64D](LocalExchange/logmatch.md) A calibrated one-count energy profile gives a sharp single-score bound on random action. The largest false match can occur a whole color spacing away. This requires certified single counts and a known energy response. Silent transfer and false labels need separate controls.
+
+**Simplicity check after 64D.** A squared distance between shifted profiles replaces reconstruction of the payment law. Selective erasure cannot improve the score per launch.
+
+**Next assignment, 64E.** Screen a single joint inequality including silent energy and groups of reports, with no presupposed Poisson single-count calibration. Test if an optimum really certifies one payment.
 
 ## Define what light could minimize
 
@@ -6927,6 +6932,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[64B · What does a blue count cost?](LocalExchange/colorcost.md)** With energy transforming like frequency, a fixed delay and calibrated Poisson counts give an action-weighted mixture of frequencies times a common random payment, plus possible silent energy.
 
 **[64C · Why a score and its square can both miss the error](LocalExchange/twoprices.md)** Two bounded averages at suitably separated scales certify a common action in the calorimetric model. A mixture at 0.05, 0.5 and 40 can exactly mimic one unit at the usual ratio two.
+
+**[64D · Use the spectrum itself as the test](LocalExchange/logmatch.md)** A calibrated one-count energy profile gives a sharp single-score bound on random action. The largest false match can occur a whole color spacing away.
 
 ## Decide what survives
 
