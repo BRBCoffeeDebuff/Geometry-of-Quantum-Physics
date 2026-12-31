@@ -4,7 +4,7 @@
 
 A clock dial shows the same position on its next visit. Could we add a counter telling us which visit it is and keep all of the dial's ability to read phase?
 
-For the [two-window test](lastdate.md), the best possible dial leaves the counter guessing. If the counter must distinguish the two visits perfectly, a four-position device has to lose at least **.13335** in the sum of the two window scores, whose ideal total is 3. The familiar two-path comparison alone gives only .0625. We constructed an analyzer that reaches the larger cost in this model.
+For the [two-window test](lastdate.md), the best possible dial leaves the counter guessing. If the counter must distinguish the two visits perfectly, a four-position device has to lose about **.13335** in the sum of the two window scores, whose ideal total is 3. The familiar two-path comparison alone gives only .0625. We constructed an analyzer that reaches the larger cost in this model.
 
 ![The exact loss for a cycle guess exceeds the estimate from endpoint interference alone. The optimal device trades some phase score for a higher date score.](cycledate.png)
 
@@ -64,5 +64,7 @@ For $\lambda=.5$ the maximum $W=.5T-4D$ is .25750805. A secret family flag enabl
 **The registered power calculation failed.** With 200,000 independent launches per family and .04 adverse bias, rejecting for excess above .22 has false rejection risk at most $\exp[-2(200000)(.18)^2/321]<3\times10^{-18}$ plus calibration risk. Here the score ranges are $4,12,4,12,1$. But the switch has a nominal excess of .24249. Subtract .04 and it can fall below the threshold. Its simulated rejection proves no power guarantee. For a future independently registered run, a .13 excess threshold gives risks below .000042 for false rejection and .00144 for missing this switch under the same assumptions. This revised threshold is a design calculation only.
 
 Randomize all five preparation families, blind the device, log joint outputs and assign invalid scores zero, including their effects in the budget. Calibrate clock drift, mode phase, losses, false reports, multiple excitations and memory independently. Use **python3 -B cycledate.py**, seed 65001. Propagated row measurements attain the scalar dual within $10^{-8}$ over the [grid](cycledate-data.csv). All reconstructed dual matrices have smallest eigenvalues above $-10^{-8}$. The column named dual subtracts the constant $\lambda$ from (2) for numerical stability, using the reduced value directly for a perfect bit.
+
+**Rounding check.** The [rational calculation](checks/deadline_bound.py) prices every label and bit separately with a slight upward rounding of the two diagonal multipliers. The weighted score is below .257508049 and the perfect-bit cost exceeds .13334979755. The displayed .13335 rounds up slightly and would be too strong as a literal lower bound.
 
 At zero deficit even a complete extra record cannot distinguish the two visits. An absolute timestamp translating by a nonzero interval cannot have identical normalized distributions on the real line, since a probability cannot be periodic. How much real timing uncertainty is needed as the deficit tends to zero?
