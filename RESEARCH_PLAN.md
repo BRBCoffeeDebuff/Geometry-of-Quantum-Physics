@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 59V.** Allow a larger silent space and demand a date readable at once and unchanged at every later check. Price that stronger requirement.
+**Current assignment — Note 59W.** Check how much hidden memory unitarity requires to keep a first date unchanged. Keep the finite run, every silent branch and every possible date.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 59U](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 59V](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Can a timestamp tell us where light went?](OpticalStates/what-silence-costs.md) The meter itself can generate the timing pattern. Checking its remaining energy can limit that effect even when an early burst is too fast to resolve. [Replay Notes 59M–59S](OpticalStates/README.md#replay).
 
@@ -92,14 +92,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 59U |
+| Criterion | Assessment after 59V |
 |---|---|
-| Proof | [Derivation](OpticalStates/tickprice-proof.md) and boundary of validity. |
-| Simplicity | A circle of eigenphases turns finitely many return amplitudes into a boundary moment problem. |
-| Measurable distinction | [Tests](OpticalStates/tickprice-check.md) and [results](OpticalStates/tickprice-data.csv). |
+| Proof | [Derivation](OpticalStates/lastingdate-proof.md) and boundary of validity. |
+| Simplicity | Silent histories differ from the full orbit Gram matrix by the cumulative report probabilities on its diagonal. |
+| Measurable distinction | [Tests](OpticalStates/lastingdate-check.md) and [results](OpticalStates/lastingdate-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The scalar ready state cannot record distinct absolute dates without a reference or additional memory.
+**Current limit.** The clock price does not specify any deposited energy and relies on exact date retention.
 
 ## Progress
 
@@ -987,8 +987,9 @@
 | [59S](OpticalStates/silentbudget.md) | Can a random energy check replace an inaccessible initial rate? | A bound on excitation during silence and the early count probabilities can replace the initial rate estimate for an autonomous meter. Finite resolution leaves an explicit allowance for the first bin. |
 | [59T](OpticalStates/markcell.md) | Can a detector conserve energy on every tick and still reveal a path by timing? | A stationary cell can record a beat inside a degenerate energy sector. The same timing and path law admits a continuum of mark energies. |
 | [59U](OpticalStates/tickprice.md) | What does it cost to keep the age of a report? | For scalar exponential survival the least mean angular frequency grows as twice the square root of rate divided by tick duration. The shift stores the age of the mark. It fails as an absolute timestamp. |
-| [59V](#from-a-wave-to-a-detector-record) | What does it cost to keep the original date of an event? | Next |
-| [59W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [59V](OpticalStates/lastingdate.md) | How much does a date that stays readable cost? | With exact records on a grid, the least whole-clock mean angular frequency times one tick approaches π times the report probability for a fixed waiting law without a final atom. |
+| [59W](#from-a-wave-to-a-detector-record) | Can a stable display reuse the hidden states of an earlier report? | Next |
+| [59X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4229,7 +4230,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 59U.** A circle of eigenphases turns finitely many return amplitudes into a boundary moment problem.
 
-**Next assignment, 59V.** Allow a larger silent space and demand a date readable at once and unchanged at every later check. Price that stronger requirement.
+**Eight hundred and thirty-third decision, 31 December 2026.** [59V](OpticalStates/lastingdate.md) proves a leading cost for absolute dates from the silent Gram matrix. An initial finite estimate failed and was replaced by a shifted kernel bound.
+
+**Simplicity check after 59V.** Silent histories differ from the full orbit Gram matrix by the cumulative report probabilities on its diagonal.
+
+**Next assignment, 59W.** Check how much hidden memory unitarity requires to keep a first date unchanged. Keep the finite run, every silent branch and every possible date.
 
 ## Define what light could minimize
 
@@ -6098,6 +6103,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[59T · A mark can keep its timing when the payment changes](OpticalStates/markcell.md)** A stationary cell can record a beat inside a degenerate energy sector. The same timing and path law admits a continuum of mark energies.
 
 **[59U · Knowing how old a mark is](OpticalStates/tickprice.md)** For scalar exponential survival the least mean angular frequency grows as twice the square root of rate divided by tick duration. The shift stores the age of the mark. It fails as an absolute timestamp.
+
+**[59V · The cost of keeping the original date](OpticalStates/lastingdate.md)** With exact records on a grid, the least whole-clock mean angular frequency times one tick approaches π times the report probability for a fixed waiting law without a final atom.
 
 ## Decide what survives
 

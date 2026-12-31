@@ -642,7 +642,8 @@ def main():
                        "hiddenstart.py", "hiddenstart_plot.py",
                        "silentbudget.py", "silentbudget_plot.py",
                        "markcell.py", "markcell_plot.py",
-                       "tickprice.py", "tickprice_plot.py"):
+                       "tickprice.py", "tickprice_plot.py",
+                       "lastingdate.py", "lastingdate_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

@@ -3305,6 +3305,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Knowing how old a mark is](OpticalStates/tickprice.md) · For scalar exponential survival the least mean angular frequency grows as twice the square root of rate divided by tick duration. The shift stores the age of the mark. It fails as an absolute timestamp.
 
+## 753. The cost of keeping the original date
+
+[The cost of keeping the original date](OpticalStates/lastingdate.md) · With exact records on a grid, the least whole-clock mean angular frequency times one tick approaches π times the report probability for a fixed waiting law without a final atom.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
