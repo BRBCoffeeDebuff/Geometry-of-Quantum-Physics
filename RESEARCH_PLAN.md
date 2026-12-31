@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 65M.** Screen causality of a passive energy label. Does the threshold at each positive retained energy forbid it for real-time filters, and what survives a finite leakage tolerance?
+**Current assignment — Note 65N.** Screen whether near equality on a single growing pulse fixes the response to other coherent probes. Quantify which unseen phases and later waveforms remain free, including narrow spectra.
 
 ## Current assessment
 
@@ -148,14 +148,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 65L |
+| Criterion | Assessment after 65M |
 |---|---|
-| Proof | [65L](LocalExchange/timeleft.md) The sharp lower bound for the product of mean incident energy left outside the measured store and time spread is 1.37608 times the assumed action scale. It needs a translating time marginal and no excess payment at any frequency. |
-| Simplicity | Subtracting a measured energy threshold from each spectrum turns a joint measurement into the familiar half-line problem. |
-| Measurable distinction | [Design](LocalExchange/timeleft-protocol.md) and [simulations](LocalExchange/timeleft-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [65M](LocalExchange/thresholdlag.md) For opposite 99% and 1% exit rates on the two calibrated frequency halves, at most 19.90% of the rising pulse has emerged by cutoff. Exact positive payment thresholds fail in this linear filter model. |
+| Simplicity | Extending the logarithms of the measured intensities harmonically gives both a prompt fraction and a weighted delay. The coarse bound is a dot product of two unit vectors. |
+| Measurable distinction | [Design](LocalExchange/thresholdlag-protocol.md) and [simulations](LocalExchange/thresholdlag-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Mean conservation alone fails even at each frequency. The ideal attaining filters have exact spectral thresholds and no implementation has been assumed.
+**Current limit.** The result assumes a full time axis, a stationary causal contraction and output groups. It does not exclude other physical absorption mechanisms.
 
 ## Progress
 
@@ -1190,8 +1190,9 @@
 | [65J](LocalExchange/missingheat.md) | Can phase measurements force an amount of stored energy? | The original and adjacent sign limits survive energy loss with only one persistent gap. The complete observed histories and continuing clock can agree when the stored energies are 1, .25 or zero in gap units. |
 | [65K](LocalExchange/balanceprobe.md) | Can we bound a single deposit without destroying the next phase comparison? | A coherent counter with bins dividing the clock gap preserves the old history and continuing state. Subtract measured escape to bound each retained gain if unmeasured heat has a hard limit. |
 | [65L](LocalExchange/timeleft.md) | How much energy has to remain outside a precisely timed deposit? | The sharp lower bound for the product of mean incident energy left outside the measured store and time spread is 1.37608 times the assumed action scale. It needs a translating time marginal and no excess payment at any frequency. |
-| [65M](#from-a-wave-to-a-detector-record) | Screen causality of a passive energy label. Does the threshold at each positive retained energy forbid it for real-time filters, and what survives a finite leakage tolerance? | Next |
-| [65N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [65M](LocalExchange/thresholdlag.md) | How much of a frequency-sorted pulse must emerge late? | For opposite 99% and 1% exit rates on the two calibrated frequency halves, at most 19.90% of the rising pulse has emerged by cutoff. Exact positive payment thresholds fail in this linear filter model. |
+| [65N](#from-a-wave-to-a-detector-record) | Screen whether near equality on a single growing pulse fixes the response to other coherent probes. Quantify which unseen phases and later waveforms remain free, including narrow spectra. | Next |
+| [65O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5040,7 +5041,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 65L.** Subtracting a measured energy threshold from each spectrum turns a joint measurement into the familiar half-line problem.
 
-**Next assignment, 65M.** Screen causality of a passive energy label. Does the threshold at each positive retained energy forbid it for real-time filters, and what survives a finite leakage tolerance?
+**Decision 980, 31 December 2026.** [65M](LocalExchange/thresholdlag.md) For opposite 99% and 1% exit rates on the two calibrated frequency halves, at most 19.90% of the rising pulse has emerged by cutoff. Exact positive payment thresholds fail in this linear filter model. The result assumes a full time axis, a stationary causal contraction and output groups. It does not exclude other physical absorption mechanisms.
+
+**Simplicity check after 65M.** Extending the logarithms of the measured intensities harmonically gives both a prompt fraction and a weighted delay. The coarse bound is a dot product of two unit vectors.
+
+**Next assignment, 65N.** Screen whether near equality on a single growing pulse fixes the response to other coherent probes. Quantify which unseen phases and later waveforms remain free, including narrow spectra.
 
 ## Define what light could minimize
 
@@ -7203,6 +7208,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[65K · One subtraction preserves the next phase reading](LocalExchange/balanceprobe.md)** A coherent counter with bins dividing the clock gap preserves the old history and continuing state. Subtract measured escape to bound each retained gain if unmeasured heat has a hard limit.
 
 **[65L · A timestamp needs energy outside the measured store](LocalExchange/timeleft.md)** The sharp lower bound for the product of mean incident energy left outside the measured store and time spread is 1.37608 times the assumed action scale. It needs a translating time marginal and no excess payment at any frequency.
+
+**[65M · A causal price for sorting frequencies](LocalExchange/thresholdlag.md)** For opposite 99% and 1% exit rates on the two calibrated frequency halves, at most 19.90% of the rising pulse has emerged by cutoff. Exact positive payment thresholds fail in this linear filter model.
 
 ## Decide what survives
 
