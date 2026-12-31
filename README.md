@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [The same clock can pay two different ways](OpticalStates/paidclock.md) An energy-conserving change of interaction preserves the launch spectrum, every date probability and the mean gain. One device pays two units. The other pays one or three.
 
+[Can the geometry of time explain a fixed detector payment?](OpticalStates/what-a-date-costs.md) Two pointers keep a lasting date at the least leading cost. Equal time histories and mean gains can still conceal different individual receipts. [Replay Notes 59T–59Z](OpticalStates/README.md#replay).
+
 [Can a timestamp tell us where light went?](OpticalStates/what-silence-costs.md) The meter itself can generate the timing pattern. Checking its remaining energy can limit that effect even when an early burst is too fast to resolve. [Replay Notes 59M–59S](OpticalStates/README.md#replay).
 
 [What can one path announcement prove?](OpticalStates/what-an-answer-proves.md) An independent check can certify the outgoing wave. The time of its first announcement can still hide a rotating control. [Replay Notes 59G–59L](OpticalStates/README.md#replay).
