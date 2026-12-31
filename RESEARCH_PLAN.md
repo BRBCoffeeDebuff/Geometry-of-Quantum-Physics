@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 66H.** Screen whether several passive resonances can beat the quarter bound and how late readings constrain internal dimension.
+**Current assignment — Note 66I.** Screen a stationary transition that leaves a material mark and account for the outgoing radiation required by scattering.
 
 ## Current assessment
 
@@ -156,14 +156,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 66G |
+| Criterion | Assessment after 66H |
 |---|---|
-| Proof | [66G](LocalExchange/holdpulse.md) One fixed resonance can keep at most one quarter after a wait as long as the drive. An equal-power phase change can leave zero. |
-| Simplicity | A single angle between two wave histories and a loading versus leakage tradeoff give the conventional calculation. |
-| Measurable distinction | [Design](LocalExchange/holdpulse-protocol.md) and [simulations](LocalExchange/holdpulse-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [66H](LocalExchange/tailcount.md) Two resonances retain 40.55% after an equal wait. A sum of late fractions of orthogonal inputs cannot exceed the number of internal amplitudes. |
+| Simplicity | The same output histogram tests two ages of a pulse. Orthogonality explains why the sum counts storage directions. |
+| Measurable distinction | [Design](LocalExchange/tailcount-protocol.md) and [simulations](LocalExchange/tailcount-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Action returns to the line. Single counts and the action scale still enter through the preparation and readout.
+**Current limit.** Uncalibrated propagation time can mimic storage. All the light eventually leaves this model.
 
 ## Progress
 
@@ -1219,8 +1219,9 @@
 | [66E](LocalExchange/tiltedblank.md) | How much hidden bias can imitate the three final symbols? | A protected stochastic receiver matches every terminal probability of the .90 trine for just .000954 nats of hidden preparation bias. This cost is sharp. |
 | [66F](LocalExchange/samecontact.md) | Can a fixed thermal contact write the same mark as a programmed swap? | A matched exchange drops from 45% marked to 9% on repetition. Under a fixed symmetric thermal generator the rate cannot fall from a thermal blank. The three-setting threshold also costs more states. |
 | [66G](LocalExchange/holdpulse.md) | Can a fixed resonant contact load a pulse and keep it for another pulse length? | One fixed resonance can keep at most one quarter after a wait as long as the drive. An equal-power phase change can leave zero. |
-| [66H](#from-a-wave-to-a-detector-record) | Screen whether several passive resonances can beat the quarter bound and how late readings constrain internal dimension. | Next |
-| [66I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [66H](LocalExchange/tailcount.md) | How many internal modes does one late histogram require? | Two resonances retain 40.55% after an equal wait. A sum of late fractions of orthogonal inputs cannot exceed the number of internal amplitudes. |
+| [66I](#from-a-wave-to-a-detector-record) | Screen a stationary transition that leaves a material mark and account for the outgoing radiation required by scattering. | Next |
+| [66J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5157,7 +5158,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 66G.** A single angle between two wave histories and a loading versus leakage tradeoff give the conventional calculation.
 
-**Next assignment, 66H.** Screen whether several passive resonances can beat the quarter bound and how late readings constrain internal dimension.
+**Decision 1001, 31 December 2026.** [66H](LocalExchange/tailcount.md) Two resonances retain 40.55% after an equal wait. A sum of late fractions of orthogonal inputs cannot exceed the number of internal amplitudes. Uncalibrated propagation time can mimic storage. All the light eventually leaves this model.
+
+**Simplicity check after 66H.** The same output histogram tests two ages of a pulse. Orthogonality explains why the sum counts storage directions.
+
+**Next assignment, 66I.** Screen a stationary transition that leaves a material mark and account for the outgoing radiation required by scattering.
 
 ## Define what light could minimize
 
@@ -7362,6 +7367,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[66F · Press the same button twice](LocalExchange/samecontact.md)** A matched exchange drops from 45% marked to 9% on repetition. Under a fixed symmetric thermal generator the rate cannot fall from a thermal blank. The three-setting threshold also costs more states.
 
 **[66G · A pulse, an equal wait and a quarter left](LocalExchange/holdpulse.md)** One fixed resonance can keep at most one quarter after a wait as long as the drive. An equal-power phase change can leave zero.
+
+**[66H · Counting storage modes from one late histogram](LocalExchange/tailcount.md)** Two resonances retain 40.55% after an equal wait. A sum of late fractions of orthogonal inputs cannot exceed the number of internal amplitudes.
 
 ## Decide what survives
 
