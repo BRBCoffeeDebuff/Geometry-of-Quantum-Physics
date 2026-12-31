@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [The cost of keeping the original date](OpticalStates/lastingdate.md) With exact records on a grid, the least whole-clock mean angular frequency times one tick approaches π times the report probability for a fixed waiting law without a final atom.
+**Current finding** · [Why a still display needs moving parts](OpticalStates/datememory.md) Ten possible dates and a blank require 65 dimensions under exact retention in a closed pure-start meter. A minimum-size device can also reach the leading timing energy.
 
 [Can a timestamp tell us where light went?](OpticalStates/what-silence-costs.md) The meter itself can generate the timing pattern. Checking its remaining energy can limit that effect even when an early burst is too fast to resolve. [Replay Notes 59M–59S](OpticalStates/README.md#replay).
 
@@ -770,6 +770,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [59T · Can a detector conserve energy on every tick and still reveal a path by timing?](OpticalStates/markcell.md) | A stationary cell can record a beat inside a degenerate energy sector. The same timing and path law admits a continuum of mark energies. |
 | [59U · What does it cost to keep the age of a report?](OpticalStates/tickprice.md) | For scalar exponential survival the least mean angular frequency grows as twice the square root of rate divided by tick duration. The shift stores the age of the mark. It fails as an absolute timestamp. |
 | [59V · How much does a date that stays readable cost?](OpticalStates/lastingdate.md) | With exact records on a grid, the least whole-clock mean angular frequency times one tick approaches π times the report probability for a fixed waiting law without a final atom. |
+| [59W · How many hidden states does a permanent date require?](OpticalStates/datememory.md) | Ten possible dates and a blank require 65 dimensions under exact retention in a closed pure-start meter. A minimum-size device can also reach the leading timing energy. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

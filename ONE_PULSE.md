@@ -3309,6 +3309,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The cost of keeping the original date](OpticalStates/lastingdate.md) · With exact records on a grid, the least whole-clock mean angular frequency times one tick approaches π times the report probability for a fixed waiting law without a final atom.
 
+## 754. Why a still display needs moving parts
+
+[Why a still display needs moving parts](OpticalStates/datememory.md) · Ten possible dates and a blank require 65 dimensions under exact retention in a closed pure-start meter. A minimum-size device can also reach the leading timing energy.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
