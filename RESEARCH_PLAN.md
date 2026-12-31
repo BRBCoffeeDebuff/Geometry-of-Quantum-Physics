@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 63Z.** Screen whether one empty-input delay test on a whole distribution of integer counts selects a single-action record or also permits simultaneous groups. Identify the extra premise and a measurable failure.
+**Current assignment — Note 64A.** Screen whether simultaneous measurements of a continuous deposit and an integer mark can force a single amount, allowing both silent transfer and random gain. Seek a test with bounded readings.
 
 ## Current assessment
 
@@ -122,14 +122,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 63Y |
+| Criterion | Assessment after 63Z |
 |---|---|
-| Proof | [63Y](LocalExchange/waitslice.md) To reproduce a harmonic slice to 1% absolute amplitude across all frequencies, a causal channel needs more than 9.47 depth units of delay. A passive construction suffices by 31.83. |
-| Simplicity | A single reversed pulse gives a checkable bound. The harmonic surface explains a smoothing operation without requiring an additional physical time direction. |
-| Measurable distinction | [Design](LocalExchange/waitslice-protocol.md) and [simulations](LocalExchange/waitslice-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [63Z](LocalExchange/clusters.md) The full count law has independent Poisson groups with rate proportional to wave action under calibrated symmetry, weak-field stability and convolution through one delay. Groups of any positive integer size remain possible. |
+| Simplicity | One delay now determines the form of the count law without a prescribed quiet probability. Two measured entries test for excess reports. |
+| Measurable distinction | [Design](LocalExchange/clusters-protocol.md) and [simulations](LocalExchange/clusters-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The optimum constant is unknown. The probe loses its force on the narrow band. No travel time of light or detector action quantum has been derived.
+**Current limit.** A group is a statistical representation. Exactly one report per group would still leave the retained energy undetermined.
 
 ## Progress
 
@@ -1125,8 +1125,9 @@
 | [63W](LocalExchange/limitsplit.md) | What does a finite precision conservation test really exclude? | Separated bands admit a finite error bound. For arbitrarily close bands a 40% additivity failure can coexist with arbitrarily good conservation per energy at one delay. |
 | [63X](LocalExchange/depthfilter.md) | Can sampling a harmonic surface at positive depth be an optical filter? | Harmonic depth gives the exponential tilt on normalization. A causal passive filter can match finite-band intensities but cannot preserve the exact waveform up to any finite delay. |
 | [63Y](LocalExchange/waitslice.md) | How much waiting does a causal approximation to geometric depth require? | To reproduce a harmonic slice to 1% absolute amplitude across all frequencies, a causal channel needs more than 9.47 depth units of delay. A passive construction suffices by 31.83. |
-| [63Z](#from-a-wave-to-a-detector-record) | Screen whether one empty-input delay test on a whole distribution of integer counts selects a single-action record or also permits simultaneous groups. Identify the extra premise and a measurable failure. | Next |
-| [64A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [63Z](LocalExchange/clusters.md) | Does a delay that preserves the whole count distribution force single events? | The full count law has independent Poisson groups with rate proportional to wave action under calibrated symmetry, weak-field stability and convolution through one delay. Groups of any positive integer size remain possible. |
+| [64A](#from-a-wave-to-a-detector-record) | Screen whether simultaneous measurements of a continuous deposit and an integer mark can force a single amount, allowing both silent transfer and random gain. Seek a test with bounded readings. | Next |
+| [64B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4814,7 +4815,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 63Y.** A single reversed pulse gives a checkable bound. The harmonic surface explains a smoothing operation without requiring an additional physical time direction.
 
-**Next assignment, 63Z.** Screen whether one empty-input delay test on a whole distribution of integer counts selects a single-action record or also permits simultaneous groups. Identify the extra premise and a measurable failure.
+**Decision 941, 31 December 2026.** [63Z](LocalExchange/clusters.md) The full count law has independent Poisson groups with rate proportional to wave action under calibrated symmetry, weak-field stability and convolution through one delay. Groups of any positive integer size remain possible. A group is a statistical representation. Exactly one report per group would still leave the retained energy undetermined.
+
+**Simplicity check after 63Z.** One delay now determines the form of the count law without a prescribed quiet probability. Two measured entries test for excess reports.
+
+**Next assignment, 64A.** Screen whether simultaneous measurements of a continuous deposit and an integer mark can force a single amount, allowing both silent transfer and random gain. Seek a test with bounded readings.
 
 ## Define what light could minimize
 
@@ -6899,6 +6904,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[63X · Is the depth of a harmonic surface a travel time?](LocalExchange/depthfilter.md)** Harmonic depth gives the exponential tilt on normalization. A causal passive filter can match finite-band intensities but cannot preserve the exact waveform up to any finite delay.
 
 **[63Y · How long must the imitation wait?](LocalExchange/waitslice.md)** To reproduce a harmonic slice to 1% absolute amplitude across all frequencies, a causal channel needs more than 9.47 depth units of delay. A passive construction suffices by 31.83.
+
+**[63Z · A single delay permits groups of counts](LocalExchange/clusters.md)** The full count law has independent Poisson groups with rate proportional to wave action under calibrated symmetry, weak-field stability and convolution through one delay. Groups of any positive integer size remain possible.
 
 ## Decide what survives
 
