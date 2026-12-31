@@ -581,7 +581,8 @@ def main():
                        "sixtrine.py", "sixtrine_plot.py",
                        "threecircles.py", "threecircles_plot.py",
                        "fourcorners.py", "fourcorners_plot.py",
-                       "shadowmedian.py", "shadowmedian_plot.py"):
+                       "shadowmedian.py", "shadowmedian_plot.py",
+                       "fourforces.py", "fourforces_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

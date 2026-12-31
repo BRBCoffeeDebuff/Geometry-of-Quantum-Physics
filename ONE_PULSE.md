@@ -3061,6 +3061,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Medians of shadows](OpticalStates/shadowmedian.md) · A projected weighted median gives the exact score bound. The worst case needs at most four sites. The universal visibility lies between 81.65% and 86.60% and is 86.60% in the plane.
 
+## 692. The exact universal visibility
+
+[The exact universal visibility](OpticalStates/fourforces.md) · The globe serves every finite pure-input qubit analyzer up to visibility √3/2. The triangle rules out any larger universal value. A four-direction projection lemma closes the three-dimensional gap.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
