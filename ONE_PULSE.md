@@ -3313,6 +3313,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Why a still display needs moving parts](OpticalStates/datememory.md) · Ten possible dates and a blank require 65 dimensions under exact retention in a closed pure-start meter. A minimum-size device can also reach the leading timing energy.
 
+## 755. An honest time stamp can be checked even if it fades
+
+[An honest time stamp can be checked even if it fades](OpticalStates/wrongdate.md) · Two counts bound the launch mean without permanent records. A longer window gives a sharper lower limit including the observed error probability.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
