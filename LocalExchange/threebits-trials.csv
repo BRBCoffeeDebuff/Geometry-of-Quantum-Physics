@@ -1,0 +1,11 @@
+case,expected,observed,reject
+discrete only,0.05,0.0508375,1
+same one step,-0.02,-0.0205,0
+same one step connected,-0.02,-0.0207875,0
+65V,-0.015625,-0.014125,0
+65V connected,-0.015625,-0.0125875,0
+both fixed rates,-0.04,-0.0367375,0
+both fixed rates connected,-0.04,-0.0428625,0
+frozen,0,0,0
+65W,-0.005058723263012,-0.004525,0
+65W remade,-0.005058723263014,-0.0050875,0
