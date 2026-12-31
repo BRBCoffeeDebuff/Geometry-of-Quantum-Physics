@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A mark can keep its timing when the payment changes](OpticalStates/markcell.md) A stationary cell can record a beat inside a degenerate energy sector. The same timing and path law admits a continuum of mark energies.
+**Current finding** · [Knowing how old a mark is](OpticalStates/tickprice.md) For scalar exponential survival the least mean angular frequency grows as twice the square root of rate divided by tick duration. The shift stores the age of the mark. It fails as an absolute timestamp.
 
 [Can a timestamp tell us where light went?](OpticalStates/what-silence-costs.md) The meter itself can generate the timing pattern. Checking its remaining energy can limit that effect even when an early burst is too fast to resolve. [Replay Notes 59M–59S](OpticalStates/README.md#replay).
 
@@ -768,6 +768,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [59R · Can a regular waiting law replace the initial rate?](OpticalStates/hiddenstart.md) | An autonomous meter with zero initial energy can approach exponential waiting and retain strong path timing. The missing cost appears as a growing excitation in the silent meter. |
 | [59S · Can a random energy check replace an inaccessible initial rate?](OpticalStates/silentbudget.md) | A bound on excitation during silence and the early count probabilities can replace the initial rate estimate for an autonomous meter. Finite resolution leaves an explicit allowance for the first bin. |
 | [59T · Can a detector conserve energy on every tick and still reveal a path by timing?](OpticalStates/markcell.md) | A stationary cell can record a beat inside a degenerate energy sector. The same timing and path law admits a continuum of mark energies. |
+| [59U · What does it cost to keep the age of a report?](OpticalStates/tickprice.md) | For scalar exponential survival the least mean angular frequency grows as twice the square root of rate divided by tick duration. The shift stores the age of the mark. It fails as an absolute timestamp. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

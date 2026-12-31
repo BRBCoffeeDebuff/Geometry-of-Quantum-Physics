@@ -3301,6 +3301,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A mark can keep its timing when the payment changes](OpticalStates/markcell.md) · A stationary cell can record a beat inside a degenerate energy sector. The same timing and path law admits a continuum of mark energies.
 
+## 752. Knowing how old a mark is
+
+[Knowing how old a mark is](OpticalStates/tickprice.md) · For scalar exponential survival the least mean angular frequency grows as twice the square root of rate divided by tick duration. The shift stores the age of the mark. It fails as an absolute timestamp.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
