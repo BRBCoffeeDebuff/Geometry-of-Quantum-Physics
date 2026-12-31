@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 63H.** Screen the minimum duration for simultaneous emptying and orthogonal reflected waveforms. Check whether the derivative construction is necessary and whether smoothing changes the result.
+**Current assignment — Note 63I.** Screen a robust time bound with finite measured residuals and finite contrast, and test it against the calibrated controls at a shorter deadline.
 
 ## Current assessment
 
@@ -116,14 +116,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 63G |
+| Criterion | Assessment after 63H |
 |---|---|
-| Proof | [63G](LocalExchange/scatter.md) A shaped incident pulse resets a stationary one-port resonance at two detunings. Its responses have identical time intensities and zero complex overlap. |
-| Simplicity | Two perpendicular real pulse components give a binary read by one coherent projection. No timed contact is needed. |
-| Measurable distinction | [Design](LocalExchange/scatter-protocol.md) and [simulations](LocalExchange/scatter-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [63H](LocalExchange/beam.md) For one stationary lossless resonance and any complex input, exact reset and orthogonal output require duration times frequency separation at least 8.29458 to five decimals. Continuous pulses approach this limit. |
+| Simplicity | A familiar bending and tension calculation replaces optimization over input waveforms and linewidth. The simpler squared sine is within 2.3%. |
+| Measurable distinction | [Design](LocalExchange/beam-protocol.md) and [simulations](LocalExchange/beam-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The prepared probe, one excitation, ideal envelope bandwidth and coherent receiver are supplied. The mark can disappear during passage.
+**Current limit.** An exact-zero theorem alone cannot be tested with finite errors. The model supplies one probe excitation, a broadband envelope equation and a mode-selective receiver.
 
 ## Progress
 
@@ -1101,8 +1101,9 @@
 | [63E](LocalExchange/peak.md) | How soon can two gaps be distinguished if a mark must remain reliable at every time? | Two intersecting disks bound how fast the response overlap can shrink. The 25% cap requires at least 4.73906 scaled time units for perfect contrast in the ideal limit. |
 | [63F](LocalExchange/shelf.md) | Can a finite probe obey the peak cap through the entire return? | A third marked direction and two simultaneous inversions per phase step permit exact return, perfect binary distinction and a 25% peak cap with finite strength. |
 | [63G](LocalExchange/scatter.md) | Can a passing wave distinguish the gaps and return the mark with no timed control at the contact? | A shaped incident pulse resets a stationary one-port resonance at two detunings. Its responses have identical time intensities and zero complex overlap. |
-| [63H](#from-a-wave-to-a-detector-record) | Screen the minimum duration for simultaneous emptying and orthogonal reflected waveforms. Check whether the derivative construction is necessary and whether smoothing changes the result. | Next |
-| [63I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [63H](LocalExchange/beam.md) | How short can one stationary reflection be if it must restore the mark and distinguish the two gaps perfectly? | For one stationary lossless resonance and any complex input, exact reset and orthogonal output require duration times frequency separation at least 8.29458 to five decimals. Continuous pulses approach this limit. |
+| [63I](#from-a-wave-to-a-detector-record) | Screen a robust time bound with finite measured residuals and finite contrast, and test it against the calibrated controls at a shorter deadline. | Next |
+| [63J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4715,7 +4716,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 63G.** Two perpendicular real pulse components give a binary read by one coherent projection. No timed contact is needed.
 
-**Next assignment, 63H.** Screen the minimum duration for simultaneous emptying and orthogonal reflected waveforms. Check whether the derivative construction is necessary and whether smoothing changes the result.
+**Decision 923, 31 December 2026.** [63H](LocalExchange/beam.md) For one stationary lossless resonance and any complex input, exact reset and orthogonal output require duration times frequency separation at least 8.29458 to five decimals. Continuous pulses approach this limit. An exact-zero theorem alone cannot be tested with finite errors. The model supplies one probe excitation, a broadband envelope equation and a mode-selective receiver.
+
+**Simplicity check after 63H.** A familiar bending and tension calculation replaces optimization over input waveforms and linewidth. The simpler squared sine is within 2.3%.
+
+**Next assignment, 63I.** Screen a robust time bound with finite measured residuals and finite contrast, and test it against the calibrated controls at a shorter deadline.
 
 ## Define what light could minimize
 
@@ -6764,6 +6769,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[63F · A finite probe can keep the mark within the cap](LocalExchange/shelf.md)** A third marked direction and two simultaneous inversions per phase step permit exact return, perfect binary distinction and a 25% peak cap with finite strength.
 
 **[63G · Equal time histograms can hide perpendicular waves](LocalExchange/scatter.md)** A shaped incident pulse resets a stationary one-port resonance at two detunings. Its responses have identical time intensities and zero complex overlap.
+
+**[63H · The shortest returning pulse solves a clamped beam problem](LocalExchange/beam.md)** For one stationary lossless resonance and any complex input, exact reset and orthogonal output require duration times frequency separation at least 8.29458 to five decimals. Continuous pulses approach this limit.
 
 ## Decide what survives
 
