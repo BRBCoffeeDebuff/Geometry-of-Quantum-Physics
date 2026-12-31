@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 61Z.** Screen an energy-generated phase comparison. Separate a phase change observed on light from a controlled relative phase on a reference. Test what each can bound about the payment variance without counting hidden states.
+**Current assignment — Note 62A.** Screen whether passive local dynamics can select the optimal ready mixture and boundary rotation in 61W. Compare a thermal preparation and a residual that can carry complementary energy. Check what fixes the absolute scale.
 
 ## Current assessment
 
@@ -108,14 +108,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 61Y |
+| Criterion | Assessment after 61Z |
 |---|---|
-| Proof | [61Y](LocalExchange/unread.md) Resolving the meter energy can lower a full return from one to one half. Light alone can return perfectly for exactly the same two payments. A common partial return still gives a one-sided test. |
-| Simplicity | The complete return reduces to the probability that two receipts agree. This is established entanglement fidelity algebra. |
-| Measurable distinction | [Design](LocalExchange/unread-protocol.md) and [simulations](LocalExchange/unread-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [61Z](LocalExchange/half-turn.md) One controlled phase and a known energy band give a sharp interval for the energy spread, including the change to a three-energy maximum and the full-turn ambiguity. |
+| Simplicity | The length of an average of clock hands bounds the spread without counting the hidden states. |
+| Measurable distinction | [Design](LocalExchange/half-turn-protocol.md) and [simulations](LocalExchange/half-turn-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** An inaccessible reference or an uncontrolled change in the inverse can defeat the interpretation. The return alone does not give the energy scale.
+**Current limit.** The measurement assumes a calibrated local energy coupling and the usual probability law. It cannot explain the value of an energy unit.
 
 ## Progress
 
@@ -1059,7 +1059,8 @@
 | [61W](LocalExchange/two-minima.md) | What if the boundary cost is minimized subject to the smallest accepting dimension? | At the coupling bound for a fixed accepting dimension the entire range of meter energies is visible in the input-dependent means. A constant mean then forces one receipt. Optimizing with a fixed, larger ready mixture can fail. |
 | [61X](LocalExchange/near-minimum.md) | How close to the minimum must a receiver be to reveal its payment gap? | A nearly minimal crossing can bound the gap hidden in nearly equal means. For four modes and two accepted states the example excludes a gap of two units even after the calibration allowances. |
 | [61Y](LocalExchange/unread.md) | Can a return reveal how many different payments occurred? | Resolving the meter energy can lower a full return from one to one half. Light alone can return perfectly for exactly the same two payments. A common partial return still gives a one-sided test. |
-| [61Z](#from-a-wave-to-a-detector-record) | Screen an energy-generated phase comparison. Separate a phase change observed on light from a controlled relative phase on a reference. Test what each can bound about the payment variance without counting hidden states. | Next |
+| [61Z](LocalExchange/half-turn.md) | What can a single phase setting tell us about the spread of the energy? | One controlled phase and a known energy band give a sharp interval for the energy spread, including the change to a three-energy maximum and the full-turn ambiguity. |
+| [62A](#from-a-wave-to-a-detector-record) | Screen whether passive local dynamics can select the optimal ready mixture and boundary rotation in 61W. Compare a thermal preparation and a residual that can carry complementary energy. Check what fixes the absolute scale. | Next |
 | [61[ onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
@@ -4533,7 +4534,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 61Y.** The complete return reduces to the probability that two receipts agree. This is established entanglement fidelity algebra.
 
-**Next assignment, 61Z.** Screen an energy-generated phase comparison. Separate a phase change observed on light from a controlled relative phase on a reference. Test what each can bound about the payment variance without counting hidden states.
+**Decision 889, 31 December 2026.** [61Z](LocalExchange/half-turn.md) One controlled phase and a known energy band give a sharp interval for the energy spread, including the change to a three-energy maximum and the full-turn ambiguity. The measurement assumes a calibrated local energy coupling and the usual probability law. It cannot explain the value of an energy unit.
+
+**Simplicity check after 61Z.** The length of an average of clock hands bounds the spread without counting the hidden states.
+
+**Next assignment, 62A.** Screen whether passive local dynamics can select the optimal ready mixture and boundary rotation in 61W. Compare a thermal preparation and a residual that can carry complementary energy. Check what fixes the absolute scale.
 
 ## Define what light could minimize
 
@@ -6514,6 +6519,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[61X · A finite test of the minimum-angle explanation](LocalExchange/near-minimum.md)** A nearly minimal crossing can bound the gap hidden in nearly equal means. For four modes and two accepted states the example excludes a gap of two units even after the calibration allowances.
 
 **[61Y · Light can return while the meter pays two amounts](LocalExchange/unread.md)** Resolving the meter energy can lower a full return from one to one half. Light alone can return perfectly for exactly the same two payments. A common partial return still gives a one-sided test.
+
+**[61Z · How much can one interference fringe hide?](LocalExchange/half-turn.md)** One controlled phase and a known energy band give a sharp interval for the energy spread, including the change to a three-energy maximum and the full-turn ambiguity.
 
 ## Decide what survives
 
