@@ -3277,6 +3277,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A faster control can cost less action](OpticalStates/rotatingdrive.md) · A quadratic rate driven by one sine cycle per slot preserves the full timing clue with fixed energy and vanishing wave action. Its frequency cost diverges.
 
+## 746. How much can a small rapid ripple reveal?
+
+[How much can a small rapid ripple reveal?](OpticalStates/frequencycap.md) · With bounded energy and root mean square frequency the timing discrepancy falls at worst as the fourth root of the interruption error at a balanced finish. Weak rapid waves attain this exponent.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 59O.** Screen whether bounded root mean square frequency together with energy restores timing independence. Seek the sharp exponent for a random interruption test.
+**Current assignment — Note 59P.** Compare a directly encoded periodic time distribution at bounded mean excitation with a driven hazard.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 59N](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 59O](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What can one path announcement prove?](OpticalStates/what-an-answer-proves.md) An independent check can certify the outgoing wave. The time of its first announcement can still hide a rotating control. [Replay Notes 59G–59L](OpticalStates/README.md#replay).
 
@@ -90,14 +90,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 59N |
+| Criterion | Assessment after 59O |
 |---|---|
-| Proof | [Derivation](OpticalStates/rotatingdrive-proof.md) and boundary of validity. |
-| Simplicity | The time surface prices the signed integral of a field. Rapid reversals keep that integral small. |
-| Measurable distinction | [Tests](OpticalStates/rotatingdrive-check.md) and [results](OpticalStates/rotatingdrive-data.csv). |
+| Proof | [Derivation](OpticalStates/frequencycap-proof.md) and boundary of validity. |
+| Simplicity | A derivative budget on a field bounds the variation of the first-event law. |
+| Measurable distinction | [Tests](OpticalStates/frequencycap-check.md) and [results](OpticalStates/frequencycap-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The instantaneous rate law and the cost of the source clock remain physical assumptions.
+**Current limit.** The quadratic response, exact first labels and a frequency calibration are essential here.
 
 ## Progress
 
@@ -978,8 +978,9 @@
 | [59L](OpticalStates/firstlabel.md) | When can one correct answer certify a lasting choice? | A first-path audit bounds every later loss of confidence under nondemolition. A rotating probe can hide complete tick dependence from cumulative timing tests. |
 | [59M](OpticalStates/timeblur.md) | Does the time surface put a price on a controller that hides path information in the clock? | Any fixed independent delay with a density washes out the fast schedule as audit errors vanish. An exactly timed fraction can survive. |
 | [59N](OpticalStates/rotatingdrive.md) | How expensive is a field that rotates the permitted path? | A quadratic rate driven by one sine cycle per slot preserves the full timing clue with fixed energy and vanishing wave action. Its frequency cost diverges. |
-| [59O](#from-a-wave-to-a-detector-record) | What can a measured frequency budget exclude? | Next |
-| [59P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [59O](OpticalStates/frequencycap.md) | What can a measured frequency budget exclude? | With bounded energy and root mean square frequency the timing discrepancy falls at worst as the fourth root of the interruption error at a balanced finish. Weak rapid waves attain this exponent. |
+| [59P](#from-a-wave-to-a-detector-record) | Does a budget on a clock amplitude give the same guarantee? | Next |
+| [59Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4191,7 +4192,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 59N.** The time surface prices the signed integral of a field. Rapid reversals keep that integral small.
 
-**Next assignment, 59O.** Screen whether bounded root mean square frequency together with energy restores timing independence. Seek the sharp exponent for a random interruption test.
+**Eight hundred and twenty-sixth decision, 31 December 2026.** [59O](OpticalStates/frequencycap.md) proves a sharp fourth-root exponent for energy- and frequency-limited quadratic controls.
+
+**Simplicity check after 59O.** A derivative budget on a field bounds the variation of the first-event law.
+
+**Next assignment, 59P.** Compare a directly encoded periodic time distribution at bounded mean excitation with a driven hazard.
 
 ## Define what light could minimize
 
@@ -6046,6 +6051,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[59M · Which clocks lose the timing clue?](OpticalStates/timeblur.md)** Any fixed independent delay with a density washes out the fast schedule as audit errors vanish. An exactly timed fraction can survive.
 
 **[59N · A faster control can cost less action](OpticalStates/rotatingdrive.md)** A quadratic rate driven by one sine cycle per slot preserves the full timing clue with fixed energy and vanishing wave action. Its frequency cost diverges.
+
+**[59O · How much can a small rapid ripple reveal?](OpticalStates/frequencycap.md)** With bounded energy and root mean square frequency the timing discrepancy falls at worst as the fourth root of the interruption error at a balanced finish. Weak rapid waves attain this exponent.
 
 ## Decide what survives
 
