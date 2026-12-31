@@ -3017,6 +3017,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [When two copies cancel](OpticalStates/copyblank.md) · For additive independent signals of calibrated mean, the worked two-count rate requires at least 0.7843 units of extra difference-port mean square. A shared random amplitude defeats the test.
 
+## 681. Average the noise and keep the wave
+
+[Average the noise and keep the wave](OpticalStates/averagepulse.md) · Sixteen independent copies and a fresh Gaussian blank bound the two-count rate by 14.71% at ideal calibration versus 20.57% in ordinary coherent optics. The pulse law may be singular.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
