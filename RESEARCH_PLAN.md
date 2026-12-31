@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 61J.** Screen whether a coherent wave memory can enforce the same ordering before detection. Identify the minimum number of independent temporal modes.
+**Current assignment — Note 61K.** Screen the fastest protected detector with finite total sensitivity across temporal modes. Test whether the least mean lag can be attained exactly.
 
 ## Current assessment
 
@@ -104,14 +104,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 61I |
+| Criterion | Assessment after 61J |
 |---|---|
-| Proof | [61I](LocalExchange/remaining.md) After 100 maximum-delay intervals at 98% throughput, the stationary response must retain at least 13.26% of its area. A common additive past cancels in the ordering test. |
-| Simplicity | One folded interval gives the sharp tail at any chosen deadline. A clocked reset can preserve comparisons within a gate. |
-| Measurable distinction | [Design](LocalExchange/remaining-protocol.md) and [simulations](LocalExchange/remaining-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [61J](LocalExchange/coherent.md) With arbitrary incident waveforms a nonzero finite-rank response cannot enforce order for every positive delay in an interval. Two flashes can reverse the readings of receivers that agree on every isolated pulse. |
+| Simplicity | A shift of the earliest occupied time gives the rank obstruction. Two phase-controlled pulses test a specific pair of models. |
+| Measurable distinction | [Design](LocalExchange/coherent-protocol.md) and [simulations](LocalExchange/coherent-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The remaining area measures neither reset energy nor a probability of spurious clicks. The common-past argument assumes addition of powers.
+**Current limit.** The dimension is that of a quadratic response at one observation time. It need not count physical memory cells or independent outputs.
 
 ## Progress
 
@@ -1039,8 +1039,9 @@
 | [61G](LocalExchange/delayed.md) | Can the distance between time histories limit an apparent enhancement? | A translated pulse train attains the overlap bound on excess energy. A strict throughput margin gives quadratic sensitivity to small delays with bounded gain. An abrupt gate defeats any receiver-independent guarantee. |
 | [61H](LocalExchange/memory.md) | How fast can a causal receiver protect optical order against an unknown delay? | With unknown extra lag up to D and filtered transmission w, a causal linear power response protecting every monotone decision has mean lag at least D√w/(1−w). A staircase attains it. |
 | [61I](LocalExchange/remaining.md) | How much of the response has to outlast the gate? | After 100 maximum-delay intervals at 98% throughput, the stationary response must retain at least 13.26% of its area. A common additive past cancels in the ordering test. |
-| [61J](#from-a-wave-to-a-detector-record) | Screen whether a coherent wave memory can enforce the same ordering before detection. Identify the minimum number of independent temporal modes. | Next |
-| [61K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [61J](LocalExchange/coherent.md) | Can a receiver that stores wave amplitudes protect the same ordering? | With arbitrary incident waveforms a nonzero finite-rank response cannot enforce order for every positive delay in an interval. Two flashes can reverse the readings of receivers that agree on every isolated pulse. |
+| [61K](#from-a-wave-to-a-detector-record) | Screen the fastest protected detector with finite total sensitivity across temporal modes. Test whether the least mean lag can be attained exactly. | Next |
+| [61L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4447,7 +4448,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 61I.** One folded interval gives the sharp tail at any chosen deadline. A clocked reset can preserve comparisons within a gate.
 
-**Next assignment, 61J.** Screen whether a coherent wave memory can enforce the same ordering before detection. Identify the minimum number of independent temporal modes.
+**Decision 873, 31 December 2026.** [61J](LocalExchange/coherent.md) With arbitrary incident waveforms a nonzero finite-rank response cannot enforce order for every positive delay in an interval. Two flashes can reverse the readings of receivers that agree on every isolated pulse. The dimension is that of a quadratic response at one observation time. It need not count physical memory cells or independent outputs.
+
+**Simplicity check after 61J.** A shift of the earliest occupied time gives the rank obstruction. Two phase-controlled pulses test a specific pair of models.
+
+**Next assignment, 61K.** Screen the fastest protected detector with finite total sensitivity across temporal modes. Test whether the least mean lag can be attained exactly.
 
 ## Define what light could minimize
 
@@ -6396,6 +6401,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[61H · How fast can a receiver forget the pulse?](LocalExchange/memory.md)** With unknown extra lag up to D and filtered transmission w, a causal linear power response protecting every monotone decision has mean lag at least D√w/(1−w). A staircase attains it.
 
 **[61I · How much of a pulse survives the gate?](LocalExchange/remaining.md)** After 100 maximum-delay intervals at 98% throughput, the stationary response must retain at least 13.26% of its area. A common additive past cancels in the ordering test.
+
+**[61J · Two flashes that erase each other](LocalExchange/coherent.md)** With arbitrary incident waveforms a nonzero finite-rank response cannot enforce order for every positive delay in an interval. Two flashes can reverse the readings of receivers that agree on every isolated pulse.
 
 ## Decide what survives
 
