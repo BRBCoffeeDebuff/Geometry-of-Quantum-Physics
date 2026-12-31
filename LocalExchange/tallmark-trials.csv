@@ -1,0 +1,5 @@
+case,quiet,only_a,only_b,both,frequency
+one,1957,995,1005,43,0.01075
+two,1059,1198,1223,520,0.13
+coherent,1470,870,969,691,0.17275
+bit ceiling,755,1590,1593,62,0.0155
