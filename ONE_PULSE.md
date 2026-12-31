@@ -3209,6 +3209,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A hidden plan with blurry hints](OpticalStates/softlook.md) · A meter sharing future noise passes exact report calibration and can approach the ideal phase at bounded recording action for every fixed positive error. Reusing the blur matters.
 
+## 729. What a signed record predicts
+
+[What a signed record predicts](OpticalStates/signedhistory.md) · Bounded recording action forces a growing association between earlier heights and later signs beyond the earlier reports. One signed projection can reveal it.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

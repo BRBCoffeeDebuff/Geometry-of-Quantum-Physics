@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 58X.** Screen whether measuring a few products between the recorded past and later meter residuals can remove the need to assume that hidden noise is fresh. Compare with direct waveform measurement.
+**Current assignment — Note 58Y.** Screen the strongest predictor allowed by quantum path information and phase contrast if later probes use fresh devices. Test whether shared probe memory is needed for cheap exact recording at high contrast.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 58W](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 58X](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Does light move each time we learn where it is?](OpticalStates/what-the-probe-moves.md) An unpredictable phase check forces movement in a calibrated wave model. The time surface gives the cost of physically recording the estimate. [Replay Notes 58M–58T](OpticalStates/README.md#replay).
 
@@ -84,14 +84,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 58W |
+| Criterion | Assessment after 58X |
 |---|---|
-| Proof | [Derivation](OpticalStates/softlook-proof.md) and boundary of validity. |
-| Simplicity | The simple quantum instrument predicts perfect darkness. The imitation requires a hidden list and correlated analogue hints. |
-| Measurable distinction | [Tests](OpticalStates/softlook-check.md) and [results](OpticalStates/softlook-data.csv). |
+| Proof | [Derivation](OpticalStates/signedhistory-proof.md) and boundary of validity. |
+| Simplicity | The signed reading avoids additive noise power but needs an independent line measurement. |
+| Measurable distinction | [Tests](OpticalStates/signedhistory-check.md) and [results](OpticalStates/signedhistory-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The construction only meets the weaker calibration, and the signal recorder can use a preamble.
+**Current limit.** Zero mean without conditioning on the complete label sequence is insufficient.
 
 ## Progress
 
@@ -955,8 +955,9 @@
 | [58U](OpticalStates/softrecording.md) | How finely must a wave record what a meter learns? | A causal recorder with any fixed positive mean square tolerance can keep both action and energy bounded. The leading action depends on the smaller of bin count and inverse mean square error. |
 | [58V](OpticalStates/freshnoise.md) | Can a meter remember too much? | Two scores drawn across many delays force growing action with fresh probes. A shared list can reproduce every sign statistic at bounded recording cost and positive contrast. |
 | [58W](OpticalStates/softlook.md) | Can a hidden plan survive a more accurate phase test? | A meter sharing future noise passes exact report calibration and can approach the ideal phase at bounded recording action for every fixed positive error. Reusing the blur matters. |
-| [58X](#from-a-wave-to-a-detector-record) | Which independent observation could expose the hidden hints? | Next |
-| [58Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [58X](OpticalStates/signedhistory.md) | Does a recorded wave already know later answers? | Bounded recording action forces a growing association between earlier heights and later signs beyond the earlier reports. One signed projection can reveal it. |
+| [58Y](#from-a-wave-to-a-detector-record) | Can ordinary path information alone explain the predictive gain? | Next |
+| [58Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4097,7 +4098,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 58W.** The simple quantum instrument predicts perfect darkness. The imitation requires a hidden list and correlated analogue hints.
 
-**Next assignment, 58X.** Screen whether measuring a few products between the recorded past and later meter residuals can remove the need to assume that hidden noise is fresh. Compare with direct waveform measurement.
+**Eight hundred and ninth decision, 31 December 2026.** [58X](OpticalStates/signedhistory.md) relates a linear recording score to advance information and the full leading action bound.
+
+**Simplicity check after 58X.** The signed reading avoids additive noise power but needs an independent line measurement.
+
+**Next assignment, 58Y.** Screen the strongest predictor allowed by quantum path information and phase contrast if later probes use fresh devices. Test whether shared probe memory is needed for cheap exact recording at high contrast.
 
 ## Define what light could minimize
 
@@ -5918,6 +5923,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[58V · Noise with a memory](OpticalStates/freshnoise.md)** Two scores drawn across many delays force growing action with fresh probes. A shared list can reproduce every sign statistic at bounded recording cost and positive contrast.
 
 **[58W · A hidden plan with blurry hints](OpticalStates/softlook.md)** A meter sharing future noise passes exact report calibration and can approach the ideal phase at bounded recording action for every fixed positive error. Reusing the blur matters.
+
+**[58X · What a signed record predicts](OpticalStates/signedhistory.md)** Bounded recording action forces a growing association between earlier heights and later signs beyond the earlier reports. One signed projection can reveal it.
 
 ## Decide what survives
 

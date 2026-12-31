@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A hidden plan with blurry hints](OpticalStates/softlook.md) A meter sharing future noise passes exact report calibration and can approach the ideal phase at bounded recording action for every fixed positive error. Reusing the blur matters.
+**Current finding** · [What a signed record predicts](OpticalStates/signedhistory.md) Bounded recording action forces a growing association between earlier heights and later signs beyond the earlier reports. One signed projection can reveal it.
 
 [Does light move each time we learn where it is?](OpticalStates/what-the-probe-moves.md) An unpredictable phase check forces movement in a calibrated wave model. The time surface gives the cost of physically recording the estimate. [Replay Notes 58M–58T](OpticalStates/README.md#replay).
 
@@ -737,6 +737,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [58U · How finely must a wave record what a meter learns?](OpticalStates/softrecording.md) | A causal recorder with any fixed positive mean square tolerance can keep both action and energy bounded. The leading action depends on the smaller of bin count and inverse mean square error. |
 | [58V · Can a meter remember too much?](OpticalStates/freshnoise.md) | Two scores drawn across many delays force growing action with fresh probes. A shared list can reproduce every sign statistic at bounded recording cost and positive contrast. |
 | [58W · Can a hidden plan survive a more accurate phase test?](OpticalStates/softlook.md) | A meter sharing future noise passes exact report calibration and can approach the ideal phase at bounded recording action for every fixed positive error. Reusing the blur matters. |
+| [58X · Does a recorded wave already know later answers?](OpticalStates/signedhistory.md) | Bounded recording action forces a growing association between earlier heights and later signs beyond the earlier reports. One signed projection can reveal it. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
