@@ -8,6 +8,22 @@
 
 **A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 59Z](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
+### What a complete explanation still owes us
+
+| Link in the argument | What survived through 65C | What would advance the explanation |
+|---|---|---|
+| Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
+| Boundary and amount | [A surface of least squared slope](LocalExchange/what-one-delay-fixes.md) represents a continuous action. | Derive a universal spacing and show why the freedom to scale the wave cannot scale the amount per event. |
+| Wave and probabilities | [Phase balance](LocalExchange/fourphases.md) can force quadratic means. The [finite precision counterexample](LocalExchange/tinyripple.md) prevents assuming this from near balance alone. | Derive the physical balance and predict the probabilities of zero, one and multiple records with independently fixed couplings. |
+| Clock and energy | [Exact energy together with a translating clock](LocalExchange/paymentclock.md) excludes a sharp positive part of the measured action law under its stated assumptions. A [delay circuit](LocalExchange/dialdeadline.md) realizes the phase and time scores. | Separately meter energy during the same trials. Compare the single-frequency calibration with the interference on a pair of bands. |
+| Outcome and record | [Continuous routing](PhaseRouting/FollowUp/README.md) admits splits and [storage](LocalExchange/what-a-meter-saves.md) can imitate exclusive outcomes in restricted tests. | Show which detector changes, how the mark persists, what supplies its energy and what state the next probe sees. Account for every trigger. |
+
+**Decision after 65C.** Finish the mean waiting-time comparison, then return to the link between a measured energy and a particular mark. A better optical clock alone cannot close that gap. For the next energy comparison use the [two prepared bands](LocalExchange/paymentclock-protocol.md) and include the source, receiver, reference, stores and escaping wave. If the only evidence for the payment is the mixer port number, the result is a phase test. Treat the attempt to infer the payment from that label as unsuccessful.
+
+[Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
+
+### Reader guides and current results
+
 [Can the clock tell which turn it is on?](LocalExchange/what-a-clock-can-keep.md) Two sets of four dates predict an unseen interference pair. A deadline prices the longest path. An exact energy receipt would restrict the same clock. [Proofs and replay](LocalExchange/README.md).
 
 [Can the same flash tell us when and which color?](LocalExchange/what-a-clock-can-label.md) Three counts test whether a color belongs to the same time stamp. A four-arm comparison tests the shape of the beat. [Proofs and replay](LocalExchange/README.md).

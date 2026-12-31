@@ -3,6 +3,9 @@ from common import np,save,figure,finish,blue,orange,green,gray
 from scipy.sparse import coo_matrix,diags
 from scipy.sparse.linalg import expm_multiply
 from scipy.linalg import eigh_tridiagonal
+# SciPy 1.17 expm_multiply can estimate power norms via onenormest.
+# That estimator uses the legacy NumPy stream, separate from the probe.
+np.random.seed(621232)
 rng=np.random.default_rng(621232)
 def projector(v): return np.outer(v,v.conj())
 e,f=np.eye(2,dtype=complex)
