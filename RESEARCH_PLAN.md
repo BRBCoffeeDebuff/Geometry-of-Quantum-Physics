@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 65Q.** Screen how much phase can be recovered by controlling some copies when other fragments have left. Determine which full records distinguish coherent writing from irreversible erasure.
+**Current assignment — Note 65R.** Screen how paying for the two bits from a finite energy ladder changes the observable recovery. Separate access to a phase reference from access to the original supply.
 
 ## Current assessment
 
@@ -150,14 +150,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 65P |
+| Criterion | Assessment after 65Q |
 |---|---|
-| Proof | [65P](LocalExchange/separatereaders.md) When two readers are each right 80% of the time and disagree on 35% of launches, the best separate phase answer is 80% correct. Perfect records exclude a second perfectly recorded nonparallel axis. |
-| Simplicity | Two adjacent vote magnitudes and a vector length suffice for the exact tradeoff at any number of readers and any angle. |
-| Measurable distinction | [Design](LocalExchange/separatereaders-protocol.md) and [simulations](LocalExchange/separatereaders-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [65Q](LocalExchange/hiddenphase.md) Identical path states for every displayed string can hide optimal single-memory contrasts from .60 to .80. Full coherent reversal succeeds in the closed model even when neither bit alone helps. |
+| Simplicity | Four unobserved phases reduce to one phase around a square. A fixed rotation exposes it. |
+| Measurable distinction | [Design](LocalExchange/hiddenphase-protocol.md) and [simulations](LocalExchange/hiddenphase-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The selected axis is defined by calibrated preparations. Shared mistakes, reversible copying and externally charged records are all possible.
+**Current limit.** An escaping duplicate defeats even the joint reversal. These tests cannot distinguish inaccessible tags from intrinsic loss of coherence.
 
 ## Progress
 
@@ -1196,8 +1196,9 @@
 | [65N](LocalExchange/otherpulse.md) | Can one fast probe fix the response to a different wave? | Equality on one growing probe fixes the separate group waveforms up to constant directions. At near equality a sum of squares bounds the error on a different probe. |
 | [65O](LocalExchange/whichbasis.md) | Can a fastest response select a physical exit basis? | Only a constant causal column attains the timing ceiling in every basis. Positivity and rank of a symmetrized matrix decide whether even the lowest analyzer ceiling can be reached. |
 | [65P](LocalExchange/separatereaders.md) | Which exit basis do imperfect copies pick out? | When two readers are each right 80% of the time and disagree on 35% of launches, the best separate phase answer is 80% correct. Perfect records exclude a second perfectly recorded nonparallel axis. |
-| [65Q](#from-a-wave-to-a-detector-record) | Screen how much phase can be recovered by controlling some copies when other fragments have left. Determine which full records distinguish coherent writing from irreversible erasure. | Next |
-| [65R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [65Q](LocalExchange/hiddenphase.md) | Can full agreement on the written records conceal a different recovery? | Identical path states for every displayed string can hide optimal single-memory contrasts from .60 to .80. Full coherent reversal succeeds in the closed model even when neither bit alone helps. |
+| [65R](#from-a-wave-to-a-detector-record) | Screen how paying for the two bits from a finite energy ladder changes the observable recovery. Separate access to a phase reference from access to the original supply. | Next |
+| [65S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5063,7 +5064,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 65P.** Two adjacent vote magnitudes and a vector length suffice for the exact tradeoff at any number of readers and any angle.
 
-**Next assignment, 65Q.** Screen how much phase can be recovered by controlling some copies when other fragments have left. Determine which full records distinguish coherent writing from irreversible erasure.
+**Decision 984, 31 December 2026.** [65Q](LocalExchange/hiddenphase.md) Identical path states for every displayed string can hide optimal single-memory contrasts from .60 to .80. Full coherent reversal succeeds in the closed model even when neither bit alone helps. An escaping duplicate defeats even the joint reversal. These tests cannot distinguish inaccessible tags from intrinsic loss of coherence.
+
+**Simplicity check after 65Q.** Four unobserved phases reduce to one phase around a square. A fixed rotation exposes it.
+
+**Next assignment, 65R.** Screen how paying for the two bits from a finite energy ladder changes the observable recovery. Separate access to a phase reference from access to the original supply.
 
 ## Define what light could minimize
 
@@ -7234,6 +7239,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[65O · The fastest rule fails under a change of analyzer](LocalExchange/whichbasis.md)** Only a constant causal column attains the timing ceiling in every basis. Positivity and rank of a symmetrized matrix decide whether even the lowest analyzer ceiling can be reached.
 
 **[65P · How often do two copies disagree?](LocalExchange/separatereaders.md)** When two readers are each right 80% of the time and disagree on 35% of launches, the best separate phase answer is 80% correct. Perfect records exclude a second perfectly recorded nonparallel axis.
+
+**[65Q · One invisible phase changes which records can be undone](LocalExchange/hiddenphase.md)** Identical path states for every displayed string can hide optimal single-memory contrasts from .60 to .80. Full coherent reversal succeeds in the closed model even when neither bit alone helps.
 
 ## Decide what survives
 
