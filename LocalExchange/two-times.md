@@ -23,7 +23,7 @@ $$
 D_\tau=2\mathbb E\sin^2((X-X')\tau/(2\hbar))
 \ge 4 K^2\sin^2 s/W^2.
 $$
-This is the [61Z chord argument](half-turn.md#the-exact-ambiguity-from-visibility-alone) applied directly to survival. Above half a turn across the band, its second estimate can improve the upper endpoint to $W^2(1+\sqrt{1-D_\tau})/[4(1-\cos s)]$ when $\sqrt{1-D_\tau}<-\cos s$. For a receiver with known individual energies, use the directly measured moments and propagate their joint uncertainties. These are necessary inequalities, not a complete characterization of joint readings for fixed times.
+This is the [61Z chord argument](half-turn.md#the-exact-ambiguity-from-visibility-alone) applied directly to survival. Above half a turn across the band, its second estimate can improve the upper endpoint to $W^2(1+\sqrt{1-D_\tau})/[4(1-\cos s)]$ when $\sqrt{1-D_\tau}<-\cos s$. For a receiver with known individual energies, use the directly measured moments and propagate their joint uncertainties. These necessary inequalities leave open which joint readings are attainable at fixed times.
 
 ### A binary high-band test
 

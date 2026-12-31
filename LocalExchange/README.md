@@ -4,9 +4,13 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · What would make a meter pay the same amount each time?](what-one-payment-needs.md)**
+**[New guide · What can we learn from the part of a wave that leaves?](what-leaves-the-source.md)**
 
-Notes 61S–61Z compare receivers that match in mean and differ on individual transfers. The new guide explains when the boundary cost resolves the ambiguity and what a separate phase reference can see.
+Notes 62A–62H test thermal preparations, count energy changes on unsuccessful trials and derive one-time and two-time bounds that allow arbitrary receiver size.
+
+**[Previous guide · What would make a meter pay the same amount each time?](what-one-payment-needs.md)**
+
+Notes 61S–61Z compare receivers that match in mean and differ on individual transfers. That guide explains when the boundary cost resolves the ambiguity and what a separate phase reference can see.
 
 **[Previous guide · How many states can hide behind one mark?](what-one-mark-hides.md)**
 

@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [When one reading is enough](LocalExchange/ceiling.md) A band starting 0.8 occupied widths above the initial mean can receive at most 36% of launches. The additional early measurement tightens this binary test only below an explicit crossover. [Limits and next step](LocalExchange/README.md#research-record)
 
+[What can we learn from the part of a wave that leaves?](LocalExchange/what-leaves-the-source.md) A quarter turn and a later energy reading test a receiver of unknown size. A simpler geometric check shows when the first reading is unnecessary. [Proofs, controls and replay](LocalExchange/README.md).
+
 [What would make a meter pay the same amount each time?](LocalExchange/what-one-payment-needs.md) Minimizing the crossing at fixed capacity can force the energy to repeat. A phase test shows how to look for a spread even when the light returns perfectly. [Proofs, controls and replay](LocalExchange/README.md).
 
 [How many states can hide behind one mark?](LocalExchange/what-one-mark-hides.md) Three pairs of time slots and three phases test how much a single counter reading can conceal. The proof explains why eight preparations can miss it. [Proofs, controls and replay](LocalExchange/README.md).
