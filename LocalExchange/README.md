@@ -8,9 +8,9 @@ Notes 60A–60G start from an empty receiver and a calibrated maximum step. Note
 
 **[Short guide · Does the quickest wave always pay the same amount?](what-a-contact-fixes.md)**
 
-[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md)
+[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md)
 
-**Next assignment 60W** · Screen whether a simpler boundary description of the measurement can retain the occupation inference without assuming the full quantum source and detector model.
+**Next assignment 60X** · Screen whether any finite, independently calibrated attenuation test can defeat all monotone intensity responses for the same boundary fields, or construct a family that survives it.
 
 ## Replay
 
@@ -21,7 +21,7 @@ python3 -m pip install -r LocalExchange/requirements.txt
 python3 -B LocalExchange/verify.py
 ~~~
 
-The [checker](verify.py) copies the programs into temporary storage and compares 46 tables and 22 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
+The [checker](verify.py) copies the programs into temporary storage and compares 48 tables and 23 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
 
 Each note gives its own design and prior search, code, data, controls, tolerances and decision. The scripts share only the output conventions in [common.py](common.py). Time evolutions use the stated inverse angular frequency. In the later studies the meter reading is calibrated independently from the time generator. Grid points are deterministic. The hypotheses concern unitary models and assume the Born readout. Statistical rules below are alternative, individually specified experiments. Choose the test before collecting data. If running several for a single claim, divide the desired family error by the number of tests and recalculate the stated sample sizes. Include missing records in the worst direction. Calibration failures require a separate error allocation.
 
@@ -246,3 +246,13 @@ Twelve settings and two binary counters suffice. The chance of a local double cl
 [Source 067faa32](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/067faa32f38551f24799e518d5b8b710618128e5) · [Protocol 0dabce7e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/0dabce7ec7ab5754ee3667c74a46dda257f135eb) · [Prior work and test design](two-counters-protocol.md) · [Program](two-counters.py) · [Data](two-counters-data.csv) · [Checks](two-counters-tests.csv) · [Replay](README.md#replay)
 
 Next step at this checkpoint — Screen whether a simpler boundary description of the measurement can retain the occupation inference without assuming the full quantum source and detector model.
+
+### [60W · How a classical field can imitate the whole table](response.md)
+
+Could a classical boundary field pass the two-counter test? Monotone detectors with nonincreasing probability per intensity obey a classical three-axis bound. A steep response matches every cell of the twelve-setting benchmark. Half power separates this specific fit.
+
+The proof uses two three-component Stokes vectors and a sorting inequality. The detector response assumption does essential work. A single attenuation comparison excludes one fitted law. It leaves other steep responses open and supplies no quantum of action.
+
+[Source 63cd2a3c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/63cd2a3cd87562a2b37ae5516a180018fae23658) · [Protocol 38dbd478](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/38dbd478fe43f38d23004a00326c47772616bc34) · [Prior work and test design](response-protocol.md) · [Program](response.py) · [Data](response-data.csv) · [Controls](response-tests.csv) · [Replay](README.md#replay)
+
+Next step at this checkpoint — Screen whether any finite, independently calibrated attenuation test can defeat all monotone intensity responses for the same boundary fields, or construct a family that survives it.
