@@ -1,0 +1,4 @@
+case,correct,observed,ceiling,reject
+filter,2776,0.1388,0.1709889398317,0
+independent,20000,1,0.1709889398317,1
+blind,2479,0.12395,0.1709889398317,0

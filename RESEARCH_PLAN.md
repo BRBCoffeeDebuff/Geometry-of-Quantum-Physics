@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 64X.** Screen finite delay discrimination with an energy side record. Bound the chance of guessing the launch without assuming the receiver is a covariant clock.
+**Current assignment — Note 64Y.** Screen approximate energy measurements and time discrimination. Bound success using a finite response calibration without assuming diagonal effects.
 
 ## Current assessment
 
@@ -128,14 +128,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 64W |
+| Criterion | Assessment after 64X |
 |---|---|
-| Proof | [64W](LocalExchange/paymentclock.md) A time marginal that follows every delay can coexist with a diagonal energy record exactly when its conditional laws have one common dominating measure. This excludes any sharp positive component of the recorded action. |
-| Simplicity | The overlap of two energy histograms limits a timing beat. A single filter bank realizes all the pair bounds. |
-| Measurable distinction | [Design](LocalExchange/paymentclock-protocol.md) and [simulations](LocalExchange/paymentclock-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [64X](LocalExchange/guessdate.md) With eight orthogonal dates and 64 calibrated uniform energy bins, the probability of a correct date is at most .17099 even for an arbitrary time decoder. |
+| Simplicity | Only the number of frequency candidates per reading and their RMS error enter the angular bound. |
+| Measurable distinction | [Design](LocalExchange/guessdate-protocol.md) and [simulations](LocalExchange/guessdate-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The no-go result concerns exact records and normalized quadratic probabilities. It does not exclude a fixed action hidden from the readout.
+**Current limit.** The result requires the calibrated diagonal label law. The eight date histograms cannot verify it.
 
 ## Progress
 
@@ -1155,8 +1155,9 @@
 | [64U](LocalExchange/halfclock.md) | How much can the time window hide if every phase is tested? | At 1% color error all the partial inequalities permit .589504 in one half-beat. An explicit clock reaches it and fails full balance. |
 | [64V](LocalExchange/clockloop.md) | Can one randomized mixer comparison expose every departure from a sinusoidal clock? | A weighted difference of two clock histograms gives exactly the part beyond a constant and one beat. The tagged comparison then bounds the bright half. |
 | [64W](LocalExchange/paymentclock.md) | Can a clock report both the time and a sharp payment? | A time marginal that follows every delay can coexist with a diagonal energy record exactly when its conditional laws have one common dominating measure. This excludes any sharp positive component of the recorded action. |
-| [64X](#from-a-wave-to-a-detector-record) | Screen finite delay discrimination with an energy side record. Bound the chance of guessing the launch without assuming the receiver is a covariant clock. | Next |
-| [64Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [64X](LocalExchange/guessdate.md) | How many dates can a detector tell apart while reporting energy? | With eight orthogonal dates and 64 calibrated uniform energy bins, the probability of a correct date is at most .17099 even for an arbitrary time decoder. |
+| [64Y](#from-a-wave-to-a-detector-record) | Screen approximate energy measurements and time discrimination. Bound success using a finite response calibration without assuming diagonal effects. | Next |
+| [64Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4943,7 +4944,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 64W.** The overlap of two energy histograms limits a timing beat. A single filter bank realizes all the pair bounds.
 
-**Next assignment, 64X.** Screen finite delay discrimination with an energy side record. Bound the chance of guessing the launch without assuming the receiver is a covariant clock.
+**Decision 965, 31 December 2026.** [64X](LocalExchange/guessdate.md) With eight orthogonal dates and 64 calibrated uniform energy bins, the probability of a correct date is at most .17099 even for an arbitrary time decoder. The result requires the calibrated diagonal label law. The eight date histograms cannot verify it.
+
+**Simplicity check after 64X.** Only the number of frequency candidates per reading and their RMS error enter the angular bound.
+
+**Next assignment, 64Y.** Screen approximate energy measurements and time discrimination. Bound success using a finite response calibration without assuming diagonal effects.
 
 ## Define what light could minimize
 
@@ -7076,6 +7081,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[64V · What a randomized four-arm comparison can see](LocalExchange/clockloop.md)** A weighted difference of two clock histograms gives exactly the part beyond a constant and one beat. The tagged comparison then bounds the bright half.
 
 **[64W · Which energy readings can share a clock?](LocalExchange/paymentclock.md)** A time marginal that follows every delay can coexist with a diagonal energy record exactly when its conditional laws have one common dominating measure. This excludes any sharp positive component of the recorded action.
+
+**[64X · How much timing is left after an energy reading?](LocalExchange/guessdate.md)** With eight orthogonal dates and 64 calibrated uniform energy bins, the probability of a correct date is at most .17099 even for an arbitrary time decoder.
 
 ## Decide what survives
 
