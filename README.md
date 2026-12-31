@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Two trips through the sorter](OpticalStates/returnmodes.md) Six ordinary shapes pass the trace tests and give all six whole pairs. A two-round return bounds the imitation rate sharply even without a mode count.
+**Current finding** · [Six delays and a frequency floor](OpticalStates/sixdelays.md) A stationary sorter cannot use the delays. A clocked one capped at half per port needs 5/12 cycle per step above the edge. Removing the cap permits 1/4.
 
 [What can four meters settle?](OpticalStates/what-four-meters-settle.md) A binary pattern can fix all pair probabilities under strict conditions. A delayed control pulse tests the required sensitivity. [Replay Notes 57Y–58D](OpticalStates/README.md#replay).
 
@@ -716,6 +716,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [58D · Can a noisy reader keep double events dark while reproducing the correct pair rates?](OpticalStates/noisyangle.md) | On the two-meter rotation circle, a fixed reader can correct uniform jitter with up to about 13.4% fully random angles. A Gaussian with the same contrast can fail. Such a reader with common positive support cannot implement every aligned setting. |
 | [58E · Can a cost for sharing one instant select whole deposits?](OpticalStates/sameinstant.md) | The best two low meters still collect 0.42265 together at total two. Zero contact also allows a repeated port with probability one sixth. |
 | [58F · Can unresolved modes imitate whole pairs?](OpticalStates/returnmodes.md) | Six ordinary shapes pass the trace tests and give all six whole pairs. A two-round return bounds the imitation rate sharply even without a mode count. |
+| [58G · Can a time shift alone encode six whole pairs?](OpticalStates/sixdelays.md) | A stationary sorter cannot use the delays. A clocked one capped at half per port needs 5/12 cycle per step above the edge. Removing the cap permits 1/4. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

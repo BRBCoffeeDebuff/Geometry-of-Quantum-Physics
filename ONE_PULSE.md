@@ -3141,6 +3141,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Two trips through the sorter](OpticalStates/returnmodes.md) · Six ordinary shapes pass the trace tests and give all six whole pairs. A two-round return bounds the imitation rate sharply even without a mode count.
 
+## 712. Six delays and a frequency floor
+
+[Six delays and a frequency floor](OpticalStates/sixdelays.md) · A stationary sorter cannot use the delays. A clocked one capped at half per port needs 5/12 cycle per step above the edge. Removing the cap permits 1/4.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
