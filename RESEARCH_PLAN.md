@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 70F.** Screen a replacement for finite rank by a finite range of frequencies in the measured matches. Test a continuum of modes and check which spacetime symmetries follow.
+**Current assignment — Note 70G.** Screen how much spatial isotropy of the squared match fixes about the underlying distribution of wave vectors.
 
 ## Current assessment
 
@@ -186,14 +186,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 70E |
+| Criterion | Assessment after 70F |
 |---|---|
-| Proof | [70E](LocalExchange/onehistory.md) Exact stationary matches to one finite spanning reference force every continuous pure probe in its span to follow the same generator. Frequency gaps may repeat. |
-| Simplicity | Continuity resolves the dynamical question even when the state itself has several possible reconstructions. |
-| Measurable distinction | [Design](LocalExchange/onehistory-protocol.md) and [simulations](LocalExchange/onehistory-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [70F](LocalExchange/bandtime.md) Controlled spectral tails suffice for a projective translation law. Compact support of the match spectrum forces bounded commuting generators on the orbit span. |
+| Simplicity | A condition on the measured spectrum replaces a bound on hidden dimension. |
+| Measurable distinction | [Design](LocalExchange/bandtime-protocol.md) and [simulations](LocalExchange/bandtime-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A weak or omitted mode, mixed preparation or jump can defeat the inference.
+**Current limit.** A Gaussian displacement plane can retain a square phase. No light dispersion law follows from stationarity alone.
 
 ## Progress
 
@@ -1351,8 +1351,9 @@
 | [70C](LocalExchange/clocklift.md) | Can a time-independent wave equation follow from distances along one history? | Exact stationarity of finite-rank pure-state matches implies one fixed frequency generator on a history. Stationarity alone fails for an oscillator with infinitely many levels. |
 | [70D](LocalExchange/sharedtime.md) | Can every distance look stationary without one common law of time? | Three histories in three modes can pass every two-time pair check yet have no common generator. One phase rate per independent cycle completes the exact comparison. |
 | [70E](LocalExchange/onehistory.md) | Can one moving reference impose the same clock on every preparation? | Exact stationary matches to one finite spanning reference force every continuous pure probe in its span to follow the same generator. Frequency gaps may repeat. |
-| [70F](#from-a-wave-to-a-detector-record) | Screen a replacement for finite rank by a finite range of frequencies in the measured matches. Test a continuum of modes and check which spacetime symmetries follow. | Next |
-| [70G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [70F](LocalExchange/bandtime.md) | Can a continuous range of frequencies still force a common shift law? | Controlled spectral tails suffice for a projective translation law. Compact support of the match spectrum forces bounded commuting generators on the orbit span. |
+| [70G](#from-a-wave-to-a-detector-record) | Screen how much spatial isotropy of the squared match fixes about the underlying distribution of wave vectors. | Next |
+| [70H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5711,7 +5712,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 70E.** Continuity resolves the dynamical question even when the state itself has several possible reconstructions.
 
-**Next assignment, 70F.** Screen a replacement for finite rank by a finite range of frequencies in the measured matches. Test a continuum of modes and check which spacetime symmetries follow.
+**Decision 1103, 31 December 2026.** [70F](LocalExchange/bandtime.md) Controlled spectral tails suffice for a projective translation law. Compact support of the match spectrum forces bounded commuting generators on the orbit span. A Gaussian displacement plane can retain a square phase. No light dispersion law follows from stationarity alone.
+
+**Simplicity check after 70F.** A condition on the measured spectrum replaces a bound on hidden dimension.
+
+**Next assignment, 70G.** Screen how much spatial isotropy of the squared match fixes about the underlying distribution of wave vectors.
 
 ## Define what light could minimize
 
@@ -8120,6 +8125,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[70D · Can three steady clocks disagree?](LocalExchange/sharedtime.md)** Three histories in three modes can pass every two-time pair check yet have no common generator. One phase rate per independent cycle completes the exact comparison.
 
 **[70E · One moving reference can impose a common clock](LocalExchange/onehistory.md)** Exact stationary matches to one finite spanning reference force every continuous pure probe in its span to follow the same generator. Frequency gaps may repeat.
+
+**[70F · A clock with a continuum of frequencies](LocalExchange/bandtime.md)** Controlled spectral tails suffice for a projective translation law. Compact support of the match spectrum forces bounded commuting generators on the orbit span.
 
 ## Decide what survives
 
