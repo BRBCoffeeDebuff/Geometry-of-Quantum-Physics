@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [The globe at low contrast](OpticalStates/blurredglobe.md) At the least information needed for all binary directions of contrast γ, the sharp visibility for every finite qubit analyzer is γ√3/2. One fixed trine at γ requires strictly more information, for every positive γ.
 
+[How far can one classical globe explain a qubit?](OpticalStates/what-the-globe-keeps.md) A point on a globe answers every binary question. Three lamps set the sharp contrast limit for arbitrary finite analyzers. [Replay Notes 57H–57P](OpticalStates/README.md#replay).
+
 [Can we record a light pulse before choosing what to cancel?](OpticalStates/what-darkness-costs.md) Two late choices test a common classical record. A random interval fits every ideal cancellation and shows how its geometry differs from the wave’s. [Replay Notes 56Y–57G](OpticalStates/README.md#replay).
 
 [Can a surface tell a detector how many marks to make?](OpticalStates/what-the-sheet-knows.md) A minimum over time histories helps explain a wave. Its noisy surface misses a two-count test. Matching the histogram needs a further rule for writing information. [Replay Notes 56O–56X](OpticalStates/README.md#replay).
