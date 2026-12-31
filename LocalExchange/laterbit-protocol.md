@@ -15,6 +15,10 @@ Use the exact [65V](restingbit.md) table with $q=.5,e=.125,z=5/64,w=1/32$. Hold 
 
 Use 100,000 independent launches per delay and seed 65025. Check the **lower** limit on endpoint differences with a linear inequality fixed from the design before sampling. Include invalid attempts and total adverse bias .01. Compare a standard reversible relaxation model, the two-state special case and an actively restored memory. No fit at the held-out time.
 
+## Fixed score before sampling
+
+Let $g(x)=1+x+\cdots+x^{11}$, $u=1/8$, $\beta=g'(u)$ and $\alpha=g(u)-(1+u)\beta$. Measure endpoint change indicators on independent blocks for waits $1,2,12$ and reject when $\alpha\widehat D_1+\beta\widehat D_2-\widehat D_{12}>.035$. Score invalid attempts against rejection, retaining all triggers. The bound is a tangent to the later prediction and remains a test of the model without assuming the exact early table.
+
 ## Search log
 
 ~~~text
