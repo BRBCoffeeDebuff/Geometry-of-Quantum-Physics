@@ -2977,6 +2977,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One strength for every frequency](OpticalStates/sheetstrength.md) · Disjoint temporal comparisons in an infinitesimal layer fix relative noise on a cycle. In continuous time one finite sharp average also excludes local derivative noise.
 
+## 671. The cost of hiding more light
+
+[The cost of hiding more light](OpticalStates/extralight.md) · The harmonic interior adds no information to the observed edge. Two opposite weak pulses separate the best classical sheet reader from a standard photon counter. A linear hidden signal has a sharp cost for matching the full response.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
