@@ -1,5 +1,7 @@
 # One pulse, two possible times, one detector record
 
+[Can a detector save yesterday’s light?](LocalExchange/what-a-meter-saves.md) Two analyzer angles test whether a continuous wave can supply the observed energy even when receivers save some for later. Separate comparisons test one amount and one destination. [Proofs and replay](LocalExchange/README.md).
+
 [Can the wave itself pay for each count?](LocalExchange/what-the-wave-can-pay.md) Two settings bound the energy a continuous wave must supply even when receivers waste energy. A separate comparison tests whether every mark carries the same action. [Proofs and replay](LocalExchange/README.md).
 
 [What can one delay tell us about a quantum of light?](LocalExchange/what-one-delay-fixes.md) A single interferometer can select the form of wave action. A common frequency bias can still pass every sum comparison. A timing bound tests a literal interpretation of the harmonic surface. [Proofs and replay](LocalExchange/README.md).

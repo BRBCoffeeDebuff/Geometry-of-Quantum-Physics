@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · Can the wave itself pay for each count?](what-the-wave-can-pay.md)**
+**[New guide · Can a detector save yesterday’s light?](what-a-meter-saves.md)**
+
+Notes 64I–64N test where the energy comes from and how much a meter can hide by holding it across launches. [Two-angle comparison](twotilts.md) · [Independent arithmetic](checks/tilt_bound.py) · [Two-color lower test](twobatches.md)
+
+**[Previous guide · Can the wave itself pay for each count?](what-the-wave-can-pay.md)**
 
 Notes 63Z–64H connect the one-delay action to count distributions, test the amount of action in a recorded event and bound what the arriving wave can pay. [Two-setting experiment](minpower.md) · [Independent check](checks/energy_bound.py)
 
@@ -55,6 +59,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 64O** · Return to the geometry of time. Screen whether an energy-resolving version of the single-delay count law can also assign arrival times with phase interference. Test the smallest pair of frequency bands and quantify the effect of finite energy resolution.
 
 ## Replay
+
+**31 December 2026 check through 64N.** From the [64H guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/42c8820f02a6e19cd5f16e0bd6b5ae22885b73c3) through the [two-group test](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/cba0ac0d3fd6a738811d401e2a5ca4e74efa9d89), six programs added 19 tables and six figures. The isolated replay reproduced all 356 tables and 118 figures byte for byte. Run **python3 -B LocalExchange/checks/tilt_bound.py** for the exact photon crossing count and **python3 -B LocalExchange/checks/switch_power.py** for the four-meter design's power. Both passed separately. [What a detector can save](what-a-meter-saves.md) explains the role of limited storage and the need to meter other power. No experiment has been run.
 
 **31 December 2026 check through 64H.** From the [63Y guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/391e962495414f67cb037f8469e8cfeba8904ff3) through [64H](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a591917a94c3a06a21929404257e7a938fb47c04), nine programs added 29 tables and nine figures. The isolated replay reproduced all 337 tables and 112 figures byte for byte. Run **python3 -B LocalExchange/checks/price_triangle.py** and **python3 -B LocalExchange/checks/energy_bound.py** separately for rational checks of the three-payment impostor and the two-setting energy comparison. The [reader guide](what-the-wave-can-pay.md) compares counts, independent energy records and passive delivery. No measured data were used.
 
@@ -1253,7 +1259,7 @@ Next step at this checkpoint — Screen a deterministic lower test from the same
 
 ### [64N · When one meter can rule out a common action](twobatches.md)
 
-Can one meter disprove a common action without any switch? One meter and 28 launches suffice to reject a particular 30% variation from a constant action under tight energy budgets. In the earlier simulation, summing two meters hid the same variation.
+Can one meter disprove a common action without any switch? If action differs by 30% in the proposed example, 28 launches at one meter suffice to rule out a constant under tight energy budgets. In the earlier simulation, summing two meters hid the same variation.
 
 Keeping like colors together makes the difference exceed what one meter can save. An interval calculation gives the exact two-group threshold. The guarantee assumes specified capacities, true energy readings and small absolute errors. Equal group averages can conceal variation within each group.
 

@@ -8,6 +8,8 @@
 
 **A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 59Z](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
+[Can a detector save yesterday’s light?](LocalExchange/what-a-meter-saves.md) Two analyzer angles test whether a continuous wave can supply the observed energy even when receivers save some for later. Separate comparisons test one amount and one destination. [Proofs and replay](LocalExchange/README.md).
+
 [Can the wave itself pay for each count?](LocalExchange/what-the-wave-can-pay.md) Two settings bound the energy a continuous wave must supply even when receivers waste energy. A separate comparison tests whether every mark carries the same action. [Proofs and replay](LocalExchange/README.md).
 
 [What can one delay tell us about a quantum of light?](LocalExchange/what-one-delay-fixes.md) A single interferometer can select the form of wave action. A common frequency bias can still pass every sum comparison. A timing bound tests a literal interpretation of the harmonic surface. [Proofs and replay](LocalExchange/README.md).
@@ -126,7 +128,7 @@
 
 | Criterion | Assessment after 64N |
 |---|---|
-| Proof | [64N](LocalExchange/twobatches.md) One meter and 28 launches suffice to reject a particular 30% variation from a constant action under tight energy budgets. In the earlier simulation, summing two meters hid the same variation. |
+| Proof | [64N](LocalExchange/twobatches.md) If action differs by 30% in the proposed example, 28 launches at one meter suffice to rule out a constant under tight energy budgets. In the earlier simulation, summing two meters hid the same variation. |
 | Simplicity | Keeping like colors together makes the difference exceed what one meter can save. An interval calculation gives the exact two-group threshold. |
 | Measurable distinction | [Design](LocalExchange/twobatches-protocol.md) and [simulations](LocalExchange/twobatches-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
@@ -1141,7 +1143,7 @@
 | [64K](LocalExchange/twotilts.md) | Can just two analyzer angles replace four meters? | A two-angle test bounds the probability of an energy excursion by 4.45% for an adaptive continuous wave with limited stores. An ideal horizontal photon gives 32.71%. |
 | [64L](LocalExchange/twoerrors.md) | Can delayed readouts bound both variation in amount and actual division? | Two random physical switches bound how much the total varied and how strongly it divided between two paths, even behind four finite stores. A leaked switch spoils the inference. |
 | [64M](LocalExchange/oneslope.md) | Can the same run estimate and check one action without prescribing its value? | One random switch tests variation in energy per angular frequency around an unknown common value. The ideal two-color simulation limits relative spread to 4.913%. |
-| [64N](LocalExchange/twobatches.md) | Can one meter disprove a common action without any switch? | One meter and 28 launches suffice to reject a particular 30% variation from a constant action under tight energy budgets. In the earlier simulation, summing two meters hid the same variation. |
+| [64N](LocalExchange/twobatches.md) | Can one meter disprove a common action without any switch? | If action differs by 30% in the proposed example, 28 launches at one meter suffice to rule out a constant under tight energy budgets. In the earlier simulation, summing two meters hid the same variation. |
 | [64O](#from-a-wave-to-a-detector-record) | Return to the geometry of time. Screen whether an energy-resolving version of the single-delay count law can also assign arrival times with phase interference. Test the smallest pair of frequency bands and quantify the effect of finite energy resolution. | Next |
 | [64P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
@@ -1236,6 +1238,7 @@ This is the project's “time space” hypothesis. Its strongest form says the g
 | **What survives without a launch clock?** | [63J–63Q](LocalExchange/what-sliding-loses.md) show what relative arrivals recover. Two waveform changes of equal minimum distance and power have different observable consequences. | Test the probability weights on alternative routes of the same total frequency. Identify where the detection law enters. |
 | **What can one empty input explain?** | [63R–63Y](LocalExchange/what-one-delay-fixes.md) derive an invariant wave action from one delay and find a residual frequency preference. A literal harmonic slice faces a causal limit. | Test whether count statistics through that same device resolve elementary deposits. Compare simultaneous groups and allow for losses and hidden receiver states. |
 | **Can the wave itself supply the receipt?** | [63Z–64H](LocalExchange/what-the-wave-can-pay.md) classify grouped records and give an extremal test of a common payment. Two settings put a lower bound on a continuous wave's energy even with arbitrary port losses. | Include a local store with memory between trials, independent recharge and external work. Keep the distinction between an optical energy measurement and an amplified trigger. |
+| **What changes when a detector saves energy?** | [64I–64N](LocalExchange/what-a-meter-saves.md) allow finite stores. A two-angle comparison tests continuous delivery. Two physical switches check the amount and division separately. | Can a single event report precise energy and a time sensitive to phase? Compare two frequency bands, a finite clock and an explicit joint measurement. |
 | **Possible common explanation** | The same rule for composing adjacent regions predicts a phase, a causal response, a probability and a unit of action. | Write the map in both directions, identify what gets discarded, and exhibit a held-out test. Count all assumptions about the Hilbert space, probability, calibration, state, boundary clock, geometry and constants. Retire any claimed derivation that puts the answer into the encoding. |
 
 **Update after 44Z.** A prescribed waveform on a boundary and a table of chances require different data. [Minimizing the surface cost directly on the chances](OpticalStates/freerim.md) fails at 60°. Conversely, the [comb reconstruction](OpticalStates/teeth-proof.md) can determine every power while losing phase and timing information. Preserve a phase-sensitive comparison in any proposed physical encoding. [Distance and delay](OpticalStates/distance-and-delay.md) gives the worked examples.
@@ -4888,7 +4891,7 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 64M.** An updated ratio uses earlier pulses for calibration. The weighted variance identity permits a test of the same run.
 
-**Decision 955, 31 December 2026.** [64N](LocalExchange/twobatches.md) One meter and 28 launches suffice to reject a particular 30% variation from a constant action under tight energy budgets. In the earlier simulation, summing two meters hid the same variation. The guarantee assumes specified capacities, true energy readings and small absolute errors. Equal group averages can conceal variation within each group.
+**Decision 955, 31 December 2026.** [64N](LocalExchange/twobatches.md) If action differs by 30% in the proposed example, 28 launches at one meter suffice to rule out a constant under tight energy budgets. In the earlier simulation, summing two meters hid the same variation. The guarantee assumes specified capacities, true energy readings and small absolute errors. Equal group averages can conceal variation within each group.
 
 **Simplicity check after 64N.** Keeping like colors together makes the difference exceed what one meter can save. An interval calculation gives the exact two-group threshold.
 
@@ -7006,7 +7009,7 @@ Recover ray optics, classical field transport and detector behavior in their app
 
 **[64M · Can we check one action without supplying its value?](LocalExchange/oneslope.md)** One random switch tests variation in energy per angular frequency around an unknown common value. The ideal two-color simulation limits relative spread to 4.913%.
 
-**[64N · When one meter can rule out a common action](LocalExchange/twobatches.md)** One meter and 28 launches suffice to reject a particular 30% variation from a constant action under tight energy budgets. In the earlier simulation, summing two meters hid the same variation.
+**[64N · When one meter can rule out a common action](LocalExchange/twobatches.md)** If action differs by 30% in the proposed example, 28 launches at one meter suffice to rule out a constant under tight energy budgets. In the earlier simulation, summing two meters hid the same variation.
 
 ## Decide what survives
 

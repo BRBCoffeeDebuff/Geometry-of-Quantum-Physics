@@ -14,7 +14,7 @@ Two cautions matter. A ratio that stays steady within one run can change between
 
 Each gate $j$ has known positive angular frequency $w_j$, true finite nonnegative energy $T_j$ committed before the fresh fair switch sign $s_j$, and action $J_j=T_j/w_j$. This scalar denotes action per prepared pulse. The quarter-turn of a wave is a different operation. Frequencies and energies below use fixed, independently calibrated units. For finite bandwidth an energy divided by carrier frequency is only an approximation to spectral action. We need narrow modes with independent error accounting.
 
-Let $W_k=\sum_{j\le k}w_j$, and $m_k=\sum_{j\le k}T_j/W_k$, with the denominator outside the sum. Seek the relative spread
+Let $W_k=\sum_{j\le k}w_j$, and $m_k=(\sum_{j\le k}T_j)/W_k$. Seek the relative spread
 $$
  v=\frac{1}{m_N}\sqrt{\frac{\sum_j w_j(J_j-m_N)^2}{W_N}}.
 $$

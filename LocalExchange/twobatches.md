@@ -12,7 +12,7 @@ Consider the example from [64M](oneslope.md). Frequencies 1 and 2 both deliver .
 
 Replay the exact switch sequence and the third-color record from 64M. Adding the two meters together gives an apparent common action of .909774. The running difference between cumulative energy and this slope times cumulative frequency has a [range of just .31910](twobatches-record.csv). This particular **summed** trace is compatible with constant action even at zero error. An unobserved pooled store of that capacity suffices. Choose an initial fill that shifts the running deficit into the capacity interval. The sign of the deficit determines which endpoint to use. This uses the [established storage range criterion](../WaveHistory/wheel-proof.md).
 
-Keeping the meters separate overturns the conclusion. For every window of 128 gates lying within a block, let $Y$ denote the energy paid out at one meter and $W$ the summed frequencies of the pulses physically sent to it. Even granting that meter the entire block error budget of .8192, a constant $c$ must satisfy
+Keeping the meters separate overturns the conclusion. For each of the nonoverlapping 128-gate windows within a block, let $Y$ denote the energy paid out at one meter and $W$ the summed frequencies of the pulses physically sent to it. Even granting that meter the entire block error budget of .8192, a constant $c$ must satisfy
 $$
  |Y-cW|\le1+.8192.
 $$
@@ -49,6 +49,13 @@ With $K=1$, $e=.0001(k+m)$, [enumerating all positive allocations](twobatches-da
 |---:|---:|---:|---:|---|
 | 27 | 15 | 12 | .25154 | No |
 | 28 | 15 | 13 | .24249 | Yes |
+
+There is a quick check on the minimum without the search. By Cauchy–Schwarz, with $K=1$,
+$$
+ 2R\ge 2\left(\frac1k+\frac1{\sqrt2\,m}\right)
+ \ge\frac{2(1+2^{-1/4})^2}{k+m}.
+$$
+Even dropping the error allowance, this exceeds .249 at 27 launches or fewer. Direct substitution of 15 and 13 gives the strict separation at 28. Other allocations can also succeed at 28.
 
 **Proposed rule.** At 15 plus 13 launches reject a common action if $|X|>.12124617$ in these units. Under the stated alternative even an adverse result has $X\ge.12775$. The margin is small. Only use this numerical rejection rule with actual capacity and absolute calibration, source and error limits at least this strong. The limits must include frequency uncertainty propagated into the contrast. A saturated or missing reading invalidates the comparison unless bounded. No probabilistic sample model is used. With larger errors, recompute the limit. At error .01 per launch the minimum becomes 32. With capacity two and the original error it becomes 55. These are model-specific guarantees, not feasibility claims for photon calorimetry.
 
