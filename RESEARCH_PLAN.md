@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 60L.** Screen whether a single passive optical mixer with random phases can replace independent control of every total sector on a physical pair of modes.
+**Current assignment — Note 60M.** Screen whether the same geometric rule scales to many modes and identify the minimal set of passive settings.
 
 ## Current assessment
 
@@ -96,14 +96,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 60K |
+| Criterion | Assessment after 60L |
 |---|---|
-| Proof | [60K](LocalExchange/scramble.md) On matching finite ladders a uniform redistribution within each total gives the optimal gap of two thirds for three or more labels. A common quadratic error attains it. |
-| Simplicity | Subtracting adjacent conditional averages turns the inverse problem into a weighted path with a known spectrum. |
-| Measurable distinction | [Design](LocalExchange/scramble-protocol.md) and [simulations](LocalExchange/scramble-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [60L](LocalExchange/prism.md) One passive mixer at 21.13% transmission with three late phase settings attains the sharp two-mode calibration gap of one third. A balanced phase scan gives one quarter. |
+| Simplicity | A three-dimensional second moment controls arbitrary nonlinear number readings. |
+| Measurable distinction | [Design](LocalExchange/prism-protocol.md) and [simulations](LocalExchange/prism-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The constant requires matched ladders and full access to the sectors. A simple swap can miss every common nonlinear error.
+**Current limit.** The model assumes bosonic mode mixing and equal geometric occupations. A shared positive increment and an irreversible outcome remain unexplained.
 
 ## Progress
 
@@ -1007,8 +1007,9 @@
 | [60I](LocalExchange/cross.md) | Can one extra preparation certify one increment at a single pitch? | One extra allowed transition forces two meter increments to agree if the total is conserved on that extra input. Full factorization suffices and is unnecessary. |
 | [60J](LocalExchange/forecast.md) | Can one prediction error bound both blurred readings and a wrong energy ladder? | One mean squared prediction error bounds intrinsic meter noise and disagreement with a common clock scale if the independently measured mixing gap is positive. |
 | [60K](LocalExchange/scramble.md) | How strong can a late resonant test be on two equal clocks? | On matching finite ladders a uniform redistribution within each total gives the optimal gap of two thirds for three or more labels. A common quadratic error attains it. |
-| [60L](#from-a-wave-to-a-detector-record) | Screen whether a single passive optical mixer with random phases can replace independent control of every total sector on a physical pair of modes. | Next |
-| [60M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [60L](LocalExchange/prism.md) | Can three passive settings test every occupation of two modes? | One passive mixer at 21.13% transmission with three late phase settings attains the sharp two-mode calibration gap of one third. A balanced phase scan gives one quarter. |
+| [60M](#from-a-wave-to-a-detector-record) | Screen whether the same geometric rule scales to many modes and identify the minimal set of passive settings. | Next |
+| [60N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4315,7 +4316,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 60K.** Subtracting adjacent conditional averages turns the inverse problem into a weighted path with a known spectrum.
 
-**Next assignment, 60L.** Screen whether a single passive optical mixer with random phases can replace independent control of every total sector on a physical pair of modes.
+**Decision 849, 31 December 2026.** [60L](LocalExchange/prism.md) One passive mixer at 21.13% transmission with three late phase settings attains the sharp two-mode calibration gap of one third. A balanced phase scan gives one quarter. The model assumes bosonic mode mixing and equal geometric occupations. A shared positive increment and an irreversible outcome remain unexplained.
+
+**Simplicity check after 60L.** A three-dimensional second moment controls arbitrary nonlinear number readings.
+
+**Next assignment, 60M.** Screen whether the same geometric rule scales to many modes and identify the minimal set of passive settings.
 
 ## Define what light could minimize
 
@@ -6216,6 +6221,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[60J · Predict the sum before choosing the exchange](LocalExchange/forecast.md)** One mean squared prediction error bounds intrinsic meter noise and disagreement with a common clock scale if the independently measured mixing gap is positive.
 
 **[60K · Two thirds of the calibration error must show](LocalExchange/scramble.md)** On matching finite ladders a uniform redistribution within each total gives the optimal gap of two thirds for three or more labels. A common quadratic error attains it.
+
+**[60L · Three directions check the whole ladder](LocalExchange/prism.md)** One passive mixer at 21.13% transmission with three late phase settings attains the sharp two-mode calibration gap of one third. A balanced phase scan gives one quarter.
 
 ## Decide what survives
 

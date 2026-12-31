@@ -6,9 +6,9 @@ We watch an initially empty receiver draw energy from a neighboring source. Whic
 
 **[Short guide · Does the quickest wave always pay the same amount?](what-a-contact-fixes.md)**
 
-[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md)
+[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md)
 
-**Next assignment 60L** · Screen whether a single passive optical mixer with random phases can replace independent control of every total sector on a physical pair of modes.
+**Next assignment 60M** · Screen whether the same geometric rule scales to many modes and identify the minimal set of passive settings.
 
 ## Replay
 
@@ -19,7 +19,7 @@ python3 -m pip install -r LocalExchange/requirements.txt
 python3 -B LocalExchange/verify.py
 ~~~
 
-The [checker](verify.py) copies the programs into temporary storage and compares 23 tables and 11 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
+The [checker](verify.py) copies the programs into temporary storage and compares 25 tables and 12 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
 
 Each note gives its own design and prior search, code, data, controls, tolerances and decision. The scripts share only the output conventions in [common.py](common.py). All times use the stated inverse angular frequency, and energies are relative to the initially empty receiver. Grid points are deterministic. The hypotheses concern unitary models and assume the Born readout. Statistical rules below are alternative, individually specified experiments. Choose the test before collecting data. If running several for a single claim, divide the desired family error by the number of tests and recalculate the stated sample sizes. Include missing records in the worst direction. Calibration failures require a separate error allocation.
 
@@ -134,3 +134,13 @@ Subtracting adjacent conditional averages turns the inverse problem into a weigh
 [Source 3f7eb6c2](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3f7eb6c2e480b2c91091a076e2521b160e143bf4) · [Protocol 630385f4](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/630385f403b8c97c9f83085e3bf39ebdc9f5f844) · [Prior work and test design](scramble-protocol.md) · [Program](scramble.py) · [Data](scramble-data.csv) · [Spectrum and controls](scramble-tests.csv) · [Replay](README.md#replay)
 
 Next step at this checkpoint — Screen whether a single passive optical mixer with random phases can replace independent control of every total sector on a physical pair of modes.
+
+### [60L · Three directions check the whole ladder](prism.md)
+
+Can three passive settings test every occupation of two modes? One passive mixer at 21.13% transmission with three late phase settings attains the sharp two-mode calibration gap of one third. A balanced phase scan gives one quarter.
+
+A three-dimensional second moment controls arbitrary nonlinear number readings. The model assumes bosonic mode mixing and equal geometric occupations. A shared positive increment and an irreversible outcome remain unexplained.
+
+[Source 405fcd45](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/405fcd45d2e42aef9f1f7d9f0f69ff3d1c4ad5d6) · [Protocol 709cf0dc](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/709cf0dca7e4484afb2e84c747a478abc3db549d) · [Prior work and test design](prism-protocol.md) · [Program](prism.py) · [Data](prism-data.csv) · [Cutoffs and controls](prism-tests.csv) · [Replay](README.md#replay)
+
+Next step at this checkpoint — Screen whether the same geometric rule scales to many modes and identify the minimal set of passive settings.
