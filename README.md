@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [How much can one interference fringe hide?](LocalExchange/half-turn.md) One controlled phase and a known energy band give a sharp interval for the energy spread, including the change to a three-energy maximum and the full-turn ambiguity. [Limits and next step](LocalExchange/README.md#research-record)
 
+[What would make a meter pay the same amount each time?](LocalExchange/what-one-payment-needs.md) Minimizing the crossing at fixed capacity can force the energy to repeat. A phase test shows how to look for a spread even when the light returns perfectly. [Proofs, controls and replay](LocalExchange/README.md).
+
 [How many states can hide behind one mark?](LocalExchange/what-one-mark-hides.md) Three pairs of time slots and three phases test how much a single counter reading can conceal. The proof explains why eight preparations can miss it. [Proofs, controls and replay](LocalExchange/README.md).
 
 [Where did the phase of the first flash go?](LocalExchange/what-two-flashes-test.md) Four timed flashes expose a limit of three grouped readings. A sum of powers and a coherent receiver agree until one sign is reversed. [Proofs, controls and replay](LocalExchange/README.md).
