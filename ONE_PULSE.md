@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[Why swapping the wires matters](LocalExchange/what-swapping-changes.md) Half a unit stored in one lamp can hide a history of divisible transfers. Physically swapping outputs changes the test. [Proofs and replay](LocalExchange/README.md).
+
 [How much heat can a wave concentrate?](LocalExchange/what-one-receiver-gets.md) The hottest receiver gives a test at 50% absorption. A control fools every three-way phase check. [Tests and replay](LocalExchange/README.md).
 
 [Can interference and full marks come from the same wave?](LocalExchange/what-interference-costs.md) One switch and a running count of paid marks give a test even when the pulse energy varies. A clipped-meter version failed. [Tests and replay](LocalExchange/README.md).

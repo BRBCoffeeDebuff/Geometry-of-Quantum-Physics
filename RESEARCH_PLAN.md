@@ -10,19 +10,21 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 67R | What would advance the explanation |
+| Link in the argument | What survived through 67Z | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [A surface of least squared slope](LocalExchange/what-one-delay-fixes.md) represents continuous action. [Harmonic extension](LocalExchange/thresholdlag.md) also predicts a timing limit from spectral sorting. | Explain why a universal spacing should survive rescaling the wave. A boundary description alone allows continuous amplitudes. |
 | Wave and probabilities | [Phase balance](LocalExchange/fourphases.md) can force quadratic means. The [finite precision counterexample](LocalExchange/tinyripple.md) prevents assuming this from near balance alone. | Derive the physical balance and predict the probabilities of zero, one and multiple records with independently fixed couplings. |
 | Clock and energy | [One coherent counter](LocalExchange/balanceprobe.md) preserves phase when measuring an energy difference. [A translating timestamp](LocalExchange/timeleft.md) limits the amount a passive store can keep. | Derive a causal contact and account for hidden energy, reset and the supply scale. |
-| Outcome and record | [Random optical mixing](LocalExchange/brightest.md) bounds what a divisible wave can deliver to the hottest receiver, even with 50% absorption in the photon comparison. | Bound every energy exit, store and heat error. Test [phase correlations](LocalExchange/quartermix.md) across the apparatus. A heat record still needs a physical explanation. |
+| Outcome and record | A [stored half unit](LocalExchange/bankswap.md) can reproduce every finite record for two fixed binary analyzers, with a shared preparation and feedback from earlier settings. | Test [physical swaps](LocalExchange/what-swapping-changes.md) and isolate the source from past information. The stored unit and the rule for its release remain assumptions. |
 
-**Decision after 67R.** Keep the [boundary calculation](LocalExchange/what-a-boundary-predicts.md) for timing and [random optical directions](LocalExchange/what-one-receiver-gets.md) for testing local energy delivery. The simplest test uses a known empty set of auxiliary inputs. Random choice protects against unknown inputs. [Three-wise independence](LocalExchange/quartermix.md) can fail. Check whether a sequence can expose a deficit even when one receiver can pay for a whole mark from storage.
+**Decision after 67Z.** Keep the [boundary calculation](LocalExchange/what-a-boundary-predicts.md) for timing and the [direction count](LocalExchange/rayshare.md) for local energy constraints. A sequence of payments can conceal its source of energy. [Physically switching the outputs](LocalExchange/bankswap.md) changes which histories a wave can reproduce. The conventional photon law still gives the shorter calculation.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[Why swapping the wires matters](LocalExchange/what-swapping-changes.md) Half a unit stored in one lamp can hide a history of divisible transfers. Physically swapping outputs changes the test. [Proofs and replay](LocalExchange/README.md).
 
 [How much heat can a wave concentrate?](LocalExchange/what-one-receiver-gets.md) The hottest receiver gives a test at 50% absorption. A control fools every three-way phase check. [Tests and replay](LocalExchange/README.md).
 
@@ -1384,6 +1386,7 @@ This is the project's “time space” hypothesis. Its strongest form says the g
 | **Does the local wave carry enough for a full mark?** | [67C–67D](LocalExchange/what-a-mark-spends.md) distinguish knowing the setting from being able to pay. Over 64 launches a one-unit store can fail frequently even when the average auxiliary power required is small. | Meter all supplies, reserve capacities and the irreversible transfer. Challenge the fixed half-wave assumption. |
 | **Can a wave both interfere and pay the required bills?** | [67E–67K](LocalExchange/what-interference-costs.md) remove the assumption of fixed halves and derive an upper bound that permits arbitrary input fluctuations. A clipped comparison fails. | Keep the trigger and every gate, isolate the switch and audit spent, stored and outgoing energy. |
 | **What can the hottest receiver tell us?** | [67L–67R](LocalExchange/what-one-receiver-gets.md) replace a source mean by an output audit and find a conditional separation at half absorption. | Test every admitted mode. A frozen modulator or hidden correlations can concentrate the field even when easy controls pass. |
+| **Can receiving a whole unit conceal a split wave?** | [67S–67Z](LocalExchange/what-swapping-changes.md) give an explicit sequence with local storage and exact limits with and without physical switching. | Remove feedback about earlier settings. Test what changes when the receiver supplies its own energy. |
 | **Possible common explanation** | The same rule for composing adjacent regions predicts a phase, a causal response, a probability and a unit of action. | Write the map in both directions, identify what gets discarded, and exhibit a held-out test. Count all assumptions about the Hilbert space, probability, calibration, state, boundary clock, geometry and constants. Retire any claimed derivation that puts the answer into the encoding. |
 
 **Update after 44Z.** A prescribed waveform on a boundary and a table of chances require different data. [Minimizing the surface cost directly on the chances](OpticalStates/freerim.md) fails at 60°. Conversely, the [comb reconstruction](OpticalStates/teeth-proof.md) can determine every power while losing phase and timing information. Preserve a phase-sensitive comparison in any proposed physical encoding. [Distance and delay](OpticalStates/distance-and-delay.md) gives the worked examples.
