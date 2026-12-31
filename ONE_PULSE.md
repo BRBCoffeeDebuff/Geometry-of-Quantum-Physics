@@ -3117,6 +3117,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One four-port histogram can hide different noise](OpticalStates/noiseshape.md) · For two occupied modes and two or more blanks, three axis variances bound the noise in every occupied direction. Two four-port settings or one five-port setting determine all first and second moments. One four-port histogram can conceal different fluctuations.
 
+## 706. When one pattern fixes all pair rates
+
+[When one pattern fixes all pair rates](OpticalStates/wholeframe.md) · With an accessible spare blank, four tetrahedral meters restricted to two whole readings per trial force all projection determinant probabilities under the conservation and consistency assumptions. Even the six initial pair rates follow.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

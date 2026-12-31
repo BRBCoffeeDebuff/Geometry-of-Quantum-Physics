@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 58A.** Screen exact certification of a whole occupation law from one setting. Test whether perfect counts in a regular tetrahedral analyzer rule out hidden fluctuations, even though general moment recovery fails there. Compare a five-port design and seek an explicit counterfeit.
+**Current assignment — Note 58B.** Screen the exactly four-dimensional problem without the fifth blank. Look for a counterexample with the complete ideal histogram, or a proof that avoids the spare split. Track whether extra regularity or physical extension is necessary.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 57Z](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 58A](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [When does one fluctuation fix a common amount?](OpticalStates/what-one-fluctuation-fixes.md) A surface selects a direction. Repeated readings test whether all occupied modes must carry the same amount. [Replay Notes 57Q–57X](OpticalStates/README.md#replay).
 
@@ -78,14 +78,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 57Z |
+| Criterion | Assessment after 58A |
 |---|---|
-| Proof | [Derivation](OpticalStates/noiseshape-proof.md) and boundary of validity. |
-| Simplicity | Three ordinary means are simpler for the amounts. Previously a uniform noise ceiling was supplied. Three variances now bound it, provided the universal consistency assumptions hold. |
-| Measurable distinction | [Tests](OpticalStates/noiseshape-check.md) and [results](OpticalStates/noiseshape-data.csv). |
+| Proof | [Derivation](OpticalStates/wholeframe-proof.md) and boundary of validity. |
+| Simplicity | One perfect support test replaces a family of assumed aligned calibrations. The conventional two-particle argument is shorter and takes the particle model as input. |
+| Measurable distinction | [Tests](OpticalStates/wholeframe-check.md) and [results](OpticalStates/wholeframe-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Finitely many settings do not verify all-bases consistency. All first and second moments can still leave entire histograms undecided. The optimal noise dependence in 57Y remains unresolved.
+**Current limit.** The spare blank must be available for real rotations. The observed count pattern and absolute amount remain inputs, with no proof yet for exactly four modes.
 
 ## Progress
 
@@ -926,8 +926,9 @@
 | [57X](OpticalStates/commonheight.md) | Can one fluctuation force equal amounts across every full mode? | With steady full modes, a conserved total and consistent readings in every basis, twice one output’s standard deviation bounds every full amount from below. Reaching the average fixes all full amounts and the determinant probabilities. |
 | [57Y](OpticalStates/unsteady.md) | Can uneven signals hide behind a perfect split when full modes fluctuate? | The corrected split score can be exactly one with means 1.04 and 0.96. With bounded aligned noise a two-step comparison still forces all means together in the quiet limit. |
 | [57Z](OpticalStates/noiseshape.md) | Can finitely many aligned calibrations cover every direction? | For two occupied modes and two or more blanks, three axis variances bound the noise in every occupied direction. Two four-port settings or one five-port setting determine all first and second moments. One four-port histogram can conceal different fluctuations. |
-| [58A](#from-a-wave-to-a-detector-record) | Can one setting force the entire count law? | Next |
-| [58B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [58A](OpticalStates/wholeframe.md) | When does observing just two whole readings force the entire two-mode law? | With an accessible spare blank, four tetrahedral meters restricted to two whole readings per trial force all projection determinant probabilities under the conservation and consistency assumptions. Even the six initial pair rates follow. |
+| [58B](#from-a-wave-to-a-detector-record) | Does the ideal tetrahedral test require a fifth mode? | Next |
+| [58C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3973,7 +3974,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 57Z.** Three ordinary means are simpler for the amounts. Previously a uniform noise ceiling was supplied. Three variances now bound it, provided the universal consistency assumptions hold.
 
-**Next assignment, 58A.** Screen exact certification of a whole occupation law from one setting. Test whether perfect counts in a regular tetrahedral analyzer rule out hidden fluctuations, even though general moment recovery fails there. Compare a five-port design and seek an explicit counterfeit.
+**Seven hundred and eighty-sixth decision, 31 December 2026.** [58A](OpticalStates/wholeframe.md) derives all two-mode occupation probabilities from the support of one calibration with a spare blank. A continuous error score controls intermediate readings at unseen settings.
+
+**Simplicity check after 58A.** One perfect support test replaces a family of assumed aligned calibrations. The conventional two-particle argument is shorter and takes the particle model as input.
+
+**Next assignment, 58B.** Screen the exactly four-dimensional problem without the fifth blank. Look for a counterexample with the complete ideal histogram, or a proof that avoids the spare split. Track whether extra regularity or physical extension is necessary.
 
 ## Define what light could minimize
 
@@ -5748,6 +5753,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[57Y · How much noise can hide unequal amounts?](OpticalStates/unsteady.md)** The corrected split score can be exactly one with means 1.04 and 0.96. With bounded aligned noise a two-step comparison still forces all means together in the quiet limit.
 
 **[57Z · One four-port histogram can hide different noise](OpticalStates/noiseshape.md)** For two occupied modes and two or more blanks, three axis variances bound the noise in every occupied direction. Two four-port settings or one five-port setting determine all first and second moments. One four-port histogram can conceal different fluctuations.
+
+**[58A · When one pattern fixes all pair rates](OpticalStates/wholeframe.md)** With an accessible spare blank, four tetrahedral meters restricted to two whole readings per trial force all projection determinant probabilities under the conservation and consistency assumptions. Even the six initial pair rates follow.
 
 ## Decide what survives
 
