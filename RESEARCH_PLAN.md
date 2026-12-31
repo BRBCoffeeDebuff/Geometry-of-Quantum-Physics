@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 62L.** Screen the cost of a positive memory gap for one flip at distance m. Locate the threshold for a trapped component and test the critical case.
+**Current assignment — Note 62M.** Screen how many positive-energy copies the same wave can set. Test the effect of several individually affordable marks and look for a simple scaling law.
 
 ## Current assessment
 
@@ -112,14 +112,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 62K |
+| Criterion | Assessment after 62L |
 |---|---|
-| Proof | [62K](LocalExchange/marker.md) A standard reversible gate on one bond leaves a readable memory while the nearby sites empty. Reflection can erase the mark. |
-| Simplicity | A position-dependent change of basis gives the exact result for any gate on the link. |
-| Measurable distinction | [Design](LocalExchange/marker-protocol.md) and [simulations](LocalExchange/marker-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [62L](LocalExchange/step.md) For a flip on bond m the sharp gap limit in hopping units is 2 − 2 cos(π/(2m+1)). Equality still permits eventual reliable reading. |
+| Simplicity | The threshold equals the lowest standing-wave energy of the segment before the bit with one end free. |
+| Measurable distinction | [Design](LocalExchange/step-protocol.md) and [simulations](LocalExchange/step-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The bit starts ready, its two energies coincide and the outcome rule remains an input.
+**Current limit.** An offsetting potential removes the obstruction. The memory gap and choice of gate are supplied by the apparatus.
 
 ## Progress
 
@@ -1075,8 +1075,9 @@
 | [62I](LocalExchange/trapped.md) | Can an unobserved static source stay empty if the receiver starts at its energy or above? | If all receiver energies lie at or above the starting mean, a stationary component forces at least 25% average return for the absolute difference of two independent uniform delays. |
 | [62J](LocalExchange/release.md) | What energy spectrum is left after the source has emptied? | Under complete decay the entire outgoing energy law approaches the launch spectrum. A finite comparison bounds the error by returns during one extra interval. |
 | [62K](LocalExchange/marker.md) | Can a passing wave leave one local bit set? | A standard reversible gate on one bond leaves a readable memory while the nearby sites empty. Reflection can erase the mark. |
-| [62L](#from-a-wave-to-a-detector-record) | Screen the cost of a positive memory gap for one flip at distance m. Locate the threshold for a trapped component and test the critical case. | Next |
-| [62M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [62L](LocalExchange/step.md) | How much energy can one lasting mark cost? | For a flip on bond m the sharp gap limit in hopping units is 2 − 2 cos(π/(2m+1)). Equality still permits eventual reliable reading. |
+| [62M](#from-a-wave-to-a-detector-record) | Screen how many positive-energy copies the same wave can set. Test the effect of several individually affordable marks and look for a simple scaling law. | Next |
+| [62N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4599,7 +4600,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 62K.** A position-dependent change of basis gives the exact result for any gate on the link.
 
-**Next assignment, 62L.** Screen the cost of a positive memory gap for one flip at distance m. Locate the threshold for a trapped component and test the critical case.
+**Decision 901, 31 December 2026.** [62L](LocalExchange/step.md) For a flip on bond m the sharp gap limit in hopping units is 2 − 2 cos(π/(2m+1)). Equality still permits eventual reliable reading. An offsetting potential removes the obstruction. The memory gap and choice of gate are supplied by the apparatus.
+
+**Simplicity check after 62L.** The threshold equals the lowest standing-wave energy of the segment before the bit with one end free.
+
+**Next assignment, 62M.** Screen how many positive-energy copies the same wave can set. Test the effect of several individually affordable marks and look for a simple scaling law.
 
 ## Define what light could minimize
 
@@ -6604,6 +6609,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[62J · What the escaping wave remembers](LocalExchange/release.md)** Under complete decay the entire outgoing energy law approaches the launch spectrum. A finite comparison bounds the error by returns during one extra interval.
 
 **[62K · A passing wave can set a local bit](LocalExchange/marker.md)** A standard reversible gate on one bond leaves a readable memory while the nearby sites empty. Reflection can erase the mark.
+
+**[62L · When the energy of a mark traps the wave](LocalExchange/step.md)** For a flip on bond m the sharp gap limit in hopping units is 2 − 2 cos(π/(2m+1)). Equality still permits eventual reliable reading.
 
 ## Decide what survives
 

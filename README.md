@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A passing wave can set a local bit](LocalExchange/marker.md) A standard reversible gate on one bond leaves a readable memory while the nearby sites empty. Reflection can erase the mark. [Limits and next step](LocalExchange/README.md#research-record)
+**Current finding** · [When the energy of a mark traps the wave](LocalExchange/step.md) For a flip on bond m the sharp gap limit in hopping units is 2 − 2 cos(π/(2m+1)). Equality still permits eventual reliable reading. [Limits and next step](LocalExchange/README.md#research-record)
 
 [What can we learn from the part of a wave that leaves?](LocalExchange/what-leaves-the-source.md) A quarter turn and a later energy reading test a receiver of unknown size. A simpler geometric check shows when the first reading is unnecessary. [Proofs, controls and replay](LocalExchange/README.md).
 
@@ -860,6 +860,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [62I · Can an unobserved static source stay empty if the receiver starts at its energy or above?](LocalExchange/trapped.md) | If all receiver energies lie at or above the starting mean, a stationary component forces at least 25% average return for the absolute difference of two independent uniform delays. |
 | [62J · What energy spectrum is left after the source has emptied?](LocalExchange/release.md) | Under complete decay the entire outgoing energy law approaches the launch spectrum. A finite comparison bounds the error by returns during one extra interval. |
 | [62K · Can a passing wave leave one local bit set?](LocalExchange/marker.md) | A standard reversible gate on one bond leaves a readable memory while the nearby sites empty. Reflection can erase the mark. |
+| [62L · How much energy can one lasting mark cost?](LocalExchange/step.md) | For a flip on bond m the sharp gap limit in hopping units is 2 − 2 cos(π/(2m+1)). Equality still permits eventual reliable reading. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

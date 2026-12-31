@@ -26,9 +26,9 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 
 **[Short guide · Does the quickest wave always pay the same amount?](what-a-contact-fixes.md)**
 
-[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md) · [60X](filters.md) · [60Y](angles-filter.md) · [60Z](profiles.md) · [61A](shutters.md) · [61B](motion.md) · [61C](leakage.md) · [61D](ordering.md) · [61E](open.md) · [61F](exceptions.md) · [61G](delayed.md) · [61H](memory.md) · [61I](remaining.md) · [61J](coherent.md) · [61K](purity.md) · [61L](two-windows.md) · [61M](budget.md) · [61N](volume.md) · [61O](dark-train.md) · [61P](after-click.md) · [61Q](mixed-ready.md) · [61R](nine-waves.md) · [61S](smallest.md) · [61T](range.md) · [61U](capacity.md) · [61V](one-link.md) · [61W](two-minima.md) · [61X](near-minimum.md) · [61Y](unread.md) · [61Z](half-turn.md) · [62A](shells.md) · [62B](detuned.md) · [62C](failed.md) · [62D](late.md) · [62E](strength.md) · [62F](spectrum.md) · [62G](two-times.md) · [62H](ceiling.md) · [62I](trapped.md) · [62J](release.md) · [62K](marker.md)
+[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md) · [60X](filters.md) · [60Y](angles-filter.md) · [60Z](profiles.md) · [61A](shutters.md) · [61B](motion.md) · [61C](leakage.md) · [61D](ordering.md) · [61E](open.md) · [61F](exceptions.md) · [61G](delayed.md) · [61H](memory.md) · [61I](remaining.md) · [61J](coherent.md) · [61K](purity.md) · [61L](two-windows.md) · [61M](budget.md) · [61N](volume.md) · [61O](dark-train.md) · [61P](after-click.md) · [61Q](mixed-ready.md) · [61R](nine-waves.md) · [61S](smallest.md) · [61T](range.md) · [61U](capacity.md) · [61V](one-link.md) · [61W](two-minima.md) · [61X](near-minimum.md) · [61Y](unread.md) · [61Z](half-turn.md) · [62A](shells.md) · [62B](detuned.md) · [62C](failed.md) · [62D](late.md) · [62E](strength.md) · [62F](spectrum.md) · [62G](two-times.md) · [62H](ceiling.md) · [62I](trapped.md) · [62J](release.md) · [62K](marker.md) · [62L](step.md)
 
-**Next assignment 62L** · Screen the cost of a positive memory gap for one flip at distance m. Locate the threshold for a trapped component and test the critical case.
+**Next assignment 62M** · Screen how many positive-energy copies the same wave can set. Test the effect of several individually affordable marks and look for a simple scaling law.
 
 ## Replay
 
@@ -39,7 +39,7 @@ python3 -m pip install -r LocalExchange/requirements.txt
 python3 -B LocalExchange/verify.py
 ~~~
 
-The [checker](verify.py) copies the programs into temporary storage and compares 174 tables and 63 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
+The [checker](verify.py) copies the programs into temporary storage and compares 177 tables and 64 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
 
 Each note gives its own design and prior search, code, data, controls, tolerances and decision. Scripts share output conventions in [common.py](common.py). For 62E generate [62D's designs](late.py) first. For 62C and 62D first generate [62B's detuned couplings](detuned.py). For 61F, run [61E](open.py) first to generate the [exact inputs](open-cells.csv) for [61F](exceptions.py). The checker does this automatically. Time evolutions use the stated inverse angular frequency. In the later studies the meter reading is calibrated independently from the time generator. Grid points are deterministic. The hypotheses concern unitary models and assume the Born readout. Statistical rules below are alternative, individually specified experiments. Choose the test before collecting data. If running several for a single claim, divide the desired family error by the number of tests and recalculate the stated sample sizes. Include missing records in the worst direction. Calibration failures require a separate error allocation.
 
@@ -674,3 +674,13 @@ A position-dependent change of basis gives the exact result for any gate on the 
 [Source 4796bda5](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4796bda5a0ba3e2b299047a6fb43740b7c3b8122) · [Protocol 0b02827b](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/0b02827bcefe6f679abe0beb8e1e4e092e10b18b) · [Prior work and test design](marker-protocol.md) · [Program](marker.py) · [Data](marker-data.csv) · [Checks](marker-probes.csv) · [Refinement](marker-steps.csv) · [Replay](README.md#replay)
 
 Next step at this checkpoint — Screen the cost of a positive memory gap for one flip at distance m. Locate the threshold for a trapped component and test the critical case.
+
+### [62L · When the energy of a mark traps the wave](step.md)
+
+How much energy can one lasting mark cost? For a flip on bond m the sharp gap limit in hopping units is 2 − 2 cos(π/(2m+1)). Equality still permits eventual reliable reading.
+
+The threshold equals the lowest standing-wave energy of the segment before the bit with one end free. An offsetting potential removes the obstruction. The memory gap and choice of gate are supplied by the apparatus.
+
+[Source fab4fe09](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/fab4fe094380ba607354725e2c4230a331b77f02) · [Protocol 32dcb1cd](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/32dcb1cd798674854379e38b878ea0f40ee54040) · [Prior work and test design](step-protocol.md) · [Program](step.py) · [Data](step-data.csv) · [Time series](step-series.csv) · [Refinement](step-steps.csv) · [Replay](README.md#replay)
+
+Next step at this checkpoint — Screen how many positive-energy copies the same wave can set. Test the effect of several individually affordable marks and look for a simple scaling law.
