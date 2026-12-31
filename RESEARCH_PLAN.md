@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 58I.** Screen fluctuating local gains as a mechanism for whole records. For a plane of occupied wave shapes, change one port gain at a time, reorthogonalize and insist its mean power stay unchanged. Test whether that one local rule fixes all pair probabilities or assumes the usual quantum measurement law.
+**Current assignment — Note 58J.** Screen a physical origin for the unbiased gain noise. Test whether matching local mixtures and leaving the mean undisturbed forces the ordinary measurement probabilities, including several reported gains and nearly equal settings. Determine what finite checks miss.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 58H](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 58I](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What can four meters settle?](OpticalStates/what-four-meters-settle.md) A binary pattern can fix all pair probabilities under strict conditions. A delayed control pulse tests the required sensitivity. [Replay Notes 57Y–58D](OpticalStates/README.md#replay).
 
@@ -80,14 +80,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 58H |
+| Criterion | Assessment after 58I |
 |---|---|
-| Proof | [Derivation](OpticalStates/betweenticks-proof.md) and boundary of validity. |
-| Simplicity | A finite Fourier sum predicts a complete held-out curve but does not supply the discrete times or a physical clock. |
-| Measurable distinction | [Tests](OpticalStates/betweenticks-check.md) and [results](OpticalStates/betweenticks-data.csv). |
+| Proof | [Derivation](OpticalStates/fairplane-proof.md) and boundary of validity. |
+| Simplicity | A one-row rule controls all subsets, but a controlled plane, active normalization and biased random signs carry the measurement assumptions. |
+| Measurable distinction | [Tests](OpticalStates/fairplane-check.md) and [results](OpticalStates/fairplane-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A smooth arrival law cannot produce exact pairs by the linear positive-frequency mechanism. Thresholds or adaptive dynamics need separate laws.
+**Current limit.** Whole records emerge only asymptotically with finite positive gains. A universal action and irreversible storage remain unexplained.
 
 ## Progress
 
@@ -936,8 +936,9 @@
 | [58F](OpticalStates/returnmodes.md) | Can unresolved modes imitate whole pairs? | Six ordinary shapes pass the trace tests and give all six whole pairs. A two-round return bounds the imitation rate sharply even without a mode count. |
 | [58G](OpticalStates/sixdelays.md) | Can a time shift alone encode six whole pairs? | A stationary sorter cannot use the delays. A clocked one capped at half per port needs 5/12 cycle per step above the edge. Removing the cap permits 1/4. |
 | [58H](OpticalStates/betweenticks.md) | What would the same pulse do between the six delays? | At the minimum the two dimmest meters collect at least 0.615 at every midpoint. Even with cost 0.43, a uniform scan forces more than 28% of launches above 0.05 under the calibrated cap. |
-| [58I](#from-a-wave-to-a-detector-record) | Can a local gain update turn a plane into a pair of whole readings? | Next |
-| [58J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [58I](OpticalStates/fairplane.md) | Can a local gain update turn a plane into a pair of whole readings? | An unbiased single-row change preserves every squared area on average. Repeated visits can select a pair in the limit. Simultaneous gains can keep all meter means while changing the pair law. |
+| [58J](#from-a-wave-to-a-detector-record) | Can local calibration supply the random gain law? | Next |
+| [58K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4016,7 +4017,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 58H.** A finite Fourier sum predicts a complete held-out curve but does not supply the discrete times or a physical clock.
 
-**Next assignment, 58I.** Screen fluctuating local gains as a mechanism for whole records. For a plane of occupied wave shapes, change one port gain at a time, reorthogonalize and insist its mean power stay unchanged. Test whether that one local rule fixes all pair probabilities or assumes the usual quantum measurement law.
+**Seven hundred and ninety-fourth decision, 31 December 2026.** [58I](OpticalStates/fairplane.md) derives squared-volume probabilities from conditional power preservation for a sequentially updated plane and identifies an equivalent ordinary occupation probe.
+
+**Simplicity check after 58I.** A one-row rule controls all subsets, but a controlled plane, active normalization and biased random signs carry the measurement assumptions.
+
+**Next assignment, 58J.** Screen a physical origin for the unbiased gain noise. Test whether matching local mixtures and leaving the mean undisturbed forces the ordinary measurement probabilities, including several reported gains and nearly equal settings. Determine what finite checks miss.
 
 ## Define what light could minimize
 
@@ -5807,6 +5812,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[58G · Six delays and a frequency floor](OpticalStates/sixdelays.md)** A stationary sorter cannot use the delays. A clocked one capped at half per port needs 5/12 cycle per step above the edge. Removing the cap permits 1/4.
 
 **[58H · Between the clock marks](OpticalStates/betweenticks.md)** At the minimum the two dimmest meters collect at least 0.615 at every midpoint. Even with cost 0.43, a uniform scan forces more than 28% of launches above 0.05 under the calibrated cap.
+
+**[58I · A plane under fluctuating gains](OpticalStates/fairplane.md)** An unbiased single-row change preserves every squared area on average. Repeated visits can select a pair in the limit. Simultaneous gains can keep all meter means while changing the pair law.
 
 ## Decide what survives
 

@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Between the clock marks](OpticalStates/betweenticks.md) At the minimum the two dimmest meters collect at least 0.615 at every midpoint. Even with cost 0.43, a uniform scan forces more than 28% of launches above 0.05 under the calibrated cap.
+**Current finding** · [A plane under fluctuating gains](OpticalStates/fairplane.md) An unbiased single-row change preserves every squared area on average. Repeated visits can select a pair in the limit. Simultaneous gains can keep all meter means while changing the pair law.
 
 [What can four meters settle?](OpticalStates/what-four-meters-settle.md) A binary pattern can fix all pair probabilities under strict conditions. A delayed control pulse tests the required sensitivity. [Replay Notes 57Y–58D](OpticalStates/README.md#replay).
 
@@ -718,6 +718,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [58F · Can unresolved modes imitate whole pairs?](OpticalStates/returnmodes.md) | Six ordinary shapes pass the trace tests and give all six whole pairs. A two-round return bounds the imitation rate sharply even without a mode count. |
 | [58G · Can a time shift alone encode six whole pairs?](OpticalStates/sixdelays.md) | A stationary sorter cannot use the delays. A clocked one capped at half per port needs 5/12 cycle per step above the edge. Removing the cap permits 1/4. |
 | [58H · What would the same pulse do between the six delays?](OpticalStates/betweenticks.md) | At the minimum the two dimmest meters collect at least 0.615 at every midpoint. Even with cost 0.43, a uniform scan forces more than 28% of launches above 0.05 under the calibrated cap. |
+| [58I · Can a local gain update turn a plane into a pair of whole readings?](OpticalStates/fairplane.md) | An unbiased single-row change preserves every squared area on average. Repeated visits can select a pair in the limit. Simultaneous gains can keep all meter means while changing the pair law. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

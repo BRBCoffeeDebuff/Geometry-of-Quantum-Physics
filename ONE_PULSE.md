@@ -3149,6 +3149,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Between the clock marks](OpticalStates/betweenticks.md) · At the minimum the two dimmest meters collect at least 0.615 at every midpoint. Even with cost 0.43, a uniform scan forces more than 28% of launches above 0.05 under the calibrated cap.
 
+## 714. A plane under fluctuating gains
+
+[A plane under fluctuating gains](OpticalStates/fairplane.md) · An unbiased single-row change preserves every squared area on average. Repeated visits can select a pair in the limit. Simultaneous gains can keep all meter means while changing the pair law.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
