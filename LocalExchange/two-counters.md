@@ -4,7 +4,7 @@
 
 Use one ordinary yes/no counter in each laboratory. On different pulses change which output reaches it. With the three directions from [60U](octahedron.md), compare coincidences at corresponding outputs with coincidences at crossed outputs. Enough excess certifies a Bell component with exactly one input photon in each laboratory. No assumption of pair production, photon-number measurement or coincidence postselection is needed.
 
-In the weak [60P source](paired.md), corresponding outputs click together on **4.612%** of pumps and crossed outputs on **0.342%**. With efficiencies 80% and 75% the model-independent calculation within the specified apparatus certifies a Bell projection of at least **11.39%** of pump weight. The source model itself gives 12.70%. In a brighter example the certificate drops to zero even though the model gives 28.78%. A zero certificate is inconclusive.
+In the weak [60P source](paired.md), corresponding outputs click together on **4.612%** of pumps and crossed outputs on **0.342%**. With efficiencies 80% and 75% the calculation assuming the specified quantum counter model but no particular source certifies a Bell projection of at least **11.39%** of pump weight. The source model itself gives 12.70%. In a brighter example the certificate drops to zero even though the model gives 28.78%. A zero certificate is inconclusive.
 
 ![True Bell weight and two lower bounds as the input gets brighter](two-counters.png)
 

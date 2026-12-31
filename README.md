@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [How a classical field can imitate the whole table](LocalExchange/response.md) Monotone detectors with nonincreasing probability per intensity obey a classical three-axis bound. A steep response matches every cell of the twelve-setting benchmark. Half power separates this specific fit. [Limits and next step](LocalExchange/README.md#research-record)
 
+[What can two counters tell us about one pair?](LocalExchange/what-the-counters-know.md) Six directions bound a single-pair contribution with calibrated counters. A classical wave and a different detector law match all twelve settings. [Proofs, controls and replay](LocalExchange/README.md).
+
 [Can three directions explain one quantum?](LocalExchange/what-the-mixer-sees.md) Three phase settings optimally test agreement between two meters. Continuous waves give the same optimum. [Research record and replay](LocalExchange/README.md).
 
 [Does the quickest wave always pay the same amount?](LocalExchange/what-a-contact-fixes.md) Two receivers reach the same energy band in the shortest possible time and match at every power reading. Only one gives a fixed amount. [Proofs, controls and replay](LocalExchange/README.md).

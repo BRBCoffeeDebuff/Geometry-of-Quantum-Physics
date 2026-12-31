@@ -53,7 +53,7 @@ $$
 $$
 
 Use the triangle inequality on the first $K$ magnitudes. Each remaining magnitude lies between zero and one. For $0<\epsilon/q<1$, choose $K=\lfloor\log(\epsilon/q)/\log r\rfloor$. The bound is at most
-$[(z/r)/(z/r-1)+1/(1-z)](\epsilon/q)^\beta$ with $\beta=\log z/\log r$.
+$[(z/r)/(z/r-1)+1/(1-z)]\,(\epsilon/q)^\beta$ with $\beta=\log z/\log r$.
 
 **Sharp exponent.** Give $m$ equally spaced phases equal probability. Only multiples of $m$ survive. Against uniform phase, the exact maximum difference is $2qr^m/(1-r^m)$ and the negativity difference is $z^m/(1-z^m)$. A larger exponent would fail as $m$ grows. This concerns uniform functional error at fixed calibration. It gives no confidence band from a finite grid. For example a nonuniform density proportional to $1+\sin(M\Phi)$ is completely invisible at the $M$ equally spaced settings starting at zero, whatever the number of repetitions there.
 
