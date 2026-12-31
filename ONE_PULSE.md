@@ -2921,6 +2921,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A change of routing predicts light on a blank](OpticalStates/blankphase.md) · Two complete output power profiles bound the required signal gain and, in conventional Gaussian optics, the photon yield on a blank. The bounds are sharp. One missing port can defeat both inferences.
 
+## 657. Four preparations tell us what an empty input must produce
+
+[Four preparations tell us what an empty input must produce](OpticalStates/seenblank.md) · Absolute strengths from four vacuum and one-photon superpositions give a sharp blank photon floor at just the collected outputs, even for a nonlinear device. An exactly dark blank forces the two mean responses to be quarter-turns.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
