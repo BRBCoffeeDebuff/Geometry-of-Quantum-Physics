@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [The meter at the edge of the sheet](OpticalStates/recordedge.md) Encoding the monitored share as fixed-scale averages of a wave primitive costs logarithmically growing mean action and linearly growing energy. Point samples alone have zero action infimum.
 
+[Does light move each time we learn where it is?](OpticalStates/what-the-probe-moves.md) An unpredictable phase check forces movement in a calibrated wave model. The time surface gives the cost of physically recording the estimate. [Replay Notes 58M–58S](OpticalStates/README.md#replay).
+
 [What does a third port tell us about the Born rule?](OpticalStates/what-the-third-port-fixes.md) A second meter left undisturbed fixes the probabilities of a local gain probe under stated assumptions. Two ports alone miss a fourth-power alternative. [Replay Notes 58E–58L](OpticalStates/README.md#replay).
 
 [What can four meters settle?](OpticalStates/what-four-meters-settle.md) A binary pattern can fix all pair probabilities under strict conditions. A delayed control pulse tests the required sensitivity. [Replay Notes 57Y–58D](OpticalStates/README.md#replay).
