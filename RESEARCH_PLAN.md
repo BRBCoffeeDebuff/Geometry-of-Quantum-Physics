@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 58F.** Screen hidden temporal and spatial modes. Can unresolved subspaces of a lossless four-output analyzer reproduce all six whole pairs despite matching averaged tetrahedral overlaps? Seek a sharp calibration criterion and a visible failure case.
+**Current assignment — Note 58G.** Screen a time origin as the entire hidden pair label. Send one positive-frequency waveform at six equally spaced delays through a fixed sorter. Determine the minimum frequency budget for all six whole pairs and whether a time-stationary apparatus could use them.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 58E](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 58F](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What can four meters settle?](OpticalStates/what-four-meters-settle.md) A binary pattern can fix all pair probabilities under strict conditions. A delayed control pulse tests the required sensitivity. [Replay Notes 57Y–58D](OpticalStates/README.md#replay).
 
@@ -80,14 +80,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 58E |
+| Criterion | Assessment after 58F |
 |---|---|
-| Proof | [Derivation](OpticalStates/sameinstant-proof.md) and boundary of validity. |
-| Simplicity | One intensity identity excludes every incoming history within the calibrated model. Ordinary interference already explains the exchange curves. |
-| Measurable distinction | [Tests](OpticalStates/sameinstant-check.md) and [results](OpticalStates/sameinstant-data.csv). |
+| Proof | [Derivation](OpticalStates/returnmodes-proof.md) and boundary of validity. |
+| Simplicity | One return score replaces a full inventory of hidden modes. It costs coherent access to the inverse optics and the same source statistics. |
+| Measurable distinction | [Tests](OpticalStates/returnmodes-check.md) and [results](OpticalStates/returnmodes-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The action unit, exchange sign and counter response remain inputs.
+**Current limit.** This tests a continuous wave instrument. The measured score supplies no particle rule.
 
 ## Progress
 
@@ -933,8 +933,9 @@
 | [58C](OpticalStates/delaycusp.md) | Can finite wave action exclude the sharp onset needed for hidden fluctuations? | A response curve with a sharp onset can have finite surface cost. For a fixed finite-energy pulse the squared action distance to a translated copy is sublinear in delay. A bounded response to that distance would close the four-mode inference. |
 | [58D](OpticalStates/noisyangle.md) | Can a noisy reader keep double events dark while reproducing the correct pair rates? | On the two-meter rotation circle, a fixed reader can correct uniform jitter with up to about 13.4% fully random angles. A Gaussian with the same contrast can fail. Such a reader with common positive support cannot implement every aligned setting. |
 | [58E](OpticalStates/sameinstant.md) | Can a cost for sharing one instant select whole deposits? | The best two low meters still collect 0.42265 together at total two. Zero contact also allows a repeated port with probability one sixth. |
-| [58F](#from-a-wave-to-a-detector-record) | Can unresolved modes imitate whole pairs? | Next |
-| [58G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [58F](OpticalStates/returnmodes.md) | Can unresolved modes imitate whole pairs? | Six ordinary shapes pass the trace tests and give all six whole pairs. A two-round return bounds the imitation rate sharply even without a mode count. |
+| [58G](#from-a-wave-to-a-detector-record) | Can a time shift alone encode six whole pairs? | Next |
+| [58H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4001,7 +4002,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 58E.** One intensity identity excludes every incoming history within the calibrated model. Ordinary interference already explains the exchange curves.
 
-**Next assignment, 58F.** Screen hidden temporal and spatial modes. Can unresolved subspaces of a lossless four-output analyzer reproduce all six whole pairs despite matching averaged tetrahedral overlaps? Seek a sharp calibration criterion and a visible failure case.
+**Seven hundred and ninety-first decision, 31 December 2026.** [58F](OpticalStates/returnmodes.md) constructs an exact classical imitation under trace calibration and bounds its frequency by a measured optical return with sharp constants.
+
+**Simplicity check after 58F.** One return score replaces a full inventory of hidden modes. It costs coherent access to the inverse optics and the same source statistics.
+
+**Next assignment, 58G.** Screen a time origin as the entire hidden pair label. Send one positive-frequency waveform at six equally spaced delays through a fixed sorter. Determine the minimum frequency budget for all six whole pairs and whether a time-stationary apparatus could use them.
 
 ## Define what light could minimize
 
@@ -5786,6 +5791,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[58D · Can a noisy dial still select the right pair?](OpticalStates/noisyangle.md)** On the two-meter rotation circle, a fixed reader can correct uniform jitter with up to about 13.4% fully random angles. A Gaussian with the same contrast can fail. Such a reader with common positive support cannot implement every aligned setting.
 
 **[58E · A shared instant and a shared exit](OpticalStates/sameinstant.md)** The best two low meters still collect 0.42265 together at total two. Zero contact also allows a repeated port with probability one sixth.
+
+**[58F · Two trips through the sorter](OpticalStates/returnmodes.md)** Six ordinary shapes pass the trace tests and give all six whole pairs. A two-round return bounds the imitation rate sharply even without a mode count.
 
 ## Decide what survives
 

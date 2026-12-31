@@ -3137,6 +3137,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A shared instant and a shared exit](OpticalStates/sameinstant.md) · The best two low meters still collect 0.42265 together at total two. Zero contact also allows a repeated port with probability one sixth.
 
+## 711. Two trips through the sorter
+
+[Two trips through the sorter](OpticalStates/returnmodes.md) · Six ordinary shapes pass the trace tests and give all six whole pairs. A two-round return bounds the imitation rate sharply even without a mode count.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
