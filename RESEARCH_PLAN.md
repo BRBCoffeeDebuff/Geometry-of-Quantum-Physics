@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 64S.** Screen a finite precision comparison directly on a dark time window. Use the two complementary alignments to bound its mass with noisy color labels, and test when the known quantum visibility limit is recovered.
+**Current assignment — Note 64T.** Screen chained probability bounds and test whether two phase differences limit an arbitrary clock distribution.
 
 ## Current assessment
 
@@ -126,14 +126,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 64R |
+| Criterion | Assessment after 64S |
 |---|---|
-| Proof | [64R](LocalExchange/tinyripple.md) Every fixed finite list of diagonal phase tests can be nearly exact on all inputs while a sinusoidal detector stays far from every quadratic response. |
-| Simplicity | A repeating dependence on the color ratio demonstrates the problem even after the clock suppresses fast angular oscillations. |
-| Measurable distinction | [Design](LocalExchange/tinyripple-protocol.md) and [simulations](LocalExchange/tinyripple-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [64S](LocalExchange/dimclock.md) Two partial closed rates cannot together exceed one matched open rate under tag balance. Independent time and color draws exceed it by .05413 in the design. |
+| Simplicity | Three rates replace a fit to the whole detector. |
+| Measurable distinction | [Design](LocalExchange/dimclock-protocol.md) and [simulations](LocalExchange/dimclock-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Continuity alone supplies no common tolerance. The counterexample requires increasingly fine variation in the amplitude ratio.
+**Current limit.** Converting the comparison to the sharp visibility limit uses a sinusoidal response and ideal calibration.
 
 ## Progress
 
@@ -1148,8 +1148,9 @@
 | [64P](LocalExchange/fourphases.md) | Can four mixer settings force a quadratic detector response? | A one-pass detector can change its interference sensitivity with the input ratio. Repeating the same phase operation rules this out under exact balance for every input. |
 | [64Q](LocalExchange/threegroups.md) | Which phase masks force one quadratic response on many modes? | Two phase masks can distinguish every pair and still miss a four-mode response. Groupings that separate every triple force a positive quadratic mean under exact balance. |
 | [64R](LocalExchange/tinyripple.md) | How fragile is the four-setting converse? | Every fixed finite list of diagonal phase tests can be nearly exact on all inputs while a sinusoidal detector stays far from every quadratic response. |
-| [64S](#from-a-wave-to-a-detector-record) | Screen a finite precision comparison directly on a dark time window. Use the two complementary alignments to bound its mass with noisy color labels, and test when the known quantum visibility limit is recovered. | Next |
-| [64T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [64S](LocalExchange/dimclock.md) | Can one time window test joint time and color without reconstructing a detector? | Two partial closed rates cannot together exceed one matched open rate under tag balance. Independent time and color draws exceed it by .05413 in the design. |
+| [64T](#from-a-wave-to-a-detector-record) | Screen chained probability bounds and test whether two phase differences limit an arbitrary clock distribution. | Next |
+| [64U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4915,7 +4916,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 64R.** A repeating dependence on the color ratio demonstrates the problem even after the clock suppresses fast angular oscillations.
 
-**Next assignment, 64S.** Screen a finite precision comparison directly on a dark time window. Use the two complementary alignments to bound its mass with noisy color labels, and test when the known quantum visibility limit is recovered.
+**Decision 960, 31 December 2026.** [64S](LocalExchange/dimclock.md) Two partial closed rates cannot together exceed one matched open rate under tag balance. Independent time and color draws exceed it by .05413 in the design. Converting the comparison to the sharp visibility limit uses a sinusoidal response and ideal calibration.
+
+**Simplicity check after 64S.** Three rates replace a fit to the whole detector.
+
+**Next assignment, 64T.** Screen chained probability bounds and test whether two phase differences limit an arbitrary clock distribution.
 
 ## Define what light could minimize
 
@@ -7038,6 +7043,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[64Q · Why checking every pair can miss a four-mode response](LocalExchange/threegroups.md)** Two phase masks can distinguish every pair and still miss a four-mode response. Groupings that separate every triple force a positive quadratic mean under exact balance.
 
 **[64R · A nearly perfect balance can hide a large error](LocalExchange/tinyripple.md)** Every fixed finite list of diagonal phase tests can be nearly exact on all inputs while a sinusoidal detector stays far from every quadratic response.
+
+**[64S · How empty can a dim time window be?](LocalExchange/dimclock.md)** Two partial closed rates cannot together exceed one matched open rate under tag balance. Independent time and color draws exceed it by .05413 in the design.
 
 ## Decide what survives
 
