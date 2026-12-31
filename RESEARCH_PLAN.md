@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 69G.** Screen how many ordinary bits a clockless reader can extract from a fair binary train.
+**Current assignment — Note 69H.** Screen whether a retained finite phase reference restores the individual route labels and whether its read errors act independently.
 
 ## Current assessment
 
@@ -178,14 +178,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 69F |
+| Criterion | Assessment after 69G |
 |---|---|
-| Proof | [69F](LocalExchange/relativebits.md) A single supply can leave a parity readable with 68.75% success even though every individual route stays hidden from any joint measurement. Independent supplies give 50%. |
-| Simplicity | Only alternatives with the same total energy interfere. |
-| Measurable distinction | [Design](LocalExchange/relativebits-protocol.md) and [simulations](LocalExchange/relativebits-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [69G](LocalExchange/halftrain.md) At balanced excitation the best classical readout per marker tends to half a bit. Pairing gives the smallest possible list, yet a six-marker example beats it for ordinary information. |
+| Simplicity | A quarter-turn leaves the sector unchanged and forces two complementary entropies to agree. |
+| Measurable distinction | [Design](LocalExchange/halftrain-protocol.md) and [simulations](LocalExchange/halftrain-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Quantum information about many words need not all be readable in a single measurement.
+**Current limit.** Quantum probability and symmetry remain assumptions. The exact finite-length entropy maximum is open here.
 
 ## Progress
 
@@ -1318,8 +1318,9 @@
 | [69D](LocalExchange/meterenergy.md) | How much energy must a pure route marker hold? | The same four-route information and identical pulse state allow mean excitations of 0.015770 and 0.056149 spacings on one ladder. Ordered spectra give the least mean under pure controlled writing. |
 | [69E](LocalExchange/supplyphase.md) | What can the marker tell us when a finite source supplies its energy? | With identical pulses and energy deposits the best clocked four-route guess is 8.536% after consumption and 6.823% with four usable shift levels. An invariant reader of one such marker gets 6.25%. |
 | [69F](LocalExchange/relativebits.md) | Can unreadable markers together give a usable record without a clock? | A single supply can leave a parity readable with 68.75% success even though every individual route stays hidden from any joint measurement. Independent supplies give 50%. |
-| [69G](#from-a-wave-to-a-detector-record) | Screen how many ordinary bits a clockless reader can extract from a fair binary train. | Next |
-| [69H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [69G](LocalExchange/halftrain.md) | How many classical bits can a joint measurement of fair markers actually reveal? | At balanced excitation the best classical readout per marker tends to half a bit. Pairing gives the smallest possible list, yet a six-marker example beats it for ordinary information. |
+| [69H](#from-a-wave-to-a-detector-record) | Screen whether a retained finite phase reference restores the individual route labels and whether its read errors act independently. | Next |
+| [69I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5575,7 +5576,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 69F.** Only alternatives with the same total energy interfere.
 
-**Next assignment, 69G.** Screen how many ordinary bits a clockless reader can extract from a fair binary train.
+**Decision 1078, 31 December 2026.** [69G](LocalExchange/halftrain.md) At balanced excitation the best classical readout per marker tends to half a bit. Pairing gives the smallest possible list, yet a six-marker example beats it for ordinary information. Quantum probability and symmetry remain assumptions. The exact finite-length entropy maximum is open here.
+
+**Simplicity check after 69G.** A quarter-turn leaves the sector unchanged and forces two complementary entropies to agree.
+
+**Next assignment, 69H.** Screen whether a retained finite phase reference restores the individual route labels and whether its read errors act independently.
 
 ## Define what light could minimize
 
@@ -7934,6 +7939,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[69E · What the energy source keeps](LocalExchange/supplyphase.md)** With identical pulses and energy deposits the best clocked four-route guess is 8.536% after consumption and 6.823% with four usable shift levels. An invariant reader of one such marker gets 6.25%.
 
 **[69F · When two unreadable records answer a question](LocalExchange/relativebits.md)** A single supply can leave a parity readable with 68.75% success even though every individual route stays hidden from any joint measurement. Independent supplies give 50%.
+
+**[69G · Half a readable bit per marker](LocalExchange/halftrain.md)** At balanced excitation the best classical readout per marker tends to half a bit. Pairing gives the smallest possible list, yet a six-marker example beats it for ordinary information.
 
 ## Decide what survives
 
