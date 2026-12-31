@@ -28,7 +28,7 @@ $$
 \gamma=\frac{1-\mathrm{Tr}(M^2)}2.
 $$
 
-The matrix is positive with trace one. Its squared trace norm here means the sum of the squares of its three eigenvalues, minimized at $M=I/3$. Thus $\gamma\le1/3$, attained by three orthogonal axes. At least three settings are necessary. The directions for a fixed power transmission $a$ and variable relative input phase lie on the latitude $n_z=2a-1$. Three evenly spaced phases give diagonal entries $s/2,s/2,1-s$, $s=4a(1-a)$. Hence $\gamma=s-3s^2/4$. Balance gives $1/4$ and the optima are $a=(1\pm1/\sqrt3)/2$. This sphere describes mode superpositions, with no extra spacetime coordinates.
+The matrix is positive with trace one. Its squared Frobenius norm is the sum of the squares of its three eigenvalues, minimized at $M=I/3$. Thus $\gamma\le1/3$, attained by three orthogonal axes. At least three settings are necessary. The directions for a fixed power transmission $a$ and variable relative input phase lie on the latitude $n_z=2a-1$. Three evenly spaced phases give diagonal entries $s/2,s/2,1-s$, $s=4a(1-a)$. Hence $\gamma=s-3s^2/4$. Balance gives $1/4$ and the optima are $a=(1\pm1/\sqrt3)/2$. This sphere describes mode superpositions, with no extra spacetime coordinates.
 
 ## Why this controls all occupations
 

@@ -6,9 +6,9 @@ We watch an initially empty receiver draw energy from a neighboring source. Whic
 
 **[Short guide · Does the quickest wave always pay the same amount?](what-a-contact-fixes.md)**
 
-[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md)
+[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md)
 
-**Next assignment 60M** · Screen whether the same geometric rule scales to many modes and identify the minimal set of passive settings.
+**Next assignment 60N** · Screen whether continuous classical waves give the same optimal prediction test and what observation could distinguish the two descriptions.
 
 ## Replay
 
@@ -19,7 +19,7 @@ python3 -m pip install -r LocalExchange/requirements.txt
 python3 -B LocalExchange/verify.py
 ~~~
 
-The [checker](verify.py) copies the programs into temporary storage and compares 25 tables and 12 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
+The [checker](verify.py) copies the programs into temporary storage and compares 27 tables and 13 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
 
 Each note gives its own design and prior search, code, data, controls, tolerances and decision. The scripts share only the output conventions in [common.py](common.py). All times use the stated inverse angular frequency, and energies are relative to the initially empty receiver. Grid points are deterministic. The hypotheses concern unitary models and assume the Born readout. Statistical rules below are alternative, individually specified experiments. Choose the test before collecting data. If running several for a single claim, divide the desired family error by the number of tests and recalculate the stated sample sizes. Include missing records in the worst direction. Calibration failures require a separate error allocation.
 
@@ -144,3 +144,13 @@ A three-dimensional second moment controls arbitrary nonlinear number readings. 
 [Source 405fcd45](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/405fcd45d2e42aef9f1f7d9f0f69ff3d1c4ad5d6) · [Protocol 709cf0dc](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/709cf0dca7e4484afb2e84c747a478abc3db549d) · [Prior work and test design](prism-protocol.md) · [Program](prism.py) · [Data](prism-data.csv) · [Cutoffs and controls](prism-tests.csv) · [Replay](README.md#replay)
 
 Next step at this checkpoint — Screen whether the same geometric rule scales to many modes and identify the minimal set of passive settings.
+
+### [60M · How to test many meters with a few settings](bases.md)
+
+How many optical settings suffice when there are more than two modes? The worst calibration error is controlled by two small overlap matrices. A projective 2-design gives the best possible gap, (m−1)/(m+1), even for arbitrary occupation-dependent meter responses.
+
+The number of settings depends on the number of physical modes. It need not grow with the largest occupation. The symmetry of the settings is known geometry. Its value for calibration does not explain why the input has a discrete number basis.
+
+[Source c24dfda8](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c24dfda8f747eec36fcf9a7cbc717185415fd5d3) · [Protocol 57cb95e0](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/57cb95e0bbcfa0c5fdaa3c369785783ff3ab5b18) · [Prior work and test design](bases-protocol.md) · [Program](bases.py) · [Data](bases-data.csv) · [Bosonic checks](bases-tests.csv) · [Replay](README.md#replay)
+
+Next step at this checkpoint — Screen whether continuous classical waves give the same optimal prediction test and what observation could distinguish the two descriptions.
