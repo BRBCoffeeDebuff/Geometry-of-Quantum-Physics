@@ -2941,6 +2941,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [What one dark click should cost](OpticalStates/darkweight.md) · Two sharp click inequalities certify the optical transfer at every positive common efficiency. Two photons give the hardest false signal. Precision deteriorates at low efficiency.
 
+## 662. Calibrate the counters using just vacuum and one photon
+
+[Calibrate the counters using just vacuum and one photon](OpticalStates/freeclick.md) · Matched count-dependent responses calibrated only on vacuum and one photon suffice. Three and four photons instead of zero and one can fake half the ideal bright signal at a silent dark port.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

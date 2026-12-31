@@ -551,7 +551,8 @@ def main():
                        "darkcarry.py", "darkcarry_plot.py",
                        "onesignmode.py", "onesignmode_plot.py",
                        "splitbit.py", "splitbit_plot.py",
-                       "darkweight.py", "darkweight_plot.py"):
+                       "darkweight.py", "darkweight_plot.py",
+                       "freeclick.py", "freeclick_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))
