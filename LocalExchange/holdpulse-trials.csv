@@ -1,0 +1,3 @@
+case,n,expected,count,fraction
+rise,4000,0.2499961853027,1016,0.254
+flip,4000,0,0,0
