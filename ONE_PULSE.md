@@ -3213,6 +3213,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [What a signed record predicts](OpticalStates/signedhistory.md) · Bounded recording action forces a growing association between earlier heights and later signs beyond the earlier reports. One signed projection can reveal it.
 
+## 730. A test of path information
+
+[A test of path information](OpticalStates/pathforecast.md) · With fresh future occupation probes the signed score relative to ideal writing is at least the square of weighted relative contrast. A meter sharing probe noise can violate the bound.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
