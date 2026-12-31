@@ -3269,6 +3269,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Does a first answer last?](OpticalStates/firstlabel.md) · A first-path audit bounds every later loss of confidence under nondemolition. A rotating probe can hide complete tick dependence from cumulative timing tests.
 
+## 744. Which clocks lose the timing clue?
+
+[Which clocks lose the timing clue?](OpticalStates/timeblur.md) · Any fixed independent delay with a density washes out the fast schedule as audit errors vanish. An exactly timed fraction can survive.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

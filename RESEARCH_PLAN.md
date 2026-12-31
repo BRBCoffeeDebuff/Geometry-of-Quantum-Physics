@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 59M.** Screen whether a finite physical bandwidth or bounded action on the actual control waveform prevents the timing counterexample. Distinguish a timing law for a calibrated probe from a delay inherent in light. Test whether a causal finite-cost device can still imitate a sharp path decision.
+**Current assignment — Note 59N.** Screen whether an actual traveling control field can generate the rotating path pattern at bounded energy and action. Specify its coupling and bandwidth.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 59L](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 59M](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What can one path announcement prove?](OpticalStates/what-an-answer-proves.md) An independent check can certify the outgoing wave. The time of its first announcement can still hide a rotating control. [Replay Notes 59G–59L](OpticalStates/README.md#replay).
 
@@ -90,14 +90,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 59L |
+| Criterion | Assessment after 59M |
 |---|---|
-| Proof | [Derivation](OpticalStates/firstlabel-proof.md) and boundary of validity. |
-| Simplicity | The first-label error controls all later conditional probabilities in one inequality. Averaging nearby ticks can erase the path information. |
-| Measurable distinction | [Tests](OpticalStates/firstlabel-check.md) and [results](OpticalStates/firstlabel-data.csv). |
+| Proof | [Derivation](OpticalStates/timeblur-proof.md) and boundary of validity. |
+| Simplicity | The clock convolves the time record. Two shifted copies of a cumulative error give the box response. |
+| Measurable distinction | [Tests](OpticalStates/timeblur-check.md) and [results](OpticalStates/timeblur-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The clock example uses faster control as the grid is refined. The pointer and its lasting memory remain separate systems.
+**Current limit.** This limits information available in each readout. The field driving the controller still needs its own cost calculation.
 
 ## Progress
 
@@ -976,8 +976,9 @@
 | [59J](OpticalStates/pricegap.md) | Is the remaining many-path gap real? | An independent bound rules out the earlier floor in the failed region. The eight-path price lies strictly between 0.069568 and 0.070516 at the selected point. |
 | [59K](OpticalStates/labelaudit.md) | Can one check the answer without trusting the meter’s probabilities? | Checking the named path or the unchanged wave gives a sharp lower price from two joint rates, including when the report probabilities are unknown. |
 | [59L](OpticalStates/firstlabel.md) | When can one correct answer certify a lasting choice? | A first-path audit bounds every later loss of confidence under nondemolition. A rotating probe can hide complete tick dependence from cumulative timing tests. |
-| [59M](#from-a-wave-to-a-detector-record) | Does the time surface put a price on a controller that hides path information in the clock? | Next |
-| [59N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [59M](OpticalStates/timeblur.md) | Does the time surface put a price on a controller that hides path information in the clock? | Any fixed independent delay with a density washes out the fast schedule as audit errors vanish. An exactly timed fraction can survive. |
+| [59N](#from-a-wave-to-a-detector-record) | How expensive is a field that rotates the permitted path? | Next |
+| [59O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4181,7 +4182,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 59L.** The first-label error controls all later conditional probabilities in one inequality. Averaging nearby ticks can erase the path information.
 
-**Next assignment, 59M.** Screen whether a finite physical bandwidth or bounded action on the actual control waveform prevents the timing counterexample. Distinguish a timing law for a calibrated probe from a delay inherent in light. Test whether a causal finite-cost device can still imitate a sharp path decision.
+**Eight hundred and twenty-fourth decision, 31 December 2026.** [59M](OpticalStates/timeblur.md) separates the cost of controlling a clock from blurring its readout and quantifies the part that can survive a fixed response.
+
+**Simplicity check after 59M.** The clock convolves the time record. Two shifted copies of a cumulative error give the box response.
+
+**Next assignment, 59N.** Screen whether an actual traveling control field can generate the rotating path pattern at bounded energy and action. Specify its coupling and bandwidth.
 
 ## Define what light could minimize
 
@@ -6032,6 +6037,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[59K · Ask the meter for one answer](OpticalStates/labelaudit.md)** Checking the named path or the unchanged wave gives a sharp lower price from two joint rates, including when the report probabilities are unknown.
 
 **[59L · Does a first answer last?](OpticalStates/firstlabel.md)** A first-path audit bounds every later loss of confidence under nondemolition. A rotating probe can hide complete tick dependence from cumulative timing tests.
+
+**[59M · Which clocks lose the timing clue?](OpticalStates/timeblur.md)** Any fixed independent delay with a density washes out the fast schedule as audit errors vanish. An exactly timed fraction can survive.
 
 ## Decide what survives
 

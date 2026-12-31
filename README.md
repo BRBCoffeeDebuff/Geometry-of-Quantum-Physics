@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Does a first answer last?](OpticalStates/firstlabel.md) A first-path audit bounds every later loss of confidence under nondemolition. A rotating probe can hide complete tick dependence from cumulative timing tests.
+**Current finding** · [Which clocks lose the timing clue?](OpticalStates/timeblur.md) Any fixed independent delay with a density washes out the fast schedule as audit errors vanish. An exactly timed fraction can survive.
 
 [What can one path announcement prove?](OpticalStates/what-an-answer-proves.md) An independent check can certify the outgoing wave. The time of its first announcement can still hide a rotating control. [Replay Notes 59G–59L](OpticalStates/README.md#replay).
 
@@ -758,6 +758,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [59J · Is the remaining many-path gap real?](OpticalStates/pricegap.md) | An independent bound rules out the earlier floor in the failed region. The eight-path price lies strictly between 0.069568 and 0.070516 at the selected point. |
 | [59K · Can one check the answer without trusting the meter’s probabilities?](OpticalStates/labelaudit.md) | Checking the named path or the unchanged wave gives a sharp lower price from two joint rates, including when the report probabilities are unknown. |
 | [59L · When can one correct answer certify a lasting choice?](OpticalStates/firstlabel.md) | A first-path audit bounds every later loss of confidence under nondemolition. A rotating probe can hide complete tick dependence from cumulative timing tests. |
+| [59M · Does the time surface put a price on a controller that hides path information in the clock?](OpticalStates/timeblur.md) | Any fixed independent delay with a density washes out the fast schedule as audit errors vanish. An exactly timed fraction can survive. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
