@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 67L.** Screen whether a measured balance of spent, stored and outgoing energy can replace the independent mean incident bound without assuming a calibrated photon source.
+**Current assignment — Note 67M.** Screen whether continuous measured withdrawals can replace binary flags and a minimum payment, and infer the reserve required by a wave model.
 
 ## Current assessment
 
@@ -166,14 +166,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 67K |
+| Criterion | Assessment after 67L |
 |---|---|
-| Proof | [67K](LocalExchange/switchcurve.md) A circle gives the exact long-run separation criterion for this score. With one-unit stores, the example favors 23.82% direct settings. |
-| Simplicity | A point on two axes replaces a scan of every switch probability. |
-| Measurable distinction | [Design](LocalExchange/switchcurve-protocol.md) and [simulations](LocalExchange/switchcurve-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [67L](LocalExchange/alltheheat.md) A measured total can replace an assumed mean source energy. Counting only the energy attached to reports gives a false positive. |
+| Simplicity | A receiver can pay once and end full, so a finite total meter range suffices even with adaptive bursts. |
+| Measurable distinction | [Design](LocalExchange/alltheheat-protocol.md) and [simulations](LocalExchange/alltheheat-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** At 95% absorption with half-unit stores no setting restores the gap for this source. The one-unit design needs stringent calibration.
+**Current limit.** All waste, exits and changes in reserves must be bounded. Paid flags still need a physical calibration.
 
 ## Progress
 
@@ -1259,8 +1259,9 @@
 | [67I](LocalExchange/refillcap.md) | What meter range covers a mark and the refill it can hide? | A bright range of three units covers a half-unit store for this inequality. A two-unit range can miss a refill. |
 | [67J](LocalExchange/paidchoice.md) | Can randomized routing and actual payments replace the mixer response calibration? | The noisy photon score is .90125. Divisible waves with half-unit stores and at most one input unit on average are bounded by .87268. |
 | [67K](LocalExchange/switchcurve.md) | Which switch bias maximizes the difference, and when can no choice work? | A circle gives the exact long-run separation criterion for this score. With one-unit stores, the example favors 23.82% direct settings. |
-| [67L](#from-a-wave-to-a-detector-record) | Screen whether a measured balance of spent, stored and outgoing energy can replace the independent mean incident bound without assuming a calibrated photon source. | Next |
-| [67M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [67L](LocalExchange/alltheheat.md) | Can the measured outputs replace a bound on the source? | A measured total can replace an assumed mean source energy. Counting only the energy attached to reports gives a false positive. |
+| [67M](#from-a-wave-to-a-detector-record) | Screen whether continuous measured withdrawals can replace binary flags and a minimum payment, and infer the reserve required by a wave model. | Next |
+| [67N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5322,7 +5323,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 67K.** A point on two axes replaces a scan of every switch probability.
 
-**Next assignment, 67L.** Screen whether a measured balance of spent, stored and outgoing energy can replace the independent mean incident bound without assuming a calibrated photon source.
+**Decision 1031, 31 December 2026.** [67L](LocalExchange/alltheheat.md) A measured total can replace an assumed mean source energy. Counting only the energy attached to reports gives a false positive. All waste, exits and changes in reserves must be bounded. Paid flags still need a physical calibration.
+
+**Simplicity check after 67L.** A receiver can pay once and end full, so a finite total meter range suffices even with adaptive bursts.
+
+**Next assignment, 67M.** Screen whether continuous measured withdrawals can replace binary flags and a minimum payment, and infer the reserve required by a wave model.
 
 ## Define what light could minimize
 
@@ -7587,6 +7592,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[67J · One switch, two ways to fund a mark](LocalExchange/paidchoice.md)** The noisy photon score is .90125. Divisible waves with half-unit stores and at most one input unit on average are bounded by .87268.
 
 **[67K · Which switch setting is worth testing?](LocalExchange/switchcurve.md)** A circle gives the exact long-run separation criterion for this score. With one-unit stores, the example favors 23.82% direct settings.
+
+**[67L · Counting all the heat](LocalExchange/alltheheat.md)** A measured total can replace an assumed mean source energy. Counting only the energy attached to reports gives a false positive.
 
 ## Decide what survives
 
