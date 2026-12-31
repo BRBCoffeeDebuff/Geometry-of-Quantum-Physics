@@ -3273,6 +3273,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Which clocks lose the timing clue?](OpticalStates/timeblur.md) · Any fixed independent delay with a density washes out the fast schedule as audit errors vanish. An exactly timed fraction can survive.
 
+## 745. A faster control can cost less action
+
+[A faster control can cost less action](OpticalStates/rotatingdrive.md) · A quadratic rate driven by one sine cycle per slot preserves the full timing clue with fixed energy and vanishing wave action. Its frequency cost diverges.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
