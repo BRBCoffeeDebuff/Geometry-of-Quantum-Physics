@@ -3153,6 +3153,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A plane under fluctuating gains](OpticalStates/fairplane.md) · An unbiased single-row change preserves every squared area on average. Repeated visits can select a pair in the limit. Simultaneous gains can keep all meter means while changing the pair law.
 
+## 715. What the gain label reveals
+
+[What the gain label reveals](OpticalStates/gainlaw.md) · Affine report frequencies and unbiased power force Bayesian gain probabilities. Resolving labels avoids an ill-conditioned calibration.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

@@ -604,7 +604,8 @@ def main():
                        "returnmodes.py", "returnmodes_plot.py",
                        "sixdelays.py", "sixdelays_plot.py",
                        "betweenticks.py", "betweenticks_plot.py",
-                       "fairplane.py", "fairplane_plot.py"):
+                       "fairplane.py", "fairplane_plot.py",
+                       "gainlaw.py", "gainlaw_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))
