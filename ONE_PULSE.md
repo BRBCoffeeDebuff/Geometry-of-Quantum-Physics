@@ -3077,6 +3077,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The globe at low contrast](OpticalStates/blurredglobe.md) · At the least information needed for all binary directions of contrast γ, the sharp visibility for every finite qubit analyzer is γ√3/2. One fixed trine at γ requires strictly more information, for every positive γ.
 
+## 696. Two angular averages
+
+[Two angular averages](OpticalStates/twomoments.md) · Two bounded averages for random orientations detect a strict information excess at every fixed imperfect positive contrast. At 90% contrast a conservative precision budget makes the test impractical.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
