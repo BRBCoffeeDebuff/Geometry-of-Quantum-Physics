@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 60A.** Screen whether a calibrated local interaction between source and receiver can break the equal-mean symmetry. Separate the allowed exchange operators from any assumption of a single excitation.
+**Current assignment — Note 60B.** Screen how strongly a bound on a single exchange constrains the entire distribution of receipts from a known time history.
 
 ## Current assessment
 
@@ -94,14 +94,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 59Z |
+| Criterion | Assessment after 60A |
 |---|---|
-| Proof | [Derivation](OpticalStates/paidclock-proof.md) and boundary of validity. |
-| Simplicity | The distance between complete waves cannot see which store holds a conserved total. The local observable must enter the mechanism. |
-| Measurable distinction | [Tests](OpticalStates/paidclock-check.md) and [results](OpticalStates/paidclock-data.csv). |
-| End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
+| Proof | [60A](LocalExchange/fork.md) A single conserving contact can preserve every wave overlap, the exchange cap and the complete mean curve while changing final variance from zero to 9/64. |
+| Simplicity | One coupled combination of branches explains every mean. A second moment resolves them. |
+| Measurable distinction | [Design](LocalExchange/fork-protocol.md) and [simulations](LocalExchange/fork-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** This construction assumes local energy levels and a global control interaction. It does not derive a universal action unit.
+**Current limit.** The contact has selectable transitions and the energy scale comes from calibration.
 
 ## Progress
 
@@ -994,8 +994,9 @@
 | [59X](OpticalStates/wrongdate.md) | Does a fallible first date still constrain the clock? | Two counts bound the launch mean without permanent records. A longer window gives a sharper lower limit including the observed error probability. |
 | [59Y](OpticalStates/pairedshift.md) | What is the least timing cost if some dates can be wrong? | Their spacing records a stable date and reaches the sharp accuracy-dependent mean clock cost for smooth waiting laws. The waiting probabilities still enter through the initial wave. |
 | [59Z](OpticalStates/paidclock.md) | Does the least clock price select an energy per mark? | An energy-conserving change of interaction preserves the launch spectrum, every date probability and the mean gain. One device pays two units. The other pays one or three. |
-| [60A](#from-a-wave-to-a-detector-record) | Can a local exchange law select a fixed payment without putting the unit into the allowed states? | Next |
-| [60B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [60A](LocalExchange/fork.md) | Can a strict bound on one exchange force a unique payment? | A single conserving contact can preserve every wave overlap, the exchange cap and the complete mean curve while changing final variance from zero to 9/64. |
+| [60B](#from-a-wave-to-a-detector-record) | Screen how strongly a bound on a single exchange constrains the entire distribution of receipts from a known time history. | Next |
+| [60C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4257,7 +4258,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 59Z.** The distance between complete waves cannot see which store holds a conserved total. The local observable must enter the mechanism.
 
-**Next assignment, 60A.** Screen whether a calibrated local interaction between source and receiver can break the equal-mean symmetry. Separate the allowed exchange operators from any assumption of a single excitation.
+**Decision 838, 31 December 2026.** [60A](LocalExchange/fork.md) A single conserving contact can preserve every wave overlap, the exchange cap and the complete mean curve while changing final variance from zero to 9/64. The contact has selectable transitions and the energy scale comes from calibration.
+
+**Simplicity check after 60A.** One coupled combination of branches explains every mean. A second moment resolves them.
+
+**Next assignment, 60B.** Screen how strongly a bound on a single exchange constrains the entire distribution of receipts from a known time history.
 
 ## Define what light could minimize
 
@@ -6136,6 +6141,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[59Y · Two moving pointers can keep one fixed date](OpticalStates/pairedshift.md)** Their spacing records a stable date and reaches the sharp accuracy-dependent mean clock cost for smooth waiting laws. The waiting probabilities still enter through the initial wave.
 
 **[59Z · The same clock can pay two different ways](OpticalStates/paidclock.md)** An energy-conserving change of interaction preserves the launch spectrum, every date probability and the mean gain. One device pays two units. The other pays one or three.
+
+**[60A · Identical power can hide two different payments](LocalExchange/fork.md)** A single conserving contact can preserve every wave overlap, the exchange cap and the complete mean curve while changing final variance from zero to 9/64.
 
 ## Decide what survives
 
