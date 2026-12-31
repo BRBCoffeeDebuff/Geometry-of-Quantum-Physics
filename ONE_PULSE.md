@@ -3113,6 +3113,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [How much noise can hide unequal amounts?](OpticalStates/unsteady.md) · The corrected split score can be exactly one with means 1.04 and 0.96. With bounded aligned noise a two-step comparison still forces all means together in the quiet limit.
 
+## 705. One four-port histogram can hide different noise
+
+[One four-port histogram can hide different noise](OpticalStates/noiseshape.md) · For two occupied modes and two or more blanks, three axis variances bound the noise in every occupied direction. Two four-port settings or one five-port setting determine all first and second moments. One four-port histogram can conceal different fluctuations.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

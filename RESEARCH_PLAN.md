@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 57Z.** Screen whether finitely many aligned noise measurements can replace the uniform ceiling. Start with two full modes and two blanks. Compare directly measuring the means, and test whether the leading error can scale with variance instead of standard deviation.
+**Current assignment — Note 58A.** Screen exact certification of a whole occupation law from one setting. Test whether perfect counts in a regular tetrahedral analyzer rule out hidden fluctuations, even though general moment recovery fails there. Compare a five-port design and seek an explicit counterfeit.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 57Y](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 57Z](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [When does one fluctuation fix a common amount?](OpticalStates/what-one-fluctuation-fixes.md) A surface selects a direction. Repeated readings test whether all occupied modes must carry the same amount. [Replay Notes 57Q–57X](OpticalStates/README.md#replay).
 
@@ -78,14 +78,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 57Y |
+| Criterion | Assessment after 57Z |
 |---|---|
-| Proof | [Derivation](OpticalStates/unsteady-proof.md) and boundary of validity. |
-| Simplicity | A single bound on aligned noise suffices for the mathematics. It is hard to justify from a few calibrations, and the bound is loose. |
-| Measurable distinction | [Tests](OpticalStates/unsteady-check.md) and [results](OpticalStates/unsteady-data.csv). |
+| Proof | [Derivation](OpticalStates/noiseshape-proof.md) and boundary of validity. |
+| Simplicity | Three ordinary means are simpler for the amounts. Previously a uniform noise ceiling was supplied. Three variances now bound it, provided the universal consistency assumptions hold. |
+| Measurable distinction | [Tests](OpticalStates/noiseshape-check.md) and [results](OpticalStates/noiseshape-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The comparison assumes exact dark modes, conserved total and consistency. No universal size or click physics follows.
+**Current limit.** Finitely many settings do not verify all-bases consistency. All first and second moments can still leave entire histograms undecided. The optimal noise dependence in 57Y remains unresolved.
 
 ## Progress
 
@@ -925,8 +925,9 @@
 | [57W](OpticalStates/finitecollision.md) | Can a finite experiment expose the tag conflict? | Five calibrated settings require a worst collision rate of at least 1.47%. A 223-setting construction uses straight-through alignment alone. The tested 24-basis controls allow perfect avoidance. |
 | [57X](OpticalStates/commonheight.md) | Can one fluctuation force equal amounts across every full mode? | With steady full modes, a conserved total and consistent readings in every basis, twice one output’s standard deviation bounds every full amount from below. Reaching the average fixes all full amounts and the determinant probabilities. |
 | [57Y](OpticalStates/unsteady.md) | Can uneven signals hide behind a perfect split when full modes fluctuate? | The corrected split score can be exactly one with means 1.04 and 0.96. With bounded aligned noise a two-step comparison still forces all means together in the quiet limit. |
-| [57Z](#from-a-wave-to-a-detector-record) | Can finite checks control the noise in every occupied direction? | Next |
-| [58A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [57Z](OpticalStates/noiseshape.md) | Can finitely many aligned calibrations cover every direction? | For two occupied modes and two or more blanks, three axis variances bound the noise in every occupied direction. Two four-port settings or one five-port setting determine all first and second moments. One four-port histogram can conceal different fluctuations. |
+| [58A](#from-a-wave-to-a-detector-record) | Can one setting force the entire count law? | Next |
+| [58B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3968,7 +3969,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 57Y.** A single bound on aligned noise suffices for the mathematics. It is hard to justify from a few calibrations, and the bound is loose.
 
-**Next assignment, 57Z.** Screen whether finitely many aligned noise measurements can replace the uniform ceiling. Start with two full modes and two blanks. Compare directly measuring the means, and test whether the leading error can scale with variance instead of standard deviation.
+**Seven hundred and eighty-fifth decision, 31 December 2026.** [57Z](OpticalStates/noiseshape.md) recovers the standard polarization variance shape from consistent continuous readings via a bilinear extension. A complete histogram at one four-port setting can be misleading.
+
+**Simplicity check after 57Z.** Three ordinary means are simpler for the amounts. Previously a uniform noise ceiling was supplied. Three variances now bound it, provided the universal consistency assumptions hold.
+
+**Next assignment, 58A.** Screen exact certification of a whole occupation law from one setting. Test whether perfect counts in a regular tetrahedral analyzer rule out hidden fluctuations, even though general moment recovery fails there. Compare a five-port design and seek an explicit counterfeit.
 
 ## Define what light could minimize
 
@@ -5741,6 +5746,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[57X · One fluctuation bounds every full amount](OpticalStates/commonheight.md)** With steady full modes, a conserved total and consistent readings in every basis, twice one output’s standard deviation bounds every full amount from below. Reaching the average fixes all full amounts and the determinant probabilities.
 
 **[57Y · How much noise can hide unequal amounts?](OpticalStates/unsteady.md)** The corrected split score can be exactly one with means 1.04 and 0.96. With bounded aligned noise a two-step comparison still forces all means together in the quiet limit.
+
+**[57Z · One four-port histogram can hide different noise](OpticalStates/noiseshape.md)** For two occupied modes and two or more blanks, three axis variances bound the noise in every occupied direction. Two four-port settings or one five-port setting determine all first and second moments. One four-port histogram can conceal different fluctuations.
 
 ## Decide what survives
 
