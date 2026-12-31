@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [One fluctuation bounds every full amount](OpticalStates/commonheight.md) With steady full modes, a conserved total and consistent readings in every basis, twice one output’s standard deviation bounds every full amount from below. Reaching the average fixes all full amounts and the determinant probabilities.
 
+[When does one fluctuation fix a common amount?](OpticalStates/what-one-fluctuation-fixes.md) A surface selects a direction. Repeated readings test whether all occupied modes must carry the same amount. [Replay Notes 57Q–57X](OpticalStates/README.md#replay).
+
 [How far can one classical globe explain a qubit?](OpticalStates/what-the-globe-keeps.md) A point on a globe answers every binary question. Three lamps set the sharp contrast limit for arbitrary finite analyzers. [Replay Notes 57H–57P](OpticalStates/README.md#replay).
 
 [Can we record a light pulse before choosing what to cancel?](OpticalStates/what-darkness-costs.md) Two late choices test a common classical record. A random interval fits every ideal cancellation and shows how its geometry differs from the wave’s. [Replay Notes 56Y–57G](OpticalStates/README.md#replay).
