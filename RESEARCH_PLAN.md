@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 58Q.** Screen a late choice between continued monitoring and interference. Does the least movement compatible with the record erase too much phase? Seek a sharp finite tradeoff and compare to the diagonal quantum instrument.
+**Current assignment — Note 58R.** Screen the many weak probe limit at fixed total dephasing. Test whether retaining interference costs unbounded physical variation and whether a sparse phase check suffices.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 58P](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 58Q](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What does a third port tell us about the Born rule?](OpticalStates/what-the-third-port-fixes.md) A second meter left undisturbed fixes the probabilities of a local gain probe under stated assumptions. Two ports alone miss a fourth-power alternative. [Replay Notes 58E–58L](OpticalStates/README.md#replay).
 
@@ -82,14 +82,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 58P |
+| Criterion | Assessment after 58Q |
 |---|---|
-| Proof | [Derivation](OpticalStates/manylate-proof.md) and boundary of validity. |
-| Simplicity | The quantum likelihood product is shorter. A common part of the meter responses explains why one jump suffices. |
-| Measurable distinction | [Tests](OpticalStates/manylate-check.md) and [results](OpticalStates/manylate-data.csv). |
+| Proof | [Derivation](OpticalStates/latefringe-proof.md) and boundary of validity. |
+| Simplicity | A size-weighted average produces the exact cost. Conventional quantum optics needs only diagonal amplitudes. |
+| Measurable distinction | [Tests](OpticalStates/latefringe-check.md) and [results](OpticalStates/latefringe-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The lower bound needs actual initial loading and conditional calibration.
+**Current limit.** The same two-arm input must reach both tests with no rewriting after the choice.
 
 ## Progress
 
@@ -946,8 +946,9 @@
 | [58N](OpticalStates/wholepast.md) | Can causality and the conditional wave force a binary reading? | A calibrated bounded receiver using the same rule on conditional shares must read zero or one. At 1% one-step discrepancy the sharp mean distance score at half input is 7.39%. |
 | [58O](OpticalStates/twolate.md) | How much was really left after the early gate? | Two meters distinguish a fixed half from a mixture of empty and full when disturbance and shared noise are bounded. A move of 0.30 suffices to hide the difference. |
 | [58P](OpticalStates/manylate.md) | How often must the amount change? | A controller can imitate every sequence of calibrated occupation readings by waiting and jumping once. Adjacent pairs certify the exact minimum movement. |
-| [58Q](#from-a-wave-to-a-detector-record) | Can a fringe separate two identical records? | Next |
-| [58R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [58Q](OpticalStates/latefringe.md) | Can a fringe tell two identical records apart? | With three reports the cheapest physical imitation allows 40% contrast. An ideal probe keeps 80%. A sharp bound prices the difference. |
+| [58R](#from-a-wave-to-a-detector-record) | Can a bounded current keep a monitored wave coherent? | Next |
+| [58S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4059,7 +4060,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 58P.** The quantum likelihood product is shorter. A common part of the meter responses explains why one jump suffices.
 
-**Next assignment, 58Q.** Screen a late choice between continued monitoring and interference. Does the least movement compatible with the record erase too much phase? Seek a sharp finite tradeoff and compare to the diagonal quantum instrument.
+**Eight hundred and second decision, 31 December 2026.** [58Q](OpticalStates/latefringe.md) separates the cheapest one-jump imitation from a phase-preserving update at a late fork.
+
+**Simplicity check after 58Q.** A size-weighted average produces the exact cost. Conventional quantum optics needs only diagonal amplitudes.
+
+**Next assignment, 58R.** Screen the many weak probe limit at fixed total dephasing. Test whether retaining interference costs unbounded physical variation and whether a sparse phase check suffices.
 
 ## Define what light could minimize
 
@@ -5866,6 +5871,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[58O · Two late probes](OpticalStates/twolate.md)** Two meters distinguish a fixed half from a mixture of empty and full when disturbance and shared noise are bounded. A move of 0.30 suffices to hide the difference.
 
 **[58P · The price of a long record](OpticalStates/manylate.md)** A controller can imitate every sequence of calibrated occupation readings by waiting and jumping once. Adjacent pairs certify the exact minimum movement.
+
+**[58Q · A phase test after the first report](OpticalStates/latefringe.md)** With three reports the cheapest physical imitation allows 40% contrast. An ideal probe keeps 80%. A sharp bound prices the difference.
 
 ## Decide what survives
 

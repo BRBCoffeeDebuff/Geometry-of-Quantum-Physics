@@ -3181,6 +3181,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The price of a long record](OpticalStates/manylate.md) · A controller can imitate every sequence of calibrated occupation readings by waiting and jumping once. Adjacent pairs certify the exact minimum movement.
 
+## 722. A phase test after the first report
+
+[A phase test after the first report](OpticalStates/latefringe.md) · With three reports the cheapest physical imitation allows 40% contrast. An ideal probe keeps 80%. A sharp bound prices the difference.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
