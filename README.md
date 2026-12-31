@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [The meter next door](OpticalStates/quietneighbor.md) With two occupied and two empty directions, preserving the neighbor's unconditional report frequencies forces affine gain probabilities and zero mean bias for an informative common rule.
+**Current finding** · [The third port matters](OpticalStates/faintport.md) Three ports force the usual gain probabilities under an informative rule active at arbitrarily faint inputs. Two ports allow a fourth-power alternative. A threshold gives another exception.
 
 [What can four meters settle?](OpticalStates/what-four-meters-settle.md) A binary pattern can fix all pair probabilities under strict conditions. A delayed control pulse tests the required sensitivity. [Replay Notes 57Y–58D](OpticalStates/README.md#replay).
 
@@ -721,6 +721,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [58I · Can a local gain update turn a plane into a pair of whole readings?](OpticalStates/fairplane.md) | An unbiased single-row change preserves every squared area on average. Repeated visits can select a pair in the limit. Simultaneous gains can keep all meter means while changing the pair law. |
 | [58J · Can local calibration supply the random gain law?](OpticalStates/gainlaw.md) | Affine report frequencies and unbiased power force Bayesian gain probabilities. Resolving labels avoids an ill-conditioned calibration. |
 | [58K · Can a second untouched meter determine the noise law?](OpticalStates/quietneighbor.md) | With two occupied and two empty directions, preserving the neighbor's unconditional report frequencies forces affine gain probabilities and zero mean bias for an informative common rule. |
+| [58L · Does the same rule follow for one wave?](OpticalStates/faintport.md) | Three ports force the usual gain probabilities under an informative rule active at arbitrarily faint inputs. Two ports allow a fourth-power alternative. A threshold gives another exception. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
