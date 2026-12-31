@@ -65,6 +65,11 @@ For $\lambda=.5$ the maximum $W=.5T-4D$ is .25750805. A secret family flag enabl
 
 Randomize all five preparation families, blind the device, log joint outputs and assign invalid scores zero, including their effects in the budget. Calibrate clock drift, mode phase, losses, false reports, multiple excitations and memory independently. Use **python3 -B cycledate.py**, seed 65001. Propagated row measurements attain the scalar dual within $10^{-8}$ over the [grid](cycledate-data.csv). All reconstructed dual matrices have smallest eigenvalues above $-10^{-8}$. The column named dual subtracts the constant $\lambda$ from (2) for numerical stability, using the reduced value directly for a perfect bit.
 
-**Rounding check.** The [rational calculation](checks/deadline_bound.py) prices every label and bit separately with a slight upward rounding of the two diagonal multipliers. The weighted score is below .257508049 and the perfect-bit cost exceeds .13334979755. The displayed .13335 rounds up slightly and would be too strong as a literal lower bound.
+**Rounding check.** The [rational calculation](checks/deadline_bound.py) prices every label and bit separately with a slight upward rounding of the two diagonal multipliers. For the other side it takes decimal approximations to the constructed rows as exact rationals, divides the effect weights by their largest combined diagonal, then fills each deficit with a single-coordinate effect reporting that date and the correct visit at either endpoint. Spreading the effects over the five phase roots as above gives an exactly normalized measurement. Scoring the two windows directly brackets both optima,
+$$
+ .25750804866<H(.5)<.25750804868,\qquad
+ .13334979755<D_{\min}(T=1)<.13334979756 .
+$$
+The displayed .13335 rounds up slightly and would be too strong as a literal lower bound.
 
 At zero deficit even a complete extra record cannot distinguish the two visits. An absolute timestamp translating by a nonzero interval cannot have identical normalized distributions on the real line, since a probability cannot be periodic. How much real timing uncertainty is needed as the deficit tends to zero?

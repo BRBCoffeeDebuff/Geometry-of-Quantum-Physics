@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [How long must the longest path be?](LocalExchange/dialdeadline.md) A four-position clock needs a maximum added delay of at least 26 slots to reach a combined score of 1.49. A forward optical network attains the bound. [Limits and next step](LocalExchange/README.md#research-record)
 
+[Can the clock tell which turn it is on?](LocalExchange/what-a-clock-can-keep.md) Two sets of four dates predict an unseen interference pair. A deadline prices the longest path. An exact energy receipt would restrict the same clock. [Proofs and replay](LocalExchange/README.md).
+
 [Can the same flash tell us when and which color?](LocalExchange/what-a-clock-can-label.md) Three counts test whether a color belongs to the same time stamp. A four-arm comparison tests the shape of the beat. [Proofs and replay](LocalExchange/README.md).
 
 [Can a detector save yesterday’s light?](LocalExchange/what-a-meter-saves.md) Two analyzer angles test whether a continuous wave can supply the observed energy even when receivers save some for later. Separate comparisons test one amount and one destination. [Proofs and replay](LocalExchange/README.md).
