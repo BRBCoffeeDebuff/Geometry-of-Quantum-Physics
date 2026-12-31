@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 63D.** Screen a quantitative finite-duration penalty on integrated absence. Compare it with exact closed cycles and ask whether access to the full time history fixes the best pulse.
+**Current assignment — Note 63E.** Screen whether the measured absence histories by themselves can certify the geometric bound or require phase information. Test a comparison with finite peak loss and bounded transitions.
 
 ## Current assessment
 
@@ -116,14 +116,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 63C |
+| Criterion | Assessment after 63D |
 |---|---|
-| Proof | [63C](LocalExchange/exposure.md) For one final event, overlap bounds the two integrated probabilities of a missing mark. A known smooth exchange reaches the mean-cost limit on the infinite time line. |
-| Simplicity | A single overlap and the area under an absence curve explain the tradeoff. Finite duration makes equality impossible at nonzero signal. |
-| Measurable distinction | [Design](LocalExchange/exposure-protocol.md) and [simulations](LocalExchange/exposure-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [63D](LocalExchange/arc.md) The complex overlap of two responses gives a sharp time and integrated-absence tradeoff with ideal end rotations. At duration $2\pi$ and unit separation perfect contrast costs 1.00770. |
+| Simplicity | Two disk coordinates and a one-dimensional integral bound arbitrary hidden systems. Two driven amplitudes and a spare marked direction attain the ideal limit. |
+| Measurable distinction | [Design](LocalExchange/arc-protocol.md) and [simulations](LocalExchange/arc-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The finite simulation retains a small error and the proposed 50,000 trials per rate cannot resolve the area gain with the stated conservative bound.
+**Current limit.** The control can temporarily erase the mark. Arbitrarily fast end rotations and quantum event probabilities are assumed.
 
 ## Progress
 
@@ -1097,8 +1097,9 @@
 | [63A](LocalExchange/product.md) | Can an entangled reference improve the private input guarantee? | For a bit with bounded transverse disturbance and an independent preparation, a single angle gives the exact one-use probability difference for $gT\le\pi/4$. At time 0.5 in the example the difference is 0.07726. |
 | [63B](LocalExchange/borrow.md) | Can a conserving probe tell how much energy an existing mark stores? | A common strictly conserving probe misses the split. A timed detuned cycle distinguishes the gaps and returns the bit, with 37.5% midpoint absence. |
 | [63C](LocalExchange/exposure.md) | How little time can a successful probe spend with the mark missing? | For one final event, overlap bounds the two integrated probabilities of a missing mark. A known smooth exchange reaches the mean-cost limit on the infinite time line. |
-| [63D](#from-a-wave-to-a-detector-record) | Screen a quantitative finite-duration penalty on integrated absence. Compare it with exact closed cycles and ask whether access to the full time history fixes the best pulse. | Next |
-| [63E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [63D](LocalExchange/arc.md) | What is the least integrated absence at a fixed duration and readout contrast? | The complex overlap of two responses gives a sharp time and integrated-absence tradeoff with ideal end rotations. At duration $2\pi$ and unit separation perfect contrast costs 1.00770. |
+| [63E](#from-a-wave-to-a-detector-record) | Screen whether the measured absence histories by themselves can certify the geometric bound or require phase information. Test a comparison with finite peak loss and bounded transitions. | Next |
+| [63F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4695,7 +4696,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 63C.** A single overlap and the area under an absence curve explain the tradeoff. Finite duration makes equality impossible at nonzero signal.
 
-**Next assignment, 63D.** Screen a quantitative finite-duration penalty on integrated absence. Compare it with exact closed cycles and ask whether access to the full time history fixes the best pulse.
+**Decision 919, 31 December 2026.** [63D](LocalExchange/arc.md) The complex overlap of two responses gives a sharp time and integrated-absence tradeoff with ideal end rotations. At duration $2\pi$ and unit separation perfect contrast costs 1.00770. The control can temporarily erase the mark. Arbitrarily fast end rotations and quantum event probabilities are assumed.
+
+**Simplicity check after 63D.** Two disk coordinates and a one-dimensional integral bound arbitrary hidden systems. Two driven amplitudes and a spare marked direction attain the ideal limit.
+
+**Next assignment, 63E.** Screen whether the measured absence histories by themselves can certify the geometric bound or require phase information. Test a comparison with finite peak loss and bounded transitions.
 
 ## Define what light could minimize
 
@@ -6736,6 +6741,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[63B · Returning a mark can hide a temporary erasure](LocalExchange/borrow.md)** A common strictly conserving probe misses the split. A timed detuned cycle distinguishes the gaps and returns the bit, with 37.5% midpoint absence.
 
 **[63C · The minimum time a mark must be at risk](LocalExchange/exposure.md)** For one final event, overlap bounds the two integrated probabilities of a missing mark. A known smooth exchange reaches the mean-cost limit on the infinite time line.
+
+**[63D · How a deadline bends the least disturbing path](LocalExchange/arc.md)** The complex overlap of two responses gives a sharp time and integrated-absence tradeoff with ideal end rotations. At duration $2\pi$ and unit separation perfect contrast costs 1.00770.
 
 ## Decide what survives
 
