@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 62H.** Screen a simpler bound on the late high-energy probability from bandwidth alone. Compare with the early-time inequality on the same preparation and identify when the additional observation is informative.
+**Current assignment — Note 62I.** Screen whether an unobserved static contact can leave the source empty permanently. Start with a single ready direction at or below the receiver threshold. Compare one-time transfer, long-time averages and actual decay into a continuum, including known bound states.
 
 ## Current assessment
 
@@ -110,14 +110,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 62G |
+| Criterion | Assessment after 62H |
 |---|---|
-| Proof | [62G](LocalExchange/two-times.md) At the stated bandwidth, early departure of 9% and late departure of 30% can coexist. Requiring the late 30% to lie high in the receiver spectrum excludes that combination. |
-| Simplicity | The two readings replace a short-time derivative and unknown coupling by a bandwidth assumption. |
-| Measurable distinction | [Design](LocalExchange/two-times-protocol.md) and [simulations](LocalExchange/two-times-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [62H](LocalExchange/ceiling.md) A band starting 0.8 occupied widths above the initial mean can receive at most 36% of launches. The additional early measurement tightens this binary test only below an explicit crossover. |
+| Simplicity | The standard distance between two states gives a simpler single-time test, even with negative offsets elsewhere. |
+| Measurable distinction | [Design](LocalExchange/ceiling-protocol.md) and [simulations](LocalExchange/ceiling-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A small unmeasured population at high frequency can defeat the inference. The observations must use independent fresh preparations.
+**Current limit.** The ceiling requires a certified occupied width and the specified energy measurement. It says nothing about permanent recording.
 
 ## Progress
 
@@ -1069,8 +1069,9 @@
 | [62E](LocalExchange/strength.md) | How strongly must a detuned junction couple to its two entrances? | Two conserved moments give the sharp coupling strength needed for any prescribed interior split in a static three-mode junction. A finite time reaches the weakest contact exactly only for an odd-over-odd gap ratio. |
 | [62F](LocalExchange/spectrum.md) | Can the outgoing spectrum replace a map of the receiver? | Survival and two outgoing energy moments bound the source coupling for any receiver, even a continuous band. At most two outgoing levels suffice to approach the best bound from those data. |
 | [62G](LocalExchange/two-times.md) | Can an early source reading test the energy of a later release? | At the stated bandwidth, early departure of 9% and late departure of 30% can coexist. Requiring the late 30% to lie high in the receiver spectrum excludes that combination. |
-| [62H](#from-a-wave-to-a-detector-record) | Screen a simpler bound on the late high-energy probability from bandwidth alone. Compare with the early-time inequality on the same preparation and identify when the additional observation is informative. | Next |
-| [62I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [62H](LocalExchange/ceiling.md) | What can a single late energy reading already exclude? | A band starting 0.8 occupied widths above the initial mean can receive at most 36% of launches. The additional early measurement tightens this binary test only below an explicit crossover. |
+| [62I](#from-a-wave-to-a-detector-record) | Screen whether an unobserved static contact can leave the source empty permanently. Start with a single ready direction at or below the receiver threshold. Compare one-time transfer, long-time averages and actual decay into a continuum, including known bound states. | Next |
+| [62J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4576,7 +4577,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 62G.** The two readings replace a short-time derivative and unknown coupling by a bandwidth assumption.
 
-**Next assignment, 62H.** Screen a simpler bound on the late high-energy probability from bandwidth alone. Compare with the early-time inequality on the same preparation and identify when the additional observation is informative.
+**Decision 897, 31 December 2026.** [62H](LocalExchange/ceiling.md) A band starting 0.8 occupied widths above the initial mean can receive at most 36% of launches. The additional early measurement tightens this binary test only below an explicit crossover. The ceiling requires a certified occupied width and the specified energy measurement. It says nothing about permanent recording.
+
+**Simplicity check after 62H.** The standard distance between two states gives a simpler single-time test, even with negative offsets elsewhere.
+
+**Next assignment, 62I.** Screen whether an unobserved static contact can leave the source empty permanently. Start with a single ready direction at or below the receiver threshold. Compare one-time transfer, long-time averages and actual decay into a continuum, including known bound states.
 
 ## Define what light could minimize
 
@@ -6573,6 +6578,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[62F · One source mode and an arbitrary receiver](LocalExchange/spectrum.md)** Survival and two outgoing energy moments bound the source coupling for any receiver, even a continuous band. At most two outgoing levels suffice to approach the best bound from those data.
 
 **[62G · Two measurements at different times can test one source](LocalExchange/two-times.md)** At the stated bandwidth, early departure of 9% and late departure of 30% can coexist. Requiring the late 30% to lie high in the receiver spectrum excludes that combination.
+
+**[62H · When one reading is enough](LocalExchange/ceiling.md)** A band starting 0.8 occupied widths above the initial mean can receive at most 36% of launches. The additional early measurement tightens this binary test only below an explicit crossover.
 
 ## Decide what survives
 
