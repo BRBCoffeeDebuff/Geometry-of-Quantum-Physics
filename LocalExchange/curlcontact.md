@@ -16,12 +16,12 @@ $$
 $$
 Assume the field brackets are cone supported in space and time, with finite equal-time restrictions for the mixed bracket and first time derivatives of the self brackets. This is a condition on the actual contacts. Locality of an underlying theory need not guarantee such restrictions after arbitrary detector filtering.
 
-For specificity in the quantum convention set $K(k)=\langle[E(k),B(-k)^T]\rangle/i$ at equal times, suppressing the translation delta. Assume this nonzero contact involves at most first spatial derivatives of a delta. For either field F take the even part in t of
+For specificity in the quantum convention set $K(k)=\langle[E(k),B(-k)^T]\rangle/i$ at equal times, suppressing the translation delta. Assume this nonzero contact involves at most first spatial derivatives of a delta. For either field F define
 $$
- i\,\partial_t\langle[F(t,k),F(0,-k)^T]\rangle
- =\text{response before taking the even part}.
+ R_F(t,k)=i\,\partial_t\langle[F(t,k),F(0,-k)^T]\rangle,\qquad
+ G_F(t,k)=\tfrac12(R_F(t,k)+R_F(-t,k)).
 $$
-Write that even part as $G_F(t,k)=\int\cos(t\omega)dM_F(k,\omega)$ with finite positive matrix measures at nonnegative magnitudes, and $A_F=G_F(0,k)$. For a ground state, inserting intermediate states gives weights equal to the squared transition matrices times the transition angular frequency, summed over the two momentum signs with the reversed ordering transposed. Assume those sums exist. An analogous positive oscillator response can be imposed classically with Poisson brackets. This is additional physical structure beyond phase geometry. No assumption about the electric time derivative or a common dispersion is needed.
+Write this even part as $G_F(t,k)=\int\cos(t\omega)dM_F(k,\omega)$ with finite positive matrix measures at nonnegative magnitudes, and $A_F=G_F(0,k)$. For a ground state, inserting intermediate states gives weights equal to the squared transition matrices times the transition angular frequency, summed over the two momentum signs with the reversed ordering transposed. Assume those sums exist. An analogous positive oscillator response can be imposed classically with Poisson brackets. This is additional physical structure beyond phase geometry. No assumption about the electric time derivative or a common dispersion is needed.
 
 ## The mixed bracket and the leading power
 

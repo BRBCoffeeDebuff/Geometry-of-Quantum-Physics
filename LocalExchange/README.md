@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · Can a moving boundary reveal the wave law of light?](light-on-an-expanding-sphere.md)**
+**[New guide · Why the leading edge of a wave is only half the story](two-sides-of-the-light-cone.md)**
+
+Notes 70M–70U ask which physical premises can force the light law. [Leading edge](causalfront.md) · [Long waves](fullspeed.md) · [One reading](onequarter.md) · [Three directions](threedirections.md) · [Four lines](fourrays.md) · [Six lines](skybound.md) · [Local field](curlcontact.md) · [Moving observers](movingvacuum.md) · [Vacuum weights](travelfrequency.md)
+
+**[Previous guide · Can a moving boundary reveal the wave law of light?](light-on-an-expanding-sphere.md)**
 
 Notes 70D–70L ask when measured geometry forces a common clock and when it can identify a wave law. [Three clocks](sharedtime.md) · [One reference](onehistory.md) · [Continuous spectra](bandtime.md) · [Isotropy](roundwave.md) · [Minimum delay](fastlight.md) · [Outliers](beatmass.md) · [Boundary](fronttrace.md) · [Ten delays](shelltimes.md) · [Random delays](jitterwave.md)
 
@@ -147,6 +151,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 70V** · Screen which additional assumptions could force the higher correlations of a free field from this two-point result, and isolate what a classical wave ensemble can still reproduce.
 
 ## Replay
+
+**31 December 2026 check through 70U.** From the [70L guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f16189b39e8e7c59b3ce97df965ff1f37da0b9b8) through [70U](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c5b02a5e59aa7249b287aa871e34b229a8d9f616), an isolated replay of the nine new programs together reproduced 48 tables and nine figures byte for byte. Together with previous passes this covers 1,055 tables and 281 figures. The [guide](two-sides-of-the-light-cone.md) gives the short proof, transverse probes and contact counterexamples.
 
 **31 December 2026 check through 70L.** From the [70C guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3616e1b837444dc1722e34704b8718530639e875) through [70L](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/05b485b4bcbf1923a1d65fc4a2e854f0f68e9ed3), an isolated replay of the nine new programs together reproduced 48 tables and nine figures byte for byte. Together with previous passes this covers 1,007 tables and 272 figures. The [guide](light-on-an-expanding-sphere.md) connects the common clock, the shortest delay and the expanding boundary.
 

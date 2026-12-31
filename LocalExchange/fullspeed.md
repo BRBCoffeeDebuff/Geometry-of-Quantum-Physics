@@ -14,7 +14,7 @@ Use one line in wave-vector space, with signed angular wave number k. In more di
 $$
  C_t(k)=\int_0^\infty\cos(t\omega)\,d\nu_k(\omega),
 $$
-where $\nu_k$ is any probability measure. Assume its inverse spatial Fourier transform at each t is supported in $[-c|t|,c|t|]$, $c>0$. In higher dimensions projecting a compact ball onto a line gives this support. Use the continuous representative of the transform. We require as $k\to0$ through nonzero values that $\omega/|k|$ under $\nu_k$ tends in probability to c. Then
+where $\nu_k$ is any probability measure. Assume the inverse spatial Fourier transform of $C_t$ at each t is supported in $[-c|t|,c|t|]$, $c>0$. In higher dimensions projecting a compact ball onto a line gives this support. Use the continuous representative of the transform. We require as $k\to0$ through nonzero values that $\omega/|k|$ under $\nu_k$ tends in probability to c. Then
 $$
  \nu_k=\delta_{c|k|}\qquad\text{for every k}.
 $$

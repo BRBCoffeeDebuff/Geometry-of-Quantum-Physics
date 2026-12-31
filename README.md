@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [The split between traveling waves](LocalExchange/travelfrequency.md) Positivity and locality of the magnetic self bracket fix the two traveling weights and the Maxwell two-point matrix up to one common coefficient. A hidden directional bias produces a forbidden response between separated probes. [Limits and next step](LocalExchange/README.md#research-record)
 
+[Why the leading edge of a wave is only half the story](LocalExchange/two-sides-of-the-light-cone.md) A finite front alone allows a massive wave. Given local source-free field contacts, positive weights and nonnegative frequencies for every subluminal observer, the visible waves obey the light dispersion law. [Studies and replay](LocalExchange/README.md).
+
 [Can a moving boundary reveal the wave law of light?](LocalExchange/light-on-an-expanding-sphere.md) In an isotropic wave, two formulas select linear dispersion. One minimizes the wait for a given change of state under a calibrated speed cap. The other maximizes a measured match on an expanding sphere. Why a physical wave should attain either extremum remains open. [Studies and replay](LocalExchange/README.md).
 
 [What a distance between times can tell us](LocalExchange/what-a-clock-distance-gives.md) If all pairs on a continuous pure history match according to elapsed time and the table has finite rank, a fixed wave equation exists on that history. An oscillator defeats the extension to unrestricted histories. [Studies and replay](LocalExchange/README.md).
