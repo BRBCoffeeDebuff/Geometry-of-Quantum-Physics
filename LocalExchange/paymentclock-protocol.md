@@ -16,6 +16,10 @@ Use equal normalized rectangular action bands $[1,1.1]$ and $[2,2.1]$ with equal
 
 For one primary test use the cosine of the recorded time in these units, multiplied by two. Use 100,000 independent one-excitation launches, seed 64023. Reject the specified joint upper bound for an excess above .08 with absolute combined bias at most .025. Retain every launch, scoring invalid reports zero and counting their effect in the budget. State what is needed for an actual energy reading.
 
+## Extension of the screen before the general proof
+
+The numerical checks above concern the specified scale family. For the argument also examine arbitrary diagonal classical kernels with a standard Borel output. Is a single common dominating measure necessary for a delay-covariant time marginal? [Pellonpää, Theorem 1 and Remark 2](https://arxiv.org/pdf/1308.3154), [J. Phys. A](https://doi.org/10.1088/1751-8113/47/5/052002), require post-processing of a rank-one observable. Neither marginal here needs rank one. Further searches follow. No general classification of all joint measurements is sought.
+
 ## Search log
 
 ~~~text
@@ -42,4 +46,9 @@ site:arxiv.org "joint measurability" "Hellinger" covariant observables continuou
 site:arxiv.org "incompatibility" "time" "energy" compatible time observables absolute continuity operator bimeasure joint covariant group positive half line time kernel
 site:arxiv.org "asymmetry" "modes" clocks preserved coherence time translation covariant frequency multiplier quantum reference frames
 site:arxiv.org "time operator" Holevo structure "covariant" kernel time-of-arrival POVM energy half line positivity Fourier 2025
+site:arxiv.org "absolutely continuous" "jointly measurable" "dominated" commutative observables absolutely continuous POVM smearings position Markov kernels
+site:arxiv.org "joint measurability" observable "covariant" kernels compatibility Markov continuous outcomes quantum observables time translations Pellonpaa continuous spectrum
+site:arxiv.org jointly measurable abelian POVM commutative measurement joint observable covariant "post-processing" markov kernels absolute continuity nonatomic
+site:arxiv.org "joint observable" "absolutely continuous" location marginals smearing positive operator measures momentum covariance Carmeli
+"compatibility" "covariant time observables" absolute continuity energy smearing diagonal joint observable frequency Hellinger
 ~~~
