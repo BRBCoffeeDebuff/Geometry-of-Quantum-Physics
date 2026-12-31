@@ -3285,6 +3285,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [What does the time surface measure?](OpticalStates/ringarrival.md) · Pricing a periodic record amplitude gives a sharp sixth-root guarantee. The field driving the counter and the amplitude of its records can give different costs on the same kind of surface.
 
+## 748. The detector can make its own clock
+
+[The detector can make its own clock](OpticalStates/selftimer.md) · Starting energy and the initial count rate control the whole time and path law of an autonomous absorbing meter. Two internal levels attain the sixth-root exponent.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

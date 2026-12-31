@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 59Q.** Remove the prescribed waveform and the assumption of a periodic record. Test an autonomous absorbing meter with bounded mean preparation energy and bounded rate.
+**Current assignment — Note 59R.** Test whether a regular observed waiting histogram can replace the initial rate calibration in the autonomous bound.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 59P](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 59Q](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What can one path announcement prove?](OpticalStates/what-an-answer-proves.md) An independent check can certify the outgoing wave. The time of its first announcement can still hide a rotating control. [Replay Notes 59G–59L](OpticalStates/README.md#replay).
 
@@ -90,14 +90,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 59P |
+| Criterion | Assessment after 59Q |
 |---|---|
-| Proof | [Derivation](OpticalStates/ringarrival-proof.md) and boundary of validity. |
-| Simplicity | The choice of which boundary wave to fill is physical input. |
-| Measurable distinction | [Tests](OpticalStates/ringarrival-check.md) and [results](OpticalStates/ringarrival-data.csv). |
+| Proof | [Derivation](OpticalStates/selftimer-proof.md) and boundary of validity. |
+| Simplicity | A single estimate on the launch state controls every subsequent jump amplitude by contraction. |
+| Measurable distinction | [Tests](OpticalStates/selftimer-check.md) and [results](OpticalStates/selftimer-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A sharp result about event densities leaves open the cost of an autonomous meter.
+**Current limit.** The meter uses fixed Hamiltonians and absorbing quantum jumps. It assumes the rule for counts.
 
 ## Progress
 
@@ -980,8 +980,9 @@
 | [59N](OpticalStates/rotatingdrive.md) | How expensive is a field that rotates the permitted path? | A quadratic rate driven by one sine cycle per slot preserves the full timing clue with fixed energy and vanishing wave action. Its frequency cost diverges. |
 | [59O](OpticalStates/frequencycap.md) | What can a measured frequency budget exclude? | With bounded energy and root mean square frequency the timing discrepancy falls at worst as the fourth root of the interruption error at a balanced finish. Weak rapid waves attain this exponent. |
 | [59P](OpticalStates/ringarrival.md) | Can a clock amplitude itself carry the cost? | Pricing a periodic record amplitude gives a sharp sixth-root guarantee. The field driving the counter and the amplitude of its records can give different costs on the same kind of surface. |
-| [59Q](#from-a-wave-to-a-detector-record) | Does an autonomous detector obey a timing bound without assuming the spectrum of the answers? | Next |
-| [59R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [59Q](OpticalStates/selftimer.md) | Can a detector supply its own clock? | Starting energy and the initial count rate control the whole time and path law of an autonomous absorbing meter. Two internal levels attain the sixth-root exponent. |
+| [59R](#from-a-wave-to-a-detector-record) | Can an apparently ordinary wait conceal a very fast detector? | Next |
+| [59S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4201,7 +4202,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 59P.** The choice of which boundary wave to fill is physical input.
 
-**Next assignment, 59Q.** Remove the prescribed waveform and the assumption of a periodic record. Test an autonomous absorbing meter with bounded mean preparation energy and bounded rate.
+**Eight hundred and twenty-eighth decision, 31 December 2026.** [59Q](OpticalStates/selftimer.md) derives the timing exponent from autonomous dynamics with only two initial expectations. Either assumption alone can fail.
+
+**Simplicity check after 59Q.** A single estimate on the launch state controls every subsequent jump amplitude by contraction.
+
+**Next assignment, 59R.** Test whether a regular observed waiting histogram can replace the initial rate calibration in the autonomous bound.
 
 ## Define what light could minimize
 
@@ -6060,6 +6065,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[59O · How much can a small rapid ripple reveal?](OpticalStates/frequencycap.md)** With bounded energy and root mean square frequency the timing discrepancy falls at worst as the fourth root of the interruption error at a balanced finish. Weak rapid waves attain this exponent.
 
 **[59P · What does the time surface measure?](OpticalStates/ringarrival.md)** Pricing a periodic record amplitude gives a sharp sixth-root guarantee. The field driving the counter and the amplitude of its records can give different costs on the same kind of surface.
+
+**[59Q · The detector can make its own clock](OpticalStates/selftimer.md)** Starting energy and the initial count rate control the whole time and path law of an autonomous absorbing meter. Two internal levels attain the sixth-root exponent.
 
 ## Decide what survives
 
