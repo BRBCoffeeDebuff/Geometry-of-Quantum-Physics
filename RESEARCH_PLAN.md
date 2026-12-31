@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 67Z.** Test the missing switch with two fixed receivers. Check whether finite reserves can reproduce all fair photon records and determine the exact threshold with several distinct binary settings.
+**Current assignment — Note 68A.** Screen a strict source isolation condition. Test whether removing feedback about previous settings destroys the two-basis construction or changes its exact efficiency boundary.
 
 ## Current assessment
 
@@ -168,14 +168,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 67Y |
+| Criterion | Assessment after 67Z |
 |---|---|
-| Proof | [67Y](LocalExchange/rayshare.md) With physical output routing, the exact condition is that the largest demands per distinct ray add to at most one. Sharing one direction between two three-port bases gives a 60% boundary. |
-| Simplicity | A list of distinct directions replaces a search over adaptive histories in the ideal model. |
-| Measurable distinction | [Design](LocalExchange/rayshare-protocol.md) and [simulations](LocalExchange/rayshare-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [67Z](LocalExchange/bankswap.md) For m distinct binary bases, finite reserves permit exact fair photon records through absorption 2/m with fixed connections and 1/m with physical swaps. The two-basis construction pays every gate. |
+| Simplicity | A single hidden location explains how independent records can conceal repeated borrowing. The price includes shared preparation and past information. |
+| Measurable distinction | [Design](LocalExchange/bankswap-protocol.md) and [simulations](LocalExchange/bankswap-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A free input ensemble and a real switch are assumed. Increasing usable storage from .25 to one unit breaks the finite design.
+**Current limit.** The 128-pair control tests the specified half-unit rule. Neither the rule nor the more general limit derives an action unit.
 
 ## Progress
 
@@ -1275,8 +1275,9 @@
 | [67W](LocalExchange/heatchord.md) | Can a partial heat record do better than a full run? | Partial heating reduces the sufficient sample from 99,556 to 52,882 blocks on the same risk criteria. The factor of two target failed. |
 | [67X](LocalExchange/aiming.md) | How much can an adaptive wave actually gain? | Enclosing every adaptive aim cuts the sufficient count to 32,029 blocks of twelve launches with the same two heat readings. The conditional error targets are .001 and .05. |
 | [67Y](LocalExchange/rayshare.md) | Which optical directions have to be counted separately? | With physical output routing, the exact condition is that the largest demands per distinct ray add to at most one. Sharing one direction between two three-port bases gives a 60% boundary. |
-| [67Z](#from-a-wave-to-a-detector-record) | Test the missing switch with two fixed receivers. Check whether finite reserves can reproduce all fair photon records and determine the exact threshold with several distinct binary settings. | Next |
-| [68A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [67Z](LocalExchange/bankswap.md) | Can two fixed receivers use stored energy to imitate independent photon records? | For m distinct binary bases, finite reserves permit exact fair photon records through absorption 2/m with fixed connections and 1/m with physical swaps. The two-basis construction pays every gate. |
+| [68A](#from-a-wave-to-a-detector-record) | Screen a strict source isolation condition. Test whether removing feedback about previous settings destroys the two-basis construction or changes its exact efficiency boundary. | Next |
+| [68B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5395,7 +5396,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 67Y.** A list of distinct directions replaces a search over adaptive histories in the ideal model.
 
-**Next assignment, 67Z.** Test the missing switch with two fixed receivers. Check whether finite reserves can reproduce all fair photon records and determine the exact threshold with several distinct binary settings.
+**Decision 1045, 31 December 2026.** [67Z](LocalExchange/bankswap.md) For m distinct binary bases, finite reserves permit exact fair photon records through absorption 2/m with fixed connections and 1/m with physical swaps. The two-basis construction pays every gate. The 128-pair control tests the specified half-unit rule. Neither the rule nor the more general limit derives an action unit.
+
+**Simplicity check after 67Z.** A single hidden location explains how independent records can conceal repeated borrowing. The price includes shared preparation and past information.
+
+**Next assignment, 68A.** Screen a strict source isolation condition. Test whether removing feedback about previous settings destroys the two-basis construction or changes its exact efficiency boundary.
 
 ## Define what light could minimize
 
@@ -7688,6 +7693,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[67X · How feedback changes the heat test](LocalExchange/aiming.md)** Enclosing every adaptive aim cuts the sufficient count to 32,029 blocks of twelve launches with the same two heat readings. The conditional error targets are .001 and .05.
 
 **[67Y · When two settings use the same wave](LocalExchange/rayshare.md)** With physical output routing, the exact condition is that the largest demands per distinct ray add to at most one. Sharing one direction between two three-port bases gives a 60% boundary.
+
+**[67Z · A half-unit store can hide the whole history](LocalExchange/bankswap.md)** For m distinct binary bases, finite reserves permit exact fair photon records through absorption 2/m with fixed connections and 1/m with physical swaps. The two-basis construction pays every gate.
 
 ## Decide what survives
 
