@@ -8,6 +8,8 @@ For eight equal slots the one-photon prediction is **93.75%** disagreement among
 
 ![The imaginary parts at A match until the deadline. With sufficient slots the predicted rate rises above the triangle bound.](beforetail.png)
 
+**Physical scope, updated after [67C](erasepath.md).** This argument uses envelopes with exact time boundaries. Distinct square-integrable complex waves with frequencies bounded below cannot agree exactly on an open interval. The analytic amplitude need not itself be a causal detector input. Applying this result to a real receiver requires a separate account of what that receiver can read.
+
 ## Switch in the gap
 
 Use the [66W geometry](watchedtap.md), with a quarter of the power in the prompt arm, a balanced final mixer, and three possible settings. A *single* incoming temporal mode consists of $n$ identical pulselets, each with amplitude $1/\sqrt n$. Their separation equals the time delay in the surviving part of the tapped arm. Allow a gap between pulselets. Align the three local clocks by known transit times. There is no need to send the measurements from one station to another.

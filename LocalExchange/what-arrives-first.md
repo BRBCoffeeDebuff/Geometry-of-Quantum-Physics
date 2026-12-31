@@ -55,8 +55,14 @@ The noisy example assumes a 3% chance of vacuum, 96% chance of one photon, 1% ch
 
 First calibrate all the fields, switches and actual latch times independently. Test whether the receiver can learn the setting from any extra input before the deadline. The six [registered tests](README.md#research-record) use seeds 66023–66026 and 67001–67002. Adding their stated false rejection bounds gives less than $10^{-14}$ if all respective assumptions, independence and calibration budgets hold. This conditional bound excludes exploratory comparisons, all other notes and the probability that the premises fail. In particular, it assigns no probability to an unrecognized setting clue.
 
+## A physical limit on the ideal slot picture
+
+[The filter check](erasepath.md) changes what we can conclude. With an ideal rectangular pulse, a clocked filter can hide a delay anywhere up to a quarter of a pulse width and still keep 87.5% of the light in each filtered arm. A physical one-photon amplitude has frequencies bounded below. Requiring a fixed linear filter to give exactly the same complex wave over even a small open range of delays then erases all of that light. Matching seven calibration points did not guarantee a match at an eighth.
+
+The same frequency restriction rules out distinct complex pulses with perfectly identical beginnings and different endings. This concerns the entire complex amplitude. It does not tell us how much of that amplitude a real causal lamp can access. The ideal example identifies which information matters. An actual experiment would have to bound what the receiver could infer.
+
 ## Where this leaves the geometry
 
 The wave calculation uses two path amplitudes, a tap fraction, two phases and a known temporal profile. Ordinary optics propagates those amplitudes. With an excitation number and a counter law it gives all eight patterns. The added shared coordinate in the classical account reproduces a remarkable range of records, then fails when the same local inputs recur. The three-bit argument is simpler than a microscopic simulation for recognizing that failure.
 
-Time here orders what a reader can know. The [distance between histories](what-sliding-loses.md) quantifies how hard an ideal reader must work. The [boundary description](what-a-boundary-predicts.md) gives other useful timing constraints. Neither calculation selects a physical shortest path for light, derives the photon or explains why one material record has a particular energy. Next, can a passive filter remove small differences between real pulses without discarding so much light that the test fails?
+Time here orders what a reader can know. The [distance between histories](what-sliding-loses.md) quantifies how hard an ideal reader must work. The [boundary description](what-a-boundary-predicts.md) gives other useful timing constraints. Neither calculation selects a physical shortest path for light, derives the photon or explains why one material record has a particular energy. The cost of a mark still matters even in a low-efficiency apparatus where a local rule can account for all the count rates.

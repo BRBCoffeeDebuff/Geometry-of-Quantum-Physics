@@ -8,6 +8,8 @@ This gives an exact local imitation of **which lamp lights and when**, for every
 
 ![With a delay the early field can identify the untouched wave. The required response sensitivity diverges as the delay shrinks](earlypiece.png)
 
+**Physical scope, updated after [67C](erasepath.md).** This argument uses envelopes with exact time boundaries. Distinct square-integrable complex waves with frequencies bounded below cannot agree exactly on an open interval. The analytic amplitude need not itself be a causal detector input. Applying this result to a real receiver requires a separate account of what that receiver can read.
+
 ## Three lamps using one random number
 
 Use a known pulse $f$ of unit squared norm supported on $[0,1]$ and nonzero almost everywhere in its interior. Time is in pulse durations. Delay the surviving part of the tapped arm by $d>0$, with all carrier phases included in the fixed settings. Write $f_d(t)=f(t-d)$ and

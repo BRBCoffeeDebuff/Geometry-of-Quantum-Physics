@@ -8,6 +8,8 @@ For three slots, put about **62.07%, 26.56% and 11.37%** of the incident action 
 
 ![The optimized eight-slot train fades by a constant factor. Disagreement improves for short trains.](decaytrain.png)
 
+**Physical scope, updated after [67C](erasepath.md).** This argument uses envelopes with exact time boundaries. Distinct square-integrable complex waves with frequencies bounded below cannot agree exactly on an open interval. The analytic amplitude need not itself be a causal detector input. Applying this result to a real receiver requires a separate account of what that receiver can read.
+
 ## Where the limit comes from
 
 Use one photon in the incident mode and the same three equally likely choices AB, AC and BC. Use the same nonnegative slot amplitudes $\sqrt{w_j}$ for all choices with $\sum_{j=1}^n w_j=1$ and $w_0=0$. The prompt fraction is $a$. The tap takes $z$ of the input in AC and BC and nothing in AB, with $0\le z\le1-a$. Its field is identical in its two tests. The surviving portion of the tapped arm reaches the balanced mixer one slot late. Change phases only downstream of the tap. At early slot $j$ define the magnitudes
