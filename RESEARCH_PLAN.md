@@ -10,19 +10,21 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 68N | What would advance the explanation |
+| Link in the argument | What survived through 68V | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
-| Wave and probabilities | [A shortest turn on all meridians](LocalExchange/meridians.md) forces ordinary or conjugate wave components. [Three transmissions](LocalExchange/backfilter.md) can force common angles. | Derive nonexpansion and the source ensemble for a physical detector. Passive attenuation can violate nonexpansion among survivors. |
+| Wave and probabilities | [A shortest turn on all meridians](LocalExchange/meridians.md) forces ordinary or conjugate wave components. [Six pair transmissions](LocalExchange/twoloops.md) can fix the interference from two loops. | Derive the physical preparation and undisturbed transport. [Weak returns](LocalExchange/smallreturns.md) test imperfect angles but require calibrated illumination. |
 | Clock and energy | [One coherent counter](LocalExchange/balanceprobe.md) preserves phase when measuring an energy difference. [A translating timestamp](LocalExchange/timeleft.md) limits the amount a passive store can keep. | Derive a causal contact and account for hidden energy, reset and the supply scale. |
-| Outcome and record | A [source using feedback](LocalExchange/bankswap.md) can imitate fair records. An [isolated source](LocalExchange/oneprogram.md) faces a probability limit on long runs, and [order affects its reserve](LocalExchange/carryover.md). | Explain the unit and irreversible withdrawal. Test whether a [reset](LocalExchange/backfilter.md) can be identified with biased preparation. |
+| Outcome and record | [Repeating a route label](LocalExchange/readtwice.md) can miss a turn in the wave. A [new private record](LocalExchange/privateread.md) limits interference, with a counterexample when information escapes into a reset. | Test a memory shared across uses. Derive what fixes the unit, pays for erasure and makes the withdrawal irreversible. |
 
-**Decision after 68N.** Keep the [forced meridian](LocalExchange/meridians.md), [halfway visibility bound](LocalExchange/midfringe.md) and [three-filter test](LocalExchange/backfilter.md). The shortest-path idea now explains a family of preparations under explicit geometric constraints. These results leave the detector payment unresolved. Ordinary optics remains shorter for a known instrument.
+**Decision after 68V.** Keep the [shortest turn](LocalExchange/meridians.md), [loop power](LocalExchange/twoloops.md) and [fresh record limit](LocalExchange/privateread.md) as conditional reductions. A [biased input](LocalExchange/biasedbeam.md) and a [hidden reset](LocalExchange/privateread.md) invalidate two proposed inferences. A general model of the source, apparatus and record still requires more physical assumptions than the conventional calculation.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[What a second reading writes](LocalExchange/what-a-second-reading-writes.md) A fresh private record that perfectly identifies a balanced route costs at least 14.64% at the difference port when the uniform input stays uniform. A shared record can cost zero. [Studies and replay](LocalExchange/README.md).
 
 [What a shortest turn explains](LocalExchange/what-a-shortest-turn-explains.md) One completely dark direction and an angle bound force a copy of the two-mode wave up to conjugation. Three filters test the assumptions. [Studies and replay](LocalExchange/README.md).
 
@@ -1415,6 +1417,7 @@ This is the project's “time space” hypothesis. Its strongest form says the g
 | **Can receiving a whole unit conceal a split wave?** | [67S–67Z](LocalExchange/what-swapping-changes.md) give an explicit sequence with local storage and exact limits with and without physical switching. | Remove feedback about earlier settings. Test what changes when the receiver supplies its own energy. |
 | **Does the source need earlier settings?** | [68A–68G](LocalExchange/what-the-source-knows.md) distinguish a prearranged sequence from feedback using the pattern of payments and all failed records. | A single-run optimum is insufficient to certify compatibility of successive runs. The cost of supplies and feedback is a physical question. |
 | **What does a shortest turn fix?** | [68H–68N](LocalExchange/what-a-shortest-turn-explains.md) separate the response of a family of filters from the scale needed for a fixed payment. | A phase winding does not determine a withdrawal. Passive filtering and a changed state after a pass defeat two tempting inferences. |
+| **What can a repeated reading prove?** | [68O–68V](LocalExchange/what-a-second-reading-writes.md) use the unused beam, visit order and interference to test projection and fresh storage. | The two-use result assumes the same operation on fresh private systems. Reusing a common earlier record changes the prediction. |
 | **Possible common explanation** | The same rule for composing adjacent regions predicts a phase, a causal response, a probability and a unit of action. | Write the map in both directions, identify what gets discarded, and exhibit a held-out test. Count all assumptions about the Hilbert space, probability, calibration, state, boundary clock, geometry and constants. Retire any claimed derivation that puts the answer into the encoding. |
 
 **Update after 44Z.** A prescribed waveform on a boundary and a table of chances require different data. [Minimizing the surface cost directly on the chances](OpticalStates/freerim.md) fails at 60°. Conversely, the [comb reconstruction](OpticalStates/teeth-proof.md) can determine every power while losing phase and timing information. Preserve a phase-sensitive comparison in any proposed physical encoding. [Distance and delay](OpticalStates/distance-and-delay.md) gives the worked examples.

@@ -4,7 +4,7 @@
 
 **A fresh private copy of the answer changes the interference.** Let the two routes be equally likely. A reader receives only what the device has written into a private memory on one use. How well can the reader guess the route? In separate runs compare [reading twice with copying the first label](readtwice.md), leaving the private memories untouched.
 
-If a uniform beam stays uniform when we ignore its label, a reader who is 90% right forces **at least 5.279%** of launched power into the difference output, rounded to the nearest .001 percentage point. A perfect reader forces **at least 14.645%** to the same precision. Both limits are attainable. Even with perfect agreement of the visible labels, the second pass has written information that the bypass never wrote.
+If a uniform beam stays uniform when we ignore its label, a reader who is 90% right sets a minimum of **5.279%** of launched power in the difference output, rounded to the nearest .001 percentage point. A perfect reader raises the minimum to **14.645%** to the same precision. Both limits are attainable. Even with perfect agreement of the visible labels, the second pass has written information that the bypass never wrote.
 
 ![The lowest possible power rises with the accuracy of an independent private record. Changing the phase reference can only worsen the aligned example](privateread.png)
 

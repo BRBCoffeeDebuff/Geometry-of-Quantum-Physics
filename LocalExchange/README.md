@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · What a shortest turn explains](what-a-shortest-turn-explains.md)**
+**[New guide · What a second reading writes](what-a-second-reading-writes.md)**
+
+Notes 68O–68V follow the wave through a second reading. [Biased beam](biasedbeam.md) · [Both exits](twoexits.md) · [Erased answers](missingbits.md) · [Three visits](thirdaxis.md) · [Two loops](twoloops.md) · [Weak returns](smallreturns.md) · [Copy test](readtwice.md) · [Private record](privateread.md)
+
+**[Previous guide · What a shortest turn explains](what-a-shortest-turn-explains.md)**
 
 Notes 68H–68N connect phase loops to optical filters and preserve the screening and calibration limits. [Shared reserve](carryover.md) · [Scalar phase](twocaps.md) · [Hidden turns](manyclocks.md) · [Halfway bound](midfringe.md) · [Local curvature](capfield.md) · [Meridians](meridians.md) · [Third filter](backfilter.md)
 
@@ -123,6 +127,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 68W** · Screen a shared finite memory reused on successive launches. Ask what can distinguish a previous write from a fresh private copy without inspecting the memory, and account for erasure and energy.
 
 ## Replay
+
+**31 December 2026 check through 68V.** From the [68N guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c6e6f9a7c16a325fc9ea560af0c88298cf6ccbb2) through [68V](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/6e37697259fb014be7e6633633eb7a6ffdac3d5d), an isolated replay of the eight new programs together reproduced 35 tables and eight figures byte for byte. Together with previous passes this covers 809 tables and 230 figures. The [guide](what-a-second-reading-writes.md) distinguishes a new private write from a record held in common.
 
 **31 December 2026 check through 68N.** From the [68G guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b5c0b76470e762d9d1e25e1adca9d0acc6c76ef5) through [68N](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e388854dfa64e97ee76bc03c13ec94d220763b38), an isolated replay of the seven new programs together reproduced 26 tables and seven figures byte for byte. Together with previous passes this covers 774 tables and 222 figures. The [guide](what-a-shortest-turn-explains.md) compares the measurements and states which assumptions still need experimental justification.
 

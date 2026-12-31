@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [How much can a fresh private record reveal?](LocalExchange/privateread.md) A hidden reset defeats the repeat test. For balanced routes and uniform signal output a perfectly readable fresh record forces at least 14.64% difference power. [Limits and next step](LocalExchange/README.md#research-record)
 
+[What a second reading writes](LocalExchange/what-a-second-reading-writes.md) A fresh private record that perfectly identifies a balanced route costs at least 14.64% at the difference port when the uniform input stays uniform. A shared record can cost zero. [Studies and replay](LocalExchange/README.md).
+
 [What a shortest turn explains](LocalExchange/what-a-shortest-turn-explains.md) One completely dark direction and an angle bound force a copy of the two-mode wave up to conjugation. Three filters test the assumptions. [Studies and replay](LocalExchange/README.md).
 
 [What the source knows before the switch](LocalExchange/what-the-source-knows.md) A record of 15 heat payments can test what a source knew before the optical switch. The proposed comparison uses 4,545 launches. [Studies and replay](LocalExchange/README.md).
