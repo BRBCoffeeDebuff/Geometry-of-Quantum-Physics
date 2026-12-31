@@ -3185,6 +3185,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A phase test after the first report](OpticalStates/latefringe.md) · With three reports the cheapest physical imitation allows 40% contrast. An ideal probe keeps 80%. A sharp bound prices the difference.
 
+## 723. A phase check at a random time
+
+[A phase check at a random time](OpticalStates/weakcurrent.md) · Neighboring reports and an unpredictable phase check force growing movement in any bounded two-arm share model with fresh calibration. A final check alone allows a cheap reset.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
