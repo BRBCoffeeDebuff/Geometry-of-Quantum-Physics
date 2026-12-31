@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 60O.** Screen a bounded counting comparison using the same thermal signal but different early reference correlations. Retain all trials and calibrate counter failures.
+**Current assignment — Note 60P.** Screen what additional phase-sensitive reference data distinguish a coherent pair source from a separable source with exactly the same number records, without supplying a shared absolute phase.
 
 ## Current assessment
 
@@ -96,14 +96,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 60N |
+| Criterion | Assessment after 60O |
 |---|---|
-| Proof | [60N](LocalExchange/continuous.md) Circular Gaussian waves give exactly the same calibration constants and optimal settings as thermal bosonic modes. Even unconditional counting can coincide. |
-| Simplicity | Both calculations reduce to a power of one squared overlap. The shared geometry cannot select a discrete intensity law. |
-| Measurable distinction | [Design](LocalExchange/continuous-protocol.md) and [simulations](LocalExchange/continuous-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [60O](LocalExchange/idler.md) An earlier reference distinguishes two sources with identical signal states in a standard counting test. A separable number mixture also passes, and an electronic veto can fake the violation. |
+| Simplicity | Removing the mixer leaves this discriminator intact. The reference and the detection model do the work. |
+| Measurable distinction | [Design](LocalExchange/idler-protocol.md) and [simulations](LocalExchange/idler-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Equality concerns the calibration test and stated marginal statistics. A correlated preparation record may distinguish physical models.
+**Current limit.** This is an application of known nonclassicality tests. It supplies neither a derivation of counting nor evidence beyond ordinary optics.
 
 ## Progress
 
@@ -1010,8 +1010,9 @@
 | [60L](LocalExchange/prism.md) | Can three passive settings test every occupation of two modes? | One passive mixer at 21.13% transmission with three late phase settings attains the sharp two-mode calibration gap of one third. A balanced phase scan gives one quarter. |
 | [60M](LocalExchange/bases.md) | How many optical settings suffice when there are more than two modes? | The worst calibration error is controlled by two small overlap matrices. A projective 2-design gives the best possible gap, (m−1)/(m+1), even for arbitrary occupation-dependent meter responses. |
 | [60N](LocalExchange/continuous.md) | Can a wave with continuously variable energy pass the same calibration test? | Circular Gaussian waves give exactly the same calibration constants and optimal settings as thermal bosonic modes. Even unconditional counting can coincide. |
-| [60O](#from-a-wave-to-a-detector-record) | Screen a bounded counting comparison using the same thermal signal but different early reference correlations. Retain all trials and calibrate counter failures. | Next |
-| [60P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [60O](LocalExchange/idler.md) | Which extra record distinguishes two preparations with identical signal light? | An earlier reference distinguishes two sources with identical signal states in a standard counting test. A separable number mixture also passes, and an electronic veto can fake the violation. |
+| [60P](#from-a-wave-to-a-detector-record) | Screen what additional phase-sensitive reference data distinguish a coherent pair source from a separable source with exactly the same number records, without supplying a shared absolute phase. | Next |
+| [60Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4330,7 +4331,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 60N.** Both calculations reduce to a power of one squared overlap. The shared geometry cannot select a discrete intensity law.
 
-**Next assignment, 60O.** Screen a bounded counting comparison using the same thermal signal but different early reference correlations. Retain all trials and calibrate counter failures.
+**Decision 852, 31 December 2026.** [60O](LocalExchange/idler.md) An earlier reference distinguishes two sources with identical signal states in a standard counting test. A separable number mixture also passes, and an electronic veto can fake the violation. This is an application of known nonclassicality tests. It supplies neither a derivation of counting nor evidence beyond ordinary optics.
+
+**Simplicity check after 60O.** Removing the mixer leaves this discriminator intact. The reference and the detection model do the work.
+
+**Next assignment, 60P.** Screen what additional phase-sensitive reference data distinguish a coherent pair source from a separable source with exactly the same number records, without supplying a shared absolute phase.
 
 ## Define what light could minimize
 
@@ -6237,6 +6242,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[60M · How to test many meters with a few settings](LocalExchange/bases.md)** The worst calibration error is controlled by two small overlap matrices. A projective 2-design gives the best possible gap, (m−1)/(m+1), even for arbitrary occupation-dependent meter responses.
 
 **[60N · Continuous waves choose the same splitter](LocalExchange/continuous.md)** Circular Gaussian waves give exactly the same calibration constants and optimal settings as thermal bosonic modes. Even unconditional counting can coincide.
+
+**[60O · Identical signal light can hide a different preparation](LocalExchange/idler.md)** An earlier reference distinguishes two sources with identical signal states in a standard counting test. A separable number mixture also passes, and an electronic veto can fake the violation.
 
 ## Decide what survives
 

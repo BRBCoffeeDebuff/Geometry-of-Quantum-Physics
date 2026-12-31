@@ -6,9 +6,9 @@ We watch an initially empty receiver draw energy from a neighboring source. Whic
 
 **[Short guide · Does the quickest wave always pay the same amount?](what-a-contact-fixes.md)**
 
-[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md)
+[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md)
 
-**Next assignment 60O** · Screen a bounded counting comparison using the same thermal signal but different early reference correlations. Retain all trials and calibrate counter failures.
+**Next assignment 60P** · Screen what additional phase-sensitive reference data distinguish a coherent pair source from a separable source with exactly the same number records, without supplying a shared absolute phase.
 
 ## Replay
 
@@ -19,7 +19,7 @@ python3 -m pip install -r LocalExchange/requirements.txt
 python3 -B LocalExchange/verify.py
 ~~~
 
-The [checker](verify.py) copies the programs into temporary storage and compares 29 tables and 14 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
+The [checker](verify.py) copies the programs into temporary storage and compares 32 tables and 15 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
 
 Each note gives its own design and prior search, code, data, controls, tolerances and decision. The scripts share only the output conventions in [common.py](common.py). All times use the stated inverse angular frequency, and energies are relative to the initially empty receiver. Grid points are deterministic. The hypotheses concern unitary models and assume the Born readout. Statistical rules below are alternative, individually specified experiments. Choose the test before collecting data. If running several for a single claim, divide the desired family error by the number of tests and recalculate the stated sample sizes. Include missing records in the worst direction. Calibration failures require a separate error allocation.
 
@@ -164,3 +164,13 @@ Both calculations reduce to a power of one squared overlap. The shared geometry 
 [Source a5386f57](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a5386f57579e08755c0c2dbeb63133c0ba8b6d8a) · [Protocol d507e199](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d507e19925ab603cee7d0430107c08171133dfec) · [Prior work and test design](continuous-protocol.md) · [Program](continuous.py) · [Data](continuous-data.csv) · [Quadrature](continuous-tests.csv) · [Replay](README.md#replay)
 
 Next step at this checkpoint — Screen a bounded counting comparison using the same thermal signal but different early reference correlations. Retain all trials and calibrate counter failures.
+
+### [60O · Identical signal light can hide a different preparation](idler.md)
+
+Which extra record distinguishes two preparations with identical signal light? An earlier reference distinguishes two sources with identical signal states in a standard counting test. A separable number mixture also passes, and an electronic veto can fake the violation.
+
+Removing the mixer leaves this discriminator intact. The reference and the detection model do the work. This is an application of known nonclassicality tests. It supplies neither a derivation of counting nor evidence beyond ordinary optics.
+
+[Source e977b2c9](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e977b2c9844ac5a6beb640b39440eebfdff14432) · [Protocol e59d83e1](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e59d83e1bed204fd3208c5b1c934df7e6f841257) · [Prior work and test design](idler-protocol.md) · [Program](idler.py) · [Data](idler-data.csv) · [Controls](idler-tests.csv) · [Efficiency scan](idler-scan.csv) · [Replay](README.md#replay)
+
+Next step at this checkpoint — Screen what additional phase-sensitive reference data distinguish a coherent pair source from a separable source with exactly the same number records, without supplying a shared absolute phase.

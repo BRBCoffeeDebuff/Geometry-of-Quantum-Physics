@@ -89,7 +89,6 @@ def check(tag,alpha):
     if tag=="biased":
         values+=.27
     loss=0.
-    best=0.
     for value,E in data:
         p=np.einsum("ij,uij->uj",basis.conj(),(V@E@U)@basis).real
         loss+=np.sum((w@p)*(value-values)**2)/d
