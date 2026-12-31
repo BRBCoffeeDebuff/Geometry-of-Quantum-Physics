@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 57I.** Screen the three-output trine analyzer for this same record. Seek a finite set of inputs that can refute even an arbitrary stochastic three-way reader and determine the sharp visibility threshold.
+**Current assignment — Note 57J.** Screen whether every three-outcome qubit analyzer obtainable from the cosine record is already a randomized binary quantum measurement. Look for a general finite separation test and a failure at four outcomes.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 57H](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 57I](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Can we record a light pulse before choosing what to cancel?](OpticalStates/what-darkness-costs.md) Two late choices test a common classical record. A random interval fits every ideal cancellation and shows how its geometry differs from the wave’s. [Replay Notes 56Y–57G](OpticalStates/README.md#replay).
 
@@ -74,14 +74,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 57H |
+| Criterion | Assessment after 57I |
 |---|---|
-| Proof | [Derivation](OpticalStates/spherepair-proof.md) and boundary of validity. |
-| Simplicity | The optimal decision at every prior is another great circle. A weighted pair calculation replaces an optimization over all possible records. |
-| Measurable distinction | [Tests](OpticalStates/spherepair-check.md) and [results](OpticalStates/spherepair-data.csv). |
+| Proof | [Derivation](OpticalStates/sixtrine-proof.md) and boundary of validity. |
+| Simplicity | Each possible hidden point has two jointly best labels. Their known binary mixture reaches the maximum. |
+| Measurable distinction | [Tests](OpticalStates/sixtrine-check.md) and [results](OpticalStates/sixtrine-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** All binary rates agree with quantum mechanics. A physical calibration of action and a detector mechanism remain absent.
+**Current limit.** The restriction is on the cosine record and absence of bypass information. The simulated high-efficiency design fails at 95% valid launches.
 
 ## Progress
 
@@ -904,8 +904,9 @@
 | [57F](OpticalStates/nearzeros.md) | Could any smooth classical record answer every late cancellation with perfect darkness? | Exact ideal darkness forces a logarithmically divergent cost relative to squared input distance. Two random endpoints match the leading cost and all the click rates. |
 | [57G](OpticalStates/softinterval.md) | How smoothly can one classical record reproduce all late cancellations at small positive background? | As the background falls, the least local overlap cost grows logarithmically. Two random endpoints attain the leading coefficient. Independent false clicks added afterward cannot smooth the earlier record. |
 | [57H](OpticalStates/spherepair.md) | Can the same hemisphere achieve the largest common overlap for every pure two-path pair? | A single cosine distribution on a hemisphere matches the best quantum decision for any two pure inputs at all prior odds. Its sharp overlap has the same logarithmic cost as ideal cancellation. |
-| [57I](#from-a-wave-to-a-detector-record) | Can the same classical direction answer a single three-way question? | Next |
-| [57J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [57I](OpticalStates/sixtrine.md) | Does the hemisphere record serve a single three-output trine analyzer? | Six input directions give a sharp score ceiling of 0.2500 for every reader of the cosine record. The ideal trine gives 0.2887. Counting invalid trials makes high efficiency essential. |
+| [57J](#from-a-wave-to-a-detector-record) | Does every three-lamp analyzer obey the same limitation? | Next |
+| [57K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3877,7 +3878,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 57H.** The optimal decision at every prior is another great circle. A weighted pair calculation replaces an optimization over all possible records.
 
-**Next assignment, 57I.** Screen the three-output trine analyzer for this same record. Seek a finite set of inputs that can refute even an arbitrary stochastic three-way reader and determine the sharp visibility threshold.
+**Seven hundred and sixty-eighth decision, 31 December 2026.** [57I](OpticalStates/sixtrine.md) uses three pair differences and their opposites to show that even fully randomized readers of the hemisphere cannot exceed the known projective-mixture visibility of 86.6% for the trine.
+
+**Simplicity check after 57I.** Each possible hidden point has two jointly best labels. Their known binary mixture reaches the maximum.
+
+**Next assignment, 57J.** Screen whether every three-outcome qubit analyzer obtainable from the cosine record is already a randomized binary quantum measurement. Look for a general finite separation test and a failure at four outcomes.
 
 ## Define what light could minimize
 
@@ -5616,6 +5621,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[57G · Where a false click enters](OpticalStates/softinterval.md)** As the background falls, the least local overlap cost grows logarithmically. Two random endpoints attain the leading coefficient. Independent false clicks added afterward cannot smooth the earlier record.
 
 **[57H · One sphere for every binary choice](OpticalStates/spherepair.md)** A single cosine distribution on a hemisphere matches the best quantum decision for any two pure inputs at all prior odds. Its sharp overlap has the same logarithmic cost as ideal cancellation.
+
+**[57I · A three-lamp test of the sphere](OpticalStates/sixtrine.md)** Six input directions give a sharp score ceiling of 0.2500 for every reader of the cosine record. The ideal trine gives 0.2887. Counting invalid trials makes high efficiency essential.
 
 ## Decide what survives
 

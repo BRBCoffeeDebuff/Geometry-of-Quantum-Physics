@@ -3045,6 +3045,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One sphere for every binary choice](OpticalStates/spherepair.md) · A single cosine distribution on a hemisphere matches the best quantum decision for any two pure inputs at all prior odds. Its sharp overlap has the same logarithmic cost as ideal cancellation.
 
+## 688. A three-lamp test of the sphere
+
+[A three-lamp test of the sphere](OpticalStates/sixtrine.md) · Six input directions give a sharp score ceiling of 0.2500 for every reader of the cosine record. The ideal trine gives 0.2887. Counting invalid trials makes high efficiency essential.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
