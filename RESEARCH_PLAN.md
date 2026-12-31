@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 70L.** Screen whether continuous timing variation can give a quantitative finite-duration test without a temporal cutoff.
+**Current assignment — Note 70M.** Screen whether local propagation with a finite front can explain the straight law without imposing maximal boundary coherence, and test a massive wave as a control.
 
 ## Current assessment
 
@@ -186,14 +186,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 70K |
+| Criterion | Assessment after 70L |
 |---|---|
-| Proof | [70K](LocalExchange/shelltimes.md) Finitely many ideal delays identify linear dispersion for known positive shells by an exact extremum, even with unrestricted temporal spectra. Ten suffice in the three-shell example. |
-| Simplicity | Orthogonality at known spatial gaps avoids fitting frequencies and shortens the comparison. |
-| Measurable distinction | [Design](LocalExchange/shelltimes-protocol.md) and [simulations](LocalExchange/shelltimes-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [70L](LocalExchange/jitterwave.md) Continuous timing variation converts a near-maximal finite boundary score into a bound on the spectral weight near a single straight dispersion law. A correction handles continuous radial distributions. |
+| Simplicity | A single distribution of delays resolves aliases without fitting unknown frequencies. |
+| Measurable distinction | [Design](LocalExchange/jitterwave-protocol.md) and [simulations](LocalExchange/jitterwave-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Clock rounding permits exact aliases and arbitrarily distant frequencies can nearly pass.
+**Current limit.** Real timing laws and tiny departures require independent calibration. No principle forces a maximal score.
 
 ## Progress
 
@@ -1357,8 +1357,9 @@
 | [70I](LocalExchange/beatmass.md) | Can imperfect beat measurements constrain a wave law? | In three dimensions the fraction of beats outside the cone and the short-delay match bound distance to linear dispersion with known bandwidths. Rare aliased lines defeat a bandwidth-free rms inference. |
 | [70J](LocalExchange/fronttrace.md) | Can one expanding spherical boundary identify the wave law? | At fixed radial spectrum, the maximum long-time scaled match on an expanding sphere occurs exactly for a single linear dispersion up to sign and carrier. A line concentration bound survives arbitrary temporal bandwidth. |
 | [70K](LocalExchange/shelltimes.md) | Can finitely many delays replace an infinite boundary scan? | Finitely many ideal delays identify linear dispersion for known positive shells by an exact extremum, even with unrestricted temporal spectra. Ten suffice in the three-shell example. |
-| [70L](#from-a-wave-to-a-detector-record) | Screen whether continuous timing variation can give a quantitative finite-duration test without a temporal cutoff. | Next |
-| [70M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [70L](LocalExchange/jitterwave.md) | Can a bounded random delay give a stable line test? | Continuous timing variation converts a near-maximal finite boundary score into a bound on the spectral weight near a single straight dispersion law. A correction handles continuous radial distributions. |
+| [70M](#from-a-wave-to-a-detector-record) | Screen whether local propagation with a finite front can explain the straight law without imposing maximal boundary coherence, and test a massive wave as a control. | Next |
+| [70N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5741,7 +5742,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 70K.** Orthogonality at known spatial gaps avoids fitting frequencies and shortens the comparison.
 
-**Next assignment, 70L.** Screen whether continuous timing variation can give a quantitative finite-duration test without a temporal cutoff.
+**Decision 1109, 31 December 2026.** [70L](LocalExchange/jitterwave.md) Continuous timing variation converts a near-maximal finite boundary score into a bound on the spectral weight near a single straight dispersion law. A correction handles continuous radial distributions. Real timing laws and tiny departures require independent calibration. No principle forces a maximal score.
+
+**Simplicity check after 70L.** A single distribution of delays resolves aliases without fitting unknown frequencies.
+
+**Next assignment, 70M.** Screen whether local propagation with a finite front can explain the straight law without imposing maximal boundary coherence, and test a massive wave as a control.
 
 ## Define what light could minimize
 
@@ -8162,6 +8167,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[70J · What an expanding sphere can tell us](LocalExchange/fronttrace.md)** At fixed radial spectrum, the maximum long-time scaled match on an expanding sphere occurs exactly for a single linear dispersion up to sign and carrier. A line concentration bound survives arbitrary temporal bandwidth.
 
 **[70K · Ten delays in place of an infinite scan](LocalExchange/shelltimes.md)** Finitely many ideal delays identify linear dispersion for known positive shells by an exact extremum, even with unrestricted temporal spectra. Ten suffice in the three-shell example.
+
+**[70L · What random delays can resolve](LocalExchange/jitterwave.md)** Continuous timing variation converts a near-maximal finite boundary score into a bound on the spectral weight near a single straight dispersion law. A correction handles continuous radial distributions.
 
 ## Decide what survives
 
