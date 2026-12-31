@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 69U.** Screen whether random separation as well as orientation gives a direct measurement of the first angular weight with fewer trials and no assumed angular cutoff.
+**Current assignment — Note 69V.** Screen whether the same projection test survives partial loss of coherence to an inaccessible environment. Separate the receiver response from which-path information and seek a measurement using only visible records.
 
 ## Current assessment
 
@@ -180,14 +180,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 69T |
+| Criterion | Assessment after 69U |
 |---|---|
-| Proof | [69T](LocalExchange/rightsign.md) An orientation-averaged signed fringe at 90° sharply limits the squared response outside the first angular sector. Saturation forces the ordinary response for uniform gain. |
-| Simplicity | Random orientation replaces device symmetry and the sign separates equal intensity predictions. |
-| Measurable distinction | [Design](LocalExchange/rightsign-protocol.md) and [simulations](LocalExchange/rightsign-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [69U](LocalExchange/skydraw.md) A weighted distribution of illumination pairs makes one bright rate measure the fraction of response captured by a fixed linear map of the three electric components. The 5,000-launch design meets both statistical targets. |
+| Simplicity | The calculation needs only the mean circular projector and the overlap of two incoming polarizations. |
+| Measurable distinction | [Design](LocalExchange/skydraw-protocol.md) and [simulations](LocalExchange/skydraw-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** One exact angle is demanding to calibrate. The estimate is for mean squared amplitude, not individual outcomes.
+**Current limit.** The test requires calibrated coherent comparisons. A discrete sky can hide a defect, and the measurement still assumes an output rule.
 
 ## Progress
 
@@ -1334,8 +1334,9 @@
 | [69R](LocalExchange/skyport.md) | How many amplitudes must feed one all-sky indication? | A receiver with gain everywhere on one helicity must produce some orthogonal success responses. For two fixed electric dipole outputs the least gain is at most half the largest, sharply. |
 | [69S](LocalExchange/slowbend.md) | Which receiver changes least as the ray turns? | With one helicity and no blind direction, minimizing peak ray speed fixes the three-dimensional spin-one response. Minimizing mean squared speed fails. |
 | [69T](LocalExchange/rightsign.md) | Can a signed right-angle fringe replace minimization? | An orientation-averaged signed fringe at 90° sharply limits the squared response outside the first angular sector. Saturation forces the ordinary response for uniform gain. |
-| [69U](#from-a-wave-to-a-detector-record) | Screen whether random separation as well as orientation gives a direct measurement of the first angular weight with fewer trials and no assumed angular cutoff. | Next |
-| [69V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [69U](LocalExchange/skydraw.md) | Can randomly separated pairs measure the ordinary response directly? | A weighted distribution of illumination pairs makes one bright rate measure the fraction of response captured by a fixed linear map of the three electric components. The 5,000-launch design meets both statistical targets. |
+| [69V](#from-a-wave-to-a-detector-record) | Screen whether the same projection test survives partial loss of coherence to an inaccessible environment. Separate the receiver response from which-path information and seek a measurement using only visible records. | Next |
+| [69W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5648,7 +5649,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 69T.** Random orientation replaces device symmetry and the sign separates equal intensity predictions.
 
-**Next assignment, 69U.** Screen whether random separation as well as orientation gives a direct measurement of the first angular weight with fewer trials and no assumed angular cutoff.
+**Decision 1092, 31 December 2026.** [69U](LocalExchange/skydraw.md) A weighted distribution of illumination pairs makes one bright rate measure the fraction of response captured by a fixed linear map of the three electric components. The 5,000-launch design meets both statistical targets. The test requires calibrated coherent comparisons. A discrete sky can hide a defect, and the measurement still assumes an output rule.
+
+**Simplicity check after 69U.** The calculation needs only the mean circular projector and the overlap of two incoming polarizations.
+
+**Next assignment, 69V.** Screen whether the same projection test survives partial loss of coherence to an inaccessible environment. Separate the receiver response from which-path information and seek a measurement using only visible records.
 
 ## Define what light could minimize
 
@@ -8035,6 +8040,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[69S · The least angular change a receiver can make](LocalExchange/slowbend.md)** With one helicity and no blind direction, minimizing peak ray speed fixes the three-dimensional spin-one response. Minimizing mean squared speed fails.
 
 **[69T · One right angle with the sign retained](LocalExchange/rightsign.md)** An orientation-averaged signed fringe at 90° sharply limits the squared response outside the first angular sector. Saturation forces the ordinary response for uniform gain.
+
+**[69U · Two directions chosen to measure one fraction](LocalExchange/skydraw.md)** A weighted distribution of illumination pairs makes one bright rate measure the fraction of response captured by a fixed linear map of the three electric components. The 5,000-launch design meets both statistical targets.
 
 ## Decide what survives
 
