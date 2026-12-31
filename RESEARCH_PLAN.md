@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 63K.** Screen what survives with no shared time origin, including multiple independent probes of one device and a common unknown delay.
+**Current assignment — Note 63L.** Screen whether a scan of passive delays and arrival differences recovers a whole compact pure return up to a time shift and phase, and test mixed returns.
 
 ## Current assessment
 
@@ -118,14 +118,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 63J |
+| Criterion | Assessment after 63K |
 |---|---|
-| Proof | [63J](LocalExchange/fixed.md) For the exactly emptied resonance, every common causal stationary linear network followed by counting has positive one-trial error. A balanced delayed copy scores 79.24% with timestamps and 50% without. |
-| Simplicity | One differential inequality covers arbitrary passive filters. The 79.24% optimum applies only to the two-path family. |
-| Measurable distinction | [Design](LocalExchange/fixed-protocol.md) and [simulations](LocalExchange/fixed-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [63K](LocalExchange/origin.md) One scalar return without a time origin is blind. Two matched returns give a 62.54% relative vote. No finite product train permits certainty under a common unknown shift. |
+| Simplicity | A shift of only one candidate in the overlap test bounds every invariant reader, with no clock model. |
+| Measurable distinction | [Design](LocalExchange/origin-protocol.md) and [simulations](LocalExchange/origin-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A prepared excitation and a launch reference remain supplied. An unrestricted coherent measurement has different capabilities.
+**Current limit.** A second probe and a known relative delay have replaced the trigger. The proof assumes the usual single-excitation readout.
 
 ## Progress
 
@@ -1106,8 +1106,9 @@
 | [63H](LocalExchange/beam.md) | How short can one stationary reflection be if it must restore the mark and distinguish the two gaps perfectly? | For one stationary lossless resonance and any complex input, exact reset and orthogonal output require duration times frequency separation at least 8.29458 to five decimals. Continuous pulses approach this limit. |
 | [63I](LocalExchange/budgettime.md) | Can finite-error measurements rule out a too-short claim for the fixed contact? | In a calibrated six-unit comparison, at most two errors in each of four groups of 10,000 would reject the stated one-port model at family sampling risk 0.001. |
 | [63J](LocalExchange/fixed.md) | Can fixed optics and direct counting separate the returning waves perfectly? | For the exactly emptied resonance, every common causal stationary linear network followed by counting has positive one-trial error. A balanced delayed copy scores 79.24% with timestamps and 50% without. |
-| [63K](#from-a-wave-to-a-detector-record) | Screen what survives with no shared time origin, including multiple independent probes of one device and a common unknown delay. | Next |
-| [63L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [63K](LocalExchange/origin.md) | Can two returns tell the devices apart without a shared launch time? | One scalar return without a time origin is blind. Two matched returns give a 62.54% relative vote. No finite product train permits certainty under a common unknown shift. |
+| [63L](#from-a-wave-to-a-detector-record) | Screen whether a scan of passive delays and arrival differences recovers a whole compact pure return up to a time shift and phase, and test mixed returns. | Next |
+| [63M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4733,7 +4734,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 63J.** One differential inequality covers arbitrary passive filters. The 79.24% optimum applies only to the two-path family.
 
-**Next assignment, 63K.** Screen what survives with no shared time origin, including multiple independent probes of one device and a common unknown delay.
+**Decision 926, 31 December 2026.** [63K](LocalExchange/origin.md) One scalar return without a time origin is blind. Two matched returns give a 62.54% relative vote. No finite product train permits certainty under a common unknown shift. A second probe and a known relative delay have replaced the trigger. The proof assumes the usual single-excitation readout.
+
+**Simplicity check after 63K.** A shift of only one candidate in the overlap test bounds every invariant reader, with no clock model.
+
+**Next assignment, 63L.** Screen whether a scan of passive delays and arrival differences recovers a whole compact pure return up to a time shift and phase, and test mixed returns.
 
 ## Define what light could minimize
 
@@ -6788,6 +6793,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[63I · Four error rates test a short deadline](LocalExchange/budgettime.md)** In a calibrated six-unit comparison, at most two errors in each of four groups of 10,000 would reject the stated one-port model at family sampling risk 0.001.
 
 **[63J · Why a fixed receiver still makes mistakes](LocalExchange/fixed.md)** For the exactly emptied resonance, every common causal stationary linear network followed by counting has positive one-trial error. A balanced delayed copy scores 79.24% with timestamps and 50% without.
+
+**[63K · When one return serves as a clock for another](LocalExchange/origin.md)** One scalar return without a time origin is blind. Two matched returns give a 62.54% relative vote. No finite product train permits certainty under a common unknown shift.
 
 ## Decide what survives
 
