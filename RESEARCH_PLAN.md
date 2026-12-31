@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 57N.** Screen constructive simulation of arbitrary noisy analyzers on the single classical sphere. Seek a finite implementable reader with certified visibility cost, or a finite geometric construction at equality.
+**Current assignment — Note 57O.** Screen whether the ideal trine forces a positive information excess for arbitrary classical records already reproducing all projective measurements. Distinguish one trine orientation from a family of rotations.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 57M](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 57N](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Can we record a light pulse before choosing what to cancel?](OpticalStates/what-darkness-costs.md) Two late choices test a common classical record. A random interval fits every ideal cancellation and shows how its geometry differs from the wave’s. [Replay Notes 56Y–57G](OpticalStates/README.md#replay).
 
@@ -74,14 +74,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 57M |
+| Criterion | Assessment after 57N |
 |---|---|
-| Proof | [Derivation](OpticalStates/fourforces-proof.md) and boundary of validity. |
-| Simplicity | The bottleneck is already visible with three lamps. An extremal four-point configuration would project to a triangle whose corners lie outside a disk while its sides enter it. |
-| Measurable distinction | [Tests](OpticalStates/fourforces-check.md) and [results](OpticalStates/fourforces-data.csv). |
+| Proof | [Derivation](OpticalStates/tworules-proof.md) and boundary of validity. |
+| Simplicity | The reader compares two or four labels. The stored direction remains continuous and the preparation law is imposed. |
+| Measurable distinction | [Tests](OpticalStates/tworules-check.md) and [results](OpticalStates/tworules-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The theorem concerns a single pure qubit and a classical record with an imposed law. It gives existence for each analyzer without deriving a physical reader or action scale.
+**Current limit.** Full visibility fails above the trine threshold. A failure to fit a finite numerical library alone is inconclusive.
 
 ## Progress
 
@@ -909,8 +909,9 @@
 | [57K](OpticalStates/fourcorners.md) | Does a fourth output separate the sphere from randomized binary tests? | The optimal sphere reader chooses between the two highest tetrahedral projections. It reaches 95.98% visibility against 81.65% for random binary tests and 100% for the ideal quantum analyzer. |
 | [57L](OpticalStates/shadowmedian.md) | What visibility lets the cosine record serve every finite qubit analyzer? | A projected weighted median gives the exact score bound. The worst case needs at most four sites. The universal visibility lies between 81.65% and 86.60% and is 86.60% in the plane. |
 | [57M](OpticalStates/fourforces.md) | Is the triangle already the hardest measurement for one classical cosine record? | The globe serves every finite pure-input qubit analyzer up to visibility √3/2. The triangle rules out any larger universal value. A four-direction projection lemma closes the three-dimensional gap. |
-| [57N](#from-a-wave-to-a-detector-record) | Can a proof that a reader exists tell us how to build one? | Next |
-| [57O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [57N](OpticalStates/tworules.md) | Can a finite menu of simple decisions implement the universal visibility? | At visibility √3/2 a finite random mixture of great-circle decisions, choices between the highest two of four projections and fixed answers suffices. Up to 4m−3 branches serve m lamps. |
+| [57O](#from-a-wave-to-a-detector-record) | Is extra information required beyond the optimal binary recording? | Next |
+| [57P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3902,7 +3903,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 57M.** The bottleneck is already visible with three lamps. An extremal four-point configuration would project to a triangle whose corners lie outside a disk while its sides enter it.
 
-**Next assignment, 57N.** Screen constructive simulation of arbitrary noisy analyzers on the single classical sphere. Seek a finite implementable reader with certified visibility cost, or a finite geometric construction at equality.
+**Seven hundred and seventy-third decision, 31 December 2026.** [57N](OpticalStates/tworules.md) gives a shorter support proof using four directions, handles the boundary by trine decomposition and saves explicit numerical recipes for four analyzers.
+
+**Simplicity check after 57N.** The reader compares two or four labels. The stored direction remains continuous and the preparation law is imposed.
+
+**Next assignment, 57O.** Screen whether the ideal trine forces a positive information excess for arbitrary classical records already reproducing all projective measurements. Distinguish one trine orientation from a family of rotations.
 
 ## Define what light could minimize
 
@@ -5651,6 +5656,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[57L · Medians of shadows](OpticalStates/shadowmedian.md)** A projected weighted median gives the exact score bound. The worst case needs at most four sites. The universal visibility lies between 81.65% and 86.60% and is 86.60% in the plane.
 
 **[57M · The exact universal visibility](OpticalStates/fourforces.md)** The globe serves every finite pure-input qubit analyzer up to visibility √3/2. The triangle rules out any larger universal value. A four-direction projection lemma closes the three-dimensional gap.
+
+**[57N · Two recipes for every analyzer](OpticalStates/tworules.md)** At visibility √3/2 a finite random mixture of great-circle decisions, choices between the highest two of four projections and fixed answers suffices. Up to 4m−3 branches serve m lamps.
 
 ## Decide what survives
 

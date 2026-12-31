@@ -3065,6 +3065,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The exact universal visibility](OpticalStates/fourforces.md) · The globe serves every finite pure-input qubit analyzer up to visibility √3/2. The triangle rules out any larger universal value. A four-direction projection lemma closes the three-dimensional gap.
 
+## 693. Two recipes for every analyzer
+
+[Two recipes for every analyzer](OpticalStates/tworules.md) · At visibility √3/2 a finite random mixture of great-circle decisions, choices between the highest two of four projections and fixed answers suffices. Up to 4m−3 branches serve m lamps.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
