@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 60V.** Screen whether the one-counter apparatus can certify a Bell component without a second output detector or number resolution.
+**Current assignment — Note 60W.** Screen whether a simpler boundary description of the measurement can retain the occupation inference without assuming the full quantum source and detector model.
 
 ## Current assessment
 
@@ -98,14 +98,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 60U |
+| Criterion | Assessment after 60V |
 |---|---|
-| Proof | [60U](LocalExchange/octahedron.md) A three-axis threshold test gives sharp lower bounds on the Bell projection with exactly one photon on each side, or on trials with three or more photons in one lab, depending on signs. |
-| Simplicity | The third moment of an octahedron controls the entire high-photon tail. Only spins one-half and one remain to check. |
-| Measurable distinction | [Design](LocalExchange/octahedron-protocol.md) and [simulations](LocalExchange/octahedron-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [60V](LocalExchange/two-counters.md) The sharp penalty for crossed coincidences in the input Bell test is five minus twice the weaker efficiency. Using the ideal penalty after loss can give a false positive. |
+| Simplicity | Twelve settings and two binary counters suffice. The chance of a local double click controls the contribution from extra photons even though it is never measured directly. |
+| Measurable distinction | [Design](LocalExchange/two-counters-protocol.md) and [simulations](LocalExchange/two-counters-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The bounds use quantized modes and calibrated loss. They cannot establish a unit of action from geometry.
+**Current limit.** The trust moves into the mode count, conjugate axes, source independence and the loss model. The certificate can vanish at higher brightness.
 
 ## Progress
 
@@ -1019,8 +1019,9 @@
 | [60S](LocalExchange/mismatch.md) | Can two independent phase dials replace the assumption of perfect copies? | A double phase harmonic lower-bounds negativity for arbitrary two-mode inputs per side with a linear penalty for measured mismatches. One dial can give a false positive. |
 | [60T](LocalExchange/handed.md) | Can three complementary measurements quantify entanglement with threshold counters alone? | Three orthogonal threshold correlations, minus the fraction with activity on both sides, divided by four give a sharp lower bound on optical negativity for fixed signs. The full correlation matrix works too. |
 | [60U](LocalExchange/octahedron.md) | Can a choice of signs certify both a single pair and contamination by extra photons? | A three-axis threshold test gives sharp lower bounds on the Bell projection with exactly one photon on each side, or on trials with three or more photons in one lab, depending on signs. |
-| [60V](#from-a-wave-to-a-detector-record) | Screen whether the one-counter apparatus can certify a Bell component without a second output detector or number resolution. | Next |
-| [60W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [60V](LocalExchange/two-counters.md) | Can one on/off counter per lab certify a Bell component before loss? | The sharp penalty for crossed coincidences in the input Bell test is five minus twice the weaker efficiency. Using the ideal penalty after loss can give a false positive. |
+| [60W](#from-a-wave-to-a-detector-record) | Screen whether a simpler boundary description of the measurement can retain the occupation inference without assuming the full quantum source and detector model. | Next |
+| [60X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4368,7 +4369,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 60U.** The third moment of an octahedron controls the entire high-photon tail. Only spins one-half and one remain to check.
 
-**Next assignment, 60V.** Screen whether the one-counter apparatus can certify a Bell component without a second output detector or number resolution.
+**Decision 859, 31 December 2026.** [60V](LocalExchange/two-counters.md) The sharp penalty for crossed coincidences in the input Bell test is five minus twice the weaker efficiency. Using the ideal penalty after loss can give a false positive. The trust moves into the mode count, conjugate axes, source independence and the loss model. The certificate can vanish at higher brightness.
+
+**Simplicity check after 60V.** Twelve settings and two binary counters suffice. The chance of a local double click controls the contribution from extra photons even though it is never measured directly.
+
+**Next assignment, 60W.** Screen whether a simpler boundary description of the measurement can retain the occupation inference without assuming the full quantum source and detector model.
 
 ## Define what light could minimize
 
@@ -6289,6 +6294,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[60T · Two handedness signs and a quantitative test](LocalExchange/handed.md)** Three orthogonal threshold correlations, minus the fraction with activity on both sides, divided by four give a sharp lower bound on optical negativity for fixed signs. The full correlation matrix works too.
 
 **[60U · What the six corners count](LocalExchange/octahedron.md)** A three-axis threshold test gives sharp lower bounds on the Bell projection with exactly one photon on each side, or on trials with three or more photons in one lab, depending on signs.
+
+**[60V · One yes/no counter in each laboratory](LocalExchange/two-counters.md)** The sharp penalty for crossed coincidences in the input Bell test is five minus twice the weaker efficiency. Using the ideal penalty after loss can give a false positive.
 
 ## Decide what survives
 

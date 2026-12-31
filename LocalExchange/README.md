@@ -8,9 +8,9 @@ Notes 60A–60G start from an empty receiver and a calibrated maximum step. Note
 
 **[Short guide · Does the quickest wave always pay the same amount?](what-a-contact-fixes.md)**
 
-[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md)
+[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md)
 
-**Next assignment 60V** · Screen whether the one-counter apparatus can certify a Bell component without a second output detector or number resolution.
+**Next assignment 60W** · Screen whether a simpler boundary description of the measurement can retain the occupation inference without assuming the full quantum source and detector model.
 
 ## Replay
 
@@ -21,7 +21,7 @@ python3 -m pip install -r LocalExchange/requirements.txt
 python3 -B LocalExchange/verify.py
 ~~~
 
-The [checker](verify.py) copies the programs into temporary storage and compares 44 tables and 21 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
+The [checker](verify.py) copies the programs into temporary storage and compares 46 tables and 22 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
 
 Each note gives its own design and prior search, code, data, controls, tolerances and decision. The scripts share only the output conventions in [common.py](common.py). Time evolutions use the stated inverse angular frequency. In the later studies the meter reading is calibrated independently from the time generator. Grid points are deterministic. The hypotheses concern unitary models and assume the Born readout. Statistical rules below are alternative, individually specified experiments. Choose the test before collecting data. If running several for a single claim, divide the desired family error by the number of tests and recalculate the stated sample sizes. Include missing records in the worst direction. Calibration failures require a separate error allocation.
 
@@ -236,3 +236,13 @@ The third moment of an octahedron controls the entire high-photon tail. Only spi
 [Source 54c00e91](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/54c00e91b0804f97b69474a1e0f06a679ff62ca6) · [Protocol 32e2a40a](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/32e2a40a11c075fa2dd5721b629665c93093c108) · [Prior work and test design](octahedron-protocol.md) · [Program](octahedron.py) · [Data](octahedron-data.csv) · [Checks](octahedron-tests.csv) · [Replay](README.md#replay)
 
 Next step at this checkpoint — Screen whether the one-counter apparatus can certify a Bell component without a second output detector or number resolution.
+
+### [60V · One yes/no counter in each laboratory](two-counters.md)
+
+Can one on/off counter per lab certify a Bell component before loss? The sharp penalty for crossed coincidences in the input Bell test is five minus twice the weaker efficiency. Using the ideal penalty after loss can give a false positive.
+
+Twelve settings and two binary counters suffice. The chance of a local double click controls the contribution from extra photons even though it is never measured directly. The trust moves into the mode count, conjugate axes, source independence and the loss model. The certificate can vanish at higher brightness.
+
+[Source 067faa32](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/067faa32f38551f24799e518d5b8b710618128e5) · [Protocol 0dabce7e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/0dabce7ec7ab5754ee3667c74a46dda257f135eb) · [Prior work and test design](two-counters-protocol.md) · [Program](two-counters.py) · [Data](two-counters-data.csv) · [Checks](two-counters-tests.csv) · [Replay](README.md#replay)
+
+Next step at this checkpoint — Screen whether a simpler boundary description of the measurement can retain the occupation inference without assuming the full quantum source and detector model.
