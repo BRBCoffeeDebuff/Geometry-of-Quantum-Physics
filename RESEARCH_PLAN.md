@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 66R.** Screen whether one fixed brightness admits exact agreement over every angle and test a second brightness.
+**Current assignment — Note 66S.** Screen whether a third port closes the fixed brightness loophole and seek a finite comparison.
 
 ## Current assessment
 
@@ -158,14 +158,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 66Q |
+| Criterion | Assessment after 66R |
 |---|---|
-| Proof | [66Q](LocalExchange/splitodds.md) At any fixed unbalanced split no useful matched independent quantum receivers can exactly track power among sole marks throughout a coherent brightness interval. |
-| Simplicity | The odds identity and analyticity suffice. The registered simulation with dark events missed its cutoff. |
-| Measurable distinction | [Design](LocalExchange/splitodds-protocol.md) and [simulations](LocalExchange/splitodds-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [66R](LocalExchange/onebrightness.md) At one brightness a tuned receiver can match every angular fraction. No useful fixed matched pair can do so at two brightnesses. |
+| Simplicity | Reflection of zeros leaves just one candidate response parameter once brightness is fixed. |
+| Measurable distinction | [Design](LocalExchange/onebrightness-protocol.md) and [simulations](LocalExchange/onebrightness-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Binary readout and coherent illumination differ from a single photon. An unrestricted classical intensity rule can give the ratio.
+**Current limit.** Matching needs a nonmonotone number response and still allows blanks and double marks.
 
 ## Progress
 
@@ -1231,8 +1231,9 @@
 | [66O](LocalExchange/blockedpair.md) | Does limiting the final reading reproduce the dynamics of a one-step receiver? | At the chosen time two photons give 32.55% blanks together and 29.20% with separate resets. The difference changes sign earlier. |
 | [66P](LocalExchange/blankcurve.md) | Can coherent light distinguish the blocked link from random independent efficiency? | A blocked crossing predicts at least 4.69 fewer double blanks per thousand blocks than the random independent efficiency bound. |
 | [66Q](LocalExchange/splitodds.md) | Can independent receivers reproduce the splitter weights among single marks at every brightness? | At any fixed unbalanced split no useful matched independent quantum receivers can exactly track power among sole marks throughout a coherent brightness interval. |
-| [66R](#from-a-wave-to-a-detector-record) | Screen whether one fixed brightness admits exact agreement over every angle and test a second brightness. | Next |
-| [66S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [66R](LocalExchange/onebrightness.md) | Can one fixed coherent brightness hide the failure at every splitter angle? | At one brightness a tuned receiver can match every angular fraction. No useful fixed matched pair can do so at two brightnesses. |
+| [66S](#from-a-wave-to-a-detector-record) | Screen whether a third port closes the fixed brightness loophole and seek a finite comparison. | Next |
+| [66T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5210,7 +5211,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 66Q.** The odds identity and analyticity suffice. The registered simulation with dark events missed its cutoff.
 
-**Next assignment, 66R.** Screen whether one fixed brightness admits exact agreement over every angle and test a second brightness.
+**Decision 1011, 31 December 2026.** [66R](LocalExchange/onebrightness.md) At one brightness a tuned receiver can match every angular fraction. No useful fixed matched pair can do so at two brightnesses. Matching needs a nonmonotone number response and still allows blanks and double marks.
+
+**Simplicity check after 66R.** Reflection of zeros leaves just one candidate response parameter once brightness is fixed.
+
+**Next assignment, 66S.** Screen whether a third port closes the fixed brightness loophole and seek a finite comparison.
 
 ## Define what light could minimize
 
@@ -7435,6 +7440,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[66P · Two half pulses and one full pulse](LocalExchange/blankcurve.md)** A blocked crossing predicts at least 4.69 fewer double blanks per thousand blocks than the random independent efficiency bound.
 
 **[66Q · Why 70% of the light need not give 70% of the single marks](LocalExchange/splitodds.md)** At any fixed unbalanced split no useful matched independent quantum receivers can exactly track power among sole marks throughout a coherent brightness interval.
+
+**[66R · One brightness can hide the difference at every angle](LocalExchange/onebrightness.md)** At one brightness a tuned receiver can match every angular fraction. No useful fixed matched pair can do so at two brightnesses.
 
 ## Decide what survives
 
