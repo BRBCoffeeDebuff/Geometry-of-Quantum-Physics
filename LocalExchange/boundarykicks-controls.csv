@@ -1,0 +1,7 @@
+case,a,true_third,control_reject,sign_error
+local,0.2,0.04,0.04,0
+compensated,0.2,0.04,0,0
+folded,0.2,0.04,0,0
+local,0.5,0.25,0.25,0
+compensated,0.5,0.25,0,0
+folded,0.5,0.25,0,0
