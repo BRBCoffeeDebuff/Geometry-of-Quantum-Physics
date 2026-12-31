@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 62X.** Screen the sharp time at which two different frequencies can first give an identical local reading under bounded transverse disturbances. Use a shortest path to a specified direction and check the full state at equality.
+**Current assignment — Note 62Y.** Screen whether one projection in a moving frame gives the sharp worst-case signal and a shorter proof of the disk threshold. Compare times by guaranteed separation rather than phase alone.
 
 ## Current assessment
 
@@ -114,14 +114,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 62W |
+| Criterion | Assessment after 62X |
 |---|---|
-| Proof | [62W](LocalExchange/disk.md) Even with unknown quantum modes, transverse perturbations have the same projected speed limit as a controlled single spin. A short wait separates two gap frequencies with a single final direction. |
-| Simplicity | The projected path replaces a model of the entire bath. No fixed coupling direction, time derivative or moving detector is required. |
-| Measurable distinction | [Design](LocalExchange/disk-protocol.md) and [simulations](LocalExchange/disk-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [62X](LocalExchange/meridian.md) A shortest path to a direction gives the exact first ambiguity time for one prepared bit and a final read. For the example it is 2π/17 in the chosen units. |
+| Simplicity | Two reflected paths reduce an unknown quantum environment to a disk and two explicitly rotating fields. |
+| Measurable distinction | [Design](LocalExchange/meridian-protocol.md) and [simulations](LocalExchange/meridian-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A longitudinal interaction can imitate any added frequency. The bound assumes an independently calibrated norm and a nearly pure preparation.
+**Current limit.** The two hypotheses permit different disturbances. A known common disturbance, intermediate readouts and changed preparations are different experiments.
 
 ## Progress
 
@@ -1089,8 +1089,9 @@
 | [62U](LocalExchange/slope.md) | Can one infer the gap from local readings even during trapping? | A known flip axis makes the change of one bit quadrature equal to the gap frequency times the integral of another. A short interval keeps the denominator away from zero. |
 | [62V](LocalExchange/axis.md) | Can the bit reveal an unknown interaction direction as well as its gap? | Cancel the integrated turning contributions across experiments to identify a shared interaction direction and the gap. One duration can admit another frequency. |
 | [62W](LocalExchange/disk.md) | How far can a hidden interaction move the two visible spin components? | Even with unknown quantum modes, transverse perturbations have the same projected speed limit as a controlled single spin. A short wait separates two gap frequencies with a single final direction. |
-| [62X](#from-a-wave-to-a-detector-record) | Screen the sharp time at which two different frequencies can first give an identical local reading under bounded transverse disturbances. Use a shortest path to a specified direction and check the full state at equality. | Next |
-| [62Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [62X](LocalExchange/meridian.md) | When can two different detector frequencies give the same final spin? | A shortest path to a direction gives the exact first ambiguity time for one prepared bit and a final read. For the example it is 2π/17 in the chosen units. |
+| [62Y](#from-a-wave-to-a-detector-record) | Screen whether one projection in a moving frame gives the sharp worst-case signal and a shorter proof of the disk threshold. Compare times by guaranteed separation rather than phase alone. | Next |
+| [62Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4662,7 +4663,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 62W.** The projected path replaces a model of the entire bath. No fixed coupling direction, time derivative or moving detector is required.
 
-**Next assignment, 62X.** Screen the sharp time at which two different frequencies can first give an identical local reading under bounded transverse disturbances. Use a shortest path to a specified direction and check the full state at equality.
+**Decision 913, 31 December 2026.** [62X](LocalExchange/meridian.md) A shortest path to a direction gives the exact first ambiguity time for one prepared bit and a final read. For the example it is 2π/17 in the chosen units. The two hypotheses permit different disturbances. A known common disturbance, intermediate readouts and changed preparations are different experiments.
+
+**Simplicity check after 62X.** Two reflected paths reduce an unknown quantum environment to a disk and two explicitly rotating fields.
+
+**Next assignment, 62Y.** Screen whether one projection in a moving frame gives the sharp worst-case signal and a shorter proof of the disk threshold. Compare times by guaranteed separation rather than phase alone.
 
 ## Define what light could minimize
 
@@ -6691,6 +6696,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[62V · How to find a tilted interaction from local readings](LocalExchange/axis.md)** Cancel the integrated turning contributions across experiments to identify a shared interaction direction and the gap. One duration can admit another frequency.
 
 **[62W · A disk bounds hidden disturbances of a detector](LocalExchange/disk.md)** Even with unknown quantum modes, transverse perturbations have the same projected speed limit as a controlled single spin. A short wait separates two gap frequencies with a single final direction.
+
+**[62X · The first time two different gaps can look identical](LocalExchange/meridian.md)** A shortest path to a direction gives the exact first ambiguity time for one prepared bit and a final read. For the example it is 2π/17 in the chosen units.
 
 ## Decide what survives
 
