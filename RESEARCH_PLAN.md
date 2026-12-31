@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 69E.** Screen whether strict energy conservation and a finite internal energy source can implement the optimal marker while returning the source unchanged.
+**Current assignment — Note 69E.** Screen how much route information remains in the marker alone when a finite source pays for it under exact energy conservation. Compare a consumed source with a reusable phase reference and check 65R.
 
 ## Current assessment
 
@@ -10,19 +10,21 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 68V | What would advance the explanation |
+| Link in the argument | What survived through 69D | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
 | Wave and probabilities | [A shortest turn on all meridians](LocalExchange/meridians.md) forces ordinary or conjugate wave components. [Six pair transmissions](LocalExchange/twoloops.md) can fix the interference from two loops. | Derive the physical preparation and undisturbed transport. [Weak returns](LocalExchange/smallreturns.md) test imperfect angles but require calibrated illumination. |
 | Clock and energy | [One coherent counter](LocalExchange/balanceprobe.md) preserves phase when measuring an energy difference. [A translating timestamp](LocalExchange/timeleft.md) limits the amount a passive store can keep. | Derive a causal contact and account for hidden energy, reset and the supply scale. |
-| Outcome and record | [Repeating a route label](LocalExchange/readtwice.md) can miss a turn in the wave. A [new private record](LocalExchange/privateread.md) limits interference, with a counterexample when information escapes into a reset. | Test a memory shared across uses. Derive what fixes the unit, pays for erasure and makes the withdrawal irreversible. |
+| Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 68V.** Keep the [shortest turn](LocalExchange/meridians.md), [loop power](LocalExchange/twoloops.md) and [fresh record limit](LocalExchange/privateread.md) as conditional reductions. A [biased input](LocalExchange/biasedbeam.md) and a [hidden reset](LocalExchange/privateread.md) invalidate two proposed inferences. A general model of the source, apparatus and record still requires more physical assumptions than the conventional calculation.
+**Decision after 69D.** Keep the [hidden pair of axes](LocalExchange/outlet.md) for exact stationary emission and the [two parity counts](LocalExchange/routebits.md) for imperfect trains. These simplify particular quantum calculations. Reordering the occupied levels of a meter preserves every pulse observation and changes the stored energy. The source of a fixed action transfer remains open.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[What eight pulses tell us about a hidden record](LocalExchange/what-the-pulses-can-tell.md) With 0.15% negative interference checks, a reader outside all eight pulses can guess all four middle routes at most 9.236% of the time. The same record can sit at different energies. [Studies and replay](LocalExchange/README.md).
 
 [What a second reading writes](LocalExchange/what-a-second-reading-writes.md) A fresh private record that perfectly identifies a balanced route costs at least 14.64% at the difference port when the uniform input stays uniform. A shared record can cost zero. [Studies and replay](LocalExchange/README.md).
 
@@ -1314,7 +1316,7 @@
 | [69B](LocalExchange/routeguess.md) | How accurately can an outside reader guess all the interior routes? | At 0.15% negative triples four middle routes can be guessed at most 9.236% of the time. For long trains the exact limit at fixed small error is twice the error rate. |
 | [69C](LocalExchange/routebits.md) | How much information about all the routes can a private meter contain? | At 0.15% negative triples the outside information about four middle routes is at most 0.0532 bits. Pure meter states reach this quantum information bound. |
 | [69D](LocalExchange/meterenergy.md) | How much energy must a pure route marker hold? | The same four-route information and identical pulse state allow mean excitations of 0.015770 and 0.056149 spacings on one ladder. Ordered spectra give the least mean under pure controlled writing. |
-| [69E](#from-a-wave-to-a-detector-record) | Screen whether strict energy conservation and a finite internal energy source can implement the optimal marker while returning the source unchanged. | Next |
+| [69E](#from-a-wave-to-a-detector-record) | Screen how much route information remains in the marker alone when a finite source pays for it under exact energy conservation. Compare a consumed source with a reusable phase reference and check 65R. | Next |
 | [69F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
@@ -1426,6 +1428,7 @@ This is the project's “time space” hypothesis. Its strongest form says the g
 | **Does the source need earlier settings?** | [68A–68G](LocalExchange/what-the-source-knows.md) distinguish a prearranged sequence from feedback using the pattern of payments and all failed records. | A single-run optimum is insufficient to certify compatibility of successive runs. The cost of supplies and feedback is a physical question. |
 | **What does a shortest turn fix?** | [68H–68N](LocalExchange/what-a-shortest-turn-explains.md) separate the response of a family of filters from the scale needed for a fixed payment. | A phase winding does not determine a withdrawal. Passive filtering and a changed state after a pass defeat two tempting inferences. |
 | **What can a repeated reading prove?** | [68O–68V](LocalExchange/what-a-second-reading-writes.md) use the unused beam, visit order and interference to test projection and fresh storage. | The two-use result assumes the same operation on fresh private systems. Reusing a common earlier record changes the prediction. |
+| **What does a pulse train tell us?** | [68W–69D](LocalExchange/what-the-pulses-can-tell.md) constrain the memory behind repeated uses and how much a private reader can learn. | The emitter identification needs an exact sign and a fixed operation. Energy estimates use a calibrated meter and external drive. |
 | **Possible common explanation** | The same rule for composing adjacent regions predicts a phase, a causal response, a probability and a unit of action. | Write the map in both directions, identify what gets discarded, and exhibit a held-out test. Count all assumptions about the Hilbert space, probability, calibration, state, boundary clock, geometry and constants. Retire any claimed derivation that puts the answer into the encoding. |
 
 **Update after 44Z.** A prescribed waveform on a boundary and a table of chances require different data. [Minimizing the surface cost directly on the chances](OpticalStates/freerim.md) fails at 60°. Conversely, the [comb reconstruction](OpticalStates/teeth-proof.md) can determine every power while losing phase and timing information. Preserve a phase-sensitive comparison in any proposed physical encoding. [Distance and delay](OpticalStates/distance-and-delay.md) gives the worked examples.
@@ -5532,7 +5535,7 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Decision 1068, 31 December 2026.** [68W](LocalExchange/trainpurity.md) A fully mixed ring of k two-level cells can mimic fresh dephasing through exactly 2k balanced pulses. A joint purity measurement detects the limit without reading the memory. A maximally mixed memory can hide phase while retaining no readable route. The comparison needs independent copies and a closed boundary.
 
-**Simplicity check after 68W.** The missing purity is the room left in the memory and its correlations with an untouched reference.
+**Simplicity check after 68W.** A squared distance from a uniform, independent final memory measures how far the train purity sits above the memory limit.
 
 **Decision 1069, 31 December 2026.** [68X](LocalExchange/oddlevels.md) For a stationary energy-conserving interaction a doublet can give an antisymmetric pair half the time. A triplet is limited to three eighths. The thermal memory can remain completely ignorant of the route. A changing phase can mimic the maximum.
 
@@ -5562,7 +5565,7 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 69D.** The sign cost and meter energy use the same list of probabilities.
 
-**Next assignment, 69E.** Screen whether strict energy conservation and a finite internal energy source can implement the optimal marker while returning the source unchanged.
+**Next assignment, 69E.** Screen how much route information remains in the marker alone when a finite source pays for it under exact energy conservation. Compare a consumed source with a reusable phase reference and check 65R.
 
 ## Define what light could minimize
 

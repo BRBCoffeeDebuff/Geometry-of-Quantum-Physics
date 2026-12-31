@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[What eight pulses tell us about a hidden record](LocalExchange/what-the-pulses-can-tell.md) With 0.15% negative interference checks, a reader outside all eight pulses can guess all four middle routes at most 9.236% of the time. The same record can sit at different energies. [Studies and replay](LocalExchange/README.md).
+
 [What a second reading writes](LocalExchange/what-a-second-reading-writes.md) A fresh private record that perfectly identifies a balanced route costs at least 14.64% at the difference port when the uniform input stays uniform. A shared record can cost zero. [Studies and replay](LocalExchange/README.md).
 
 [What a shortest turn explains](LocalExchange/what-a-shortest-turn-explains.md) One completely dark direction and an angle bound force a copy of the two-mode wave up to conjugation. Three filters test the assumptions. [Studies and replay](LocalExchange/README.md).
