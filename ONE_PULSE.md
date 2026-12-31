@@ -2993,6 +2993,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The second count](OpticalStates/counttail.md) · One fixed noisy surface can reproduce the chance of any count yet fail at two counts. No finite deterministic change of mean with the same Gaussian noise gives the entire Poisson law for even two distinct means.
 
+## 675. Two fluctuating components
+
+[Two fluctuating components](OpticalStates/radialnoise.md) · A single reader of two centered Gaussian components can reproduce the entire Poisson family. The least variance allowed by the click rate already suffices but it grows exponentially in brightness.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 56V.** Screen variable fluctuations in a two-component surface record. Can one fixed reader issue Poisson numbers for a continuum of pulse strengths at finite average cost?
+**Current assignment — Note 56W.** Screen the cost of arbitrary independent random writing on any number of surface modes. Compare different resource bounds and seek an efficient construction without the two-mode restriction.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 56U](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 56V](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [How far can one source and three readers take us?](OpticalStates/what-one-source-tests.md) One three-way count and a two-path phase comparison test the input and the device under quantum assumptions. Their common geometry still needs a physical action scale. [Replay Notes 56E–56N](OpticalStates/README.md#replay).
 
@@ -70,14 +70,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 56U |
+| Criterion | Assessment after 56V |
 |---|---|
-| Proof | [Derivation](OpticalStates/counttail-proof.md) and boundary of validity. |
-| Simplicity | Normal testing gives a sharp comparison. Direct Poisson emission still uses fewer assumptions for counts. |
-| Measurable distinction | [Tests](OpticalStates/counttail-check.md) and [results](OpticalStates/counttail-data.csv). |
+| Proof | [Derivation](OpticalStates/radialnoise-proof.md) and boundary of validity. |
+| Simplicity | The optimal radial law follows from a single threshold. Its preparation and randomized count rule still assume more than ordinary coherent counting. |
+| Measurable distinction | [Tests](OpticalStates/radialnoise-check.md) and [results](OpticalStates/radialnoise-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Two preparations, positive backgrounds and a classical reader. The finite test compares a calibrated signal with fixed Gaussian noise.
+**Current limit.** Pair-only record or common law across unbounded orthogonal input directions. No derivation of fixed deposited action.
 
 ## Progress
 
@@ -887,8 +887,9 @@
 | [56S](OpticalStates/writtenpower.md) | Can a nonlinear change inside the surface imitate a counter more cheaply? | One hidden Gaussian coordinate attains the sharp unlimited-direction price at every power. Its displacement already contains the desired detector response. |
 | [56T](OpticalStates/lateefficiency.md) | Can one scalar signal answer different questions after preparation? | An interval of detector efficiencies forces a quadratic relation between action and one scalar message under the stated Gaussian model. A finite rational menu admits a different construction. |
 | [56U](OpticalStates/counttail.md) | How many counts can one noisy recording distinguish? | One fixed noisy surface can reproduce the chance of any count yet fail at two counts. No finite deterministic change of mean with the same Gaussian noise gives the entire Poisson law for even two distinct means. |
-| [56V](#from-a-wave-to-a-detector-record) | Can a change in the fluctuations restore the full count distribution? | Next |
-| [56W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [56V](OpticalStates/radialnoise.md) | How much can two fluctuating wave components record? | A single reader of two centered Gaussian components can reproduce the entire Poisson family. The least variance allowed by the click rate already suffices but it grows exponentially in brightness. |
+| [56W](#from-a-wave-to-a-detector-record) | Can many surface modes remove the cost of writing the count statistics? | Next |
+| [56X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3806,7 +3807,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 56U.** Normal testing gives a sharp comparison. Direct Poisson emission still uses fewer assumptions for counts.
 
-**Next assignment, 56V.** Screen variable fluctuations in a two-component surface record. Can one fixed reader issue Poisson numbers for a continuum of pulse strengths at finite average cost?
+**Seven hundred and fifty-fifth decision, 31 December 2026.** [56V](OpticalStates/radialnoise.md) finds the sharp cost and unique radial probabilities by combining the Gaussian scale test with known count identities.
+
+**Simplicity check after 56V.** The optimal radial law follows from a single threshold. Its preparation and randomized count rule still assume more than ordinary coherent counting.
+
+**Next assignment, 56W.** Screen the cost of arbitrary independent random writing on any number of surface modes. Compare different resource bounds and seek an efficient construction without the two-mode restriction.
 
 ## Define what light could minimize
 
@@ -5519,6 +5524,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[56T · Choose the efficiency later](OpticalStates/lateefficiency.md)** An interval of detector efficiencies forces a quadratic relation between action and one scalar message under the stated Gaussian model. A finite rational menu admits a different construction.
 
 **[56U · The second count](OpticalStates/counttail.md)** One fixed noisy surface can reproduce the chance of any count yet fail at two counts. No finite deterministic change of mean with the same Gaussian noise gives the entire Poisson law for even two distinct means.
+
+**[56V · Two fluctuating components](OpticalStates/radialnoise.md)** A single reader of two centered Gaussian components can reproduce the entire Poisson family. The least variance allowed by the click rate already suffices but it grows exponentially in brightness.
 
 ## Decide what survives
 
