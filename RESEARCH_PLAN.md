@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 61E.** Screen the no-enhancement test on the squeezed source. Seek an exact ordinary local comparison on all nine setting pairs with a positive ordered-model violation.
+**Current assignment — Note 61F.** Screen whether the observed table fixes the smallest fraction of hidden responses that must break optical order. Seek an analytic criterion for when the six-term comparison suffices.
 
 ## Current assessment
 
@@ -102,14 +102,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 61D |
+| Criterion | Assessment after 61E |
 |---|---|
-| Proof | [61D](LocalExchange/ordering.md) For any finite list of nonzero optical effects, a common monotone receiver can realize exactly the local binary tables whose instructions respect matrix order. |
-| Simplicity | Matrix order replaces a search over waveforms. A fixed receiver using at most the square of the number of settings in time slots proves sufficiency. |
-| Measurable distinction | [Design](LocalExchange/ordering-protocol.md) and [simulations](LocalExchange/ordering-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [61E](LocalExchange/open.md) An exact 15-card local model matches all 36 probabilities of the predicted weak source even as it violates the no-enhancement inequality by 0.01275346. |
+| Simplicity | The six coincidence terms separate an optical ordering premise from ordinary locality. The conventional source model is simpler than its tabular imitation. |
+| Measurable distinction | [Design](LocalExchange/open-protocol.md) and [simulations](LocalExchange/open-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The converse allows unrestricted timing, energy and gain. Noncomparable effects impose no extra restrictions beyond locality.
+**Current limit.** All predictions are conditional on stated modes and receiver assumptions. The exact local fit covers only the chosen binary settings.
 
 ## Progress
 
@@ -1032,8 +1032,9 @@
 | [61B](LocalExchange/motion.md) | How much polarization change must a classical time history hide? | The weak quantum score requires within-pulse polarization excursions on at least 0.1262% of draws in the pointwise monotone classical model. Spherical cap separation gives their minimum angles. |
 | [61C](LocalExchange/leakage.md) | Can unwanted wave energy replace an unobservable per-pulse angle? | A strict optical margin and a uniform detector gain bound make the error linear in unwanted energy. Without a gain bound the score can stay at one half as that energy vanishes. |
 | [61D](LocalExchange/ordering.md) | Which click tables can a monotone receiver produce from a classical pulse? | For any finite list of nonzero optical effects, a common monotone receiver can realize exactly the local binary tables whose instructions respect matrix order. |
-| [61E](#from-a-wave-to-a-detector-record) | Screen the no-enhancement test on the squeezed source. Seek an exact ordinary local comparison on all nine setting pairs with a positive ordered-model violation. | Next |
-| [61F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [61E](LocalExchange/open.md) | Can an optical inequality fail when the entire measured table is Bell local? | An exact 15-card local model matches all 36 probabilities of the predicted weak source even as it violates the no-enhancement inequality by 0.01275346. |
+| [61F](#from-a-wave-to-a-detector-record) | Screen whether the observed table fixes the smallest fraction of hidden responses that must break optical order. Seek an analytic criterion for when the six-term comparison suffices. | Next |
+| [61G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4419,7 +4420,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 61D.** Matrix order replaces a search over waveforms. A fixed receiver using at most the square of the number of settings in time slots proves sufficiency.
 
-**Next assignment, 61E.** Screen the no-enhancement test on the squeezed source. Seek an exact ordinary local comparison on all nine setting pairs with a positive ordered-model violation.
+**Decision 868, 31 December 2026.** [61E](LocalExchange/open.md) An exact 15-card local model matches all 36 probabilities of the predicted weak source even as it violates the no-enhancement inequality by 0.01275346. All predictions are conditional on stated modes and receiver assumptions. The exact local fit covers only the chosen binary settings.
+
+**Simplicity check after 61E.** The six coincidence terms separate an optical ordering premise from ordinary locality. The conventional source model is simpler than its tabular imitation.
+
+**Next assignment, 61F.** Screen whether the observed table fixes the smallest fraction of hidden responses that must break optical order. Seek an analytic criterion for when the six-term comparison suffices.
 
 ## Define what light could minimize
 
@@ -6358,6 +6363,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[61C · How much can a faint part of the pulse change the answer?](LocalExchange/leakage.md)** A strict optical margin and a uniform detector gain bound make the error linear in unwanted energy. Without a gain bound the score can stay at one half as that energy vanishes.
 
 **[61D · Which clicks can a wave and a receiver with memory imitate?](LocalExchange/ordering.md)** For any finite list of nonzero optical effects, a common monotone receiver can realize exactly the local binary tables whose instructions respect matrix order.
+
+**[61E · When a local table violates an optical inequality](LocalExchange/open.md)** An exact 15-card local model matches all 36 probabilities of the predicted weak source even as it violates the no-enhancement inequality by 0.01275346.
 
 ## Decide what survives
 

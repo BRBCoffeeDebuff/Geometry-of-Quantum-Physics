@@ -12,9 +12,9 @@ Notes 60A–60G start from an empty receiver and a calibrated maximum step. Note
 
 **[Short guide · Does the quickest wave always pay the same amount?](what-a-contact-fixes.md)**
 
-[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md) · [60X](filters.md) · [60Y](angles-filter.md) · [60Z](profiles.md) · [61A](shutters.md) · [61B](motion.md) · [61C](leakage.md) · [61D](ordering.md)
+[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md) · [60X](filters.md) · [60Y](angles-filter.md) · [60Z](profiles.md) · [61A](shutters.md) · [61B](motion.md) · [61C](leakage.md) · [61D](ordering.md) · [61E](open.md)
 
-**Next assignment 61E** · Screen the no-enhancement test on the squeezed source. Seek an exact ordinary local comparison on all nine setting pairs with a positive ordered-model violation.
+**Next assignment 61F** · Screen whether the observed table fixes the smallest fraction of hidden responses that must break optical order. Seek an analytic criterion for when the six-term comparison suffices.
 
 ## Replay
 
@@ -25,7 +25,7 @@ python3 -m pip install -r LocalExchange/requirements.txt
 python3 -B LocalExchange/verify.py
 ~~~
 
-The [checker](verify.py) copies the programs into temporary storage and compares 64 tables and 30 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
+The [checker](verify.py) copies the programs into temporary storage and compares 68 tables and 31 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
 
 Each note gives its own design and prior search, code, data, controls, tolerances and decision. The scripts share only the output conventions in [common.py](common.py). Time evolutions use the stated inverse angular frequency. In the later studies the meter reading is calibrated independently from the time generator. Grid points are deterministic. The hypotheses concern unitary models and assume the Born readout. Statistical rules below are alternative, individually specified experiments. Choose the test before collecting data. If running several for a single claim, divide the desired family error by the number of tests and recalculate the stated sample sizes. Include missing records in the worst direction. Calibration failures require a separate error allocation.
 
@@ -330,3 +330,13 @@ Matrix order replaces a search over waveforms. A fixed receiver using at most th
 [Source c60a9c57](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c60a9c573852f1a146d0eb81d8ebf5b2d293eeba) · [Protocol 2ae92cb4](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/2ae92cb47aece3c1644c21669bbc9ead8fa3c820) · [Prior work and test design](ordering-protocol.md) · [Program](ordering.py) · [Data](ordering-data.csv) · [Checks](ordering-tests.csv) · [Replay](README.md#replay)
 
 Next step at this checkpoint — Screen the no-enhancement test on the squeezed source. Seek an exact ordinary local comparison on all nine setting pairs with a positive ordered-model violation.
+
+### [61E · When a local table violates an optical inequality](open.md)
+
+Can an optical inequality fail when the entire measured table is Bell local? An exact 15-card local model matches all 36 probabilities of the predicted weak source even as it violates the no-enhancement inequality by 0.01275346.
+
+The six coincidence terms separate an optical ordering premise from ordinary locality. The conventional source model is simpler than its tabular imitation. All predictions are conditional on stated modes and receiver assumptions. The exact local fit covers only the chosen binary settings.
+
+[Source 637fb81f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/637fb81fcde208bf7a1fecb5bacb4897c602c416) · [Protocol 27d116fc](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/27d116fc2c49346a055dd7f71ec99ee6569f9b0d) · [Prior work and test design](open-protocol.md) · [Program](open.py) · [Data](open-data.csv) · [All cells](open-cells.csv) · [Local weights](open-weights.csv) · [Checks](open-tests.csv) · [Replay](README.md#replay)
+
+Next step at this checkpoint — Screen whether the observed table fixes the smallest fraction of hidden responses that must break optical order. Seek an analytic criterion for when the six-term comparison suffices.
