@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 70R.** Screen finite-error control for a transverse response and choose directions that tolerate noise.
+**Current assignment — Note 70S.** Screen a local reason for the transverse leading term to stay fixed and seek a massive or hidden-mode counterexample.
 
 ## Current assessment
 
@@ -189,14 +189,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 70Q |
+| Criterion | Assessment after 70R |
 |---|---|
-| Proof | [70Q](LocalExchange/fourrays.md) For a positive cone-supported response with squared-curl normalization and stationary leading term, four directions with any three independent suffice to test all visible frequencies at exact saturation. Three can miss a causal slow polarization. |
-| Simplicity | A transverse matrix quartic accounts for the extra direction. No global spatial division by wave number was needed. |
-| Measurable distinction | [Design](LocalExchange/fourrays-protocol.md) and [simulations](LocalExchange/fourrays-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [70R](LocalExchange/skybound.md) For transverse positive quartic curvature, the peak trace is at most four times the icosahedral six-line mean. Four is optimal and at least six lines are needed for that factor. |
+| Simplicity | Two more lines than the exact test give the best possible angular bound on this trace. |
+| Measurable distinction | [Design](LocalExchange/skybound-protocol.md) and [simulations](LocalExchange/skybound-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The local response assumptions require physical justification and the exact proof gives no finite-error guarantee.
+**Current limit.** This is not an optimum for statistical power. Angular errors and the physical normalization still matter.
 
 ## Progress
 
@@ -1366,8 +1366,9 @@
 | [70O](LocalExchange/onequarter.md) | Can one quarter-period reading constrain every wavelength? | One exact quarter-period zero determines every visible frequency on that direction under a stationary uniform mode, a local cone and normalized positive weights. An explicit error bound holds uniformly at shorter wavelengths. |
 | [70P](LocalExchange/threedirections.md) | How many directions can certify a round wave law? | One pooled quarter-period comparison on spanning directions fixes the full scalar frequency law at exact saturation, without assuming isotropy. A small frame eigenvalue weakens the guarantee. |
 | [70Q](LocalExchange/fourrays.md) | Can a local transverse response be certified on four lines? | For a positive cone-supported response with squared-curl normalization and stationary leading term, four directions with any three independent suffice to test all visible frequencies at exact saturation. Three can miss a causal slow polarization. |
-| [70R](#from-a-wave-to-a-detector-record) | Screen finite-error control for a transverse response and choose directions that tolerate noise. | Next |
-| [70S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [70R](LocalExchange/skybound.md) | How accurately can a few transverse measurements cover the sky? | For transverse positive quartic curvature, the peak trace is at most four times the icosahedral six-line mean. Four is optimal and at least six lines are needed for that factor. |
+| [70S](#from-a-wave-to-a-detector-record) | Screen a local reason for the transverse leading term to stay fixed and seek a massive or hidden-mode counterexample. | Next |
+| [70T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5775,7 +5776,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 70Q.** A transverse matrix quartic accounts for the extra direction. No global spatial division by wave number was needed.
 
-**Next assignment, 70R.** Screen finite-error control for a transverse response and choose directions that tolerate noise.
+**Decision 1115, 31 December 2026.** [70R](LocalExchange/skybound.md) For transverse positive quartic curvature, the peak trace is at most four times the icosahedral six-line mean. Four is optimal and at least six lines are needed for that factor. This is not an optimum for statistical power. Angular errors and the physical normalization still matter.
+
+**Simplicity check after 70R.** Two more lines than the exact test give the best possible angular bound on this trace.
+
+**Next assignment, 70S.** Screen a local reason for the transverse leading term to stay fixed and seek a massive or hidden-mode counterexample.
 
 ## Define what light could minimize
 
@@ -8208,6 +8213,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[70P · Three directions can constrain a whole sky](LocalExchange/threedirections.md)** One pooled quarter-period comparison on spanning directions fixes the full scalar frequency law at exact saturation, without assuming isotropy. A small frame eigenvalue weakens the guarantee.
 
 **[70Q · Four lines for a transverse wave](LocalExchange/fourrays.md)** For a positive cone-supported response with squared-curl normalization and stationary leading term, four directions with any three independent suffice to test all visible frequencies at exact saturation. Three can miss a causal slow polarization.
+
+**[70R · Six lines bound the worst hidden direction](LocalExchange/skybound.md)** For transverse positive quartic curvature, the peak trace is at most four times the icosahedral six-line mean. Four is optimal and at least six lines are needed for that factor.
 
 ## Decide what survives
 
