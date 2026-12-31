@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 67A.** Screen whether phase switches during the pulse can restore identical histories up to a deadline while preserving all launches in the test.
+**Current assignment — Note 67B.** Screen whether pulse shaping can reduce the late tail while preserving the three matched pairs.
 
 ## Current assessment
 
@@ -160,14 +160,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 66Z |
+| Criterion | Assessment after 67A |
 |---|---|
-| Proof | [66Z](LocalExchange/earlypiece.md) With perfect resolution, any positive delay lets classical readers infer the tapped fraction and reproduce all three ideal one-photon arrival laws. Exact alignment forbids this at the selected splitter. |
-| Simplicity | A shared interval gives a causal counterexample. Two waveform differences quantify its required sensitivity. |
-| Measurable distinction | [Design](LocalExchange/earlypiece-protocol.md) and [simulations](LocalExchange/earlypiece-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [67A](LocalExchange/beforetail.md) Switching removes the early clue. With eight slots the noisy disagreement prediction is 77.14% against a local ceiling of 66.67%. |
+| Simplicity | Identical complex histories through a fixed deadline suffice even if later tails differ. |
+| Measurable distinction | [Design](LocalExchange/beforetail-protocol.md) and [simulations](LocalExchange/beforetail-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** No action unit follows. Even very smooth probability curves can conceal arbitrarily sensitive decisions.
+**Current limit.** Static phases give the same counts but fail the required matching. Every launch stays in the test.
 
 ## Progress
 
@@ -1242,8 +1242,9 @@
 | [66X](LocalExchange/tapefficiency.md) | How much loss lets local lamps reproduce every phase and tap setting? | The exact equal-efficiency cutoff is 2/3 for an untouched fraction of one quarter and 1/√2 for one half. A single maximum also handles unequal counters. |
 | [66Y](LocalExchange/timedpair.md) | How much can three lamps gain from a blurred clue about their partner? | A clue with 55% guessing accuracy permits 72.67% pair disagreement for shifted uniform windows but only 70% for shifted Gaussians. |
 | [66Z](LocalExchange/earlypiece.md) | Can a short relative delay restore every count and arrival time with local classical waves? | With perfect resolution, any positive delay lets classical readers infer the tapped fraction and reproduce all three ideal one-photon arrival laws. Exact alignment forbids this at the selected splitter. |
-| [67A](#from-a-wave-to-a-detector-record) | Screen whether phase switches during the pulse can restore identical histories up to a deadline while preserving all launches in the test. | Next |
-| [67B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [67A](LocalExchange/beforetail.md) | Can switches during a pulse close the leading-edge loophole without discarding late trials? | Switching removes the early clue. With eight slots the noisy disagreement prediction is 77.14% against a local ceiling of 66.67%. |
+| [67B](#from-a-wave-to-a-detector-record) | Screen whether pulse shaping can reduce the late tail while preserving the three matched pairs. | Next |
+| [67C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5258,7 +5259,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 66Z.** A shared interval gives a causal counterexample. Two waveform differences quantify its required sensitivity.
 
-**Next assignment, 67A.** Screen whether phase switches during the pulse can restore identical histories up to a deadline while preserving all launches in the test.
+**Decision 1020, 31 December 2026.** [67A](LocalExchange/beforetail.md) Switching removes the early clue. With eight slots the noisy disagreement prediction is 77.14% against a local ceiling of 66.67%. Static phases give the same counts but fail the required matching. Every launch stays in the test.
+
+**Simplicity check after 67A.** Identical complex histories through a fixed deadline suffice even if later tails differ.
+
+**Next assignment, 67B.** Screen whether pulse shaping can reduce the late tail while preserving the three matched pairs.
 
 ## Define what light could minimize
 
@@ -7501,6 +7506,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[66Y · When a small timing clue gives a sure answer](LocalExchange/timedpair.md)** A clue with 55% guessing accuracy permits 72.67% pair disagreement for shifted uniform windows but only 70% for shifted Gaussians.
 
 **[66Z · What the leading edge gives away](LocalExchange/earlypiece.md)** With perfect resolution, any positive delay lets classical readers infer the tapped fraction and reproduce all three ideal one-photon arrival laws. Exact alignment forbids this at the selected splitter.
+
+**[67A · Switch the phase before the paths meet](LocalExchange/beforetail.md)** Switching removes the early clue. With eight slots the noisy disagreement prediction is 77.14% against a local ceiling of 66.67%.
 
 ## Decide what survives
 
