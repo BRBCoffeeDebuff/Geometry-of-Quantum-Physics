@@ -27,3 +27,14 @@ Use the finite symmetries of the tetrahedron if appropriate, preserving positivi
 6 measures on orthogonal flags Gleason bounded frame functions Grassmannian quantum algebra conditional outcomes dimension 4 orthonormal subspaces covariance quasi-linear operator Gleason theorem
 7 noncontextuality extension finite set measurements to all orthonormal bases compatible distributions Kolmogorov Gleason joint marginals dimension 4
 ~~~
+
+## Follow-up before testing a smoothness premise
+
+A possible branch is to require that at the binary calibration a forbidden double reading appears with probability smaller than first order in a signed mixer angle. Check whether a differentiable bounded readout statistic suffices. This is an **additional** regularity premise unless derived. [Gessner and Smerzi, Phys. Rev. A 97 (2018), §II](https://arxiv.org/pdf/1712.04661) discuss statistical speeds including Hellinger distance. [Pollard, Hellinger differentiability, p. 14](https://www.stat.yale.edu/~pollard/Manuscripts%2BNotes/Paris2001/Lectures/DQM.pdf#page=14) distinguishes quadratic mean differentiability and singular parts. Use only the elementary lower bound on squared Hellinger distance contributed by a previously impossible event. We add no differentiability assumption to the main four-mode problem. Test a cusp against ordinary smooth evolution and report an accessible extra setting if that closes the gap instead.
+
+~~~text
+8 differentiability in quadratic mean vanishing probability singular support events o(t^2) Pollard Le Cam Fisher information Hellinger
+9 quantum metrology zero probabilities differentiable Fisher information Hellinger shot noise smooth quantum probability parameter rank change events forbidden joint measurement arxiv
+10 site:arxiv.org photon Hong Ou Mandel suppression zero output probability quadratic perturbation multiport unitary matrix angular variation certification
+11 site:arxiv.org classical Fisher information finite smoothness Hellinger distance probabilities vanish square root differentiability support discontinuity outcomes quantum measurement
+~~~
