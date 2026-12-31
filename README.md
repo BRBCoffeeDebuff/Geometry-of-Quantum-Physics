@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [The detector can make its own clock](OpticalStates/selftimer.md) Starting energy and the initial count rate control the whole time and path law of an autonomous absorbing meter. Two internal levels attain the sixth-root exponent.
+**Current finding** · [A normal waiting curve can conceal an energetic counter](OpticalStates/hiddenstart.md) An autonomous meter with zero initial energy can approach exponential waiting and retain strong path timing. The missing cost appears as a growing excitation in the silent meter.
 
 [What can one path announcement prove?](OpticalStates/what-an-answer-proves.md) An independent check can certify the outgoing wave. The time of its first announcement can still hide a rotating control. [Replay Notes 59G–59L](OpticalStates/README.md#replay).
 
@@ -763,6 +763,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [59O · What can a measured frequency budget exclude?](OpticalStates/frequencycap.md) | With bounded energy and root mean square frequency the timing discrepancy falls at worst as the fourth root of the interruption error at a balanced finish. Weak rapid waves attain this exponent. |
 | [59P · Can a clock amplitude itself carry the cost?](OpticalStates/ringarrival.md) | Pricing a periodic record amplitude gives a sharp sixth-root guarantee. The field driving the counter and the amplitude of its records can give different costs on the same kind of surface. |
 | [59Q · Can a detector supply its own clock?](OpticalStates/selftimer.md) | Starting energy and the initial count rate control the whole time and path law of an autonomous absorbing meter. Two internal levels attain the sixth-root exponent. |
+| [59R · Can a regular waiting law replace the initial rate?](OpticalStates/hiddenstart.md) | An autonomous meter with zero initial energy can approach exponential waiting and retain strong path timing. The missing cost appears as a growing excitation in the silent meter. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

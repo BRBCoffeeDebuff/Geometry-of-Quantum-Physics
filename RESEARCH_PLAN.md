@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 59R.** Test whether a regular observed waiting histogram can replace the initial rate calibration in the autonomous bound.
+**Current assignment — Note 59S.** Screen a bound using the integrated energy still in the silent meter and observed early counts. Test whether the initial rate can be dispensed with.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 59Q](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 59R](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What can one path announcement prove?](OpticalStates/what-an-answer-proves.md) An independent check can certify the outgoing wave. The time of its first announcement can still hide a rotating control. [Replay Notes 59G–59L](OpticalStates/README.md#replay).
 
@@ -90,14 +90,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 59Q |
+| Criterion | Assessment after 59R |
 |---|---|
-| Proof | [Derivation](OpticalStates/selftimer-proof.md) and boundary of validity. |
-| Simplicity | A single estimate on the launch state controls every subsequent jump amplitude by contraction. |
-| Measurable distinction | [Tests](OpticalStates/selftimer-check.md) and [results](OpticalStates/selftimer-data.csv). |
+| Proof | [Derivation](OpticalStates/hiddenstart-proof.md) and boundary of validity. |
+| Simplicity | A three-level counterexample identifies the excitation hidden by the waiting histogram. |
+| Measurable distinction | [Tests](OpticalStates/hiddenstart-check.md) and [results](OpticalStates/hiddenstart-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The meter uses fixed Hamiltonians and absorbing quantum jumps. It assumes the rule for counts.
+**Current limit.** The idealized rate is extremely large and energy conservation of a complete laboratory has yet to be imposed.
 
 ## Progress
 
@@ -981,8 +981,9 @@
 | [59O](OpticalStates/frequencycap.md) | What can a measured frequency budget exclude? | With bounded energy and root mean square frequency the timing discrepancy falls at worst as the fourth root of the interruption error at a balanced finish. Weak rapid waves attain this exponent. |
 | [59P](OpticalStates/ringarrival.md) | Can a clock amplitude itself carry the cost? | Pricing a periodic record amplitude gives a sharp sixth-root guarantee. The field driving the counter and the amplitude of its records can give different costs on the same kind of surface. |
 | [59Q](OpticalStates/selftimer.md) | Can a detector supply its own clock? | Starting energy and the initial count rate control the whole time and path law of an autonomous absorbing meter. Two internal levels attain the sixth-root exponent. |
-| [59R](#from-a-wave-to-a-detector-record) | Can an apparently ordinary wait conceal a very fast detector? | Next |
-| [59S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [59R](OpticalStates/hiddenstart.md) | Can a regular waiting law replace the initial rate? | An autonomous meter with zero initial energy can approach exponential waiting and retain strong path timing. The missing cost appears as a growing excitation in the silent meter. |
+| [59S](#from-a-wave-to-a-detector-record) | Can a random check of the remaining energy replace an inaccessible initial rate? | Next |
+| [59T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4206,7 +4207,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 59Q.** A single estimate on the launch state controls every subsequent jump amplitude by contraction.
 
-**Next assignment, 59R.** Test whether a regular observed waiting histogram can replace the initial rate calibration in the autonomous bound.
+**Eight hundred and twenty-ninth decision, 31 December 2026.** [59R](OpticalStates/hiddenstart.md) refutes the use of a regular waiting histogram as an initial activity calibration.
+
+**Simplicity check after 59R.** A three-level counterexample identifies the excitation hidden by the waiting histogram.
+
+**Next assignment, 59S.** Screen a bound using the integrated energy still in the silent meter and observed early counts. Test whether the initial rate can be dispensed with.
 
 ## Define what light could minimize
 
@@ -6067,6 +6072,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[59P · What does the time surface measure?](OpticalStates/ringarrival.md)** Pricing a periodic record amplitude gives a sharp sixth-root guarantee. The field driving the counter and the amplitude of its records can give different costs on the same kind of surface.
 
 **[59Q · The detector can make its own clock](OpticalStates/selftimer.md)** Starting energy and the initial count rate control the whole time and path law of an autonomous absorbing meter. Two internal levels attain the sixth-root exponent.
+
+**[59R · A normal waiting curve can conceal an energetic counter](OpticalStates/hiddenstart.md)** An autonomous meter with zero initial energy can approach exponential waiting and retain strong path timing. The missing cost appears as a growing excitation in the silent meter.
 
 ## Decide what survives
 

@@ -3289,6 +3289,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The detector can make its own clock](OpticalStates/selftimer.md) · Starting energy and the initial count rate control the whole time and path law of an autonomous absorbing meter. Two internal levels attain the sixth-root exponent.
 
+## 749. A normal waiting curve can conceal an energetic counter
+
+[A normal waiting curve can conceal an energetic counter](OpticalStates/hiddenstart.md) · An autonomous meter with zero initial energy can approach exponential waiting and retain strong path timing. The missing cost appears as a growing excitation in the silent meter.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
