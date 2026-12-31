@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Can each lamp pay for its marks?](LocalExchange/paidpairs.md) At 50% efficiency, every single-launch count table in the three settings admits a local rule. With a one-unit store per lamp, 84.21% of 64-launch photon records exceed the split-wave budget. [Limits and next step](LocalExchange/README.md#research-record)
 
+[A signal and the energy to write it](LocalExchange/what-a-mark-spends.md) Three full marks cost more than three half payments and one spare unit. A running total catches longer deficits even when every individual launch looks right. [Tests and replay](LocalExchange/README.md).
+
 [Can the first part of a pulse give away the setting?](LocalExchange/what-arrives-first.md) A slight delay lets an ideal reader imitate single-photon records. Switching phases in a gap can hide the clue until the answers are fixed. [Tests, limits and replay](LocalExchange/README.md).
 
 [What does a 70/30 result actually tell us?](LocalExchange/what-seventy-means.md) A uniform split of detector efficiency can reproduce every fraction among single marks. Counting blanks and coincidences exposes the difference. [Tests, limits and replay](LocalExchange/README.md).
