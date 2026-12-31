@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 63T.** Screen whether coherence, classical mixing or remote preparation can rule out the common bias. Check which assumption would actually set it to zero.
+**Current assignment — Note 63U.** Screen whether observer symmetry of a freely propagating pulse fixes zero tilt when the geometric norm is action. Challenge the identification by including a detector rest frame and alternative energy normalization.
 
 ## Current assessment
 
@@ -120,14 +120,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 63S |
+| Criterion | Assessment after 63T |
 |---|---|
-| Proof | [63S](LocalExchange/shuttle.md) Two separate readers and one reference shape suffice for the exponential classification. Arbitrary fixed reference noise and missing events are permitted. A shared tilt survives. |
-| Simplicity | This replaces a universal sum reader with a family of comparisons between independent sources. |
-| Measurable distinction | [Design](LocalExchange/shuttle-protocol.md) and [simulations](LocalExchange/shuttle-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [63T](LocalExchange/erasetag.md) Complete nominal steering with symmetric anticorrelation excludes the tilt. No-signalling alone permits a changed source assignment. A filter achieves the exact minimum failure fraction for the conditional rate test. |
+| Simplicity | One equality can calibrate the entire spectral family. Supplying that equality remains a physical premise. |
+| Measurable distinction | [Design](LocalExchange/erasetag-protocol.md) and [simulations](LocalExchange/erasetag-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** It requires exact agreement for all finite patterns and one stable ideal reader. A silent reference yields no information.
+**Current limit.** The remote test uses a two-color converter and identified conditional inputs. Neither the unit of action nor the conditional preparation follows from no-signalling.
 
 ## Progress
 
@@ -1117,8 +1117,9 @@
 | [63Q](LocalExchange/closest.md) | Can the shortest distance between time-shifted waves predict what a receiver can tell? | Two waveform changes have identical power spectra and exactly equal minimum time-and-phase distance. On two pulses without a launch clock the best decisions score 50% and about 71.81%. |
 | [63R](LocalExchange/balancebias.md) | Do independence and grouping fix the frequency weights without a quadratic detector law? | The discrete Boltzmann characterization extends to finite-width pulses under stability on densities. Consistent sums allow a universal exponential bias in the spectral weights. |
 | [63S](LocalExchange/shuttle.md) | Can moving one spectral pattern between sources replace a universal sum meter? | Two separate readers and one reference shape suffice for the exponential classification. Arbitrary fixed reference noise and missing events are permitted. A shared tilt survives. |
-| [63T](#from-a-wave-to-a-detector-record) | Screen whether coherence, classical mixing or remote preparation can rule out the common bias. Check which assumption would actually set it to zero. | Next |
-| [63U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [63T](LocalExchange/erasetag.md) | Can a remote choice remove the common frequency bias without assuming the answer? | Complete nominal steering with symmetric anticorrelation excludes the tilt. No-signalling alone permits a changed source assignment. A filter achieves the exact minimum failure fraction for the conditional rate test. |
+| [63U](#from-a-wave-to-a-detector-record) | Screen whether observer symmetry of a freely propagating pulse fixes zero tilt when the geometric norm is action. Challenge the identification by including a detector rest frame and alternative energy normalization. | Next |
+| [63V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4781,7 +4782,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 63S.** This replaces a universal sum reader with a family of comparisons between independent sources.
 
-**Next assignment, 63T.** Screen whether coherence, classical mixing or remote preparation can rule out the common bias. Check which assumption would actually set it to zero.
+**Decision 935, 31 December 2026.** [63T](LocalExchange/erasetag.md) Complete nominal steering with symmetric anticorrelation excludes the tilt. No-signalling alone permits a changed source assignment. A filter achieves the exact minimum failure fraction for the conditional rate test. The remote test uses a two-color converter and identified conditional inputs. Neither the unit of action nor the conditional preparation follows from no-signalling.
+
+**Simplicity check after 63T.** One equality can calibrate the entire spectral family. Supplying that equality remains a physical premise.
+
+**Next assignment, 63U.** Screen whether observer symmetry of a freely propagating pulse fixes zero tilt when the geometric norm is action. Challenge the identification by including a detector rest frame and alternative energy normalization.
 
 ## Define what light could minimize
 
@@ -6854,6 +6859,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[63R · How much does independence fix?](LocalExchange/balancebias.md)** The discrete Boltzmann characterization extends to finite-width pulses under stability on densities. Consistent sums allow a universal exponential bias in the spectral weights.
 
 **[63S · Moving a spectral pattern between two laboratories](LocalExchange/shuttle.md)** Two separate readers and one reference shape suffice for the exponential classification. Arbitrary fixed reference noise and missing events are permitted. A shared tilt survives.
+
+**[63T · What one missing tag in four can hide](LocalExchange/erasetag.md)** Complete nominal steering with symmetric anticorrelation excludes the tilt. No-signalling alone permits a changed source assignment. A filter achieves the exact minimum failure fraction for the conditional rate test.
 
 ## Decide what survives
 
