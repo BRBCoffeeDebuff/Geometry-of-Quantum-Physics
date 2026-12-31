@@ -3229,6 +3229,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The scale that makes a hint free](OpticalStates/fairscale.md) · Equal expected costs for direct and staged reveals force a continuous display to average the endpoint marks. A bent display evades every balanced one-hint check.
 
+## 734. When silence moves an estimate
+
+[When silence moves an estimate](OpticalStates/biasedjump.md) · The known unambiguous receiver also minimizes share movement for known bias. A fixed binary meter minimizing worst-case cost instead reveals the path occasionally.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 59C.** Screen the minimum cost at unequal input against unambiguous discrimination. Look for a probe realizing it at every deadline and compare a fixed meter.
+**Current assignment — Note 59D.** Screen whether adding a third path changes the cheapest fair observation. Compare sharp entropy bounds and state exclusion with the grouping rule of 34Y.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 59B](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 59C](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What can an earlier wave tell us about later answers?](OpticalStates/what-the-record-predicts.md) Writing errors and hidden meter noise have different physical effects. One sealed reading and two later signs test a shared plan. [Replay Notes 58U–58Z](OpticalStates/README.md#replay).
 
@@ -86,14 +86,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 59B |
+| Criterion | Assessment after 59C |
 |---|---|
-| Proof | [Derivation](OpticalStates/fairscale-proof.md) and boundary of validity. |
-| Simplicity | A single cross term explains when the expected recording cost is an endpoint measurement. |
-| Measurable distinction | [Tests](OpticalStates/fairscale-check.md) and [results](OpticalStates/fairscale-data.csv). |
+| Proof | [Derivation](OpticalStates/biasedjump-proof.md) and boundary of validity. |
+| Simplicity | Tilting by the remaining share turns the two-input optimization into one concavity bound. |
+| Measurable distinction | [Tests](OpticalStates/biasedjump-check.md) and [results](OpticalStates/biasedjump-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The placement of the endpoint marks and the invariance of cost remain assumptions.
+**Current limit.** A tuned receiver needs the prior and a fixed receiver needs a design criterion. Neither follows from the time surface.
 
 ## Progress
 
@@ -962,8 +962,9 @@
 | [58Z](OpticalStates/twosigns.md) | Which of the next two answers does the meter know better? | One signed reading and two later signs give zero mean difference for fresh identical probes and 0.1412 for a specified hidden list. A symmetric hidden plan can evade the test. |
 | [59A](OpticalStates/jumpcost.md) | Can a minimum-cost record select a sudden choice? | A sudden choice minimizes the leading cost of writing balanced shares at fixed interference loss. A gradual probe beats it when the wave writes the amplitude angle. |
 | [59B](OpticalStates/fairscale.md) | Can a choice of scale remove the dependence on intermediate reports? | Equal expected costs for direct and staged reveals force a continuous display to average the endpoint marks. A bent display evades every balanced one-hint check. |
-| [59C](#from-a-wave-to-a-detector-record) | Will a biased input still favor a single sudden change? | Next |
-| [59D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [59C](OpticalStates/biasedjump.md) | Will a biased input still favor a single sudden change? | The known unambiguous receiver also minimizes share movement for known bias. A fixed binary meter minimizing worst-case cost instead reveals the path occasionally. |
+| [59D](#from-a-wave-to-a-detector-record) | Can ruling out paths cost less than picking a winner? | Next |
+| [59E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4125,7 +4126,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 59B.** A single cross term explains when the expected recording cost is an endpoint measurement.
 
-**Next assignment, 59C.** Screen the minimum cost at unequal input against unambiguous discrimination. Look for a probe realizing it at every deadline and compare a fixed meter.
+**Eight hundred and fourteenth decision, 31 December 2026.** [59C](OpticalStates/biasedjump.md) distinguishes two physical design assumptions by a report with probability zero versus six percent at 70/30.
+
+**Simplicity check after 59C.** Tilting by the remaining share turns the two-input optimization into one concavity bound.
+
+**Next assignment, 59D.** Screen whether adding a third path changes the cheapest fair observation. Compare sharp entropy bounds and state exclusion with the grouping rule of 34Y.
 
 ## Define what light could minimize
 
@@ -5956,6 +5961,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[59A · What the wave records matters](OpticalStates/jumpcost.md)** A sudden choice minimizes the leading cost of writing balanced shares at fixed interference loss. A gradual probe beats it when the wave writes the amplitude angle.
 
 **[59B · The scale that makes a hint free](OpticalStates/fairscale.md)** Equal expected costs for direct and staged reveals force a continuous display to average the endpoint marks. A bent display evades every balanced one-hint check.
+
+**[59C · When silence moves an estimate](OpticalStates/biasedjump.md)** The known unambiguous receiver also minimizes share movement for known bias. A fixed binary meter minimizing worst-case cost instead reveals the path occasionally.
 
 ## Decide what survives
 
