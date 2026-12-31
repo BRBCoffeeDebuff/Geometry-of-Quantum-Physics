@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 64M.** Screen whether a common action follows from the energy check at different frequencies and from symmetry of the routing. Separate a universal constant from a fitted scale and seek the simplest counterexample.
+**Current assignment — Note 64N.** Screen a deterministic lower test from the same meters that can actually reject one common action. Check whether the random switch is needed for rejection and whether a third carrier closes the gap.
 
 ## Current assessment
 
@@ -124,14 +124,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 64L |
+| Criterion | Assessment after 64M |
 |---|---|
-| Proof | [64L](LocalExchange/twoerrors.md) Two random physical switches bound how much the total varied and how strongly it divided between two paths, even behind four finite stores. A leaked switch spoils the inference. |
-| Simplicity | A reference subtraction checks the amount. The difference between two squared lengths checks division without assuming a particle. |
-| Measurable distinction | [Design](LocalExchange/twoerrors-protocol.md) and [simulations](LocalExchange/twoerrors-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [64M](LocalExchange/oneslope.md) One random switch tests variation in energy per angular frequency around an unknown common value. The ideal two-color simulation limits relative spread to 4.913%. |
+| Simplicity | An updated ratio uses earlier pulses for calibration. The weighted variance identity permits a test of the same run. |
+| Measurable distinction | [Design](LocalExchange/oneslope-protocol.md) and [simulations](LocalExchange/oneslope-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** This requires energies assignable before fresh routing, accurate conservation and a calibrated reference. A tiny division on every launch remains possible.
+**Current limit.** This tests prepared pulses at sampled frequencies. A changing scale between runs or a ripple between tested frequencies evades a universal conclusion.
 
 ## Progress
 
@@ -1140,8 +1140,9 @@
 | [64J](LocalExchange/pairroute.md) | Can four meters test arbitrary bursts without calibrating the input? | Two differences from four meters test continuous energy delivery with arbitrary pulses and finite storage. Discarding exceptional blocks produces a false positive. |
 | [64K](LocalExchange/twotilts.md) | Can just two analyzer angles replace four meters? | A two-angle test bounds the probability of an energy excursion by 4.45% for an adaptive continuous wave with limited stores. An ideal horizontal photon gives 32.71%. |
 | [64L](LocalExchange/twoerrors.md) | Can delayed readouts bound both variation in amount and actual division? | Two random physical switches bound how much the total varied and how strongly it divided between two paths, even behind four finite stores. A leaked switch spoils the inference. |
-| [64M](#from-a-wave-to-a-detector-record) | Screen whether a common action follows from the energy check at different frequencies and from symmetry of the routing. Separate a universal constant from a fitted scale and seek the simplest counterexample. | Next |
-| [64N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [64M](LocalExchange/oneslope.md) | Can the same run estimate and check one action without prescribing its value? | One random switch tests variation in energy per angular frequency around an unknown common value. The ideal two-color simulation limits relative spread to 4.913%. |
+| [64N](#from-a-wave-to-a-detector-record) | Screen a deterministic lower test from the same meters that can actually reject one common action. Check whether the random switch is needed for rejection and whether a third carrier closes the gap. | Next |
+| [64O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4882,7 +4883,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 64L.** A reference subtraction checks the amount. The difference between two squared lengths checks division without assuming a particle.
 
-**Next assignment, 64M.** Screen whether a common action follows from the energy check at different frequencies and from symmetry of the routing. Separate a universal constant from a fitted scale and seek the simplest counterexample.
+**Decision 954, 31 December 2026.** [64M](LocalExchange/oneslope.md) One random switch tests variation in energy per angular frequency around an unknown common value. The ideal two-color simulation limits relative spread to 4.913%. This tests prepared pulses at sampled frequencies. A changing scale between runs or a ripple between tested frequencies evades a universal conclusion.
+
+**Simplicity check after 64M.** An updated ratio uses earlier pulses for calibration. The weighted variance identity permits a test of the same run.
+
+**Next assignment, 64N.** Screen a deterministic lower test from the same meters that can actually reject one common action. Check whether the random switch is needed for rejection and whether a third carrier closes the gap.
 
 ## Define what light could minimize
 
@@ -6993,6 +6998,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[64K · Two angles and one running total](LocalExchange/twotilts.md)** A two-angle test bounds the probability of an energy excursion by 4.45% for an adaptive continuous wave with limited stores. An ideal horizontal photon gives 32.71%.
 
 **[64L · How much arrived, and did it split?](LocalExchange/twoerrors.md)** Two random physical switches bound how much the total varied and how strongly it divided between two paths, even behind four finite stores. A leaked switch spoils the inference.
+
+**[64M · Can we check one action without supplying its value?](LocalExchange/oneslope.md)** One random switch tests variation in energy per angular frequency around an unknown common value. The ideal two-color simulation limits relative spread to 4.913%.
 
 ## Decide what survives
 
