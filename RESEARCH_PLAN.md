@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 60C.** Screen whether a receiver approaching the mean ceiling must actually have equally spaced active energies.
+**Current assignment — Note 60D.** Screen whether pairwise distances through time plus the complete mean curve suffice to recognize an optimal contact.
 
 ## Current assessment
 
@@ -94,14 +94,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 60B |
+| Criterion | Assessment after 60C |
 |---|---|
-| Proof | [60B](LocalExchange/reach.md) The distance to a span of time derivatives bounds every receipt tail. A conserving chain attains every bound simultaneously, even with a finite budget. |
-| Simplicity | One projection replaces a search over all possible contacts. The core projector inequality is prior work. |
-| Measurable distinction | [Design](LocalExchange/reach-protocol.md) and [simulations](LocalExchange/reach-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [60C](LocalExchange/alignment.md) Zero shortfall forces every occupied derivative direction onto its own energy step. A small shortfall bounds off-ladder readings. Even exact optimality can leave a one-in-nine chance of receiving nothing. |
+| Simplicity | One scalar equality identifies a whole active ladder at generic times, with no commuting assumption. |
+| Measurable distinction | [Design](LocalExchange/alignment-protocol.md) and [simulations](LocalExchange/alignment-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The exchange cap is supplied. Saturation is possible and has yet to be physically motivated.
+**Current limit.** The maximum step and the optimality premise still need physics. Equal spacing permits random receipts.
 
 ## Progress
 
@@ -996,8 +996,9 @@
 | [59Z](OpticalStates/paidclock.md) | Does the least clock price select an energy per mark? | An energy-conserving change of interaction preserves the launch spectrum, every date probability and the mean gain. One device pays two units. The other pays one or three. |
 | [60A](LocalExchange/fork.md) | Can a strict bound on one exchange force a unique payment? | A single conserving contact can preserve every wave overlap, the exchange cap and the complete mean curve while changing final variance from zero to 9/64. |
 | [60B](LocalExchange/reach.md) | What is the sharpest receipt bound given a wave history and a maximum step? | The distance to a span of time derivatives bounds every receipt tail. A conserving chain attains every bound simultaneously, even with a finite budget. |
-| [60C](#from-a-wave-to-a-detector-record) | Screen whether a receiver approaching the mean ceiling must actually have equally spaced active energies. | Next |
-| [60D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [60C](LocalExchange/alignment.md) | When does an optimal average force a physical ladder? | Zero shortfall forces every occupied derivative direction onto its own energy step. A small shortfall bounds off-ladder readings. Even exact optimality can leave a one-in-nine chance of receiving nothing. |
+| [60D](#from-a-wave-to-a-detector-record) | Screen whether pairwise distances through time plus the complete mean curve suffice to recognize an optimal contact. | Next |
+| [60E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4267,7 +4268,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 60B.** One projection replaces a search over all possible contacts. The core projector inequality is prior work.
 
-**Next assignment, 60C.** Screen whether a receiver approaching the mean ceiling must actually have equally spaced active energies.
+**Decision 840, 31 December 2026.** [60C](LocalExchange/alignment.md) Zero shortfall forces every occupied derivative direction onto its own energy step. A small shortfall bounds off-ladder readings. Even exact optimality can leave a one-in-nine chance of receiving nothing. The maximum step and the optimality premise still need physics. Equal spacing permits random receipts.
+
+**Simplicity check after 60C.** One scalar equality identifies a whole active ladder at generic times, with no commuting assumption.
+
+**Next assignment, 60D.** Screen whether pairwise distances through time plus the complete mean curve suffice to recognize an optimal contact.
 
 ## Define what light could minimize
 
@@ -6150,6 +6155,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[60A · Identical power can hide two different payments](LocalExchange/fork.md)** A single conserving contact can preserve every wave overlap, the exchange cap and the complete mean curve while changing final variance from zero to 9/64.
 
 **[60B · How much energy could the wave have delivered?](LocalExchange/reach.md)** The distance to a span of time derivatives bounds every receipt tail. A conserving chain attains every bound simultaneously, even with a finite budget.
+
+**[60C · An optimal average can force equal spacing](LocalExchange/alignment.md)** Zero shortfall forces every occupied derivative direction onto its own energy step. A small shortfall bounds off-ladder readings. Even exact optimality can leave a one-in-nine chance of receiving nothing.
 
 ## Decide what survives
 

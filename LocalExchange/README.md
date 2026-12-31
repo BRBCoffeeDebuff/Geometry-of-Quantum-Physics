@@ -37,3 +37,13 @@ One projection replaces a search over all possible contacts. The core projector 
 [Source ad0848b5](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ad0848b5aa62bfb72c5a8b1d4c8b41ef13f7891c) · [Protocol 712006f7](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/712006f7caae699871bc47c14de3e9bd2b047a1d) · [Prior work and test design](reach-protocol.md) · [Program](reach.py) · [Data](reach-data.csv) · [Controls](reach-tests.csv) · [Replay](README.md#replay)
 
 Next step — Screen whether a receiver approaching the mean ceiling must actually have equally spaced active energies.
+
+### [60C · An optimal average can force equal spacing](alignment.md)
+
+When does an optimal average force a physical ladder? Zero shortfall forces every occupied derivative direction onto its own energy step. A small shortfall bounds off-ladder readings. Even exact optimality can leave a one-in-nine chance of receiving nothing.
+
+One scalar equality identifies a whole active ladder at generic times, with no commuting assumption. The maximum step and the optimality premise still need physics. Equal spacing permits random receipts.
+
+[Source 73e07c95](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/73e07c95afa374bbf1ac7c0d94cc05763c4db9bd) · [Protocol 265830bd](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/265830bdaf6899f2eb84bb6f1f83eb17471d7001) · [Prior work and test design](alignment-protocol.md) · [Program](alignment.py) · [Data](alignment-data.csv) · [Controls](alignment-tests.csv) · [Replay](README.md#replay)
+
+Next step — Screen whether pairwise distances through time plus the complete mean curve suffice to recognize an optimal contact.
