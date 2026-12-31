@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 69W.** Screen whether a visible handedness measurement can exclude any fixed linear electric response even if every other mode is hidden.
+**Current assignment — Note 69X.** Screen the ordinary transverse projection of fixed dipoles, including molecular scattering. Test how much of the rejection survives this simpler optical model.
 
 ## Current assessment
 
@@ -183,14 +183,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 69V |
+| Criterion | Assessment after 69W |
 |---|---|
-| Proof | [69V](LocalExchange/armtags.md) Two interference rates give sharp bounds for two unequal implementations. Even every opposite-arm count can agree for linear fractions from 40% to 85%. |
-| Simplicity | One matching-direction control reveals how much the two-arm comparison can certify. |
-| Measurable distinction | [Design](LocalExchange/armtags-protocol.md) and [simulations](LocalExchange/armtags-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [69W](LocalExchange/skyflip.md) Three visible polarization fractions give a sharp ceiling on the linear fit despite hidden outputs. For transverse light, 30% reversal leaves at least 10% unexplained by a raw fixed matrix. |
+| Simplicity | A triangle replaces an optimization over arbitrarily many unseen modes. |
+| Measurable distinction | [Design](LocalExchange/skyflip-protocol.md) and [simulations](LocalExchange/skyflip-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The complete response includes hidden labels. Visibility alone cannot count records.
+**Current limit.** Projection onto the transverse plane already depends on direction and can mimic a failure.
 
 ## Progress
 
@@ -1339,8 +1339,9 @@
 | [69T](LocalExchange/rightsign.md) | Can a signed right-angle fringe replace minimization? | An orientation-averaged signed fringe at 90° sharply limits the squared response outside the first angular sector. Saturation forces the ordinary response for uniform gain. |
 | [69U](LocalExchange/skydraw.md) | Can randomly separated pairs measure the ordinary response directly? | A weighted distribution of illumination pairs makes one bright rate measure the fraction of response captured by a fixed linear map of the three electric components. The 5,000-launch design meets both statistical targets. |
 | [69V](LocalExchange/armtags.md) | What survives when an unseen record labels the two paths? | Two interference rates give sharp bounds for two unequal implementations. Even every opposite-arm count can agree for linear fractions from 40% to 85%. |
-| [69W](#from-a-wave-to-a-detector-record) | Screen whether a visible handedness measurement can exclude any fixed linear electric response even if every other mode is hidden. | Next |
-| [69X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [69W](LocalExchange/skyflip.md) | Can visible polarization alone exclude every fixed electric coupling? | Three visible polarization fractions give a sharp ceiling on the linear fit despite hidden outputs. For transverse light, 30% reversal leaves at least 10% unexplained by a raw fixed matrix. |
+| [69X](#from-a-wave-to-a-detector-record) | Screen the ordinary transverse projection of fixed dipoles, including molecular scattering. Test how much of the rejection survives this simpler optical model. | Next |
+| [69Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5662,7 +5663,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 69V.** One matching-direction control reveals how much the two-arm comparison can certify.
 
-**Next assignment, 69W.** Screen whether a visible handedness measurement can exclude any fixed linear electric response even if every other mode is hidden.
+**Decision 1094, 31 December 2026.** [69W](LocalExchange/skyflip.md) Three visible polarization fractions give a sharp ceiling on the linear fit despite hidden outputs. For transverse light, 30% reversal leaves at least 10% unexplained by a raw fixed matrix. Projection onto the transverse plane already depends on direction and can mimic a failure.
+
+**Simplicity check after 69W.** A triangle replaces an optimization over arbitrarily many unseen modes.
+
+**Next assignment, 69X.** Screen the ordinary transverse projection of fixed dipoles, including molecular scattering. Test how much of the rejection survives this simpler optical model.
 
 ## Define what light could minimize
 
@@ -8053,6 +8058,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[69U · Two directions chosen to measure one fraction](LocalExchange/skydraw.md)** A weighted distribution of illumination pairs makes one bright rate measure the fraction of response captured by a fixed linear map of the three electric components. The 5,000-launch design meets both statistical targets.
 
 **[69V · What two paths can keep hidden](LocalExchange/armtags.md)** Two interference rates give sharp bounds for two unequal implementations. Even every opposite-arm count can agree for linear fractions from 40% to 85%.
+
+**[69W · What a change of handedness rules out](LocalExchange/skyflip.md)** Three visible polarization fractions give a sharp ceiling on the linear fit despite hidden outputs. For transverse light, 30% reversal leaves at least 10% unexplained by a raw fixed matrix.
 
 ## Decide what survives
 
