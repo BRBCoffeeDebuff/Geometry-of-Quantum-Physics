@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 68M.** Test whether a physical constraint on a two-mode optical preparation gives the local curvature limits. Attack the upper and lower signs separately.
+**Current assignment — Note 68N.** Screen finite-precision darkness and an imperfect angle limit. Seek a sharp transmission prediction at one held-out input without exact topological data.
 
 ## Current assessment
 
@@ -172,14 +172,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 68L |
+| Criterion | Assessment after 68M |
 |---|---|
-| Proof | [68L](LocalExchange/capfield.md) A positive curvature bounded by one reference turn forces an exact split into stationary and ordinary components. A two-loop average has a sharp error bound. |
-| Simplicity | Local bounds replace global minimization. Equality determines the interior connection in a meridian frame. |
-| Measurable distinction | [Design](LocalExchange/capfield-protocol.md) and [simulations](LocalExchange/capfield-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [68M](LocalExchange/meridians.md) An angle limit and one dark direction force a copy of the entire two-mode ray, up to conjugation. Passive filtering can break the limit. |
+| Simplicity | Equality along meridians and differentiability at a pole explain the quarter turn. |
+| Measurable distinction | [Design](LocalExchange/meridians-protocol.md) and [simulations](LocalExchange/meridians-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The one-turn bound uses a calibration. No step selects a discrete detector payment.
+**Current limit.** A perfectly dark direction and a global speed bound require justification at finite precision.
 
 ## Progress
 
@@ -1292,8 +1292,9 @@
 | [68J](LocalExchange/manyclocks.md) | Can hidden internal clocks hide a fractional turn in a nearly perfect fringe? | With bounded rate variance a fractional mean turn forces a loss of visibility even at unknown dimension. |
 | [68K](LocalExchange/midfringe.md) | Can one half-area loop replace an entire scan of visibility? | The maximum halfway visibility is exact at any variance budget. The illustrative comparison needs 600 readings instead of 520,000. |
 | [68L](LocalExchange/capfield.md) | Can a local curvature bound explain a global law for the returning wave? | A positive curvature bounded by one reference turn forces an exact split into stationary and ordinary components. A two-loop average has a sharp error bound. |
-| [68M](#from-a-wave-to-a-detector-record) | Test whether a physical constraint on a two-mode optical preparation gives the local curvature limits. Attack the upper and lower signs separately. | Next |
-| [68N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [68M](LocalExchange/meridians.md) | Can a preparation that never enlarges angles be forced to copy a two-mode ray? | An angle limit and one dark direction force a copy of the entire two-mode ray, up to conjugation. Passive filtering can break the limit. |
+| [68N](#from-a-wave-to-a-detector-record) | Screen finite-precision darkness and an imperfect angle limit. Seek a sharp transmission prediction at one held-out input without exact topological data. | Next |
+| [68O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5466,7 +5467,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 68L.** Local bounds replace global minimization. Equality determines the interior connection in a meridian frame.
 
-**Next assignment, 68M.** Test whether a physical constraint on a two-mode optical preparation gives the local curvature limits. Attack the upper and lower signs separately.
+**Decision 1058, 31 December 2026.** [68M](LocalExchange/meridians.md) An angle limit and one dark direction force a copy of the entire two-mode ray, up to conjugation. Passive filtering can break the limit. A perfectly dark direction and a global speed bound require justification at finite precision.
+
+**Simplicity check after 68M.** Equality along meridians and differentiability at a pole explain the quarter turn.
+
+**Next assignment, 68N.** Screen finite-precision darkness and an imperfect angle limit. Seek a sharp transmission prediction at one held-out input without exact topological data.
 
 ## Define what light could minimize
 
@@ -7785,6 +7790,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[68K · One measurement halfway through](LocalExchange/midfringe.md)** The maximum halfway visibility is exact at any variance budget. The illustrative comparison needs 600 readings instead of 520,000.
 
 **[68L · A local limit determines every loop](LocalExchange/capfield.md)** A positive curvature bounded by one reference turn forces an exact split into stationary and ordinary components. A two-loop average has a sharp error bound.
+
+**[68M · What a dark direction forces](LocalExchange/meridians.md)** An angle limit and one dark direction force a copy of the entire two-mode ray, up to conjugation. Passive filtering can break the limit.
 
 ## Decide what survives
 

@@ -6,7 +6,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A local limit determines every loop](LocalExchange/capfield.md) A positive curvature bounded by one reference turn forces an exact split into stationary and ordinary components. A two-loop average has a sharp error bound. [Limits and next step](LocalExchange/README.md#research-record)
+**Current finding** · [What a dark direction forces](LocalExchange/meridians.md) An angle limit and one dark direction force a copy of the entire two-mode ray, up to conjugation. Passive filtering can break the limit. [Limits and next step](LocalExchange/README.md#research-record)
 
 [What the source knows before the switch](LocalExchange/what-the-source-knows.md) A record of 15 heat payments can test what a source knew before the optical switch. The proposed comparison uses 4,545 launches. [Studies and replay](LocalExchange/README.md).
 
@@ -1063,6 +1063,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [68J · Can hidden internal clocks hide a fractional turn in a nearly perfect fringe?](LocalExchange/manyclocks.md) | With bounded rate variance a fractional mean turn forces a loss of visibility even at unknown dimension. |
 | [68K · Can one half-area loop replace an entire scan of visibility?](LocalExchange/midfringe.md) | The maximum halfway visibility is exact at any variance budget. The illustrative comparison needs 600 readings instead of 520,000. |
 | [68L · Can a local curvature bound explain a global law for the returning wave?](LocalExchange/capfield.md) | A positive curvature bounded by one reference turn forces an exact split into stationary and ordinary components. A two-loop average has a sharp error bound. |
+| [68M · Can a preparation that never enlarges angles be forced to copy a two-mode ray?](LocalExchange/meridians.md) | An angle limit and one dark direction force a copy of the entire two-mode ray, up to conjugation. Passive filtering can break the limit. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
