@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 68V.** Screen whether the comparison survives inaccessible modes and a genuinely irreversible register. Find which disturbance can be bounded with only the accessible outputs.
+**Current assignment — Note 68W.** Screen a shared finite memory reused on successive launches. Ask what can distinguish a previous write from a fresh private copy without inspecting the memory, and account for erasure and energy.
 
 ## Current assessment
 
@@ -174,14 +174,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 68U |
+| Criterion | Assessment after 68V |
 |---|---|
-| Proof | [68U](LocalExchange/readtwice.md) For a complete two-output coherent splitter the minimum mean squared error to complementary projections is bounded by four times one measured difference power. This constant is sharp. |
-| Simplicity | One comparison tests the internal action that repeating a bit misses. Equal throughput fixes the desired half rank. |
-| Measurable distinction | [Design](LocalExchange/readtwice-protocol.md) and [simulations](LocalExchange/readtwice-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [68V](LocalExchange/privateread.md) A hidden reset defeats the repeat test. For balanced routes and uniform signal output a perfectly readable fresh record forces at least 14.64% difference power. |
+| Simplicity | Two memory directions and their halfway reference explain the sharp curve. The output uniformity check catches hidden resets. |
+| Measurable distinction | [Design](LocalExchange/privateread-protocol.md) and [simulations](LocalExchange/privateread-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A trusted path copy, reference phase and access to all wave outputs are still needed. These assumptions end before a permanent record.
+**Current limit.** The bound tests a fresh interaction on each use. A single earlier write can coexist with a dark port. No universal detector payment follows.
 
 ## Progress
 
@@ -1303,8 +1303,9 @@
 | [68S](LocalExchange/twoloops.md) | Can six ordinary pair transmissions predict interference between two orders of closed paths? | For equal angles inside each pair and undisturbed projections the difference output is a squared four-dimensional volume times a known factor. It peaks at 1/256 of launched power. |
 | [68T](LocalExchange/smallreturns.md) | Do small measured returns certify a nonzero signal for the two loops? | Returns below .0001 in six tests force between .002938 and .005010 of launched power in the difference port for uniform illumination and undisturbed projections. |
 | [68U](LocalExchange/readtwice.md) | If a second coherent reading equals a copy of the first, how close is the device to a projection? | For a complete two-output coherent splitter the minimum mean squared error to complementary projections is bounded by four times one measured difference power. This constant is sharp. |
-| [68V](#from-a-wave-to-a-detector-record) | Screen whether the comparison survives inaccessible modes and a genuinely irreversible register. Find which disturbance can be bounded with only the accessible outputs. | Next |
-| [68W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [68V](LocalExchange/privateread.md) | What survives when the splitter keeps a private record? | A hidden reset defeats the repeat test. For balanced routes and uniform signal output a perfectly readable fresh record forces at least 14.64% difference power. |
+| [68W](#from-a-wave-to-a-detector-record) | Screen a shared finite memory reused on successive launches. Ask what can distinguish a previous write from a fresh private copy without inspecting the memory, and account for erasure and energy. | Next |
+| [68X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5514,7 +5515,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 68U.** One comparison tests the internal action that repeating a bit misses. Equal throughput fixes the desired half rank.
 
-**Next assignment, 68V.** Screen whether the comparison survives inaccessible modes and a genuinely irreversible register. Find which disturbance can be bounded with only the accessible outputs.
+**Decision 1067, 31 December 2026.** [68V](LocalExchange/privateread.md) A hidden reset defeats the repeat test. For balanced routes and uniform signal output a perfectly readable fresh record forces at least 14.64% difference power. The bound tests a fresh interaction on each use. A single earlier write can coexist with a dark port. No universal detector payment follows.
+
+**Simplicity check after 68V.** Two memory directions and their halfway reference explain the sharp curve. The output uniformity check catches hidden resets.
+
+**Next assignment, 68W.** Screen a shared finite memory reused on successive launches. Ask what can distinguish a previous write from a fresh private copy without inspecting the memory, and account for erasure and energy.
 
 ## Define what light could minimize
 
@@ -7851,6 +7856,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[68T · Six weak returns protect the interference signal](LocalExchange/smallreturns.md)** Returns below .0001 in six tests force between .002938 and .005010 of launched power in the difference port for uniform illumination and undisturbed projections.
 
 **[68U · Read the wave twice or copy its label](LocalExchange/readtwice.md)** For a complete two-output coherent splitter the minimum mean squared error to complementary projections is bounded by four times one measured difference power. This constant is sharp.
+
+**[68V · How much can a fresh private record reveal?](LocalExchange/privateread.md)** A hidden reset defeats the repeat test. For balanced routes and uniform signal output a perfectly readable fresh record forces at least 14.64% difference power.
 
 ## Decide what survives
 
