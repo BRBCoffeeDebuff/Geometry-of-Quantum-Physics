@@ -2969,6 +2969,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One midpoint on a circle](OpticalStates/phasebridge.md) · Fixed-radius jumps can match every conditional mean on the common endpoints and all two-point covariances of the Gaussian strip. The midpoint rule selects the Poisson kernel among mixing phase processes.
 
+## 669. Continuity at a join
+
+[Continuity at a join](OpticalStates/localblank.md) · Continuous stationary ergodic fluctuations satisfying two weak midpoint identities are jointly Gaussian. Different frequencies decouple, yet each may carry its own strength.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
