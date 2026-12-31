@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 58T.** Screen whether a small set of measured correlations and phase tests can replace the full word law in the boundary cost argument. Seek a counterexample that spends movement on short reversals while maintaining low surface cost.
+**Current assignment — Note 58U.** Screen the resolution needed to force growing recording action with finite measurement error. Compare fixed leakage, vanishing leakage and smoothing the encoded time history. Separate an achievable approximation from a loose bound.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 58S](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 58T](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Does light move each time we learn where it is?](OpticalStates/what-the-probe-moves.md) An unpredictable phase check forces movement in a calibrated wave model. The time surface gives the cost of physically recording the estimate. [Replay Notes 58M–58S](OpticalStates/README.md#replay).
 
@@ -84,14 +84,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 58S |
+| Criterion | Assessment after 58T |
 |---|---|
-| Proof | [Derivation](OpticalStates/recordedge-proof.md) and boundary of validity. |
-| Simplicity | The same surface prices a real recording wave. Conditional probabilities need no extra wave. |
-| Measurable distinction | [Tests](OpticalStates/recordedge-check.md) and [results](OpticalStates/recordedge-data.csv). |
+| Proof | [Derivation](OpticalStates/edgecheck-proof.md) and boundary of validity. |
+| Simplicity | One projection and one history statistic replace the full probability table. The apparatus must now adapt to the prefix. |
+| Measurable distinction | [Tests](OpticalStates/edgecheck-check.md) and [results](OpticalStates/edgecheck-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Writing fixed-height bin averages in a field primitive is an extra assumption, and finite bandwidth limits the comparison.
+**Current limit.** A cheap copy matches the original scores. Independent switching and fixed-scale recording remain physical inputs.
 
 ## Progress
 
@@ -951,8 +951,9 @@
 | [58Q](OpticalStates/latefringe.md) | Can a fringe tell two identical records apart? | With three reports the cheapest physical imitation allows 40% contrast. An ideal probe keeps 80%. A sharp bound prices the difference. |
 | [58R](OpticalStates/weakcurrent.md) | Does light really move whenever we change our estimate? | Neighboring reports and an unpredictable phase check force growing movement in any bounded two-arm share model with fresh calibration. A final check alone allows a cheap reset. |
 | [58S](OpticalStates/recordedge.md) | Can we write everything the meter learns on the same sheet as the light? | Encoding the monitored share as fixed-scale averages of a wave primitive costs logarithmically growing mean action and linearly growing energy. Point samples alone have zero action infimum. |
-| [58T](#from-a-wave-to-a-detector-record) | Does a finite set of scores force the wave recording cost? | Next |
-| [58U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [58T](OpticalStates/edgecheck.md) | Can we test the recording cost without checking every sequence? | A controller using only the latest sign matches adjacent readings and mean fringes at bounded surface cost. A matched dark output and a history statistic certify an action floor without assuming the full label law. |
+| [58U](#from-a-wave-to-a-detector-record) | Can a fixed readout precision hide the entire action divergence? | Next |
+| [58V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4077,7 +4078,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 58S.** The same surface prices a real recording wave. Conditional probabilities need no extra wave.
 
-**Next assignment, 58T.** Screen whether a small set of measured correlations and phase tests can replace the full word law in the boundary cost argument. Seek a counterexample that spends movement on short reversals while maintaining low surface cost.
+**Eight hundred and fifth decision, 31 December 2026.** [58T](OpticalStates/edgecheck.md) breaks the two-score shortcut and obtains a replacement based on a calibrated projection.
+
+**Simplicity check after 58T.** One projection and one history statistic replace the full probability table. The apparatus must now adapt to the prefix.
+
+**Next assignment, 58U.** Screen the resolution needed to force growing recording action with finite measurement error. Compare fixed leakage, vanishing leakage and smoothing the encoded time history. Separate an achievable approximation from a loose bound.
 
 ## Define what light could minimize
 
@@ -5890,6 +5895,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[58R · A phase check at a random time](OpticalStates/weakcurrent.md)** Neighboring reports and an unpredictable phase check force growing movement in any bounded two-arm share model with fresh calibration. A final check alone allows a cheap reset.
 
 **[58S · The meter at the edge of the sheet](OpticalStates/recordedge.md)** Encoding the monitored share as fixed-scale averages of a wave primitive costs logarithmically growing mean action and linearly growing energy. Point samples alone have zero action infimum.
+
+**[58T · A dark output for the entire history](OpticalStates/edgecheck.md)** A controller using only the latest sign matches adjacent readings and mean fringes at bounded surface cost. A matched dark output and a history statistic certify an action floor without assuming the full label law.
 
 ## Decide what survives
 

@@ -3193,6 +3193,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The meter at the edge of the sheet](OpticalStates/recordedge.md) · Encoding the monitored share as fixed-scale averages of a wave primitive costs logarithmically growing mean action and linearly growing energy. Point samples alone have zero action infimum.
 
+## 725. A dark output for the entire history
+
+[A dark output for the entire history](OpticalStates/edgecheck.md) · A controller using only the latest sign matches adjacent readings and mean fringes at bounded surface cost. A matched dark output and a history statistic certify an action floor without assuming the full label law.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
