@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [How many totals can one frequency hide?](LocalExchange/finiteoctave.md) If a high input occupies at most D charge levels, perfect sign readout against D or more independent identical lows forces a fixed low charge. The finite-width and error bound is sharp at equal counts with no high tail. [Limits and next step](LocalExchange/README.md#research-record)
 
+[How much does a frequency carry?](LocalExchange/how-much-a-frequency-carries.md) If one high note has two possible charge levels and each low note has two, a pair of independent lows has at least three totals. This mismatch limits interference. [Studies and replay](LocalExchange/README.md).
+
 [What eight pulses tell us about a hidden record](LocalExchange/what-the-pulses-can-tell.md) With 0.15% negative interference checks, a reader outside all eight pulses can guess all four middle routes at most 9.236% of the time. The same record can sit at different energies. [Studies and replay](LocalExchange/README.md).
 
 [What a second reading writes](LocalExchange/what-a-second-reading-writes.md) A fresh private record that perfectly identifies a balanced route costs at least 14.64% at the difference port when the uniform input stays uniform. A shared record can cost zero. [Studies and replay](LocalExchange/README.md).
