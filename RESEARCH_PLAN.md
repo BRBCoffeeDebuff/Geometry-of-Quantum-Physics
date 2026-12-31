@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 64I.** Screen whether a finite local store with recharge can evade the two-setting energy cost across many launches. Track quiet periods, discarded energy, work and recovery without assuming a reset after each launch.
+**Current assignment — Note 64J.** Screen a second independent physical choice of meter pair as a simultaneous measure of pulse fluctuations. Seek a finite test with arbitrary bursts and memory, including every overflow.
 
 ## Current assessment
 
@@ -124,14 +124,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 64H |
+| Criterion | Assessment after 64I |
 |---|---|
-| Proof | [64H](LocalExchange/minpower.md) Even arbitrary loss in each port leaves a sharp minimum incident mean. At 85% capture the finite-band example requires at least 1.246 from a continuous-wave supply of mean 1.111. |
-| Simplicity | A single square gives the linear test. Sorting the observed distributions gives the best possible bound from those two summaries. |
-| Measurable distinction | [Design](LocalExchange/minpower-protocol.md) and [simulations](LocalExchange/minpower-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [64I](LocalExchange/sixaxes.md) Half a unit in reserve defeats the two single-launch summaries. Three random polarization axes give a sequence test with finite storage under an input second-moment bound. |
+| Simplicity | Three squared projections and the changes of two stores replace a detailed model of detector memory. |
+| Measurable distinction | [Design](LocalExchange/sixaxes-protocol.md) and [simulations](LocalExchange/sixaxes-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** This requires independent upper calibration of the incident energy and true retained energy at each port. An avalanche count cannot supply that calibration.
+**Current limit.** Bursts at fixed mean defeat the score if the input second moment is left free. Untracked work and loss require bounds.
 
 ## Progress
 
@@ -1136,8 +1136,9 @@
 | [64F](LocalExchange/hardcap.md) | Can a fixed energy allowance per launch produce the same joint record? | Variance consistency at one delay with a proportional energy cap on every descendant forces deterministic retained energy. The reference coherent law exceeds even a generous fixed cap on 40.22% of launches. |
 | [64G](LocalExchange/doublepass.md) | Can a random continuous wave supply every measured output energy at two settings? | For faithfully read continuous wave energies the long minus threshold implies a short coincidence. Ordinary coherent counting exceeds the resulting probability bound by 0.475 in the example. |
 | [64H](LocalExchange/minpower.md) | How much energy must a continuous wave bring if meters can discard arbitrarily? | Even arbitrary loss in each port leaves a sharp minimum incident mean. At 85% capture the finite-band example requires at least 1.246 from a continuous-wave supply of mean 1.111. |
-| [64I](#from-a-wave-to-a-detector-record) | Screen whether a finite local store with recharge can evade the two-setting energy cost across many launches. Track quiet periods, discarded energy, work and recovery without assuming a reset after each launch. | Next |
-| [64J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [64I](LocalExchange/sixaxes.md) | Can finite storage hide the imbalance of a continuous wave? | Half a unit in reserve defeats the two single-launch summaries. Three random polarization axes give a sequence test with finite storage under an input second-moment bound. |
+| [64J](#from-a-wave-to-a-detector-record) | Screen a second independent physical choice of meter pair as a simultaneous measure of pulse fluctuations. Seek a finite test with arbitrary bursts and memory, including every overflow. | Next |
+| [64K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4862,7 +4863,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 64H.** A single square gives the linear test. Sorting the observed distributions gives the best possible bound from those two summaries.
 
-**Next assignment, 64I.** Screen whether a finite local store with recharge can evade the two-setting energy cost across many launches. Track quiet periods, discarded energy, work and recovery without assuming a reset after each launch.
+**Decision 950, 31 December 2026.** [64I](LocalExchange/sixaxes.md) Half a unit in reserve defeats the two single-launch summaries. Three random polarization axes give a sequence test with finite storage under an input second-moment bound. Bursts at fixed mean defeat the score if the input second moment is left free. Untracked work and loss require bounds.
+
+**Simplicity check after 64I.** Three squared projections and the changes of two stores replace a detailed model of detector memory.
+
+**Next assignment, 64J.** Screen a second independent physical choice of meter pair as a simultaneous measure of pulse fluctuations. Seek a finite test with arbitrary bursts and memory, including every overflow.
 
 ## Define what light could minimize
 
@@ -6965,6 +6970,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[64G · A delay test with arbitrary input fluctuations](LocalExchange/doublepass.md)** For faithfully read continuous wave energies the long minus threshold implies a short coincidence. Ordinary coherent counting exceeds the resulting probability bound by 0.475 in the example.
 
 **[64H · How much must reach a meter that can waste energy?](LocalExchange/minpower.md)** Even arbitrary loss in each port leaves a sharp minimum incident mean. At 85% capture the finite-band example requires at least 1.246 from a continuous-wave supply of mean 1.111.
+
+**[64I · What can two meters hide by saving energy?](LocalExchange/sixaxes.md)** Half a unit in reserve defeats the two single-launch summaries. Three random polarization axes give a sequence test with finite storage under an input second-moment bound.
 
 ## Decide what survives
 
