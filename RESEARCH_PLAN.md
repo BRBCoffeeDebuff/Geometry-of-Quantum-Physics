@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 67P.** Screen whether a random optical basis in more modes reduces the required absorption without a known input state or a second bank of receivers.
+**Current assignment — Note 67Q.** Screen whether a fixed Fourier mixer and a finite set of phase masks alone suffice, including calibration errors and a dark-input control.
 
 ## Current assessment
 
@@ -166,14 +166,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 67O |
+| Criterion | Assessment after 67P |
 |---|---|
-| Proof | [67O](LocalExchange/opposite.md) One noisy reading per port can suffice with a penalty for two low readings. Omitting the penalty can turn a .01-unit wave into a false positive. |
-| Simplicity | The opposite lamp supplies the selection and its errors can be tested at known heat inputs. |
-| Measurable distinction | [Design](LocalExchange/opposite-protocol.md) and [simulations](LocalExchange/opposite-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [67P](LocalExchange/brightest.md) A randomized 31-mode calculation separates a locally funded wave from the photon prediction at 50% absorption. The conservative excess is .02621 per launch. |
+| Simplicity | One largest heat reading replaces the label history, two receiver banks and a specified input direction. |
+| Measurable distinction | [Design](LocalExchange/brightest-protocol.md) and [simulations](LocalExchange/brightest-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Zero covariance does not establish the required calibration. At 95% absorption the primary comparison loses power.
+**Current limit.** The comparison needs a closed energy audit, bounded local stores and errors, and calibrated mixing after commitment. A 40% control loses the separation.
 
 ## Progress
 
@@ -1263,8 +1263,9 @@
 | [67M](LocalExchange/reserve.md) | How much stored energy would a divisible wave need to explain a heat record? | Continuous withdrawals yield a lower confidence bound on the largest reserve a divisible wave would need. The simulated example gives .803 units, but a meter with correct averages can fake the effect. |
 | [67N](LocalExchange/tworeaders.md) | Can one thermometer choose a receiver and another check its heat? | A separate signed check tolerates large random errors under a conditional calibration. Copying the selector or clipping negative baseline noise can manufacture a signal. |
 | [67O](LocalExchange/opposite.md) | Can one signed reading per lamp be enough? | One noisy reading per port can suffice with a penalty for two low readings. Omitting the penalty can turn a .01-unit wave into a false positive. |
-| [67P](#from-a-wave-to-a-detector-record) | Screen whether a random optical basis in more modes reduces the required absorption without a known input state or a second bank of receivers. | Next |
-| [67Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [67P](LocalExchange/brightest.md) | Can randomizing the optical basis tolerate half the light escaping? | A randomized 31-mode calculation separates a locally funded wave from the photon prediction at 50% absorption. The conservative excess is .02621 per launch. |
+| [67Q](#from-a-wave-to-a-detector-record) | Screen whether a fixed Fourier mixer and a finite set of phase masks alone suffice, including calibration errors and a dark-input control. | Next |
+| [67R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5342,7 +5343,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 67O.** The opposite lamp supplies the selection and its errors can be tested at known heat inputs.
 
-**Next assignment, 67P.** Screen whether a random optical basis in more modes reduces the required absorption without a known input state or a second bank of receivers.
+**Decision 1035, 31 December 2026.** [67P](LocalExchange/brightest.md) A randomized 31-mode calculation separates a locally funded wave from the photon prediction at 50% absorption. The conservative excess is .02621 per launch. The comparison needs a closed energy audit, bounded local stores and errors, and calibrated mixing after commitment. A 40% control loses the separation.
+
+**Simplicity check after 67P.** One largest heat reading replaces the label history, two receiver banks and a specified input direction.
+
+**Next assignment, 67Q.** Screen whether a fixed Fourier mixer and a finite set of phase masks alone suffice, including calibration errors and a dark-input control.
 
 ## Define what light could minimize
 
@@ -7615,6 +7620,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[67N · One reading chooses and another checks](LocalExchange/tworeaders.md)** A separate signed check tolerates large random errors under a conditional calibration. Copying the selector or clipping negative baseline noise can manufacture a signal.
 
 **[67O · Check the lamp across the table](LocalExchange/opposite.md)** One noisy reading per port can suffice with a penalty for two low readings. Omitting the penalty can turn a .01-unit wave into a false positive.
+
+**[67P · How hot can the hottest receiver get?](LocalExchange/brightest.md)** A randomized 31-mode calculation separates a locally funded wave from the photon prediction at 50% absorption. The conservative excess is .02621 per launch.
 
 ## Decide what survives
 
