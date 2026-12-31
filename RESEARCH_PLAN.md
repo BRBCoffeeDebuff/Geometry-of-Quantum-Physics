@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 66X.** Screen the exact efficiency boundary for the full tap and phase range with unequal counters and a fixed entrance splitter.
+**Current assignment — Note 66Y.** Screen whether independently blurred timing information admits a sharper matched-input test than existing bounds on field noise.
 
 ## Current assessment
 
@@ -160,14 +160,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 66W |
+| Criterion | Assessment after 66X |
 |---|---|
-| Proof | [66W](LocalExchange/watchedtap.md) A fixed wave with complementary thresholds reproduces every two-lamp record in a passive interferometer. Reading a single tap too realizes the three-pair obstruction even for phase-sensitive lamps. |
-| Simplicity | A quarter of the power in the untapped arm makes the repeated complex amplitudes possible. |
-| Measurable distinction | [Design](LocalExchange/watchedtap-protocol.md) and [simulations](LocalExchange/watchedtap-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [66X](LocalExchange/tapefficiency.md) The exact equal-efficiency cutoff is 2/3 for an untouched fraction of one quarter and 1/√2 for one half. A single maximum also handles unequal counters. |
+| Simplicity | Three repeated fields give the obstruction. Ordering one shared threshold list attains the full continuum of feasible settings. |
+| Measurable distinction | [Design](LocalExchange/tapefficiency-protocol.md) and [simulations](LocalExchange/tapefficiency-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** This restricts local responses to matched input histories. Hidden setting tags can evade it.
+**Current limit.** Unobserved tags in the field can change the local responses and void this bound.
 
 ## Progress
 
@@ -1239,8 +1239,9 @@
 | [66U](LocalExchange/simplexloss.md) | Which joint efficiency laws make single marks follow the exact power shares? | Exact power fractions among sole marks for all coherent inputs force a uniform division of a random total efficiency at most one under conditional independent attenuation. The converse holds. |
 | [66V](LocalExchange/dimarm.md) | Do power ratios without coincidences fit a dim arm whose response stays fixed? | If the dim lamp lights on 20% of launches and gets one ninth of sole marks, at least 10% of launches light both lamps. The bound is sharp. |
 | [66W](LocalExchange/watchedtap.md) | Does a fixed classical wave pass the shutter comparison after the paths rejoin? | A fixed wave with complementary thresholds reproduces every two-lamp record in a passive interferometer. Reading a single tap too realizes the three-pair obstruction even for phase-sensitive lamps. |
-| [66X](#from-a-wave-to-a-detector-record) | Screen the exact efficiency boundary for the full tap and phase range with unequal counters and a fixed entrance splitter. | Next |
-| [66Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [66X](LocalExchange/tapefficiency.md) | How much loss lets local lamps reproduce every phase and tap setting? | The exact equal-efficiency cutoff is 2/3 for an untouched fraction of one quarter and 1/√2 for one half. A single maximum also handles unequal counters. |
+| [66Y](#from-a-wave-to-a-detector-record) | Screen whether independently blurred timing information admits a sharper matched-input test than existing bounds on field noise. | Next |
+| [66Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5243,7 +5244,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 66W.** A quarter of the power in the untapped arm makes the repeated complex amplitudes possible.
 
-**Next assignment, 66X.** Screen the exact efficiency boundary for the full tap and phase range with unequal counters and a fixed entrance splitter.
+**Decision 1017, 31 December 2026.** [66X](LocalExchange/tapefficiency.md) The exact equal-efficiency cutoff is 2/3 for an untouched fraction of one quarter and 1/√2 for one half. A single maximum also handles unequal counters. Unobserved tags in the field can change the local responses and void this bound.
+
+**Simplicity check after 66X.** Three repeated fields give the obstruction. Ordering one shared threshold list attains the full continuum of feasible settings.
+
+**Next assignment, 66Y.** Screen whether independently blurred timing information admits a sharper matched-input test than existing bounds on field noise.
 
 ## Define what light could minimize
 
@@ -7480,6 +7485,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[66V · Keep one lamp dim and open the other shutter](LocalExchange/dimarm.md)** If the dim lamp lights on 20% of launches and gets one ninth of sole marks, at least 10% of launches light both lamps. The bound is sharp.
 
 **[66W · Count what the shutter takes](LocalExchange/watchedtap.md)** A fixed wave with complementary thresholds reproduces every two-lamp record in a passive interferometer. Reading a single tap too realizes the three-pair obstruction even for phase-sensitive lamps.
+
+**[66X · How much loss hides a local explanation?](LocalExchange/tapefficiency.md)** The exact equal-efficiency cutoff is 2/3 for an untouched fraction of one quarter and 1/√2 for one half. A single maximum also handles unequal counters.
 
 ## Decide what survives
 
