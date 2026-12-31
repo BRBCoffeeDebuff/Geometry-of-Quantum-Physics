@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [A pulse train can be too dark](LocalExchange/dark-train.md) Equal spacing tightens both bounds on a receiver that never favors the weaker delayed pulse. A coherent receiver and a power receiver still match all three grouped rates. [Limits and next step](LocalExchange/README.md#research-record)
 
+[Where did the phase of the first flash go?](LocalExchange/what-two-flashes-test.md) Four timed flashes expose a limit of three grouped readings. A sum of powers and a coherent receiver agree until one sign is reversed. [Proofs, controls and replay](LocalExchange/README.md).
+
 [Why would a counter fire when we put a filter in?](LocalExchange/what-the-open-path-tests.md) A 15-card local model fits all 36 predictions of a photon experiment. The geometry of delayed pulses shows which additional detector assumption the comparison tests. [Proofs, controls and replay](LocalExchange/README.md).
 
 [What can a shutter miss?](LocalExchange/what-the-shutter-misses.md) Three count rates test an integrating receiver. A receiver that remembers dark intervals can match the quantum table even as the filters change. [Proofs, controls and replay](LocalExchange/README.md).
