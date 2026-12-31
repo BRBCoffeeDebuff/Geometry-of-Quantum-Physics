@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · Can a detector save yesterday’s light?](what-a-meter-saves.md)**
+**[New guide · Can the same flash tell us when and which color?](what-a-clock-can-label.md)**
+
+Notes 64O–64V compare the records of a two-color wave. [Three counts](dimclock.md) · [Four-setting theorem](fourphases.md) · [Precision failure](tinyripple.md) · [Sharp partial bound](halfclock.md) · [Full timing comparison](clockloop.md) · [Independent arithmetic](checks/clock_bounds.py)
+
+**[Previous guide · Can a detector save yesterday’s light?](what-a-meter-saves.md)**
 
 Notes 64I–64N test where the energy comes from and how much a meter can hide by holding it across launches. [Two-angle comparison](twotilts.md) · [Independent arithmetic](checks/tilt_bound.py) · [Two-color lower test](twobatches.md)
 

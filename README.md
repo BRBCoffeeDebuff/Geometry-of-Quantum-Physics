@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [What a randomized four-arm comparison can see](LocalExchange/clockloop.md) A weighted difference of two clock histograms gives exactly the part beyond a constant and one beat. The tagged comparison then bounds the bright half. [Limits and next step](LocalExchange/README.md#research-record)
 
+[Can the same flash tell us when and which color?](LocalExchange/what-a-clock-can-label.md) Three counts test whether a color belongs to the same time stamp. A four-arm comparison tests the shape of the beat. [Proofs and replay](LocalExchange/README.md).
+
 [Can a detector save yesterday’s light?](LocalExchange/what-a-meter-saves.md) Two analyzer angles test whether a continuous wave can supply the observed energy even when receivers save some for later. Separate comparisons test one amount and one destination. [Proofs and replay](LocalExchange/README.md).
 
 [Can the wave itself pay for each count?](LocalExchange/what-the-wave-can-pay.md) Two settings bound the energy a continuous wave must supply even when receivers waste energy. A separate comparison tests whether every mark carries the same action. [Proofs and replay](LocalExchange/README.md).
