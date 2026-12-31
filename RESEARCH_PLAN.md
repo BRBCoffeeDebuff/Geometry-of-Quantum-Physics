@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 61U.** Screen whether every finite accepting dimension has a high-efficiency regime forcing a fixed receipt. Seek a dimension-independent statement of what fails when a mean hides two energies and retain explicit counterexamples.
+**Current assignment — Note 61V.** Screen whether a small boundary or a limited number of couplings actually bounds the number of states behind a mark. Test a single contact reused over time and keep the full residual output.
 
 ## Current assessment
 
@@ -108,14 +108,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 61T |
+| Criterion | Assessment after 61U |
 |---|---|
-| Proof | [61T](LocalExchange/range.md) Above one success in eight on four modes, a two-direction receiver cannot conceal an arbitrarily large energy gap in nearly equal means. A common mixed preparation gives a sharp bound for even input dimension. |
-| Simplicity | Directly measuring the receipts is much cheaper than inferring their spread from a family of means. |
-| Measurable distinction | [Design](LocalExchange/range-protocol.md) and [simulations](LocalExchange/range-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [61U](LocalExchange/capacity.md) With a constant conditional mean and at most k physical accepting directions, different payments require N²p ≤ (k−1)² + 1. The coefficient is attained at every k ≥ 2 for suitable input sizes. Both fixed and fluctuating models can have minimum size. |
+| Simplicity | Two projections and the shared ready probabilities reduce the hidden-state question to the lengths of two intervals. |
+| Measurable distinction | [Design](LocalExchange/capacity-protocol.md) and [simulations](LocalExchange/capacity-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** One extra hidden state defeats the four-mode inference at the nominal rates. The sector dimension remains an assumption.
+**Current limit.** A physical upper dimension, an efficiency floor on all inputs and an energy readout remain necessary for this inference. No universal action follows.
 
 ## Progress
 
@@ -1054,8 +1054,9 @@
 | [61R](LocalExchange/nine-waves.md) | Can nine probe waves rule out a single absorbing state without any delay comparison? | Nine fixed binary probabilities near one in eight can rule out one physical accepting state on four input modes without a delay assumption. Any eight exact rates of one in eight admit a one-state fit. |
 | [61S](LocalExchange/smallest.md) | Does the smallest absorbing sector fix the payment on each success? | At one success in eight, two minimum-size, energy-conserving receivers agree on all input means and wave overlaps. One pays two units and one pays one or three. Above that rate, with four inputs and two accepted directions, exact flatness and a common mean force a fixed payment. |
 | [61T](LocalExchange/range.md) | Can a nearly constant mean hide widely separated payments? | Above one success in eight on four modes, a two-direction receiver cannot conceal an arbitrarily large energy gap in nearly equal means. A common mixed preparation gives a sharp bound for even input dimension. |
-| [61U](#from-a-wave-to-a-detector-record) | Screen whether every finite accepting dimension has a high-efficiency regime forcing a fixed receipt. Seek a dimension-independent statement of what fails when a mean hides two energies and retain explicit counterexamples. | Next |
-| [61V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [61U](LocalExchange/capacity.md) | At what success rate would a finite receiver have to pay one amount? | With a constant conditional mean and at most k physical accepting directions, different payments require N²p ≤ (k−1)² + 1. The coefficient is attained at every k ≥ 2 for suitable input sizes. Both fixed and fluctuating models can have minimum size. |
+| [61V](#from-a-wave-to-a-detector-record) | Screen whether a small boundary or a limited number of couplings actually bounds the number of states behind a mark. Test a single contact reused over time and keep the full residual output. | Next |
+| [61W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4508,7 +4509,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 61T.** Directly measuring the receipts is much cheaper than inferring their spread from a family of means.
 
-**Next assignment, 61U.** Screen whether every finite accepting dimension has a high-efficiency regime forcing a fixed receipt. Seek a dimension-independent statement of what fails when a mean hides two energies and retain explicit counterexamples.
+**Decision 884, 31 December 2026.** [61U](LocalExchange/capacity.md) With a constant conditional mean and at most k physical accepting directions, different payments require N²p ≤ (k−1)² + 1. The coefficient is attained at every k ≥ 2 for suitable input sizes. Both fixed and fluctuating models can have minimum size. A physical upper dimension, an efficiency floor on all inputs and an energy readout remain necessary for this inference. No universal action follows.
+
+**Simplicity check after 61U.** Two projections and the shared ready probabilities reduce the hidden-state question to the lengths of two intervals.
+
+**Next assignment, 61V.** Screen whether a small boundary or a limited number of couplings actually bounds the number of states behind a mark. Test a single contact reused over time and keep the full residual output.
 
 ## Define what light could minimize
 
@@ -6479,6 +6484,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[61S · The smallest receiver can still pay two amounts](LocalExchange/smallest.md)** At one success in eight, two minimum-size, energy-conserving receivers agree on all input means and wave overlaps. One pays two units and one pays one or three. Above that rate, with four inputs and two accepted directions, exact flatness and a common mean force a fixed payment.
 
 **[61T · A bound on hidden payment differences](LocalExchange/range.md)** Above one success in eight on four modes, a two-direction receiver cannot conceal an arbitrarily large energy gap in nearly equal means. A common mixed preparation gives a sharp bound for even input dimension.
+
+**[61U · A ceiling on success with hidden energy fluctuations](LocalExchange/capacity.md)** With a constant conditional mean and at most k physical accepting directions, different payments require N²p ≤ (k−1)² + 1. The coefficient is attained at every k ≥ 2 for suitable input sizes. Both fixed and fluctuating models can have minimum size.
 
 ## Decide what survives
 
