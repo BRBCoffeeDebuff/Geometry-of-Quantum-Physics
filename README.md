@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Identical phase histories can hide different stored energies](LocalExchange/missingheat.md) The original and adjacent sign limits survive energy loss with only one persistent gap. The complete observed histories and continuing clock can agree when the stored energies are 1, .25 or zero in gap units. [Limits and next step](LocalExchange/README.md#research-record)
 
+[What does a clock spend when it reads light?](LocalExchange/what-the-clock-spends.md) A clock loses its starting phase while it can still compare neighboring pulses. Two receivers can make identical comparisons and store different energies. [Proofs and replay](LocalExchange/README.md).
+
 [Can the clock tell which turn it is on?](LocalExchange/what-a-clock-can-keep.md) Two sets of four dates predict an unseen interference pair. A deadline prices the longest path. An exact energy receipt would restrict the same clock. [Proofs and replay](LocalExchange/README.md).
 
 [Can the same flash tell us when and which color?](LocalExchange/what-a-clock-can-label.md) Three counts test whether a color belongs to the same time stamp. A four-arm comparison tests the shape of the beat. [Proofs and replay](LocalExchange/README.md).

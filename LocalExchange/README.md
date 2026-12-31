@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · Can the clock tell which turn it is on?](what-a-clock-can-keep.md)**
+**[New guide · What does a clock spend when it reads light?](what-the-clock-spends.md)**
+
+Notes 65E–65J test what a clock can read and a meter can retain. [Two energy bands](tworeceipts.md) · [Unequal levels](depositpolygon.md) · [Clock reuse](clockreuse.md) · [Adjacent signs](nextsign.md) · [Long sequences](relaylimit.md) · [Energy escape](missingheat.md)
+
+**[Previous guide · Can the clock tell which turn it is on?](what-a-clock-can-keep.md)**
 
 Notes 64W–65D compare a clock with the energy measured on each event. [Continuous clock criterion](paymentclock.md) · [Missing pair](lastdate.md) · [Deadline and optical settings](dialdeadline.md) · [Exact arithmetic](checks/deadline_bound.py) · [Mean delay](dialmean.md) · [Overflow check](checks/mean_bound.py)
 
@@ -67,6 +71,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 65K** · Screen whether a measurement of total energy and the final clock can bound the energy retained in a single event without spoiling the phase comparison. Include finite resolution and escaping heat.
 
 ## Replay
+
+**31 December 2026 check through 65J.** From the [65D checkpoint](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ce7e14028b9c4d85ec167a96c35bfb30f0a5a4ba) through [65J](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f484d01e9643cad2409b2242334127ccd96d9343), six programs added 24 tables and six figures. An isolated run reproduced all 433 tables and 139 figures through 65I byte for byte. An isolated run of the same checker on 65J reproduced its three tables and one figure. Run **python3 -B LocalExchange/checks/relay_bound.py** separately for the long sequence certificate. It passed. The [reader guide and error budget](what-the-clock-spends.md) compare six prospective designs. No laboratory measurements were made.
 
 **31 December 2026 check through 65D.** From [64V](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/07f3b33a929cab06bc74b1e6e1c13d7987e40669) through [65D](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b2ea25e57e6f688320a045d5b87b981c333fea0d), eight programs added 29 tables and eight figures. The first replay through 65C flagged two earlier tables. [The 62P audit](junction.md) traced changes to the sparse solver's separate random stream. Pinning its seed preserved the original data. The clean rerun reproduced all 408 tables and 133 figures through 65C byte for byte. A separate isolated run using the same checker reproduced the four additional tables and one figure from 65D. Both **python3 -B LocalExchange/checks/deadline_bound.py** and **python3 -B LocalExchange/checks/mean_bound.py** passed separately. The [reader guide and error budget](what-a-clock-can-keep.md) compare all eight designs including a failed power guarantee. No laboratory measurements were made.
 
