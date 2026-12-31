@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 62G.** Screen whether a finite early survival measurement can replace the independent coupling calibration. Combine a bandwidth certificate with a later spectrum and look for the sharpest comparison. Test how unresolved tails break it.
+**Current assignment — Note 62H.** Screen a simpler bound on the late high-energy probability from bandwidth alone. Compare with the early-time inequality on the same preparation and identify when the additional observation is informative.
 
 ## Current assessment
 
@@ -110,14 +110,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 62F |
+| Criterion | Assessment after 62G |
 |---|---|
-| Proof | [62F](LocalExchange/spectrum.md) Survival and two outgoing energy moments bound the source coupling for any receiver, even a continuous band. At most two outgoing levels suffice to approach the best bound from those data. |
-| Simplicity | Resolving two vectors along and across the released wave removes the need to know the receiver wiring or dimension. |
-| Measurable distinction | [Design](LocalExchange/spectrum-protocol.md) and [simulations](LocalExchange/spectrum-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [62G](LocalExchange/two-times.md) At the stated bandwidth, early departure of 9% and late departure of 30% can coexist. Requiring the late 30% to lie high in the receiver spectrum excludes that combination. |
+| Simplicity | The two readings replace a short-time derivative and unknown coupling by a bandwidth assumption. |
+| Measurable distinction | [Design](LocalExchange/two-times-protocol.md) and [simulations](LocalExchange/two-times-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The final energy must include internal interactions. Reading isolated components can give an arbitrarily false bound.
+**Current limit.** A small unmeasured population at high frequency can defeat the inference. The observations must use independent fresh preparations.
 
 ## Progress
 
@@ -1068,8 +1068,9 @@
 | [62D](LocalExchange/late.md) | Can a detuned three-mode contact attain the reciprocal limit exactly? | A fixed energy split and just two constant real couplings suffice to attain the reciprocal three-port limit for any positive interior pair of transfer probabilities at a chosen time. |
 | [62E](LocalExchange/strength.md) | How strongly must a detuned junction couple to its two entrances? | Two conserved moments give the sharp coupling strength needed for any prescribed interior split in a static three-mode junction. A finite time reaches the weakest contact exactly only for an odd-over-odd gap ratio. |
 | [62F](LocalExchange/spectrum.md) | Can the outgoing spectrum replace a map of the receiver? | Survival and two outgoing energy moments bound the source coupling for any receiver, even a continuous band. At most two outgoing levels suffice to approach the best bound from those data. |
-| [62G](#from-a-wave-to-a-detector-record) | Screen whether a finite early survival measurement can replace the independent coupling calibration. Combine a bandwidth certificate with a later spectrum and look for the sharpest comparison. Test how unresolved tails break it. | Next |
-| [62H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [62G](LocalExchange/two-times.md) | Can an early source reading test the energy of a later release? | At the stated bandwidth, early departure of 9% and late departure of 30% can coexist. Requiring the late 30% to lie high in the receiver spectrum excludes that combination. |
+| [62H](#from-a-wave-to-a-detector-record) | Screen a simpler bound on the late high-energy probability from bandwidth alone. Compare with the early-time inequality on the same preparation and identify when the additional observation is informative. | Next |
+| [62I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4571,7 +4572,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 62F.** Resolving two vectors along and across the released wave removes the need to know the receiver wiring or dimension.
 
-**Next assignment, 62G.** Screen whether a finite early survival measurement can replace the independent coupling calibration. Combine a bandwidth certificate with a later spectrum and look for the sharpest comparison. Test how unresolved tails break it.
+**Decision 896, 31 December 2026.** [62G](LocalExchange/two-times.md) At the stated bandwidth, early departure of 9% and late departure of 30% can coexist. Requiring the late 30% to lie high in the receiver spectrum excludes that combination. A small unmeasured population at high frequency can defeat the inference. The observations must use independent fresh preparations.
+
+**Simplicity check after 62G.** The two readings replace a short-time derivative and unknown coupling by a bandwidth assumption.
+
+**Next assignment, 62H.** Screen a simpler bound on the late high-energy probability from bandwidth alone. Compare with the early-time inequality on the same preparation and identify when the additional observation is informative.
 
 ## Define what light could minimize
 
@@ -6566,6 +6571,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[62E · How two conserved quantities limit a split wave](LocalExchange/strength.md)** Two conserved moments give the sharp coupling strength needed for any prescribed interior split in a static three-mode junction. A finite time reaches the weakest contact exactly only for an odd-over-odd gap ratio.
 
 **[62F · One source mode and an arbitrary receiver](LocalExchange/spectrum.md)** Survival and two outgoing energy moments bound the source coupling for any receiver, even a continuous band. At most two outgoing levels suffice to approach the best bound from those data.
+
+**[62G · Two measurements at different times can test one source](LocalExchange/two-times.md)** At the stated bandwidth, early departure of 9% and late departure of 30% can coexist. Requiring the late 30% to lie high in the receiver spectrum excludes that combination.
 
 ## Decide what survives
 
