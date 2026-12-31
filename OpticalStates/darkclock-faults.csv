@@ -1,0 +1,6 @@
+case,joint,relative_stream,total_stream,both,either
+pure,1,1,1,0.9964265518376,1
+no_relative,0,0,1,0,1
+no_total,0,1,0,1.192946954976e-107,0.9964265518376
+split_errors,0.9,0.95,0.95,7.740585636761e-05,0.02146910265733
+swap_sources,0,1,1,0.9964265518376,1

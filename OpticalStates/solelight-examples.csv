@@ -1,0 +1,5 @@
+code,no,one,two,mean,Bell
+one,0,1,0,1,1
+one_or_two,0,0.5,0.5,1.5,1
+mean_one,0.5,0,0.5,1,0.5
+sign,0.5,0.5,0,0.5,0.5

@@ -1,0 +1,16 @@
+# Checks on the first ambiguous number
+
+[Reader](parityfour.md) · [Derivation](parityfour-proof.md) · [Screen and design](parityfour-protocol.md)
+
+Run [parityfour.py](parityfour.py) and [parityfour_plot.py](parityfour_plot.py) per [Replay](README.md#replay) with Python 3.12.14. Six tables and one figure reproduced byte for byte.
+
+* [Triples](parityfour-third.csv) propagate arbitrary and symmetrized amplitudes through the complete two-output network, seed 4817. The three- and four-photon factorial moments come back as 6 and 24. The first estimate on the symmetric four-photon vector gives 30.45 before subtraction.
+* [Input mixtures](parityfour-input.csv) and [all joint probabilities](parityfour-data.csv). Integers encode the single-particle polynomial entries with denominator 4. Sum over distinct permutations of each input time list. The code checks that the full distributions agree as integers before division by the common denominator, not just within a numerical tolerance.
+* [Independent optimization](parityfour-max.csv) uses all number patterns, 35 to 495 for three to eight slots. Two nonnegative vectors must each sum to one and their 15 joint probabilities must match. Maximizing the single discrepancy by linear programming agrees with the analytic fractions to $10^{-8}$ or better. The shortest example cannot be claimed maximal at all pulse lengths. Two separated exchange pairs first fit for both colors at seven.
+* [Direct propagation](parityfour-control.csv) applies one creation operator at a time with bosonic square-root factors. Include the ignored port and independent loss modes. Cases with 3, 5 and 7 slots use equal efficiencies .90, unequal .63 and .82, and unit efficiency, with zero and random phases. All agree within $10^{-8}$. A zero coincidence of two distinct amplitudes was never imposed. The arbitrary-aperture inversion at the end of the proof is an identifiability argument only. No numerical stability claim follows.
+
+## First-bin decision for the explicit three-time sources
+
+Use the same balanced interferometer and monitor whether the **first** bin at the recorded exit fires. Both no-click trials and all later arrivals remain in the denominator. With $\eta=.90$ the first-bin probability for $k$ photons launched in slot one is $1-(1-.9/4)^k$. Using the signed mixtures gives .04318856 for A and .09533898 for B. In [550 independent starts](parityfour-test.csv), 37 or more first-bin registrations favor B, fewer favor A. Exact worst binomial errors .00839 and .00970 or less allow .001 absolute error on each rate. This one decision tests two proposed preparations. It does not identify arbitrary inputs or test quantum theory against a new dynamics.
+
+Calibrate the first-bin gate and early transfer with isolated pulses, loss and recovery with known number inputs, jitter with adjacent bins and false events with vacuum. Verify the mixtures independently, including any components above four. Their admixture fraction can increase a bounded event probability by at most that fraction. Count these errors in the .001 allowance. The general signed-moment estimator needs separate variance control for high-number tails. A direct splitter remains simpler when the source is accessible. No data were collected.

@@ -2,11 +2,67 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 48N.** Screen time-varying phase masks and multimode counting. Vary the delayed phase by slot instead of once per pulse. Bound the optimal alarm for all photon numbers and test whether distinguishable internal states or finite phase alphabets defeat the gain.
+**Current assignment — Note 58M.** Screen the causal meaning of normalization. Send an early component past a recorder before choosing the later share exposed to a gain operation. Compare physical rescaling of the entire light history with a conditional description of an unchanged past. Test full unconditional early statistics, timing and joint records against ordinary quantum measurement.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 48M](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 58L](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+
+[What does a third port tell us about the Born rule?](OpticalStates/what-the-third-port-fixes.md) A second meter left undisturbed fixes the probabilities of a local gain probe under stated assumptions. Two ports alone miss a fourth-power alternative. [Replay Notes 58E–58L](OpticalStates/README.md#replay).
+
+[What can four meters settle?](OpticalStates/what-four-meters-settle.md) A binary pattern can fix all pair probabilities under strict conditions. A delayed control pulse tests the required sensitivity. [Replay Notes 57Y–58D](OpticalStates/README.md#replay).
+
+[When does one fluctuation fix a common amount?](OpticalStates/what-one-fluctuation-fixes.md) A surface selects a direction. Repeated readings test whether all occupied modes must carry the same amount. [Replay Notes 57Q–57X](OpticalStates/README.md#replay).
+
+[How far can one classical globe explain a qubit?](OpticalStates/what-the-globe-keeps.md) A point on a globe answers every binary question. Three lamps set the sharp contrast limit for arbitrary finite analyzers. [Replay Notes 57H–57P](OpticalStates/README.md#replay).
+
+[Can we record a light pulse before choosing what to cancel?](OpticalStates/what-darkness-costs.md) Two late choices test a common classical record. A random interval fits every ideal cancellation and shows how its geometry differs from the wave’s. [Replay Notes 56Y–57G](OpticalStates/README.md#replay).
+
+[Can a surface tell a detector how many marks to make?](OpticalStates/what-the-sheet-knows.md) A minimum over time histories helps explain a wave. Its noisy surface misses a two-count test. Matching the histogram needs a further rule for writing information. [Replay Notes 56O–56X](OpticalStates/README.md#replay).
+
+[How far can one source and three readers take us?](OpticalStates/what-one-source-tests.md) One three-way count and a two-path phase comparison test the input and the device under quantum assumptions. Their common geometry still needs a physical action scale. [Replay Notes 56E–56N](OpticalStates/README.md#replay).
+
+[What a blank input tells us about phase](OpticalStates/what-a-blank-tells-us.md) Ordinary optical geometry relates a change of routing to light emitted with the signal blocked. Four calibrated probes give a visible-output bound even with hidden exits. The quantum vacuum and action scale are inputs. [Replay Notes 55U–56D](OpticalStates/README.md#replay).
+
+[How far can a surface take us from a wave to one mark?](OpticalStates/what-a-circle-selects.md) A centered real wave of unit length that minimizes the average disk cost on all input circles must respond linearly. Even perfect linearity leaves the physical phase planes open. [Replay Notes 55K–55T](OpticalStates/README.md#replay).
+
+[Does one flash mean all the light arrived there?](OpticalStates/what-one-lamp-means.md) A common surface cost selects whole delivery under a calibrated rotation law. Two meters at the minimum still give 25% and 75% on the same half input. [Replay Notes 55A–55J](OpticalStates/README.md#replay).
+
+[What do three lamps tell us about a wave?](OpticalStates/what-three-lamps-test.md) One calibrated count test and a vacuum run constrain all single-excitation records at three or more isolated sites. A stronger coherent test gives a timing prediction. The input excitation remains assumed. [Replay Notes 54O–54Z](OpticalStates/README.md#replay).
+
+[Does a fixed receipt mean a whole packet travelled?](OpticalStates/what-the-receiver-keeps.md) A reusable receiver can keep exactly three quarters of a field unit while a separate field counter sees only zero or one. The local spectrum and shared preparation matter. [Replay Notes 54F–54N](OpticalStates/README.md#replay).
+
+[When do two readings tell the whole story?](OpticalStates/when-two-readings-work.md) Two phase readings can reconstruct a chain. One hidden turn can reverse a prediction, and an ordinary quantum device can reproduce it by keeping one more bit. [Replay Notes 54A–54E](OpticalStates/README.md#replay).
+
+[What has to pass from one part of a light path to the next?](OpticalStates/what-crosses-the-cut.md) A phase angle beats a small list of labels. Positive paths can explain a square and miss a dark port. [Replay Notes 53U–53Z](OpticalStates/README.md#replay).
+
+[Where does a light pulse keep time?](OpticalStates/what-the-switch-keeps.md) A surface measures how far a switch moves light in frequency. The same pulse can have a timing pattern only a joint reader can see. [Replay Notes 53K–53T](OpticalStates/README.md#replay).
+
+[Does a detector rate reveal how light travelled?](OpticalStates/what-one-port-knows.md) Keeping one detector isolated while mixing the other outputs already constrains the probabilities. Different whole waves still give identical path records. [Replay Notes 53A–53J](OpticalStates/README.md#replay).
+
+[Can geometry explain why a single path carries one unit?](OpticalStates/what-marks-a-path.md) A reliable path mark and one budget for every mixer select one signed phase unit. Averaging costs instead can select a different wave. The physical action scale and the occurrence of a record are open. [Replay Notes 52O–52Z](OpticalStates/README.md#replay).
+
+[Can a shortest turn decide how much light a detector gets?](OpticalStates/what-a-turn-pays.md) A minimum on a time boundary selects the usual wave in a calibrated model. Two receivers then take equally short turns and produce opposite energy patterns with identical phase reports. [Replay Notes 52A–52N](OpticalStates/README.md#replay).
+
+[When does a clock select a ladder of energies?](OpticalStates/what-time-selects.md) A periodic question selects efficient frequencies, even on a continuous spectrum. Two clocks with the same readings can still have different full-wave returns. A six-phase experiment tests what one earlier measurement can tell us. [Replay Notes 51L–51Z](OpticalStates/README.md#replay).
+
+[How much light does a reliable answer cost?](OpticalStates/a-semicircle-of-light.md) One disk with half its edge dark gives a sharp geometric minimum. Sending the clock inside the message changes the bound. [Replay Notes 51A–51K](OpticalStates/README.md#replay).
+
+[What can one photon answer?](OpticalStates/what-one-photon-answers.md) tests the distance between light histories against a different minimum over possible sign records. It separates a finite clock, an ideal clock and a definite count. [Replay Notes 50R–50Z](OpticalStates/README.md#replay).
+
+[What two chords can tell us about quantum physics](OpticalStates/what-two-chords-test.md) gives a geometric test for one common device. It also shows where planar probabilities exceed the quantum limit and what a time boundary must retain. [Replay Notes 50A–50Q](OpticalStates/README.md#replay).
+
+[Can a surface record the answer before the question?](OpticalStates/before-the-choice.md) distinguishes a fixed source from a boundary that must accept an unknown state. One inequality decides when an earlier classical measurement can reproduce all 27 records in the two-axis experiment. [Replay Notes 49U–49Z](OpticalStates/README.md#replay).
+
+[Can three readers agree without comparing settings?](OpticalStates/one-message.md) A fixed source admits a local description across three complete circles. It needs infinitely many possible instructions with finite average information. [Replay Notes 49O–49T](OpticalStates/README.md#replay).
+
+[What a dark spot can tell three readers](OpticalStates/three-readers.md) compares a single-qubit angular limit, a finite list and a countable law for the same optical source. [Replay Notes 49E–49N](OpticalStates/README.md#replay).
+
+[One wave, many readers](OpticalStates/one-wave-many-readers.md) connects a minimum over time to the exact phase contrast that can be distributed with a common arrow description. [Replay Notes 49A–49D](OpticalStates/README.md#replay).
+
+[What changes when we keep the time of arrival?](OpticalStates/what-the-clock-keeps.md) links the minimum over a light history to a list of angles that explains every beam total and fails on a timed pair. [Replay Notes 48S–48Z](OpticalStates/README.md#replay).
+
+[From a shortest wave to a single count](OpticalStates/from-a-push-to-a-count.md) connects the minimum over time, a finite energy store and two sources that agree on every timestamp at either exit. [Replay Notes 48G–48R](OpticalStates/README.md#replay).
 
 [What must a meter remember about a light pulse?](OpticalStates/what-a-meter-remembers.md) links one minimum in time, a hidden record and the qubit that lets three paths interfere again. [Replay Notes 47U–48F](OpticalStates/README.md#replay).
 
@@ -26,14 +82,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 48M |
+| Criterion | Assessment after 58L |
 |---|---|
-| Proof | [Higher arrivals](OpticalStates/manyalarm-proof.md) · The best uniform probability at one output with one phase is twice four to the minus k. |
-| Simplicity | Two extreme paths explain a sharp bound. The cost of testing it grows exponentially. |
-| Measurable distinction | [Triple test](OpticalStates/manyalarm-check.md) · Three alarms in 383 starts challenge the below-three account with the specified efficiency and bias. |
+| Proof | [Derivation](OpticalStates/faintport-proof.md) and boundary of validity. |
+| Simplicity | One local comparison forces squared probabilities within the model. Continuous gains still require random reports, a common wave normalization and an action scale. |
+| Measurable distinction | [Tests](OpticalStates/faintport-check.md) and [results](OpticalStates/faintport-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Even a dense phase scan has poor sensitivity at high order. The detector still supplies number resolution.
+**Current limit.** This is a conditional derivation with no observed departure from quantum mechanics or physical selection mechanism.
 
 ## Progress
 
@@ -627,8 +683,267 @@
 | [48K](OpticalStates/collectone.md) | Can many optical modes make one unit certain without preparing it upstream? | A high single-count rate forces exactly one excitation in the well transmitted input subspace on most starts. Other modes can hide extra photons. |
 | [48L](OpticalStates/pairalarm.md) | Can changing a delay phase expose every hidden second photon at one output? | Three random phases match a full scan. For a single polarization in eight slots any multiple input triggers a multiple count at least 13.45% of the time. |
 | [48M](OpticalStates/manyalarm.md) | Does the three-phase mechanism extend to more than two hidden arrivals? | With one phase throughout a pulse, k+1 choices suffice to expose k photons at any duration. The best guaranteed alarm falls fourfold per additional photon. |
-| [48N](#from-a-wave-to-a-detector-record) | Can phase changes within a pulse prevent a row of hidden photons from cancelling? | Next |
-| [48O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [48N](OpticalStates/slotphase.md) | Can phase changes within a pulse prevent a row of hidden photons from cancelling? | Changing the delay phase independently by time slot reveals at least one eighth of hidden triples for photons with one internal state. Correlated hidden labels can halve that rate. |
+| [48O](OpticalStates/onein.md) | How often did exactly one photon enter? | Two yes/no counters behind a randomly phased delay bound the chance of a single photon before the delay. Treating average transmission as independent loss can falsely certify singles. |
+| [48P](OpticalStates/paritytime.md) | Can timestamps reveal a hidden pair? | Keeping odd and even arrivals separate reveals two incident number moments at one exit. Four sign patterns work for every pulse length. |
+| [48Q](OpticalStates/parityfour.md) | Where do two time groups first lose number information? | Odd and even counts recover the third moment. At four photons the entire two-group histogram can hide different incident number laws for every phase. |
+| [48R](OpticalStates/fullclock.md) | Does a complete arrival record restore number information when internal states are hidden? | Two unresolved polarizations suffice to make every timestamp distribution at either exit identical for sources with different single probabilities. Access to both exits on each launch separates them. |
+| [48S](OpticalStates/darkmode.md) | Can coherent access to one boundary recover what every timestamp misses? | Sorting the wave and equalizing its transmitted modes recovers the incident number distribution in principle. The faintest direction sets the worst-case price. |
+| [48T](OpticalStates/shortmix.md) | Can a short optical delay replace a full coherent inverse? | Two times at a sixty-degree phase reveal the difference that escaped every clock. The best single output shape across all times is the image of the smoothest input. |
+| [48U](OpticalStates/missingterm.md) | How much of the matched wave follows from the geometry alone? | The smoothest wave fails on another pair. For three times and at most four photons one extra probability fixes what the clock missed, even with hidden labels. |
+| [48V](OpticalStates/visibility.md) | Can a single adjustable link replace a coherent temporal processor? | Path marking and phase noise can match one-photon visibility and disagree on counting. Keeping odd and even counts halves the leading setting cost for number recovery. |
+| [48W](OpticalStates/viscost.md) | How stable is number recovery when every allowed setting leaves interference? | A timing bit halves the leading power of noise amplification when the marker range narrows. Even the improved inversion can still be ill-conditioned. |
+| [48X](OpticalStates/nocap.md) | What can we recover without assuming a photon ceiling? | Three splitter settings and a finite score give a uniform single-weight bias below .0201 without a photon cap. A nominally better fit fails on bright pulses. |
+| [48Y](OpticalStates/phasecards.md) | Can the one-exit tests be explained by ordinary marks with angles? | One positive list of angles reproduces all un-timed totals for a single spatial input. Timing can rule out the independent sinusoidal routing law above half overlap. |
+| [48Z](OpticalStates/twoangles.md) | Can every pair be routed by angles below the observed harmonic threshold? | Four choices per real component reproduce all pair records through overlap 1/√2. A rule preserving all source mixtures including single photons reaches only 1/2. |
+| [49A](OpticalStates/sixways.md) | How many ways of preparing the same light must the arrows respect? | Five mixtures of six phases give an exact trade between two hidden differences and the largest fringe. A 65% fringe with identical opposite mixtures requires at least 27.11% variation between the triples. |
+| [49B](OpticalStates/thirdreader.md) | Can a second receiver read the hidden difference? | One fixed channel preserves all five equivalent recipes. Two planar records force a common 45° arrow. Unrestricted reuse on a third receiver contradicts that equivalence. |
+| [49C](OpticalStates/phaseprice.md) | What is the price of distributing a phase without detectable pair correlations beyond the arrow model? | Three receivers retain up to 5/8 contrast if all pairs fit. The unrestricted quantum limit is 2/3. The best pair construction still fails on the triple. |
+| [49D](OpticalStates/wholephase.md) | How much phase can be distributed if all the readers must fit together? | One line of n + 1 points bounds the mean contrast by 1/[2 cos(π/(n + 2))]. A channel with fully separable outputs on the equator attains it. |
+| [49E](OpticalStates/twodials.md) | Can two settings expose the failure even when each pair fits? | One dial and a quarter turn suffice for the state with separable pairs. A 45° rotation instead admits an exact arrow imitation. |
+| [49F](OpticalStates/localdial.md) | Can a local explanation survive arbitrary nonlinear responses? | A finite list fits the 27 three-axis configurations exactly. No finite shared alphabet with any private randomness fits the continuous equatorial scan. Infinite shared support remains open. |
+| [49G](OpticalStates/switches.md) | Can a continuous supply of shared switching angles explain the three-receiver scan? | An exact finite local model with private switching angles reproduces every sign for 98% visibility, while the arrow test still fails. Full visibility is unresolved. |
+| [49H](OpticalStates/neardark.md) | Can angular refinement close the gap to the ideal surface? | A local law reproduces all sign probabilities exactly at 99.9998% visibility. A convergent bracket still leaves the ideal case open. |
+| [49I](OpticalStates/dialrate.md) | Can a local reader keep the angular scale of a single quantum? | Random independent reversals turn a four-setting angular bound into the earlier disk test. The three-reader score forces a violation in at least 5/48 of ideal reader assignments. |
+| [49J](OpticalStates/darkturn.md) | How sharply must a local reader respond near darkness? | Four unconditional probabilities and one single rate force unbounded angular sensitivity in the ideal limit. At one resolution two hidden assignments suffice for those five readings. |
+| [49K](OpticalStates/manyturns.md) | Can the same local instructions be sharp at every resolution? | One fixed preparation cannot attain the single-scale rate uniformly. The sharp cost grows as the fourth root of the number of halvings for five rates per scale. |
+| [49L](OpticalStates/darkpatch.md) | Can one countable law reproduce the whole neighborhood? | All signs, including unequal turns, admit a finite-entropy countable local simulation around the noiseless zero with the third dial fixed. Finite support is impossible. |
+| [49M](OpticalStates/darkcube.md) | What if the third reader also turns? | A countable local law matches every sign and marginal on an open three-angle patch of the noiseless source. A seven-row identity isolates the triple probability. |
+| [49N](OpticalStates/threeregions.md) | Can three separated neighborhoods share one list? | One law covers all 27 combinations of three disjoint intervals per dial for the exact ideal output. Each tested interval has a guaranteed half-width just over .00095 degrees. |
+| [49O](OpticalStates/darkroots.md) | Where exactly can the sign table vanish? | One cubic identifies every zero even with general projective analyzers. The previous shared law covers the equatorial neighborhoods of all of them. |
+| [49P](OpticalStates/tangentbox.md) | Can one modify only the six groups of problematic corners? | The simple one-switch auxiliary model fails even after removing its negative entries. A finite exact obstruction is available. |
+| [49Q](OpticalStates/extrasigns.md) | Does the finite obstruction survive extra sign changes? | The adjusted 18-label table admits a positive local model with unrestricted signs. The obstruction was specific to one-switch instructions. |
+| [49R](OpticalStates/realends.md) | Can restored endpoints bridge the gaps? | A physical endpoint can be reused after repairing the special arc. The verified table sets aside 1.6 parts per thousand per row. |
+| [49S](OpticalStates/cutprice.md) | Can a pair of random cuts cover the dark regions? | A squared difference is the area where two marks fall between two points. Countably many local products produce the full rate for less than .002. |
+| [49T](OpticalStates/allangles.md) | Is the complete ideal three-reader table local with finite shared entropy? | Yes for this fixed phase and three equatorial readers. The countable source has entropy below 16.27 bits. No finite shared support works. |
+| [49U](OpticalStates/sixrays.md) | Can one earlier classical measurement encode the unknown incident qubit? | Two dial triples 30 degrees apart demand incompatible measurements of the input. A decoder with an arbitrary classical record fails. |
+| [49V](OpticalStates/unanimous.md) | What happens if all three dials point together? | Unanimous records at two perpendicular choices exclude an early measurement. Majority votes alone do not. |
+| [49W](OpticalStates/splitvote.md) | Do the split votes change the sharp threshold? | Keeping the minority information lowers the compatibility threshold in visibility from .90548 to .90156. |
+| [49X](OpticalStates/partialsigns.md) | How much do incomplete records tell us? | At 90% registration an early classical record can explain complete triples plus blanks but fails when surviving pairs are kept. |
+| [49Y](OpticalStates/fivescores.md) | Can one score use every partial launch? | With fixed simple weights the trusted input test survives .80 efficiency and .995 visibility in the forecast. One surviving sign earns more weight than a split vote. |
+| [49Z](OpticalStates/onebound.md) | Does a single inequality decide compatibility at every efficiency? | Yes for the specified two-axis channel. At full visibility a single earlier measurement works exactly through registration probability .6655393306… per reader. |
+| [50A](OpticalStates/qubitshare.md) | How often must a qubit survive until the choice? | Seven launches in eight at the ideal two hexagons. A preset coin attains the minimum even against decisions made on the input. |
+| [50B](OpticalStates/allcuts.md) | What if all three dials move independently? | All rotations need a stored fraction of at least 15/16. Ignoring one input in sixteen cannot attain it across three independent dials. |
+| [50C](OpticalStates/trinecut.md) | Can a three-symbol measurement attain the optimum? | Yes. The exact minimum fraction retaining a qubit is 15/16 for every independent choice of the three ideal equatorial dials taken as one family. |
+| [50D](OpticalStates/bitcut.md) | Would one bit on the early branch work? | Two symbols cannot attain the quantum optimum. The trine is minimal when all common side information is charged. |
+| [50E](OpticalStates/separatecut.md) | Does separating the readers change the optimal quantum fraction? | An unknown qubit and three separate late choices leave zero weight for purely classical storage under the ideal assumptions. |
+| [50F](OpticalStates/turncut.md) | Can fixed finite settings close the resource gap? | Two rotations and 48 scored records bound the classical share by 1.8913% in the ideal model. |
+| [50G](OpticalStates/triadtrial.md) | How many launches would a calibrated comparison require? | With a one-degree input cap, 22 counted events or fewer out of 250,000 reject the pointwise null under the isolation conditions. |
+| [50H](OpticalStates/phasepolygon.md) | How much of the memory comparison needs a qubit? | Twenty-four marked points and a mixture premise suffice. Recording the preparation label escapes the conclusion. |
+| [50I](OpticalStates/trineforce.md) | Can geometry force all eight sign rates? | At fixed cosine pair law and optimal contrast, positivity and linear dial responses uniquely give the full quantum sign table. |
+| [50J](OpticalStates/freecurves.md) | What remains after freeing every marginal response curve? | At optimal average contrast all readers agree in their response laws but two directional parameters remain. Optimizing the worst direction selects the isotropic table. |
+| [50K](OpticalStates/trineface.md) | Does local geometry recover the full quantum equality family? | Every planar table saturating the triangle bound has a quantum realization. The pair-score range is exactly 2/7 to 2/3. |
+| [50L](OpticalStates/zeropair.md) | Does positive planar geometry suffice at zero average pair product? | No. The sharp contrast is 0.474624 for planar projections and 0.462475 for a quantum channel. |
+| [50M](OpticalStates/statecut.md) | Can one known input already disprove a quantum completion? | Four settings separate the planar counterexample from every three-qubit state, although every two-reader slice has its own quantum description. |
+| [50N](OpticalStates/phasecompletion.md) | Can independent output states restore quantum bounds? | For the averaged scores, yes. Five input states and joint consistency recover the channel bounds for three readers. |
+| [50O](OpticalStates/oneslot.md) | Can a separate valid state for every input still fail to fit one device? | Yes. One missing two-reader correlation has disjoint permitted means for two mixtures at the same disk center. |
+| [50P](OpticalStates/crossing.md) | Do crossing chords recognize a common quantum device? | Yes for one planar input and two planar qubit readers. Every obstruction has a four-preparation witness, and the worst half-gap equals the exact affine fitting error. |
+| [50Q](OpticalStates/crossingtrial.md) | Can the missing correlation be tested using only measured signs? | A registered score with four preparations and two local axes separates the mathematical alternative by 0.3073 percentage points before errors. |
+| [50R](OpticalStates/maskwave.md) | Does the minimum assigned to a light history enforce the crossing rule? | Identical minimum distances and individual readings allow two joint laws on opposite sides of the qubit bound. |
+| [50S](OpticalStates/pulsebits.md) | How well can one coherent pulse answer a question asked late? | Above 0.753859 mean received photons the optimal late receiver matches early binary accuracy for the four specified phases. |
+| [50T](OpticalStates/areacost.md) | Can isometric temporal signals have different optimal late scores? | Two coherent families preserve the whole real metric plane. At 0.1 mean photons a displaced two-path receiver beats the one-path quantum limit by 2.94 percentage points. |
+| [50U](OpticalStates/areatest.md) | Can two ordinary counters resolve the area effect? | A 40,000-launch design needs at least 29,254 correct signs. One sufficient source calibration costs over seven million additional launches. |
+| [50V](OpticalStates/paidref.md) | Does any finite phase reference preserve the crossover? | At any finite positive signal and reference power a nonzero phase area costs accuracy. With equal budgets exactly the one-photon sector causes the loss. |
+| [50W](OpticalStates/fourlamps.md) | How should the optical budget be shared? | Half the budget belongs in the reference. A passive four-port mixer reaches the best balanced score. Exact success at mean one requires a definite photon count under the common-vacuum assumptions. |
+| [50X](OpticalStates/signspace.md) | What is the error when perfect sign records are impossible? | The exact one-photon error is a quarter of the squared Bures distance from the weighted mode Gram matrix to the weighted sign correlation polytope. |
+| [50Y](OpticalStates/allaxes.md) | What does one receiver guarantee for every direction? | A randomized passive basis achieves the sharp worst-direction score. A real plane gives 95.02% and a single arbitrary optical phase gives 81.83%. |
+| [50Z](OpticalStates/howmany.md) | How many photons suffice for an exact late answer? | One photon per two distinct real lines or per one phase line is necessary and sufficient with unrestricted measurements. A fixed passive mixer can fail at every finite count. |
+| [51A](OpticalStates/tilted.md) | How much phase imbalance can two photons tolerate? | With three equally spaced axes the exact two-photon imbalance limit is 0.67178876. Zero counting misses the loss of available angular weight. |
+| [51B](OpticalStates/edgezero.md) | When does a full list of zeros force phase balance? | For twice as many distinct lines as photons, only equal phase shares permit zero error. The optimal error grows quadratically near balance for each fixed list. |
+| [51C](OpticalStates/halfwave.md) | Can every late sign be recovered at finite mean action? | A two-sided angular wave gives perfect continuum sign decisions at finite mean order. One-sided shifts and a fully phase-averaged finite-photon apparatus cannot do so. |
+| [51D](OpticalStates/halfprice.md) | What is the smallest mean angular cost of a perfect answer? | The ideal minimum equals the first mixed Steklov–Dirichlet eigenvalue of a disk with one dark semicircle. Its certified value lies between 0.657942328098 and 0.657942328262. |
+| [51E](OpticalStates/softprice.md) | What does a small probability of error buy? | One harmonic energy with a cost for the wrong half recovers the full external-clock optimum. With a fully counted clock the best low-budget advantage instead grows linearly with mean photons. |
+| [51F](OpticalStates/paidcurve.md) | Which mix of photons is best when the clock counts? | Mix adjacent counts. Through two mean photons the proof is independent. Above two, optimality over arbitrary decision sets uses a preliminary circle theorem. |
+| [51G](OpticalStates/countback.md) | Can a late decision certify an individual photon sector? | A clipped monitor and the delayed score can force substantial single-photon probability. A clean number-resolving monitor can also estimate it directly. |
+| [51H](OpticalStates/oneblink.md) | Can one fixed binary monitor test the one-photon weight? | A 20% click rate fits pure singles or a vacuum and double mixture. A delayed phase score can separate them under a calibrated one-pass encoding. |
+| [51I](OpticalStates/raydial.md) | Does a turn impose a unit of change without photons? | A perfect late record costs at least one unit of mean squared projective speed. Four programmed ports attain it. Classical square-root probabilities obey the same bound. |
+| [51J](OpticalStates/hexloop.md) | Is the cost of three possible records topological? | Perfect three-record discrimination costs at least 9/8 in mean squared projective speed. Winding persists under background contamination even as the cost tends to zero. |
+| [51K](OpticalStates/softloop.md) | How much of the three-lamp cost survives imperfect records? | A quantitative overlap bound survives leakage. A sufficient mean error below 2.37 parts per million forces a higher speed than the perfect four-output minimum. |
+| [51L](OpticalStates/clocklaw.md) | Can free time generate a perfect record for a later choice? | One fixed measurement of a freely evolving clock with an energy floor leaves ambiguity for almost every pair separated by a fixed delay. A Poisson integral bounds the change of the whole measured law. |
+| [51M](OpticalStates/latepair.md) | How often must a late answer be wrong? | A uniformly moving pair of possible times forces errors even at an energy that suffices for perfect early discrimination. The relaxed benchmark gives about 1.66 mistakes per thousand. |
+| [51N](OpticalStates/edgeclock.md) | How much energy must be hidden in a fringe? | For an evenly spaced clock, the entire sliding probability pattern determines the minimum mean excitation by Carleson’s disk formula. Two waves can have identical fringes and different energies. |
+| [51O](OpticalStates/clockrate.md) | What does each further digit of reliability cost? | For a periodic clock and a late list of m equally spaced possibilities the optimal large-energy error exponent is 2π tan(π/(2m)) per mean excitation. |
+| [51P](OpticalStates/clockarc.md) | What is the best error at every energy? | For a late list of equally spaced clock times, one arc and one eigenvalue describe the optimum at every finite mean. The binary error at half a level spacing is about 10.45%. |
+| [51Q](OpticalStates/foldclock.md) | Can a periodic question select a ladder without a periodic Hamiltonian? | For a clock with any spectrum above a floor, a late periodic question over many hidden cycles has the same optimal curve as an integer ladder. Exact limiting efficiency of a fixed input requires integer support. |
+| [51R](OpticalStates/clocktest.md) | Can the clock comparison be certified and tested on a finite grid? | At half a level spacing the ideal periodic binary error is between 10.44% and 10.45% by rational arithmetic. A preset finite experiment under explicit calibration assumptions retains an 8% floor. |
+| [51S](OpticalStates/nearclock.md) | Does a near-optimal clock have discrete levels? | A good score bounds the distance to integer orders. Identical mean energy and all dial readings still allow a wholly continuous spectrum whose full return is zero when an integer clock returns perfectly. |
+| [51T](OpticalStates/onlyclock.md) | What would exact optimality tell us about the clock and its detector? | Exact efficiency fixes every occupied-order probability and forces a continuous phase measurement on the occupied orbit, up to relabeling and extra uninformative labels. |
+| [51U](OpticalStates/clockbits.md) | How many distinct readings must be saved? | With m possible times, fewer than m records leave a fixed error floor. Exactly m give inverse-energy scaling. Even one more permits exponential improvement, with a strict rate penalty at each finite memory size. |
+| [51V](OpticalStates/anglebins.md) | Is the best direct detector just a compressed phase reading? | Among single shift-covariant angles compressed to a finite record, equal bins are optimal. Every finite positive budget permits a strictly better direct measurement for the same number of outcomes. |
+| [51W](OpticalStates/triplet.md) | Can a three-mode detector rule out the single-angle reduction? | A three-mode Fourier reader achieves 11.02% error where any three-symbol compression of one covariant angle at the same mean exceeds 15.4%. A finite test includes all missed and coincident gates. |
+| [51X](OpticalStates/polyclock.md) | Which rotations must an intermediate reading respect? | With three occupied orders the best three-symbol record is fixed by a regular polygon sum for any cyclic symmetry of order at least three. Common rotations of additional angles cannot beat the full covariance bound. |
+| [51Y](OpticalStates/halfturn.md) | Does respecting just a half-turn already constrain the detector? | In the three-mode experiment the best three-symbol compression of a half-turn symmetric record has 15.85% error. Without this symmetry the best error is 11.02%. |
+| [51Z](OpticalStates/sixclock.md) | Could one saved reading answer either detector setting? | Six trusted phase inputs give 9.18% ideal error for separate readouts and at least 14.64% for any common earlier measurement. A three-corner chord proves the difference. |
+| [52A](OpticalStates/clockfuel.md) | How much reference does a conserving six-phase measurement need? | The two gains both scale by the reference coherence between neighboring orders. Six consecutive levels can beat a common reading with a free reference. |
+| [52B](OpticalStates/insideclock.md) | Can an internal reference replace a separate phase standard? | A coherent pair at fixed total two reaches the ideal six-phase score. The same separate order distributions permit chance performance. |
+| [52C](OpticalStates/weighclock.md) | Can a phase decision certify a definite amount on individual runs? | A sharp error bound certifies weight in an energy interval. At any nonzero tolerance a source with no atom at two can approach the ideal. |
+| [52D](OpticalStates/pairmixer.md) | Can passive optics read the best internal clock and deliver a whole pair? | Two number-conserving receivers agree on every phase report and disagree on every energy pattern. A fixed passive network cannot attain the ideal phase score. |
+| [52E](OpticalStates/pairpay.md) | How often can passive routing make one whole correct payment? | A balanced two-exit device attains the sharp passive ceiling of 19/32. Joint control permits 90.82% whole and correct. |
+| [52F](OpticalStates/pairturn.md) | What is the shortest interaction beyond passive mixing that makes every payment whole? | Both optimal encodings cost arccos(1/√3) in integrated half spectral width. One always splits the photons and the other never does. |
+| [52G](OpticalStates/phasewall.md) | Can a single nonlinear phase operation perform the shortest whole-pair readout? | Even an arbitrary diagonal two-photon phase between passive networks leaves a finite gap to the optimal whole answer. |
+| [52H](OpticalStates/pairplates.md) | How many changes of basis between nonlinear phase operations are enough? | Three layers of ordinary delays and ideal self-Kerr phases route the pair exactly. Two layers nearly succeed in simulation and remain unresolved. |
+| [52I](OpticalStates/emptyarm.md) | Can an empty path and reversible mixing force integer orders? | A contractible relative turn plus an exactly zero arm forces integer phase orders on its passive orbit. Without that calibration a continuous common shift is possible. |
+| [52J](OpticalStates/onearm.md) | Does one occupied path determine the many-path counting law? | A single missing negative order on the passive orbit makes its overlap the nth power and fixes multinomial order statistics. |
+| [52K](OpticalStates/weakline.md) | Does a uniformly weak line guarantee the correct interior wave? | Equal weights on separated frequency scales can suppress the minus-one line uniformly while the interior overlap tends to zero. |
+| [52L](OpticalStates/orbitreturn.md) | Can one return probability averaged over orientations replace the fragile harmonic test? | The ordinary wave uniquely maximizes mean full-state return and minimizes the harmonic extension cost. A deficit bounds higher spins without a bandwidth cutoff. |
+| [52M](OpticalStates/singleturn.md) | Can one calibrated beam splitter certify the ordinary order-two orbit? | At 75% transmission the ordinary pair has a 56.25% zero-arm rate. Every pure higher spin has at most 17.80%. A balanced control fails. |
+| [52N](OpticalStates/returnarm.md) | Can a phase comparison test the assumed order space without presupposing a meter that resolves it? | A controlled 75/25 turn removes the need to measure the tested wave. An idle control can fake perfect agreement. |
+| [52O](OpticalStates/orderbit.md) | Can one controlled turn bound the incoming order without a ceiling? | A quarter turn and partial mixing give a sharp lower bound on ordinary pair weight. A reversed winding passes the same test. |
+| [52P](OpticalStates/signedbit.md) | Can one reading check a signed order and its rotation law? | One setting gives 87.5% bright for the ordinary pair and at most 78.125% for any competing sector with a true blank. An occupied path can fake it. |
+| [52Q](OpticalStates/blankscan.md) | Can the experiment check its own empty path? | Using one continuous phase twice in the same direction restores the sharp pair bound. Any fixed finite menu admits near imitations. |
+| [52R](OpticalStates/spinread.md) | Can relative rotations identify the pair without an absolute clock? | A weighted random splitter gives an exact relative population from one mean bit. The maximal linear score coefficient is two thirds. |
+| [52S](OpticalStates/clockwindow.md) | How much common phase checks a total interval? | Logan’s theorem makes five common turns necessary and sufficient for a full-contrast nonpositive response outside a total-order half-width of 0.1. |
+| [52T](OpticalStates/shortclock.md) | How far can one shorten the common rotation? | A continuous antenna window makes one turn informative with more trials. A sign reversal variant loses most of its power. |
+| [52U](OpticalStates/darkclock.md) | Can keeping the common detector dark save trials? | Separate relative and common checks reach 97.6% projected power with 15,000 launches under tight calibration. A fresh-query channel bound explains the leading short-turn cost. |
+| [52V](OpticalStates/manypaths.md) | Does stability on many paths force integer orders? | Stability against weak independent turns in growing arrays forces integer orders with a consistent first path. A direct full turn tests fixed deviations more efficiently. |
+| [52W](OpticalStates/zerocost.md) | Does the least costly two-path wave have the ordinary total? | At fixed difference two the boundary energy is least for (1, −1). The ordinary pair costs 2 against 4/3 for the signed alternative. |
+| [52X](OpticalStates/fourpaths.md) | When does the surface cost select the ordinary pair? | Two paths favor signed orders, three have a tie and four or more select the ordinary pair. Minimizing each apparatus separately conflicts with an unchanged source. |
+| [52Y](OpticalStates/commonbudget.md) | Can a single source obey the same budget for every mixer? | With three or more paths and fixed relative order, the least uniform budget selects the ordinary symmetric wave. A small excess bounds the weight in other rotation patterns. |
+| [52Z](OpticalStates/pathmark.md) | Does a reliable path label select its own unit? | With three or more paths, a perfectly phase-insensitive label at minimum uniform cost has one unit of absolute order. Either winding gives the ordinary path probabilities. |
+| [53A](OpticalStates/softmark.md) | Can noisy path identification still select the wave? | The wave is stable under simultaneous small cost and calibration errors. A reader can nevertheless move a whole superposition to the wrong group as the array grows. |
+| [53B](OpticalStates/phaseguard.md) | Can finite phase controls make path accuracy independent of the array size? | Two independent phase plates give a linear bound on averaged output error independent of path count. The plates need only 2m+1 settings each. |
+| [53C](OpticalStates/pairprobe.md) | Can a bounded return reading replace the assumed energy ceiling? | A random opposite turn and finite path calibration bound unwanted rotation types without a surface cost cap. A twelve-angle grid can miss order twelve entirely. |
+| [53D](OpticalStates/sixthturn.md) | Can one fixed turn test the relative wave? | A single sixth turn after random mixing separates the opposite pair even on three paths. A half turn can reverse the proposed minimum. |
+| [53E](OpticalStates/rankread.md) | Can a ranking and the minimum replace the quantum reader assumption? | Independent strings ordered against one reference force a common power. The geometric minimum and exhaustive labels select the square. A stationary memory breaks the inference. |
+| [53F](OpticalStates/idlepaths.md) | What if stirring unused paths leaves the marked ray alone? | Ray invariance on unused paths and an ordered record suffice without a minimum. Only whole forward and reverse tensor powers realize the complete overlaps. |
+| [53G](OpticalStates/whichbypass.md) | Does adding a path compare the complete waves? | More path mixers leave all signed powers indistinguishable. Separate control of four whole histories can test whether disjoint changes add. |
+| [53H](OpticalStates/disjoint.md) | Can two independent changes replace the minimum? | Two disjoint quarter turns give a sharp bound on everything beyond a single signed wave and a scalar. Orthogonal calibration includes the scalar in the same bound. |
+| [53I](OpticalStates/isolatedport.md) | What do two calibrations and an isolated port already predict? | A known Gleason argument extends to ordered outputs with fixed biases. Two calibration settings give a sharp square-root error bound under exact isolation. |
+| [53J](OpticalStates/almostalone.md) | What if an isolated output can drift a little? | Averaging three kinds of frames gives a uniform probability bound with calibration errors and misses. An arbitrarily small average drift can hide a 50-point error. |
+| [53K](OpticalStates/closedmixer.md) | Does a closed mixer loop leave the record unchanged? | A travelling pulse can see a loop with an identity endpoint. A stored wave can return perfectly for every optical input while a separate bit remembers the loop. |
+| [53L](OpticalStates/cheaploop.md) | How expensive is a large deflection with the switch fixed at one instant? | A single endpoint permits a vanishing surface price for any fixed redirection below unity. A finite speed limit restores a lower bound governed asymptotically by the turning angle. |
+| [53M](OpticalStates/onehump.md) | Is the cheapest finite-speed history unique? | Under one speed budget the redirected intensity is unique and monotone on each half. At half speed and half transfer the optimum lies between .079675 and .079831. |
+| [53N](OpticalStates/switchgate.md) | What could a detector read near the minimum? | A smooth gate must accept between 30.217% and 32.800% of the entire pulse at the optimum. A slower switch with the same total gives a third. |
+| [53O](OpticalStates/spectralprice.md) | Which physical quantity matches the disk cost? | A surface cost is the mean absolute sideband shift. In a reversible positive-frequency example the first moment is reliable at high carrier, while squared shifts can miss by a factor of two. |
+| [53P](OpticalStates/gateclock.md) | Can identical spectra hide different timing resources? | For one nine-tone target the exact spectrum and first time gate need three initially occupied clock levels with energy-dependent coupling. The usual uniform shift cannot match the gate at finite width. |
+| [53Q](OpticalStates/dualclock.md) | What is the cheapest clock for two gated readings? | The specified spectrum and two gated totals require exactly five consecutive coherent drive levels. A shaped time gate and a spectral score suffice for the exclusion. |
+| [53R](OpticalStates/commonclock.md) | What if the meter uses the same drive? | One sharp input energy for each part suffices with joint access. A bound on entanglement survives if every off-sector incident is counted. |
+| [53S](OpticalStates/twopulse.md) | Can two outgoing pulses reveal the clock without a timed gate? | Exact purity ceilings for nine clock widths survive independent tests. Reusing a drive turns a 4.99% coincidence rate into zero with identical single-pulse states. |
+| [53T](OpticalStates/morepulses.md) | Can more pulses replace a timing standard? | A fixed independent clock limits discrimination of aligned light from one common random shift, even with unlimited pulses. Frequency gaps can make a small clock completely blind. |
+| [53U](OpticalStates/energywalk.md) | How long can a limited drive sustain a common phase? | With four steps of storage either way, 12.16% of ideal 64-pulse trains cross a forbidden energy boundary. Final energy misses some excursions. The optimal wave comparison and tone comparison differ. |
+| [53V](OpticalStates/lastpulse.md) | Can one switch meet every duration without advance notice? | One rule attains a sharp limiting fraction of the best wave fidelity. With four steps of slack in either direction the fraction is 98.2%, even as absolute fidelity vanishes. |
+| [53W](OpticalStates/darkseam.md) | Can counting surviving paths explain interference in another basis? | Counting paths gives squares in one symmetric basis. A fixed positive two-coordinate insertion misses interference by at least 10.35 percentage points across five preparations, even after arbitrary common normalization. |
+| [53X](OpticalStates/delaypolygon.md) | Can a finite jump process keep the phase over a long delay? | Over 16 periods a fixed continuous jump process on at most 32 states scores at most 0.2285 against 0.5 for two rotating components. The state cost grows at least linearly with the number of periods at any fixed positive score. |
+| [53Y](OpticalStates/stepfringe.md) | Can a digital grid reveal the memory cost? | A 32-label cycle exactly imitates a wave at 32 steps per period. At 128 steps per period over 16 periods every fixed stochastic rule on those labels scores at most 0.329 against 0.5. |
+| [53Z](OpticalStates/freshphase.md) | Can fresh phase choices test memory when all the rules may differ? | Ten independent turns of a twelve-position dial yield a sharp score of 0.27743 with four labels between stations. An ordinary wave scores 0.5. The devices can each use a different rule. |
+| [54A](OpticalStates/fringeplane.md) | Does the score force a rotating plane at every cut? | A score of one half forces the tested states, operations and reader onto a rotating plane at every link of an affine ball chain. A polygon can give the same score and a different fringe. |
+| [54B](OpticalStates/tworeadings.md) | Can the measured fringe force a round shape? | With at most two affine coordinates, 582 settings determine nearly 62 billion means. The allowed shape lies between two polygons. One extra coordinate passes all 582 checks and can reverse a held-out answer. |
+| [54C](OpticalStates/localvolume.md) | Can a dozen readings expose the extra coordinate? | A known volume test applied to the hidden-coordinate example gives 5.1832 against zero for a fixed plane and at most 3.0793 for a full Euclidean ball. The wave predicts zero. |
+| [54D](OpticalStates/paritymark.md) | What must a quantum copy of the extra coordinate remember? | A four-level quantum device reproduces the whole hidden-turn example and three levels cannot. Even with unrestricted dimension, two visible mixtures must be distinguishable to a quantum receiver with at least 94.18% success under equal priors. |
+| [54E](OpticalStates/turnprogram.md) | Does passing an unknown qubit force a perfect record? | If the unknown input is a trusted qubit, four reader choices force an ideal quantum copy to retain both that qubit and a perfectly distinguishable history bit. A source label defeats the inference. |
+| [54F](OpticalStates/blankprice.md) | Does clearing a bit pay one quantum? | Two energy-conserving controllers clear the same record at the same minimum control length. One pays one step every time. The other pays zero or two, with the same mean. |
+| [54G](OpticalStates/solelight.md) | If light must take the history, is one photon forced? | With sharp source energy and light as the only recoverable output, perfect qubit transfer excludes vacuum. Two modes and minimum mean then give one photon. A coherent source can approach perfect recovery with 50% vacuum. |
+| [54H](OpticalStates/quietqubit.md) | Can the cheapest exact quantum export include vacuum? | Yes. The source must fall by one step in stochastic order. Two coherent source levels suffice for perfect transfer with a one-photon mean and a 25% vacuum probability on a maximally mixed qubit. |
+| [54I](OpticalStates/vacuumcap.md) | How often can a minimum-energy export be empty? | A coherent store with one state per level up to eight can give 43.75% empty readings at the minimum mean. Then 6.25% must carry all eight photons. |
+| [54J](OpticalStates/silentletter.md) | What is the cheapest reversible transfer if the source has internal states at one energy? | An unknown qubit costs at least three quarters of a photon on average with an arbitrary finite store. Three one-photon modes attain the bound. Measuring vacuum then puts the message at the source. |
+| [54K](OpticalStates/clockreader.md) | What can an independent receiver clock restore? | A separate clock can make recovery almost perfect. Exact recovery requires the message to survive photon number dephasing already. Prearranged source and receiver entanglement evades this requirement. |
+| [54L](OpticalStates/commonstore.md) | What does a qubit cost with a shared sharp energy? | At one shared step, a qubit needs 0.6 photons on average. No finite shared ladder can reach half, though larger preparations approach it. |
+| [54M](OpticalStates/repaid.md) | What if the shared state must be ready to use again? | Exact return and perfect recovery require a positive net receipt. One available energy step then fixes the deposit even with empty and bright alternatives in transit. |
+| [54N](OpticalStates/smallerstep.md) | Does a reusable quantum receiver have to bank a whole field excitation? | A finite reserve can return exactly while a qubit receiver banks three quarters of one field excitation on every use. The intervening field has only vacuum and one-photon components. |
+| [54O](OpticalStates/thirds.md) | Can the same reserve deliver a qubit for two thirds of a field excitation? | Four directions on one side and three on the other remove the obstruction. Two thirds of a field excitation can be deposited on every use. |
+| [54P](OpticalStates/levelcycle.md) | Can a small repeating set of energy moves carry a qubit? | A three-mode field and twelve paired labels suffice for a two-thirds receipt. A wrong relative sign passes every energy check and fails exact recovery. |
+| [54Q](OpticalStates/tetraflow.md) | Which balanced energy paths preserve the qubit? | Two optical modes and ten shared labels suffice for a two-thirds receipt. Each energy move must reveal nothing about the input for a two-energy carrier. |
+| [54R](OpticalStates/numberprint.md) | Can an external surface retain the exact travelling energy? | A retained perfect number record and exact pure resource return force the packet and receipt to agree. For the two-mode device even the best informed receiver then passes only 60.26% of trials. |
+| [54S](OpticalStates/faintprint.md) | What does a partly readable mark cost? | In a class of binary carrier devices a minimum average squared distance to the surface marks gives the best joint recovery. At mark overlap one half the two-mode receiver can reach 78.31%. |
+| [54T](OpticalStates/portwitness.md) | Does a detector have to retain the energy that reached it? | A weak independent mark and exact pure reserve return force matching energy receipts. At 99.404% return, 70% left input flags coexist with 0.035% left energy receipts. |
+| [54U](OpticalStates/portprice.md) | How much wrong-port transfer can a finite reserve hide? | At half diversion a simple energy ladder passes the joint return test at most 75% of the time at any width. An extra label beats the one-tick ceiling of 50%. |
+| [54V](OpticalStates/levelmemory.md) | Can an arbitrarily complicated store evade the cost of a changed receipt? | Matching lists of local choices beat the 75% simple-ladder limit at two ticks. A finite optimization gives the exact supremum with arbitrary memory. |
+| [54W](OpticalStates/armexchange.md) | Can a phase scan expose a hidden exchange of light? | A timing chord and two arm calibrations predict the reserve return, misses and coincidences. With 70/30 incidence, a phase reversal gives 100% or 16% return at identical local rates. |
+| [54X](OpticalStates/thirdport.md) | Can a third populated arm force a simpler channel? | For at least three independent sites, perfect reproduction of one pure single-excitation wave forces transmission mixed with replacement by that wave on the whole subspace. |
+| [54Y](OpticalStates/weakarm.md) | What can imperfect counting on one wave certify about other waves? | With three equal populated paths the chance of any wrong total on any input is bounded by nine times the reference mean squared count error. No reset or pure-output test is required. |
+| [54Z](OpticalStates/vacuumvote.md) | What does a vacuum launch tell us about every other port reading? | One full-support single-count calibration at three or more sites and the vacuum table fix every single-excitation report distribution. Keep the vacuum reports and allocate the silent part by the squared amplitudes. |
+| [55A](OpticalStates/blindtriple.md) | Can one certify a single photon without trusting the counters? | Random equal triples of nine sites give a one-photon lower bound of one minus eighteen times a measured error score, even with unknown local responses and shared quantum memory. |
+| [55B](OpticalStates/hiddenmodes.md) | What if an extra photon is invisible to the meters? | Private mixing over the admitted modes restores the count bound even with prior source and detector correlations. A finite two-polarization menu works up to a specified cutoff. |
+| [55C](OpticalStates/manymeters.md) | Can a detector test remain informative with losses? | With eight active sites among 32 a count minus a penalty for pairs gives a nontrivial one-photon bound at 82% efficiency in the worked model. |
+| [55D](OpticalStates/chosenpiece.md) | Can the lamps follow just one small piece of the action? | Under exchangeable independent division a perfect report follows an identifiable piece. Its weight can be arbitrarily small. A joint action reading tests the difference. |
+| [55E](OpticalStates/shortmark.md) | How far must a local pointer turn to give exactly one report? | At the minimum calibrated peak sensitivity, perfect reports force all the action to the reporting site under a product input assumption. Increasing sensitivity by a factor of 10/7 hides an 80%, 10%, 10% split. |
+| [55F](OpticalStates/litshare.md) | How much action actually reaches a reporting lamp? | Random assignment and one spare bound the mean amount at the lamp that lights, even with entangled memories. At minimum sensitivity a perfect lamp gets everything. At twice that sensitivity an empty site can light. |
+| [55G](OpticalStates/sparefringe.md) | Can measured interference replace a worst-case meter calibration? | At perfect counts each pair's contrast is bounded by the report probability on the remaining input. Shared randomness realizes every allowed triple for distinct freely programmable settings. |
+| [55H](OpticalStates/twosteps.md) | Does a geometric cost on the actual meter select whole delivery? | The least squared angle per gap, summed over three inputs, singles out whole delivery for perfect reporting. Counting just the total turn fails. Continuous monitoring can reveal additional cost. |
+| [55I](OpticalStates/pinmeter.md) | Can the same harmonic surface that prices light select a whole deposit? | Isolated calibration settings let a smooth meter give perfect reports on both whole and split inputs at arbitrarily small harmonic cost. A monotone reading changes the split example. |
+| [55J](OpticalStates/equalsteps.md) | Can repeatable increments give the harmonic surface a role at both ends? | With a calibrated rotation for each increment, the minimum harmonic price of reliable reports forces whole delivery and a cosine overlap. The same evolving wave permits 25% or 75% lamp probability at half input. |
+| [55K](OpticalStates/lateword.md) | Can a nearly whole definite deposit carry a late interference pattern? | A count test and a bound on phase sensitivity limit how much information definite shares can return. Tiny shares with arbitrarily strong extra tags evade any continuous inference from counts alone. |
+| [55L](OpticalStates/threephases.md) | Can three phase patterns force the single-excitation law? | Positive controls adding to one and perfect reading force the usual three-arm orbit, even without commutativity. A coherent binary test then has one mark. Unseen common phase or signed rates can give two or three. |
+| [55M](OpticalStates/oneorder.md) | Can a single unit emerge with positive and negative real phase rates? | For commuting controls the least mean absolute phase rate forces a single signed turn, even with a continuous spectrum. Interacting controls can hide unbounded rates off the initial state and evade the result. |
+| [55N](OpticalStates/allstates.md) | How broad must a common budget be for interacting controls? | A uniform bound on all accessible states recovers the single signed response even when the controls interact. A five-dimensional reader passes all words with average cost under one and fails the count 37% of the time. |
+| [55O](OpticalStates/smallturns.md) | Can small finite rotations certify the number of later marks? | A multiple-mark check and a destructive interference test on one step bound wrong counts after three steps. Sevenfold phase rates pass identically and disagree between steps. |
+| [55P](OpticalStates/steporder.md) | Can two short marks certify three long ones when the steps interact? | An interference check and ordered pairs in both directions suffice on the prepared wave. Forward pairs alone miss a device with 35% error. |
+| [55Q](OpticalStates/randomdial.md) | Can a random clock determine the motion between ticks? | Two averaged checks fix three arms at all times on one input under the law of equal time increments. A smooth change of drive defeats the inference. |
+| [55R](OpticalStates/twogroups.md) | Can two random groups test a wave without a clock law? | One comparison bounds a fresh wrong-count rate by sixteen times the port rate for any number of arms on even dials of size at least four. The constant is sharp. |
+| [55S](OpticalStates/signeddisk.md) | Can a common quarter-turn emerge from real waves? | At minimum cost a centered real response becomes a set of perpendicular circles, giving a quarter-turn and one mark. A different device can reverse just one circle. |
+| [55T](OpticalStates/realcircles.md) | Can a single surface minimum force real linearity on all inputs? | The least average disk cost on great circles forces real linearity for a centered unit response. At just 0.39% excess a quadratic device can fail every mark test. |
+| [55U](OpticalStates/flatports.md) | How many real port mixtures certify one invisible phase plane? | With calibrated quadrature alignment, 2m−2 well-chosen real mixtures suffice and fewer can miss a full swing. Two fixed bases can also fail. |
+| [55V](OpticalStates/invisibleturn.md) | Can the readouts themselves select common phase planes? | Allow a different invisible circle for every input. Exact success on a set of positive volume forces one shared turn for all inputs, unique up to sign on a connected network. |
+| [55W](OpticalStates/onepartner.md) | Do two indistinguishable inputs already force a continuous phase symmetry? | With all real two-component path powers known, a second input beyond global sign for every input forces a common phase turn. Many partners almost everywhere do not suffice. |
+| [55X](OpticalStates/twotimes.md) | Can two times force a shared phase rule for the entire evolution? | With a fixed real generator and less than a quarter-cycle of maximum rotation, universal power ambiguity at two times forces complex unitary evolution. The limit is sharp. |
+| [55Y](OpticalStates/turntimes.md) | Can randomly timed power tests certify one common turn without a frequency bound? | Small errors over enough random times constrain a common turn over the whole interval, even if signs were refitted. The instantaneous rate can still disagree without limit. |
+| [55Z](OpticalStates/leastpairs.md) | Can two real components per port follow from the measurement requirements? | Perfectly reachable ports and an indistinguishable partner for every input require at least two real coordinates per port. Equality forces phase planes. One extra coordinate can break them. |
+| [56A](OpticalStates/oneanglelaw.md) | Can one fair mixture comparison force quadratic event probabilities? | Equal event rates for every perpendicular pair before and after one balanced mixing angle force quadratic probabilities in real dimension at least three. Average errors have sharp dimension-independent bounds. |
+| [56B](OpticalStates/beattime.md) | Can a spread of reading times hide common phase and fully retain interference? | For adjacent harmonics the shortest positive average that hides a simultaneous turn also keeps the strongest possible beat. At an octave it retains only 57.7% of the amplitude. |
+| [56C](OpticalStates/blankphase.md) | Can a quarter-turn change the routing of a passive optical device? | Two complete output power profiles bound the required signal gain and, in conventional Gaussian optics, the photon yield on a blank. The bounds are sharp. One missing port can defeat both inferences. |
+| [56D](OpticalStates/seenblank.md) | Can we infer blank light at visible outputs alone? | Absolute strengths from four vacuum and one-photon superpositions give a sharp blank photon floor at just the collected outputs, even for a nonlinear device. An exactly dark blank forces the two mean responses to be quarter-turns. |
+| [56E](OpticalStates/darkcarry.md) | Can a dark blank and two phase differences certify the transfer of one photon? | A bound on mean blank photons and a phase response imply sharp delivery and entanglement guarantees. Rare bright outputs defeat replacing the mean by a nonempty fraction. |
+| [56F](OpticalStates/onesignmode.md) | Can an output sign test certify quantum transfer without an energy cutoff? | Uniform phase sampling and a sign of the field give sharp transfer bounds without blank-energy estimates. Four evenly spaced settings alone can mistake five photons for one. |
+| [56G](OpticalStates/splitbit.md) | Can one split photon replace the ideal phase measurement? | A finite bypass reproduces the normalized sign test. Two threshold counters give a stronger gap at unit efficiency, but their simple difference loses the guarantee at and below 58.58%. |
+| [56H](OpticalStates/darkweight.md) | Can recording the dark clicks separately remove the efficiency threshold? | Two sharp click inequalities certify the optical transfer at every positive common efficiency. Two photons give the hardest false signal. Precision deteriorates at low efficiency. |
+| [56I](OpticalStates/freeclick.md) | Can we dispense with a detector model above one photon? | Matched count-dependent responses calibrated only on vacuum and one photon suffice. Three and four photons instead of zero and one can fake half the ideal bright signal at a silent dark port. |
+| [56J](OpticalStates/threereaders.md) | Can a random three-way splitter test the source before one-photon calibration? | A random complex direction and three independent copies of any count response give a sharp lower bound of one tenth mean squared error for every photon number except one. |
+| [56K](OpticalStates/continuousports.md) | Can a classical wave divided continuously always make one report? | The best common local rule on the uniform triangle lights above three sevenths. Even then the mean squared count error is one seventh. |
+| [56L](OpticalStates/onecurve.md) | Can the same readers test both source and transfer without calibrating any photon response? | Below 0.10 mean count error, the single-photon share is at least one minus seven times that error. The same readers bound phase-preserving transfer from two marginal rates. |
+| [56M](OpticalStates/fixedthree.md) | Can a single equal splitter replace a continuous sweep of mixer settings? | One equal split guarantees single-photon weight of at least one minus six times the count error. The transfer bound survives without phase averaging at a cost in precision. |
+| [56N](OpticalStates/realbalance.md) | How much splitter imbalance can the source and transfer check tolerate? | The geometric mean of three measured fractions gives an exact imbalance factor. A mean-energy limit or one weak monitor controls the loss of confidence. |
+| [56O](OpticalStates/phasebridge.md) | Does the averaged minimum on every joined strip determine its noise? | Fixed-radius jumps can match every conditional mean on the common endpoints and all two-point covariances of the Gaussian strip. The midpoint rule selects the Poisson kernel among mixing phase processes. |
+| [56P](OpticalStates/localblank.md) | Can joint midpoint tests select a Gaussian without a prescribed diffusion? | Continuous stationary ergodic fluctuations satisfying two weak midpoint identities are jointly Gaussian. Different frequencies decouple, yet each may carry its own strength. |
+| [56Q](OpticalStates/sheetstrength.md) | Can time locality tie the noise powers of all the wave modes together? | Disjoint temporal comparisons in an infinitesimal layer fix relative noise on a cycle. In continuous time one finite sharp average also excludes local derivative noise. |
+| [56R](OpticalStates/extralight.md) | Can a reader of the entire Gaussian sheet reproduce efficient detection of weak light? | The harmonic interior adds no information to the observed edge. Two opposite weak pulses separate the best classical sheet reader from a standard photon counter. A linear hidden signal has a sharp cost for matching the full response. |
+| [56S](OpticalStates/writtenpower.md) | Can a nonlinear change inside the surface imitate a counter more cheaply? | One hidden Gaussian coordinate attains the sharp unlimited-direction price at every power. Its displacement already contains the desired detector response. |
+| [56T](OpticalStates/lateefficiency.md) | Can one scalar signal answer different questions after preparation? | An interval of detector efficiencies forces a quadratic relation between action and one scalar message under the stated Gaussian model. A finite rational menu admits a different construction. |
+| [56U](OpticalStates/counttail.md) | How many counts can one noisy recording distinguish? | One fixed noisy surface can reproduce the chance of any count yet fail at two counts. No finite deterministic change of mean with the same Gaussian noise gives the entire Poisson law for even two distinct means. |
+| [56V](OpticalStates/radialnoise.md) | How much can two fluctuating wave components record? | A single reader of two centered Gaussian components can reproduce the entire Poisson family. The least variance allowed by the click rate already suffices but it grows exponentially in brightness. |
+| [56W](OpticalStates/manymarks.md) | How cheaply can an arbitrary added pattern support all counts? | Any independent additive writer against Gaussian noise needs at least the Poisson relative entropy in model action units. One occupied coordinate in a bank of indicators attains the leading cost for exact counts at all strengths. |
+| [56X](OpticalStates/lastnoise.md) | What does a final uncontrolled disturbance cost? | Causal feedback reaches the information bound when it runs until the reading. Independent noise after control stops adds a sharp cost for any terminal event, already attained with a single straight threshold. |
+| [56Y](OpticalStates/allthresholds.md) | What is the cost of one terminal reader for an entire pair of count laws? | One line of thresholds with randomized reporting suffices for two specified count laws. At 25% late noise, costs of 2.164 or less for each binary question become 2.667 for one three-bin display. |
+| [56Z](OpticalStates/brightlimit.md) | When does saturation hide the cost of matching a bright pulse? | For positive late noise, the exact cost per mean count stays bounded up to a cap of order mean divided by log mean. At fixed cap even the total cost can stay bounded when a small absolute error is allowed. |
+| [57A](OpticalStates/copyblank.md) | Can random fluctuations imitate a count while independent copies still cancel? | For additive independent signals of calibrated mean, the worked two-count rate requires at least 0.7843 units of extra difference-port mean square. A shared random amplitude defeats the test. |
+| [57B](OpticalStates/averagepulse.md) | Can arbitrary input fluctuations survive passive averaging at fixed amplitude? | Sixteen independent copies and a fresh Gaussian blank bound the two-count rate by 14.71% at ideal calibration versus 20.57% in ordinary coherent optics. The pulse law may be singular. |
+| [57C](OpticalStates/oneattenuator.md) | Can one splitter and a random phase replace independent copies? | A single attenuated input of arbitrary law gives a click ceiling of 11.09% with a hidden uniform phase and a calibrated classical pair. Ordinary coherent counting predicts 18.95%. |
+| [57D](OpticalStates/movecost.md) | Can a test use only the distance between two distributions? | Five times the blank rate plus one tenth of the scaled squared transport bounds every pulse event after Gaussian smoothing, regardless of mode count. The ideal geometry budget gives 16.43% versus 18.95% for coherent counting. |
+| [57E](OpticalStates/twonulls.md) | Can a classical record preserve wave overlap for two later cancellation choices? | At the design point the wave overlap is 0.607. Either test alone permits 0.702, while a common classical record permits at most 0.513. |
+| [57F](OpticalStates/nearzeros.md) | Could any smooth classical record answer every late cancellation with perfect darkness? | Exact ideal darkness forces a logarithmically divergent cost relative to squared input distance. Two random endpoints match the leading cost and all the click rates. |
+| [57G](OpticalStates/softinterval.md) | How smoothly can one classical record reproduce all late cancellations at small positive background? | As the background falls, the least local overlap cost grows logarithmically. Two random endpoints attain the leading coefficient. Independent false clicks added afterward cannot smooth the earlier record. |
+| [57H](OpticalStates/spherepair.md) | Can the same hemisphere achieve the largest common overlap for every pure two-path pair? | A single cosine distribution on a hemisphere matches the best quantum decision for any two pure inputs at all prior odds. Its sharp overlap has the same logarithmic cost as ideal cancellation. |
+| [57I](OpticalStates/sixtrine.md) | Does the hemisphere record serve a single three-output trine analyzer? | Six input directions give a sharp score ceiling of 0.2500 for every reader of the cosine record. The ideal trine gives 0.2887. Counting invalid trials makes high efficiency essential. |
+| [57J](OpticalStates/threecircles.md) | Can a three-output analyzer read more from the sphere than a mixture of binary measurements? | Three disks intersect exactly when the classical hemisphere can reproduce a three-output qubit analyzer. A separating triangle supplies at most six test inputs. |
+| [57K](OpticalStates/fourcorners.md) | Does a fourth output separate the sphere from randomized binary tests? | The optimal sphere reader chooses between the two highest tetrahedral projections. It reaches 95.98% visibility against 81.65% for random binary tests and 100% for the ideal quantum analyzer. |
+| [57L](OpticalStates/shadowmedian.md) | What visibility lets the cosine record serve every finite qubit analyzer? | A projected weighted median gives the exact score bound. The worst case needs at most four sites. The universal visibility lies between 81.65% and 86.60% and is 86.60% in the plane. |
+| [57M](OpticalStates/fourforces.md) | Is the triangle already the hardest measurement for one classical cosine record? | The globe serves every finite pure-input qubit analyzer up to visibility √3/2. The triangle rules out any larger universal value. A four-direction projection lemma closes the three-dimensional gap. |
+| [57N](OpticalStates/tworules.md) | Can a finite menu of simple decisions implement the universal visibility? | At visibility √3/2 a finite random mixture of great-circle decisions, choices between the highest two of four projections and fixed answers suffices. Up to 4m−3 branches serve m lamps. |
+| [57O](OpticalStates/extrarecord.md) | Does a fixed trine cost more information than every binary analyzer? | Even one ideal trine forces a positive increase in the uniform-input information of any classical record already serving all ideal binary choices. The proved gap is small. |
+| [57P](OpticalStates/blurredglobe.md) | Does imperfect contrast remove the extra cost of a trine? | At the least information needed for all binary directions of contrast γ, the sharp visibility for every finite qubit analyzer is γ√3/2. One fixed trine at γ requires strictly more information, for every positive γ. |
+| [57Q](OpticalStates/twomoments.md) | Can finite precision test the noisy information penalty? | Two bounded averages for random orientations detect a strict information excess at every fixed imperfect positive contrast. At 90% contrast a conservative precision budget makes the test impractical. |
+| [57R](OpticalStates/oneturnmatrix.md) | What does one turn of a mixing surface actually quantize? | One turn at minimum harmonic cost gives a single output direction. Every signed channel weight is close to those of one direction with a sharp total error bound. A 70/30 split is still simultaneous for the continuous meter. |
+| [57S](OpticalStates/twoturnmatrix.md) | What clock readings determine the two-particle interference? | Minimal cost, energy and the mean in every channel basis miss a .32 split-rate difference. A second integral of phase speed gives a three-basis identity for clean two-particle drives. |
+| [57T](OpticalStates/turntail.md) | Does a small excess cost rescue the clock formula? | Two drives can agree in clock energy, total squared phase speed and every mean while their split probabilities stay apart as the extra cost vanishes. Harmonic costs of the mixer and transformed analyzer give a stable interval. |
+| [57U](OpticalStates/onecalibration.md) | Can one calibration force every occupation law? | For at least four modes, positive conserved receipts, deterministic full and empty directions and joint consistency force a common variance coefficient. One unsplit mixed output then fixes all the projection determinant probabilities. Three modes can fail. |
+| [57V](OpticalStates/tagcollision.md) | Can unequal intact amounts stay apart? | For two identifiable inputs and four or more modes, aligned delivery and joint consistency force independent destinations. Three modes permit perfect avoidance. Different resolved amounts can serve as tags. |
+| [57W](OpticalStates/finitecollision.md) | Can a finite experiment expose the tag conflict? | Five calibrated settings require a worst collision rate of at least 1.47%. A 223-setting construction uses straight-through alignment alone. The tested 24-basis controls allow perfect avoidance. |
+| [57X](OpticalStates/commonheight.md) | Can one fluctuation force equal amounts across every full mode? | With steady full modes, a conserved total and consistent readings in every basis, twice one output’s standard deviation bounds every full amount from below. Reaching the average fixes all full amounts and the determinant probabilities. |
+| [57Y](OpticalStates/unsteady.md) | Can uneven signals hide behind a perfect split when full modes fluctuate? | The corrected split score can be exactly one with means 1.04 and 0.96. With bounded aligned noise a two-step comparison still forces all means together in the quiet limit. |
+| [57Z](OpticalStates/noiseshape.md) | Can finitely many aligned calibrations cover every direction? | For two occupied modes and two or more blanks, three axis variances bound the noise in every occupied direction. Two four-port settings or one five-port setting determine all first and second moments. One four-port histogram can conceal different fluctuations. |
+| [58A](OpticalStates/wholeframe.md) | When does observing just two whole readings force the entire two-mode law? | With an accessible spare blank, four tetrahedral meters restricted to two whole readings per trial force all projection determinant probabilities under the conservation and consistency assumptions. Even the six initial pair rates follow. |
+| [58B](OpticalStates/fouronly.md) | Can the spare blank in the perfect tetrahedron test be removed? | With the ideal six pair frequencies and only four modes, a 45-degree turn makes the double rate equal to an aligned variance divided by twice the square root of three. A zero rate suffices. Single-setting sufficiency remains open without an extra premise. |
+| [58C](OpticalStates/delaycusp.md) | Can finite wave action exclude the sharp onset needed for hidden fluctuations? | A response curve with a sharp onset can have finite surface cost. For a fixed finite-energy pulse the squared action distance to a translated copy is sublinear in delay. A bounded response to that distance would close the four-mode inference. |
+| [58D](OpticalStates/noisyangle.md) | Can a noisy reader keep double events dark while reproducing the correct pair rates? | On the two-meter rotation circle, a fixed reader can correct uniform jitter with up to about 13.4% fully random angles. A Gaussian with the same contrast can fail. Such a reader with common positive support cannot implement every aligned setting. |
+| [58E](OpticalStates/sameinstant.md) | Can a cost for sharing one instant select whole deposits? | The best two low meters still collect 0.42265 together at total two. Zero contact also allows a repeated port with probability one sixth. |
+| [58F](OpticalStates/returnmodes.md) | Can unresolved modes imitate whole pairs? | Six ordinary shapes pass the trace tests and give all six whole pairs. A two-round return bounds the imitation rate sharply even without a mode count. |
+| [58G](OpticalStates/sixdelays.md) | Can a time shift alone encode six whole pairs? | A stationary sorter cannot use the delays. A clocked one capped at half per port needs 5/12 cycle per step above the edge. Removing the cap permits 1/4. |
+| [58H](OpticalStates/betweenticks.md) | What would the same pulse do between the six delays? | At the minimum the two dimmest meters collect at least 0.615 at every midpoint. Even with cost 0.43, a uniform scan forces more than 28% of launches above 0.05 under the calibrated cap. |
+| [58I](OpticalStates/fairplane.md) | Can a local gain update turn a plane into a pair of whole readings? | An unbiased single-row change preserves every squared area on average. Repeated visits can select a pair in the limit. Simultaneous gains can keep all meter means while changing the pair law. |
+| [58J](OpticalStates/gainlaw.md) | Can local calibration supply the random gain law? | Affine report frequencies and unbiased power force Bayesian gain probabilities. Resolving labels avoids an ill-conditioned calibration. |
+| [58K](OpticalStates/quietneighbor.md) | Can a second untouched meter determine the noise law? | With two occupied and two empty directions, preserving the neighbor's unconditional report frequencies forces affine gain probabilities and zero mean bias for an informative common rule. |
+| [58L](OpticalStates/faintport.md) | Does the same rule follow for one wave? | Three ports force the usual gain probabilities under an informative rule active at arbitrarily faint inputs. Two ports allow a fourth-power alternative. A threshold gives another exception. |
+| [58M](#from-a-wave-to-a-detector-record) | Can normalized gain feedback physically rescale the past of a pulse? | Next |
+| [58N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -669,6 +984,37 @@ This is the project's “time space” hypothesis. Its strongest form says the g
 | **Radiation as a boundary record** | Does the least surface cost of a wave history determine both loss of interference and what an observer can learn? | [47A–47J](OpticalStates/what-light-records.md) identify two distinct far boundary conditions at finite temperature. One collective coordinate can preserve shared errors. The best thermal fringe at bounded entanglement depth has a standing-wave coefficient. Test the single-frequency assumption next. |
 | **A boundary and an exact label** | Does a distance between wave histories force exact deposits on one scale? | [47K–47T](OpticalStates/when-a-wave-decides.md) distinguish calibrated thermal responses from the wrapped momentum condition for perfect records. Uniform exact naming on all sums forces a step even classically. Allow fixed tolerance and continuous inputs suffice. Test what survives a partial loss of the wave. |
 | **Coherent data at a boundary** | A classical record of every accessible result suffices to restore all alternatives. | [Three histories](OpticalStates/turnerase.md) refute this for a calibrated single leak. [One qubit](OpticalStates/turnmemory.md) can lift the half-turn ceiling. [The twelve-study guide](OpticalStates/what-a-meter-remembers.md) compares a minimum in time, a ring of accumulated leakage and an area between shifts. Next account for the energy of the reference itself. |
+| **A complete optical count record** | Does an intensity measurement that resolves every arrival at one boundary determine even the incoming number law? | [48G–48R](OpticalStates/from-a-push-to-a-count.md) show how a minimum in time conceals an extra photon. The [two-polarization example](OpticalStates/fullclock.md) keeps each marginal fixed and changes the joint count. Compare the same aperture with coherent recombination before the counter. |
+| **A list of angles on a surface** | Can preassigned angles and independent sinusoidal routing represent every optical record? | [48S–48Z](OpticalStates/what-the-clock-keeps.md) separate incident number recovery from explanation. The list works for all beam totals in the one-input interferometer. The arrival times expose a failure for two coherent photons above overlap 1/√2. |
+| **Can a description on a surface be copied?** | If hidden directions reproduce a boundary record, can a fixed device distribute them to more observers? | [49A–49D](OpticalStates/one-wave-many-readers.md) show that additional reads can expose an impossible distinction. The half-sine gives a sharp finite limit under the joint response rule. An angle list can represent the recorded signs even when it cannot be read off the input. |
+| **What a surface record implies about local responses** | Does simultaneous agreement on all signs force an underlying single-qubit angular rule at each site? | [49E–49N](OpticalStates/three-readers.md) reject that rule for the specified source. Countably many shared instructions still suffice around the noiseless dark setting, with finite average information. One law covers three disjoint intervals per reader. The intervening settings remain open. |
+| **Three phase readers** | [A common classical message](OpticalStates/one-message.md) gives the entire fixed-source sign record, even with independently chosen dials. | Change the input after the device is built. A model of the boundary must specify how it encodes a previously unknown state. |
+| **An unknown qubit at a time boundary** | [The exact two-axis limit](OpticalStates/onebound-proof.md) specifies when the surface can be replaced by a single prior measurement and a classical file. | Quantify the fraction of launches requiring a later quantum choice. Separate information, duration and action before proposing a storage law. |
+| **What crosses the time boundary** | Does a classical image carry enough information for late choices? | [50A–50H](OpticalStates/what-two-chords-test.md) compare a central decoder with separated readers. A known preparation label and a truly unknown input give different tasks. The stored fraction implies no capacity per unit area. |
+| **One surface for all preparations** | Can preparation mixtures with the same phase coordinates produce a consistent family of records? | [50O–50Q](OpticalStates/crossing.md) give an exact condition for two planar qubit readers. [50L](OpticalStates/zeropair.md) shows that positivity of separate sign rates alone is too weak. Derive the joint constraint from physical boundary dynamics or mark it as an added premise. |
+| **A wave and an answer kept for later** | Which measurements are fixed by the minimum on the time boundary? | [50R–50Z](OpticalStates/what-one-photon-answers.md) hold all distances on a real plane fixed, expose the missing phase area and derive the exact distance from a sign record. |
+| **A geometric price for a reliable answer** | Does a harmonic filling tell us how much action is required? | [51A–51H](OpticalStates/a-semicircle-of-light.md) give a sharp ideal minimum, expose the cost of the reference and derive a source test that still assumes photon sectors. |
+| **Remove the photon premise** | Which minimum survives if each input angle is programmed separately? | [51I–51K](OpticalStates/a-semicircle-of-light.md) show how four ports or a three-port hexagon price distinguishability in either a quantum ray or a classical probability model. |
+| **Which clock best answers a question?** | Can the period in a question select the occupied frequencies of an efficient clock? | [51L–51T](OpticalStates/what-time-selects.md) give the exact boundary price, distinguish finite accuracy from equality and show how a continuous spectrum can hide behind the same readings. |
+| **A record on one surface** | Can two receivers always use the same earlier classical measurement? | [51U–51Z](OpticalStates/sixclock.md) isolate the cost of memory, then give a [six-phase test](OpticalStates/sixclock-check.md) with no restriction on the size or symmetry of the common record. A copy of the preparation label would defeat the test. |
+| **From a time boundary to a whole payment** | Can the same minimum fix the wave law and how much light reaches each port? | [52A–52N](OpticalStates/what-a-turn-pays.md) link minimum harmonic energy and maximum return to the symmetric wave. Two [equally short controls](OpticalStates/pairturn-proof.md) can deliver opposite energy patterns. Test the assumed source order independently. |
+| **One phase order from path calibration** | Can a geometric minimum select the amount without a supplied input count? | [52O–52Z](OpticalStates/what-marks-a-path.md) show that the smallest uniform boundary budget selects a single signed mark under Hilbert measurement assumptions. The average cost fails and small shifts spoil exact values. |
+| **Which part of the history can we discard?** | Do different geometric representations give different output probabilities? | [53A–53J](OpticalStates/what-one-port-knows.md) give identical path records on several waves, even with an added bypass. Test whether a loop in time changes an unconditional record at a fixed final mixer, and identify any extra coupling needed to detect it. |
+| **Which side of the boundary holds the clock?** | Can a surface measure the colour shift and account for a timed record without a separate clock? | [53K–53T](OpticalStates/what-the-switch-keeps.md) identify a spectral cost. One joint reader recovers timing hidden from the light alone. Keep the drive and its usable energy in the boundary data. |
+| **What must cross a boundary?** | [A square from counting paths](OpticalStates/darkseam.md) fails under a change of analyzer. [Independent phase choices](OpticalStates/freshphase.md) bound what a small list of labels can predict. | Separate the memory cost from a derivation of rotations, then test what fixes the amount received. |
+| **How complete is a boundary record?** | [Two calibrated readings](OpticalStates/tworeadings.md) work given an affine dimension limit. A [conditional reflection](OpticalStates/turnprogram.md) can require one additional bit to survive with a qubit. | Compare returning the mark reversibly with erasing an unknown mark. Record heat and action separately. |
+| **What a reusable receiver keeps** | Exact return excludes an empty receipt. A finer storage ladder can give the same fractional payment every time even with a whole-number field. | [The two local operations](OpticalStates/smallerstep-proof.md) use an assumed spectrum. [Test the joint return](OpticalStates/smallerstep-check.md) independently of the field counter. |
+| **What three lamps tell us** | With one excitation assumed, can a surface predict all records from one coherent test? | [Three occupied sites](OpticalStates/what-three-lamps-test.md) give a one-parameter coherent response. Mere count calibration needs a separate vacuum test to fix port rates and does not certify coherence. |
+| **Harmonic surface at the meter** | Can the same filling select whole delivery and predict the response to a fresh amount? | [55A–55J](OpticalStates/what-one-lamp-means.md) show why free controls evade the price. Composing calibrated rotations restores a minimum and fixes an interference curve. Two readouts on that very wave disagree. Test the action premise by reversing the meter and recombining. |
+| **Harmonic filling of control settings** | [55S](OpticalStates/signeddisk.md) selects a quarter-turn on one family. [55T](OpticalStates/realcircles.md) selects real linearity via all input circles. | Distinguish a boundary of settings from physical time and stored action. Two phase conventions still give opposite ray readings. |
+| **Phase at a boundary** | Can hiding a common turn follow from the time window or the receiver itself? | [55U–56D](OpticalStates/what-a-blank-tells-us.md) separate the temporal cost of erasing phase from the quantum noise cost of revealing it. Test which premise supplies the vacuum. |
+| **What three readers establish** | [56E–56N](OpticalStates/what-one-source-tests.md) show how two arrangements constrain source quality and transfer without a known reader curve. | Compare joining time surfaces by minimization and by averaging over fluctuations. Check whether the scale is identifiable before interpreting it as an action unit. |
+| **[56O–56X · What the sheet knows](OpticalStates/what-the-sheet-knows.md)** | A Gaussian surface with only a minimum signal can pass a one-count comparison and fail at two. | Keep the wave geometry. Separate the required extra writing from the measured action of a receiver. Use blank and pulse gates without discarding any trials. |
+| **One classical record for later cancellations** | [Two rates per setting](OpticalStates/twonulls.md) test a common classical record with a wave angle bound. [Exact darkness](OpticalStates/nearzeros.md) rules out every finite local distance scale of that kind. | [Background origin](OpticalStates/softinterval.md) changes the conclusion. [Nine-study synthesis and replay](OpticalStates/what-darkness-costs.md). The remaining physical problem is explaining the record and its fixed amount. |
+| **A classical direction on the surface** | The boundary can discard the wave and write one random direction before the analyzer is chosen. | [57H–57P](OpticalStates/what-the-globe-keeps.md) prove a sharp 86.60% universal contrast for the cosine law. A three-lamp test rejects higher values under that law. Storing more information changes the premise. Nothing here fixes a detector payment. |
+| **From a surface to a fixed amount** | [One turn](OpticalStates/oneturnmatrix.md) selects a channel direction. [One maximal fluctuation](OpticalStates/commonheight.md) fixes relative amounts under separate detector assumptions. | Seek a physical link between the two. Retain deterministic wave powers as a counterexample and test noisy full modes first. Any derivation must explain the absolute scale and distinguish [electrons from photons](OpticalStates/twoturnmatrix.md). |
+| **From one calibration to every output pair** | [Four binary meters and an empty mode](OpticalStates/wholeframe.md) fix all two-mode probabilities under exact consistency. In four dimensions [one extra turn](OpticalStates/fouronly.md) suffices given the ideal starting rates. | Test the physical origin of that initial pattern. [Delaying a control pulse](OpticalStates/delaycusp.md) needs an independent sensitivity bound and [a noisy dial](OpticalStates/noisyangle.md) cannot explain the unit. |
+| **A shared norm for light and its meter** | A change to one port's wave preserves total action and the other meter's report statistics. | [Three ports](OpticalStates/faintport.md) constrain a normalized probe. Compare an early physical record against a later change in the inferred wave before treating normalization as causal feedback. |
 | **Possible common explanation** | The same rule for composing adjacent regions predicts a phase, a causal response, a probability and a unit of action. | Write the map in both directions, identify what gets discarded, and exhibit a held-out test. Count all assumptions about the Hilbert space, probability, calibration, state, boundary clock, geometry and constants. Retire any claimed derivation that puts the answer into the encoding. |
 
 **Update after 44Z.** A prescribed waveform on a boundary and a table of chances require different data. [Minimizing the surface cost directly on the chances](OpticalStates/freerim.md) fails at 60°. Conversely, the [comb reconstruction](OpticalStates/teeth-proof.md) can determine every power while losing phase and timing information. Preserve a phase-sensitive comparison in any proposed physical encoding. [Distance and delay](OpticalStates/distance-and-delay.md) gives the worked examples.
@@ -2657,7 +3003,1043 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 48M.** The all-early and all-late alternatives alone determine the asymptotic guarantee. One further phase is needed for each extra hidden photon.
 
-**Next assignment, 48N.** Screen time-varying phase masks and multimode counting. Vary the delayed phase by slot instead of once per pulse. Bound the optimal alarm for all photon numbers and test whether distinguishable internal states or finite phase alphabets defeat the gain.
+**Five hundred and thirty-ninth decision, 30 December 2026.** [48N](OpticalStates/slotphase.md) derives sharp per-slot guarantees with and without unrestricted internal states and tests smaller phase alphabets.
+
+**Simplicity check after 48N.** The sum of time labels orders the surviving terms after ordinary orthogonalization. Hidden exchange signs explain the remaining gap.
+
+**Five hundred and fortieth decision, 30 December 2026.** [48O](OpticalStates/onein.md) gives a sharp normalized affine bound from two click rates and constructs indistinguishable exit totals with zero versus 40% singles.
+
+**Simplicity check after 48O.** The first two number sectors and a straight line for all higher sectors suffice. A direct splitter would be simpler with access to the input.
+
+**Five hundred and forty-first decision, 30 December 2026.** [48P](OpticalStates/paritytime.md) recovers the first two factorial moments through a delayed collector and shows minimality for the stated product measurement.
+
+**Simplicity check after 48P.** Alternating times plus two signs replace pulse tomography with a product of two counts. This simplifies inference in a restricted apparatus.
+
+**Five hundred and forty-second decision, 30 December 2026.** [48Q](OpticalStates/parityfour.md) fixes the triple estimate and determines the sharp single-weight ambiguity through four photons with one internal state and arbitrary phase access.
+
+**Simplicity check after 48Q.** One fourth-degree polynomial identity explains the ambiguity. Full timing restores uniqueness under a cap with one internal state. Stability needs a separate test.
+
+**Five hundred and forty-third decision, 30 December 2026.** [48R](OpticalStates/fullclock.md) constructs an exact one-port ambiguity across arbitrary delay phases with two polarizations and checks the cost of inverting the single-state case.
+
+**Simplicity check after 48R.** The quartic identity survives all four independent time variables when two polarizations supply the exchange terms. A joint total is simpler with access to both exits.
+
+**Five hundred and forty-fourth decision, 30 December 2026.** [48S](OpticalStates/darkmode.md) reduces the worst-case decision problem at a fixed coherent boundary to thinning at the smallest transmission and retains a failed laboratory comparison.
+
+**Simplicity check after 48S.** The minimum over time sets the cost of a universal recovery at a fixed exit. Perfect knowledge of a distribution is weaker than good finite precision.
+
+**Five hundred and forty-fifth decision, 30 December 2026.** [48T](OpticalStates/shortmix.md) optimizes the one-mode measurement for the two full-clock mixtures and distinguishes the mathematical optimum from a feasible experiment.
+
+**Simplicity check after 48T.** The smoothest input gives an optimal output mode for this particular discrimination. A direct joint count is still less demanding.
+
+**Five hundred and forty-sixth decision, 30 December 2026.** [48U](OpticalStates/missingterm.md) characterizes the single missing direction in the clock data, supplies the optimal one-mode completion by response strength and refutes universality of the smoothest wave.
+
+**Simplicity check after 48U.** The best known pair test need not recover the input weights universally. Removing one exchange ambiguity fixes the deficit at a high noise cost.
+
+**Five hundred and forty-seventh decision, 30 December 2026.** [48V](OpticalStates/visibility.md) derives exact minimum counts of nonzero path overlaps with and without a timing bit and distinguishes per-particle marking from a shared random phase.
+
+**Simplicity check after 48V.** A quartic identity explains how a timing bit reduces the visibility settings needed. A fully marked path remains simpler if allowed.
+
+**Five hundred and forty-eighth decision, 30 December 2026.** [48W](OpticalStates/viscost.md) proves the timing and total error exponents, including physical lower examples and a sharp Chebyshev bound for the fully marked histogram.
+
+**Simplicity check after 48W.** The multiplicity of one quartic identity sets the noise exponent. Perfect data and a stable laboratory inference remain different claims.
+
+**Five hundred and forty-ninth decision, 30 December 2026.** [48X](OpticalStates/nocap.md) proves uniform approximate recovery without a photon ceiling and supplies an integer certificate, a failed estimator and the required detector limitations.
+
+**Simplicity check after 48X.** The two-variable function removes any need to choose an incident cutoff. The price is calibrated detection through overflow.
+
+**Five hundred and fiftieth decision, 30 December 2026.** [48Y](OpticalStates/phasecards.md) gives a common spectral representation and a sharp all-occupation boundary for its time-resolved extension with arbitrary shared labels.
+
+**Simplicity check after 48Y.** Time integration turns all these single-input networks into ordinary averages over frequency. A number and angular law are still required.
+
+**Five hundred and fifty-first decision, 30 December 2026.** [48Z](OpticalStates/twoangles.md) constructs the pair rule, locates the separate mixture obstruction and keeps the failed sine orientation as a control.
+
+**Simplicity check after 48Z.** Four diagonal directions explain why the pair fringe has a sharp limit. Constructing the arrow list still uses the input density and an assumed discrete response.
+
+**Five hundred and fifty-second decision, 30 December 2026.** [49A](OpticalStates/sixways.md) recovers two published limits and gives a finite construction with simultaneous bounds on both hidden mixture differences.
+
+**Simplicity check after 49A.** The hexagon separates what is observable from the extra requirement of treating equivalent preparations alike. A quantum calculation still needs fewer rules.
+
+**Five hundred and fifty-third decision, 30 December 2026.** [49B](OpticalStates/thirdreader.md) derives the unique planar instructions for the two-output isometry, rejects their free extension and checks the three-output channel against the published planar separability bound.
+
+**Simplicity check after 49B.** One bit and a 45° turn explain the planar two-output measurements for a chosen phase. A third copy of that instruction would make the preparation recipe readable. The quantum channel needs no such copying rule.
+
+**Five hundred and fifty-fourth decision, 30 December 2026.** [49C](OpticalStates/phaseprice.md) optimizes the phase score at fixed pair restriction without assuming symmetry, and attains the optimum with separable two-qubit marginals.
+
+**Simplicity check after 49C.** The dot product gives an operational restriction on the pairs. A quantum channel and extra carriers are still needed to attain the bound and predict the triple.
+
+**Five hundred and fifty-fifth decision, 30 December 2026.** [49D](OpticalStates/wholephase.md) derives a sharp joint bound from measured harmonics and a random ordering of arrows, then uses the same half-sine to construct a physical channel.
+
+**Simplicity check after 49D.** One tridiagonal matrix explains two optima. Its indices count arrival times in one and accumulated angles in the other. It supplies no physical reason for a universal quantum of action.
+
+**Five hundred and fifty-sixth decision, 30 December 2026.** [49E](OpticalStates/twodials.md) gives a two-setting test with no hypothesis about source harmonics. It retains every launch and proves a strict false negative for the diagonal settings.
+
+**Simplicity check after 49E.** A quarter turn exposes a limit directly, using only the squared projections of each arrow. Inferring a broader failure of local response would require independent settings and a different argument.
+
+**Five hundred and fifty-seventh decision, 30 December 2026.** [49F](OpticalStates/localdial.md) uses the tilt at an exact joint zero to rule out every finite shared variable on the continuum, and exhibits an exact rational local model on a finite grid.
+
+**Simplicity check after 49F.** The three-qubit calculation describes a smoothly tilted zero that finite shared instructions cannot match. Rotating each receiver separately tests more than scanning a common dial.
+
+**Five hundred and fifty-eighth decision, 30 December 2026.** [49G](OpticalStates/switches.md) certifies all 343 ordered coefficients by fractions and extends the construction to arbitrary independent local angles by positive interpolation.
+
+**Simplicity check after 49G.** A local model can be exact while it costs much more description than a three-qubit state. The projected-arrow restriction is doing real work in the earlier disagreement.
+
+**Five hundred and fifty-ninth decision, 30 December 2026.** [49H](OpticalStates/neardark.md) repairs a numerical law by exact rational probabilities and proves an angular bracket of width O(1/n²) for the switch subclass.
+
+**Simplicity check after 49H.** The matrix needs fewer instructions than this local simulation. The new theorem narrows where the two could differ.
+
+**Five hundred and sixtieth decision, 30 December 2026.** [49I](OpticalStates/dialrate.md) derives the disk exactly from four statistical distances and quantifies the necessary violation without assuming hidden projections.
+
+**Simplicity check after 49I.** The circle now follows from four measured-setting distances inside the model. Applying that single-system geometry separately to each hidden reader fails.
+
+**Five hundred and sixty-first decision, 30 December 2026.** [49J](OpticalStates/darkturn.md) bounds joint root-probability changes from opposite corners and proves the inverse square-root rate is sharp at one resolution.
+
+**Simplicity check after 49J.** Five readings expose a cost to an explanation by independent hidden responses. The ordinary joint state is smooth.
+
+**Five hundred and sixty-second decision, 30 December 2026.** [49K](OpticalStates/manyturns.md) proves a summability inequality and gives a matching construction whose failure at unequal steps is observable.
+
+**Simplicity check after 49K.** One joint amplitude formula predicts unequal settings without additional entries. A per-scale model loses this advantage.
+
+**Five hundred and sixty-third decision, 30 December 2026.** [49L](OpticalStates/darkpatch.md) constructs positive normalized instructions by splitting the half-angle polynomial into scales and proves the logarithmic sensitivity threshold.
+
+**Simplicity check after 49L.** The nested square construction separates support from entropy. The joint state is much simpler as a predictor.
+
+**Five hundred and sixty-fourth decision, 30 December 2026.** [49M](OpticalStates/darkcube.md) proves local representability near an isolated quadratic dark event with seven other positive signs and separately affine equatorial moments.
+
+**Simplicity check after 49M.** Seven equally weighted instructions isolate the three-way correlation. The quantum prescription still covers far more settings with fewer assumptions.
+
+**Five hundred and sixty-fifth decision, 30 December 2026.** [49N](OpticalStates/threeregions.md) certifies spare probability on 58 deterministic plans and replaces them to match all eight signs for simultaneous independent settings.
+
+**Simplicity check after 49N.** Extending the local explanation across separated settings requires many corrections. One state gives the quantum probabilities at every angle.
+
+**Five hundred and sixty-sixth decision, 30 December 2026.** [49O](OpticalStates/darkroots.md) classifies the product kernel by the spinor polynomial and exposes a negative probability on a tangent continuation at every scale.
+
+**Simplicity check after 49O.** A cubic replaces a search over six angular parameters. The restriction comes from the source channel.
+
+**Five hundred and sixty-seventh decision, 30 December 2026.** [49P](OpticalStates/tangentbox.md) checks an integer inequality on all restricted strategies and evaluates its strictly positive excess by interval arithmetic.
+
+**Simplicity check after 49P.** A circle and tangent drawing locates the failure. Adding corners has not simplified prediction.
+
+**Five hundred and sixty-eighth decision, 30 December 2026.** [49Q](OpticalStates/extrasigns.md) repairs integer tickets by exact inclusion-exclusion and checks positivity of 6,475 residual weights by interval arithmetic.
+
+**Simplicity check after 49Q.** The local rule is increasingly complex even though the calibrated quantum model has not changed.
+
+**Five hundred and sixty-ninth decision, 30 December 2026.** [49R](OpticalStates/realends.md) reduces the whole circle to a bounded product decomposition and checks the finite reserve with reflected signs.
+
+**Simplicity check after 49R.** Reusing physical endpoints saves six labels. The constructive simulation is still far more complicated than direct quantum evaluation.
+
+**Five hundred and seventieth decision, 30 December 2026.** [49S](OpticalStates/cutprice.md) proves an explicit coefficient bound on the six-degree box with a geometrically distributed resolution.
+
+**Simplicity check after 49S.** Squared distance becomes a simple probability. The correction also requires curvature terms and rare arbitrarily fine partitions.
+
+**Five hundred and seventy-first decision, 30 December 2026.** [49T](OpticalStates/allangles.md) combines a certified 18-label reserve with local products, restored endpoints and independent gap interpolation.
+
+**Simplicity check after 49T.** The quantum state and three projectors are shorter. The new explanation classifies what the surface record alone can certify about a fixed source.
+
+**Five hundred and seventy-second decision, 30 December 2026.** [49U](OpticalStates/sixrays.md) derives six directional effects and two scalar ones and proves their sharp two-orientation visibility threshold.
+
+**Simplicity check after 49U.** The simple geometry of two hexagons exposes the cost of assuming access to an input phase. Conventional quantum mechanics predicts the effect.
+
+**Five hundred and seventy-third decision, 30 December 2026.** [49V](OpticalStates/unanimous.md) derives the agreement rate and its contrast and compares the sharp two-choice bound to the channel.
+
+**Simplicity check after 49V.** Two perpendicular axes and a count of agreement simplify this trusted-input test. The conditional contrast alone fails as a witness.
+
+**Five hundred and seventy-fourth decision, 30 December 2026.** [49W](OpticalStates/splitvote.md) allocates the components of a unit vector across two levels of reliability and constructs an optimal earlier measurement.
+
+**Simplicity check after 49W.** A circle and a line give the exact threshold for the eight patterns. The effect of the refinement is smaller than the proposed test tolerances.
+
+**Five hundred and seventy-fifth decision, 30 December 2026.** [49X](OpticalStates/partialsigns.md) proves a disk criterion for perpendicular measurements with reliability flags and an exact separation for incomplete records.
+
+**Simplicity check after 49X.** A disk condition replaces a list of possible three-reader decoders. The physical measurement assumptions remain quantum.
+
+**Five hundred and seventy-sixth decision, 30 December 2026.** [49Y](OpticalStates/fivescores.md) bounds an unconditional score for every prior classical measurement using a unit disk and checks the forecast by summing the full channel.
+
+**Simplicity check after 49Y.** One formula covers registration and contrast without coincidence conditioning. The unit disk still comes from the assumed qubit.
+
+**Five hundred and seventy-seventh decision, 30 December 2026.** [49Z](OpticalStates/onebound.md) constructs a matching joint measurement across the entire curve and disproves the unrestricted extension.
+
+**Simplicity check after 49Z.** One geometric inequality replaces the numerical search for this entire family. Its unit disk and source dynamics come from the quantum model.
+
+**Five hundred and seventy-eighth decision, 30 December 2026.** [50A](OpticalStates/qubitshare.md) derives the exact input-averaged and worst-case memory cost using the existing measurement incompatibility witness.
+
+**Simplicity check after 50A.** A known resource measure becomes a one-line function of two calibrated quantities. It adds no action scale.
+
+**Five hundred and seventy-ninth decision, 30 December 2026.** [50B](OpticalStates/allcuts.md) exhibits a perpendicular setting with only .035821 of input-independent output available.
+
+**Simplicity check after 50B.** Counting forbidden directions is simple. Identifying a useful common earlier record is harder.
+
+**Five hundred and eightieth decision, 30 December 2026.** [50C](OpticalStates/trinecut.md) uses the planar Gram determinant to prove a uniform noise bound and constructs the residual measurement after a fixed trine.
+
+**Simplicity check after 50C.** One plane identity covers the continuum of settings. The conventional projection rule remains shorter for predicting any one record.
+
+**Five hundred and eighty-first decision, 30 December 2026.** [50D](OpticalStates/bitcut.md) bounds each contribution along one common measurement axis and proves the binary shortfall even for an input-dependent branch at the optimum.
+
+**Simplicity check after 50D.** The missing direction makes the failure of a bit explicit. No arbitrary classical message dimension is needed for the optimum.
+
+**Five hundred and eighty-second decision, 30 December 2026.** [50E](OpticalStates/separatecut.md) proves zero early classical weight using opposite forbidden inputs, a half turn and only conditional pair consistency.
+
+**Simplicity check after 50E.** A half turn and a quadratic dark rate suffice to bound classical memory. The trusted qubit still supplies that rate.
+
+**Five hundred and eighty-third decision, 30 December 2026.** [50F](OpticalStates/turncut.md) uses two interleaved trines to control exceptional alignments even with positive forbidden rates.
+
+**Simplicity check after 50F.** Two rotated triangles cover all hidden alignments. The result is a resource inequality within the assumed input geometry.
+
+**Five hundred and eighty-fourth decision, 30 December 2026.** [50G](OpticalStates/triadtrial.md) derives a corrected geometric coverage bound, sizes a single lower-tail test and quantifies the cost of lost signs.
+
+**Simplicity check after 50G.** Using the angular caps is sharper than subtracting a common probability error. The calibration still assumes quantum inputs.
+
+**Five hundred and eighty-fifth decision, 30 December 2026.** [50H](OpticalStates/phasepolygon.md) bounds the classical weight on a finite polygon and locates the premise lost if a surface remembers the recipe.
+
+**Simplicity check after 50H.** The finite polygon removes a quantum input premise but needs identical record laws for preparations with the same center.
+
+**Five hundred and eighty-sixth decision, 30 December 2026.** [50I](OpticalStates/trineforce.md) derives the optimum from a trine, proves positivity by a square and reconstructs the third moment without imposing its symmetry.
+
+**Simplicity check after 50I.** A triangle and a square replace a matrix optimization for the planar sign law. Maximal contrast and the marginal laws are still hypotheses.
+
+**Five hundred and eighty-seventh decision, 30 December 2026.** [50J](OpticalStates/freecurves.md) classifies all optimal planar sign tables at C = 1/2 by a nonzero minor and a disk of explicit quantum channels.
+
+**Simplicity check after 50J.** A worst-direction criterion replaces assumed response curves. The general classification uses an exact 75-column rank certificate.
+
+**Five hundred and eighty-eighth decision, 30 December 2026.** [50K](OpticalStates/trineface.md) uses single-record positivity at two configurations to force a positive amplitude matrix for the entire exposed face.
+
+**Simplicity check after 50K.** Three real coefficients remain. Two positivity tests force their matrix to be positive, giving conventional amplitudes.
+
+**Five hundred and eighty-ninth decision, 30 December 2026.** [50L](OpticalStates/zeropair.md) gives a right-angle counterexample, proves both sharp bounds and identifies a separating binary score.
+
+**Simplicity check after 50L.** A right angle suffices to disprove global equivalence. Positive local projections alone admit too many correlations.
+
+**Five hundred and ninetieth decision, 30 December 2026.** [50M](OpticalStates/statecut.md) uses a positive eight-dimensional operator to test a single known input and locates the missing consistency across three readers.
+
+**Simplicity check after 50M.** Separate states for pairs are insufficient. The same preparation has to support the combined three-reader records.
+
+**Five hundred and ninety-first decision, 30 December 2026.** [50N](OpticalStates/phasecompletion.md) combines a five-point phase average with a real bilinear factorization to recover an ordinary quantum channel for the rotation average.
+
+**Simplicity check after 50N.** Five points suffice for the rotation average. Real unmeasured terms have at most one rotating factor for three readers.
+
+**Five hundred and ninety-second decision, 30 December 2026.** [50O](OpticalStates/oneslot.md) turns a three-party table into a two-reader preparation test, exhibiting a single inaccessible coordinate that obstructs every channel.
+
+**Simplicity check after 50O.** A single invisible correlation suffices to separate individual state descriptions from a consistent preparation map.
+
+**Five hundred and ninety-third decision, 30 December 2026.** [50P](OpticalStates/crossing.md) reduces two-reader channel existence to overlapping intervals at every crossing using Helly and a real bilinear factorization.
+
+**Simplicity check after 50P.** Three coefficients of a plane replace a full search for a process. The intervals still import the positivity of joint quantum states.
+
+**Five hundred and ninety-fourth decision, 30 December 2026.** [50Q](OpticalStates/crossingtrial.md) eliminates the hidden coordinate in a fixed score, sizes a loss-aware experiment and records a costly calibration requirement.
+
+**Simplicity check after 50Q.** The crossing condition yields a direct score without measuring the hidden axis. Its physical origin remains open.
+
+**Five hundred and ninety-fifth decision, 30 December 2026.** [50R](OpticalStates/maskwave.md) breaks sufficiency of the scalar boundary minimum with fixed marginals and a known measurement compatibility limit.
+
+**Simplicity check after 50R.** Two diameters recover the known qubit limit. Neither the time norm nor the individual rates determines the joint coefficients.
+
+**Five hundred and ninety-sixth decision, 30 December 2026.** [50S](OpticalStates/pulsebits.md) reduces the four-phase receiver to an angle between two vectors and proves the finite crossover with a constructive measurement.
+
+**Simplicity check after 50S.** One scalar product and four residue masses determine the ideal score. The reference and the coherent source law are assumptions.
+
+**Five hundred and ninety-seventh decision, 30 December 2026.** [50T](OpticalStates/areacost.md) separates the signed time integral from all pairwise match minima on a signal plane.
+
+**Simplicity check after 50T.** One extra signed integral classifies the plane under passive optics. The optimum still uses coherent-state quantum mechanics.
+
+**Five hundred and ninety-eighth decision, 30 December 2026.** [50U](OpticalStates/areatest.md) prices a one-sided test against the accepted single-mode quantum limit.
+
+**Simplicity check after 50U.** Displaced counting has an elementary Poisson forecast. Certifying the inputs is much harder.
+
+**Five hundred and ninety-ninth decision, 30 December 2026.** [50V](OpticalStates/paidref.md) shows that the sharp crossover depends on a free reference.
+
+**Simplicity check after 50V.** One-photon geometry settles exact equality without optimizing an infinite measurement.
+
+**Six hundredth decision, 30 December 2026.** [50W](OpticalStates/fourlamps.md) solves the two-axis allocation and separates a sign pattern from a count law.
+
+**Simplicity check after 50W.** Sign cancellation gives the optimal balanced receiver with no adaptive control.
+
+**Six hundred and first decision, 30 December 2026.** [50X](OpticalStates/signspace.md) turns a qualitative classical-model condition into a quantitative distance and a passive measurement.
+
+**Simplicity check after 50X.** The closest table of consistent signs predicts approximate answers on dependent and complex directions.
+
+**Six hundred and second decision, 30 December 2026.** [50Y](OpticalStates/allaxes.md) solves the uniform and worst-direction sign tasks.
+
+**Simplicity check after 50Y.** One random basis replaces a large optimization for unknown directions.
+
+**Six hundred and third decision, 30 December 2026.** [50Z](OpticalStates/howmany.md) derives sharp photon thresholds from a polynomial on the time circle and distinguishes separate arrivals from one occupied mode.
+
+**Simplicity check after 50Z.** Counting boundary zeros replaces a measurement optimization for perfect answers. It does not explain the assumed Fock sectors.
+
+**Six hundred and fourth decision, 30 December 2026.** [51A](OpticalStates/tilted.md) finds the exact signed-area threshold for six signals at fixed wave distances.
+
+**Simplicity check after 51A.** Two inequalities on angular weights settle a complete measurement problem. The root count alone had failed.
+
+**Six hundred and fifth decision, 30 December 2026.** [51B](OpticalStates/edgezero.md) uses reversal of angular weights to bound the error for any saturated list.
+
+**Simplicity check after 51B.** A reversal identity replaces a large zero-error optimization. The coefficient bound degrades near duplicate questions.
+
+**Six hundred and sixth decision, 30 December 2026.** [51C](OpticalStates/halfwave.md) breaks an extrapolation from a maximum count to a finite mean and identifies the hidden clock assumption.
+
+**Simplicity check after 51C.** A clipped cosine explains the geometric possibility. Hardy uniqueness explains the one-sided failure.
+
+**Six hundred and seventh decision, 30 December 2026.** [51D](OpticalStates/halfprice.md) turns an optimum over all measurements into the least harmonic filling of a semicircle.
+
+**Simplicity check after 51D.** Rearrangement reduces arbitrary possible records to one connected illuminated arc. A strip gives a computable certificate.
+
+**Six hundred and eighth decision, 30 December 2026.** [51E](OpticalStates/softprice.md) derives the error frontier and the separately billed low-energy prediction.
+
+**Simplicity check after 51E.** The same disk covers every ideal accuracy. The charged-clock curve needs the discrete count sectors.
+
+**Six hundred and ninth decision, 30 December 2026.** [51F](OpticalStates/paidcurve.md) proves the two-photon accuracy independently and finds the optimal count allocation.
+
+**Simplicity check after 51F.** The integer price curve comes from strict halving of the semicircle error. A short complex analysis bound settles two photons.
+
+**Six hundred and tenth decision, 30 December 2026.** [51G](OpticalStates/countback.md) derives the inverse bound and retains the instrumentation objection.
+
+**Simplicity check after 51G.** The clipped budget protects against rare bright pulses. Extra counting hardware weakens the experimental case.
+
+**Six hundred and eleventh decision, 30 December 2026.** [51H](OpticalStates/oneblink.md) replaces a resolving monitor with one on/off statistic and retains the loss of power at lower efficiency.
+
+**Simplicity check after 51H.** A binary statistic suffices when combined with the later question. The model still supplies photons and a phase generator.
+
+**Six hundred and twelfth decision, 30 December 2026.** [51I](OpticalStates/raydial.md) removes the count and orbit assumptions and separates projective change from energy transfer.
+
+**Simplicity check after 51I.** A single interval inequality explains the late cost. It has no units of action.
+
+**Six hundred and thirteenth decision, 30 December 2026.** [51J](OpticalStates/hexloop.md) derives an odd winding from exact darkness and defeats a winding-only explanation.
+
+**Simplicity check after 51J.** The six arcs explain the sharp cost more simply than optimizing a quantum receiver.
+
+**Six hundred and fourteenth decision, 30 December 2026.** [51K](OpticalStates/softloop.md) bounds the motion hidden in near-dark amplitudes and prices the weak statistical sensitivity.
+
+**Simplicity check after 51K.** A threshold applied inside the proof gives a stable bound without clipping any physical data.
+
+**Six hundred and fifteenth decision, 30 December 2026.** [51L](OpticalStates/clocklaw.md) extends the one-effect darkness test to a single common reference law for all later sorting rules.
+
+**Simplicity check after 51L.** One analytic continuation handles discrete and continuous records without specifying a detector geometry.
+
+**Six hundred and sixteenth decision, 30 December 2026.** [51M](OpticalStates/latepair.md) turns the clock inequality into an all-trial bound for a decision made from an earlier record.
+
+**Simplicity check after 51M.** A single reference time gives a lower bound without choosing the instrument.
+
+**Six hundred and seventeenth decision, 30 December 2026.** [51N](OpticalStates/edgeclock.md) identifies an exact boundary minimum for a covariant clock likelihood and a lower bound for general instruments.
+
+**Simplicity check after 51N.** The least clock energy follows from a boundary brightness alone under a shift symmetry.
+
+**Six hundred and eighteenth decision, 30 December 2026.** [51O](OpticalStates/clockrate.md) matches the worst-case geometric lower cost with analytic waves on a disk for each fixed alphabet size.
+
+**Simplicity check after 51O.** The farthest arc determines the asymptotic rate even with an arbitrary saved classical record.
+
+**Six hundred and nineteenth decision, 30 December 2026.** [51P](OpticalStates/clockarc.md) shows how sorting probabilities and restoring their analytic phase produces a single optimal clock for every finite budget.
+
+**Simplicity check after 51P.** The arbitrary list of decisions reduces to a single arc, even though the wave has harmonics of only one sign.
+
+**Six hundred and twentieth decision, 30 December 2026.** [51Q](OpticalStates/foldclock.md) removes a postulated periodic Hamiltonian from the long-run optimum by a finite-window comparison of complete records.
+
+**Simplicity check after 51Q.** A periodic question and a spectral floor suffice to select the efficient frequencies. The chosen period sets their scale.
+
+**Six hundred and twenty-first decision, 30 December 2026.** [51R](OpticalStates/clocktest.md) uses a fixed integer witness and a finite-grid argument to turn the clock calculation into a conditional test.
+
+**Simplicity check after 51R.** An exact certificate needs no numerical solver to verify. A separate continuity bound connects continuous angles to discrete settings.
+
+**Six hundred and twenty-second decision, 30 December 2026.** [51S](OpticalStates/nearclock.md) separates approximate frequency concentration from the much stronger claim of spectral atoms.
+
+**Simplicity check after 51S.** A common unresolved frequency offset leaves the dial unchanged while changing the whole wave.
+
+**Six hundred and twenty-third decision, 30 December 2026.** [51T](OpticalStates/onlyclock.md) derives the harmonic probabilities and equivalent phase readout from equality in the boundary cost.
+
+**Simplicity check after 51T.** The two edges of the best arc determine enough harmonic differences to exclude biased phase measures.
+
+**Six hundred and twenty-fourth decision, 30 December 2026.** [51U](OpticalStates/clockbits.md) derives a change of scaling from continuity at a memory limit and the geometry of overlapping decision arcs.
+
+**Simplicity check after 51U.** A single additional record opens a positive angular margin. This explains why a continuous readout can matter.
+
+**Six hundred and twenty-fifth decision, 30 December 2026.** [51V](OpticalStates/anglebins.md) determines the entire binned curve and its exponent, then disproves its optimality over direct detectors.
+
+**Simplicity check after 51V.** The geometry of interval overlap gives the exact cost of binning and identifies the extra freedom of a coherent measurement.
+
+**Six hundred and twenty-sixth decision, 30 December 2026.** [51W](OpticalStates/triplet.md) separates a single-angle reduction from direct interference by a short harmonic inequality and an all-launch protocol.
+
+**Simplicity check after 51W.** A three-term wave and elementary inequalities expose where information would be discarded.
+
+**Six hundred and twenty-seventh decision, 30 December 2026.** [51X](OpticalStates/polyclock.md) shows that the transformation law constrains the detector.
+
+**Simplicity check after 51X.** The first oscillation becomes an arrow. Grouping neighboring arrows gives exact risks.
+
+**Six hundred and twenty-eighth decision, 30 December 2026.** [51Y](OpticalStates/halfturn.md) resolves the exceptional twofold symmetry by optimizing both the two-edge and three-edge branches of a triangle.
+
+**Simplicity check after 51Y.** Even and odd components reduce the measurement problem to two chords or a regular triangle.
+
+**Six hundred and twenty-ninth decision, 30 December 2026.** [51Z](OpticalStates/sixclock.md) replaces internal symmetry assumptions by a two-setting operational test of a common record.
+
+**Simplicity check after 51Z.** A single chord replaces the intermediate detector model. The six-state proof fixes the reward meaning and uses the standard measurement rule.
+
+**Six hundred and thirtieth decision, 30 December 2026.** [52A](OpticalStates/clockfuel.md) prices both interfering pairs under additive conservation and an independent fresh reference.
+
+**Simplicity check after 52A.** Two polar alignments suffice because the score ignores the third edge.
+
+**Six hundred and thirty-first decision, 30 December 2026.** [52B](OpticalStates/insideclock.md) solves the two-budget problem and isolates the role of joint preparation.
+
+**Simplicity check after 52B.** A broken line through three sector eigenvalues prices all higher orders.
+
+**Six hundred and thirty-second decision, 30 December 2026.** [52C](OpticalStates/weighclock.md) inverts the joint clock bound using two bounded monitor responses and supplies a continuous counterexample.
+
+**Simplicity check after 52C.** Four bins suffice even with arbitrarily high or continuous reference orders.
+
+**Six hundred and thirty-third decision, 30 December 2026.** [52D](OpticalStates/pairmixer.md) separates the ability to read the phase from the ability to concentrate the payment in one exit.
+
+**Simplicity check after 52D.** The geometry of three input patterns gives a passive limit independent of the number of outputs.
+
+**Six hundred and thirty-fourth decision, 30 December 2026.** [52E](OpticalStates/pairpay.md) derives a whole-pair bound by centering three vectors on a triangle and gives an all-launch test.
+
+**Simplicity check after 52E.** The passive result follows from two samples of one wave. It cannot explain their assumed number.
+
+**Six hundred and thirty-fifth decision, 30 December 2026.** [52F](OpticalStates/pairturn.md) solves the passive-subspace distance and constructs both optimal phase instruments at the same shortest length.
+
+**Simplicity check after 52F.** The same largest angle sets two minimum times. It does not select the energy pattern.
+
+**Six hundred and thirty-sixth decision, 30 December 2026.** [52G](OpticalStates/phasewall.md) bounds the surviving off-diagonal number moments and turns the obstruction into an error limit on six preparations.
+
+**Simplicity check after 52G.** One-body number conservation across a phase plate suffices to exclude every one-layer architecture of this kind.
+
+**Six hundred and thirty-seventh decision, 30 December 2026.** [52H](OpticalStates/pairplates.md) constructs an exact optical isometry using three phase operations and preserves all failed two-layer fits.
+
+**Simplicity check after 52H.** Three two-dimensional drawings replace the gate search. The nonlinear interaction presupposes the pair rule.
+
+**Six hundred and thirty-eighth decision, 30 December 2026.** [52I](OpticalStates/emptyarm.md) separates compact relative rotations from absolute phase order and gives a robust two-monitor inequality.
+
+**Simplicity check after 52I.** One contractible loop replaces separate periodicity postulates if an empty arm is physically certified.
+
+**Six hundred and thirty-ninth decision, 30 December 2026.** [52J](OpticalStates/onearm.md) uses circles of wave overlaps to reconstruct the symmetric power from a boundary value and one forbidden spectral line.
+
+**Simplicity check after 52J.** The entire wave law follows from one contour integral condition. The usual binomial expansion is shorter once the representation is given.
+
+**Six hundred and fortieth decision, 30 December 2026.** [52K](OpticalStates/weakline.md) constructs finite representations that defeat every fixed single-line tolerance at unbounded bandwidth.
+
+**Simplicity check after 52K.** The counterexample needs arbitrarily large signed orders. It identifies a weakness of the proposed test.
+
+**Six hundred and forty-first decision, 30 December 2026.** [52L](OpticalStates/orbitreturn.md) replaces resolution of a negative spectral line by a bounded rotation average and derives the corresponding boundary energy inequality.
+
+**Simplicity check after 52L.** A three-dimensional wave returns more often on average than the higher-dimensional alternatives. This is also a minimum of surface energy.
+
+**Six hundred and forty-second decision, 30 December 2026.** [52M](OpticalStates/singleturn.md) replaces continuous control by one calibrated splitter with a uniform analytical certificate and an explicit meter failure.
+
+**Simplicity check after 52M.** One splitter replaces a continuous average if the meter resolves the correct subspace.
+
+**Six hundred and forty-third decision, 30 December 2026.** [52N](OpticalStates/returnarm.md) exchanges a trusted zero-order projection for an independent conditional mixer and binary record and keeps mixed inputs.
+
+**Simplicity check after 52N.** The auxiliary interference law is short. A conditional mixer is a substantive additional resource.
+
+**Six hundred and forty-fourth decision, 30 December 2026.** [52O](OpticalStates/orderbit.md) bounds the order-two fraction from one interference bit without an upper cutoff.
+
+**Simplicity check after 52O.** An interior overlap suppresses high aliases. Finite lists of phase turns lack this stability.
+
+**Six hundred and forty-fifth decision, 30 December 2026.** [52P](OpticalStates/signedbit.md) proves a sharp gap over all signed orders when one path is empty.
+
+**Simplicity check after 52P.** A sixth turn and a fixed splitter check the phase order and the rotation law together.
+
+**Six hundred and forty-sixth decision, 30 December 2026.** [52Q](OpticalStates/blankscan.md) removes the trusted blank by averaging one common phase in the same direction twice.
+
+**Simplicity check after 52Q.** The unwanted terms couple opposite windings. The splitter bounds all of them.
+
+**Six hundred and forty-seventh decision, 30 December 2026.** [52R](OpticalStates/spinread.md) uses angular momentum projection to read out a relative pair without imposing an absolute period.
+
+**Simplicity check after 52R.** Projection cancels unwanted sectors and replaces the large-spin estimates.
+
+**Six hundred and forty-eighth decision, 30 December 2026.** [52S](OpticalStates/clockwindow.md) uses the known Logan bound to connect the cost of a common turn to absolute interval resolution.
+
+**Simplicity check after 52S.** A sine distribution samples the external clock. Its sign constrains a whole interval.
+
+**Six hundred and forty-ninth decision, 30 December 2026.** [52T](OpticalStates/shortclock.md) bounds the short-duration contrast and records a failed subtraction test.
+
+**Simplicity check after 52T.** Ordinary window design explains the response. The five-turn limit depended on full strength and zero positive leakage.
+
+**Six hundred and fiftieth decision, 30 December 2026.** [52U](OpticalStates/darkclock.md) separates two measurements and matches a short-duration lower bound for the common clock alone.
+
+**Simplicity check after 52U.** A dark output changes the sampling cost. Two marginal tests require an unchanged preparation.
+
+**Six hundred and fifty-first decision, 30 December 2026.** [52V](OpticalStates/manypaths.md) obtains integrality from a stated stability premise without calibrated blank paths.
+
+**Simplicity check after 52V.** The random turns measure mean squared order per mode through a bounded transform.
+
+**Six hundred and fifty-second decision, 30 December 2026.** [52W](OpticalStates/zerocost.md) refutes absolute pair selection by the two-path boundary minimum alone.
+
+**Simplicity check after 52W.** A centered distribution costs less in absolute value. A common quarter turn distinguishes these pure alternatives.
+
+**Six hundred and fifty-third decision, 30 December 2026.** [52X](OpticalStates/fourpaths.md) proves the full threshold for the relative pair, including the three-path tie. Proper extension of the same source is still required.
+
+**Simplicity check after 52X.** The integer differences and the triangle inequality suffice for four or more paths. A filled time surface supplies the absolute-value cost.
+
+**Six hundred and fifty-fourth decision, 30 December 2026.** [52Y](OpticalStates/commonbudget.md) establishes extension consistency and a stability bound under the stronger uniform budget. The input order is still supplied.
+
+**Simplicity check after 52Y.** Identity fixes the common offset. All rotations together test positivity.
+
+**Six hundred and fifty-fifth decision, 30 December 2026.** [52Z](OpticalStates/pathmark.md) removes the supplied input order in a calibrated marking problem. Both winding directions survive, and the probability rule remains an assumption.
+
+**Simplicity check after 52Z.** One unit follows from the labeling task and the chosen cost. Unknown phases exclude a cheaper shared-vacuum code.
+
+**Six hundred and fifty-sixth decision, 30 December 2026.** [53A](OpticalStates/softmark.md) proves stability for fixed array size and exhibits complete failure of a uniform output claim.
+
+**Simplicity check after 53A.** A coherent sum can expose a fault that is weak on every calibration input.
+
+**Six hundred and fifty-seventh decision, 30 December 2026.** [53B](OpticalStates/phaseguard.md) eliminates coherent error growth with array size by a finite randomization at each end.
+
+**Simplicity check after 53B.** The masks suppress unwanted interference even though high-order sectors can alias.
+
+**Six hundred and fifty-eighth decision, 30 December 2026.** [53C](OpticalStates/pairprobe.md) derives a bounded relative test, retaining a separate Fourier orientation for three paths.
+
+**Simplicity check after 53C.** One bounded bit replaces an unbounded assumed cost for a relative conclusion. Coherent control and a calibrated mixer distribution remain assumptions.
+
+**Six hundred and fifty-ninth decision, 30 December 2026.** [53D](OpticalStates/sixthturn.md) proves a relative minimum from a bounded mean chord, leaving absolute order free.
+
+**Simplicity check after 53D.** One mean chord can replace a surface budget for relative path selection. It still assumes a quantum reader and random orientation.
+
+**Six hundred and sixtieth decision, 30 December 2026.** [53E](OpticalStates/rankread.md) derives a conditional reader rule and shows exactly which extra assumptions pay for it.
+
+**Simplicity check after 53E.** The comparison postulate is equivalent to a common power. It removes the operator description of this reader at a cost that can be stated and tested.
+
+**Six hundred and sixty-first decision, 30 December 2026.** [53F](OpticalStates/idlepaths.md) classifies the marked orbit by a small circle and separates internal wave geometry from the visible path probabilities.
+
+**Simplicity check after 53F.** Three-path normalization gives the usual probabilities once a common scalar response is justified. A positive kernel then fixes the possible hidden overlaps.
+
+**Six hundred and sixty-second decision, 30 December 2026.** [53G](OpticalStates/whichbypass.md) rejects an ordinary bypass as a measurement of the whole overlap without a separate control premise.
+
+**Simplicity check after 53G.** Adding ordinary paths costs no new reader and yields no new distinction. Additivity of the vector changes is a stronger physical hypothesis.
+
+**Six hundred and sixty-third decision, 30 December 2026.** [53H](OpticalStates/disjoint.md) proves that additive changes can replace a minimum and identifies what separate control would actually test.
+
+**Simplicity check after 53H.** Disjoint changes give a short exact criterion and a longer sharp bound. The whole-wave comparison requires an external control.
+
+**Six hundred and sixty-fourth decision, 30 December 2026.** [53I](OpticalStates/isolatedport.md) reduces the ordinary path prediction to output isolation and two calibrations without any hidden carrier or ranking.
+
+**Simplicity check after 53I.** This is a shorter route to the probabilities. It assumes a complete unitary setting description and an exhaustive record. No shortest-history hypothesis is needed.
+
+**Six hundred and sixty-fifth decision, 30 December 2026.** [53J](OpticalStates/almostalone.md) bounds the error for individual groups of ports and exhibits a continuous fault missed by average checks.
+
+**Simplicity check after 53J.** The proof uses three-dimensional averages and two calibrations. It loses exact constants and needs bounds at every setting.
+
+**Six hundred and sixty-sixth decision, 30 December 2026.** [53K](OpticalStates/closedmixer.md) separates terminal settings, whole optical states and auxiliary memory using standard modulation and parity measurements.
+
+**Simplicity check after 53K.** A single terminal matrix is sufficient only with a specified propagation law and no further information reaching the reader.
+
+**Six hundred and sixty-seventh decision, 30 December 2026.** [53L](OpticalStates/cheaploop.md) derives the logarithmic speed dependence through its constant term and brackets a finite-speed example.
+
+**Simplicity check after 53L.** The cheapest loop can use just two real paths. A single point has no protection against variation across successively shorter times.
+
+**Six hundred and sixty-eighth decision, 30 December 2026.** [53M](OpticalStates/onehump.md) proves uniqueness of intensity and encloses a continuum minimum by exact arithmetic.
+
+**Simplicity check after 53M.** Averaging intensities gives a rigorous test for a unique intensity history. A precise cost alone gives no error bar for what an instrument sees.
+
+**Six hundred and sixty-ninth decision, 30 December 2026.** [53N](OpticalStates/switchgate.md) propagates the certified minimum to every bounded time gate, and separates a slower equal-total control.
+
+**Simplicity check after 53N.** One inequality translates cost into a range for every time filter without knowing the exact optimum.
+
+**Six hundred and seventieth decision, 30 December 2026.** [53O](OpticalStates/spectralprice.md) identifies a spectral meaning, proves a high-carrier bound and breaks uniform convergence of the squared shift.
+
+**Simplicity check after 53O.** Count frequency steps in both directions. This gives the disk a physical readout while retaining an explicit drive.
+
+**Six hundred and seventy-first decision, 30 December 2026.** [53P](OpticalStates/gateclock.md) constructs a three-level match, proves two fail and tests a second gate.
+
+**Simplicity check after 53P.** A single gate can be reproduced by using up a short clock. A claim of an unlimited clock depended on the coupling.
+
+**Six hundred and seventy-second decision, 30 December 2026.** [53Q](OpticalStates/dualclock.md) proves the width-five threshold with six positive blocks and an explicit conserved-energy realization.
+
+**Simplicity check after 53Q.** Six small positive matrices and a five-tone ensemble suffice. The test is experimentally demanding.
+
+**Six hundred and seventy-third decision, 30 December 2026.** [53R](OpticalStates/commonclock.md) reverses the earlier clock inference with a shared reader and bounds premeasurement negativity from relative timing and total energy.
+
+**Simplicity check after 53R.** Timing can reside in the relation alone. A switch and a meter sharing one system answer a different question from a meter examining the outgoing light.
+
+**Six hundred and seventy-fourth decision, 30 December 2026.** [53S](OpticalStates/twopulse.md) certifies all nine independent-copy limits for the chosen spectrum and gives a shared-drive counterexample.
+
+**Simplicity check after 53S.** For this spectrum, grouping neighboring colours suffices under independence. Correlations alone can erase the entire signal.
+
+**Six hundred and seventy-fifth decision, 30 December 2026.** [53T](OpticalStates/morepulses.md) proves a sharp many-pulse ceiling for each finite reference span, including missing frequencies.
+
+**Simplicity check after 53T.** The common time origin can be absent from every accessible measurement. Only the clock levels matching the signal spacings can recover it.
+
+**Six hundred and seventy-sixth decision, 30 December 2026.** [53U](OpticalStates/energywalk.md) solves the best feasible finite-length comparison for tone lists, squared fidelity and collective trace distance.
+
+**Simplicity check after 53U.** Keeping a running energy sum solves the frequency-record obstruction. The closest coherent train depends on the distance used.
+
+**Six hundred and seventy-seventh decision, 30 December 2026.** [53V](OpticalStates/lastpulse.md) bounds every consistent sequential source, including those with arbitrary memory that carries no energy.
+
+**Simplicity check after 53V.** A single positive length at each energy tells the switch how to allow for a long future. Changing phases without changing frequencies can erase the advantage.
+
+**Six hundred and seventy-eighth decision, 30 December 2026.** [53W](OpticalStates/darkseam.md) retains the established interior square, proves a sharp change-of-basis obstruction and supplies a five-setting test.
+
+**Simplicity check after 53W.** Two matching path counts explain a square at an interior cut. Signed recombination remains the shorter account of destructive interference.
+
+**Six hundred and seventy-ninth decision, 30 December 2026.** [53X](OpticalStates/delaypolygon.md) bounds a transient from its polygon of integrated responses, without fitting a spectral line.
+
+**Simplicity check after 53X.** A continuous angle gives a simpler clock than a growing finite list of random labels. It works for ordinary waves.
+
+**Six hundred and eightieth decision, 30 December 2026.** [53Y](OpticalStates/stepfringe.md) replaces a continuously uniform delay by a finite random number of identical steps. Accumulated changes to the step rule can spoil the comparison.
+
+**Simplicity check after 53Y.** Allowing discrete updates removes a continuity premise while retaining a finite score gap.
+
+**Six hundred and eighty-first decision, 30 December 2026.** [53Z](OpticalStates/freshphase.md) replaces the fixed update premise by a limit on what crosses each boundary. The continuous one-bit comparison is prior work.
+
+**Simplicity check after 53Z.** Two rotating coordinates outperform a growing list of discrete labels. A large enough dial reproduces every sampled mean.
+
+**Six hundred and eighty-second decision, 30 December 2026.** [54A](OpticalStates/fringeplane.md) derives an angle addition rule conditional on full Euclidean balls, with a length-independent bound on mean squared error at each cut.
+
+**Simplicity check after 54A.** No common axes or prescribed gate geometry are needed once roundness and score saturation are given. The conventional projection law is still shorter for prediction.
+
+**Six hundred and eighty-third decision, 30 December 2026.** [54B](OpticalStates/tworeadings.md) removes the assumed ball using a dimension limit. Strictly nested polygons prove the local minimum setting count for complete reconstruction.
+
+**Simplicity check after 54B.** Taking two readings as coordinates removes a separate state-space calibration. Their sufficiency is a real premise.
+
+**Six hundred and eighty-fourth decision, 30 December 2026.** [54C](OpticalStates/localvolume.md) identifies a local signature of the failed two-coordinate summary and checks it against even higher dimensional round carriers.
+
+**Simplicity check after 54C.** Twelve calibrated means can challenge a specific alternative far more cheaply than identifying the whole table.
+
+**Six hundred and eighty-fifth decision, 30 December 2026.** [54D](OpticalStates/paritymark.md) shows that copying all readings can require distinguishing two histories assigned the very same geometric point.
+
+**Simplicity check after 54D.** A separate yes-or-no mark and one ordinary controlled rotation simulate the apparent extra direction. This is simpler than modifying quantum physics.
+
+**Six hundred and eighty-sixth decision, 30 December 2026.** [54E](OpticalStates/turnprogram.md) turns one hypothetical extra coordinate into a precise requirement for a quantum simulation. The distinction survives sufficiently small mean error.
+
+**Simplicity check after 54E.** The phase and a binary memory already give a compact implementation. Exact recovery and history inference use conventional quantum channels.
+
+**Six hundred and eighty-seventh decision, 30 December 2026.** [54F](OpticalStates/blankprice.md) rules out deriving individual detector action from the reset or the control angle alone. A blank register takes the history.
+
+**Simplicity check after 54F.** Heat, control length and oscillator action are different quantities. The standard unitary calculation separates all three.
+
+**Six hundred and eighty-eighth decision, 30 December 2026.** [54G](OpticalStates/solelight.md) gives an exact Bell-overlap ceiling as a function of the observed vacuum fraction. The dual-rail mechanism is prior work.
+
+**Simplicity check after 54G.** An energy ladder and optimal coherent communication explain a conditional step. A detector recording only a classical sign need not satisfy either assumption.
+
+**Six hundred and eighty-ninth decision, 30 December 2026.** [54H](OpticalStates/quietqubit.md) proves the energy marginal criterion, gives a conserving counterexample at minimum mean and identifies the role of residual correlations.
+
+**Simplicity check after 54H.** One missing assumption was purity of the outgoing wave. Counting photons alone cannot check it.
+
+**Six hundred and ninetieth decision, 30 December 2026.** [54I](OpticalStates/vacuumcap.md) bounds the empty fraction and variance sharply, fixes the extremal histogram and breaks the mean bound with two states at one energy.
+
+**Simplicity check after 54I.** The variation of a probability distribution bounds empty trials. Exact recovery forces a rare bright tail at equality.
+
+**Six hundred and ninety-first decision, 30 December 2026.** [54J](OpticalStates/silentletter.md) gives a sharp dimension bound, identifies the residual multiplicity needed and traces the conditional message after counting.
+
+**Simplicity check after 54J.** The single vacuum direction has to fit inside orthogonal copies of the message. Bell coordinates realize the limit.
+
+**Six hundred and ninety-second decision, 30 December 2026.** [54K](OpticalStates/clockreader.md) proves cancellation for independent ladder references and quantifies the two frequency gaps with a shared control.
+
+**Simplicity check after 54K.** At the first occupied clock level one unpaired signal contribution fixes the answer. Successive levels then follow by subtraction.
+
+**Six hundred and ninety-third decision, 30 December 2026.** [54L](OpticalStates/commonstore.md) bounds light emission with two fixed marginals, attains the one-step minimum and constructs an asymptotically sharp family.
+
+**Simplicity check after 54L.** Two overlapping energy distributions bound the vacuum probability. The initial correlations are a resource.
+
+**Six hundred and ninety-fourth decision, 30 December 2026.** [54M](OpticalStates/repaid.md) excludes a zero receipt by local dimension, quantifies imperfect return and reuses a fluctuating carrier twice.
+
+**Simplicity check after 54M.** A single vacuum direction cannot hold both the old correlations and the new message at the lowest receiver energy.
+
+**Six hundred and ninety-fifth decision, 30 December 2026.** [54N](OpticalStates/smallerstep.md) breaks the field-gap claim with two conserving local maps and a fully restored reserve, and explains the arithmetic restriction on a fixed receipt.
+
+**Simplicity check after 54N.** A cyclic shift of energy remainders returns the reserve. An energy counter along the way fails to determine the receipt.
+
+**Six hundred and ninety-sixth decision, 30 December 2026.** [54O](OpticalStates/thirds.md) constructs the third-step cycle, proves where the equal-rank ansatz fails and tests a second use.
+
+**Simplicity check after 54O.** The vacant part must fit two different projections at once. Unequal dimensions can fit both.
+
+**Six hundred and ninety-seventh decision, 30 December 2026.** [54P](OpticalStates/levelcycle.md) constructs a simpler shift pattern and tests repeated coherent use separately from the energy balance.
+
+**Simplicity check after 54P.** Two allowed moves fix the stationary energy counts. Their amplitudes must also preserve both reference marginals.
+
+**Six hundred and ninety-eighth decision, 30 December 2026.** [54Q](OpticalStates/tetraflow.md) uses a familiar tetrahedron state to attain the minimum number of modes for this binary energy histogram and the minimum labels under stated rank assumptions.
+
+**Simplicity check after 54Q.** The absent cycles force scalar edge marginals. Both central moves use one known symmetric state.
+
+**Six hundred and ninety-ninth decision, 30 December 2026.** [54R](OpticalStates/numberprint.md) proves the retained-record obstruction for arbitrary normalizable share laws and computes optimal feedback for the calibrated codes.
+
+**Simplicity check after 54R.** Comparing the initial and restored energy laws suffices for the perfect-record obstruction. Exact imperfect recovery needs the internal quantum directions.
+
+**Seven hundredth decision, 30 December 2026.** [54S](OpticalStates/faintprint.md) reduces optimal corrections to a root-fidelity mean and checks the minimum directly against allowed energy-block decoders.
+
+**Simplicity check after 54S.** A single trial point on a sphere replaces a search over receiver operations for the specified test.
+
+**Seven hundred and first decision, 30 December 2026.** [54T](OpticalStates/portwitness.md) links local deposition to distinguishable arrivals without a communication objective and breaks the inference at high but imperfect return.
+
+**Simplicity check after 54T.** Conservation at the two extreme levels replaces a full receiver model in the exact limit.
+
+**Seven hundred and second decision, 30 December 2026.** [54U](OpticalStates/portprice.md) reduces all permitted choices of levels to one path and identifies a failure of the fixed-width result with an additional state.
+
+**Simplicity check after 54U.** A single path of nonnegative amplitudes suffices for the simple ladder even when the reader can choose any subset.
+
+**Seven hundred and third decision, 30 December 2026.** [54V](OpticalStates/levelmemory.md) removes the one-state restriction and recovers the precise geometric cost of level shifts and the observable cost of a finite shared memory.
+
+**Simplicity check after 54V.** Two sums of adjacent level overlaps replace optimization over unbounded memory. A complicated initial entangled preparation is still required.
+
+**Seven hundred and fourth decision, 30 December 2026.** [54W](OpticalStates/armexchange.md) derives the phase and timing law without specifying the internals of the reader and constructs inequivalent readers with identical scan data.
+
+**Simplicity check after 54W.** Ordinary two-site quantum dynamics reduces to a chord and two calibrated probabilities. A scan alone need not identify the device.
+
+**Seven hundred and fifth decision, 30 December 2026.** [54X](OpticalStates/thirdport.md) derives the one-parameter channel by pair cancellation on a triangle and explains why two sites behave differently.
+
+**Simplicity check after 54X.** One scalar predicts coherent, entangled and timing probes after a trusted pure-wave calibration. The geometric variance is an ordinary quantum result.
+
+**Seven hundred and sixth decision, 30 December 2026.** [54Y](OpticalStates/weakarm.md) removes the return and pure-output assumptions for the count total and exhibits failure of practical sensitivity at a faint third arm.
+
+**Simplicity check after 54Y.** A single reference second moment controls the full count-error operator under local operations. Relative phases still matter to other questions.
+
+**Seven hundred and seventh decision, 30 December 2026.** [54Z](OpticalStates/vacuumvote.md) deduces the entire report table with a quantitative error bound and separates it from preserving the coherent wave or transferring energy.
+
+**Simplicity check after 54Z.** One vacuum table and one reference count test replace a device model for these probabilities. Standard quantum preparation and probability remain inputs.
+
+**Seven hundred and eighth decision, 30 December 2026.** [55A](OpticalStates/blindtriple.md) replaces the assumed one-photon sector with a measurable lower bound under trusted single-mode splitting and hidden phase randomization.
+
+**Simplicity check after 55A.** Geometry of three random shares and binary responses replaces detailed detector calibration. The source mode and phase averaging now carry more assumptions.
+
+**Seven hundred and ninth decision, 30 December 2026.** [55B](OpticalStates/hiddenmodes.md) removes the single internal mode condition and proves a tail correction. An untested mode can still hide extra energy.
+
+**Simplicity check after 55B.** A passive average removes distinguishing information. Hidden control of every admitted mode takes the place of detailed detector calibration.
+
+**Seven hundred and tenth decision, 30 December 2026.** [55C](OpticalStates/manymeters.md) uses a uniform pair-probability comparison to keep the inference at lower efficiency and records how a coarse coincidence analysis loses sensitivity.
+
+**Simplicity check after 55C.** Counting pairs uses a higher equipment and calibration budget. Ordinary detector theory remains simpler with trusted sensors.
+
+**Seven hundred and eleventh decision, 30 December 2026.** [55D](OpticalStates/chosenpiece.md) drops equal particle sizes and obtains an operational choice rule even with a countable division. The smallest piece can control the entire lamp table.
+
+**Simplicity check after 55D.** A single marked piece explains the distribution of the lamps in this model. Distinguishable sums and independent allocation provide strong physical input.
+
+**Seven hundred and twelfth decision, 30 December 2026.** [55E](OpticalStates/shortmark.md) bounds the concentration of the action with imperfect lamps and identifies the exact zero-error boundary.
+
+**Simplicity check after 55E.** A quarter-turn explains the minimum once the local input geometry is calibrated. Ordinary quantum measurement already supplies that geometry.
+
+**Seven hundred and thirteenth decision, 30 December 2026.** [55F](OpticalStates/litshare.md) uses a spare to infer the amount at the reporting site without separate pure marks. The inference requires a uniformly assigned classical division and calibrated sensitivity.
+
+**Simplicity check after 55F.** One replacement argument covers quantum and classical meters. It identifies an informative measurement without deriving a physical scale.
+
+**Seven hundred and fourteenth decision, 30 December 2026.** [55G](OpticalStates/sparefringe.md) gives a necessary and sufficient interference test at perfect counts on one triple and a finite-error bound. Relabeling the controls preserves records and changes amounts.
+
+**Simplicity check after 55G.** The three complex numbers give an exact compatibility check using just a shared random label. Ordinary quantum interference supplies the formula.
+
+**Seven hundred and fifteenth decision, 30 December 2026.** [55H](OpticalStates/twosteps.md) gives a geometric selection principle for replaceable meters with known input fractions. It uses a different cost from the harmonic filling of a time history.
+
+**Simplicity check after 55H.** Two measured angles suffice for the minimum. The direct fringe test is stronger for rejection. The weighted cost still needs a physical reason.
+
+**Seven hundred and sixteenth decision, 30 December 2026.** [55I](OpticalStates/pinmeter.md) applies known point capacity to the proposed common surface. A single compressed phase turn fails to reduce the price.
+
+**Simplicity check after 55I.** The wave calculation stays useful. Applying its functional to a freely programmable meter loses control of tested values.
+
+**Seven hundred and seventeenth decision, 30 December 2026.** [55J](OpticalStates/equalsteps.md) recovers a common mathematical price under an additional composition rule. The price fixes the real interference fringe at its minimum and leaves the detector response open.
+
+**Simplicity check after 55J.** A harmonic surface now gives a short argument for a real overlap. Conventional projectors still explain both half-input responses with fewer physical assumptions.
+
+**Seven hundred and eighteenth decision, 30 December 2026.** [55K](OpticalStates/lateword.md) combines a spare-meter concentration test with a late phase game. A single coherent excitation gives an exact Fourier answer. Separate phase carriers defeat the sole-message premise.
+
+**Simplicity check after 55K.** The ordinary Fourier calculation is shorter. The geometric price quantifies how much untested sensitivity can change the result.
+
+**Seven hundred and nineteenth decision, 30 December 2026.** [55L](OpticalStates/threephases.md) derives exclusive response and its Fourier probabilities on the tested orbit. A second instrument sees one mark with a finite-error guarantee.
+
+**Simplicity check after 55L.** A short spectral argument and a binary transform replace a prior photon assumption for this instrument. Standard quantum mechanics remains the probability model.
+
+**Seven hundred and twentieth decision, 30 December 2026.** [55M](OpticalStates/oneorder.md) replaces the supplied one-unit total and positivity with a price and commuting settings. The price still needs calibration and a physical explanation.
+
+**Simplicity check after 55M.** A short inequality prices arbitrary real rates and yields the projected response on the tested source. It still presumes a quantum reader and a calibrated angular unit.
+
+**Seven hundred and twenty-first decision, 30 December 2026.** [55N](OpticalStates/allstates.md) extends the price result with a common limit on the operating space. Averaging the price over calibration outputs fails.
+
+**Simplicity check after 55N.** A seven-block dilation explains why calibration of the complete operating space matters. The uniform bound remains costly to establish.
+
+**Seven hundred and twenty-second decision, 30 December 2026.** [55O](OpticalStates/smallturns.md) replaces an absolute spectral budget with two measurable tests for repeatable commuting controls. Only a discrete response is certified.
+
+**Simplicity check after 55O.** Two observable probabilities replace a global frequency calibration on the sampled settings. The error allowance is large and a phase reference is needed.
+
+**Seven hundred and twenty-third decision, 30 December 2026.** [55P](OpticalStates/steporder.md) derives independent signed rotations on the generated subspace at zero error and a loose finite count bound.
+
+**Simplicity check after 55P.** No commutation premise remains. The price is reversible steps, a trusted reference and costly precision.
+
+**Seven hundred and twenty-fourth decision, 30 December 2026.** [55Q](OpticalStates/randomdial.md) uses independent times and an interference reference to prove a fixed-duration estimate with no spectral ceiling, and records why a finite dial fails.
+
+**Simplicity check after 55Q.** The clock law and a trusted orientation replace a frequency bound. The true times must cover a continuous interval.
+
+**Seven hundred and twenty-fifth decision, 30 December 2026.** [55R](OpticalStates/twogroups.md) replaces a generator and repeated steps by coherent access to full settings. A binary dial and a fixed starting point each defeat the stronger claim.
+
+**Simplicity check after 55R.** A single filter and a random split give a dimension-independent bound. Access to whole preparations replaces a model of individual controls.
+
+**Seven hundred and twenty-sixth decision, 30 December 2026.** [55S](OpticalStates/signeddisk.md) finds an induced complex structure on a single phase family and shows why moving every dial without pauses spoils the minimum.
+
+**Simplicity check after 55S.** Real vectors and a balance condition suffice on a fixed family. The chosen sweep ensemble and minimality remain assumptions.
+
+**Seven hundred and twenty-seventh decision, 30 December 2026.** [55T](OpticalStates/realcircles.md) derives a real isometry and squared group intensities at the exact minimum. A three-point comparison is more stable. Two phase planes still yield opposite physical readings.
+
+**Simplicity check after 55T.** One mean cost replaces an assumed linear device under strong balance and minimum hypotheses. A three-point comparison has a dimension-independent guarantee.
+
+**Seven hundred and twenty-eighth decision, 30 December 2026.** [55U](OpticalStates/flatports.md) reduces the invisible-circle question to normalized real phase retrieval. The mixer still supplies alignment.
+
+**Simplicity check after 55U.** A partition argument gives a sharp mask count. A finite fourth-moment check gives an error bound.
+
+**Seven hundred and twenty-ninth decision, 30 December 2026.** [55V](OpticalStates/invisibleturn.md) uses a finite sign argument to infer a common complex structure. An empty path can conceal disagreement and an untested analyzer need not preserve it.
+
+**Simplicity check after 55V.** The readouts determine alignment without a shared frame. Local pairs, quadratic powers and invisible great circles are supplied.
+
+**Seven hundred and thirtieth decision, 30 December 2026.** [55W](OpticalStates/onepartner.md) proves equivalence of universal ambiguity, absence of a simple spectral maximum and a common complex structure. An exceptional aligned input detects a reflected loop.
+
+**Simplicity check after 55W.** A single partner replaces a postulated circle. Independent two-component path powers and universal quantification do the work.
+
+**Seven hundred and thirty-first decision, 30 December 2026.** [55X](OpticalStates/twotimes.md) extends the inferred phase geometry through time. At the boundary an apparent reversal of every phase conceals a dark-to-bright change halfway through.
+
+**Simplicity check after 55X.** Two power lists replace direct phase tracking with exact universal ambiguity and a calibrated rate ceiling.
+
+**Seven hundred and thirty-second decision, 30 December 2026.** [55Y](OpticalStates/turntimes.md) uses continuity and disjoint translates of successful times to replace the sampling speed ceiling. A digital grid and a changing drive fail.
+
+**Simplicity check after 55Y.** A fixed turn can be checked with a time coverage argument. Refitting signs is costly and timing must be genuinely continuous.
+
+**Seven hundred and thirty-third decision, 31 December 2026.** [55Z](OpticalStates/leastpairs.md) finds the sharp dimension threshold and an aggregate peak-power deficit of at least one below it. The assumptions include real quadratic readings.
+
+**Simplicity check after 55Z.** The count of pairs follows from dimension economy, a different minimum from surface energy. Extra coordinates are allowed by the wave equation.
+
+**Seven hundred and thirty-fourth decision, 31 December 2026.** [56A](OpticalStates/oneanglelaw.md) derives quadratic event probabilities from a single type of preparation comparison, including a pointwise argument for bounded Borel responses.
+
+**Simplicity check after 56A.** One mixture rule can replace the power formula. It still assumes the existence of probabilities and access to arbitrary real preparations.
+
+**Seven hundred and thirty-fifth decision, 31 December 2026.** [56B](OpticalStates/beattime.md) bounds the observable cost of hiding phase by finite time averaging. The exact octave ceiling and shortest nulling interval follow from prior work.
+
+**Simplicity check after 56B.** Time averaging alone has a measurable cost. A complex intensity reader avoids that cost by supplying a symmetry within the instrument.
+
+**Seven hundred and thirty-sixth decision, 31 December 2026.** [56C](OpticalStates/blankphase.md) converts a phase-dependent change in routing into an amplifier gain requirement and a conventional quantum noise bound.
+
+**Simplicity check after 56C.** Canonical area plus energy balance explains equal treatment of two quadratures in a passive network. The count prediction adds a quantum vacuum and a calibrated action unit.
+
+**Seven hundred and thirty-seventh decision, 31 December 2026.** [56D](OpticalStates/seenblank.md) removes the full collection and Gaussian assumptions from a visible phase test by measuring four superpositions. Arbitrary deterministic quantum channels obey the bound and Gaussian channels attain it.
+
+**Simplicity check after 56D.** The unobserved exits can be dropped using the absolute strengths. This uses the ordinary quantum commutator and controlled superpositions. It explains no action scale.
+
+**Seven hundred and thirty-eighth decision, 31 December 2026.** [56E](OpticalStates/darkcarry.md) bounds transmission of the full vacuum and one-photon code, including possible hidden records, with a sharp joint example and a rare bright counterexample.
+
+**Simplicity check after 56E.** A single angle bound certifies an output channel after assuming the quantum code. It does not explain why that code occurs.
+
+**Seven hundred and thirty-ninth decision, 31 December 2026.** [56F](OpticalStates/onesignmode.md) replaces the unbounded output means with a one-bit test and a sharp gap to every higher pair in an ideal oscillator.
+
+**Simplicity check after 56F.** A one-bit decision replaces high dynamic range. The oscillator sign, continuous phase distribution and prepared two-state code remain inputs.
+
+**Seven hundred and fortieth decision, 31 December 2026.** [56G](OpticalStates/splitbit.md) uses a shared photon and two click bits to replace an ideal quadrature sign, and identifies a device with the perfect difference and zero fidelity at half efficiency.
+
+**Simplicity check after 56G.** No continuous phase scan is needed with an isolated bypass. The one-photon input and optical number rule are still supplied.
+
+**Seven hundred and forty-first decision, 31 December 2026.** [56H](OpticalStates/darkweight.md) eliminates the artificial threshold by a weighted click test. The optimal penalty follows from a two-dimensional block and a bound on every higher sector.
+
+**Simplicity check after 56H.** The same apparatus needs no efficiency cutoff after a change in scoring. It still assumes independent photon response.
+
+**Seven hundred and forty-second decision, 31 December 2026.** [56I](OpticalStates/freeclick.md) removes the loss law at all higher occupations with an exact zero-dark theorem and a finite-error certificate for efficiencies of at least 80%.
+
+**Simplicity check after 56I.** The zero-dark proof uses one root of a linear function. Robustness costs a large penalty or further assumptions.
+
+**Seven hundred and forty-third decision, 31 December 2026.** [56J](OpticalStates/threereaders.md) certifies an input number within the quantum model using three matched readers and a triangular counting argument. Three photons attain the sharp wrong-source bound.
+
+**Simplicity check after 56J.** Uniform geometry replaces detailed calibration with symmetry and independence. The same counting argument works for independent classical particles.
+
+**Seven hundred and forty-fourth decision, 31 December 2026.** [56K](OpticalStates/continuousports.md) proves the continuous optimum under identical independent local responses and exhibits a finite menu that defeats it.
+
+**Simplicity check after 56K.** For the wave comparison alone an equal split is simpler. The random triangle also tests number mixtures.
+
+**Seven hundred and forty-fifth decision, 31 December 2026.** [56L](OpticalStates/onecurve.md) proves the sharp small-error source coefficient and two joint channel bounds without supplying the reader calibration.
+
+**Simplicity check after 56L.** Three averages under one stable response replace two external calibrations. The quantum number structure and a protected phase reference remain.
+
+**Seven hundred and forty-sixth decision, 31 December 2026.** [56M](OpticalStates/fixedthree.md) proves a stronger fixed-split source bound and gives a bright-pulse failure for arbitrarily small imbalance.
+
+**Simplicity check after 56M.** A fixed equal split shortens the optical experiment. The proof uses conventional occupation statistics, a finite integer check and normal approximation.
+
+**Seven hundred and forty-seventh decision, 31 December 2026.** [56N](OpticalStates/realbalance.md) establishes an imbalance bound and an alternative based on overlapping random transmissions while exposing the failure of a finite menu.
+
+**Simplicity check after 56N.** Use an existing mean-energy bound where available. Otherwise one extra measured rate can protect the joint test under a specified monitor response.
+
+**Seven hundred and forty-eighth decision, 31 December 2026.** [56O](OpticalStates/phasebridge.md) classifies the circle laws from one spacing and separates conditional averages, fluctuation scale and full distributions.
+
+**Simplicity check after 56O.** One midpoint identity determines the phase law only after the state space, Markov property and symmetries are specified.
+
+**Seven hundred and forty-ninth decision, 31 December 2026.** [56P](OpticalStates/localblank.md) derives the covariance and Gaussian law from two conditional tests along shrinking spacings, and identifies the independent calibration left in each block.
+
+**Simplicity check after 56P.** A direct conditional moment argument removes the Markov and diffusion premises. It needs continuous paths and joint information beyond a single mode.
+
+**Seven hundred and fiftieth decision, 31 December 2026.** [56Q](OpticalStates/sheetstrength.md) recovers the minimum-action covariance up to one constant and exhibits the continuum contact ambiguity without a sharp gate.
+
+**Simplicity check after 56Q.** One fluctuation calibration now suffices for the symmetric current covariance. Continuity and conditional tests have replaced prior equal-law assumptions.
+
+**Seven hundred and fifty-first decision, 31 December 2026.** [56R](OpticalStates/extralight.md) connects the known detector Wigner threshold to harmonic conditioning and derives the minimum excess for linear changes of the mean.
+
+**Simplicity check after 56R.** An ordinary positive readout of the harmonic sheet fails. A nonminimal linear imprint costs forty times the two-sided minimum in the worked full-curve comparison.
+
+**Seven hundred and fifty-second decision, 31 December 2026.** [56S](OpticalStates/writtenpower.md) derives the optimal nonlinear shift at unlimited dimension and a separate finite-dimensional test, then rejects this encoding as an explanation.
+
+**Simplicity check after 56S.** A single nonlinear coordinate can be cheaper than linear writing. The curve supplied to the writer has simply moved the detector assumption upstream.
+
+**Seven hundred and fifty-third decision, 31 December 2026.** [56T](OpticalStates/lateefficiency.md) classifies common scalar encodings and shows how a finite efficiency menu can evade the full-interval bound.
+
+**Simplicity check after 56T.** One common number works for an interval at a higher cost, yet the assumed response probabilities still enter the reader.
+
+**Seven hundred and fifty-fourth decision, 31 December 2026.** [56U](OpticalStates/counttail.md) gives the exact finite display limit by binary experiment comparison and a diverging separation for unlimited counts.
+
+**Simplicity check after 56U.** Normal testing gives a sharp comparison. Direct Poisson emission still uses fewer assumptions for counts.
+
+**Seven hundred and fifty-fifth decision, 31 December 2026.** [56V](OpticalStates/radialnoise.md) finds the sharp cost and unique radial probabilities by combining the Gaussian scale test with known count identities.
+
+**Simplicity check after 56V.** The optimal radial law follows from a single threshold. Its preparation and randomized count rule still assume more than ordinary coherent counting.
+
+**Seven hundred and fifty-sixth decision, 31 December 2026.** [56W](OpticalStates/manymarks.md) bounds even the mean response with a Poisson blank and gives an asymptotically sharp construction with no peak bound.
+
+**Simplicity check after 56W.** Any fixed budget per input action eventually fails. The matching construction computes the desired cumulative probabilities at the source.
+
+**Seven hundred and fifty-seventh decision, 31 December 2026.** [56X](OpticalStates/lastnoise.md) derives the exact binary cost from entropy control and Gaussian noise stability, including its square-root increase at small final variance.
+
+**Simplicity check after 56X.** One line on a screen is enough for the best event reader. Its controller still needs to know the intended probabilities.
+
+**Seven hundred and fifty-eighth decision, 31 December 2026.** [56Y](OpticalStates/allthresholds.md) combines Gaussian rearrangement with experiment comparison to optimize all thresholds jointly, including the limit of increasing display caps.
+
+**Simplicity check after 56Y.** Multiple thresholds need one joint calculation. The best apparatus for two specified preparations uses only a scalar axis, but may require random reporting.
+
+**Seven hundred and fifty-ninth decision, 31 December 2026.** [56Z](OpticalStates/brightlimit.md) shows how the high-brightness cost depends on count resolution and why exponentially rare misses are a poor test.
+
+**Simplicity check after 56Z.** Extra brightness can conceal the very effect being tested. Keep the weak-pulse comparison and challenge the freedom of the writer.
+
+**Seven hundred and sixtieth decision, 31 December 2026.** [57A](OpticalStates/copyblank.md) uses two independent copies and a sharp quadratic bound to price a change in count rate, with a variance-preserving counterexample beyond the additive model.
+
+**Simplicity check after 57A.** A second copy exposes fluctuations that one detector cannot identify. The bound needs independently calibrated mean, coverage and preparation.
+
+**Seven hundred and sixty-first decision, 31 December 2026.** [57B](OpticalStates/averagepulse.md) uses a known purification circuit and a two-sided curvature bound to remove the additive-noise assumption in a finite test.
+
+**Simplicity check after 57B.** One passive average works for any pulse law of known mean and trace. It still needs full coverage of the recording variables.
+
+**Seven hundred and sixty-second decision, 31 December 2026.** [57C](OpticalStates/oneattenuator.md) uses a physical blank calibration and a finite noncentral chi-square bound to remove the repeated-source requirement.
+
+**Simplicity check after 57C.** An on/off detector and one splitter suffice. The calculation still assumes which variables are carried by the splitter.
+
+**Seven hundred and sixty-third decision, 31 December 2026.** [57D](OpticalStates/movecost.md) bounds all positive readers for arbitrary blank and pulse input laws and identifies the sharp envelope over those laws.
+
+**Simplicity check after 57D.** No need to count modes or hide the phase. A complete transport budget remains a strong assumption that visible light alone cannot verify.
+
+**Seven hundred and sixty-fourth decision, 31 December 2026.** [57E](OpticalStates/twonulls.md) applies the binary experiment join to two cancellation choices and gives a sharp four-rate check with unequal errors.
+
+**Simplicity check after 57E.** Four rates suffice. The distance limit on the intermediate classical record is an extra premise.
+
+**Seven hundred and sixty-fifth decision, 31 December 2026.** [57F](OpticalStates/nearzeros.md) bounds the separation of arbitrary classical records from finitely many late settings, takes a rigorous limit and constructs an attaining interval family to leading order.
+
+**Simplicity check after 57F.** The interval fits every real displaced vacuum test. Both the ordinary wave overlap and any fixed finite metric scale fail on a classical record with exact zeros.
+
+**Seven hundred and sixty-sixth decision, 31 December 2026.** [57G](OpticalStates/softinterval.md) separates a background in the recording law from a forced electronic click and bounds the best possible smooth cost for all real displacement settings.
+
+**Simplicity check after 57G.** The same coverage follows by multiplying two survival probabilities. The endpoint distribution is chosen to reproduce the law.
+
+**Seven hundred and sixty-seventh decision, 31 December 2026.** [57H](OpticalStates/spherepair.md) extends the known equal-prior calculation to the weighted testing curve and computes the simultaneous pairwise affinity optimum.
+
+**Simplicity check after 57H.** The optimal decision at every prior is another great circle. A weighted pair calculation replaces an optimization over all possible records.
+
+**Seven hundred and sixty-eighth decision, 31 December 2026.** [57I](OpticalStates/sixtrine.md) uses three pair differences and their opposites to show that even fully randomized readers of the hemisphere cannot exceed the known projective-mixture visibility of 86.6% for the trine.
+
+**Simplicity check after 57I.** Each possible hidden point has two jointly best labels. Their known binary mixture reaches the maximum.
+
+**Seven hundred and sixty-ninth decision, 31 December 2026.** [57J](OpticalStates/threecircles.md) classifies the three-output analyzers of a cosine record by a disk intersection and proves equivalence to mixtures of projective binary tests.
+
+**Simplicity check after 57J.** A common point gives the random mixture and a missing intersection gives a separating experiment.
+
+**Seven hundred and seventieth decision, 31 December 2026.** [57K](OpticalStates/fourcorners.md) disproves extension of the three-output equivalence and bounds every reader of the cosine record from just twelve edge preparations.
+
+**Simplicity check after 57K.** The size of the gap comes from the mean width of the octahedron formed by adding pairs of vertices.
+
+**Seven hundred and seventy-first decision, 31 December 2026.** [57L](OpticalStates/shadowmedian.md) reduces all analyzers to a weighted four-site geometry and separately proves the planar threshold. A search of 120,000 configurations finds no smaller ratio than the trine after refinement.
+
+**Simplicity check after 57L.** Taking a median in every shadow has a precise operational meaning as a constraint on classical readers.
+
+**Seven hundred and seventy-second decision, 31 December 2026.** [57M](OpticalStates/fourforces.md) proves the universal threshold by perturbing weights on a fixed tetrahedron and projecting the four balanced directions from each pole.
+
+**Simplicity check after 57M.** The bottleneck is already visible with three lamps. An extremal four-point configuration would project to a triangle whose corners lie outside a disk while its sides enter it.
+
+**Seven hundred and seventy-third decision, 31 December 2026.** [57N](OpticalStates/tworules.md) gives a shorter support proof using four directions, handles the boundary by trine decomposition and saves explicit numerical recipes for four analyzers.
+
+**Simplicity check after 57N.** The reader compares two or four labels. The stored direction remains continuous and the preparation law is imposed.
+
+**Seven hundred and seventy-fourth decision, 31 December 2026.** [57O](OpticalStates/extrarecord.md) combines posterior stability with a randomized patch comparison to remove the assumption of a particular record law.
+
+**Simplicity check after 57O.** Rotating the preparations over six disjoint patches connects a finite lamp score with average information.
+
+**Seven hundred and seventy-fifth decision, 31 December 2026.** [57P](OpticalStates/blurredglobe.md) proves strict excess by compactness for noisy binary data, without resolving its size.
+
+**Simplicity check after 57P.** The most economical noisy record still reduces to a point on a sphere.
+
+**Seven hundred and seventy-sixth decision, 31 December 2026.** [57Q](OpticalStates/twomoments.md) bounds the excess with two random-setting averages and rejects this design for the bench under the stated conservative budget.
+
+**Simplicity check after 57Q.** A quadratic angular penalty replaces inversion of every even harmonic. Rotations and severe calibration demands remain.
+
+**Seven hundred and seventy-seventh decision, 31 December 2026.** [57R](OpticalStates/oneturnmatrix.md) proves a sharp channel bound without a quantum input, then identifies the additional filled-level assumption behind whole electron records.
+
+**Simplicity check after 57R.** A singular point of the filling finds one active row. No Hilbert space of particles is needed for the row bound.
+
+**Seven hundred and seventy-eighth decision, 31 December 2026.** [57S](OpticalStates/twoturnmatrix.md) relates the mean of three electron split probabilities to two clock integrals and the signed mean matrix. A ripple breaks the identity.
+
+**Simplicity check after 57S.** The geometric formula saves reconstructing two overlapping pulses when only the clock integrals are known.
+
+**Seven hundred and seventy-ninth decision, 31 December 2026.** [57T](OpticalStates/turntail.md) refutes the two-clock extrapolation at bounded energy and gives an error bar for a prediction made with the known harmonic formula for net charge noise.
+
+**Simplicity check after 57T.** Two uses of harmonic filling bound a measured probability without fitting a pulse. The finite time mesh can miss both costs.
+
+**Seven hundred and eightieth decision, 31 December 2026.** [57U](OpticalStates/onecalibration.md) derives occupation probabilities from consistent receipt distributions after a single mixed-ray calibration and gives a three-mode fractional counterexample.
+
+**Simplicity check after 57U.** Two uses of ordinary Gleason and conditioning replace a full counting postulate. The calibrated full subspace and all-basis access are substantial premises.
+
+**Seven hundred and eighty-first decision, 31 December 2026.** [57V](OpticalStates/tagcollision.md) proves the tagged product law without assuming statistical independence. It excludes unequal, exactly readable amounts only in sectors with exclusion and the other stated assumptions.
+
+**Simplicity check after 57V.** One output record can reveal both identities when amounts are resolved. Ordinary multiplication is shorter for the known independent model.
+
+**Seven hundred and eighty-second decision, 31 December 2026.** [57W](OpticalStates/finitecollision.md) gives an explicit five-setting inequality on tag probabilities, plus an alignment-only construction. Removing any of the five calibrated settings allowed collision-free couplings numerically.
+
+**Simplicity check after 57W.** A known orthogonality construction on conditional tag events yields a short measured inequality.
+
+**Seven hundred and eighty-third decision, 31 December 2026.** [57X](OpticalStates/commonheight.md) infers equal full readings from a maximal single-output fluctuation under exact assumptions. A dim all-or-nothing output alone fails. Global scale remains free.
+
+**Simplicity check after 57X.** One observed spread replaces a list of assumed equal amounts, at the price of exact consistency and a known space of steady modes.
+
+**Seven hundred and eighty-fourth decision, 31 December 2026.** [57Y](OpticalStates/unsteady.md) bounds the error from imperfectly steady full modes by comparing two tilted pairs. Correcting one split for input noise alone still permits unequal means.
+
+**Simplicity check after 57Y.** A single bound on aligned noise suffices for the mathematics. It is hard to justify from a few calibrations, and the bound is loose.
+
+**Seven hundred and eighty-fifth decision, 31 December 2026.** [57Z](OpticalStates/noiseshape.md) recovers the standard polarization variance shape from consistent continuous readings via a bilinear extension. A complete histogram at one four-port setting can be misleading.
+
+**Simplicity check after 57Z.** Three ordinary means are simpler for the amounts. Previously a uniform noise ceiling was supplied. Three variances now bound it, provided the universal consistency assumptions hold.
+
+**Seven hundred and eighty-sixth decision, 31 December 2026.** [58A](OpticalStates/wholeframe.md) derives all two-mode occupation probabilities from the support of one calibration with a spare blank. A continuous error score controls intermediate readings at unseen settings.
+
+**Simplicity check after 58A.** One perfect support test replaces a family of assumed aligned calibrations. The conventional two-particle argument is shorter and takes the particle model as input.
+
+**Seven hundred and eighty-seventh decision, 31 December 2026.** [58B](OpticalStates/fouronly.md) derives a two-setting test and a sufficient smoothness condition. A limited family reproduces the initial pattern with a cusp but lacks the all-bases extension needed for a counterexample.
+
+**Simplicity check after 58B.** A measurable extra turn replaces a spare mode. A smooth expectation also suffices but is an added premise.
+
+**Seven hundred and eighty-eighth decision, 31 December 2026.** [58C](OpticalStates/delaycusp.md) shows why a single finite disk cost fails and gives a conditional logarithmic energy requirement for a time-delay control pulse. A classical threshold defeats the sensitivity bound.
+
+**Simplicity check after 58C.** The same surface norm measures a pulse difference and integrates to energy over translations. The conversion to detector probabilities is still extra.
+
+**Seven hundred and eighty-ninth decision, 31 December 2026.** [58D](OpticalStates/noisyangle.md) separates darkness forced by common support from the ability to reproduce changing pair rates. Missing harmonics can restore positivity of an inverse, but the six allowed outputs were programmed.
+
+**Simplicity check after 58D.** A simple threshold explains how a sharp onset can arise. A corrected angle reader is more elaborate than the determinant calculation and supplies no explanation for the two counts.
+
+**Seven hundred and ninetieth decision, 31 December 2026.** [58E](OpticalStates/sameinstant.md) rules out a fixed linear tetrahedral wave sorter as a source of binary integrated readings and separates instantaneous from integrated exchange.
+
+**Simplicity check after 58E.** One intensity identity excludes every incoming history within the calibrated model. Ordinary interference already explains the exchange curves.
+
+**Seven hundred and ninety-first decision, 31 December 2026.** [58F](OpticalStates/returnmodes.md) constructs an exact classical imitation under trace calibration and bounds its frequency by a measured optical return with sharp constants.
+
+**Simplicity check after 58F.** One return score replaces a full inventory of hidden modes. It costs coherent access to the inverse optics and the same source statistics.
+
+**Seven hundred and ninety-second decision, 31 December 2026.** [58G](OpticalStates/sixdelays.md) reduces the prescribed pairs to the known orthogonal clock under a port cap and exhibits a cheaper uncapped device.
+
+**Simplicity check after 58G.** The Fourier clock is a simpler way to count the needed distinguishable wave shapes. A timed sorter and the choice of delay remain inputs.
+
+**Seven hundred and ninety-third decision, 31 December 2026.** [58H](OpticalStates/betweenticks.md) predicts the whole pulse scan at equality and bounds the frequency of visible splits despite timing and calibration errors.
+
+**Simplicity check after 58H.** A finite Fourier sum predicts a complete held-out curve but does not supply the discrete times or a physical clock.
+
+**Seven hundred and ninety-fourth decision, 31 December 2026.** [58I](OpticalStates/fairplane.md) derives squared-volume probabilities from conditional power preservation for a sequentially updated plane and identifies an equivalent ordinary occupation probe.
+
+**Simplicity check after 58I.** A one-row rule controls all subsets, but a controlled plane, active normalization and biased random signs carry the measurement assumptions.
+
+**Seven hundred and ninety-fifth decision, 31 December 2026.** [58J](OpticalStates/gainlaw.md) identifies which classical calibration assumptions already encode the ordinary diagonal measurement and how ignoring a label can hide their failure.
+
+**Simplicity check after 58J.** The area rule is compact. Assuming mixture equivalence of reports still supplies essential information about the probability law.
+
+**Seven hundred and ninety-sixth decision, 31 December 2026.** [58K](OpticalStates/quietneighbor.md) replaces two local calibration premises by temporal nondisturbance over an explicit plane family and tests an uninformative coin that evades the conclusion.
+
+**Simplicity check after 58K.** One operational comparison now determines the compatible probability law within a fixed gain model. Its global normalization and random outcomes remain assumptions.
+
+**Seven hundred and ninety-seventh decision, 31 December 2026.** [58L](OpticalStates/faintport.md) derives the diagonal monitoring law for a single normalized wave from the undisturbed second report and exhibits two exact limits of that derivation.
+
+**Simplicity check after 58L.** One local comparison forces squared probabilities within the model. Continuous gains still require random reports, a common wave normalization and an action scale.
+
+**Next assignment, 58M.** Screen the causal meaning of normalization. Send an early component past a recorder before choosing the later share exposed to a gain operation. Compare physical rescaling of the entire light history with a conditional description of an unchanged past. Test full unconditional early statistics, timing and joint records against ordinary quantum measurement.
 
 ## Define what light could minimize
 
@@ -3938,6 +5320,524 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[48L · Three settings that expose a hidden pair](OpticalStates/pairalarm.md)** At one observed output a choice among three phases raises the worst pair alarm from .09% to 13.45% for eight slots and one internal state.
 
 **[48M · How three photons can evade three tests](OpticalStates/manyalarm.md)** Four settings expose a third photon with probability at least 3.125% at any length. No common-phase choice raises that uniform floor.
+
+**[48N · Changing the phase inside a pulse](OpticalStates/slotphase.md)** Three photons can hide less easily when different pieces of the pulse see independent phases. The guarantee reaches 12.5% for a single internal state and 6.25% with unrestricted labels.
+
+**[48O · When a delayed pair looks like one photon](OpticalStates/onein.md)** Two sources give identical total counts at one exit for every phase and attenuation. The input single probabilities differ by 40 percentage points.
+
+**[48P · One bit of timing separates the two sources](OpticalStates/paritytime.md)** Every input time has an odd exit and an even one. Two sign switches make opposite-group coincidences count incoming pairs irrespective of their hidden labels.
+
+**[48Q · Where the fourth photon hides](OpticalStates/parityfour.md)** Three photons allow recovery. With four and one shared internal state, arbitrarily many phase scans can miss a 21.82 percentage point difference in single probability.
+
+**[48R · A complete clock at one exit can be fooled](OpticalStates/fullclock.md)** With two unobserved polarizations different incoming number laws match every one-exit arrival probability. Recording both exits on the same launch separates them.
+
+**[48S · The faintest wave sets the price](OpticalStates/darkmode.md)** The weakest direction gives an exact worst-case experiment. Uniform attenuation leaves the two test sources much too close at the stated precision.
+
+**[48T · When the smoothest wave reveals a hidden difference](OpticalStates/shortmix.md)** For the specified preparations a sixty-degree shift suffices. A matched half sine maximizes the difference for one projected mode.
+
+**[48U · When the smoothest shape fails](OpticalStates/missingterm.md)** An isolated central input corrects a missing number coefficient. A prepared counterexample defeats the entire smooth-mode histogram.
+
+**[48V · Two meanings of a fading fringe](OpticalStates/visibility.md)** With unknown hidden labels and strictly positive marker overlaps, a single timing bit cuts the leading number of distinct overlap settings in half.
+
+**[48W · A little timing protects a fragile inference](OpticalStates/viscost.md)** A narrow control range amplifies errors. One timing bit reduces the exponent from the number of pairs to the number of groups of four.
+
+**[48X · Without a brightness ceiling](OpticalStates/nocap.md)** An open range of nonzero visibility suffices for arbitrarily good approximations. A three-setting count score bounds the bias for every brightness.
+
+**[48Y · What a list of angles explains](OpticalStates/phasecards.md)** Every integrated count can agree with a correlated list of angles. Timed events expose an independent-routing limit.
+
+**[48Z · Four arrows can describe a pair](OpticalStates/twoangles.md)** At overlap .65 every pair can be fitted, but a mixture-preserving assignment including all single photons fails.
+
+**[49A · Five ways to reach the same center](OpticalStates/sixways.md)** With six source phases the same mixed light has five recipes. Allowing two kinds of hidden differences changes the arrow model’s limit.
+
+**[49B · A third reader changes the explanation](OpticalStates/thirdreader.md)** A single input cannot reveal the mixture recipe. A freely copied hidden arrow would reveal it. A new preparation using the source label is a different experiment.
+
+**[49C · The price of keeping every pair simple](OpticalStates/phaseprice.md)** Three receivers can keep 62.5% contrast with every pair separable. Their triple correlation can still defeat the arrow rule.
+
+**[49D · The shortest wave and the phase we can share](OpticalStates/wholephase.md)** The smoothest pulse and a limit on distributing a phase share an exact half-sine calculation. Seven receivers can keep 53.21% contrast under a joint arrow description.
+
+**[49E · One dial, three signs and a quarter turn](OpticalStates/twodials.md)** Two common settings expose a failure even though every pair has a separate explanation. Rotating both settings by 45° hides the failure.
+
+**[49F · A zero on the dial and a finite list](OpticalStates/localdial.md)** One dark combination excludes a finite shared list in the continuum. An explicit 18-row list explains 216 probabilities on the grid.
+
+**[49G · A smooth fringe from local switches](OpticalStates/switches.md)** At two percent replacement noise a shared list of 82 rows and private switches predicts the entire equatorial experiment. The projected-arrow picture still fails.
+
+**[49H · Two parts in a million](OpticalStates/neardark.md)** Putting more directions near a dark setting permits an exact local fit over all angles at 99.9998% visibility.
+
+**[49I · How far can one turn move the odds?](OpticalStates/dialrate.md)** Randomized reversals recover a disk bound on each local reader. The required three-site correlations cannot be reached by unit-speed readers.
+
+**[49J · What a very small turn reveals](OpticalStates/darkturn.md)** A small change from a dark setting can force very sharp conditional responses even when the observable probability is smooth.
+
+**[49K · One preparation at every magnification](OpticalStates/manyturns.md)** The necessary root sensitivity grows with the number of tested scales. A matching list breaks on unequal angles.
+
+**[49L · How an infinite list can cost little on average](OpticalStates/darkpatch.md)** A countable law with finite average information reproduces every sign near the noiseless zero for two independent dials and a fixed third.
+
+**[49M · Three moving dials and seven instructions](OpticalStates/darkcube.md)** A shared list can match the complete ideal distribution even with all dials varying within a small cube. The proof keeps all lower moments fixed while changing the triple rate.
+
+**[49N · One list for three separated regions](OpticalStates/threeregions.md)** A common source can cover three separated neighborhoods at each of three readers. It compensates all six dark combinations without knowledge of the actual settings.
+
+**[49O · Three roots locate every dark setting](OpticalStates/darkroots.md)** Up to sign flips and permutations the only missing outcome occurs at the source angle and its two 60-degree offsets. No additional polar zeros exist.
+
+**[49P · Fixing impossible probabilities still leaves a problem](OpticalStates/tangentbox.md)** The six-degree construction needs at least 2.04% dilution for the restricted auxiliary sign law. This is a limit of a calculation method.
+
+**[49Q · Allowing extra sign changes](OpticalStates/extrasigns.md)** The modified table is feasible without the single-switch hypothesis. Rare instructions with multiple changes remove the previous obstruction.
+
+**[49R · Reusing a corrected endpoint](OpticalStates/realends.md)** A local correction within each arc suffices if its positive product weights fit. The reserved law and the interpolation are verified separately.
+
+**[49S · Two marks on a ruler](OpticalStates/cutprice.md)** A positive product expansion costs .001882. The original reserve falls short. An outside-answer variant is promising.
+
+**[49T · Three complete circles](OpticalStates/allangles.md)** One countable local law reproduces the full equatorial table exactly. A finite alphabet is impossible. The conclusion concerns one known input.
+
+**[49U · A record made too early](OpticalStates/sixrays.md)** An earlier measurement followed only by classical processing cannot reproduce the rotated six-direction records for one unknown qubit.
+
+**[49V · Agreement as well as sign](OpticalStates/unanimous.md)** Use the rate of unanimous answers and their direction. Two perpendicular settings give a larger ideal score gap than the two hexagons.
+
+**[49W · Split votes still matter](OpticalStates/splitvote.md)** At .903 visibility one early measurement can reproduce the agreement record. No such measurement reproduces all eight signs.
+
+**[49X · Partial registrations](OpticalStates/partialsigns.md)** Incomplete launches can decide whether a common classical record works. At .90 efficiency the strongest change comes from keeping two matching signs.
+
+**[49Y · A score for all launches](OpticalStates/fivescores.md)** A single bounded statistic uses partial and complete records. At .80 registration it gives .02682 excess over an early classical record.
+
+**[49Z · The exact boundary for all 27 records](OpticalStates/onebound.md)** For this channel compatibility is equivalent to one scalar inequality. It fails as a sufficient condition for arbitrary reliability levels.
+
+**[50A · Seven launches in eight](OpticalStates/qubitshare.md)** For two late choices, a coin and a guess achieve the exact minimum fraction retaining a qubit. This is an implementation cost.
+
+**[50B · The failure of blind discarding](OpticalStates/allcuts.md)** A sharp bound for the rotating hexagon survives as a lower bound. The easiest construction fails for independent choices.
+
+**[50C · One qubit or one of three arrows](OpticalStates/trinecut.md)** For all three angle choices, a trine message suffices on the launches that do not carry a qubit. The geometric proof is uniform.
+
+**[50D · Why the third arrow matters](OpticalStates/bitcut.md)** A binary record falls short by at least one launch in 256 at a test setting. Free shared randomness changes the accounting.
+
+**[50E · The price of separated readers](OpticalStates/separatecut.md)** Under the ideal assumptions, separated readers rule out every positive classical share. One decoder can achieve 1/16.
+
+**[50F · A finite test with two triangles](OpticalStates/turncut.md)** Six local dial angles suffice for a gap even with nonzero dark rates. Small calibration errors matter.
+
+**[50G · Count rare patterns](OpticalStates/triadtrial.md)** The registered comparison has high ideal power but misses and independent calibration are expensive.
+
+**[50H · Mixing marked points](OpticalStates/phasepolygon.md)** The gap survives with affine record laws on a polygon. A classical surface that remembers the recipe evades it.
+
+**[50I · A probability cannot pass through zero](OpticalStates/trineforce.md)** A triangle and a zero slope fix the previously unknown three-way correlation. Nonlinear joint responses evade uniqueness.
+
+**[50J · What averages hide](OpticalStates/freecurves.md)** A zero mean bias leaves two directional parameters. A worst-direction optimum fixes the complete planar table.
+
+**[50K · Where positive geometry forces quantum amplitudes](OpticalStates/trineface.md)** Two choices of the dials force a positive sum of squared amplitudes for every table that reaches the triangle ceiling.
+
+**[50L · A place where geometry predicts too much](OpticalStates/zeropair.md)** A short, everywhere positive formula beats a quantum bound. This is a counterexample to equivalence of two model classes.
+
+**[50M · One input already fails](OpticalStates/statecut.md)** Four arrangements rule out the planar counterexample even before a channel is required. Each two-reader slice separately passes.
+
+**[50N · What a rotating experiment needs](OpticalStates/phasecompletion.md)** Individual completions restore both quantum scores. A rotation-covariant table is recovered in full.
+
+**[50O · Two recipes for one point](OpticalStates/oneslot.md)** Every input has a valid state. Two diameters force incompatible hidden correlations at the center.
+
+**[50P · The crossing rule](OpticalStates/crossing.md)** Two chords meet at the same mixture. Their possible hidden correlations must agree there. Checking every crossing is sufficient in the two-reader model.
+
+**[50Q · Testing the invisible correlation](OpticalStates/crossingtrial.md)** A score from two visible axes challenges the geometric counterexample. Calibration dominates the example trial budget.
+
+**[50R · One harmonic, two readers](OpticalStates/maskwave.md)** Identical minimum distances and individual readings allow two joint laws on opposite sides of the qubit bound.
+
+**[50S · Two questions for one pulse](OpticalStates/pulsebits.md)** Above 0.753859 mean received photons the optimal late receiver matches early binary accuracy for the four specified phases.
+
+**[50T · A square with signed area](OpticalStates/areacost.md)** Two coherent families preserve the whole real metric plane. At 0.1 mean photons a displaced two-path receiver beats the one-path quantum limit by 2.94 percentage points.
+
+**[50U · A conditional laboratory test](OpticalStates/areatest.md)** A 40,000-launch design needs at least 29,254 correct signs. One sufficient source calibration costs over seven million additional launches.
+
+**[50V · A finite optical clock](OpticalStates/paidref.md)** At any finite positive signal and reference power a nonzero phase area costs accuracy. With equal budgets exactly the one-photon sector causes the loss.
+
+**[50W · Four lamps and a paid reference](OpticalStates/fourlamps.md)** Half the budget belongs in the reference. A passive four-port mixer reaches the best balanced score. Exact success at mean one requires a definite photon count under the common-vacuum assumptions.
+
+**[50X · A minimum over sign tables](OpticalStates/signspace.md)** The exact one-photon error is a quarter of the squared Bures distance from the weighted mode Gram matrix to the weighted sign correlation polytope.
+
+**[50Y · A receiver for the entire sphere](OpticalStates/allaxes.md)** A randomized passive basis achieves the sharp worst-direction score. A real plane gives 95.02% and a single arbitrary optical phase gives 81.83%.
+
+**[50Z · Counting dark directions](OpticalStates/howmany.md)** One photon per two distinct real lines or per one phase line is necessary and sufficient with unrestricted measurements. A fixed passive mixer can fail at every finite count.
+
+**[51A · A hexagon with a sharp threshold](OpticalStates/tilted.md)** With three equally spaced axes the exact two-photon imbalance limit is 0.67178876. Zero counting misses the loss of available angular weight.
+
+**[51B · Balance at the last available zero](OpticalStates/edgezero.md)** For twice as many distinct lines as photons, only equal phase shares permit zero error. The optimal error grows quadratically near balance for each fixed list.
+
+**[51C · The positive half of a cosine](OpticalStates/halfwave.md)** A two-sided angular wave gives perfect continuum sign decisions at finite mean order. One-sided shifts and a fully phase-averaged finite-photon apparatus cannot do so.
+
+**[51D · The price of one dark semicircle](OpticalStates/halfprice.md)** The ideal minimum equals the first mixed Steklov–Dirichlet eigenvalue of a disk with one dark semicircle. Its certified value lies between 0.657942328098 and 0.657942328262.
+
+**[51E · An entire curve from one boundary problem](OpticalStates/softprice.md)** One harmonic energy with a cost for the wrong half recovers the full external-clock optimum. With a fully counted clock the best low-budget advantage instead grows linearly with mean photons.
+
+**[51F · Paying for the whole pulse](OpticalStates/paidcurve.md)** Mix adjacent counts. Through two mean photons the proof is independent. Above two, optimality over arbitrary decision sets uses a preliminary circle theorem.
+
+**[51G · What a good score implies about counts](OpticalStates/countback.md)** A clipped monitor and the delayed score can force substantial single-photon probability. A clean number-resolving monitor can also estimate it directly.
+
+**[51H · One monitor and a late question](OpticalStates/oneblink.md)** A 20% click rate fits pure singles or a vacuum and double mixture. A delayed phase score can separate them under a calibrated one-pass encoding.
+
+**[51I · Four lamps on a circle](OpticalStates/raydial.md)** A perfect late record costs at least one unit of mean squared projective speed. Four programmed ports attain it. Classical square-root probabilities obey the same bound.
+
+**[51J · The hexagon of opposite inputs](OpticalStates/hexloop.md)** Perfect three-record discrimination costs at least 9/8 in mean squared projective speed. Winding persists under background contamination even as the cost tends to zero.
+
+**[51K · What a small error still forces](OpticalStates/softloop.md)** A quantitative overlap bound survives leakage. A sufficient mean error below 2.37 parts per million forces a higher speed than the perfect four-output minimum.
+
+**[51L · The common clock reading](OpticalStates/clocklaw.md)** One fixed measurement of a freely evolving clock with an energy floor leaves ambiguity for almost every pair separated by a fixed delay. A Poisson integral bounds the change of the whole measured law.
+
+**[51M · A cost for a late question](OpticalStates/latepair.md)** A uniformly moving pair of possible times forces errors even at an energy that suffices for perfect early discrimination. The relaxed benchmark gives about 1.66 mistakes per thousand.
+
+**[51N · The least energy behind a brightness pattern](OpticalStates/edgeclock.md)** For an evenly spaced clock, the entire sliding probability pattern determines the minimum mean excitation by Carleson’s disk formula. Two waves can have identical fringes and different energies.
+
+**[51O · The price of a late clock reading](OpticalStates/clockrate.md)** For a periodic clock and a late list of m equally spaced possibilities the optimal large-energy error exponent is 2π tan(π/(2m)) per mean excitation.
+
+**[51P · One connected arc suffices](OpticalStates/clockarc.md)** For a late list of equally spaced clock times, one arc and one eigenvalue describe the optimum at every finite mean. The binary error at half a level spacing is about 10.45%.
+
+**[51Q · A ladder from the question](OpticalStates/foldclock.md)** For a clock with any spectrum above a floor, a late periodic question over many hidden cycles has the same optimal curve as an integer ladder. Exact limiting efficiency of a fixed input requires integer support.
+
+**[51R · An exact clock threshold](OpticalStates/clocktest.md)** At half a level spacing the ideal periodic binary error is between 10.44% and 10.45% by rational arithmetic. A preset finite experiment under explicit calibration assumptions retains an 8% floor.
+
+**[51S · A continuous clock with the same readings](OpticalStates/nearclock.md)** A good score bounds the distance to integer orders. Identical mean energy and all dial readings still allow a wholly continuous spectrum whose full return is zero when an integer clock returns perfectly.
+
+**[51T · The unique ideal reading](OpticalStates/onlyclock.md)** Exact efficiency fixes every occupied-order probability and forces a continuous phase measurement on the occupied orbit, up to relabeling and extra uninformative labels.
+
+**[51U · The value of one extra reading](OpticalStates/clockbits.md)** With m possible times, fewer than m records leave a fixed error floor. Exactly m give inverse-energy scaling. Even one more permits exponential improvement, with a strict rate penalty at each finite memory size.
+
+**[51V · Equal bins and a better detector](OpticalStates/anglebins.md)** Among single shift-covariant angles compressed to a finite record, equal bins are optimal. Every finite positive budget permits a strictly better direct measurement for the same number of outcomes.
+
+**[51W · Three exits test one hidden angle](OpticalStates/triplet.md)** A three-mode Fourier reader achieves 11.02% error where any three-symbol compression of one covariant angle at the same mean exceeds 15.4%. A finite test includes all missed and coincident gates.
+
+**[51X · A triangle, a square and a full turn](OpticalStates/polyclock.md)** With three occupied orders the best three-symbol record is fixed by a regular polygon sum for any cyclic symmetry of order at least three. Common rotations of additional angles cannot beat the full covariance bound.
+
+**[51Y · A half-turn and two chords](OpticalStates/halfturn.md)** In the three-mode experiment the best three-symbol compression of a half-turn symmetric record has 15.85% error. Without this symmetry the best error is 11.02%.
+
+**[51Z · A six-phase test of one earlier record](OpticalStates/sixclock.md)** Six trusted phase inputs give 9.18% ideal error for separate readouts and at least 14.64% for any common earlier measurement. A three-corner chord proves the difference.
+
+**[52A · Paying for a phase reference](OpticalStates/clockfuel.md)** The two gains both scale by the reference coherence between neighboring orders. Six consecutive levels can beat a common reading with a free reference.
+
+**[52B · A clock between two waves](OpticalStates/insideclock.md)** A coherent pair at fixed total two reaches the ideal six-phase score. The same separate order distributions permit chance performance.
+
+**[52C · A finite window on the incoming amount](OpticalStates/weighclock.md)** A sharp error bound certifies weight in an energy interval. At any nonzero tolerance a source with no atom at two can approach the ideal.
+
+**[52D · One report and two opposite energy patterns](OpticalStates/pairmixer.md)** Two number-conserving receivers agree on every phase report and disagree on every energy pattern. A fixed passive network cannot attain the ideal phase score.
+
+**[52E · When the answer must receive both photons](OpticalStates/pairpay.md)** A balanced two-exit device attains the sharp passive ceiling of 19/32. Joint control permits 90.82% whole and correct.
+
+**[52F · The same shortest turn for opposite payments](OpticalStates/pairturn.md)** Both optimal encodings cost arccos(1/√3) in integrated half spectral width. One always splits the photons and the other never does.
+
+**[52G · One phase operation falls short](OpticalStates/phasewall.md)** Even an arbitrary diagonal two-photon phase between passive networks leaves a finite gap to the optimal whole answer.
+
+**[52H · Three phase operations suffice](OpticalStates/pairplates.md)** Three layers of ordinary delays and ideal self-Kerr phases route the pair exactly. Two layers nearly succeed in simulation and remain unresolved.
+
+**[52I · An empty path fixes the shared offset](OpticalStates/emptyarm.md)** A contractible relative turn plus an exactly zero arm forces integer phase orders on its passive orbit. Without that calibration a continuous common shift is possible.
+
+**[52J · A missing direction fixes the whole wave](OpticalStates/onearm.md)** A single missing negative order on the passive orbit makes its overlap the nth power and fixes multinomial order statistics.
+
+**[52K · The missing harmonic is unstable](OpticalStates/weakline.md)** Equal weights on separated frequency scales can suppress the minus-one line uniformly while the interior overlap tends to zero.
+
+**[52L · Returning the whole wave](OpticalStates/orbitreturn.md)** The ordinary wave uniquely maximizes mean full-state return and minimizes the harmonic extension cost. A deficit bounds higher spins without a bandwidth cutoff.
+
+**[52M · One splitter checks the orbit](OpticalStates/singleturn.md)** At 75% transmission the ordinary pair has a 56.25% zero-arm rate. Every pure higher spin has at most 17.80%. A balanced control fails.
+
+**[52N · One interference bit checks the wave](OpticalStates/returnarm.md)** A controlled 75/25 turn removes the need to measure the tested wave. An idle control can fake perfect agreement.
+
+**[52O · A clock with a second path](OpticalStates/orderbit.md)** A quarter turn and partial mixing give a sharp lower bound on ordinary pair weight. A reversed winding passes the same test.
+
+**[52P · Which way did the wave turn?](OpticalStates/signedbit.md)** One setting gives 87.5% bright for the ordinary pair and at most 78.125% for any competing sector with a true blank. An occupied path can fake it.
+
+**[52Q · One shared phase checks the blank](OpticalStates/blankscan.md)** Using one continuous phase twice in the same direction restores the sharp pair bound. Any fixed finite menu admits near imitations.
+
+**[52R · Reading a relative pair](OpticalStates/spinread.md)** A weighted random splitter gives an exact relative population from one mean bit. The maximal linear score coefficient is two thirds.
+
+**[52S · Five turns to check an interval](OpticalStates/clockwindow.md)** Logan’s theorem makes five common turns necessary and sufficient for a full-contrast nonpositive response outside a total-order half-width of 0.1.
+
+**[52T · A one-turn clock can work](OpticalStates/shortclock.md)** A continuous antenna window makes one turn informative with more trials. A sign reversal variant loses most of its power.
+
+**[52U · What a dark output saves](OpticalStates/darkclock.md)** Separate relative and common checks reach 97.6% projected power with 15,000 launches under tight calibration. A fresh-query channel bound explains the leading short-turn cost.
+
+**[52V · Small turns on many paths](OpticalStates/manypaths.md)** Stability against weak independent turns in growing arrays forces integer orders with a consistent first path. A direct full turn tests fixed deviations more efficiently.
+
+**[52W · The cheapest two-path wave has the wrong total](OpticalStates/zerocost.md)** At fixed difference two the boundary energy is least for (1, −1). The ordinary pair costs 2 against 4/3 for the signed alternative.
+
+**[52X · Why four paths pick a different zero](OpticalStates/fourpaths.md)** Two paths favor signed orders, three have a tie and four or more select the ordinary pair. Minimizing each apparatus separately conflicts with an unchanged source.
+
+**[52Y · One budget for any mixer](OpticalStates/commonbudget.md)** With three or more paths and fixed relative order, the least uniform budget selects the ordinary symmetric wave. A small excess bounds the weight in other rotation patterns.
+
+**[52Z · The cheapest reliable path mark](OpticalStates/pathmark.md)** With three or more paths, a perfectly phase-insensitive label at minimum uniform cost has one unit of absolute order. Either winding gives the ordinary path probabilities.
+
+**[53A · How a small calibration error can change every report](OpticalStates/softmark.md)** The wave is stable under simultaneous small cost and calibration errors. A reader can nevertheless move a whole superposition to the wrong group as the array grows.
+
+**[53B · A random phase at each end](OpticalStates/phaseguard.md)** Two independent phase plates give a linear bound on averaged output error independent of path count. The plates need only 2m+1 settings each.
+
+**[53C · One dark port and a path label](OpticalStates/pairprobe.md)** A random opposite turn and finite path calibration bound unwanted rotation types without a surface cost cap. A twelve-angle grid can miss order twelve entirely.
+
+**[53D · One finite chord after mixing](OpticalStates/sixthturn.md)** A single sixth turn after random mixing separates the opposite pair even on three paths. A half turn can reverse the proposed minimum.
+
+**[53E · A ranking against one reference](OpticalStates/rankread.md)** Independent strings ordered against one reference force a common power. The geometric minimum and exhaustive labels select the square. A stationary memory breaks the inference.
+
+**[53F · The wave behind the path law](OpticalStates/idlepaths.md)** Ray invariance on unused paths and an ordered record suffice without a minimum. Only whole forward and reverse tensor powers realize the complete overlaps.
+
+**[53G · Two bypasses that can look the same](OpticalStates/whichbypass.md)** More path mixers leave all signed powers indistinguishable. Separate control of four whole histories can test whether disjoint changes add.
+
+**[53H · Two changes that simply add](OpticalStates/disjoint.md)** Two disjoint quarter turns give a sharp bound on everything beyond a single signed wave and a scalar. Orthogonal calibration includes the scalar in the same bound.
+
+**[53I · The detector left alone](OpticalStates/isolatedport.md)** A known Gleason argument extends to ordered outputs with fixed biases. Two calibration settings give a sharp square-root error bound under exact isolation.
+
+**[53J · How much an isolated detector can drift](OpticalStates/almostalone.md)** Averaging three kinds of frames gives a uniform probability bound with calibration errors and misses. An arbitrarily small average drift can hide a 50-point error.
+
+**[53K · When the light forgets a loop](OpticalStates/closedmixer.md)** A travelling pulse can see a loop with an identity endpoint. A stored wave can return perfectly for every optical input while a separate bit remembers the loop.
+
+**[53L · The price of a pinned switch](OpticalStates/cheaploop.md)** A single endpoint permits a vanishing surface price for any fixed redirection below unity. A finite speed limit restores a lower bound governed asymptotically by the turning angle.
+
+**[53M · One rise and one fall](OpticalStates/onehump.md)** Under one speed budget the redirected intensity is unique and monotone on each half. At half speed and half transfer the optimum lies between .079675 and .079831.
+
+**[53N · A meter that listens hardest in the middle](OpticalStates/switchgate.md)** A smooth gate must accept between 30.217% and 32.800% of the entire pulse at the optimum. A slower switch with the same total gives a third.
+
+**[53O · How far the colour moves](OpticalStates/spectralprice.md)** A surface cost is the mean absolute sideband shift. In a reversible positive-frequency example the first moment is reliable at high carrier, while squared shifts can miss by a factor of two.
+
+**[53P · A colour spectrum can forget the clock](OpticalStates/gateclock.md)** For one nine-tone target the exact spectrum and first time gate need three initially occupied clock levels with energy-dependent coupling. The usual uniform shift cannot match the gate at finite width.
+
+**[53Q · Two timings reveal more of the clock](OpticalStates/dualclock.md)** The specified spectrum and two gated totals require exactly five consecutive coherent drive levels. A shaped time gate and a spectral score suffice for the exclusion.
+
+**[53R · A light wave and its clock can tell time together](OpticalStates/commonclock.md)** One sharp input energy for each part suffices with joint access. A bound on entanglement survives if every off-sector incident is counted.
+
+**[53S · Two pulses can keep a common record](OpticalStates/twopulse.md)** Exact purity ceilings for nine clock widths survive independent tests. Reusing a drive turns a 4.99% coincidence rate into zero with identical single-pulse states.
+
+**[53T · A longer signal cannot supply its own time origin](OpticalStates/morepulses.md)** A fixed independent clock limits discrimination of aligned light from one common random shift, even with unlimited pulses. Frequency gaps can make a small clock completely blind.
+
+**[53U · A switch can run out and appear full again](OpticalStates/energywalk.md)** With four steps of storage either way, 12.16% of ideal 64-pulse trains cross a forbidden energy boundary. Final energy misses some excursions. The optimal wave comparison and tone comparison differ.
+
+**[53V · The price of an unknown last pulse](OpticalStates/lastpulse.md)** One rule attains a sharp limiting fraction of the best wave fidelity. With four steps of slack in either direction the fraction is 98.2%, even as absolute fidelity vanishes.
+
+**[53W · Why a square can still miss a dark port](OpticalStates/darkseam.md)** Counting paths gives squares in one symmetric basis. A fixed positive two-coordinate insertion misses interference by at least 10.35 percentage points across five preparations, even after arbitrary common normalization.
+
+**[53X · How many labels remember phase?](OpticalStates/delaypolygon.md)** Over 16 periods a fixed continuous jump process on at most 32 states scores at most 0.2285 against 0.5 for two rotating components. The state cost grows at least linearly with the number of periods at any fixed positive score.
+
+**[53Y · How finely to step the delay](OpticalStates/stepfringe.md)** A 32-label cycle exactly imitates a wave at 32 steps per period. At 128 steps per period over 16 periods every fixed stochastic rule on those labels scores at most 0.329 against 0.5.
+
+**[53Z · How far four labels carry a wave](OpticalStates/freshphase.md)** Ten independent turns of a twelve-position dial yield a sharp score of 0.27743 with four labels between stations. An ordinary wave scores 0.5. The devices can each use a different rule.
+
+**[54A · When a rotating plane is forced](OpticalStates/fringeplane.md)** A score of one half forces the tested states, operations and reader onto a rotating plane at every link of an affine ball chain. A polygon can give the same score and a different fringe.
+
+**[54B · Two readings define coordinates](OpticalStates/tworeadings.md)** With at most two affine coordinates, 582 settings determine nearly 62 billion means. The allowed shape lies between two polygons. One extra coordinate passes all 582 checks and can reverse a held-out answer.
+
+**[54C · A dozen readings expose a reversal](OpticalStates/localvolume.md)** A known volume test applied to the hidden-coordinate example gives 5.1832 against zero for a fixed plane and at most 3.0793 for a full Euclidean ball. The wave predicts zero.
+
+**[54D · A quantum copy must keep a mark](OpticalStates/paritymark.md)** A four-level quantum device reproduces the whole hidden-turn example and three levels cannot. Even with unrestricted dimension, two visible mixtures must be distinguishable to a quantum receiver with at least 94.18% success under equal priors.
+
+**[54E · A switch that must remember one bit](OpticalStates/turnprogram.md)** If the unknown input is a trusted qubit, four reader choices force an ideal quantum copy to retain both that qubit and a perfectly distinguishable history bit. A source label defeats the inference.
+
+**[54F · The same reset, different deposits](OpticalStates/blankprice.md)** Two energy-conserving controllers clear the same record at the same minimum control length. One pays one step every time. The other pays zero or two, with the same mean.
+
+**[54G · What silence costs a transmitted qubit](OpticalStates/solelight.md)** With sharp source energy and light as the only recoverable output, perfect qubit transfer excludes vacuum. Two modes and minimum mean then give one photon. A coherent source can approach perfect recovery with 50% vacuum.
+
+**[54H · A one-photon average can hide silence](OpticalStates/quietqubit.md)** Yes. The source must fall by one step in stochastic order. Two coherent source levels suffice for perfect transfer with a one-photon mean and a 25% vacuum probability on a maximally mixed qubit.
+
+**[54I · The largest empty fraction](OpticalStates/vacuumcap.md)** A coherent store with one state per level up to eight can give 43.75% empty readings at the minimum mean. Then 6.25% must carry all eight photons.
+
+**[54J · When an empty reading returns the message](OpticalStates/silentletter.md)** An unknown qubit costs at least three quarters of a photon on average with an arbitrary finite store. Three one-photon modes attain the bound. Measuring vacuum then puts the message at the source.
+
+**[54K · When a better clock cannot finish the job](OpticalStates/clockreader.md)** A separate clock can make recovery almost perfect. Exact recovery requires the message to survive photon number dephasing already. Prearranged source and receiver entanglement evades this requirement.
+
+**[54L · One energy step shared between two stations](OpticalStates/commonstore.md)** At one shared step, a qubit needs 0.6 photons on average. No finite shared ladder can reach half, though larger preparations approach it.
+
+**[54M · A steady receipt and a fluctuating packet](OpticalStates/repaid.md)** Exact return and perfect recovery require a positive net receipt. One available energy step then fixes the deposit even with empty and bright alternatives in transit.
+
+**[54N · Three quarters on every use](OpticalStates/smallerstep.md)** A finite reserve can return exactly while a qubit receiver banks three quarters of one field excitation on every use. The intervening field has only vacuum and one-photon components.
+
+**[54O · A two-thirds receipt](OpticalStates/thirds.md)** Four directions on one side and three on the other remove the obstruction. Two thirds of a field excitation can be deposited on every use.
+
+**[54P · Two moves with three optical modes](OpticalStates/levelcycle.md)** A three-mode field and twelve paired labels suffice for a two-thirds receipt. A wrong relative sign passes every energy check and fails exact recovery.
+
+**[54Q · A tetrahedron saves a mode](OpticalStates/tetraflow.md)** Two optical modes and ten shared labels suffice for a two-thirds receipt. Each energy move must reveal nothing about the input for a two-energy carrier.
+
+**[54R · When a count destroys the return](OpticalStates/numberprint.md)** A retained perfect number record and exact pure resource return force the packet and receipt to agree. For the two-mode device even the best informed receiver then passes only 60.26% of trials.
+
+**[54S · A sphere of possible records](OpticalStates/faintprint.md)** In a class of binary carrier devices a minimum average squared distance to the surface marks gives the best joint recovery. At mark overlap one half the two-mode receiver can reach 78.31%.
+
+**[54T · A weak mark and a strong reset](OpticalStates/portwitness.md)** A weak independent mark and exact pure reserve return force matching energy receipts. At 99.404% return, 70% left input flags coexist with 0.035% left energy receipts.
+
+**[54U · A sharp price for changing ports](OpticalStates/portprice.md)** At half diversion a simple energy ladder passes the joint return test at most 75% of the time at any width. An extra label beats the one-tick ceiling of 50%.
+
+**[54V · Memory at a fixed energy](OpticalStates/levelmemory.md)** Matching lists of local choices beat the 75% simple-ladder limit at two ticks. A finite optimization gives the exact supremum with arbitrary memory.
+
+**[54W · Phase and time expose a hidden exchange](OpticalStates/armexchange.md)** A timing chord and two arm calibrations predict the reserve return, misses and coincidences. With 70/30 incidence, a phase reversal gives 100% or 16% return at identical local rates.
+
+**[54X · What a third path forces](OpticalStates/thirdport.md)** For at least three independent sites, perfect reproduction of one pure single-excitation wave forces transmission mixed with replacement by that wave on the whole subspace.
+
+**[54Y · Counting on one wave tests the others](OpticalStates/weakarm.md)** With three equal populated paths the chance of any wrong total on any input is bounded by nine times the reference mean squared count error. No reset or pure-output test is required.
+
+**[54Z · The lamps with the source off](OpticalStates/vacuumvote.md)** One full-support single-count calibration at three or more sites and the vacuum table fix every single-excitation report distribution. Keep the vacuum reports and allocate the silent part by the squared amplitudes.
+
+**[55A · A hidden choice of three sites](OpticalStates/blindtriple.md)** Random equal triples of nine sites give a one-photon lower bound of one minus eighteen times a measured error score, even with unknown local responses and shared quantum memory.
+
+**[55B · Randomize the hidden labels](OpticalStates/hiddenmodes.md)** Private mixing over the admitted modes restores the count bound even with prior source and detector correlations. A finite two-polarization menu works up to a specified cutoff.
+
+**[55C · Coincidences at 82% efficiency](OpticalStates/manymeters.md)** With eight active sites among 32 a count minus a penalty for pairs gives a nontrivial one-photon bound at 82% efficiency in the worked model.
+
+**[55D · The lamp that follows one percent](OpticalStates/chosenpiece.md)** Under exchangeable independent division a perfect report follows an identifiable piece. Its weight can be arbitrarily small. A joint action reading tests the difference.
+
+**[55E · When one lamp certifies the whole amount](OpticalStates/shortmark.md)** At the minimum calibrated peak sensitivity, perfect reports force all the action to the reporting site under a product input assumption. Increasing sensitivity by a factor of 10/7 hides an 80%, 10%, 10% split.
+
+**[55F · The spare lamp test](OpticalStates/litshare.md)** Random assignment and one spare bound the mean amount at the lamp that lights, even with entangled memories. At minimum sensitivity a perfect lamp gets everything. At twice that sensitivity an empty site can light.
+
+**[55G · Three fringes and one report](OpticalStates/sparefringe.md)** At perfect counts each pair's contrast is bounded by the report probability on the remaining input. Shared randomness realizes every allowed triple for distinct freely programmable settings.
+
+**[55H · Two measured turns](OpticalStates/twosteps.md)** The least squared angle per gap, summed over three inputs, singles out whole delivery for perfect reporting. Counting just the total turn fails. Continuous monitoring can reveal additional cost.
+
+**[55I · Why the surface misses a lamp](OpticalStates/pinmeter.md)** Isolated calibration settings let a smooth meter give perfect reports on both whole and split inputs at arbitrarily small harmonic cost. A monotone reading changes the split example.
+
+**[55J · One surface for light and a meter](OpticalStates/equalsteps.md)** With a calibrated rotation for each increment, the minimum harmonic price of reliable reports forces whole delivery and a cosine overlap. The same evolving wave permits 25% or 75% lamp probability at half input.
+
+**[55K · Three switches after unwriting](OpticalStates/lateword.md)** A count test and a bound on phase sensitivity limit how much information definite shares can return. Tiny shares with arbitrarily strong extra tags evade any continuous inference from counts alone.
+
+**[55L · Three patterns predict a separate count](OpticalStates/threephases.md)** Positive controls adding to one and perfect reading force the usual three-arm orbit, even without commutativity. A coherent binary test then has one mark. Unseen common phase or signed rates can give two or three.
+
+**[55M · One turn without a supplied total](OpticalStates/oneorder.md)** For commuting controls the least mean absolute phase rate forces a single signed turn, even with a continuous spectrum. Interacting controls can hide unbounded rates off the initial state and evade the result.
+
+**[55N · A budget for every reachable state](OpticalStates/allstates.md)** A uniform bound on all accessible states recovers the single signed response even when the controls interact. A five-dimensional reader passes all words with average cost under one and fails the count 37% of the time.
+
+**[55O · Two shorter tests](OpticalStates/smallturns.md)** A multiple-mark check and a destructive interference test on one step bound wrong counts after three steps. Sevenfold phase rates pass identically and disagree between steps.
+
+**[55P · Why turn one arm backwards?](OpticalStates/steporder.md)** An interference check and ordered pairs in both directions suffice on the prepared wave. Forward pairs alone miss a device with 35% error.
+
+**[55Q · Can the dial miss a faster wave?](OpticalStates/randomdial.md)** Two averaged checks fix three arms at all times on one input under the law of equal time increments. A smooth change of drive defeats the inference.
+
+**[55R · One dark port can test many arms](OpticalStates/twogroups.md)** One comparison bounds a fresh wrong-count rate by sixteen times the port rate for any number of arms on even dials of size at least four. The constant is sharp.
+
+**[55S · When a real wave acquires a quarter-turn](OpticalStates/signeddisk.md)** At minimum cost a centered real response becomes a set of perpendicular circles, giving a quarter-turn and one mark. A different device can reverse just one circle.
+
+**[55T · One surface rule for every input direction](OpticalStates/realcircles.md)** The least average disk cost on great circles forces real linearity for a centered unit response. At just 0.39% excess a quadratic device can fail every mark test.
+
+**[55U · Which ports can recognize a common turn?](OpticalStates/flatports.md)** With calibrated quadrature alignment, 2m−2 well-chosen real mixtures suffice and fewer can miss a full swing. Two fixed bases can also fail.
+
+**[55V · Can the readings themselves align the circles?](OpticalStates/invisibleturn.md)** Allow a different invisible circle for every input. Exact success on a set of positive volume forces one shared turn for all inputs, unique up to sign on a connected network.
+
+**[55W · One partner can force a whole circle](OpticalStates/onepartner.md)** With all real two-component path powers known, a second input beyond global sign for every input forces a common phase turn. Many partners almost everywhere do not suffice.
+
+**[55X · When two snapshots determine the phase rule](OpticalStates/twotimes.md)** With a fixed real generator and less than a quarter-cycle of maximum rotation, universal power ambiguity at two times forces complex unitary evolution. The limit is sharp.
+
+**[55Y · What random snapshots tell us about the times between them](OpticalStates/turntimes.md)** Small errors over enough random times constrain a common turn over the whole interval, even if signs were refitted. The instantaneous rate can still disagree without limit.
+
+**[55Z · Why two real components per path?](OpticalStates/leastpairs.md)** Perfectly reachable ports and an indistinguishable partner for every input require at least two real coordinates per port. Equality forces phase planes. One extra coordinate can break them.
+
+**[56A · A fair choice and a balanced mixer](OpticalStates/oneanglelaw.md)** Equal event rates for every perpendicular pair before and after one balanced mixing angle force quadratic probabilities in real dimension at least three. Average errors have sharp dimension-independent bounds.
+
+**[56B · How much interference does a slow reader lose?](OpticalStates/beattime.md)** For adjacent harmonics the shortest positive average that hides a simultaneous turn also keeps the strongest possible beat. At an octave it retains only 57.7% of the amplitude.
+
+**[56C · A change of routing predicts light on a blank](OpticalStates/blankphase.md)** Two complete output power profiles bound the required signal gain and, in conventional Gaussian optics, the photon yield on a blank. The bounds are sharp. One missing port can defeat both inferences.
+
+**[56D · Four preparations tell us what an empty input must produce](OpticalStates/seenblank.md)** Absolute strengths from four vacuum and one-photon superpositions give a sharp blank photon floor at just the collected outputs, even for a nonlinear device. An exactly dark blank forces the two mean responses to be quarter-turns.
+
+**[56E · Four phase settings and one quiet output](OpticalStates/darkcarry.md)** A bound on mean blank photons and a phase response imply sharp delivery and entanglement guarantees. Rare bright outputs defeat replacing the mean by a nonempty fraction.
+
+**[56F · One sign can test an entire two-state message](OpticalStates/onesignmode.md)** Uniform phase sampling and a sign of the field give sharp transfer bounds without blank-energy estimates. Four evenly spaced settings alone can mistake five photons for one.
+
+**[56G · One photon, a bypass and two ordinary counters](OpticalStates/splitbit.md)** A finite bypass reproduces the normalized sign test. Two threshold counters give a stronger gap at unit efficiency, but their simple difference loses the guarantee at and below 58.58%.
+
+**[56H · What one dark click should cost](OpticalStates/darkweight.md)** Two sharp click inequalities certify the optical transfer at every positive common efficiency. Two photons give the hardest false signal. Precision deteriorates at low efficiency.
+
+**[56I · Calibrate the counters using just vacuum and one photon](OpticalStates/freeclick.md)** Matched count-dependent responses calibrated only on vacuum and one photon suffice. Three and four photons instead of zero and one can fake half the ideal bright signal at a silent dark port.
+
+**[56J · Three readers and ten ways to divide the light](OpticalStates/threereaders.md)** A random complex direction and three independent copies of any count response give a sharp lower bound of one tenth mean squared error for every photon number except one.
+
+**[56K · One lamp from continuous shares](OpticalStates/continuousports.md)** The best common local rule on the uniform triangle lights above three sevenths. Even then the mean squared count error is one seventh.
+
+**[56L · One source and two routes](OpticalStates/onecurve.md)** Below 0.10 mean count error, the single-photon share is at least one minus seven times that error. The same readers bound phase-preserving transfer from two marginal rates.
+
+**[56M · Three equal outputs](OpticalStates/fixedthree.md)** One equal split guarantees single-photon weight of at least one minus six times the count error. The transfer bound survives without phase averaging at a cost in precision.
+
+**[56N · The cost of real balance](OpticalStates/realbalance.md)** The geometric mean of three measured fractions gives an exact imbalance factor. A mean-energy limit or one weak monitor controls the loss of confidence.
+
+**[56O · One midpoint on a circle](OpticalStates/phasebridge.md)** Fixed-radius jumps can match every conditional mean on the common endpoints and all two-point covariances of the Gaussian strip. The midpoint rule selects the Poisson kernel among mixing phase processes.
+
+**[56P · Continuity at a join](OpticalStates/localblank.md)** Continuous stationary ergodic fluctuations satisfying two weak midpoint identities are jointly Gaussian. Different frequencies decouple, yet each may carry its own strength.
+
+**[56Q · One strength for every frequency](OpticalStates/sheetstrength.md)** Disjoint temporal comparisons in an infinitesimal layer fix relative noise on a cycle. In continuous time one finite sharp average also excludes local derivative noise.
+
+**[56R · The cost of hiding more light](OpticalStates/extralight.md)** The harmonic interior adds no information to the observed edge. Two opposite weak pulses separate the best classical sheet reader from a standard photon counter. A linear hidden signal has a sharp cost for matching the full response.
+
+**[56S · A number written into the surface](OpticalStates/writtenpower.md)** One hidden Gaussian coordinate attains the sharp unlimited-direction price at every power. Its displacement already contains the desired detector response.
+
+**[56T · Choose the efficiency later](OpticalStates/lateefficiency.md)** An interval of detector efficiencies forces a quadratic relation between action and one scalar message under the stated Gaussian model. A finite rational menu admits a different construction.
+
+**[56U · The second count](OpticalStates/counttail.md)** One fixed noisy surface can reproduce the chance of any count yet fail at two counts. No finite deterministic change of mean with the same Gaussian noise gives the entire Poisson law for even two distinct means.
+
+**[56V · Two fluctuating components](OpticalStates/radialnoise.md)** A single reader of two centered Gaussian components can reproduce the entire Poisson family. The least variance allowed by the click rate already suffices but it grows exponentially in brightness.
+
+**[56W · Writing one indicator](OpticalStates/manymarks.md)** Any independent additive writer against Gaussian noise needs at least the Poisson relative entropy in model action units. One occupied coordinate in a bank of indicators attains the leading cost for exact counts at all strengths.
+
+**[56X · When the writing stops](OpticalStates/lastnoise.md)** Causal feedback reaches the information bound when it runs until the reading. Independent noise after control stops adds a sharp cost for any terminal event, already attained with a single straight threshold.
+
+**[56Y · Three bins make a stronger test](OpticalStates/allthresholds.md)** One line of thresholds with randomized reporting suffices for two specified count laws. At 25% late noise, costs of 2.164 or less for each binary question become 2.667 for one three-bin display.
+
+**[56Z · A brighter pulse can tell us less](OpticalStates/brightlimit.md)** For positive late noise, the exact cost per mean count stays bounded up to a cap of order mean divided by log mean. At fixed cap even the total cost can stay bounded when a small absolute error is allowed.
+
+**[57A · When two copies cancel](OpticalStates/copyblank.md)** For additive independent signals of calibrated mean, the worked two-count rate requires at least 0.7843 units of extra difference-port mean square. A shared random amplitude defeats the test.
+
+**[57B · Average the noise and keep the wave](OpticalStates/averagepulse.md)** Sixteen independent copies and a fresh Gaussian blank bound the two-count rate by 14.71% at ideal calibration versus 20.57% in ordinary coherent optics. The pulse law may be singular.
+
+**[57C · One splitter and one lamp](OpticalStates/oneattenuator.md)** A single attenuated input of arbitrary law gives a click ceiling of 11.09% with a hidden uniform phase and a calibrated classical pair. Ordinary coherent counting predicts 18.95%.
+
+**[57D · How far must a pulse move a recording?](OpticalStates/movecost.md)** Five times the blank rate plus one tenth of the scaled squared transport bounds every pulse event after Gaussian smoothing, regardless of mode count. The ideal geometry budget gives 16.43% versus 18.95% for coherent counting.
+
+**[57E · Two choices of what to cancel](OpticalStates/twonulls.md)** At the design point the wave overlap is 0.607. Either test alone permits 0.702, while a common classical record permits at most 0.513.
+
+**[57F · The price of a perfect dark setting](OpticalStates/nearzeros.md)** Exact ideal darkness forces a logarithmically divergent cost relative to squared input distance. Two random endpoints match the leading cost and all the click rates.
+
+**[57G · Where a false click enters](OpticalStates/softinterval.md)** As the background falls, the least local overlap cost grows logarithmically. Two random endpoints attain the leading coefficient. Independent false clicks added afterward cannot smooth the earlier record.
+
+**[57H · One sphere for every binary choice](OpticalStates/spherepair.md)** A single cosine distribution on a hemisphere matches the best quantum decision for any two pure inputs at all prior odds. Its sharp overlap has the same logarithmic cost as ideal cancellation.
+
+**[57I · A three-lamp test of the sphere](OpticalStates/sixtrine.md)** Six input directions give a sharp score ceiling of 0.2500 for every reader of the cosine record. The ideal trine gives 0.2887. Counting invalid trials makes high efficiency essential.
+
+**[57J · Three disks for three outputs](OpticalStates/threecircles.md)** Three disks intersect exactly when the classical hemisphere can reproduce a three-output qubit analyzer. A separating triangle supplies at most six test inputs.
+
+**[57K · Four lamps and an octahedron](OpticalStates/fourcorners.md)** The optimal sphere reader chooses between the two highest tetrahedral projections. It reaches 95.98% visibility against 81.65% for random binary tests and 100% for the ideal quantum analyzer.
+
+**[57L · Medians of shadows](OpticalStates/shadowmedian.md)** A projected weighted median gives the exact score bound. The worst case needs at most four sites. The universal visibility lies between 81.65% and 86.60% and is 86.60% in the plane.
+
+**[57M · The exact universal visibility](OpticalStates/fourforces.md)** The globe serves every finite pure-input qubit analyzer up to visibility √3/2. The triangle rules out any larger universal value. A four-direction projection lemma closes the three-dimensional gap.
+
+**[57N · Two recipes for every analyzer](OpticalStates/tworules.md)** At visibility √3/2 a finite random mixture of great-circle decisions, choices between the highest two of four projections and fixed answers suffices. Up to 4m−3 branches serve m lamps.
+
+**[57O · An information gap beyond binary tests](OpticalStates/extrarecord.md)** Even one ideal trine forces a positive increase in the uniform-input information of any classical record already serving all ideal binary choices. The proved gap is small.
+
+**[57P · The globe at low contrast](OpticalStates/blurredglobe.md)** At the least information needed for all binary directions of contrast γ, the sharp visibility for every finite qubit analyzer is γ√3/2. One fixed trine at γ requires strictly more information, for every positive γ.
+
+**[57Q · Two angular averages](OpticalStates/twomoments.md)** Two bounded averages for random orientations detect a strict information excess at every fixed imperfect positive contrast. At 90% contrast a conservative precision budget makes the test impractical.
+
+**[57R · A turn and two receipts](OpticalStates/oneturnmatrix.md)** One turn at minimum harmonic cost gives a single output direction. Every signed channel weight is close to those of one direction with a sharp total error bound. A 70/30 split is still simultaneous for the continuous meter.
+
+**[57S · Two turns, two clocks](OpticalStates/twoturnmatrix.md)** Minimal cost, energy and the mean in every channel basis miss a .32 split-rate difference. A second integral of phase speed gives a three-basis identity for clean two-particle drives.
+
+**[57T · A small fast ripple](OpticalStates/turntail.md)** Two drives can agree in clock energy, total squared phase speed and every mean while their split probabilities stay apart as the extra cost vanishes. Harmonic costs of the mixer and transformed analyzer give a stable interval.
+
+**[57U · One unsplit calibration](OpticalStates/onecalibration.md)** For at least four modes, positive conserved receipts, deterministic full and empty directions and joint consistency force a common variance coefficient. One unsplit mixed output then fixes all the projection determinant probabilities. Three modes can fail.
+
+**[57V · Two readable tags](OpticalStates/tagcollision.md)** For two identifiable inputs and four or more modes, aligned delivery and joint consistency force independent destinations. Three modes permit perfect avoidance. Different resolved amounts can serve as tags.
+
+**[57W · Five mixers test tags](OpticalStates/finitecollision.md)** Five calibrated settings require a worst collision rate of at least 1.47%. A 223-setting construction uses straight-through alignment alone. The tested 24-basis controls allow perfect avoidance.
+
+**[57X · One fluctuation bounds every full amount](OpticalStates/commonheight.md)** With steady full modes, a conserved total and consistent readings in every basis, twice one output’s standard deviation bounds every full amount from below. Reaching the average fixes all full amounts and the determinant probabilities.
+
+**[57Y · How much noise can hide unequal amounts?](OpticalStates/unsteady.md)** The corrected split score can be exactly one with means 1.04 and 0.96. With bounded aligned noise a two-step comparison still forces all means together in the quiet limit.
+
+**[57Z · One four-port histogram can hide different noise](OpticalStates/noiseshape.md)** For two occupied modes and two or more blanks, three axis variances bound the noise in every occupied direction. Two four-port settings or one five-port setting determine all first and second moments. One four-port histogram can conceal different fluctuations.
+
+**[58A · When one pattern fixes all pair rates](OpticalStates/wholeframe.md)** With an accessible spare blank, four tetrahedral meters restricted to two whole readings per trial force all projection determinant probabilities under the conservation and consistency assumptions. Even the six initial pair rates follow.
+
+**[58B · One extra turn can replace a blank](OpticalStates/fouronly.md)** With the ideal six pair frequencies and only four modes, a 45-degree turn makes the double rate equal to an aligned variance divided by twice the square root of three. A zero rate suffices. Single-setting sufficiency remains open without an extra premise.
+
+**[58C · What a delayed pulse can rule out](OpticalStates/delaycusp.md)** A response curve with a sharp onset can have finite surface cost. For a fixed finite-energy pulse the squared action distance to a translated copy is sublinear in delay. A bounded response to that distance would close the four-mode inference.
+
+**[58D · Can a noisy dial still select the right pair?](OpticalStates/noisyangle.md)** On the two-meter rotation circle, a fixed reader can correct uniform jitter with up to about 13.4% fully random angles. A Gaussian with the same contrast can fail. Such a reader with common positive support cannot implement every aligned setting.
+
+**[58E · A shared instant and a shared exit](OpticalStates/sameinstant.md)** The best two low meters still collect 0.42265 together at total two. Zero contact also allows a repeated port with probability one sixth.
+
+**[58F · Two trips through the sorter](OpticalStates/returnmodes.md)** Six ordinary shapes pass the trace tests and give all six whole pairs. A two-round return bounds the imitation rate sharply even without a mode count.
+
+**[58G · Six delays and a frequency floor](OpticalStates/sixdelays.md)** A stationary sorter cannot use the delays. A clocked one capped at half per port needs 5/12 cycle per step above the edge. Removing the cap permits 1/4.
+
+**[58H · Between the clock marks](OpticalStates/betweenticks.md)** At the minimum the two dimmest meters collect at least 0.615 at every midpoint. Even with cost 0.43, a uniform scan forces more than 28% of launches above 0.05 under the calibrated cap.
+
+**[58I · A plane under fluctuating gains](OpticalStates/fairplane.md)** An unbiased single-row change preserves every squared area on average. Repeated visits can select a pair in the limit. Simultaneous gains can keep all meter means while changing the pair law.
+
+**[58J · What the gain label reveals](OpticalStates/gainlaw.md)** Affine report frequencies and unbiased power force Bayesian gain probabilities. Resolving labels avoids an ill-conditioned calibration.
+
+**[58K · The meter next door](OpticalStates/quietneighbor.md)** With two occupied and two empty directions, preserving the neighbor's unconditional report frequencies forces affine gain probabilities and zero mean bias for an informative common rule.
+
+**[58L · The third port matters](OpticalStates/faintport.md)** Three ports force the usual gain probabilities under an informative rule active at arbitrarily faint inputs. Two ports allow a fourth-power alternative. A threshold gives another exception.
 
 ## Decide what survives
 

@@ -1,0 +1,13 @@
+# Calibration stress test
+
+[Guide](viscost.md) · [Derivation](viscost-proof.md) · [Protocol](viscost-protocol.md)
+
+Run [viscost.py](viscost.py) and [viscost_plot.py](viscost_plot.py) per [Replay](README.md#replay) with Python 3.12.14. Three tables and a figure reproduced byte for byte. Deterministic calculations, no sampling.
+
+* [Hard examples](viscost-direct.csv). Use the full timestamp propagation of [48V](visibility.py) on the physical 48R patterns. Convolve two signed copies to make an eight-photon example. At widths .75 through .0625 the full-record TV agrees with the proof within $10^{-8}$. At four photons the input difference is .13333. At eight it is only .00444. This lower bound on a ratio does not assert a large finite gap.
+* [Bounds](viscost-data.csv). Verify interpolation at transformed Chebyshev extrema against the polynomial evaluation to relative $10^{-8}$. The upper bound for grouped data is the sum of the per-setting ranges of a computed linear estimator. It need not be optimal. The total upper bound is available from grouped data by summing groups as well. At width one the extrapolation problem includes the fully marked endpoint.
+* [Linear inverse](viscost-condition.csv). Build the grouped histogram matrix by multiplying polynomials, including the known zero constant for differences. Normalize columns and retain singular values above $10^{-12}$ of the largest. Solve for the linear functional of interest and check the residual below $10^{-8}$ at full rank. With cap eight at width $1/128$, three settings give rank 54/54 and condition about 1.44 million. Seven settings still have the same inverse-power problem. One unmarked setting has rank 40 and the inverse fails. SVD-derived constants are numerical estimates. Only the exponents and analytic inequalities are proved.
+
+## Reading the precision numbers
+
+At cap four and width $1/8$, the incident single difference attributable to a histogram displacement $e$ is bounded by $6286e$ for total counts. For the displayed timing decoder the numerical bound is about $185.41e$. Keeping that effect below .05 requires a **sufficient** per-table TV tolerance below about $7.95\times10^{-6}$ and $2.69\times10^{-4}$ respectively. These compare one perturbed table family to its ideal version. When comparing two independently uncertain predictions use the sum of both errors. TV is over all bins at each setting. The error budget must also cover marker calibration, phase averaging, hidden loss and source stability. Do not substitute an error per bin or a binomial standard error for a whole-table budget. These calculations assess conditioning only. No experiment or sample-size claim.
