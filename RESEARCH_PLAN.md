@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 69I.** Screen what energy and frequency relations are forced by a readable relative sign when reference and signal have different colors.
+**Current assignment — Note 69J.** Screen how much a shared random price can hide and whether a phase comparison can detect the missing independence.
 
 ## Current assessment
 
@@ -178,14 +178,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 69H |
+| Criterion | Assessment after 69I |
 |---|---|
-| Proof | [69H](LocalExchange/commonclock.md) One two-level reference permits 75% individual accuracy. At that accuracy every joint reader gets all four right 49.22% of the time versus 31.64% with independent errors. |
-| Simplicity | One shared angle describes every mistake at maximum accuracy. |
-| Measurable distinction | [Design](LocalExchange/commonclock-protocol.md) and [simulations](LocalExchange/commonclock-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [69I](LocalExchange/octavesign.md) A readable relative sign bounds fluctuations of a bounded energy score given independence, an octave calibration and strict conservation. Raw energy variance can still diverge. |
+| Simplicity | An energy-sector overlap replaces an ideal conversion probability. |
+| Measurable distinction | [Design](LocalExchange/octavesign-protocol.md) and [simulations](LocalExchange/octavesign-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A common classical phase fluctuation can reproduce this distribution.
+**Current limit.** Correlated payments can pass with arbitrary scatter and a clock can hide the discrepancy.
 
 ## Progress
 
@@ -1320,8 +1320,9 @@
 | [69F](LocalExchange/relativebits.md) | Can unreadable markers together give a usable record without a clock? | A single supply can leave a parity readable with 68.75% success even though every individual route stays hidden from any joint measurement. Independent supplies give 50%. |
 | [69G](LocalExchange/halftrain.md) | How many classical bits can a joint measurement of fair markers actually reveal? | At balanced excitation the best classical readout per marker tends to half a bit. Pairing gives the smallest possible list, yet a six-marker example beats it for ordinary information. |
 | [69H](LocalExchange/commonclock.md) | Does reading each route as accurately as possible force a pattern of shared errors? | One two-level reference permits 75% individual accuracy. At that accuracy every joint reader gets all four right 49.22% of the time versus 31.64% with independent errors. |
-| [69I](#from-a-wave-to-a-detector-record) | Screen what energy and frequency relations are forced by a readable relative sign when reference and signal have different colors. | Next |
-| [69J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [69I](LocalExchange/octavesign.md) | How strongly does a readable octave phase constrain the energy of one mark? | A readable relative sign bounds fluctuations of a bounded energy score given independence, an octave calibration and strict conservation. Raw energy variance can still diverge. |
+| [69J](#from-a-wave-to-a-detector-record) | Screen how much a shared random price can hide and whether a phase comparison can detect the missing independence. | Next |
+| [69K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5585,7 +5586,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 69H.** One shared angle describes every mistake at maximum accuracy.
 
-**Next assignment, 69I.** Screen what energy and frequency relations are forced by a readable relative sign when reference and signal have different colors.
+**Decision 1080, 31 December 2026.** [69I](LocalExchange/octavesign.md) A readable relative sign bounds fluctuations of a bounded energy score given independence, an octave calibration and strict conservation. Raw energy variance can still diverge. Correlated payments can pass with arbitrary scatter and a clock can hide the discrepancy.
+
+**Simplicity check after 69I.** An energy-sector overlap replaces an ideal conversion probability.
+
+**Next assignment, 69J.** Screen how much a shared random price can hide and whether a phase comparison can detect the missing independence.
 
 ## Define what light could minimize
 
@@ -7948,6 +7953,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[69G · Half a readable bit per marker](LocalExchange/halftrain.md)** At balanced excitation the best classical readout per marker tends to half a bit. Pairing gives the smallest possible list, yet a six-marker example beats it for ordinary information.
 
 **[69H · Why mistakes come in groups](LocalExchange/commonclock.md)** One two-level reference permits 75% individual accuracy. At that accuracy every joint reader gets all four right 49.22% of the time versus 31.64% with independent errors.
+
+**[69I · Can an octave tell us what a mark weighs?](LocalExchange/octavesign.md)** A readable relative sign bounds fluctuations of a bounded energy score given independence, an octave calibration and strict conservation. Raw energy variance can still diverge.
 
 ## Decide what survives
 
