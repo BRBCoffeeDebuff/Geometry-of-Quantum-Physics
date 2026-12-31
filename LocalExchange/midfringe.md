@@ -33,7 +33,7 @@ $$
 $$
 To see it, match spectra of $U(t)$ and $e^{-2\pi i f s}U(t+s)$ by [Hoffman–Wielandt](midfringe-protocol.md) and divide squared chord distances by $(2\pi s)^2$. Small increments match within the clusters at $t$ because distinct eigenvalues there have positive separation. Within a coincident cluster all starting values are identical. The limit gives the displayed inequality even through persistent degeneracies. The generator here is in the adjusted frame.
 
-**2. Endpoints and halfway errors spend the same budget.** Average uniformly over labels, denoted by $\mathbb E$. The integers $n_j=\theta_j(1)$ have mean $f$ by the determinant. Write $x_j=\theta_j(1/2)-n_j/2$. Jensen's inequality on each half bounds the rate cost by the cost of constant rates $n_j+2x_j$ and $n_j-2x_j$ there. Thus
+**2. Endpoints and halfway errors spend the same budget.** Average uniformly over labels, denoted by $\mathbb E$. The integers $n_j=\theta_j(1)$ have mean $f$ by the determinant. Write $x_j=\theta_j(1/2)-n_j/2$. Jensen's inequality on each half gives a lower bound on the cost, attained for scalar phase paths with constant rates $n_j+2x_j$ and $n_j-2x_j$ there. Thus
 $$
  B\ge K\ge \mathbb E(n-f)^2+4\mathbb E x^2
  =q+D+4\mathbb E x^2,\qquad D=\mathbb E[n(n-1)]\ge0 .

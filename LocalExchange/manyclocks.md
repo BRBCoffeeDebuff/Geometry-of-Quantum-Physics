@@ -17,7 +17,7 @@ The ideal instrument measures $F(t)=\mathrm{tr}(U(t))/r$, visibility $V=|F|$. St
 Define the Hermitian generator in turns per unit area fraction, its mean and the integrated rate variance
 $$
  H=\frac{U^\dagger U'}{2\pi i},\qquad h=\frac{\mathrm{tr}H}{r},\qquad
- K=\int_0^1\sigma^2\,dt,\qquad \sigma^2=\frac{\mathrm{tr}(H-hI)^2}{r}.
+ K=\int_0^1\sigma^2\,dt,\qquad \sigma^2=\frac{\mathrm{tr}[(H-hI)^2]}{r}.
 $$
 Here the trace in the last formula acts on the squared matrix. $K$ changes under reparametrization. It is not energy in joules. A common phase changes $h$ but leaves $K$ unchanged. The mean turn $\nu=\int h$ is the winding of $\det U$ divided by $r$, by logarithmic differentiation. For a bundle the determinant transports by the trace connection, so integrating its curvature over these caps gives that same signed winding in turns. Only an extra physical identification connects $\nu$ to action in chosen units. Write $d=\mathrm{dist}(\nu,\mathbb Z)$. Changing the reference by a closed common phase changes $\nu$ by an integer.
 
