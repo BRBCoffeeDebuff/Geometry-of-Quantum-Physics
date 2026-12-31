@@ -9,7 +9,7 @@ Use [70Q](fourrays.md). For the trace of its positive transverse matrix quartic,
 ## Screen
 
 * [Dai, Gorbachev and Tikhonov, Proposition 5.2](https://arxiv.org/pdf/1708.09837#page=17), arXiv version, gives the exact Nikolskii ratio for general nonnegative spherical polynomials. Here the candidate is a trace of a **transverse** matrix polynomial, even and homogeneous. [Gustafsson and Capek, Eq. (29)](https://arxiv.org/pdf/1812.07058#page=7), [IEEE TAP](https://doi.org/10.1109/TAP.2019.2916760), review Harrington's modal directivity. Antenna mode bounds give close analogues for sums of intensities. Do not assume a square decomposition into transverse polynomial vectors for every admissible matrix.
-* Spherical designs, the icosahedron rule, the rank count for degree-four quadrature and tight frames are established. Compare [Delsarte, Goethals and Seidel](https://doi.org/10.1016/0097-3165%2877%2990076-8), [recent tight-design discussion, introduction](https://arxiv.org/pdf/2612.17520#page=1), preprint, and [70P](threedirections-protocol.md). Looked through earlier and subsequent designs, antenna bounds, scalar sharp inequalities, matrix positivity and optical probes, using available papers and abstracts. No priority claim.
+* Spherical designs, the icosahedron rule, the rank count for degree-four quadrature and tight frames are established. Compare [Delsarte, Goethals and Seidel](https://doi.org/10.1007/BF03187604), [recent tight-design discussion, introduction](https://arxiv.org/pdf/2612.17520#page=1), preprint, and [70P](threedirections-protocol.md). Looked through earlier and subsequent designs, antenna bounds, scalar sharp inequalities, matrix positivity and optical probes, using available papers and abstracts. No priority claim.
 
 ## Before calculation
 
@@ -36,4 +36,7 @@ site:arxiv.org tetrahedron icosahedron minimal number real projective 2 design f
 "Nikolskii constants for polynomials on the unit sphere" journal Dai Gorbachev Tikhonov DOI
 "icosahedron" "spherical 5-design" projective six lines theorem invariant Delsarte Goethals Seidel weighted
 "maximal directivity" "electric dipole" "magnetic quadrupole" same parity limit 4 dipoles antenna spherical modes
+Delsarte Goethals Seidel spherical codes and designs 1977 doi geometry dedicata Theorem Fisher bound
+"10.1016/0097-3165(77)90076-8"
+"maximum gain effective area and directivity" capek gustafsson publication
 ~~~
