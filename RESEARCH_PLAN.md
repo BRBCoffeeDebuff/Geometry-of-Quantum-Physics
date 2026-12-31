@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 67Q.** Screen whether a fixed Fourier mixer and a finite set of phase masks alone suffice, including calibration errors and a dark-input control.
+**Current assignment — Note 67R.** Screen whether independent random quarter-turns on input arms suffice using only single-input optical powers and verified phase statistics.
 
 ## Current assessment
 
@@ -166,14 +166,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 67P |
+| Criterion | Assessment after 67Q |
 |---|---|
-| Proof | [67P](LocalExchange/brightest.md) A randomized 31-mode calculation separates a locally funded wave from the photon prediction at 50% absorption. The conservative excess is .02621 per launch. |
-| Simplicity | One largest heat reading replaces the label history, two receiver banks and a specified input direction. |
-| Measurable distinction | [Design](LocalExchange/brightest-protocol.md) and [simulations](LocalExchange/brightest-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [67Q](LocalExchange/phasemixer.md) A fixed Fourier mixer with changing phases can retain the 50% absorption comparison. A frozen phase control passes every separate input intensity test and can fake the result. |
+| Simplicity | Relative optical overlaps remove an absolute phase calibration and a physical bypass. |
+| Measurable distinction | [Design](LocalExchange/phasemixer-protocol.md) and [simulations](LocalExchange/phasemixer-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The comparison needs a closed energy audit, bounded local stores and errors, and calibrated mixing after commitment. A 40% control loses the separation.
+**Current limit.** The relative tests may be expensive and must cover all sectors, including modes that ignore the phase controls.
 
 ## Progress
 
@@ -1264,8 +1264,9 @@
 | [67N](LocalExchange/tworeaders.md) | Can one thermometer choose a receiver and another check its heat? | A separate signed check tolerates large random errors under a conditional calibration. Copying the selector or clipping negative baseline noise can manufacture a signal. |
 | [67O](LocalExchange/opposite.md) | Can one signed reading per lamp be enough? | One noisy reading per port can suffice with a penalty for two low readings. Omitting the penalty can turn a .01-unit wave into a false positive. |
 | [67P](LocalExchange/brightest.md) | Can randomizing the optical basis tolerate half the light escaping? | A randomized 31-mode calculation separates a locally funded wave from the photon prediction at 50% absorption. The conservative excess is .02621 per launch. |
-| [67Q](#from-a-wave-to-a-detector-record) | Screen whether a fixed Fourier mixer and a finite set of phase masks alone suffice, including calibration errors and a dark-input control. | Next |
-| [67R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [67Q](LocalExchange/phasemixer.md) | Can one fixed mixer and changing phases replace 32 different routes? | A fixed Fourier mixer with changing phases can retain the 50% absorption comparison. A frozen phase control passes every separate input intensity test and can fake the result. |
+| [67R](#from-a-wave-to-a-detector-record) | Screen whether independent random quarter-turns on input arms suffice using only single-input optical powers and verified phase statistics. | Next |
+| [67S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5347,7 +5348,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 67P.** One largest heat reading replaces the label history, two receiver banks and a specified input direction.
 
-**Next assignment, 67Q.** Screen whether a fixed Fourier mixer and a finite set of phase masks alone suffice, including calibration errors and a dark-input control.
+**Decision 1036, 31 December 2026.** [67Q](LocalExchange/phasemixer.md) A fixed Fourier mixer with changing phases can retain the 50% absorption comparison. A frozen phase control passes every separate input intensity test and can fake the result. The relative tests may be expensive and must cover all sectors, including modes that ignore the phase controls.
+
+**Simplicity check after 67Q.** Relative optical overlaps remove an absolute phase calibration and a physical bypass.
+
+**Next assignment, 67R.** Screen whether independent random quarter-turns on input arms suffice using only single-input optical powers and verified phase statistics.
 
 ## Define what light could minimize
 
@@ -7622,6 +7627,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[67O · Check the lamp across the table](LocalExchange/opposite.md)** One noisy reading per port can suffice with a penalty for two low readings. Omitting the penalty can turn a .01-unit wave into a false positive.
 
 **[67P · How hot can the hottest receiver get?](LocalExchange/brightest.md)** A randomized 31-mode calculation separates a locally funded wave from the photon prediction at 50% absorption. The conservative excess is .02621 per launch.
+
+**[67Q · One mixer and 31 phase patterns](LocalExchange/phasemixer.md)** A fixed Fourier mixer with changing phases can retain the 50% absorption comparison. A frozen phase control passes every separate input intensity test and can fake the result.
 
 ## Decide what survives
 
