@@ -18,9 +18,9 @@ Notes 60A–60G start from an empty receiver and a calibrated maximum step. Note
 
 **[Short guide · Does the quickest wave always pay the same amount?](what-a-contact-fixes.md)**
 
-[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md) · [60X](filters.md) · [60Y](angles-filter.md) · [60Z](profiles.md) · [61A](shutters.md) · [61B](motion.md) · [61C](leakage.md) · [61D](ordering.md) · [61E](open.md) · [61F](exceptions.md) · [61G](delayed.md) · [61H](memory.md) · [61I](remaining.md) · [61J](coherent.md) · [61K](purity.md) · [61L](two-windows.md) · [61M](budget.md) · [61N](volume.md) · [61O](dark-train.md) · [61P](after-click.md) · [61Q](mixed-ready.md) · [61R](nine-waves.md) · [61S](smallest.md) · [61T](range.md) · [61U](capacity.md) · [61V](one-link.md) · [61W](two-minima.md) · [61X](near-minimum.md)
+[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md) · [60X](filters.md) · [60Y](angles-filter.md) · [60Z](profiles.md) · [61A](shutters.md) · [61B](motion.md) · [61C](leakage.md) · [61D](ordering.md) · [61E](open.md) · [61F](exceptions.md) · [61G](delayed.md) · [61H](memory.md) · [61I](remaining.md) · [61J](coherent.md) · [61K](purity.md) · [61L](two-windows.md) · [61M](budget.md) · [61N](volume.md) · [61O](dark-train.md) · [61P](after-click.md) · [61Q](mixed-ready.md) · [61R](nine-waves.md) · [61S](smallest.md) · [61T](range.md) · [61U](capacity.md) · [61V](one-link.md) · [61W](two-minima.md) · [61X](near-minimum.md) · [61Y](unread.md)
 
-**Next assignment 61Y** · Screen whether a return experiment can replace the physical dimension and angle assumptions. Compare a sharp intermediate energy record with a coherent reverse and test which missed branches can fake a return.
+**Next assignment 61Z** · Screen an energy-generated phase comparison. Separate a phase change observed on light from a controlled relative phase on a reference. Test what each can bound about the payment variance without counting hidden states.
 
 ## Replay
 
@@ -31,7 +31,7 @@ python3 -m pip install -r LocalExchange/requirements.txt
 python3 -B LocalExchange/verify.py
 ~~~
 
-The [checker](verify.py) copies the programs into temporary storage and compares 122 tables and 50 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
+The [checker](verify.py) copies the programs into temporary storage and compares 125 tables and 51 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
 
 Each note gives its own design and prior search, code, data, controls, tolerances and decision. Scripts share output conventions in [common.py](common.py). For 61F, run [61E](open.py) first to generate the [exact inputs](open-cells.csv) for [61F](exceptions.py). The checker does this automatically. Time evolutions use the stated inverse angular frequency. In the later studies the meter reading is calibrated independently from the time generator. Grid points are deterministic. The hypotheses concern unitary models and assume the Born readout. Statistical rules below are alternative, individually specified experiments. Choose the test before collecting data. If running several for a single claim, divide the desired family error by the number of tests and recalculate the stated sample sizes. Include missing records in the worst direction. Calibration failures require a separate error allocation.
 
@@ -536,3 +536,13 @@ The two-angle estimate is short. Counting individual receipts is cheaper when av
 [Source 9e5d2899](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9e5d28997b219a473842cc49cfaef1ede08f128d) · [Protocol 4d19dd77](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4d19dd77d2c4bc5b35a6b24f1da862afbf5cf15c) · [Prior work and test design](near-minimum-protocol.md) · [Program](near-minimum.py) · [Data](near-minimum-data.csv) · [Checks](near-minimum-tests.csv) · [Calibration](near-minimum-probes.csv) · [Replay](README.md#replay)
 
 Next step at this checkpoint — Screen whether a return experiment can replace the physical dimension and angle assumptions. Compare a sharp intermediate energy record with a coherent reverse and test which missed branches can fake a return.
+
+### [61Y · Light can return while the meter pays two amounts](unread.md)
+
+Can a return reveal how many different payments occurred? Resolving the meter energy can lower a full return from one to one half. Light alone can return perfectly for exactly the same two payments. A common partial return still gives a one-sided test.
+
+The complete return reduces to the probability that two receipts agree. This is established entanglement fidelity algebra. An inaccessible reference or an uncontrolled change in the inverse can defeat the interpretation. The return alone does not give the energy scale.
+
+[Source af0ecfb9](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/af0ecfb93d0a2f08def3c5326fb7d6560c44bc5d) · [Protocol 7883c992](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/7883c992fff95f606ab19baef15e00d04df4bf21) · [Prior work and test design](unread-protocol.md) · [Program](unread.py) · [Data](unread-data.csv) · [Controls](unread-tests.csv) · [Trials](unread-probes.csv) · [Replay](README.md#replay)
+
+Next step at this checkpoint — Screen an energy-generated phase comparison. Separate a phase change observed on light from a controlled relative phase on a reference. Test what each can bound about the payment variance without counting hidden states.

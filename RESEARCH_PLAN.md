@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 61Y.** Screen whether a return experiment can replace the physical dimension and angle assumptions. Compare a sharp intermediate energy record with a coherent reverse and test which missed branches can fake a return.
+**Current assignment — Note 61Z.** Screen an energy-generated phase comparison. Separate a phase change observed on light from a controlled relative phase on a reference. Test what each can bound about the payment variance without counting hidden states.
 
 ## Current assessment
 
@@ -108,14 +108,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 61X |
+| Criterion | Assessment after 61Y |
 |---|---|
-| Proof | [61X](LocalExchange/near-minimum.md) A nearly minimal crossing can bound the gap hidden in nearly equal means. For four modes and two accepted states the example excludes a gap of two units even after the calibration allowances. |
-| Simplicity | The two-angle estimate is short. Counting individual receipts is cheaper when available. |
-| Measurable distinction | [Design](LocalExchange/near-minimum-protocol.md) and [simulations](LocalExchange/near-minimum-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [61Y](LocalExchange/unread.md) Resolving the meter energy can lower a full return from one to one half. Light alone can return perfectly for exactly the same two payments. A common partial return still gives a one-sided test. |
+| Simplicity | The complete return reduces to the probability that two receipts agree. This is established entanglement fidelity algebra. |
+| Measurable distinction | [Design](LocalExchange/unread-protocol.md) and [simulations](LocalExchange/unread-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** An omitted coupling can reverse the inference. The dimension and total angle are separate physical inputs.
+**Current limit.** An inaccessible reference or an uncontrolled change in the inverse can defeat the interpretation. The return alone does not give the energy scale.
 
 ## Progress
 
@@ -1058,8 +1058,9 @@
 | [61V](LocalExchange/one-link.md) | Does one boundary link limit the number of states behind a detector mark? | An integrated sum of coupling strengths must cover the sum of transfer angles. A mixed ready state cannot attain the unrestricted minimum at positive success. One fixed link can nevertheless transfer every mode at the minimum and leave the energy payment ambiguous. |
 | [61W](LocalExchange/two-minima.md) | What if the boundary cost is minimized subject to the smallest accepting dimension? | At the coupling bound for a fixed accepting dimension the entire range of meter energies is visible in the input-dependent means. A constant mean then forces one receipt. Optimizing with a fixed, larger ready mixture can fail. |
 | [61X](LocalExchange/near-minimum.md) | How close to the minimum must a receiver be to reveal its payment gap? | A nearly minimal crossing can bound the gap hidden in nearly equal means. For four modes and two accepted states the example excludes a gap of two units even after the calibration allowances. |
-| [61Y](#from-a-wave-to-a-detector-record) | Screen whether a return experiment can replace the physical dimension and angle assumptions. Compare a sharp intermediate energy record with a coherent reverse and test which missed branches can fake a return. | Next |
-| [61Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [61Y](LocalExchange/unread.md) | Can a return reveal how many different payments occurred? | Resolving the meter energy can lower a full return from one to one half. Light alone can return perfectly for exactly the same two payments. A common partial return still gives a one-sided test. |
+| [61Z](#from-a-wave-to-a-detector-record) | Screen an energy-generated phase comparison. Separate a phase change observed on light from a controlled relative phase on a reference. Test what each can bound about the payment variance without counting hidden states. | Next |
+| [61[ onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4528,7 +4529,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 61X.** The two-angle estimate is short. Counting individual receipts is cheaper when available.
 
-**Next assignment, 61Y.** Screen whether a return experiment can replace the physical dimension and angle assumptions. Compare a sharp intermediate energy record with a coherent reverse and test which missed branches can fake a return.
+**Decision 888, 31 December 2026.** [61Y](LocalExchange/unread.md) Resolving the meter energy can lower a full return from one to one half. Light alone can return perfectly for exactly the same two payments. A common partial return still gives a one-sided test. An inaccessible reference or an uncontrolled change in the inverse can defeat the interpretation. The return alone does not give the energy scale.
+
+**Simplicity check after 61Y.** The complete return reduces to the probability that two receipts agree. This is established entanglement fidelity algebra.
+
+**Next assignment, 61Z.** Screen an energy-generated phase comparison. Separate a phase change observed on light from a controlled relative phase on a reference. Test what each can bound about the payment variance without counting hidden states.
 
 ## Define what light could minimize
 
@@ -6507,6 +6512,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[61W · What two successive minima can fix](LocalExchange/two-minima.md)** At the coupling bound for a fixed accepting dimension the entire range of meter energies is visible in the input-dependent means. A constant mean then forces one receipt. Optimizing with a fixed, larger ready mixture can fail.
 
 **[61X · A finite test of the minimum-angle explanation](LocalExchange/near-minimum.md)** A nearly minimal crossing can bound the gap hidden in nearly equal means. For four modes and two accepted states the example excludes a gap of two units even after the calibration allowances.
+
+**[61Y · Light can return while the meter pays two amounts](LocalExchange/unread.md)** Resolving the meter energy can lower a full return from one to one half. Light alone can return perfectly for exactly the same two payments. A common partial return still gives a one-sided test.
 
 ## Decide what survives
 
