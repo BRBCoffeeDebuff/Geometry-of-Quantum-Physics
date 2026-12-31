@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 63X.** Screen whether the remaining exponential spectral preference could be ordinary causal filtering, or harmonic continuation to a different depth. Separate probabilities, phases, losses and delay.
+**Current assignment — Note 63Y.** Screen how much waiting is needed to approximate the harmonic slice, with a finite-band instrument bound and a constructive causal competitor.
 
 ## Current assessment
 
@@ -120,14 +120,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 63W |
+| Criterion | Assessment after 63X |
 |---|---|
-| Proof | [63W](LocalExchange/limitsplit.md) Separated bands admit a finite error bound. For arbitrarily close bands a 40% additivity failure can coexist with arbitrarily good conservation per energy at one delay. |
-| Simplicity | The direct comparison of two colors separately and together can replace an enormous cascade for a specified rival. |
-| Measurable distinction | [Design](LocalExchange/limitsplit-protocol.md) and [simulations](LocalExchange/limitsplit-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [63X](LocalExchange/depthfilter.md) Harmonic depth gives the exponential tilt on normalization. A causal passive filter can match finite-band intensities but cannot preserve the exact waveform up to any finite delay. |
+| Simplicity | One boundary calculation relates the action, high-frequency suppression and lost intensity. A conventional filter already accounts for the conditional spectrum. |
+| Measurable distinction | [Design](LocalExchange/depthfilter-protocol.md) and [simulations](LocalExchange/depthfilter-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Finite spectral resolution and calibration on faint fields limit what the exact uniqueness result establishes.
+**Current limit.** This is a linear causal obstruction. Finite samples, calibrated sources and general detectors require separate analysis.
 
 ## Progress
 
@@ -1121,8 +1121,9 @@
 | [63U](LocalExchange/scaled.md) | Does a change of observer eliminate the remaining exponential bias? | A frequency rescaling removes the exponential bias for a meter with no transforming reference. A detector with its own velocity permits any slope. |
 | [63V](LocalExchange/onepath.md) | Can one empty port and one delay force the action of a wave? | One delay with one empty input fixes the action integral under time shifts, collinear boosts and a stability bound on every band. |
 | [63W](LocalExchange/limitsplit.md) | What does a finite precision conservation test really exclude? | Separated bands admit a finite error bound. For arbitrarily close bands a 40% additivity failure can coexist with arbitrarily good conservation per energy at one delay. |
-| [63X](#from-a-wave-to-a-detector-record) | Screen whether the remaining exponential spectral preference could be ordinary causal filtering, or harmonic continuation to a different depth. Separate probabilities, phases, losses and delay. | Next |
-| [63Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [63X](LocalExchange/depthfilter.md) | Can sampling a harmonic surface at positive depth be an optical filter? | Harmonic depth gives the exponential tilt on normalization. A causal passive filter can match finite-band intensities but cannot preserve the exact waveform up to any finite delay. |
+| [63Y](#from-a-wave-to-a-detector-record) | Screen how much waiting is needed to approximate the harmonic slice, with a finite-band instrument bound and a constructive causal competitor. | Next |
+| [63Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4801,7 +4802,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 63W.** The direct comparison of two colors separately and together can replace an enormous cascade for a specified rival.
 
-**Next assignment, 63X.** Screen whether the remaining exponential spectral preference could be ordinary causal filtering, or harmonic continuation to a different depth. Separate probabilities, phases, losses and delay.
+**Decision 939, 31 December 2026.** [63X](LocalExchange/depthfilter.md) Harmonic depth gives the exponential tilt on normalization. A causal passive filter can match finite-band intensities but cannot preserve the exact waveform up to any finite delay. This is a linear causal obstruction. Finite samples, calibrated sources and general detectors require separate analysis.
+
+**Simplicity check after 63X.** One boundary calculation relates the action, high-frequency suppression and lost intensity. A conventional filter already accounts for the conditional spectrum.
+
+**Next assignment, 63Y.** Screen how much waiting is needed to approximate the harmonic slice, with a finite-band instrument bound and a constructive causal competitor.
 
 ## Define what light could minimize
 
@@ -6882,6 +6887,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[63V · Why one delay can single out action](LocalExchange/onepath.md)** One delay with one empty input fixes the action integral under time shifts, collinear boosts and a stability bound on every band.
 
 **[63W · How a 40% error can escape a precise delay test](LocalExchange/limitsplit.md)** Separated bands admit a finite error bound. For arbitrarily close bands a 40% additivity failure can coexist with arbitrarily good conservation per energy at one delay.
+
+**[63X · Is the depth of a harmonic surface a travel time?](LocalExchange/depthfilter.md)** Harmonic depth gives the exponential tilt on normalization. A causal passive filter can match finite-band intensities but cannot preserve the exact waveform up to any finite delay.
 
 ## Decide what survives
 
