@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 63F.** Screen whether adding a spare marked direction or changing the rotation path can respect the cap with finite coupling. Account for the time, extra states and energy this costs.
+**Current assignment — Note 63G.** Screen whether a stationary contact and a passing wave can replace the timed exchanges. Test the full outgoing waveform, missed marks and any cost of preparing it.
 
 ## Current assessment
 
@@ -116,14 +116,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 63E |
+| Criterion | Assessment after 63F |
 |---|---|
-| Proof | [63E](LocalExchange/peak.md) Two intersecting disks bound how fast the response overlap can shrink. The 25% cap requires at least 4.73906 scaled time units for perfect contrast in the ideal limit. |
-| Simplicity | A free turn and a sequence of short arcs approach the bound. Identical occupation histories can still hide different contrasts. |
-| Measurable distinction | [Design](LocalExchange/peak-protocol.md) and [simulations](LocalExchange/peak-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [63F](LocalExchange/shelf.md) A third marked direction and two simultaneous inversions per phase step permit exact return, perfect binary distinction and a 25% peak cap with finite strength. |
+| Simplicity | The cap follows from the total weight allowed into one coupled pair. The exchange phases pay for part of the sensing time. |
+| Measurable distinction | [Design](LocalExchange/shelf-protocol.md) and [simulations](LocalExchange/shelf-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The finite implementation overshot the cap in the final rotation. Ideal within-pulse reliability was never tested by an endpoint check.
+**Current limit.** The controls use a calibrated clock and an auxiliary energy. A 0.05 gap error violates the cap despite a nearly correct final signal.
 
 ## Progress
 
@@ -1099,8 +1099,9 @@
 | [63C](LocalExchange/exposure.md) | How little time can a successful probe spend with the mark missing? | For one final event, overlap bounds the two integrated probabilities of a missing mark. A known smooth exchange reaches the mean-cost limit on the infinite time line. |
 | [63D](LocalExchange/arc.md) | What is the least integrated absence at a fixed duration and readout contrast? | The complex overlap of two responses gives a sharp time and integrated-absence tradeoff with ideal end rotations. At duration $2\pi$ and unit separation perfect contrast costs 1.00770. |
 | [63E](LocalExchange/peak.md) | How soon can two gaps be distinguished if a mark must remain reliable at every time? | Two intersecting disks bound how fast the response overlap can shrink. The 25% cap requires at least 4.73906 scaled time units for perfect contrast in the ideal limit. |
-| [63F](#from-a-wave-to-a-detector-record) | Screen whether adding a spare marked direction or changing the rotation path can respect the cap with finite coupling. Account for the time, extra states and energy this costs. | Next |
-| [63G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [63F](LocalExchange/shelf.md) | Can a finite probe obey the peak cap through the entire return? | A third marked direction and two simultaneous inversions per phase step permit exact return, perfect binary distinction and a 25% peak cap with finite strength. |
+| [63G](#from-a-wave-to-a-detector-record) | Screen whether a stationary contact and a passing wave can replace the timed exchanges. Test the full outgoing waveform, missed marks and any cost of preparing it. | Next |
+| [63H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4705,7 +4706,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 63E.** A free turn and a sequence of short arcs approach the bound. Identical occupation histories can still hide different contrasts.
 
-**Next assignment, 63F.** Screen whether adding a spare marked direction or changing the rotation path can respect the cap with finite coupling. Account for the time, extra states and energy this costs.
+**Decision 921, 31 December 2026.** [63F](LocalExchange/shelf.md) A third marked direction and two simultaneous inversions per phase step permit exact return, perfect binary distinction and a 25% peak cap with finite strength. The controls use a calibrated clock and an auxiliary energy. A 0.05 gap error violates the cap despite a nearly correct final signal.
+
+**Simplicity check after 63F.** The cap follows from the total weight allowed into one coupled pair. The exchange phases pay for part of the sensing time.
+
+**Next assignment, 63G.** Screen whether a stationary contact and a passing wave can replace the timed exchanges. Test the full outgoing waveform, missed marks and any cost of preparing it.
 
 ## Define what light could minimize
 
@@ -6750,6 +6755,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[63D · How a deadline bends the least disturbing path](LocalExchange/arc.md)** The complex overlap of two responses gives a sharp time and integrated-absence tradeoff with ideal end rotations. At duration $2\pi$ and unit separation perfect contrast costs 1.00770.
 
 **[63E · A cap on temporary erasure imposes a minimum time](LocalExchange/peak.md)** Two intersecting disks bound how fast the response overlap can shrink. The 25% cap requires at least 4.73906 scaled time units for perfect contrast in the ideal limit.
+
+**[63F · A finite probe can keep the mark within the cap](LocalExchange/shelf.md)** A third marked direction and two simultaneous inversions per phase step permit exact return, perfect binary distinction and a 25% peak cap with finite strength.
 
 ## Decide what survives
 
