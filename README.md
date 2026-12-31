@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [What a cycle counter costs a clock dial](LocalExchange/cycledate.md) For four positions, reading the visit perfectly costs .13335 in the sum of the two window scores. The two-path estimate gives only .0625. [Limits and next step](LocalExchange/README.md#research-record)
+**Current finding** · [The price of a dial in actual timestamp spread](LocalExchange/dialwidth.md) A four-position dial approaching its best phase and date score has a sharp asymptotic cost of 5/24 for timestamp variance times score loss in slot units. [Limits and next step](LocalExchange/README.md#research-record)
 
 [Can the same flash tell us when and which color?](LocalExchange/what-a-clock-can-label.md) Three counts test whether a color belongs to the same time stamp. A four-arm comparison tests the shape of the beat. [Proofs and replay](LocalExchange/README.md).
 
@@ -944,6 +944,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [64Y · Can a finite superposition test replace the entire spectral calibration?](LocalExchange/datepairs.md) | The known phase and path tradeoff can be read with pairs of delayed pulses and an arbitrary second label. A hidden preparation bit can fake a large excess. |
 | [64Z · Do two overlapping date tests force the missing interference?](LocalExchange/lastdate.md) | The sum of two score shortfalls bounds the lost phase contrast between the endpoints they never compare. The linear coefficient is sharp. |
 | [65A · What does it cost to identify the visit to the same dial position?](LocalExchange/cycledate.md) | For four positions, reading the visit perfectly costs .13335 in the sum of the two window scores. The two-path estimate gives only .0625. |
+| [65B · How wide must a translating clock become near the optimal dial score?](LocalExchange/dialwidth.md) | A four-position dial approaching its best phase and date score has a sharp asymptotic cost of 5/24 for timestamp variance times score loss in slot units. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
