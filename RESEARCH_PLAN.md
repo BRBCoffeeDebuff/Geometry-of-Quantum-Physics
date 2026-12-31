@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 62T.** Screen whether waiting until the wave leaves allows a local Ramsey experiment with the crossing still active. Bound the finite error by ordinary observations made before and during the probe.
+**Current assignment — Note 62U.** Screen whether a local equation for a bit quadrature can give the gap exactly without waiting for escape, even with unknown hopping. Test a phase error in the interaction.
 
 ## Current assessment
 
@@ -114,14 +114,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 62S |
+| Criterion | Assessment after 62T |
 |---|---|
-| Proof | [62S](LocalExchange/offset.md) Two distinct detector payments give identical records under every common intervention preserving the correlation between location and mark. A separate Ramsey preparation distinguishes them. |
-| Simplicity | Testing which states the controls can reach resolves the apparent contradiction between an imposed angle and a measured precession. |
-| Measurable distinction | [Design](LocalExchange/offset-protocol.md) and [simulations](LocalExchange/offset-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [62T](LocalExchange/after.md) A local pulse and two unpulsed occupation measurements bound the error of treating a connected bit as free. The example separates two otherwise identical lines. |
+| Simplicity | Moving the rotation along the ordinary trajectory isolates the one crossing term that can spoil the reading. |
+| Measurable distinction | [Design](LocalExchange/after-protocol.md) and [simulations](LocalExchange/after-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** This is a statement about the accessible subspace. Pausing the link and preparing the bit independently require physical controls.
+**Current limit.** The method requires little occupation near the contact during the probe. Empty source readings at both endpoints are insufficient.
 
 ## Progress
 
@@ -1085,8 +1085,9 @@
 | [62Q](LocalExchange/unlit.md) | Do silent directions force identical receiver spectra? | For the trine, all perpendicular inputs staying dark at all times forces equal energy laws at the contacts. Four directions from two bases can evade the conclusion. |
 | [62R](LocalExchange/listen.md) | Can a single dark port compare the spectra of the other two? | The randomized dark rate equals a positive weighted spectral difference between the other two trine arms. Moving only the monitor changes sensitivity and cannot create an ideal mismatch signal. |
 | [62S](LocalExchange/offset.md) | Can a phase change reveal the energy of a mark? | Two distinct detector payments give identical records under every common intervention preserving the correlation between location and mark. A separate Ramsey preparation distinguishes them. |
-| [62T](#from-a-wave-to-a-detector-record) | Screen whether waiting until the wave leaves allows a local Ramsey experiment with the crossing still active. Bound the finite error by ordinary observations made before and during the probe. | Next |
-| [62U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [62T](LocalExchange/after.md) | Can the detector tell us its gap while the line stays connected? | A local pulse and two unpulsed occupation measurements bound the error of treating a connected bit as free. The example separates two otherwise identical lines. |
+| [62U](#from-a-wave-to-a-detector-record) | Screen whether a local equation for a bit quadrature can give the gap exactly without waiting for escape, even with unknown hopping. Test a phase error in the interaction. | Next |
+| [62V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4642,7 +4643,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 62S.** Testing which states the controls can reach resolves the apparent contradiction between an imposed angle and a measured precession.
 
-**Next assignment, 62T.** Screen whether waiting until the wave leaves allows a local Ramsey experiment with the crossing still active. Bound the finite error by ordinary observations made before and during the probe.
+**Decision 909, 31 December 2026.** [62T](LocalExchange/after.md) A local pulse and two unpulsed occupation measurements bound the error of treating a connected bit as free. The example separates two otherwise identical lines. The method requires little occupation near the contact during the probe. Empty source readings at both endpoints are insufficient.
+
+**Simplicity check after 62T.** Moving the rotation along the ordinary trajectory isolates the one crossing term that can spoil the reading.
+
+**Next assignment, 62U.** Screen whether a local equation for a bit quadrature can give the gap exactly without waiting for escape, even with unknown hopping. Test a phase error in the interaction.
 
 ## Define what light could minimize
 
@@ -6663,6 +6668,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[62R · One dark port compares two other contacts](LocalExchange/listen.md)** The randomized dark rate equals a positive weighted spectral difference between the other two trine arms. Moving only the monitor changes sensitivity and cannot create an ideal mismatch signal.
 
 **[62S · Why a prescribed phase misses the energy split](LocalExchange/offset.md)** Two distinct detector payments give identical records under every common intervention preserving the correlation between location and mark. A separate Ramsey preparation distinguishes them.
+
+**[62T · A detector can reveal its gap while it stays connected](LocalExchange/after.md)** A local pulse and two unpulsed occupation measurements bound the error of treating a connected bit as free. The example separates two otherwise identical lines.
 
 ## Decide what survives
 
