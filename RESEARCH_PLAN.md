@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 60D.** Screen whether pairwise distances through time plus the complete mean curve suffice to recognize an optimal contact.
+**Current assignment — Note 60E.** Screen whether a shortest transfer time at fixed frequency bandwidth selects an amount, including transfers into a whole energy band.
 
 ## Current assessment
 
@@ -94,14 +94,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 60C |
+| Criterion | Assessment after 60D |
 |---|---|
-| Proof | [60C](LocalExchange/alignment.md) Zero shortfall forces every occupied derivative direction onto its own energy step. A small shortfall bounds off-ladder readings. Even exact optimality can leave a one-in-nine chance of receiving nothing. |
-| Simplicity | One scalar equality identifies a whole active ladder at generic times, with no commuting assumption. |
-| Measurable distinction | [Design](LocalExchange/alignment-protocol.md) and [simulations](LocalExchange/alignment-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [60D](LocalExchange/angles.md) Identical ray distances, spectrum, exchange cap and power can conceal a 0.4608-step difference in the possible average. A three-time interference product separates the two models. |
+| Simplicity | Three measured phases around a closed triangle reveal what the pairwise angles lose. |
+| Measurable distinction | [Design](LocalExchange/angles-protocol.md) and [simulations](LocalExchange/angles-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The maximum step and the optimality premise still need physics. Equal spacing permits random receipts.
+**Current limit.** The phase test distinguishes two histories. Even complete overlaps need a physical rule connecting the wave to the receiver.
 
 ## Progress
 
@@ -997,8 +997,9 @@
 | [60A](LocalExchange/fork.md) | Can a strict bound on one exchange force a unique payment? | A single conserving contact can preserve every wave overlap, the exchange cap and the complete mean curve while changing final variance from zero to 9/64. |
 | [60B](LocalExchange/reach.md) | What is the sharpest receipt bound given a wave history and a maximum step? | The distance to a span of time derivatives bounds every receipt tail. A conserving chain attains every bound simultaneously, even with a finite budget. |
 | [60C](LocalExchange/alignment.md) | When does an optimal average force a physical ladder? | Zero shortfall forces every occupied derivative direction onto its own energy step. A small shortfall bounds off-ladder readings. Even exact optimality can leave a one-in-nine chance of receiving nothing. |
-| [60D](#from-a-wave-to-a-detector-record) | Screen whether pairwise distances through time plus the complete mean curve suffice to recognize an optimal contact. | Next |
-| [60E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [60D](LocalExchange/angles.md) | Can the whole distance history and power curve identify optimality? | Identical ray distances, spectrum, exchange cap and power can conceal a 0.4608-step difference in the possible average. A three-time interference product separates the two models. |
+| [60E](#from-a-wave-to-a-detector-record) | Screen whether a shortest transfer time at fixed frequency bandwidth selects an amount, including transfers into a whole energy band. | Next |
+| [60F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4272,7 +4273,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 60C.** One scalar equality identifies a whole active ladder at generic times, with no commuting assumption.
 
-**Next assignment, 60D.** Screen whether pairwise distances through time plus the complete mean curve suffice to recognize an optimal contact.
+**Decision 841, 31 December 2026.** [60D](LocalExchange/angles.md) Identical ray distances, spectrum, exchange cap and power can conceal a 0.4608-step difference in the possible average. A three-time interference product separates the two models. The phase test distinguishes two histories. Even complete overlaps need a physical rule connecting the wave to the receiver.
+
+**Simplicity check after 60D.** Three measured phases around a closed triangle reveal what the pairwise angles lose.
+
+**Next assignment, 60E.** Screen whether a shortest transfer time at fixed frequency bandwidth selects an amount, including transfers into a whole energy band.
 
 ## Define what light could minimize
 
@@ -6157,6 +6162,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[60B · How much energy could the wave have delivered?](LocalExchange/reach.md)** The distance to a span of time derivatives bounds every receipt tail. A conserving chain attains every bound simultaneously, even with a finite budget.
 
 **[60C · An optimal average can force equal spacing](LocalExchange/alignment.md)** Zero shortfall forces every occupied derivative direction onto its own energy step. A small shortfall bounds off-ladder readings. Even exact optimality can leave a one-in-nine chance of receiving nothing.
+
+**[60D · All the distances can miss a phase loop](LocalExchange/angles.md)** Identical ray distances, spectrum, exchange cap and power can conceal a 0.4608-step difference in the possible average. A three-time interference product separates the two models.
 
 ## Decide what survives
 

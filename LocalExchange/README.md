@@ -47,3 +47,13 @@ One scalar equality identifies a whole active ladder at generic times, with no c
 [Source 73e07c95](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/73e07c95afa374bbf1ac7c0d94cc05763c4db9bd) · [Protocol 265830bd](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/265830bdaf6899f2eb84bb6f1f83eb17471d7001) · [Prior work and test design](alignment-protocol.md) · [Program](alignment.py) · [Data](alignment-data.csv) · [Controls](alignment-tests.csv) · [Replay](README.md#replay)
 
 Next step — Screen whether pairwise distances through time plus the complete mean curve suffice to recognize an optimal contact.
+
+### [60D · All the distances can miss a phase loop](angles.md)
+
+Can the whole distance history and power curve identify optimality? Identical ray distances, spectrum, exchange cap and power can conceal a 0.4608-step difference in the possible average. A three-time interference product separates the two models.
+
+Three measured phases around a closed triangle reveal what the pairwise angles lose. The phase test distinguishes two histories. Even complete overlaps need a physical rule connecting the wave to the receiver.
+
+[Source 77a0a323](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/77a0a323c1870b4cc1bde84a93b4ef129b65090c) · [Protocol 0c8750c1](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/0c8750c11627f91137dfbbc106d3e4e9acb737ef) · [Prior work and test design](angles-protocol.md) · [Program](angles.py) · [Data](angles-data.csv) · [Controls](angles-tests.csv) · [Replay](README.md#replay)
+
+Next step — Screen whether a shortest transfer time at fixed frequency bandwidth selects an amount, including transfers into a whole energy band.
