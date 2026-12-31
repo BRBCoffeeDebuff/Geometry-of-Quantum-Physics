@@ -53,7 +53,7 @@ for d in [1,2,3,4,6,8,12]:
         assert abs(S-cap)<tol and abs(miss(d,d,a)-a**d)<tol
         assert abs(cover(q,d,0)-(1-a**d))<tol
         data.append(dict(n=d,D=d,lesser_mass=a,largest=1-a,miss=a**d,
-                   upper=cap,achieved=S,errors=1-cap))
+                   upper=cap,achieved=S,errors=.5*a**d/(1+sqrt(1-a**d))))
 save('finiteoctave-data',data)
 checks=[]
 for n,d,w in [(2,2,0),(2,2,1),(3,3,2),(4,2,1),(6,2,0),(8,3,2),(12,4,1),(2,3,0)]:
