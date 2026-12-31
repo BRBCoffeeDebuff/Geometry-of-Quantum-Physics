@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 61Q.** Screen the minimum physical dimension behind one mark when the ready state is mixed. Count every dynamical system, exclude an untouched purifier and check whether a single absorbing state can suffice.
+**Current assignment — Note 61R.** Screen a measurement of accepted output dimension using phase-resolved probe data with no delayed-path premise. Compare direct tomography with a smaller test and make the hidden-phase device a required control.
 
 ## Current assessment
 
@@ -106,14 +106,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 61P |
+| Criterion | Assessment after 61Q |
 |---|---|
-| Proof | [61P](LocalExchange/after-click.md) For a pure ready state and a flat response, each nonempty branch preserves the wave in its complete output. Monitoring leftover light limits the number of possible absorbing directions from below. |
-| Simplicity | A kernel dimension and a joint rate suffice. A flat lamp alone says nothing about recovery from the outgoing light. |
-| Measurable distinction | [Design](LocalExchange/after-click-protocol.md) and [simulations](LocalExchange/after-click-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [61Q](LocalExchange/mixed-ready.md) At uniform acceptance one in eight on four input modes, two physical absorbing states suffice with a mixed ready state. One is impossible under closed isometric dynamics. |
+| Simplicity | The single-direction constraint reuses the earlier vacuum calculation. Averaging the classical alternatives alone misses a constraint from reversibility. |
+| Measurable distinction | [Design](LocalExchange/mixed-ready-protocol.md) and [simulations](LocalExchange/mixed-ready-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The bound counts every hidden system. A purification of a mixed preparation could overstate the physical apparatus size.
+**Current limit.** Three grouped rates still require optical ordering. A single coherent accepting direction can violate that assumption and imitate them.
 
 ## Progress
 
@@ -1048,8 +1048,9 @@
 | [61N](LocalExchange/volume.md) | Can a randomized pulse bound every response in a chosen set of modes without a trace calibration? | A reference and a random-sign pulse train bound the best response on their selected span without measuring the whole detector trace. A hidden phase defeats the registered upper-only check. |
 | [61O](LocalExchange/dark-train.md) | Do equal time steps constrain both unusually bright and unusually dark readings? | Equal spacing tightens both bounds on a receiver that never favors the weaker delayed pulse. A coherent receiver and a power receiver still match all three grouped rates. |
 | [61P](LocalExchange/after-click.md) | Where can the wave survive a phase-insensitive click? | For a pure ready state and a flat response, each nonempty branch preserves the wave in its complete output. Monitoring leftover light limits the number of possible absorbing directions from below. |
-| [61Q](#from-a-wave-to-a-detector-record) | Screen the minimum physical dimension behind one mark when the ready state is mixed. Count every dynamical system, exclude an untouched purifier and check whether a single absorbing state can suffice. | Next |
-| [61R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [61Q](LocalExchange/mixed-ready.md) | How much room does one mark need with a mixed ready state? | At uniform acceptance one in eight on four input modes, two physical absorbing states suffice with a mixed ready state. One is impossible under closed isometric dynamics. |
+| [61R](#from-a-wave-to-a-detector-record) | Screen a measurement of accepted output dimension using phase-resolved probe data with no delayed-path premise. Compare direct tomography with a smaller test and make the hidden-phase device a required control. | Next |
+| [61S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4485,7 +4486,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 61P.** A kernel dimension and a joint rate suffice. A flat lamp alone says nothing about recovery from the outgoing light.
 
-**Next assignment, 61Q.** Screen the minimum physical dimension behind one mark when the ready state is mixed. Count every dynamical system, exclude an untouched purifier and check whether a single absorbing state can suffice.
+**Decision 880, 31 December 2026.** [61Q](LocalExchange/mixed-ready.md) At uniform acceptance one in eight on four input modes, two physical absorbing states suffice with a mixed ready state. One is impossible under closed isometric dynamics. Three grouped rates still require optical ordering. A single coherent accepting direction can violate that assumption and imitate them.
+
+**Simplicity check after 61Q.** The single-direction constraint reuses the earlier vacuum calculation. Averaging the classical alternatives alone misses a constraint from reversibility.
+
+**Next assignment, 61R.** Screen a measurement of accepted output dimension using phase-resolved probe data with no delayed-path premise. Compare direct tomography with a smaller test and make the hidden-phase device a required control.
 
 ## Define what light could minimize
 
@@ -6448,6 +6453,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[61O · A pulse train can be too dark](LocalExchange/dark-train.md)** Equal spacing tightens both bounds on a receiver that never favors the weaker delayed pulse. A coherent receiver and a power receiver still match all three grouped rates.
 
 **[61P · Where did the wave go after a click?](LocalExchange/after-click.md)** For a pure ready state and a flat response, each nonempty branch preserves the wave in its complete output. Monitoring leftover light limits the number of possible absorbing directions from below.
+
+**[61Q · Two states can hold a four-slot click](LocalExchange/mixed-ready.md)** At uniform acceptance one in eight on four input modes, two physical absorbing states suffice with a mixed ready state. One is impossible under closed isometric dynamics.
 
 ## Decide what survives
 

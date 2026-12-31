@@ -16,9 +16,9 @@ Notes 60A–60G start from an empty receiver and a calibrated maximum step. Note
 
 **[Short guide · Does the quickest wave always pay the same amount?](what-a-contact-fixes.md)**
 
-[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md) · [60X](filters.md) · [60Y](angles-filter.md) · [60Z](profiles.md) · [61A](shutters.md) · [61B](motion.md) · [61C](leakage.md) · [61D](ordering.md) · [61E](open.md) · [61F](exceptions.md) · [61G](delayed.md) · [61H](memory.md) · [61I](remaining.md) · [61J](coherent.md) · [61K](purity.md) · [61L](two-windows.md) · [61M](budget.md) · [61N](volume.md) · [61O](dark-train.md) · [61P](after-click.md)
+[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md) · [60X](filters.md) · [60Y](angles-filter.md) · [60Z](profiles.md) · [61A](shutters.md) · [61B](motion.md) · [61C](leakage.md) · [61D](ordering.md) · [61E](open.md) · [61F](exceptions.md) · [61G](delayed.md) · [61H](memory.md) · [61I](remaining.md) · [61J](coherent.md) · [61K](purity.md) · [61L](two-windows.md) · [61M](budget.md) · [61N](volume.md) · [61O](dark-train.md) · [61P](after-click.md) · [61Q](mixed-ready.md)
 
-**Next assignment 61Q** · Screen the minimum physical dimension behind one mark when the ready state is mixed. Count every dynamical system, exclude an untouched purifier and check whether a single absorbing state can suffice.
+**Next assignment 61R** · Screen a measurement of accepted output dimension using phase-resolved probe data with no delayed-path premise. Compare direct tomography with a smaller test and make the hidden-phase device a required control.
 
 ## Replay
 
@@ -29,7 +29,7 @@ python3 -m pip install -r LocalExchange/requirements.txt
 python3 -B LocalExchange/verify.py
 ~~~
 
-The [checker](verify.py) copies the programs into temporary storage and compares 97 tables and 42 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
+The [checker](verify.py) copies the programs into temporary storage and compares 100 tables and 43 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
 
 Each note gives its own design and prior search, code, data, controls, tolerances and decision. Scripts share output conventions in [common.py](common.py). For 61F, run [61E](open.py) first to generate the [exact inputs](open-cells.csv) for [61F](exceptions.py). The checker does this automatically. Time evolutions use the stated inverse angular frequency. In the later studies the meter reading is calibrated independently from the time generator. Grid points are deterministic. The hypotheses concern unitary models and assume the Born readout. Statistical rules below are alternative, individually specified experiments. Choose the test before collecting data. If running several for a single claim, divide the desired family error by the number of tests and recalculate the stated sample sizes. Include missing records in the worst direction. Calibration failures require a separate error allocation.
 
@@ -454,3 +454,13 @@ A kernel dimension and a joint rate suffice. A flat lamp alone says nothing abou
 [Source 38a9fbc3](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/38a9fbc3a2ef67ef4b5f539680f2fcb7e337d5f7) · [Protocol 949f66e7](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/949f66e7d606c78f69dc5bf67ffddd2f135cbc59) · [Prior work and test design](after-click-protocol.md) · [Program](after-click.py) · [Data](after-click-data.csv) · [Tests](after-click-tests.csv) · [Probes](after-click-probes.csv) · [Replay](README.md#replay)
 
 Next step at this checkpoint — Screen the minimum physical dimension behind one mark when the ready state is mixed. Count every dynamical system, exclude an untouched purifier and check whether a single absorbing state can suffice.
+
+### [61Q · Two states can hold a four-slot click](mixed-ready.md)
+
+How much room does one mark need with a mixed ready state? At uniform acceptance one in eight on four input modes, two physical absorbing states suffice with a mixed ready state. One is impossible under closed isometric dynamics.
+
+The single-direction constraint reuses the earlier vacuum calculation. Averaging the classical alternatives alone misses a constraint from reversibility. Three grouped rates still require optical ordering. A single coherent accepting direction can violate that assumption and imitate them.
+
+[Source f9565769](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f956576902754dadae45b32054bd34cc34bef626) · [Protocol 9ea0ac6b](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9ea0ac6bd6049ee98d95508d20fa3deddd0a298f) · [Prior work and test design](mixed-ready-protocol.md) · [Program](mixed-ready.py) · [Data](mixed-ready-data.csv) · [Tests](mixed-ready-tests.csv) · [Probes](mixed-ready-probes.csv) · [Replay](README.md#replay)
+
+Next step at this checkpoint — Screen a measurement of accepted output dimension using phase-resolved probe data with no delayed-path premise. Compare direct tomography with a smaller test and make the hidden-phase device a required control.
