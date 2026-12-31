@@ -16,9 +16,9 @@ Notes 60A–60G start from an empty receiver and a calibrated maximum step. Note
 
 **[Short guide · Does the quickest wave always pay the same amount?](what-a-contact-fixes.md)**
 
-[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md) · [60X](filters.md) · [60Y](angles-filter.md) · [60Z](profiles.md) · [61A](shutters.md) · [61B](motion.md) · [61C](leakage.md) · [61D](ordering.md) · [61E](open.md) · [61F](exceptions.md) · [61G](delayed.md) · [61H](memory.md) · [61I](remaining.md) · [61J](coherent.md) · [61K](purity.md) · [61L](two-windows.md) · [61M](budget.md) · [61N](volume.md) · [61O](dark-train.md) · [61P](after-click.md) · [61Q](mixed-ready.md)
+[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md) · [60X](filters.md) · [60Y](angles-filter.md) · [60Z](profiles.md) · [61A](shutters.md) · [61B](motion.md) · [61C](leakage.md) · [61D](ordering.md) · [61E](open.md) · [61F](exceptions.md) · [61G](delayed.md) · [61H](memory.md) · [61I](remaining.md) · [61J](coherent.md) · [61K](purity.md) · [61L](two-windows.md) · [61M](budget.md) · [61N](volume.md) · [61O](dark-train.md) · [61P](after-click.md) · [61Q](mixed-ready.md) · [61R](nine-waves.md)
 
-**Next assignment 61R** · Screen a measurement of accepted output dimension using phase-resolved probe data with no delayed-path premise. Compare direct tomography with a smaller test and make the hidden-phase device a required control.
+**Next assignment 61S** · Screen whether the minimum possible accepted dimension and an input-independent mean energy force a fixed individual payment. Require energy conservation and a specified residual system. Compare with the earlier clock and fastest-contact counterexamples.
 
 ## Replay
 
@@ -29,7 +29,7 @@ python3 -m pip install -r LocalExchange/requirements.txt
 python3 -B LocalExchange/verify.py
 ~~~
 
-The [checker](verify.py) copies the programs into temporary storage and compares 100 tables and 43 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
+The [checker](verify.py) copies the programs into temporary storage and compares 103 tables and 44 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
 
 Each note gives its own design and prior search, code, data, controls, tolerances and decision. Scripts share output conventions in [common.py](common.py). For 61F, run [61E](open.py) first to generate the [exact inputs](open-cells.csv) for [61F](exceptions.py). The checker does this automatically. Time evolutions use the stated inverse angular frequency. In the later studies the meter reading is calibrated independently from the time generator. Grid points are deterministic. The hypotheses concern unitary models and assume the Born readout. Statistical rules below are alternative, individually specified experiments. Choose the test before collecting data. If running several for a single claim, divide the desired family error by the number of tests and recalculate the stated sample sizes. Include missing records in the worst direction. Calibration failures require a separate error allocation.
 
@@ -464,3 +464,13 @@ The single-direction constraint reuses the earlier vacuum calculation. Averaging
 [Source f9565769](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f956576902754dadae45b32054bd34cc34bef626) · [Protocol 9ea0ac6b](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9ea0ac6bd6049ee98d95508d20fa3deddd0a298f) · [Prior work and test design](mixed-ready-protocol.md) · [Program](mixed-ready.py) · [Data](mixed-ready-data.csv) · [Tests](mixed-ready-tests.csv) · [Probes](mixed-ready-probes.csv) · [Replay](README.md#replay)
 
 Next step at this checkpoint — Screen a measurement of accepted output dimension using phase-resolved probe data with no delayed-path premise. Compare direct tomography with a smaller test and make the hidden-phase device a required control.
+
+### [61R · Nine waves rule out one accepting state](nine-waves.md)
+
+Can nine probe waves rule out a single absorbing state without any delay comparison? Nine fixed binary probabilities near one in eight can rule out one physical accepting state on four input modes without a delay assumption. Any eight exact rates of one in eight admit a one-state fit.
+
+Three pairs at three phases replace the delay-order premise. The argument uses the known Hesse geometry and rank reduction. This is a bound on hidden output dimension within a quantum model. The size of a payment and its individual realization are unresolved.
+
+[Source 8147f680](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/8147f68042537cfd05d697fdca09bec879cdc27f) · [Protocol 747a7f75](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/747a7f75f7f516aea181351a3fd5a03f2e2637d8) · [Prior work and test design](nine-waves-protocol.md) · [Program](nine-waves.py) · [Data](nine-waves-data.csv) · [Tests](nine-waves-tests.csv) · [Probes](nine-waves-probes.csv) · [Replay](README.md#replay)
+
+Next step at this checkpoint — Screen whether the minimum possible accepted dimension and an input-independent mean energy force a fixed individual payment. Require energy conservation and a specified residual system. Compare with the earlier clock and fastest-contact counterexamples.
