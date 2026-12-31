@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 57R.** Screen a unitary matrix on the time boundary with determinant winding one. Ask whether nearly minimal harmonic filling forces a single channel direction and whether its integer amount survives a passive splitter as a local deposit. Separate the classical cost from the filled fermion comparison.
+**Current assignment — Note 57S.** Screen the two-turn problem. If both channels receive mean one in every output basis, does the minimum surface fix the two-particle coincidences after a balanced splitter? Compare identical and distinct clocks, electron and photon inputs, and ask which boundary data resolve the difference.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 57Q](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 57R](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [How far can one classical globe explain a qubit?](OpticalStates/what-the-globe-keeps.md) A point on a globe answers every binary question. Three lamps set the sharp contrast limit for arbitrary finite analyzers. [Replay Notes 57H–57P](OpticalStates/README.md#replay).
 
@@ -76,14 +76,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 57Q |
+| Criterion | Assessment after 57R |
 |---|---|
-| Proof | [Derivation](OpticalStates/twomoments-proof.md) and boundary of validity. |
-| Simplicity | A quadratic angular penalty replaces inversion of every even harmonic. Rotations and severe calibration demands remain. |
-| Measurable distinction | [Tests](OpticalStates/twomoments-check.md) and [results](OpticalStates/twomoments-data.csv). |
+| Proof | [Derivation](OpticalStates/oneturnmatrix-proof.md) and boundary of validity. |
+| Simplicity | A singular point of the filling finds one active row. No Hilbert space of particles is needed for the row bound. |
+| Measurable distinction | [Tests](OpticalStates/oneturnmatrix-check.md) and [results](OpticalStates/oneturnmatrix-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A conservative design at 90% contrast needs about 2.34 × 10¹⁸ binary launches. A physical information cap is unestablished.
+**Current limit.** Winding is imposed. Individual electron counts require a filled reference and quantum statistics. No action conversion factor follows.
 
 ## Progress
 
@@ -915,8 +915,9 @@
 | [57O](OpticalStates/extrarecord.md) | Does a fixed trine cost more information than every binary analyzer? | Even one ideal trine forces a positive increase in the uniform-input information of any classical record already serving all ideal binary choices. The proved gap is small. |
 | [57P](OpticalStates/blurredglobe.md) | Does imperfect contrast remove the extra cost of a trine? | At the least information needed for all binary directions of contrast γ, the sharp visibility for every finite qubit analyzer is γ√3/2. One fixed trine at γ requires strictly more information, for every positive γ. |
 | [57Q](OpticalStates/twomoments.md) | Can finite precision test the noisy information penalty? | Two bounded averages for random orientations detect a strict information excess at every fixed imperfect positive contrast. At 90% contrast a conservative precision budget makes the test impractical. |
-| [57R](#from-a-wave-to-a-detector-record) | Can a one-turn surface explain both the channel and the amount? | Next |
-| [57S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [57R](OpticalStates/oneturnmatrix.md) | What does one turn of a mixing surface actually quantize? | One turn at minimum harmonic cost gives a single output direction. Every signed channel weight is close to those of one direction with a sharp total error bound. A 70/30 split is still simultaneous for the continuous meter. |
+| [57S](#from-a-wave-to-a-detector-record) | Can two turns and every mean determine two-particle interference? | Next |
+| [57T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3925,7 +3926,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 57Q.** A quadratic angular penalty replaces inversion of every even harmonic. Rotations and severe calibration demands remain.
 
-**Next assignment, 57R.** Screen a unitary matrix on the time boundary with determinant winding one. Ask whether nearly minimal harmonic filling forces a single channel direction and whether its integer amount survives a passive splitter as a local deposit. Separate the classical cost from the filled fermion comparison.
+**Seven hundred and seventy-seventh decision, 31 December 2026.** [57R](OpticalStates/oneturnmatrix.md) proves a sharp channel bound without a quantum input, then identifies the additional filled-level assumption behind whole electron records.
+
+**Simplicity check after 57R.** A singular point of the filling finds one active row. No Hilbert space of particles is needed for the row bound.
+
+**Next assignment, 57S.** Screen the two-turn problem. If both channels receive mean one in every output basis, does the minimum surface fix the two-particle coincidences after a balanced splitter? Compare identical and distinct clocks, electron and photon inputs, and ask which boundary data resolve the difference.
 
 ## Define what light could minimize
 
@@ -5682,6 +5687,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[57P · The globe at low contrast](OpticalStates/blurredglobe.md)** At the least information needed for all binary directions of contrast γ, the sharp visibility for every finite qubit analyzer is γ√3/2. One fixed trine at γ requires strictly more information, for every positive γ.
 
 **[57Q · Two angular averages](OpticalStates/twomoments.md)** Two bounded averages for random orientations detect a strict information excess at every fixed imperfect positive contrast. At 90% contrast a conservative precision budget makes the test impractical.
+
+**[57R · A turn and two receipts](OpticalStates/oneturnmatrix.md)** One turn at minimum harmonic cost gives a single output direction. Every signed channel weight is close to those of one direction with a sharp total error bound. A 70/30 split is still simultaneous for the continuous meter.
 
 ## Decide what survives
 

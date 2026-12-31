@@ -3081,6 +3081,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Two angular averages](OpticalStates/twomoments.md) · Two bounded averages for random orientations detect a strict information excess at every fixed imperfect positive contrast. At 90% contrast a conservative precision budget makes the test impractical.
 
+## 697. A turn and two receipts
+
+[A turn and two receipts](OpticalStates/oneturnmatrix.md) · One turn at minimum harmonic cost gives a single output direction. Every signed channel weight is close to those of one direction with a sharp total error bound. A 70/30 split is still simultaneous for the continuous meter.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
