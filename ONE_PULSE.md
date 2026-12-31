@@ -3013,6 +3013,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A brighter pulse can tell us less](OpticalStates/brightlimit.md) · For positive late noise, the exact cost per mean count stays bounded up to a cap of order mean divided by log mean. At fixed cap even the total cost can stay bounded when a small absolute error is allowed.
 
+## 680. When two copies cancel
+
+[When two copies cancel](OpticalStates/copyblank.md) · For additive independent signals of calibrated mean, the worked two-count rate requires at least 0.7843 units of extra difference-port mean square. A shared random amplitude defeats the test.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
