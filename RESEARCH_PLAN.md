@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 68R.** Screen a third setting and an order test for fixed internal angles versus projection that changes the surviving components.
+**Current assignment — Note 68S.** Screen whether ordinary recorded outcomes can miss noncommuting transport, and how much coherent interference can reveal from the same filters.
 
 ## Current assessment
 
@@ -174,14 +174,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 68Q |
+| Criterion | Assessment after 68R |
 |---|---|
-| Proof | [68Q](LocalExchange/missingbits.md) Every ideal alternating record has a fixed random repeat probability per trial. With erasures, a finite convex criterion characterizes compatibility. |
-| Simplicity | An incomplete four-answer record can still fix its repeat count. |
-| Measurable distinction | [Design](LocalExchange/missingbits-protocol.md) and [simulations](LocalExchange/missingbits-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [68R](LocalExchange/thirdaxis.md) With uniform illumination a single survival difference vanishes exactly when all successful visits admit fixed scalar chances. Matched pairs separate by 9.78 percentage points on the third visit. |
+| Simplicity | The extra loss is one more turn between two directions inside a filter. |
+| Measurable distinction | [Design](LocalExchange/thirdaxis-protocol.md) and [simulations](LocalExchange/thirdaxis-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The equivalence concerns labeled records with no recombination. It supplies no physical source of individual outcomes.
+**Current limit.** A classical controller with memory works for this example. Order-dependent loss can copy the full signal.
 
 ## Progress
 
@@ -1299,8 +1299,9 @@
 | [68O](LocalExchange/biasedbeam.md) | Can uneven illumination imitate the return from a reset? | A single biased beam gives every reset reading with ordinary projections. A scaled purity check can protect the earlier score. |
 | [68P](LocalExchange/twoexits.md) | Can the two exits of one filter replace the source calibration? | The two arms must leak equally on a prepared input. A bypass gives a source-independent error bound and a 3,600-launch design. |
 | [68Q](LocalExchange/missingbits.md) | What can the complete record of two alternating filters ever distinguish? | Every ideal alternating record has a fixed random repeat probability per trial. With erasures, a finite convex criterion characterizes compatibility. |
-| [68R](#from-a-wave-to-a-detector-record) | Screen a third setting and an order test for fixed internal angles versus projection that changes the surviving components. | Next |
-| [68S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [68R](LocalExchange/thirdaxis.md) | What information can a third analyzer reveal after every pairwise test agrees? | With uniform illumination a single survival difference vanishes exactly when all successful visits admit fixed scalar chances. Matched pairs separate by 9.78 percentage points on the third visit. |
+| [68S](#from-a-wave-to-a-detector-record) | Screen whether ordinary recorded outcomes can miss noncommuting transport, and how much coherent interference can reveal from the same filters. | Next |
+| [68T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5494,7 +5495,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 68Q.** An incomplete four-answer record can still fix its repeat count.
 
-**Next assignment, 68R.** Screen a third setting and an order test for fixed internal angles versus projection that changes the surviving components.
+**Decision 1063, 31 December 2026.** [68R](LocalExchange/thirdaxis.md) With uniform illumination a single survival difference vanishes exactly when all successful visits admit fixed scalar chances. Matched pairs separate by 9.78 percentage points on the third visit. A classical controller with memory works for this example. Order-dependent loss can copy the full signal.
+
+**Simplicity check after 68R.** The extra loss is one more turn between two directions inside a filter.
+
+**Next assignment, 68S.** Screen whether ordinary recorded outcomes can miss noncommuting transport, and how much coherent interference can reveal from the same filters.
 
 ## Define what light could minimize
 
@@ -7823,6 +7828,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[68P · Keep both exits](LocalExchange/twoexits.md)** The two arms must leak equally on a prepared input. A bypass gives a source-independent error bound and a 3,600-launch design.
 
 **[68Q · Two analyzers and one hidden coin](LocalExchange/missingbits.md)** Every ideal alternating record has a fixed random repeat probability per trial. With erasures, a finite convex criterion characterizes compatibility.
+
+**[68R · Three visits reveal a direction that every pair misses](LocalExchange/thirdaxis.md)** With uniform illumination a single survival difference vanishes exactly when all successful visits admit fixed scalar chances. Matched pairs separate by 9.78 percentage points on the third visit.
 
 ## Decide what survives
 

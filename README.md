@@ -6,7 +6,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Two analyzers and one hidden coin](LocalExchange/missingbits.md) Every ideal alternating record has a fixed random repeat probability per trial. With erasures, a finite convex criterion characterizes compatibility. [Limits and next step](LocalExchange/README.md#research-record)
+**Current finding** · [Three visits reveal a direction that every pair misses](LocalExchange/thirdaxis.md) With uniform illumination a single survival difference vanishes exactly when all successful visits admit fixed scalar chances. Matched pairs separate by 9.78 percentage points on the third visit. [Limits and next step](LocalExchange/README.md#research-record)
 
 [What a shortest turn explains](LocalExchange/what-a-shortest-turn-explains.md) One completely dark direction and an angle bound force a copy of the two-mode wave up to conjugation. Three filters test the assumptions. [Studies and replay](LocalExchange/README.md).
 
@@ -1070,6 +1070,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [68O · Can uneven illumination imitate the return from a reset?](LocalExchange/biasedbeam.md) | A single biased beam gives every reset reading with ordinary projections. A scaled purity check can protect the earlier score. |
 | [68P · Can the two exits of one filter replace the source calibration?](LocalExchange/twoexits.md) | The two arms must leak equally on a prepared input. A bypass gives a source-independent error bound and a 3,600-launch design. |
 | [68Q · What can the complete record of two alternating filters ever distinguish?](LocalExchange/missingbits.md) | Every ideal alternating record has a fixed random repeat probability per trial. With erasures, a finite convex criterion characterizes compatibility. |
+| [68R · What information can a third analyzer reveal after every pairwise test agrees?](LocalExchange/thirdaxis.md) | With uniform illumination a single survival difference vanishes exactly when all successful visits admit fixed scalar chances. Matched pairs separate by 9.78 percentage points on the third visit. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
