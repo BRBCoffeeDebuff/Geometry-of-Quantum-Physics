@@ -8,9 +8,9 @@ Notes 60A–60G start from an empty receiver and a calibrated maximum step. Note
 
 **[Short guide · Does the quickest wave always pay the same amount?](what-a-contact-fixes.md)**
 
-[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md)
+[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md)
 
-**Next assignment 60P** · Screen what additional phase-sensitive reference data distinguish a coherent pair source from a separable source with exactly the same number records, without supplying a shared absolute phase.
+**Next assignment 60Q** · Screen what a whole phase scan determines if the source phase wanders, including the cost of detecting higher harmonics.
 
 ## Replay
 
@@ -21,7 +21,7 @@ python3 -m pip install -r LocalExchange/requirements.txt
 python3 -B LocalExchange/verify.py
 ~~~
 
-The [checker](verify.py) copies the programs into temporary storage and compares 32 tables and 15 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
+The [checker](verify.py) copies the programs into temporary storage and compares 34 tables and 16 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
 
 Each note gives its own design and prior search, code, data, controls, tolerances and decision. The scripts share only the output conventions in [common.py](common.py). Time evolutions use the stated inverse angular frequency. In the later studies the meter reading is calibrated independently from the time generator. Grid points are deterministic. The hypotheses concern unitary models and assume the Born readout. Statistical rules below are alternative, individually specified experiments. Choose the test before collecting data. If running several for a single claim, divide the desired family error by the number of tests and recalculate the stated sample sizes. Include missing records in the worst direction. Calibration failures require a separate error allocation.
 
@@ -176,3 +176,13 @@ Removing the mixer leaves this discriminator intact. The reference and the detec
 [Source e977b2c9](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e977b2c9844ac5a6beb640b39440eebfdff14432) · [Protocol e59d83e1](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e59d83e1bed204fd3208c5b1c934df7e6f841257) · [Prior work and test design](idler-protocol.md) · [Program](idler.py) · [Data](idler-data.csv) · [Controls](idler-tests.csv) · [Efficiency scan](idler-scan.csv) · [Replay](README.md#replay)
 
 Next step at this checkpoint — Screen what additional phase-sensitive reference data distinguish a coherent pair source from a separable source with exactly the same number records, without supplying a shared absolute phase.
+
+### [60P · The best pair of directions](paired.md)
+
+How much of a pair phase can two yes/no counters see? Balanced aligned analyzers maximize the distinction between coherent pairs and their complete occupation dephasing for one on/off counter per side. Two clicks change from 2.45% to 4.61% in the design.
+
+A single conjugate overlap controls all four cells. Relative phase calibration is still required. A fringe excludes one matched alternative. It cannot identify an arbitrary source.
+
+[Source 4468397c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4468397c76709919372893b78f5a10abd37e5303) · [Protocol 75a445a7](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/75a445a7c3e5dfba01469a35f31008dcba6de122) · [Prior work and test design](paired-protocol.md) · [Program](paired.py) · [Data](paired-data.csv) · [Controls](paired-tests.csv) · [Replay](README.md#replay)
+
+Next step at this checkpoint — Screen what a whole phase scan determines if the source phase wanders, including the cost of detecting higher harmonics.

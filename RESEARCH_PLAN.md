@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 60P.** Screen what additional phase-sensitive reference data distinguish a coherent pair source from a separable source with exactly the same number records, without supplying a shared absolute phase.
+**Current assignment — Note 60Q.** Screen what a whole phase scan determines if the source phase wanders, including the cost of detecting higher harmonics.
 
 ## Current assessment
 
@@ -98,14 +98,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 60O |
+| Criterion | Assessment after 60P |
 |---|---|
-| Proof | [60O](LocalExchange/idler.md) An earlier reference distinguishes two sources with identical signal states in a standard counting test. A separable number mixture also passes, and an electronic veto can fake the violation. |
-| Simplicity | Removing the mixer leaves this discriminator intact. The reference and the detection model do the work. |
-| Measurable distinction | [Design](LocalExchange/idler-protocol.md) and [simulations](LocalExchange/idler-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [60P](LocalExchange/paired.md) Balanced aligned analyzers maximize the distinction between coherent pairs and their complete occupation dephasing for one on/off counter per side. Two clicks change from 2.45% to 4.61% in the design. |
+| Simplicity | A single conjugate overlap controls all four cells. Relative phase calibration is still required. |
+| Measurable distinction | [Design](LocalExchange/paired-protocol.md) and [simulations](LocalExchange/paired-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** This is an application of known nonclassicality tests. It supplies neither a derivation of counting nor evidence beyond ordinary optics.
+**Current limit.** A fringe excludes one matched alternative. It cannot identify an arbitrary source.
 
 ## Progress
 
@@ -1013,8 +1013,9 @@
 | [60M](LocalExchange/bases.md) | How many optical settings suffice when there are more than two modes? | The worst calibration error is controlled by two small overlap matrices. A projective 2-design gives the best possible gap, (m−1)/(m+1), even for arbitrary occupation-dependent meter responses. |
 | [60N](LocalExchange/continuous.md) | Can a wave with continuously variable energy pass the same calibration test? | Circular Gaussian waves give exactly the same calibration constants and optimal settings as thermal bosonic modes. Even unconditional counting can coincide. |
 | [60O](LocalExchange/idler.md) | Which extra record distinguishes two preparations with identical signal light? | An earlier reference distinguishes two sources with identical signal states in a standard counting test. A separable number mixture also passes, and an electronic veto can fake the violation. |
-| [60P](#from-a-wave-to-a-detector-record) | Screen what additional phase-sensitive reference data distinguish a coherent pair source from a separable source with exactly the same number records, without supplying a shared absolute phase. | Next |
-| [60Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [60P](LocalExchange/paired.md) | How much of a pair phase can two yes/no counters see? | Balanced aligned analyzers maximize the distinction between coherent pairs and their complete occupation dephasing for one on/off counter per side. Two clicks change from 2.45% to 4.61% in the design. |
+| [60Q](#from-a-wave-to-a-detector-record) | Screen what a whole phase scan determines if the source phase wanders, including the cost of detecting higher harmonics. | Next |
+| [60R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4338,7 +4339,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 60O.** Removing the mixer leaves this discriminator intact. The reference and the detection model do the work.
 
-**Next assignment, 60P.** Screen what additional phase-sensitive reference data distinguish a coherent pair source from a separable source with exactly the same number records, without supplying a shared absolute phase.
+**Decision 853, 31 December 2026.** [60P](LocalExchange/paired.md) Balanced aligned analyzers maximize the distinction between coherent pairs and their complete occupation dephasing for one on/off counter per side. Two clicks change from 2.45% to 4.61% in the design. A fringe excludes one matched alternative. It cannot identify an arbitrary source.
+
+**Simplicity check after 60P.** A single conjugate overlap controls all four cells. Relative phase calibration is still required.
+
+**Next assignment, 60Q.** Screen what a whole phase scan determines if the source phase wanders, including the cost of detecting higher harmonics.
 
 ## Define what light could minimize
 
@@ -6247,6 +6252,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[60N · Continuous waves choose the same splitter](LocalExchange/continuous.md)** Circular Gaussian waves give exactly the same calibration constants and optimal settings as thermal bosonic modes. Even unconditional counting can coincide.
 
 **[60O · Identical signal light can hide a different preparation](LocalExchange/idler.md)** An earlier reference distinguishes two sources with identical signal states in a standard counting test. A separable number mixture also passes, and an electronic veto can fake the violation.
+
+**[60P · The best pair of directions](LocalExchange/paired.md)** Balanced aligned analyzers maximize the distinction between coherent pairs and their complete occupation dephasing for one on/off counter per side. Two clicks change from 2.45% to 4.61% in the design.
 
 ## Decide what survives
 
