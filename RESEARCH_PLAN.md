@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 66C.** Screen whether coherent access to the common blank changes the observable overlap geometry. Test an explicit energy-conserving implementation against arbitrary stochastic hidden states.
+**Current assignment — Note 66D.** Screen the energy cost of this comparison for arbitrary energy-conserving contacts. Can a different unitary keep the excess with a much larger gap?
 
 ## Current assessment
 
@@ -154,14 +154,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 66B |
+| Criterion | Assessment after 66C |
 |---|---|
-| Proof | [66B](LocalExchange/sharedblank.md) The earlier port gains exactly the overlap of two activation profiles in a reversed comparison. With fixed supports, order independence caps equal solo efficiencies at one half. |
-| Simplicity | Two terminal readings measure a hidden inner product without tracking intermediate switches. |
-| Measurable distinction | [Design](LocalExchange/sharedblank-protocol.md) and [simulations](LocalExchange/sharedblank-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [66C](LocalExchange/secondport.md) A protected stochastic blank scores at most one third for the second mark in three cyclic orders. An energy-conserving coherent model scores .35902 with a 32-level bath. |
+| Simplicity | One terminal reading implements a known temporal correlation comparison without a halfway observation. |
+| Measurable distinction | [Design](LocalExchange/secondport-protocol.md) and [simulations](LocalExchange/secondport-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Exclusive states and a fixed charged gap are built in. A changing support or an unprotected link can invalidate the inference.
+**Current limit.** A label fault can fake the effect. Both the fixed charge and the coherent operation are supplied.
 
 ## Progress
 
@@ -1212,8 +1212,9 @@
 | [65Z](LocalExchange/insidebit.md) | How many times did the bit actually switch between readings? | Three equilibrium readings give a sharp lower bound on the mean number of display changes. When the early correlations require more than one spectral value, the same table permits arbitrarily many changes on average. |
 | [66A](LocalExchange/firstheat.md) | Can thermal activation explain which port gets one amount? | Thermal barriers can copy squared port fractions for aligned pulses by assuming linear rates. Reversing two pulses changes the first A probability from .67957 to .41670 without changing either final histogram. |
 | [66B](LocalExchange/sharedblank.md) | Can one shared blank remove the dependence on pulse order? | The earlier port gains exactly the overlap of two activation profiles in a reversed comparison. With fixed supports, order independence caps equal solo efficiencies at one half. |
-| [66C](#from-a-wave-to-a-detector-record) | Screen whether coherent access to the common blank changes the observable overlap geometry. Test an explicit energy-conserving implementation against arbitrary stochastic hidden states. | Next |
-| [66D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [66C](LocalExchange/secondport.md) | Can a single final port expose coherent geometry in a thermal receiver? | A protected stochastic blank scores at most one third for the second mark in three cyclic orders. An energy-conserving coherent model scores .35902 with a 32-level bath. |
+| [66D](#from-a-wave-to-a-detector-record) | Screen the energy cost of this comparison for arbitrary energy-conserving contacts. Can a different unitary keep the excess with a much larger gap? | Next |
+| [66E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5129,7 +5130,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 66B.** Two terminal readings measure a hidden inner product without tracking intermediate switches.
 
-**Next assignment, 66C.** Screen whether coherent access to the common blank changes the observable overlap geometry. Test an explicit energy-conserving implementation against arbitrary stochastic hidden states.
+**Decision 996, 31 December 2026.** [66C](LocalExchange/secondport.md) A protected stochastic blank scores at most one third for the second mark in three cyclic orders. An energy-conserving coherent model scores .35902 with a 32-level bath. A label fault can fake the effect. Both the fixed charge and the coherent operation are supplied.
+
+**Simplicity check after 66C.** One terminal reading implements a known temporal correlation comparison without a halfway observation.
+
+**Next assignment, 66D.** Screen the energy cost of this comparison for arbitrary energy-conserving contacts. Can a different unitary keep the excess with a much larger gap?
 
 ## Define what light could minimize
 
@@ -7324,6 +7329,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[66A · Which detector moved first?](LocalExchange/firstheat.md)** Thermal barriers can copy squared port fractions for aligned pulses by assuming linear rates. Reversing two pulses changes the first A probability from .67957 to .41670 without changing either final histogram.
 
 **[66B · What does one shared blank buy?](LocalExchange/sharedblank.md)** The earlier port gains exactly the overlap of two activation profiles in a reversed comparison. With fixed supports, order independence caps equal solo efficiencies at one half.
+
+**[66C · Can the final mark reveal a coherent blank?](LocalExchange/secondport.md)** A protected stochastic blank scores at most one third for the second mark in three cyclic orders. An energy-conserving coherent model scores .35902 with a 32-level bath.
 
 ## Decide what survives
 
