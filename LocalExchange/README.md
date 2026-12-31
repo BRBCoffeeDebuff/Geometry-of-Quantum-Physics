@@ -6,7 +6,7 @@ Notes 60A–60G start from an empty receiver and a calibrated maximum step. Note
 
 **[New guide · Can the clock tell which turn it is on?](what-a-clock-can-keep.md)**
 
-Notes 64W–65C compare a clock with the energy measured on each event. [Continuous clock criterion](paymentclock.md) · [Missing pair](lastdate.md) · [Deadline and optical settings](dialdeadline.md) · [Exact arithmetic](checks/deadline_bound.py)
+Notes 64W–65D compare a clock with the energy measured on each event. [Continuous clock criterion](paymentclock.md) · [Missing pair](lastdate.md) · [Deadline and optical settings](dialdeadline.md) · [Exact arithmetic](checks/deadline_bound.py) · [Mean delay](dialmean.md) · [Overflow check](checks/mean_bound.py)
 
 **[Previous guide · Can the same flash tell us when and which color?](what-a-clock-can-label.md)**
 
@@ -67,6 +67,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 65E** · Screen an energy-conserving model of the two prepared bands in 64W. Bound the beat from independently measured deposits on those trials and include the energy and timing reference of the receiver.
 
 ## Replay
+
+**31 December 2026 check through 65D.** From [64V](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/07f3b33a929cab06bc74b1e6e1c13d7987e40669) through [65D](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b2ea25e57e6f688320a045d5b87b981c333fea0d), eight programs added 29 tables and eight figures. The first replay through 65C flagged two earlier tables. [The 62P audit](junction.md) traced changes to the sparse solver's separate random stream. Pinning its seed preserved the original data. The clean rerun reproduced all 408 tables and 133 figures through 65C byte for byte. A separate isolated run using the same checker reproduced the four additional tables and one figure from 65D. Both **python3 -B LocalExchange/checks/deadline_bound.py** and **python3 -B LocalExchange/checks/mean_bound.py** passed separately. The [reader guide and error budget](what-a-clock-can-keep.md) compare all eight designs including a failed power guarantee. No laboratory measurements were made.
 
 **31 December 2026 check through 64V.** From the [64N checkpoint](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5eb804f967fddf0600ed96b589662ce02faddf93) through [the four-arm comparison](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4c188767fd1e8dc1ae3c7ad6eb3fe2ec62804ec4), eight programs added 27 tables and eight figures. The isolated replay reproduced all 383 tables and 126 figures byte for byte. Run **python3 -B LocalExchange/checks/clock_bounds.py** separately for rational certificates of the 64R stability counterexample and the 64U optimum. The [guide and error budget](what-a-clock-can-label.md) compare all eight prospective designs. No laboratory measurements were made.
 

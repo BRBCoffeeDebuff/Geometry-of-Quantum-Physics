@@ -32,7 +32,7 @@ A [nine-path design](dialdeadline-taps.csv) predicts a correct dial reading 80.0
 |---|---|
 | How wide is the distribution of arrival times? | With early and late reports allowed, a [sharp large-width calculation](dialwidth.md) gives a best score loss of about $5/(24\sigma^2)$ when the standard deviation $\sigma$ in slots is large. |
 | How long is the wait in the worst case? | With only forward delays, the [smallest deadline](dialdeadline.md) for 1.49 is 26 slots. At 25 even an ideal receiver falls short. |
-| How long do we wait on average? | Neither result answers this. A few very late arrivals could dominate the spread or the deadline. |
+| How long do we wait on average? | The [large-mean cost](dialmean.md) is about $1.578/\mu^2$ for a mean of $\mu$ slots. Moving one report in a thousand much later can raise the mean without changing either score. |
 
 We have reduced the design calculation to one real symmetric matrix. The largest eigenvalue gives the best score. The corresponding normalized vector gives the splitter amplitudes. With nine paths this specifies eight independent power fractions, eight relative phases to align, a fixed nine-port mixer and the slot duration. The ordinary wave calculation tells us to delay the amplitudes, combine them and square the results. The standard quantum prediction for one excitation gives those same normalized port intensities as the chances of the different records. Geometry helps us **choose** a design. It has saved no physical calibration or assumption about how one outcome happens.
 
@@ -63,9 +63,10 @@ The following are upper bounds on false rejection from sampling alone if each pr
 | [65A](cycledate.md) | The cost of a visit bit | $3\times10^{-18}$ |
 | [65B](dialwidth.md) | The phase bound from measured time histograms | $5\times10^{-10}$ |
 | [65C](dialdeadline.md) | The eight-slot deadline bound | $e^{-40.5}$ |
+| [65D](dialmean.md) | A fixed penalty for reports delayed by 32 slots or more | $e^{-36}$ |
 
 Adding the bounds gives less than .000128 for any such false rejection, assuming independent launches within each test and all specified systematic budgets. Add the risk of calibration failure separately. Counts include missed, late and ambiguous records. The fitted networks, parameter variations and broken controls supply no extra experimental trials.
 
 **One design failed an important check.** The original 65A threshold could miss even a detector given the secret bit once its allowed bias is included. A more sensitive threshold is a proposal for a fresh test. The simulated success of the first threshold cannot repair its power guarantee.
 
-All seven investigations are mathematical or simulated. The first device to build for this deadline question is the eight-slot bank. Measure the time histogram of each input first, then randomize the single and paired preparations without changing the receiver. The most informative follow-up would add an independent energy measurement to the same records and check which interference survives.
+All eight investigations are mathematical or simulated. The first device to build for this deadline question is the eight-slot bank. Measure the time histogram of each input first, then randomize the single and paired preparations without changing the receiver. The most informative follow-up would add an independent energy measurement to the same records and check which interference survives.
