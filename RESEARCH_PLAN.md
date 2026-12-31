@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 63B.** Screen whether a passive, energy-conserving probe can distinguish the two energy splits while keeping the memory record intact. Compare access to a stable record with access only during passage and count what the probe must supply.
+**Current assignment — Note 63C.** Screen the minimum integrated probability that an existing mark is absent during successful discrimination. Test a smooth cycle and a finite laboratory cutoff.
 
 ## Current assessment
 
@@ -116,14 +116,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 63A |
+| Criterion | Assessment after 63B |
 |---|---|
-| Proof | [63A](LocalExchange/product.md) For a bit with bounded transverse disturbance and an independent preparation, a single angle gives the exact one-use probability difference for $gT\le\pi/4$. At time 0.5 in the example the difference is 0.07726. |
-| Simplicity | One rotating projection replaces an optimization over hidden systems and joint measurements. Four random directions and one binary read per trial suffice. |
-| Measurable distinction | [Design](LocalExchange/product-protocol.md) and [simulations](LocalExchange/product-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [63B](LocalExchange/borrow.md) A common strictly conserving probe misses the split. A timed detuned cycle distinguishes the gaps and returns the bit, with 37.5% midpoint absence. |
+| Simplicity | Subtracting two conservation equations explains the obstruction. A known three-level cycle explains the exception. |
+| Measurable distinction | [Design](LocalExchange/borrow-protocol.md) and [simulations](LocalExchange/borrow-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Separating two frequencies assumes the calibrated bit. It leaves open the amount of action exchanged on a particular launch.
+**Current limit.** Endpoint conservation allows a temporary exchange and a clock. The cycle assumes a stable set bit and a calibrated probe.
 
 ## Progress
 
@@ -1095,8 +1095,9 @@
 | [62Y](LocalExchange/frame.md) | Which single end reading gives the largest guaranteed separation? | For a fixed input the largest guaranteed final probability difference has a closed form. The optimal wait is half the first positive ambiguity time. |
 | [62Z](LocalExchange/private.md) | Does a hidden choice of input postpone the first ambiguity? | For the example, four random transverse preparations double the first possible ambiguity time. At that boundary two allowed devices agree on the entire bit channel. |
 | [63A](LocalExchange/product.md) | Can an entangled reference improve the private input guarantee? | For a bit with bounded transverse disturbance and an independent preparation, a single angle gives the exact one-use probability difference for $gT\le\pi/4$. At time 0.5 in the example the difference is 0.07726. |
-| [63B](#from-a-wave-to-a-detector-record) | Screen whether a passive, energy-conserving probe can distinguish the two energy splits while keeping the memory record intact. Compare access to a stable record with access only during passage and count what the probe must supply. | Next |
-| [63C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [63B](LocalExchange/borrow.md) | Can a conserving probe tell how much energy an existing mark stores? | A common strictly conserving probe misses the split. A timed detuned cycle distinguishes the gaps and returns the bit, with 37.5% midpoint absence. |
+| [63C](#from-a-wave-to-a-detector-record) | Screen the minimum integrated probability that an existing mark is absent during successful discrimination. Test a smooth cycle and a finite laboratory cutoff. | Next |
+| [63D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4685,7 +4686,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 63A.** One rotating projection replaces an optimization over hidden systems and joint measurements. Four random directions and one binary read per trial suffice.
 
-**Next assignment, 63B.** Screen whether a passive, energy-conserving probe can distinguish the two energy splits while keeping the memory record intact. Compare access to a stable record with access only during passage and count what the probe must supply.
+**Decision 917, 31 December 2026.** [63B](LocalExchange/borrow.md) A common strictly conserving probe misses the split. A timed detuned cycle distinguishes the gaps and returns the bit, with 37.5% midpoint absence. Endpoint conservation allows a temporary exchange and a clock. The cycle assumes a stable set bit and a calibrated probe.
+
+**Simplicity check after 63B.** Subtracting two conservation equations explains the obstruction. A known three-level cycle explains the exception.
+
+**Next assignment, 63C.** Screen the minimum integrated probability that an existing mark is absent during successful discrimination. Test a smooth cycle and a finite laboratory cutoff.
 
 ## Define what light could minimize
 
@@ -6722,6 +6727,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[62Z · Keeping the input choice private delays complete imitation](LocalExchange/private.md)** For the example, four random transverse preparations double the first possible ambiguity time. At that boundary two allowed devices agree on the entire bit channel.
 
 **[63A · Four simple probes match the best guarantee with an entangled reference](LocalExchange/product.md)** For a bit with bounded transverse disturbance and an independent preparation, a single angle gives the exact one-use probability difference for $gT\le\pi/4$. At time 0.5 in the example the difference is 0.07726.
+
+**[63B · Returning a mark can hide a temporary erasure](LocalExchange/borrow.md)** A common strictly conserving probe misses the split. A timed detuned cycle distinguishes the gaps and returns the bit, with 37.5% midpoint absence.
 
 ## Decide what survives
 
