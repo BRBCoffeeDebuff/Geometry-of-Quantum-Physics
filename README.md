@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Ask the meter for one answer](OpticalStates/labelaudit.md) Checking the named path or the unchanged wave gives a sharp lower price from two joint rates, including when the report probabilities are unknown.
+**Current finding** · [Does a first answer last?](OpticalStates/firstlabel.md) A first-path audit bounds every later loss of confidence under nondemolition. A rotating probe can hide complete tick dependence from cumulative timing tests.
 
 [Can the cheapest wave record explain a single outcome?](OpticalStates/what-a-record-selects.md) Three paths give a direct counterexample. A fixed meter can minimize its worst cost by returning a list of paths. [Replay Notes 59A–59F](OpticalStates/README.md#replay).
 
@@ -755,6 +755,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [59I · Does the test survive phase kicks and unread records?](OpticalStates/mixedport.md) | Full and partial recombination sharply bound the reported movement for small leaks even with arbitrary mixed states. Exact darkness permits only the original wave or one path. |
 | [59J · Is the remaining many-path gap real?](OpticalStates/pricegap.md) | An independent bound rules out the earlier floor in the failed region. The eight-path price lies strictly between 0.069568 and 0.070516 at the selected point. |
 | [59K · Can one check the answer without trusting the meter’s probabilities?](OpticalStates/labelaudit.md) | Checking the named path or the unchanged wave gives a sharp lower price from two joint rates, including when the report probabilities are unknown. |
+| [59L · When can one correct answer certify a lasting choice?](OpticalStates/firstlabel.md) | A first-path audit bounds every later loss of confidence under nondemolition. A rotating probe can hide complete tick dependence from cumulative timing tests. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

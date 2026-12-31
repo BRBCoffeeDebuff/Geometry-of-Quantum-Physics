@@ -632,7 +632,8 @@ def main():
                        "unequalport.py", "unequalport_plot.py",
                        "mixedport.py", "mixedport_plot.py",
                        "pricegap.py", "pricegap_plot.py",
-                       "labelaudit.py", "labelaudit_plot.py"):
+                       "labelaudit.py", "labelaudit_plot.py",
+                       "firstlabel.py", "firstlabel_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

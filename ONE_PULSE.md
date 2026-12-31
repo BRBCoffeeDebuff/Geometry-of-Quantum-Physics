@@ -3265,6 +3265,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Ask the meter for one answer](OpticalStates/labelaudit.md) · Checking the named path or the unchanged wave gives a sharp lower price from two joint rates, including when the report probabilities are unknown.
 
+## 743. Does a first answer last?
+
+[Does a first answer last?](OpticalStates/firstlabel.md) · A first-path audit bounds every later loss of confidence under nondemolition. A rotating probe can hide complete tick dependence from cumulative timing tests.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

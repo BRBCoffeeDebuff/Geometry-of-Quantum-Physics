@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 59L.** Screen whether an audit at the first named path can bound every later change. Check for an early hidden excursion when reports are interrupted only at random times.
+**Current assignment — Note 59M.** Screen whether a finite physical bandwidth or bounded action on the actual control waveform prevents the timing counterexample. Distinguish a timing law for a calibrated probe from a delay inherent in light. Test whether a causal finite-cost device can still imitate a sharp path decision.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 59K](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 59L](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Can the cheapest wave record explain a single outcome?](OpticalStates/what-a-record-selects.md) Three paths give a direct counterexample. A fixed meter can minimize its worst cost by returning a list of paths. [Replay Notes 59A–59F](OpticalStates/README.md#replay).
 
@@ -88,14 +88,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 59K |
+| Criterion | Assessment after 59L |
 |---|---|
-| Proof | [Derivation](OpticalStates/labelaudit-proof.md) and boundary of validity. |
-| Simplicity | A single prediction and an independent projection remove the need to repeat rare report histories. |
-| Measurable distinction | [Tests](OpticalStates/labelaudit-check.md) and [results](OpticalStates/labelaudit-data.csv). |
+| Proof | [Derivation](OpticalStates/firstlabel-proof.md) and boundary of validity. |
+| Simplicity | The first-label error controls all later conditional probabilities in one inequality. Averaging nearby ticks can erase the path information. |
+| Measurable distinction | [Tests](OpticalStates/firstlabel-check.md) and [results](OpticalStates/firstlabel-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The delayed wave must reach the auditor unchanged. A correct declaration alone does not certify when the decision occurred.
+**Current limit.** The clock example uses faster control as the grid is refined. The pointer and its lasting memory remain separate systems.
 
 ## Progress
 
@@ -973,8 +973,9 @@
 | [59I](OpticalStates/mixedport.md) | Does the test survive phase kicks and unread records? | Full and partial recombination sharply bound the reported movement for small leaks even with arbitrary mixed states. Exact darkness permits only the original wave or one path. |
 | [59J](OpticalStates/pricegap.md) | Is the remaining many-path gap real? | An independent bound rules out the earlier floor in the failed region. The eight-path price lies strictly between 0.069568 and 0.070516 at the selected point. |
 | [59K](OpticalStates/labelaudit.md) | Can one check the answer without trusting the meter’s probabilities? | Checking the named path or the unchanged wave gives a sharp lower price from two joint rates, including when the report probabilities are unknown. |
-| [59L](#from-a-wave-to-a-detector-record) | When can one correct answer certify a lasting choice? | Next |
-| [59M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [59L](OpticalStates/firstlabel.md) | When can one correct answer certify a lasting choice? | A first-path audit bounds every later loss of confidence under nondemolition. A rotating probe can hide complete tick dependence from cumulative timing tests. |
+| [59M](#from-a-wave-to-a-detector-record) | Does the time surface put a price on a controller that hides path information in the clock? | Next |
+| [59N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4173,7 +4174,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 59K.** A single prediction and an independent projection remove the need to repeat rare report histories.
 
-**Next assignment, 59L.** Screen whether an audit at the first named path can bound every later change. Check for an early hidden excursion when reports are interrupted only at random times.
+**Eight hundred and twenty-third decision, 31 December 2026.** [59L](OpticalStates/firstlabel.md) proves a sharp persistence estimate for conditional shares and exhibits two ways random time checks miss a decision.
+
+**Simplicity check after 59L.** The first-label error controls all later conditional probabilities in one inequality. Averaging nearby ticks can erase the path information.
+
+**Next assignment, 59M.** Screen whether a finite physical bandwidth or bounded action on the actual control waveform prevents the timing counterexample. Distinguish a timing law for a calibrated probe from a delay inherent in light. Test whether a causal finite-cost device can still imitate a sharp path decision.
 
 ## Define what light could minimize
 
@@ -6022,6 +6027,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[59J · When a meter needs too many runs](OpticalStates/pricegap.md)** An independent bound rules out the earlier floor in the failed region. The eight-path price lies strictly between 0.069568 and 0.070516 at the selected point.
 
 **[59K · Ask the meter for one answer](OpticalStates/labelaudit.md)** Checking the named path or the unchanged wave gives a sharp lower price from two joint rates, including when the report probabilities are unknown.
+
+**[59L · Does a first answer last?](OpticalStates/firstlabel.md)** A first-path audit bounds every later loss of confidence under nondemolition. A rotating probe can hide complete tick dependence from cumulative timing tests.
 
 ## Decide what survives
 
