@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 64B.** Screen whether the same delay experiment instead determines an energy law that transforms with frequency. Test for a geometry of both spectral assignment and the physical amount without presupposing a quantum of action.
+**Current assignment — Note 64C.** Screen whether one broad pulse and a calibrated mean and quiet fraction can force a constant action per mark with no frequency tagging. Seek a sharp finite error test.
 
 ## Current assessment
 
@@ -122,14 +122,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 64A |
+| Criterion | Assessment after 64B |
 |---|---|
-| Proof | [64A](LocalExchange/pairedmark.md) A quiet flag paired with a continuous reading tests a fixed amount per Poisson mark using four bounded averages. Even perfect separate histograms can miss half the associations. |
-| Simplicity | A joint deposit and one bit suffice after separate count calibration and the joint delay law. |
-| Measurable distinction | [Design](LocalExchange/pairedmark-protocol.md) and [simulations](LocalExchange/pairedmark-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [64B](LocalExchange/colorcost.md) With energy transforming like frequency, a fixed delay and calibrated Poisson counts give an action-weighted mixture of frequencies times a common random payment, plus possible silent energy. |
+| Simplicity | The same time delay supplies spectral additivity and amplitude scaling. A separate frequency choice law is unnecessary for this total-energy representation. |
+| Measurable distinction | [Design](LocalExchange/colorcost-protocol.md) and [simulations](LocalExchange/colorcost-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The test needs a common apparatus record and a scalar payment under frequency changes. An ordinary calorimeter measures energy.
+**Current limit.** The inferred frequency need not be a measured tag. Neither the mean energy nor conservation in distribution fixes the amount of action per count.
 
 ## Progress
 
@@ -1127,8 +1127,9 @@
 | [63Y](LocalExchange/waitslice.md) | How much waiting does a causal approximation to geometric depth require? | To reproduce a harmonic slice to 1% absolute amplitude across all frequencies, a causal channel needs more than 9.47 depth units of delay. A passive construction suffices by 31.83. |
 | [63Z](LocalExchange/clusters.md) | Does a delay that preserves the whole count distribution force single events? | The full count law has independent Poisson groups with rate proportional to wave action under calibrated symmetry, weak-field stability and convolution through one delay. Groups of any positive integer size remain possible. |
 | [64A](LocalExchange/pairedmark.md) | Can a quiet bit and a continuous reading certify one payment per count? | A quiet flag paired with a continuous reading tests a fixed amount per Poisson mark using four bounded averages. Even perfect separate histograms can miss half the associations. |
-| [64B](#from-a-wave-to-a-detector-record) | Screen whether the same delay experiment instead determines an energy law that transforms with frequency. Test for a geometry of both spectral assignment and the physical amount without presupposing a quantum of action. | Next |
-| [64C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [64B](LocalExchange/colorcost.md) | What energy law survives a fixed delay when a change of observer changes energy? | With energy transforming like frequency, a fixed delay and calibrated Poisson counts give an action-weighted mixture of frequencies times a common random payment, plus possible silent energy. |
+| [64C](#from-a-wave-to-a-detector-record) | Screen whether one broad pulse and a calibrated mean and quiet fraction can force a constant action per mark with no frequency tagging. Seek a sharp finite error test. | Next |
+| [64D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4824,7 +4825,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 64A.** A joint deposit and one bit suffice after separate count calibration and the joint delay law.
 
-**Next assignment, 64B.** Screen whether the same delay experiment instead determines an energy law that transforms with frequency. Test for a geometry of both spectral assignment and the physical amount without presupposing a quantum of action.
+**Decision 943, 31 December 2026.** [64B](LocalExchange/colorcost.md) With energy transforming like frequency, a fixed delay and calibrated Poisson counts give an action-weighted mixture of frequencies times a common random payment, plus possible silent energy. The inferred frequency need not be a measured tag. Neither the mean energy nor conservation in distribution fixes the amount of action per count.
+
+**Simplicity check after 64B.** The same time delay supplies spectral additivity and amplitude scaling. A separate frequency choice law is unnecessary for this total-energy representation.
+
+**Next assignment, 64C.** Screen whether one broad pulse and a calibrated mean and quiet fraction can force a constant action per mark with no frequency tagging. Seek a sharp finite error test.
 
 ## Define what light could minimize
 
@@ -6913,6 +6918,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[63Z · A single delay permits groups of counts](LocalExchange/clusters.md)** The full count law has independent Poisson groups with rate proportional to wave action under calibrated symmetry, weak-field stability and convolution through one delay. Groups of any positive integer size remain possible.
 
 **[64A · What did the meter keep on a quiet trial?](LocalExchange/pairedmark.md)** A quiet flag paired with a continuous reading tests a fixed amount per Poisson mark using four bounded averages. Even perfect separate histograms can miss half the associations.
+
+**[64B · What does a blue count cost?](LocalExchange/colorcost.md)** With energy transforming like frequency, a fixed delay and calibrated Poisson counts give an action-weighted mixture of frequencies times a common random payment, plus possible silent energy.
 
 ## Decide what survives
 
