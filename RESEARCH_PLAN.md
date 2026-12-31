@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 65E.** Screen an energy-conserving model of the two prepared bands in 64W. Bound the beat from independently measured deposits on those trials and include the energy and timing reference of the receiver.
+**Current assignment — Note 65F.** Screen nonuniform reference populations. Can the total energy histogram and the deposit histogram together fix the strongest possible beat without measuring their joint allocation?
 
 ## Current assessment
 
@@ -146,14 +146,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 65D |
+| Criterion | Assessment after 65E |
 |---|---|
-| Proof | [65D](LocalExchange/dialmean.md) For a four-position dial the sharp large-mean score loss is about 1.578 divided by mean delay squared in slots. A capped test keeps late reports. |
-| Simplicity | A periodic weight and the known Airy profile price an arbitrary causal delay distribution. A single matrix still gives the finite design. |
-| Measurable distinction | [Design](LocalExchange/dialmean-protocol.md) and [simulations](LocalExchange/dialmean-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [65E](LocalExchange/tworeceipts.md) With three equally populated reference levels and 10% exchanges on each pure input, the sharp beat contrast is 47.61%. Multiplying the separate limits gives a false 40% ceiling. |
+| Simplicity | Remove the two impossible edge payments and take the overlap of the remaining energy distributions. |
+| Measurable distinction | [Design](LocalExchange/tworeceipts-protocol.md) and [simulations](LocalExchange/tworeceipts-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The cap controls sampling uncertainty but does not measure the full mean. The angle reports interference and supplies no independent energy receipt.
+**Current limit.** The measured gain and spacing are specified in quantum energy units. Their origin and the mechanism for one persistent mark are still open.
 
 ## Progress
 
@@ -1180,8 +1180,9 @@
 | [65B](LocalExchange/dialwidth.md) | How wide must a translating clock become near the optimal dial score? | A four-position dial approaching its best phase and date score has a sharp asymptotic cost of 5/24 for timestamp variance times score loss in slot units. |
 | [65C](LocalExchange/dialdeadline.md) | How long must a causal clock wait? | A four-position clock needs a maximum added delay of at least 26 slots to reach a combined score of 1.49. A forward optical network attains the bound. |
 | [65D](LocalExchange/dialmean.md) | Can a few very late reports buy a better clock? | For a four-position dial the sharp large-mean score loss is about 1.578 divided by mean delay squared in slots. A capped test keeps late reports. |
-| [65E](#from-a-wave-to-a-detector-record) | Screen an energy-conserving model of the two prepared bands in 64W. Bound the beat from independently measured deposits on those trials and include the energy and timing reference of the receiver. | Next |
-| [65F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [65E](LocalExchange/tworeceipts.md) | How much beat can two measured deposits leave? | With three equally populated reference levels and 10% exchanges on each pure input, the sharp beat contrast is 47.61%. Multiplying the separate limits gives a false 40% ceiling. |
+| [65F](#from-a-wave-to-a-detector-record) | Screen nonuniform reference populations. Can the total energy histogram and the deposit histogram together fix the strongest possible beat without measuring their joint allocation? | Next |
+| [65G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4997,7 +4998,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 65D.** A periodic weight and the known Airy profile price an arbitrary causal delay distribution. A single matrix still gives the finite design.
 
-**Next assignment, 65E.** Screen an energy-conserving model of the two prepared bands in 64W. Bound the beat from independently measured deposits on those trials and include the energy and timing reference of the receiver.
+**Decision 972, 31 December 2026.** [65E](LocalExchange/tworeceipts.md) With three equally populated reference levels and 10% exchanges on each pure input, the sharp beat contrast is 47.61%. Multiplying the separate limits gives a false 40% ceiling. The measured gain and spacing are specified in quantum energy units. Their origin and the mechanism for one persistent mark are still open.
+
+**Simplicity check after 65E.** Remove the two impossible edge payments and take the overlap of the remaining energy distributions.
+
+**Next assignment, 65F.** Screen nonuniform reference populations. Can the total energy histogram and the deposit histogram together fix the strongest possible beat without measuring their joint allocation?
 
 ## Define what light could minimize
 
@@ -7144,6 +7149,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[65C · How long must the longest path be?](LocalExchange/dialdeadline.md)** A four-position clock needs a maximum added delay of at least 26 slots to reach a combined score of 1.49. A forward optical network attains the bound.
 
 **[65D · What if only the average wait matters?](LocalExchange/dialmean.md)** For a four-position dial the sharp large-mean score loss is about 1.578 divided by mean delay squared in slots. A capped test keeps late reports.
+
+**[65E · The clock can help pay for a deposit](LocalExchange/tworeceipts.md)** With three equally populated reference levels and 10% exchanges on each pure input, the sharp beat contrast is 47.61%. Multiplying the separate limits gives a false 40% ceiling.
 
 ## Decide what survives
 

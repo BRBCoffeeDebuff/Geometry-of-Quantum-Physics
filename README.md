@@ -6,7 +6,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [What if only the average wait matters?](LocalExchange/dialmean.md) For a four-position dial the sharp large-mean score loss is about 1.578 divided by mean delay squared in slots. A capped test keeps late reports. [Limits and next step](LocalExchange/README.md#research-record)
+**Current finding** · [The clock can help pay for a deposit](LocalExchange/tworeceipts.md) With three equally populated reference levels and 10% exchanges on each pure input, the sharp beat contrast is 47.61%. Multiplying the separate limits gives a false 40% ceiling. [Limits and next step](LocalExchange/README.md#research-record)
 
 [Can the clock tell which turn it is on?](LocalExchange/what-a-clock-can-keep.md) Two sets of four dates predict an unseen interference pair. A deadline prices the longest path. An exact energy receipt would restrict the same clock. [Proofs and replay](LocalExchange/README.md).
 
@@ -951,6 +951,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [65B · How wide must a translating clock become near the optimal dial score?](LocalExchange/dialwidth.md) | A four-position dial approaching its best phase and date score has a sharp asymptotic cost of 5/24 for timestamp variance times score loss in slot units. |
 | [65C · How long must a causal clock wait?](LocalExchange/dialdeadline.md) | A four-position clock needs a maximum added delay of at least 26 slots to reach a combined score of 1.49. A forward optical network attains the bound. |
 | [65D · Can a few very late reports buy a better clock?](LocalExchange/dialmean.md) | For a four-position dial the sharp large-mean score loss is about 1.578 divided by mean delay squared in slots. A capped test keeps late reports. |
+| [65E · How much beat can two measured deposits leave?](LocalExchange/tworeceipts.md) | With three equally populated reference levels and 10% exchanges on each pure input, the sharp beat contrast is 47.61%. Multiplying the separate limits gives a false 40% ceiling. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
