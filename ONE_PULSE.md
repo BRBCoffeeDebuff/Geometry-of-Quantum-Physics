@@ -3197,6 +3197,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A dark output for the entire history](OpticalStates/edgecheck.md) · A controller using only the latest sign matches adjacent readings and mean fringes at bounded surface cost. A matched dark output and a history statistic certify an action floor without assuming the full label law.
 
+## 726. A fixed writing tolerance
+
+[A fixed writing tolerance](OpticalStates/softrecording.md) · A causal recorder with any fixed positive mean square tolerance can keep both action and energy bounded. The leading action depends on the smaller of bin count and inverse mean square error.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
