@@ -3073,6 +3073,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [An information gap beyond binary tests](OpticalStates/extrarecord.md) · Even one ideal trine forces a positive increase in the uniform-input information of any classical record already serving all ideal binary choices. The proved gap is small.
 
+## 695. The globe at low contrast
+
+[The globe at low contrast](OpticalStates/blurredglobe.md) · At the least information needed for all binary directions of contrast γ, the sharp visibility for every finite qubit analyzer is γ√3/2. One fixed trine at γ requires strictly more information, for every positive γ.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
