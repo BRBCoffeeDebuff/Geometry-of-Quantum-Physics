@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 70D.** Screen whether several stationary histories must share one generator when only a subset of cross comparisons is available. Seek a minimal false positive and a finite tolerance test.
+**Current assignment — Note 70E.** Screen a single reference history that spans the states. Can stationary comparisons to it replace all pair and loop tests?
 
 ## Current assessment
 
@@ -186,14 +186,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 70C |
+| Criterion | Assessment after 70D |
 |---|---|
-| Proof | [70C](LocalExchange/clocklift.md) Exact stationarity of finite-rank pure-state matches implies one fixed frequency generator on a history. Stationarity alone fails for an oscillator with infinitely many levels. |
-| Simplicity | Pair geometry supplies the existence of autonomous wave motion under explicit hypotheses, without selecting the spectrum or the shortest path. |
-| Measurable distinction | [Design](LocalExchange/clocklift-protocol.md) and [simulations](LocalExchange/clocklift-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [70D](LocalExchange/sharedtime.md) Three histories in three modes can pass every two-time pair check yet have no common generator. One phase rate per independent cycle completes the exact comparison. |
+| Simplicity | The obstruction is a sum of frequency differences around a loop. |
+| Measurable distinction | [Design](LocalExchange/sharedtime-protocol.md) and [simulations](LocalExchange/sharedtime-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** One history does not fix a common dynamics for different preparations. Exact isotropic position dependence cannot have nonconstant finite rank in an open region.
+**Current limit.** A missing cross measurement is different from a verified zero, and long loops can be weak.
 
 ## Progress
 
@@ -1349,8 +1349,9 @@
 | [70A](LocalExchange/turnloops.md) | Can rotational symmetry of pair intensities alone force a law for loop phases? | For a continuous finite-dimensional family, exact rotational symmetry of pair probabilities forces unitary rotations on the span. With reversal winding this implies at least five modes and mean squared match at most one fifth. |
 | [70B](LocalExchange/cloudloop.md) | What breaks when more and more weak modes carry the response? | Two records can agree on every pair intensity yet differ by .866 radians when a triangle turns. Finite approximations keep this difference with arbitrarily small pair errors at bounded mean excitation. |
 | [70C](LocalExchange/clocklift.md) | Can a time-independent wave equation follow from distances along one history? | Exact stationarity of finite-rank pure-state matches implies one fixed frequency generator on a history. Stationarity alone fails for an oscillator with infinitely many levels. |
-| [70D](#from-a-wave-to-a-detector-record) | Screen whether several stationary histories must share one generator when only a subset of cross comparisons is available. Seek a minimal false positive and a finite tolerance test. | Next |
-| [70E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [70D](LocalExchange/sharedtime.md) | Can every distance look stationary without one common law of time? | Three histories in three modes can pass every two-time pair check yet have no common generator. One phase rate per independent cycle completes the exact comparison. |
+| [70E](#from-a-wave-to-a-detector-record) | Screen a single reference history that spans the states. Can stationary comparisons to it replace all pair and loop tests? | Next |
+| [70F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5701,7 +5702,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 70C.** Pair geometry supplies the existence of autonomous wave motion under explicit hypotheses, without selecting the spectrum or the shortest path.
 
-**Next assignment, 70D.** Screen whether several stationary histories must share one generator when only a subset of cross comparisons is available. Seek a minimal false positive and a finite tolerance test.
+**Decision 1101, 31 December 2026.** [70D](LocalExchange/sharedtime.md) Three histories in three modes can pass every two-time pair check yet have no common generator. One phase rate per independent cycle completes the exact comparison. A missing cross measurement is different from a verified zero, and long loops can be weak.
+
+**Simplicity check after 70D.** The obstruction is a sum of frequency differences around a loop.
+
+**Next assignment, 70E.** Screen a single reference history that spans the states. Can stationary comparisons to it replace all pair and loop tests?
 
 ## Define what light could minimize
 
@@ -8106,6 +8111,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[70B · Two oscillators can hide the orientation of a triangle](LocalExchange/cloudloop.md)** Two records can agree on every pair intensity yet differ by .866 radians when a triangle turns. Finite approximations keep this difference with arbitrarily small pair errors at bounded mean excitation.
 
 **[70C · A clock law from distances between times](LocalExchange/clocklift.md)** Exact stationarity of finite-rank pure-state matches implies one fixed frequency generator on a history. Stationarity alone fails for an oscillator with infinitely many levels.
+
+**[70D · Can three steady clocks disagree?](LocalExchange/sharedtime.md)** Three histories in three modes can pass every two-time pair check yet have no common generator. One phase rate per independent cycle completes the exact comparison.
 
 ## Decide what survives
 
