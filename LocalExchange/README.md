@@ -18,9 +18,9 @@ Notes 60A–60G start from an empty receiver and a calibrated maximum step. Note
 
 **[Short guide · Does the quickest wave always pay the same amount?](what-a-contact-fixes.md)**
 
-[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md) · [60X](filters.md) · [60Y](angles-filter.md) · [60Z](profiles.md) · [61A](shutters.md) · [61B](motion.md) · [61C](leakage.md) · [61D](ordering.md) · [61E](open.md) · [61F](exceptions.md) · [61G](delayed.md) · [61H](memory.md) · [61I](remaining.md) · [61J](coherent.md) · [61K](purity.md) · [61L](two-windows.md) · [61M](budget.md) · [61N](volume.md) · [61O](dark-train.md) · [61P](after-click.md) · [61Q](mixed-ready.md) · [61R](nine-waves.md) · [61S](smallest.md) · [61T](range.md) · [61U](capacity.md) · [61V](one-link.md) · [61W](two-minima.md)
+[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md) · [60X](filters.md) · [60Y](angles-filter.md) · [60Z](profiles.md) · [61A](shutters.md) · [61B](motion.md) · [61C](leakage.md) · [61D](ordering.md) · [61E](open.md) · [61F](exceptions.md) · [61G](delayed.md) · [61H](memory.md) · [61I](remaining.md) · [61J](coherent.md) · [61K](purity.md) · [61L](two-windows.md) · [61M](budget.md) · [61N](volume.md) · [61O](dark-train.md) · [61P](after-click.md) · [61Q](mixed-ready.md) · [61R](nine-waves.md) · [61S](smallest.md) · [61T](range.md) · [61U](capacity.md) · [61V](one-link.md) · [61W](two-minima.md) · [61X](near-minimum.md)
 
-**Next assignment 61X** · Screen a stable conclusion when the crossing angle is only close to the dimension-constrained minimum. Find a quantitative penalty for hidden spread and test how much unmeasured coupling can spoil it.
+**Next assignment 61Y** · Screen whether a return experiment can replace the physical dimension and angle assumptions. Compare a sharp intermediate energy record with a coherent reverse and test which missed branches can fake a return.
 
 ## Replay
 
@@ -31,7 +31,7 @@ python3 -m pip install -r LocalExchange/requirements.txt
 python3 -B LocalExchange/verify.py
 ~~~
 
-The [checker](verify.py) copies the programs into temporary storage and compares 119 tables and 49 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
+The [checker](verify.py) copies the programs into temporary storage and compares 122 tables and 50 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
 
 Each note gives its own design and prior search, code, data, controls, tolerances and decision. Scripts share output conventions in [common.py](common.py). For 61F, run [61E](open.py) first to generate the [exact inputs](open-cells.csv) for [61F](exceptions.py). The checker does this automatically. Time evolutions use the stated inverse angular frequency. In the later studies the meter reading is calibrated independently from the time generator. Grid points are deterministic. The hypotheses concern unitary models and assume the Born readout. Statistical rules below are alternative, individually specified experiments. Choose the test before collecting data. If running several for a single claim, divide the desired family error by the number of tests and recalculate the stated sample sizes. Include missing records in the worst direction. Calibration failures require a separate error allocation.
 
@@ -526,3 +526,13 @@ An onto map explains the result. Every meter eigenvector can be targeted by a pr
 [Source 257f73bd](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/257f73bdca029ce090349eb80fce8536d723b141) · [Protocol 1669b2a5](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1669b2a5a65dee22c26e6c26656a9f8a1e534f25) · [Prior work and test design](two-minima-protocol.md) · [Program](two-minima.py) · [Data](two-minima-data.csv) · [Checks](two-minima-tests.csv) · [Controls](two-minima-models.csv) · [Replay](README.md#replay)
 
 Next step at this checkpoint — Screen a stable conclusion when the crossing angle is only close to the dimension-constrained minimum. Find a quantitative penalty for hidden spread and test how much unmeasured coupling can spoil it.
+
+### [61X · A finite test of the minimum-angle explanation](near-minimum.md)
+
+How close to the minimum must a receiver be to reveal its payment gap? A nearly minimal crossing can bound the gap hidden in nearly equal means. For four modes and two accepted states the example excludes a gap of two units even after the calibration allowances.
+
+The two-angle estimate is short. Counting individual receipts is cheaper when available. An omitted coupling can reverse the inference. The dimension and total angle are separate physical inputs.
+
+[Source 9e5d2899](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9e5d28997b219a473842cc49cfaef1ede08f128d) · [Protocol 4d19dd77](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4d19dd77d2c4bc5b35a6b24f1da862afbf5cf15c) · [Prior work and test design](near-minimum-protocol.md) · [Program](near-minimum.py) · [Data](near-minimum-data.csv) · [Checks](near-minimum-tests.csv) · [Calibration](near-minimum-probes.csv) · [Replay](README.md#replay)
+
+Next step at this checkpoint — Screen whether a return experiment can replace the physical dimension and angle assumptions. Compare a sharp intermediate energy record with a coherent reverse and test which missed branches can fake a return.
