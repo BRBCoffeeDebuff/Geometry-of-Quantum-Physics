@@ -14,7 +14,7 @@ Turn one phase knob at random. Give each time stamp a signed weight from that kn
 
 Let $m$ be uniform probability on the circle and $M$ the reference time distribution for equal powers and relative phase zero, with $\theta=\Delta t\bmod 2\pi$. Use the lossless calibrated preparation in [64S](dimclock.md), with local identical readouts, no common phase reference, translation of $M$ with input relative phase, a uniform pure-color clock and zero blank. Record all ports and both color tags. Require that reducing the power of a given field scales its mean measure in proportion. This assumes the response to scalar attenuation, not how it varies on changing the color ratio. In a one-excitation implementation this is a premise about branch weights.
 
-Split equally into four arms indexed by $i,j=0,1$. Set initial blue phase to $-\alpha$ and apply the red and blue factors $(e^{-ij\alpha},e^{ii\alpha})$, where the first $i$ in each exponent denotes the imaginary unit and the arm indices are integers. Equivalently, advance blue by $\alpha$ on the second row and retard red by $\alpha$ on the second column. The relative phases are $-\alpha,0,0,\alpha$.
+Split equally into four arms indexed by $u,v\in\{0,1\}$. Set initial blue phase to $-\alpha$ and apply the red and blue factors $(e^{-iv\alpha},e^{iu\alpha})$. Advance blue by $\alpha$ on the second row and retard red by $\alpha$ on the second column. The relative phases are $-\alpha,0,0,\alpha$.
 
 Mix rows and columns with the real normalized sum and difference transform. The double sum exit has amplitudes proportional to
 $$
@@ -30,7 +30,7 @@ The usual wave or one-excitation quantum intensity obeys $O_\alpha=C_\alpha$ for
 
 ## One weighted comparison
 
-Draw $\alpha$ uniformly on the circle. Set $a=\int\cos\theta\,dM$ and $b=\int\sin\theta\,dM$. Then as signed measures
+Draw $\alpha$ uniformly on the circle, independently on every launch. Set $a=\int\cos\theta\,dM$ and $b=\int\sin\theta\,dM$. Then as signed measures
 $$
  \boxed{R=-4\,\mathbb E_\alpha[\cos\alpha\,(O_\alpha-C_\alpha)]
      =M-[1+2a\cos\theta+2b\sin\theta]m.} \tag{1}

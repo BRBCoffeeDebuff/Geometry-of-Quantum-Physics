@@ -22,7 +22,7 @@ $$
 $$
 In detail, after centering the phase the interference part of the difference is $A r(ab/I)\cos(\phi+\gamma)[\cos(K(x\pm\log r))-\cos(Kx)]$. Use $2ab/I=1/\cosh x$. At $r=0$ both interference terms vanish.
 
-Choose $K=2\pi n/\log3$ for an integer $n$. Every one-pass alignment in 64P is exact. The two-pass ratio is $7/9$. At $n=153$ the defect ceiling is .000573963, approached to within $10^{-8}$ by direct propagation. The [scan](tinyripple-data.csv) through a million cycles finds many smaller values. These are floating-point examples. Arbitrarily small errors follow analytically below.
+Choose $K=2\pi n/\log3$ for an integer $n$. Every one-pass alignment in 64P is exact. The two-pass ratio is $7/9$. At $n=153$ the defect ceiling is .000573963, approached to within $10^{-8}$ by direct propagation. The [scan](tinyripple-data.csv) through a million cycles finds many smaller values. The scan uses floating point. The [rational check](checks/clock_bounds.py) also certifies a ceiling below .000574 and a distance above .39999 at 153 cycles, using a logarithm series with its geometric tail. Arbitrarily small errors follow analytically below.
 
 For any candidate Hermitian quadratic form $Q$, subtract its normalized readings at $\phi=0,\pi$ and multiply by $\cosh x$. This gives a constant independent of $x$. For $F_K$ the result is $A\cos(Kx)$. If their maximum difference in normalized readings is $d$, the contrasts differ by at most $2d\cosh x$. Compare $x=0$ and $x=-\pi/K$. Then
 $$

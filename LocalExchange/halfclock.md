@@ -56,6 +56,8 @@ Here $J(0)=1$ by continuity and $J(\pi/4)=1.06788\ldots$. Any interior root of $
 $$
  \boxed{M(H)_{\max}=\frac12+\frac{1-qK}{2s}=.5895039674\ldots}.
 $$
+The [independent rational check](checks/clock_bounds.py) brackets a root between .3201919647944 and .3201919647945 using alternating series. It bounds the bright mass between .58950396744 and .58950396746 by integrating the bright part of the construction directly. The numerical root in the data uses a floating-point stopping tolerance. A first attempted rational bracket ending at .3201919647944 was too narrow and failed the sign test by about $1.2\times 10^{-15}$.
+
 For perfect labels use [64T](oddclock.md) or take $s\downarrow0$ in (3). The bound is then $1/2$. At 10% error this certificate is outside its proved range. The grid result there is only numerical.
 
 ## Where it breaks
