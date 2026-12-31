@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 68J.** Screen whether multiple internal components can retain a fractional area response without a visible loss of interference.
+**Current assignment — Note 68K.** Screen a single half-area measurement under a near-minimal variance budget and compare it with the 65-setting design.
 
 ## Current assessment
 
@@ -172,14 +172,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 68I |
+| Criterion | Assessment after 68J |
 |---|---|
-| Proof | [68I](LocalExchange/twocaps.md) A single area phase requires integer action in supplied units. Ordinary continuous pulses need no such phase. |
-| Simplicity | Two maps of a sphere explain the known integer condition. |
-| Measurable distinction | [Design](LocalExchange/twocaps-protocol.md) and [simulations](LocalExchange/twocaps-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [68J](LocalExchange/manyclocks.md) With bounded rate variance a fractional mean turn forces a loss of visibility even at unknown dimension. |
+| Simplicity | The proof compares two accumulated phases and one derivative budget. |
+| Measurable distinction | [Design](LocalExchange/manyclocks-protocol.md) and [simulations](LocalExchange/manyclocks-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Even at mean one, fixed-number and coherent pulses give different control fringes. The action unit is still assumed.
+**Current limit.** Fast winding defeats finite sampling. A full trace still cannot certify the budget.
 
 ## Progress
 
@@ -1289,8 +1289,9 @@
 | [68G](LocalExchange/oneprogram.md) | What does pairwise distance miss about one common optical preparation? | The exact single-run count falls from a pairwise upper bound of 20 to 11 for ten payments. At 95% clean launches the sufficient size falls to 4,545. The target of halving 7,620 was missed. |
 | [68H](LocalExchange/carryover.md) | Can one finite reserve attain both individual run counts? | Eight payments then seven allow 66 setting lists. The reverse order allows 72. |
 | [68I](LocalExchange/twocaps.md) | Does an unambiguous phase around a two-mode shape fix the action? | A single area phase requires integer action in supplied units. Ordinary continuous pulses need no such phase. |
-| [68J](#from-a-wave-to-a-detector-record) | Screen whether multiple internal components can retain a fractional area response without a visible loss of interference. | Next |
-| [68K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [68J](LocalExchange/manyclocks.md) | Can hidden internal clocks hide a fractional turn in a nearly perfect fringe? | With bounded rate variance a fractional mean turn forces a loss of visibility even at unknown dimension. |
+| [68K](#from-a-wave-to-a-detector-record) | Screen a single half-area measurement under a near-minimal variance budget and compare it with the 65-setting design. | Next |
+| [68L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5451,7 +5452,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 68I.** Two maps of a sphere explain the known integer condition.
 
-**Next assignment, 68J.** Screen whether multiple internal components can retain a fractional area response without a visible loss of interference.
+**Decision 1055, 31 December 2026.** [68J](LocalExchange/manyclocks.md) With bounded rate variance a fractional mean turn forces a loss of visibility even at unknown dimension. Fast winding defeats finite sampling. A full trace still cannot certify the budget.
+
+**Simplicity check after 68J.** The proof compares two accumulated phases and one derivative budget.
+
+**Next assignment, 68K.** Screen a single half-area measurement under a near-minimal variance budget and compare it with the 65-setting design.
 
 ## Define what light could minimize
 
@@ -7764,6 +7769,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[68H · Two runs share one reserve](LocalExchange/carryover.md)** Eight payments then seven allow 66 setting lists. The reverse order allows 72.
 
 **[68I · Two descriptions of one loop](LocalExchange/twocaps.md)** A single area phase requires integer action in supplied units. Ordinary continuous pulses need no such phase.
+
+**[68J · How many clocks can hide a turn?](LocalExchange/manyclocks.md)** With bounded rate variance a fractional mean turn forces a loss of visibility even at unknown dimension.
 
 ## Decide what survives
 
