@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [What a tiny leak can hide](OpticalStates/unequalport.md) A uniform calibration bounds the possible recording saving on every input by a square root. A fixed three-path example rules out any better exponent in general.
+**Current finding** · [Two tests with hidden phases](OpticalStates/mixedport.md) Full and partial recombination sharply bound the reported movement for small leaks even with arbitrary mixed states. Exact darkness permits only the original wave or one path.
 
 [Can the cheapest wave record explain a single outcome?](OpticalStates/what-a-record-selects.md) Three paths give a direct counterexample. A fixed meter can minimize its worst cost by returning a list of paths. [Replay Notes 59A–59F](OpticalStates/README.md#replay).
 
@@ -752,6 +752,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [59F · Can overlapping groups of illuminated paths close the gap?](OpticalStates/overlapcost.md) | A common random order proves the exact minimum worst cost for any finite path count. Short lists attain it and beat occasional full revelation whenever more than two paths partly decohere. |
 | [59G · How accurately must a split path recombine to rule out the cheapest lists?](OpticalStates/unusedport.md) | A fixed spectator gives one sixth for both three-path meters. Choosing it from the report gives zero versus one quarter and sharply bounds the saving on aligned waves. |
 | [59H · Can one calibration cover bright and nearly dark paths?](OpticalStates/unequalport.md) | A uniform calibration bounds the possible recording saving on every input by a square root. A fixed three-path example rules out any better exponent in general. |
+| [59I · Does the test survive phase kicks and unread records?](OpticalStates/mixedport.md) | Full and partial recombination sharply bound the reported movement for small leaks even with arbitrary mixed states. Exact darkness permits only the original wave or one path. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

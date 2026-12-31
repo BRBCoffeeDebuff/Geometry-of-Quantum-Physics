@@ -3253,6 +3253,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [What a tiny leak can hide](OpticalStates/unequalport.md) · A uniform calibration bounds the possible recording saving on every input by a square root. A fixed three-path example rules out any better exponent in general.
 
+## 740. Two tests with hidden phases
+
+[Two tests with hidden phases](OpticalStates/mixedport.md) · Full and partial recombination sharply bound the reported movement for small leaks even with arbitrary mixed states. Exact darkness permits only the original wave or one path.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

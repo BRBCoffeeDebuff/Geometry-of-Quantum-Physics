@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 59I.** Screen the use of the report-guided test on mixed conditional states with uncontrolled phases. Seek the sharp cost bound for small leakage and a device that attains it.
+**Current assignment — Note 59J.** Screen whether a stronger bound is forced when the signed family would require excess probability. Compare the eight-path gap with conditional coherence and a convex optimization.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 59H](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 59I](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Can the cheapest wave record explain a single outcome?](OpticalStates/what-a-record-selects.md) Three paths give a direct counterexample. A fixed meter can minimize its worst cost by returning a list of paths. [Replay Notes 59A–59F](OpticalStates/README.md#replay).
 
@@ -88,14 +88,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 59H |
+| Criterion | Assessment after 59I |
 |---|---|
-| Proof | [Derivation](OpticalStates/unequalport-proof.md) and boundary of validity. |
-| Simplicity | A null measures squared amplitude. The price for a biased input can change at first order. |
-| Measurable distinction | [Tests](OpticalStates/unequalport-check.md) and [results](OpticalStates/unequalport-data.csv). |
+| Proof | [Derivation](OpticalStates/mixedport-proof.md) and boundary of validity. |
+| Simplicity | Two orthogonal projections and a known fourth-moment inequality remove the need to model hidden phases. |
+| Measurable distinction | [Tests](OpticalStates/mixedport-check.md) and [results](OpticalStates/mixedport-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The slope bound uses fixed nonnegative likelihood amplitudes. Its dimension-dependent constant is conservative.
+**Current limit.** The true conditional diagonal must guide the switch. A sharp full-range formula remains open for larger path counts.
 
 ## Progress
 
@@ -970,8 +970,9 @@
 | [59F](OpticalStates/overlapcost.md) | Can overlapping groups of illuminated paths close the gap? | A common random order proves the exact minimum worst cost for any finite path count. Short lists attain it and beat occasional full revelation whenever more than two paths partly decohere. |
 | [59G](OpticalStates/unusedport.md) | How accurately must a split path recombine to rule out the cheapest lists? | A fixed spectator gives one sixth for both three-path meters. Choosing it from the report gives zero versus one quarter and sharply bounds the saving on aligned waves. |
 | [59H](OpticalStates/unequalport.md) | Can one calibration cover bright and nearly dark paths? | A uniform calibration bounds the possible recording saving on every input by a square root. A fixed three-path example rules out any better exponent in general. |
-| [59I](#from-a-wave-to-a-detector-record) | Does the test survive phase kicks and unread records? | Next |
-| [59J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [59I](OpticalStates/mixedport.md) | Does the test survive phase kicks and unread records? | Full and partial recombination sharply bound the reported movement for small leaks even with arbitrary mixed states. Exact darkness permits only the original wave or one path. |
+| [59J](#from-a-wave-to-a-detector-record) | Is the remaining many-path gap real? | Next |
+| [59K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4158,7 +4159,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 59H.** A null measures squared amplitude. The price for a biased input can change at first order.
 
-**Next assignment, 59I.** Screen the use of the report-guided test on mixed conditional states with uncontrolled phases. Seek the sharp cost bound for small leakage and a device that attains it.
+**Eight hundred and twentieth decision, 31 December 2026.** [59I](OpticalStates/mixedport.md) removes the phase and purity assumptions. A signed probe attains the bound for small leakage but can demand impossible weights farther out.
+
+**Simplicity check after 59I.** Two orthogonal projections and a known fourth-moment inequality remove the need to model hidden phases.
+
+**Next assignment, 59J.** Screen whether a stronger bound is forced when the signed family would require excess probability. Compare the eight-path gap with conditional coherence and a convex optimization.
 
 ## Define what light could minimize
 
@@ -6001,6 +6006,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[59G · Choose an arm from the report](OpticalStates/unusedport.md)** A fixed spectator gives one sixth for both three-path meters. Choosing it from the report gives zero versus one quarter and sharply bounds the saving on aligned waves.
 
 **[59H · What a tiny leak can hide](OpticalStates/unequalport.md)** A uniform calibration bounds the possible recording saving on every input by a square root. A fixed three-path example rules out any better exponent in general.
+
+**[59I · Two tests with hidden phases](OpticalStates/mixedport.md)** Full and partial recombination sharply bound the reported movement for small leaks even with arbitrary mixed states. Exact darkness permits only the original wave or one path.
 
 ## Decide what survives
 
