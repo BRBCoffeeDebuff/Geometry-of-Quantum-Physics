@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 66Q.** Screen whether two independent local receivers can give the exact splitter weights among single marks at every coherent intensity.
+**Current assignment — Note 66R.** Screen whether one fixed brightness admits exact agreement over every angle and test a second brightness.
 
 ## Current assessment
 
@@ -158,14 +158,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 66P |
+| Criterion | Assessment after 66Q |
 |---|---|
-| Proof | [66P](LocalExchange/blankcurve.md) A blocked crossing predicts at least 4.69 fewer double blanks per thousand blocks than the random independent efficiency bound. |
-| Simplicity | Variance gives the comparison in one line. The proof controls the chain ends and all omitted photons. |
-| Measurable distinction | [Design](LocalExchange/blankcurve-protocol.md) and [simulations](LocalExchange/blankcurve-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [66Q](LocalExchange/splitodds.md) At any fixed unbalanced split no useful matched independent quantum receivers can exactly track power among sole marks throughout a coherent brightness interval. |
+| Simplicity | The odds identity and analyticity suffice. The registered simulation with dark events missed its cutoff. |
+| Measurable distinction | [Design](LocalExchange/splitodds-protocol.md) and [simulations](LocalExchange/splitodds-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** An intensity-dependent efficiency can violate the same bound. The test concerns the receiver.
+**Current limit.** Binary readout and coherent illumination differ from a single photon. An unrestricted classical intensity rule can give the ratio.
 
 ## Progress
 
@@ -1230,8 +1230,9 @@
 | [66N](LocalExchange/tallmark.md) | Does complete single-photon calibration fix how many energy steps the link can store? | A bit and a tall counter agree on the full one-photon calibration. With two photons in the calibrated mode the tall counter takes two steps on 36% of launches and the bit never does. |
 | [66O](LocalExchange/blockedpair.md) | Does limiting the final reading reproduce the dynamics of a one-step receiver? | At the chosen time two photons give 32.55% blanks together and 29.20% with separate resets. The difference changes sign earlier. |
 | [66P](LocalExchange/blankcurve.md) | Can coherent light distinguish the blocked link from random independent efficiency? | A blocked crossing predicts at least 4.69 fewer double blanks per thousand blocks than the random independent efficiency bound. |
-| [66Q](#from-a-wave-to-a-detector-record) | Screen whether two independent local receivers can give the exact splitter weights among single marks at every coherent intensity. | Next |
-| [66R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [66Q](LocalExchange/splitodds.md) | Can independent receivers reproduce the splitter weights among single marks at every brightness? | At any fixed unbalanced split no useful matched independent quantum receivers can exactly track power among sole marks throughout a coherent brightness interval. |
+| [66R](#from-a-wave-to-a-detector-record) | Screen whether one fixed brightness admits exact agreement over every angle and test a second brightness. | Next |
+| [66S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5205,7 +5206,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 66P.** Variance gives the comparison in one line. The proof controls the chain ends and all omitted photons.
 
-**Next assignment, 66Q.** Screen whether two independent local receivers can give the exact splitter weights among single marks at every coherent intensity.
+**Decision 1010, 31 December 2026.** [66Q](LocalExchange/splitodds.md) At any fixed unbalanced split no useful matched independent quantum receivers can exactly track power among sole marks throughout a coherent brightness interval. Binary readout and coherent illumination differ from a single photon. An unrestricted classical intensity rule can give the ratio.
+
+**Simplicity check after 66Q.** The odds identity and analyticity suffice. The registered simulation with dark events missed its cutoff.
+
+**Next assignment, 66R.** Screen whether one fixed brightness admits exact agreement over every angle and test a second brightness.
 
 ## Define what light could minimize
 
@@ -7428,6 +7433,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[66O · A blocked crossing changes even the blanks](LocalExchange/blockedpair.md)** At the chosen time two photons give 32.55% blanks together and 29.20% with separate resets. The difference changes sign earlier.
 
 **[66P · Two half pulses and one full pulse](LocalExchange/blankcurve.md)** A blocked crossing predicts at least 4.69 fewer double blanks per thousand blocks than the random independent efficiency bound.
+
+**[66Q · Why 70% of the light need not give 70% of the single marks](LocalExchange/splitodds.md)** At any fixed unbalanced split no useful matched independent quantum receivers can exactly track power among sole marks throughout a coherent brightness interval.
 
 ## Decide what survives
 
