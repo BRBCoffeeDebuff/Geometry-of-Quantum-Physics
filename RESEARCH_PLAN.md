@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 63L.** Screen whether a scan of passive delays and arrival differences recovers a whole compact pure return up to a time shift and phase, and test mixed returns.
+**Current assignment — Note 63M.** Screen a minimal extension to mixed returns with three independent preparations and check whether time difference data suffice without knowing the input intensity.
 
 ## Current assessment
 
@@ -118,14 +118,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 63K |
+| Criterion | Assessment after 63L |
 |---|---|
-| Proof | [63K](LocalExchange/origin.md) One scalar return without a time origin is blind. Two matched returns give a 62.54% relative vote. No finite product train permits certainty under a common unknown shift. |
-| Simplicity | A shift of only one candidate in the overlap test bounds every invariant reader, with no clock model. |
-| Measurable distinction | [Design](LocalExchange/origin-protocol.md) and [simulations](LocalExchange/origin-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [63L](LocalExchange/centroid.md) Scanning one passive delay at two phases, the mean port sign and mean signed time difference identify every compact pure pulse up to origin and global phase. Reversed mixtures defeat every invariant pair measurement. |
+| Simplicity | A logarithmic derivative replaces an external waveform standard. Finite support connects phases across spectral zeros. |
+| Measurable distinction | [Design](LocalExchange/centroid-protocol.md) and [simulations](LocalExchange/centroid-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A second probe and a known relative delay have replaced the trigger. The proof assumes the usual single-excitation readout.
+**Current limit.** Exact identification does not ensure numerical stability. A tiny end amplitude broke the tested inversion.
 
 ## Progress
 
@@ -1107,8 +1107,9 @@
 | [63I](LocalExchange/budgettime.md) | Can finite-error measurements rule out a too-short claim for the fixed contact? | In a calibrated six-unit comparison, at most two errors in each of four groups of 10,000 would reject the stated one-port model at family sampling risk 0.001. |
 | [63J](LocalExchange/fixed.md) | Can fixed optics and direct counting separate the returning waves perfectly? | For the exactly emptied resonance, every common causal stationary linear network followed by counting has positive one-trial error. A balanced delayed copy scores 79.24% with timestamps and 50% without. |
 | [63K](LocalExchange/origin.md) | Can two returns tell the devices apart without a shared launch time? | One scalar return without a time origin is blind. Two matched returns give a 62.54% relative vote. No finite product train permits certainty under a common unknown shift. |
-| [63L](#from-a-wave-to-a-detector-record) | Screen whether a scan of passive delays and arrival differences recovers a whole compact pure return up to a time shift and phase, and test mixed returns. | Next |
-| [63M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [63L](LocalExchange/centroid.md) | Can two averages per phase and delay reconstruct a pure pulse with no launch clock? | Scanning one passive delay at two phases, the mean port sign and mean signed time difference identify every compact pure pulse up to origin and global phase. Reversed mixtures defeat every invariant pair measurement. |
+| [63M](#from-a-wave-to-a-detector-record) | Screen a minimal extension to mixed returns with three independent preparations and check whether time difference data suffice without knowing the input intensity. | Next |
+| [63N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4738,7 +4739,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 63K.** A shift of only one candidate in the overlap test bounds every invariant reader, with no clock model.
 
-**Next assignment, 63L.** Screen whether a scan of passive delays and arrival differences recovers a whole compact pure return up to a time shift and phase, and test mixed returns.
+**Decision 927, 31 December 2026.** [63L](LocalExchange/centroid.md) Scanning one passive delay at two phases, the mean port sign and mean signed time difference identify every compact pure pulse up to origin and global phase. Reversed mixtures defeat every invariant pair measurement. Exact identification does not ensure numerical stability. A tiny end amplitude broke the tested inversion.
+
+**Simplicity check after 63L.** A logarithmic derivative replaces an external waveform standard. Finite support connects phases across spectral zeros.
+
+**Next assignment, 63M.** Screen a minimal extension to mixed returns with three independent preparations and check whether time difference data suffice without knowing the input intensity.
 
 ## Define what light could minimize
 
@@ -6795,6 +6800,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[63J · Why a fixed receiver still makes mistakes](LocalExchange/fixed.md)** For the exactly emptied resonance, every common causal stationary linear network followed by counting has positive one-trial error. A balanced delayed copy scores 79.24% with timestamps and 50% without.
 
 **[63K · When one return serves as a clock for another](LocalExchange/origin.md)** One scalar return without a time origin is blind. Two matched returns give a 62.54% relative vote. No finite product train permits certainty under a common unknown shift.
+
+**[63L · Two averages recover a pure wave](LocalExchange/centroid.md)** Scanning one passive delay at two phases, the mean port sign and mean signed time difference identify every compact pure pulse up to origin and global phase. Reversed mixtures defeat every invariant pair measurement.
 
 ## Decide what survives
 
