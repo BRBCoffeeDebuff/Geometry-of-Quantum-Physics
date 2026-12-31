@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · What a distance between times can tell us](what-a-clock-distance-gives.md)**
+**[New guide · Can a moving boundary reveal the wave law of light?](light-on-an-expanding-sphere.md)**
+
+Notes 70D–70L ask when measured geometry forces a common clock and when it can identify a wave law. [Three clocks](sharedtime.md) · [One reference](onehistory.md) · [Continuous spectra](bandtime.md) · [Isotropy](roundwave.md) · [Minimum delay](fastlight.md) · [Outliers](beatmass.md) · [Boundary](fronttrace.md) · [Ten delays](shelltimes.md) · [Random delays](jitterwave.md)
+
+**[Previous guide · What a distance between times can tell us](what-a-clock-distance-gives.md)**
 
 Notes 69V–70C ask what measured distances force and what they can hide. [Two arms](armtags.md) · [Reversal](skyflip.md) · [Projection](compassring.md) · [Hidden dimension](fivesky.md) · [Two launches](twoshots.md) · [Rotations](turnloops.md) · [Oscillators](cloudloop.md) · [Time](clocklift.md)
 
@@ -143,6 +147,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 70M** · Screen whether local propagation with a finite front can explain the straight law without imposing maximal boundary coherence, and test a massive wave as a control.
 
 ## Replay
+
+**31 December 2026 check through 70L.** From the [70C guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3616e1b837444dc1722e34704b8718530639e875) through [70L](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/05b485b4bcbf1923a1d65fc4a2e854f0f68e9ed3), an isolated replay of the nine new programs together reproduced 48 tables and nine figures byte for byte. Together with previous passes this covers 1,007 tables and 272 figures. The [guide](light-on-an-expanding-sphere.md) connects the common clock, the shortest delay and the expanding boundary.
 
 **31 December 2026 check through 70C.** From the [69U guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/eed5f7e4cc23d06ea2c34147ac069ee7506f8644) through [70C](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e724027227a6872fe28ee1742d26e9e15dcd20f3), an isolated replay of the eight new programs together reproduced 36 tables and eight figures byte for byte. Together with previous passes this covers 959 tables and 263 figures. The [guide](what-a-clock-distance-gives.md) covers the reversal test, hidden capacity and the conditional clock proof.
 

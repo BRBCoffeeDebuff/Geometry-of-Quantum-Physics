@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [What random delays can resolve](LocalExchange/jitterwave.md) Continuous timing variation converts a near-maximal finite boundary score into a bound on the spectral weight near a single straight dispersion law. A correction handles continuous radial distributions. [Limits and next step](LocalExchange/README.md#research-record)
 
+[Can a moving boundary reveal the wave law of light?](LocalExchange/light-on-an-expanding-sphere.md) In an isotropic wave, two formulas select linear dispersion. One minimizes the wait for a given change of state under a calibrated speed cap. The other maximizes a measured match on an expanding sphere. Why a physical wave should attain either extremum remains open. [Studies and replay](LocalExchange/README.md).
+
 [What a distance between times can tell us](LocalExchange/what-a-clock-distance-gives.md) If all pairs on a continuous pure history match according to elapsed time and the table has finite rank, a fixed wave equation exists on that history. An oscillator defeats the extension to unrestricted histories. [Studies and replay](LocalExchange/README.md).
 
 [What one lamp must remember about the sky](LocalExchange/one-lamp-and-the-sky.md) The twist of circular light forces some orthogonal internal responses in a receiver with no blind direction. One interference rate measures how much a fixed linear coupling explains. [Studies and replay](LocalExchange/README.md).
