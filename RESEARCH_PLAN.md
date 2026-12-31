@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 65I.** Screen adaptive and stationary long trains. Can routing on the observed receipt improve the repeated-angle relative sign score, and what limit survives arbitrary memory?
+**Current assignment — Note 65J.** Screen what remains of the sign limits with arbitrary discarded energy. Can two receivers settle identical signs and store different amounts, even with a calibrated clock?
 
 ## Current assessment
 
@@ -146,14 +146,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 65H |
+| Criterion | Assessment after 65I |
 |---|---|
-| Proof | [65H](LocalExchange/nextsign.md) Two immediate comparisons on three pulses allow 72.00% mean accuracy. A stationary initial memory still permits 69.24% indefinitely on relative signs. |
-| Simplicity | One exchange angle controls both the comparison with the past and the phase written for the next arrival. |
-| Measurable distinction | [Design](LocalExchange/nextsign-protocol.md) and [simulations](LocalExchange/nextsign-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [65I](LocalExchange/relaylimit.md) Two directions at each of two energies beat the best repeated angle. An exact example reaches 69.317% accuracy and the long-run ceiling for general memory is 70.20%. |
+| Simplicity | Three group weights tighten the long-run bound. The additional direction improves a task but adds a physical degree of freedom. |
+| Measurable distinction | [Design](LocalExchange/relaylimit-protocol.md) and [simulations](LocalExchange/relaylimit-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Overlapping comparisons are correlated. The best indefinitely sustainable contrast with general memory is unresolved.
+**Current limit.** The exact optimum remains open. The registered experiment cannot resolve the small improvement and assumes complete capture.
 
 ## Progress
 
@@ -1184,8 +1184,9 @@
 | [65F](LocalExchange/depositpolygon.md) | What can two separate energy histograms tell us together? | The four-level example permits 48.94% contrast jointly, compared with 59.45% from the stronger separate limit. The binary decision polygon is established prior work. |
 | [65G](LocalExchange/clockreuse.md) | Can an unchanged ladder keep reading phase indefinitely? | With a two-level reference and secret independent signs, the best cumulative contrast grows as the square root of the number of pulses. The clock populations can stay exactly unchanged. |
 | [65H](LocalExchange/nextsign.md) | Can each pulse supply the phase for the next one? | Two immediate comparisons on three pulses allow 72.00% mean accuracy. A stationary initial memory still permits 69.24% indefinitely on relative signs. |
-| [65I](#from-a-wave-to-a-detector-record) | Screen adaptive and stationary long trains. Can routing on the observed receipt improve the repeated-angle relative sign score, and what limit survives arbitrary memory? | Next |
-| [65J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [65I](LocalExchange/relaylimit.md) | What can an arbitrarily long train of adjacent comparisons sustain? | Two directions at each of two energies beat the best repeated angle. An exact example reaches 69.317% accuracy and the long-run ceiling for general memory is 70.20%. |
+| [65J](#from-a-wave-to-a-detector-record) | Screen what remains of the sign limits with arbitrary discarded energy. Can two receivers settle identical signs and store different amounts, even with a calibrated clock? | Next |
+| [65K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5017,7 +5018,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 65H.** One exchange angle controls both the comparison with the past and the phase written for the next arrival.
 
-**Next assignment, 65I.** Screen adaptive and stationary long trains. Can routing on the observed receipt improve the repeated-angle relative sign score, and what limit survives arbitrary memory?
+**Decision 976, 31 December 2026.** [65I](LocalExchange/relaylimit.md) Two directions at each of two energies beat the best repeated angle. An exact example reaches 69.317% accuracy and the long-run ceiling for general memory is 70.20%. The exact optimum remains open. The registered experiment cannot resolve the small improvement and assumes complete capture.
+
+**Simplicity check after 65I.** Three group weights tighten the long-run bound. The additional direction improves a task but adds a physical degree of freedom.
+
+**Next assignment, 65J.** Screen what remains of the sign limits with arbitrary discarded energy. Can two receivers settle identical signs and store different amounts, even with a calibrated clock?
 
 ## Define what light could minimize
 
@@ -7172,6 +7177,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[65G · A clock can lose phase without losing mean energy](LocalExchange/clockreuse.md)** With a two-level reference and secret independent signs, the best cumulative contrast grows as the square root of the number of pulses. The clock populations can stay exactly unchanged.
 
 **[65H · Each pulse can supply the phase for its successor](LocalExchange/nextsign.md)** Two immediate comparisons on three pulses allow 72.00% mean accuracy. A stationary initial memory still permits 69.24% indefinitely on relative signs.
+
+**[65I · An internal direction improves the sustained comparison](LocalExchange/relaylimit.md)** Two directions at each of two energies beat the best repeated angle. An exact example reaches 69.317% accuracy and the long-run ceiling for general memory is 70.20%.
 
 ## Decide what survives
 
