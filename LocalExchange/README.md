@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · Can the wave choose a detector and pay for the mark?](what-raises-a-mark.md)**
+**[New guide · What comes out when light leaves a mark?](what-leaves.md)**
+
+Notes 66G–66M track the incoming field and the light that exits. [One resonance](holdpulse.md) · [Several modes](tailcount.md) · [Raman scattering](redexit.md) · [Whole clock](turncost.md) · [Finite clock](fewturns.md) · [Phase test](fivefringe.md) · [Fixed link](sidepair.md)
+
+**[Previous guide · Can the wave choose a detector and pay for the mark?](what-raises-a-mark.md)**
 
 Notes 66A–66F test how one visible symbol forms. [First switch](firstheat.md) · [Shared blank](sharedblank.md) · [Coherence](secondport.md) · [Hidden capacity](pricedport.md) · [Preparation](tiltedblank.md) · [Two presses](samecontact.md)
 
@@ -87,6 +91,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 66N** · Screen how the same stationary link responds when the input number is not fixed. Keep the one-excitation calibration, compare two-excitation and coherent preparations, and retain all missed and multiple records.
 
 ## Replay
+
+**31 December 2026 check through 66M.** From [66F](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a339fd0ebb622d640fc06cd0b3d63de37432bdbc) through [66M](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/fb2e26185d7747531d3ccb9c6b6426c312e392f9), seven studies added 26 tables and seven figures. A full isolated run through 66J reproduced 528 tables and 166 figures byte for byte. Separate clean replays for 66K, 66L and 66M reproduced five, three and three tables respectively and one figure each. The [guide and combined error budget](what-leaves.md) separate simulated counting from the analytic bounds. No measurements were made.
 
 **31 December 2026 check through 66F.** From [65Z](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/333099ceea5f916f97e4fffba958936d621270b9) through [66F](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/68e53733a5e7bd562bd31fd2fd37ef336a1f06e7), six studies added 20 tables and six figures. A full isolated run through 66D reproduced 507 tables and 160 figures byte for byte. Separate clean runs of the same checker for 66E and 66F each reproduced three tables and one figure. The [reader guide and error budget](what-raises-a-mark.md) distinguish a thermal receiver from a theory of one outcome. All samples are simulated.
 

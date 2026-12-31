@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[What comes out when light leaves a mark?](LocalExchange/what-leaves.md) A softer outgoing photon can pay for a material change. Four checks on the incident pulse and an energy budget predict which of two phases should write more often. [Proofs and replay](LocalExchange/README.md).
+
 [Can the wave choose a detector and pay for the mark?](LocalExchange/what-raises-a-mark.md) A second button press can reduce the marked fraction from 45% to 9%. A separate test shows how a small bias hidden inside a blank display can imitate a coherent receiver. [Proofs and replay](LocalExchange/README.md).
 
 [Did the detector keep its answer?](LocalExchange/what-a-record-keeps.md) Two detectors agree on every pattern of three readings. One kept its answer throughout 62% of intervals and the other only 34%. A triangle tests when a thermal model is possible. [Proofs and replay](LocalExchange/README.md).
