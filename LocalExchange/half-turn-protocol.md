@@ -28,3 +28,15 @@ site:arxiv.org verification of eigenstates with single ancilla controlled time e
 site:arxiv.org lower upper bounds purity spectral dispersion quantum return probability given energy variance bounded spectrum Mandelstam Tamm saturation condition 2026
 site:arxiv.org Froewis Loschmidt quantum Fisher information echo mixed state variance versus classical fluctuations phase shift controlled measurement
 ~~~
+
+## Extension before numerical work
+
+The first candidate upper bound uses the difference of two independent energy draws, as in [Andrews, PRA 75 (2007), Eqs. 5–7](https://arxiv.org/pdf/0705.1823#page=1), [DOI](https://doi.org/10.1103/PhysRevA.75.062112). For a phase span beyond a half turn the two-endpoint construction can fail. Check a second bound by measuring from the interval midpoint. Attempt to fill the whole variance interval up to one full turn, and retain any failure of a single upper formula. Check separate analytic constructions and direct distributions before interpreting the first setting. Additional queries below.
+
+~~~text
+site:arxiv.org "characteristic function" "variance" sharp bounds cosine inequalities finite bounded support nonvanishing modulus Luo Zhang moments random variables symmetric
+bounded random variable variance characteristic function cosine upper bound moments support equal two points sharp variance sin x convex inverse cosine probability Luo Zhang characteristic function inequality support length
+site:arxiv.org maximum energy variance fixed survival probability bounded spectrum closest states inverse quantum speed limit arbitrary fidelity two points endpoint three points 2026
+site:arxiv.org cosine squared inverse concavity inequality expected cos variance chord extremal distribution support interval moment problem orthogonalizing
+site:arxiv.org discrete spectrum width survival probability energy variance exact achievable region quantum states time limit inverse inequality moments cosine Chebyshev
+~~~
