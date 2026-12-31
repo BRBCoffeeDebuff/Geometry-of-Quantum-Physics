@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 66E.** Screen and bound the hidden preparation bias needed to imitate the cyclic result with protected stochastic contacts.
+**Current assignment — Note 66F.** Screen and test the effect of replacing each programmed swap by constant symmetric thermal relaxation. Compare one and two identical pulses.
 
 ## Current assessment
 
@@ -154,14 +154,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 66D |
+| Criterion | Assessment after 66E |
 |---|---|
-| Proof | [66D](LocalExchange/pricedport.md) With a two-dimensional blank the thermal activation cap must exceed .84530 to beat one third. At a gap of kBT log 3, three states per symbol and a growing bath attain .34875. |
-| Simplicity | Counting the available states and just five projection sums gives a sharp threshold for the minimal coherent receiver. |
-| Measurable distinction | [Design](LocalExchange/pricedport-protocol.md) and [simulations](LocalExchange/pricedport-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [66E](LocalExchange/tiltedblank.md) A protected stochastic receiver matches every terminal probability of the .90 trine for just .000954 nats of hidden preparation bias. This cost is sharp. |
+| Simplicity | Reversing the triangle exposes one imitation. A weighted mean of three readings bounds the cost of imitating both orientations. |
+| Measurable distinction | [Design](LocalExchange/tiltedblank-protocol.md) and [simulations](LocalExchange/tiltedblank-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The input spectrum, fresh baths, controls and blank preparation are resources. No universal spacing follows.
+**Current limit.** A visible blank does not certify equilibrium. The constructed receivers assume arbitrary Gibbs-preserving contacts.
 
 ## Progress
 
@@ -1214,8 +1214,9 @@
 | [66B](LocalExchange/sharedblank.md) | Can one shared blank remove the dependence on pulse order? | The earlier port gains exactly the overlap of two activation profiles in a reversed comparison. With fixed supports, order independence caps equal solo efficiencies at one half. |
 | [66C](LocalExchange/secondport.md) | Can a single final port expose coherent geometry in a thermal receiver? | A protected stochastic blank scores at most one third for the second mark in three cyclic orders. An energy-conserving coherent model scores .35902 with a 32-level bath. |
 | [66D](LocalExchange/pricedport.md) | How large a charge can a coherent three-setting receiver raise? | With a two-dimensional blank the thermal activation cap must exceed .84530 to beat one third. At a gap of kBT log 3, three states per symbol and a growing bath attain .34875. |
-| [66E](#from-a-wave-to-a-detector-record) | Screen and bound the hidden preparation bias needed to imitate the cyclic result with protected stochastic contacts. | Next |
-| [66F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [66E](LocalExchange/tiltedblank.md) | How much hidden bias can imitate the three final symbols? | A protected stochastic receiver matches every terminal probability of the .90 trine for just .000954 nats of hidden preparation bias. This cost is sharp. |
+| [66F](#from-a-wave-to-a-detector-record) | Screen and test the effect of replacing each programmed swap by constant symmetric thermal relaxation. Compare one and two identical pulses. | Next |
+| [66G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5139,7 +5140,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 66D.** Counting the available states and just five projection sums gives a sharp threshold for the minimal coherent receiver.
 
-**Next assignment, 66E.** Screen and bound the hidden preparation bias needed to imitate the cyclic result with protected stochastic contacts.
+**Decision 998, 31 December 2026.** [66E](LocalExchange/tiltedblank.md) A protected stochastic receiver matches every terminal probability of the .90 trine for just .000954 nats of hidden preparation bias. This cost is sharp. A visible blank does not certify equilibrium. The constructed receivers assume arbitrary Gibbs-preserving contacts.
+
+**Simplicity check after 66E.** Reversing the triangle exposes one imitation. A weighted mean of three readings bounds the cost of imitating both orientations.
+
+**Next assignment, 66F.** Screen and test the effect of replacing each programmed swap by constant symmetric thermal relaxation. Compare one and two identical pulses.
 
 ## Define what light could minimize
 
@@ -7338,6 +7343,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[66C · Can the final mark reveal a coherent blank?](LocalExchange/secondport.md)** A protected stochastic blank scores at most one third for the second mark in three cyclic orders. An energy-conserving coherent model scores .35902 with a 32-level bath.
 
 **[66D · How many ways can a mark store the same energy?](LocalExchange/pricedport.md)** With a two-dimensional blank the thermal activation cap must exceed .84530 to beat one third. At a gap of kBT log 3, three states per symbol and a growing bath attain .34875.
+
+**[66E · Can a slightly biased blank imitate all six orders?](LocalExchange/tiltedblank.md)** A protected stochastic receiver matches every terminal probability of the .90 trine for just .000954 nats of hidden preparation bias. This cost is sharp.
 
 ## Decide what survives
 
