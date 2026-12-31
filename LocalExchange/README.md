@@ -10,9 +10,9 @@ Notes 60A–60G start from an empty receiver and a calibrated maximum step. Note
 
 **[Short guide · Does the quickest wave always pay the same amount?](what-a-contact-fixes.md)**
 
-[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md) · [60X](filters.md)
+[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md) · [60X](filters.md) · [60Y](angles-filter.md)
 
-**Next assignment 60Y** · Screen a direct geometric proof, calibration margin and practical trial count for the three-term comparison.
+**Next assignment 60Z** · Screen whether a pulse resolved in time still obeys the geometric inequality. Try receivers requiring light at several different instants.
 
 ## Replay
 
@@ -23,7 +23,7 @@ python3 -m pip install -r LocalExchange/requirements.txt
 python3 -B LocalExchange/verify.py
 ~~~
 
-The [checker](verify.py) copies the programs into temporary storage and compares 51 tables and 24 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
+The [checker](verify.py) copies the programs into temporary storage and compares 53 tables and 25 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
 
 Each note gives its own design and prior search, code, data, controls, tolerances and decision. The scripts share only the output conventions in [common.py](common.py). Time evolutions use the stated inverse angular frequency. In the later studies the meter reading is calibrated independently from the time generator. Grid points are deterministic. The hypotheses concern unitary models and assume the Born readout. Statistical rules below are alternative, individually specified experiments. Choose the test before collecting data. If running several for a single claim, divide the desired family error by the number of tests and recalculate the stated sample sizes. Include missing records in the worst direction. Calibration failures require a separate error allocation.
 
@@ -268,3 +268,13 @@ A finite ordering argument covers every monotone intensity response. The resulti
 [Source 92c989c4](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/92c989c44b9e94586eafde5deb5eee813b2d1a4c) · [Protocol a7dde742](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a7dde7424a105556119f1d5df8cbe03cb23df48d) · [Prior work and test design](filters-protocol.md) · [Program](filters.py) · [Data](filters-data.csv) · [Mixtures](filters-mixture.csv) · [Checks](filters-tests.csv) · [Replay](README.md#replay)
 
 Next step at this checkpoint — Screen a direct geometric proof, calibration margin and practical trial count for the three-term comparison.
+
+### [60Y · Why a dim pulse constrains two brighter directions](angles-filter.md)
+
+Why can a dimmed field force clicks at other settings? A single geometric comparison proves the three-rate inequality for arbitrary monotone scalar detectors and gives tight filter limits. Two million proposed pumps give 99.26% nominal power in the weak benchmark.
+
+Two axes must accept both full-power choices. Counting the consequences replaces thousands of cases. A changed temporal response, polarization-sensitive gain or noncomplementary outputs can invalidate the scalar model.
+
+[Source 7604955c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/7604955cf69301d92519f07bc2e9765ead35658d) · [Protocol b9a97766](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b9a97766e5b1d1b65f446c02c2a60f419260b6ed) · [Prior work and test design](angles-filter-protocol.md) · [Program](angles-filter.py) · [Data](angles-filter-data.csv) · [Checks](angles-filter-tests.csv) · [Replay](README.md#replay)
+
+Next step at this checkpoint — Screen whether a pulse resolved in time still obeys the geometric inequality. Try receivers requiring light at several different instants.

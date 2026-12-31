@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 60Y.** Screen a direct geometric proof, calibration margin and practical trial count for the three-term comparison.
+**Current assignment — Note 60Z.** Screen whether a pulse resolved in time still obeys the geometric inequality. Try receivers requiring light at several different instants.
 
 ## Current assessment
 
@@ -100,14 +100,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 60X |
+| Criterion | Assessment after 60Y |
 |---|---|
-| Proof | [60X](LocalExchange/filters.md) A classical mixture exactly fits every full and half-power cell on both sides. Quarter power on both sides or unequal filters at 17% and 50% yield certified inequalities violated by the weak quantum prediction. |
-| Simplicity | A finite ordering argument covers every monotone intensity response. The resulting inequalities are much shorter than the enumeration. |
-| Measurable distinction | [Design](LocalExchange/filters-protocol.md) and [simulations](LocalExchange/filters-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [60Y](LocalExchange/angles-filter.md) A single geometric comparison proves the three-rate inequality for arbitrary monotone scalar detectors and gives tight filter limits. Two million proposed pumps give 99.26% nominal power in the weak benchmark. |
+| Simplicity | Two axes must accept both full-power choices. Counting the consequences replaces thousands of cases. |
+| Measurable distinction | [Design](LocalExchange/angles-filter-protocol.md) and [simulations](LocalExchange/angles-filter-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The field must have the same Stokes geometry across choices. A monotone response cannot depend separately on the filter label.
+**Current limit.** A changed temporal response, polarization-sensitive gain or noncomplementary outputs can invalidate the scalar model.
 
 ## Progress
 
@@ -1024,8 +1024,9 @@
 | [60V](LocalExchange/two-counters.md) | Can one on/off counter per lab certify a Bell component before loss? | The sharp penalty for crossed coincidences in the input Bell test is five minus twice the weaker efficiency. Using the ideal penalty after loss can give a false positive. |
 | [60W](LocalExchange/response.md) | Could a classical boundary field pass the two-counter test? | Monotone detectors with nonincreasing probability per intensity obey a classical three-axis bound. A steep response matches every cell of the twelve-setting benchmark. Half power separates this specific fit. |
 | [60X](LocalExchange/filters.md) | Can a finite set of neutral filters defeat every monotone classical counter in 60W? | A classical mixture exactly fits every full and half-power cell on both sides. Quarter power on both sides or unequal filters at 17% and 50% yield certified inequalities violated by the weak quantum prediction. |
-| [60Y](#from-a-wave-to-a-detector-record) | Screen a direct geometric proof, calibration margin and practical trial count for the three-term comparison. | Next |
-| [60Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [60Y](LocalExchange/angles-filter.md) | Why can a dimmed field force clicks at other settings? | A single geometric comparison proves the three-rate inequality for arbitrary monotone scalar detectors and gives tight filter limits. Two million proposed pumps give 99.26% nominal power in the weak benchmark. |
+| [60Z](#from-a-wave-to-a-detector-record) | Screen whether a pulse resolved in time still obeys the geometric inequality. Try receivers requiring light at several different instants. | Next |
+| [60[ onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4386,7 +4387,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 60X.** A finite ordering argument covers every monotone intensity response. The resulting inequalities are much shorter than the enumeration.
 
-**Next assignment, 60Y.** Screen a direct geometric proof, calibration margin and practical trial count for the three-term comparison.
+**Decision 862, 31 December 2026.** [60Y](LocalExchange/angles-filter.md) A single geometric comparison proves the three-rate inequality for arbitrary monotone scalar detectors and gives tight filter limits. Two million proposed pumps give 99.26% nominal power in the weak benchmark. A changed temporal response, polarization-sensitive gain or noncomplementary outputs can invalidate the scalar model.
+
+**Simplicity check after 60Y.** Two axes must accept both full-power choices. Counting the consequences replaces thousands of cases.
+
+**Next assignment, 60Z.** Screen whether a pulse resolved in time still obeys the geometric inequality. Try receivers requiring light at several different instants.
 
 ## Define what light could minimize
 
@@ -6313,6 +6318,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[60W · How a classical field can imitate the whole table](LocalExchange/response.md)** Monotone detectors with nonincreasing probability per intensity obey a classical three-axis bound. A steep response matches every cell of the twelve-setting benchmark. Half power separates this specific fit.
 
 **[60X · Two dimmers expose a limit of the classical imitation](LocalExchange/filters.md)** A classical mixture exactly fits every full and half-power cell on both sides. Quarter power on both sides or unequal filters at 17% and 50% yield certified inequalities violated by the weak quantum prediction.
+
+**[60Y · Why a dim pulse constrains two brighter directions](LocalExchange/angles-filter.md)** A single geometric comparison proves the three-rate inequality for arbitrary monotone scalar detectors and gives tight filter limits. Two million proposed pumps give 99.26% nominal power in the weak benchmark.
 
 ## Decide what survives
 
