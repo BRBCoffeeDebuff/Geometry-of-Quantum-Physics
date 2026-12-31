@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 66K.** Screen an energy bound from only finitely many verified delays. Test low-frequency teeth and derive a certificate robust to calibration error.
+**Current assignment — Note 66L.** Screen and certify a separate phase contrast from four input overlaps, activation and a capped residual budget.
 
 ## Current assessment
 
@@ -156,14 +156,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 66J |
+| Criterion | Assessment after 66K |
 |---|---|
-| Proof | [66J](LocalExchange/turncost.md) For orthogonal whole-step delays, a fixed paid mark with activation p leaves at least p/2 energy units per success outside it. Near this minimum a large phase contrast is forced. |
-| Simplicity | Coloring one arc of a circle gives both an energy bill and a held-out fringe prediction. |
-| Measurable distinction | [Design](LocalExchange/turncost-protocol.md) and [simulations](LocalExchange/turncost-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [66K](LocalExchange/fewturns.md) At three fifths activation, five orthogonal launches force at least .12 energy units per trigger outside a successful mark. The limit is sharp. Uneven bands beat the simple comb at one half. |
+| Simplicity | The first k teeth attain the bound when k of N fractions succeed. A trigonometric inequality controls all frequencies between them. |
+| Measurable distinction | [Design](LocalExchange/fewturns-protocol.md) and [simulations](LocalExchange/fewturns-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Five orthogonal launches can violate the full sequence bound. Sharp filters, an energy scale and an input law remain assumptions.
+**Current limit.** An energy calibration and stationary response remain necessary. The general optimum between those fractions is unresolved.
 
 ## Progress
 
@@ -1222,8 +1222,9 @@
 | [66H](LocalExchange/tailcount.md) | How many internal modes does one late histogram require? | Two resonances retain 40.55% after an equal wait. A sum of late fractions of orthogonal inputs cannot exceed the number of internal amplitudes. |
 | [66I](LocalExchange/redexit.md) | When the material keeps a mark, what happens to the photon? | A lower-frequency exit can pay for a material change. Two coherent inputs activate it with probabilities .89845 and .67234. Halving the gap at fixed rates preserves both. |
 | [66J](LocalExchange/turncost.md) | How little can escape on the launches that raised a mark? | For orthogonal whole-step delays, a fixed paid mark with activation p leaves at least p/2 energy units per success outside it. Near this minimum a large phase contrast is forced. |
-| [66K](#from-a-wave-to-a-detector-record) | Screen an energy bound from only finitely many verified delays. Test low-frequency teeth and derive a certificate robust to calibration error. | Next |
-| [66L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [66K](LocalExchange/fewturns.md) | What residual energy is certified by a finite number of delays? | At three fifths activation, five orthogonal launches force at least .12 energy units per trigger outside a successful mark. The limit is sharp. Uneven bands beat the simple comb at one half. |
+| [66L](#from-a-wave-to-a-detector-record) | Screen and certify a separate phase contrast from four input overlaps, activation and a capped residual budget. | Next |
+| [66M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5172,7 +5173,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 66J.** Coloring one arc of a circle gives both an energy bill and a held-out fringe prediction.
 
-**Next assignment, 66K.** Screen an energy bound from only finitely many verified delays. Test low-frequency teeth and derive a certificate robust to calibration error.
+**Decision 1004, 31 December 2026.** [66K](LocalExchange/fewturns.md) At three fifths activation, five orthogonal launches force at least .12 energy units per trigger outside a successful mark. The limit is sharp. Uneven bands beat the simple comb at one half. An energy calibration and stationary response remain necessary. The general optimum between those fractions is unresolved.
+
+**Simplicity check after 66K.** The first k teeth attain the bound when k of N fractions succeed. A trigonometric inequality controls all frequencies between them.
+
+**Next assignment, 66L.** Screen and certify a separate phase contrast from four input overlaps, activation and a capped residual budget.
 
 ## Define what light could minimize
 
@@ -7383,6 +7388,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[66I · What leaves when the atom keeps a mark?](LocalExchange/redexit.md)** A lower-frequency exit can pay for a material change. Two coherent inputs activate it with probabilities .89845 and .67234. Halving the gap at fixed rates preserves both.
 
 **[66J · How much energy must leave a successful detector?](LocalExchange/turncost.md)** For orthogonal whole-step delays, a fixed paid mark with activation p leaves at least p/2 energy units per success outside it. Near this minimum a large phase contrast is forced.
+
+**[66K · When five delays cost less than a whole clock](LocalExchange/fewturns.md)** At three fifths activation, five orthogonal launches force at least .12 energy units per trigger outside a successful mark. The limit is sharp. Uneven bands beat the simple comb at one half.
 
 ## Decide what survives
 
