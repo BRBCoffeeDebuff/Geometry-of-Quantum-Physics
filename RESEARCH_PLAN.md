@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 68U.** Screen whether a short coherent comparison can certify the projected wave itself from repeatability and passivity, without assuming the absence of extra rotations.
+**Current assignment — Note 68V.** Screen whether the comparison survives inaccessible modes and a genuinely irreversible register. Find which disturbance can be bounded with only the accessible outputs.
 
 ## Current assessment
 
@@ -174,14 +174,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 68T |
+| Criterion | Assessment after 68U |
 |---|---|
-| Proof | [68T](LocalExchange/smallreturns.md) Returns below .0001 in six tests force between .002938 and .005010 of launched power in the difference port for uniform illumination and undisturbed projections. |
-| Simplicity | Direct measurement of a weak return replaces subtraction of larger signals at the cost of a coherent reflection. |
-| Measurable distinction | [Design](LocalExchange/smallreturns-protocol.md) and [simulations](LocalExchange/smallreturns-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [68U](LocalExchange/readtwice.md) For a complete two-output coherent splitter the minimum mean squared error to complementary projections is bounded by four times one measured difference power. This constant is sharp. |
+| Simplicity | One comparison tests the internal action that repeating a bit misses. Equal throughput fixes the desired half rank. |
+| Measurable distinction | [Design](LocalExchange/readtwice-protocol.md) and [simulations](LocalExchange/readtwice-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The bound tolerates unequal internal angles. An input concentrated on a hidden defect can defeat it.
+**Current limit.** A trusted path copy, reference phase and access to all wave outputs are still needed. These assumptions end before a permanent record.
 
 ## Progress
 
@@ -1302,8 +1302,9 @@
 | [68R](LocalExchange/thirdaxis.md) | What information can a third analyzer reveal after every pairwise test agrees? | With uniform illumination a single survival difference vanishes exactly when all successful visits admit fixed scalar chances. Matched pairs separate by 9.78 percentage points on the third visit. |
 | [68S](LocalExchange/twoloops.md) | Can six ordinary pair transmissions predict interference between two orders of closed paths? | For equal angles inside each pair and undisturbed projections the difference output is a squared four-dimensional volume times a known factor. It peaks at 1/256 of launched power. |
 | [68T](LocalExchange/smallreturns.md) | Do small measured returns certify a nonzero signal for the two loops? | Returns below .0001 in six tests force between .002938 and .005010 of launched power in the difference port for uniform illumination and undisturbed projections. |
-| [68U](#from-a-wave-to-a-detector-record) | Screen whether a short coherent comparison can certify the projected wave itself from repeatability and passivity, without assuming the absence of extra rotations. | Next |
-| [68V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [68U](LocalExchange/readtwice.md) | If a second coherent reading equals a copy of the first, how close is the device to a projection? | For a complete two-output coherent splitter the minimum mean squared error to complementary projections is bounded by four times one measured difference power. This constant is sharp. |
+| [68V](#from-a-wave-to-a-detector-record) | Screen whether the comparison survives inaccessible modes and a genuinely irreversible register. Find which disturbance can be bounded with only the accessible outputs. | Next |
+| [68W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5509,7 +5510,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 68T.** Direct measurement of a weak return replaces subtraction of larger signals at the cost of a coherent reflection.
 
-**Next assignment, 68U.** Screen whether a short coherent comparison can certify the projected wave itself from repeatability and passivity, without assuming the absence of extra rotations.
+**Decision 1066, 31 December 2026.** [68U](LocalExchange/readtwice.md) For a complete two-output coherent splitter the minimum mean squared error to complementary projections is bounded by four times one measured difference power. This constant is sharp. A trusted path copy, reference phase and access to all wave outputs are still needed. These assumptions end before a permanent record.
+
+**Simplicity check after 68U.** One comparison tests the internal action that repeating a bit misses. Equal throughput fixes the desired half rank.
+
+**Next assignment, 68V.** Screen whether the comparison survives inaccessible modes and a genuinely irreversible register. Find which disturbance can be bounded with only the accessible outputs.
 
 ## Define what light could minimize
 
@@ -7844,6 +7849,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[68S · Six transmissions predict the light from reversing two loops](LocalExchange/twoloops.md)** For equal angles inside each pair and undisturbed projections the difference output is a squared four-dimensional volume times a known factor. It peaks at 1/256 of launched power.
 
 **[68T · Six weak returns protect the interference signal](LocalExchange/smallreturns.md)** Returns below .0001 in six tests force between .002938 and .005010 of launched power in the difference port for uniform illumination and undisturbed projections.
+
+**[68U · Read the wave twice or copy its label](LocalExchange/readtwice.md)** For a complete two-output coherent splitter the minimum mean squared error to complementary projections is bounded by four times one measured difference power. This constant is sharp.
 
 ## Decide what survives
 
