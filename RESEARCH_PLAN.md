@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 58K.** Screen whether leaving a second port's unconditional report statistics unchanged forces both local fairness and affine gain probabilities. Use arbitrary rank-two planes in four modes and state clearly which experiments would count as independent operations.
+**Current assignment — Note 58L.** Screen the single-wave version. With only one occupied mode the shared fraction cannot vary independently. Can a third port and a weakly populated first one still force the gain law from an unchanged second report?
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 58J](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 58K](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What can four meters settle?](OpticalStates/what-four-meters-settle.md) A binary pattern can fix all pair probabilities under strict conditions. A delayed control pulse tests the required sensitivity. [Replay Notes 57Y–58D](OpticalStates/README.md#replay).
 
@@ -80,14 +80,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 58J |
+| Criterion | Assessment after 58K |
 |---|---|
-| Proof | [Derivation](OpticalStates/gainlaw-proof.md) and boundary of validity. |
-| Simplicity | The area rule is compact. Assuming mixture equivalence of reports still supplies essential information about the probability law. |
-| Measurable distinction | [Tests](OpticalStates/gainlaw-check.md) and [results](OpticalStates/gainlaw-data.csv). |
+| Proof | [Derivation](OpticalStates/quietneighbor-proof.md) and boundary of validity. |
+| Simplicity | One operational comparison now determines the compatible probability law within a fixed gain model. Its global normalization and random outcomes remain assumptions. |
+| Measurable distinction | [Tests](OpticalStates/quietneighbor-check.md) and [results](OpticalStates/quietneighbor-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** One mean alone is insufficient. Phase backaction and an absolute action unit are unconstrained.
+**Current limit.** This is temporal nondisturbance for an entire preparation family. It supplies no causal or irreversible detector mechanism.
 
 ## Progress
 
@@ -938,8 +938,9 @@
 | [58H](OpticalStates/betweenticks.md) | What would the same pulse do between the six delays? | At the minimum the two dimmest meters collect at least 0.615 at every midpoint. Even with cost 0.43, a uniform scan forces more than 28% of launches above 0.05 under the calibrated cap. |
 | [58I](OpticalStates/fairplane.md) | Can a local gain update turn a plane into a pair of whole readings? | An unbiased single-row change preserves every squared area on average. Repeated visits can select a pair in the limit. Simultaneous gains can keep all meter means while changing the pair law. |
 | [58J](OpticalStates/gainlaw.md) | Can local calibration supply the random gain law? | Affine report frequencies and unbiased power force Bayesian gain probabilities. Resolving labels avoids an ill-conditioned calibration. |
-| [58K](#from-a-wave-to-a-detector-record) | Can a second untouched meter determine the noise law? | Next |
-| [58L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [58K](OpticalStates/quietneighbor.md) | Can a second untouched meter determine the noise law? | With two occupied and two empty directions, preserving the neighbor's unconditional report frequencies forces affine gain probabilities and zero mean bias for an informative common rule. |
+| [58L](#from-a-wave-to-a-detector-record) | Does the same rule follow for one wave? | Next |
+| [58M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4026,7 +4027,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 58J.** The area rule is compact. Assuming mixture equivalence of reports still supplies essential information about the probability law.
 
-**Next assignment, 58K.** Screen whether leaving a second port's unconditional report statistics unchanged forces both local fairness and affine gain probabilities. Use arbitrary rank-two planes in four modes and state clearly which experiments would count as independent operations.
+**Seven hundred and ninety-sixth decision, 31 December 2026.** [58K](OpticalStates/quietneighbor.md) replaces two local calibration premises by temporal nondisturbance over an explicit plane family and tests an uninformative coin that evades the conclusion.
+
+**Simplicity check after 58K.** One operational comparison now determines the compatible probability law within a fixed gain model. Its global normalization and random outcomes remain assumptions.
+
+**Next assignment, 58L.** Screen the single-wave version. With only one occupied mode the shared fraction cannot vary independently. Can a third port and a weakly populated first one still force the gain law from an unchanged second report?
 
 ## Define what light could minimize
 
@@ -5821,6 +5826,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[58I · A plane under fluctuating gains](OpticalStates/fairplane.md)** An unbiased single-row change preserves every squared area on average. Repeated visits can select a pair in the limit. Simultaneous gains can keep all meter means while changing the pair law.
 
 **[58J · What the gain label reveals](OpticalStates/gainlaw.md)** Affine report frequencies and unbiased power force Bayesian gain probabilities. Resolving labels avoids an ill-conditioned calibration.
+
+**[58K · The meter next door](OpticalStates/quietneighbor.md)** With two occupied and two empty directions, preserving the neighbor's unconditional report frequencies forces affine gain probabilities and zero mean bias for an informative common rule.
 
 ## Decide what survives
 

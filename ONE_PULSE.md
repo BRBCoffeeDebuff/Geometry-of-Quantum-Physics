@@ -3157,6 +3157,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [What the gain label reveals](OpticalStates/gainlaw.md) · Affine report frequencies and unbiased power force Bayesian gain probabilities. Resolving labels avoids an ill-conditioned calibration.
 
+## 716. The meter next door
+
+[The meter next door](OpticalStates/quietneighbor.md) · With two occupied and two empty directions, preserving the neighbor's unconditional report frequencies forces affine gain probabilities and zero mean bias for an informative common rule.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
