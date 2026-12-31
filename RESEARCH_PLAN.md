@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 69Q.** Screen the helicity geometry of propagation directions. Ask whether polarization transport, angular momentum and topology can fix an action scale or an indivisible receipt.
+**Current assignment — Note 69R.** Screen whether a receiver with nonzero gain in every direction must have multiple coherent outputs even when it reports one click. Quantify the obstruction.
 
 ## Current assessment
 
@@ -180,14 +180,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 69P |
+| Criterion | Assessment after 69Q |
 |---|---|
-| Proof | [69P](LocalExchange/latepair.md) Random partners test agreement inside a batch even with correlated labels. A common random action passes every such comparison. |
-| Simplicity | A count of unequal pairs replaces a product assumption within each batch. |
-| Measurable distinction | [Design](LocalExchange/latepair-protocol.md) and [simulations](LocalExchange/latepair-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [69Q](LocalExchange/skyturn.md) The known helicity twist gives the phase of a bent wave. It survives arbitrary changes in amplitude and therefore cannot fix a mechanical impulse. |
+| Simplicity | Parallel transport on the direction sphere gives the phase by one area calculation. |
+| Measurable distinction | [Design](LocalExchange/skyturn-protocol.md) and [simulations](LocalExchange/skyturn-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** An independently supported correlation bound on the relevant local charges is still needed to exclude shared fluctuations.
+**Current limit.** An ideal absorber still needs an incident energy and an account of individual outcomes.
 
 ## Progress
 
@@ -1330,8 +1330,9 @@
 | [69N](LocalExchange/twinkick.md) | Can a single two-path comparison avoid an assumed maximum charge? | A continuous choice of bounded phase turns gives a band-independent spread test with two copies. Any countable menu can miss widely separated values. |
 | [69O](LocalExchange/crossedpairs.md) | Can two different axes rule out a fluctuating momentum per cycle? | Covariance lets the momentum per cycle fluctuate. For two independent opposite signals on each of two axes, perfect sign readout conserving the full four-vector forces one common ratio. |
 | [69P](LocalExchange/latepair.md) | If we choose partners late, can we drop source independence? | Random partners test agreement inside a batch even with correlated labels. A common random action passes every such comparison. |
-| [69Q](#from-a-wave-to-a-detector-record) | Screen the helicity geometry of propagation directions. Ask whether polarization transport, angular momentum and topology can fix an action scale or an indivisible receipt. | Next |
-| [69R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [69Q](LocalExchange/skyturn.md) | Does the twist of circular polarization fix how much action passes? | The known helicity twist gives the phase of a bent wave. It survives arbitrary changes in amplitude and therefore cannot fix a mechanical impulse. |
+| [69R](#from-a-wave-to-a-detector-record) | Screen whether a receiver with nonzero gain in every direction must have multiple coherent outputs even when it reports one click. Quantify the obstruction. | Next |
+| [69S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5628,7 +5629,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 69P.** A count of unequal pairs replaces a product assumption within each batch.
 
-**Next assignment, 69Q.** Screen the helicity geometry of propagation directions. Ask whether polarization transport, angular momentum and topology can fix an action scale or an indivisible receipt.
+**Decision 1088, 31 December 2026.** [69Q](LocalExchange/skyturn.md) The known helicity twist gives the phase of a bent wave. It survives arbitrary changes in amplitude and therefore cannot fix a mechanical impulse. An ideal absorber still needs an incident energy and an account of individual outcomes.
+
+**Simplicity check after 69Q.** Parallel transport on the direction sphere gives the phase by one area calculation.
+
+**Next assignment, 69R.** Screen whether a receiver with nonzero gain in every direction must have multiple coherent outputs even when it reports one click. Quantify the obstruction.
 
 ## Define what light could minimize
 
@@ -8007,6 +8012,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[69O · Two axes and one possible balance](LocalExchange/crossedpairs.md)** Covariance lets the momentum per cycle fluctuate. For two independent opposite signals on each of two axes, perfect sign readout conserving the full four-vector forces one common ratio.
 
 **[69P · What choosing partners late can certify](LocalExchange/latepair.md)** Random partners test agreement inside a batch even with correlated labels. A common random action passes every such comparison.
+
+**[69Q · What two turns around the sky mean](LocalExchange/skyturn.md)** The known helicity twist gives the phase of a bent wave. It survives arbitrary changes in amplitude and therefore cannot fix a mechanical impulse.
 
 ## Decide what survives
 
