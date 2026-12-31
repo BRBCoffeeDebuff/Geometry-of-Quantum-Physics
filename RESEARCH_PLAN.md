@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 63N.** Screen the copy requirement for positive-frequency pulses of finite bandwidth, especially separated bands and general invariant receivers.
+**Current assignment — Note 63O.** Screen a general criterion for tomography from relative arrival data with positive-frequency mixed states. Distinguish occupied frequencies from their coherences.
 
 ## Current assessment
 
@@ -118,14 +118,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 63M |
+| Criterion | Assessment after 63N |
 |---|---|
-| Proof | [63M](LocalExchange/third.md) Three matched preparations suffice for tomography of an arbitrary compact scalar one-excitation density operator up to translation. Two fail in general, even with unrestricted invariant measurements. |
-| Simplicity | One extra weighted difference histogram identifies the timing distribution. Ordinary deconvolution then identifies every coherence. |
-| Measurable distinction | [Design](LocalExchange/third-protocol.md) and [simulations](LocalExchange/third-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [63N](LocalExchange/twobands.md) With two equal flat bands the first copy count exposing a relative sign exceeds the separation in band widths by the smallest possible positive amount. No fixed number works universally, even for pure positive-frequency pulses. |
+| Simplicity | Overlap of total-frequency intervals determines the threshold for both direct arrival correlations and arbitrary invariant decisions. |
+| Measurable distinction | [Design](LocalExchange/twobands-protocol.md) and [simulations](LocalExchange/twobands-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The result needs repeatable independent copies and exact support. Raw finite-data matrix estimates can be unphysical.
+**Current limit.** The exact contrast uses hard spectral edges. A very small excess over chance can require impractical precision.
 
 ## Progress
 
@@ -1109,8 +1109,9 @@
 | [63K](LocalExchange/origin.md) | Can two returns tell the devices apart without a shared launch time? | One scalar return without a time origin is blind. Two matched returns give a 62.54% relative vote. No finite product train permits certainty under a common unknown shift. |
 | [63L](LocalExchange/centroid.md) | Can two averages per phase and delay reconstruct a pure pulse with no launch clock? | Scanning one passive delay at two phases, the mean port sign and mean signed time difference identify every compact pure pulse up to origin and global phase. Reversed mixtures defeat every invariant pair measurement. |
 | [63M](LocalExchange/third.md) | Do three copies suffice for a mixed boundary pulse without a launch clock? | Three matched preparations suffice for tomography of an arbitrary compact scalar one-excitation density operator up to translation. Two fail in general, even with unrestricted invariant measurements. |
-| [63N](#from-a-wave-to-a-detector-record) | Screen the copy requirement for positive-frequency pulses of finite bandwidth, especially separated bands and general invariant receivers. | Next |
-| [63O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [63N](LocalExchange/twobands.md) | Can a fixed number of returns recover the phase of two separated frequency bands? | With two equal flat bands the first copy count exposing a relative sign exceeds the separation in band widths by the smallest possible positive amount. No fixed number works universally, even for pure positive-frequency pulses. |
+| [63O](#from-a-wave-to-a-detector-record) | Screen a general criterion for tomography from relative arrival data with positive-frequency mixed states. Distinguish occupied frequencies from their coherences. | Next |
+| [63P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4748,7 +4749,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 63M.** One extra weighted difference histogram identifies the timing distribution. Ordinary deconvolution then identifies every coherence.
 
-**Next assignment, 63N.** Screen the copy requirement for positive-frequency pulses of finite bandwidth, especially separated bands and general invariant receivers.
+**Decision 929, 31 December 2026.** [63N](LocalExchange/twobands.md) With two equal flat bands the first copy count exposing a relative sign exceeds the separation in band widths by the smallest possible positive amount. No fixed number works universally, even for pure positive-frequency pulses. The exact contrast uses hard spectral edges. A very small excess over chance can require impractical precision.
+
+**Simplicity check after 63N.** Overlap of total-frequency intervals determines the threshold for both direct arrival correlations and arbitrary invariant decisions.
+
+**Next assignment, 63O.** Screen a general criterion for tomography from relative arrival data with positive-frequency mixed states. Distinguish occupied frequencies from their coherences.
 
 ## Define what light could minimize
 
@@ -6809,6 +6814,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[63L · Two averages recover a pure wave](LocalExchange/centroid.md)** Scanning one passive delay at two phases, the mean port sign and mean signed time difference identify every compact pure pulse up to origin and global phase. Reversed mixtures defeat every invariant pair measurement.
 
 **[63M · A third return resolves the mixture](LocalExchange/third.md)** Three matched preparations suffice for tomography of an arbitrary compact scalar one-excitation density operator up to translation. Two fail in general, even with unrestricted invariant measurements.
+
+**[63N · When two bands first reveal a phase](LocalExchange/twobands.md)** With two equal flat bands the first copy count exposing a relative sign exceeds the separation in band widths by the smallest possible positive amount. No fixed number works universally, even for pure positive-frequency pulses.
 
 ## Decide what survives
 
