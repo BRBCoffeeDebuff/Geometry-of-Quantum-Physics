@@ -2957,6 +2957,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One source and two routes](OpticalStates/onecurve.md) · Below 0.10 mean count error, the single-photon share is at least one minus seven times that error. The same readers bound phase-preserving transfer from two marginal rates.
 
+## 666. Three equal outputs
+
+[Three equal outputs](OpticalStates/fixedthree.md) · One equal split guarantees single-photon weight of at least one minus six times the count error. The transfer bound survives without phase averaging at a cost in precision.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
