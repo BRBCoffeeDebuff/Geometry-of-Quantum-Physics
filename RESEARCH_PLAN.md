@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 59K.** Screen an audit of a single definite-path or unchanged declaration without access to the probability of every path conditioned on every report. Compare with adaptive verification and the postselection problem.
+**Current assignment — Note 59L.** Screen whether an audit at the first named path can bound every later change. Check for an early hidden excursion when reports are interrupted only at random times.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 59J](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 59K](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Can the cheapest wave record explain a single outcome?](OpticalStates/what-a-record-selects.md) Three paths give a direct counterexample. A fixed meter can minimize its worst cost by returning a list of paths. [Replay Notes 59A–59F](OpticalStates/README.md#replay).
 
@@ -88,14 +88,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 59J |
+| Criterion | Assessment after 59K |
 |---|---|
-| Proof | [Derivation](OpticalStates/pricegap-proof.md) and boundary of validity. |
-| Simplicity | A second use of the measured full output and three explicit amplitude patterns nearly close the eight-path gap. |
-| Measurable distinction | [Tests](OpticalStates/pricegap-check.md) and [results](OpticalStates/pricegap-data.csv). |
+| Proof | [Derivation](OpticalStates/labelaudit-proof.md) and boundary of validity. |
+| Simplicity | A single prediction and an independent projection remove the need to repeat rare report histories. |
+| Measurable distinction | [Tests](OpticalStates/labelaudit-check.md) and [results](OpticalStates/labelaudit-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The precise optimum at high leakage remains unresolved. The practical cost of calibrating the report is more urgent.
+**Current limit.** The delayed wave must reach the auditor unchanged. A correct declaration alone does not certify when the decision occurred.
 
 ## Progress
 
@@ -972,8 +972,9 @@
 | [59H](OpticalStates/unequalport.md) | Can one calibration cover bright and nearly dark paths? | A uniform calibration bounds the possible recording saving on every input by a square root. A fixed three-path example rules out any better exponent in general. |
 | [59I](OpticalStates/mixedport.md) | Does the test survive phase kicks and unread records? | Full and partial recombination sharply bound the reported movement for small leaks even with arbitrary mixed states. Exact darkness permits only the original wave or one path. |
 | [59J](OpticalStates/pricegap.md) | Is the remaining many-path gap real? | An independent bound rules out the earlier floor in the failed region. The eight-path price lies strictly between 0.069568 and 0.070516 at the selected point. |
-| [59K](#from-a-wave-to-a-detector-record) | Can one check the answer without trusting the meter’s probabilities? | Next |
-| [59L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [59K](OpticalStates/labelaudit.md) | Can one check the answer without trusting the meter’s probabilities? | Checking the named path or the unchanged wave gives a sharp lower price from two joint rates, including when the report probabilities are unknown. |
+| [59L](#from-a-wave-to-a-detector-record) | When can one correct answer certify a lasting choice? | Next |
+| [59M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4168,7 +4169,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 59J.** A second use of the measured full output and three explicit amplitude patterns nearly close the eight-path gap.
 
-**Next assignment, 59K.** Screen an audit of a single definite-path or unchanged declaration without access to the probability of every path conditioned on every report. Compare with adaptive verification and the postselection problem.
+**Eight hundred and twenty-second decision, 31 December 2026.** [59K](OpticalStates/labelaudit.md) replaces a table of posterior probabilities with a sealed label and a trusted projection. The full fringe adds a feasibility test.
+
+**Simplicity check after 59K.** A single prediction and an independent projection remove the need to repeat rare report histories.
+
+**Next assignment, 59L.** Screen whether an audit at the first named path can bound every later change. Check for an early hidden excursion when reports are interrupted only at random times.
 
 ## Define what light could minimize
 
@@ -6015,6 +6020,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[59I · Two tests with hidden phases](OpticalStates/mixedport.md)** Full and partial recombination sharply bound the reported movement for small leaks even with arbitrary mixed states. Exact darkness permits only the original wave or one path.
 
 **[59J · When a meter needs too many runs](OpticalStates/pricegap.md)** An independent bound rules out the earlier floor in the failed region. The eight-path price lies strictly between 0.069568 and 0.070516 at the selected point.
+
+**[59K · Ask the meter for one answer](OpticalStates/labelaudit.md)** Checking the named path or the unchanged wave gives a sharp lower price from two joint rates, including when the report probabilities are unknown.
 
 ## Decide what survives
 

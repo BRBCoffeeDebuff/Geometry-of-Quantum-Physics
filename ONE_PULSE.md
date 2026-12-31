@@ -3261,6 +3261,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [When a meter needs too many runs](OpticalStates/pricegap.md) · An independent bound rules out the earlier floor in the failed region. The eight-path price lies strictly between 0.069568 and 0.070516 at the selected point.
 
+## 742. Ask the meter for one answer
+
+[Ask the meter for one answer](OpticalStates/labelaudit.md) · Checking the named path or the unchanged wave gives a sharp lower price from two joint rates, including when the report probabilities are unknown.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
