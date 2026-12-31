@@ -3189,6 +3189,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A phase check at a random time](OpticalStates/weakcurrent.md) · Neighboring reports and an unpredictable phase check force growing movement in any bounded two-arm share model with fresh calibration. A final check alone allows a cheap reset.
 
+## 724. The meter at the edge of the sheet
+
+[The meter at the edge of the sheet](OpticalStates/recordedge.md) · Encoding the monitored share as fixed-scale averages of a wave primitive costs logarithmically growing mean action and linearly growing energy. Point samples alone have zero action infimum.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

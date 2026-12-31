@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A phase check at a random time](OpticalStates/weakcurrent.md) Neighboring reports and an unpredictable phase check force growing movement in any bounded two-arm share model with fresh calibration. A final check alone allows a cheap reset.
+**Current finding** · [The meter at the edge of the sheet](OpticalStates/recordedge.md) Encoding the monitored share as fixed-scale averages of a wave primitive costs logarithmically growing mean action and linearly growing energy. Point samples alone have zero action infimum.
 
 [What does a third port tell us about the Born rule?](OpticalStates/what-the-third-port-fixes.md) A second meter left undisturbed fixes the probabilities of a local gain probe under stated assumptions. Two ports alone miss a fourth-power alternative. [Replay Notes 58E–58L](OpticalStates/README.md#replay).
 
@@ -730,6 +730,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [58P · How often must the amount change?](OpticalStates/manylate.md) | A controller can imitate every sequence of calibrated occupation readings by waiting and jumping once. Adjacent pairs certify the exact minimum movement. |
 | [58Q · Can a fringe tell two identical records apart?](OpticalStates/latefringe.md) | With three reports the cheapest physical imitation allows 40% contrast. An ideal probe keeps 80%. A sharp bound prices the difference. |
 | [58R · Does light really move whenever we change our estimate?](OpticalStates/weakcurrent.md) | Neighboring reports and an unpredictable phase check force growing movement in any bounded two-arm share model with fresh calibration. A final check alone allows a cheap reset. |
+| [58S · Can we write everything the meter learns on the same sheet as the light?](OpticalStates/recordedge.md) | Encoding the monitored share as fixed-scale averages of a wave primitive costs logarithmically growing mean action and linearly growing energy. Point samples alone have zero action infimum. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
