@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 70P.** Screen whether a small number of spatial directions can certify all directions without assuming isotropy.
+**Current assignment — Note 70Q.** Screen whether a transverse electromagnetic response satisfies the local normalization used by the scalar proof.
 
 ## Current assessment
 
@@ -189,14 +189,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 70O |
+| Criterion | Assessment after 70P |
 |---|---|
-| Proof | [70O](LocalExchange/onequarter.md) One exact quarter-period zero determines every visible frequency on that direction under a stationary uniform mode, a local cone and normalized positive weights. An explicit error bound holds uniformly at shorter wavelengths. |
-| Simplicity | One finite reading replaces the long-wave limit and separate branch fits. |
-| Measurable distinction | [Design](LocalExchange/onequarter-protocol.md) and [simulations](LocalExchange/onequarter-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [70P](LocalExchange/threedirections.md) One pooled quarter-period comparison on spanning directions fixes the full scalar frequency law at exact saturation, without assuming isotropy. A small frame eigenvalue weakens the guarantee. |
+| Simplicity | A positive curvature matrix replaces a separate check at every angle. |
+| Measurable distinction | [Design](LocalExchange/threedirections-protocol.md) and [simulations](LocalExchange/threedirections-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** An oscillating uniform mode can give a false zero. Much longer waves can evade a finite-error guarantee.
+**Current limit.** A spherical propagation bound requires independent evidence. A faster diagonal can pass every axial test.
 
 ## Progress
 
@@ -1364,8 +1364,9 @@
 | [70M](LocalExchange/causalfront.md) | Does a finite signal front force the light law? | Finite support of one scalar impulse response at arbitrarily short times leaves the Klein–Gordon family. A massive wave has the same front and fails maximal boundary coherence. |
 | [70N](LocalExchange/fullspeed.md) | Can the behavior of very long waves determine every visible frequency? | For an even normalized positive response supported in the signal cone, concentration of all long-wave speed weight at c forces a single frequency magnitude at every wave number. A second moment does not suffice. |
 | [70O](LocalExchange/onequarter.md) | Can one quarter-period reading constrain every wavelength? | One exact quarter-period zero determines every visible frequency on that direction under a stationary uniform mode, a local cone and normalized positive weights. An explicit error bound holds uniformly at shorter wavelengths. |
-| [70P](#from-a-wave-to-a-detector-record) | Screen whether a small number of spatial directions can certify all directions without assuming isotropy. | Next |
-| [70Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [70P](LocalExchange/threedirections.md) | How many directions can certify a round wave law? | One pooled quarter-period comparison on spanning directions fixes the full scalar frequency law at exact saturation, without assuming isotropy. A small frame eigenvalue weakens the guarantee. |
+| [70Q](#from-a-wave-to-a-detector-record) | Screen whether a transverse electromagnetic response satisfies the local normalization used by the scalar proof. | Next |
+| [70R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5765,7 +5766,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 70O.** One finite reading replaces the long-wave limit and separate branch fits.
 
-**Next assignment, 70P.** Screen whether a small number of spatial directions can certify all directions without assuming isotropy.
+**Decision 1113, 31 December 2026.** [70P](LocalExchange/threedirections.md) One pooled quarter-period comparison on spanning directions fixes the full scalar frequency law at exact saturation, without assuming isotropy. A small frame eigenvalue weakens the guarantee. A spherical propagation bound requires independent evidence. A faster diagonal can pass every axial test.
+
+**Simplicity check after 70P.** A positive curvature matrix replaces a separate check at every angle.
+
+**Next assignment, 70Q.** Screen whether a transverse electromagnetic response satisfies the local normalization used by the scalar proof.
 
 ## Define what light could minimize
 
@@ -8194,6 +8199,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[70N · When long waves fix every visible frequency](LocalExchange/fullspeed.md)** For an even normalized positive response supported in the signal cone, concentration of all long-wave speed weight at c forces a single frequency magnitude at every wave number. A second moment does not suffice.
 
 **[70O · A single quarter turn constrains shorter waves](LocalExchange/onequarter.md)** One exact quarter-period zero determines every visible frequency on that direction under a stationary uniform mode, a local cone and normalized positive weights. An explicit error bound holds uniformly at shorter wavelengths.
+
+**[70P · Three directions can constrain a whole sky](LocalExchange/threedirections.md)** One pooled quarter-period comparison on spanning directions fixes the full scalar frequency law at exact saturation, without assuming isotropy. A small frame eigenvalue weakens the guarantee.
 
 ## Decide what survives
 
