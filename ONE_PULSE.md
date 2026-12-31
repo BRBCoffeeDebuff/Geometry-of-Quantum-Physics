@@ -2965,6 +2965,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The cost of real balance](OpticalStates/realbalance.md) · The geometric mean of three measured fractions gives an exact imbalance factor. A mean-energy limit or one weak monitor controls the loss of confidence.
 
+## 668. One midpoint on a circle
+
+[One midpoint on a circle](OpticalStates/phasebridge.md) · Fixed-radius jumps can match every conditional mean on the common endpoints and all two-point covariances of the Gaussian strip. The midpoint rule selects the Poisson kernel among mixing phase processes.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
