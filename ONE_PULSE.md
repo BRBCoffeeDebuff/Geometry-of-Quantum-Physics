@@ -3005,6 +3005,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [When the writing stops](OpticalStates/lastnoise.md) · Causal feedback reaches the information bound when it runs until the reading. Independent noise after control stops adds a sharp cost for any terminal event, already attained with a single straight threshold.
 
+## 678. Three bins make a stronger test
+
+[Three bins make a stronger test](OpticalStates/allthresholds.md) · One line of thresholds with randomized reporting suffices for two specified count laws. At 25% late noise, costs of 2.164 or less for each binary question become 2.667 for one three-bin display.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

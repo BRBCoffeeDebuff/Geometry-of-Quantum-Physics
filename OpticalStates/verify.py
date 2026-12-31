@@ -567,7 +567,8 @@ def main():
                        "counttail.py", "counttail_plot.py",
                        "radialnoise.py", "radialnoise_plot.py",
                        "manymarks.py", "manymarks_plot.py",
-                       "lastnoise.py", "lastnoise_plot.py"):
+                       "lastnoise.py", "lastnoise_plot.py",
+                       "allthresholds.py", "allthresholds_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))
