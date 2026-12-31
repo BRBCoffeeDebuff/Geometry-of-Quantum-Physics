@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 66A.** Return to formation of the record. Screen whether a local thermal activation mechanism driven by a wave history can force both squared port weights and a fixed transfer. Keep dark events and reverse transitions and compare a conventional absorber.
+**Current assignment — Note 66B.** Screen a single shared ready state with mutually exclusive charged outputs. Is order-independent routing possible with arbitrary reversible contacts and hidden thermal states?
 
 ## Current assessment
 
@@ -154,14 +154,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 65Z |
+| Criterion | Assessment after 66A |
 |---|---|
-| Proof | [65Z](LocalExchange/insidebit.md) Three equilibrium readings give a sharp lower bound on the mean number of display changes. When the early correlations require more than one spectral value, the same table permits arbitrarily many changes on average. |
-| Simplicity | A quarter-interval test avoids counting every switch. It exposes a gate that preserves every whole-tick reading. |
-| Measurable distinction | [Design](LocalExchange/insidebit-protocol.md) and [simulations](LocalExchange/insidebit-data.csv) compare constant thermal rates with a clocked gate. No departure from quantum mechanics. |
+| Proof | [66A](LocalExchange/firstheat.md) Thermal barriers can copy squared port fractions for aligned pulses by assuming linear rates. Reversing two pulses changes the first A probability from .67957 to .41670 without changing either final histogram. |
+| Simplicity | The ordinary rate equation distinguishes first activation, any activation and the final mark. |
+| Measurable distinction | [Design](LocalExchange/firstheat-protocol.md) and [simulations](LocalExchange/firstheat-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Endpoint agreement can mask erasure followed by restoration. No heat per switch or cause of a first mark follows.
+**Current limit.** Independent switches can both fire. The energy comes from the bath and the gap remains an input.
 
 ## Progress
 
@@ -1210,8 +1210,9 @@
 | [65X](LocalExchange/threebits.md) | Can three readings rule out every reversible thermal rate model? | Three inequalities characterize every stationary binary triple compatible with continuous detailed balance. A connected model needs at most four states, and the exact minimum follows from two variances for positive flow. |
 | [65Y](LocalExchange/laterbit.md) | What can the first three readings predict at any later delay? | For the worked early triple, the sharp endpoint change range after twelve delays runs from .28571 to .44245. Connected models approach both limits with all eight frequencies fixed. |
 | [65Z](LocalExchange/insidebit.md) | How many times did the bit actually switch between readings? | Three equilibrium readings give a sharp lower bound on the mean number of display changes. When the early correlations require more than one spectral value, the same table permits arbitrarily many changes on average. |
-| [66A](#from-a-wave-to-a-detector-record) | Return to formation of the record. Screen whether a local thermal activation mechanism driven by a wave history can force both squared port weights and a fixed transfer. Keep dark events and reverse transitions and compare a conventional absorber. | Next |
-| [66B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [66A](LocalExchange/firstheat.md) | Can thermal activation explain which port gets one amount? | Thermal barriers can copy squared port fractions for aligned pulses by assuming linear rates. Reversing two pulses changes the first A probability from .67957 to .41670 without changing either final histogram. |
+| [66B](#from-a-wave-to-a-detector-record) | Screen a single shared ready state with mutually exclusive charged outputs. Is order-independent routing possible with arbitrary reversible contacts and hidden thermal states? | Next |
+| [66C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5119,7 +5120,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 65Z.** A quarter-interval test avoids counting every switch. It exposes a gate that preserves every whole-tick reading.
 
-**Next assignment, 66A.** Return to formation of the record. Screen whether a local thermal activation mechanism driven by a wave history can force both squared port weights and a fixed transfer. Keep dark events and reverse transitions and compare a conventional absorber.
+**Decision 994, 31 December 2026.** [66A](LocalExchange/firstheat.md) Thermal barriers can copy squared port fractions for aligned pulses by assuming linear rates. Reversing two pulses changes the first A probability from .67957 to .41670 without changing either final histogram. Independent switches can both fire. The energy comes from the bath and the gap remains an input.
+
+**Simplicity check after 66A.** The ordinary rate equation distinguishes first activation, any activation and the final mark.
+
+**Next assignment, 66B.** Screen a single shared ready state with mutually exclusive charged outputs. Is order-independent routing possible with arbitrary reversible contacts and hidden thermal states?
 
 ## Define what light could minimize
 
@@ -7310,6 +7315,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[65Y · How much can a later reading differ?](LocalExchange/laterbit.md)** For the worked early triple, the sharp endpoint change range after twelve delays runs from .28571 to .44245. Connected models approach both limits with all eight frequencies fixed.
 
 **[65Z · What happens between the readings?](LocalExchange/insidebit.md)** Three equilibrium readings give a sharp lower bound on the mean number of display changes. When the early correlations require more than one spectral value, the same table permits arbitrarily many changes on average.
+
+**[66A · Which detector moved first?](LocalExchange/firstheat.md)** Thermal barriers can copy squared port fractions for aligned pulses by assuming linear rates. Reversing two pulses changes the first A probability from .67957 to .41670 without changing either final histogram.
 
 ## Decide what survives
 
