@@ -8,9 +8,9 @@ Notes 60A–60G start from an empty receiver and a calibrated maximum step. Note
 
 **[Short guide · Does the quickest wave always pay the same amount?](what-a-contact-fixes.md)**
 
-[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md)
+[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md)
 
-**Next assignment 60T** · Screen a bound using only threshold detectors and complementary directions, with no occupation comparison.
+**Next assignment 60U** · Screen how sharply a reversed or preserved orientation can certify photon occupation without resolving photon number.
 
 ## Replay
 
@@ -21,7 +21,7 @@ python3 -m pip install -r LocalExchange/requirements.txt
 python3 -B LocalExchange/verify.py
 ~~~
 
-The [checker](verify.py) copies the programs into temporary storage and compares 40 tables and 19 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
+The [checker](verify.py) copies the programs into temporary storage and compares 42 tables and 20 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
 
 Each note gives its own design and prior search, code, data, controls, tolerances and decision. The scripts share only the output conventions in [common.py](common.py). Time evolutions use the stated inverse angular frequency. In the later studies the meter reading is calibrated independently from the time generator. Grid points are deterministic. The hypotheses concern unitary models and assume the Born readout. Statistical rules below are alternative, individually specified experiments. Choose the test before collecting data. If running several for a single claim, divide the desired family error by the number of tests and recalculate the stated sample sizes. Include missing records in the worst direction. Calibration failures require a separate error allocation.
 
@@ -216,3 +216,13 @@ One conserved difference removes the interference between matched and mismatched
 [Source 268d31e8](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/268d31e89a0fcc718581a141485a987ec8b439d2) · [Protocol b935fb2e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b935fb2e414864661e7a049c729718bb88aa5c24) · [Prior work and test design](mismatch-protocol.md) · [Program](mismatch.py) · [Data](mismatch-data.csv) · [Checks](mismatch-tests.csv) · [Replay](README.md#replay)
 
 Next step at this checkpoint — Screen a bound using only threshold detectors and complementary directions, with no occupation comparison.
+
+### [60T · Two handedness signs and a quantitative test](handed.md)
+
+Can three complementary measurements quantify entanglement with threshold counters alone? Three orthogonal threshold correlations, minus the fraction with activity on both sides, divided by four give a sharp lower bound on optical negativity for fixed signs. The full correlation matrix works too.
+
+Odd Pauli products come in both orientations. Transposition flips one. This eliminates the need to infer a physical pair of qubits. The counters and calibrated axes are trusted. Multiphoton signals can give impossible qubit data within ordinary quantum optics.
+
+[Source 6cb608be](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/6cb608bef65b50bea0ede7d1e119e5518fad2ded) · [Protocol 769a1934](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/769a19341ba46d7d662c0048b603226a6ae89e21) · [Prior work and test design](handed-protocol.md) · [Program](handed.py) · [Data](handed-data.csv) · [Checks](handed-tests.csv) · [Replay](README.md#replay)
+
+Next step at this checkpoint — Screen how sharply a reversed or preserved orientation can certify photon occupation without resolving photon number.

@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 60T.** Screen a bound using only threshold detectors and complementary directions, with no occupation comparison.
+**Current assignment — Note 60U.** Screen how sharply a reversed or preserved orientation can certify photon occupation without resolving photon number.
 
 ## Current assessment
 
@@ -98,14 +98,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 60S |
+| Criterion | Assessment after 60T |
 |---|---|
-| Proof | [60S](LocalExchange/mismatch.md) A double phase harmonic lower-bounds negativity for arbitrary two-mode inputs per side with a linear penalty for measured mismatches. One dial can give a false positive. |
-| Simplicity | One conserved difference removes the interference between matched and mismatched labels. A separate number comparison is costly. |
-| Measurable distinction | [Design](LocalExchange/mismatch-protocol.md) and [simulations](LocalExchange/mismatch-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [60T](LocalExchange/handed.md) Three orthogonal threshold correlations, minus the fraction with activity on both sides, divided by four give a sharp lower bound on optical negativity for fixed signs. The full correlation matrix works too. |
+| Simplicity | Odd Pauli products come in both orientations. Transposition flips one. This eliminates the need to infer a physical pair of qubits. |
+| Measurable distinction | [Design](LocalExchange/handed-protocol.md) and [simulations](LocalExchange/handed-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The number check and phase calibration are trusted. Taking the same few phases repeatedly can spoil the bound.
+**Current limit.** The counters and calibrated axes are trusted. Multiphoton signals can give impossible qubit data within ordinary quantum optics.
 
 ## Progress
 
@@ -1017,8 +1017,9 @@
 | [60Q](LocalExchange/fading.md) | How well can a phase scan measure coherence when the phase drifts? | An exact phase scan recovers the drift law and twirled negativity for calibrated equal squeezed pairs. The best uniform error exponent is the ratio of logarithms of two radii. |
 | [60R](LocalExchange/weights.md) | What remains if each occupation has its own phase? | For arbitrary matched occupation states the sharp ideal threshold weight at harmonic k peaks at k² photons per side. Cancellation defeats exact inversion. |
 | [60S](LocalExchange/mismatch.md) | Can two independent phase dials replace the assumption of perfect copies? | A double phase harmonic lower-bounds negativity for arbitrary two-mode inputs per side with a linear penalty for measured mismatches. One dial can give a false positive. |
-| [60T](#from-a-wave-to-a-detector-record) | Screen a bound using only threshold detectors and complementary directions, with no occupation comparison. | Next |
-| [60U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [60T](LocalExchange/handed.md) | Can three complementary measurements quantify entanglement with threshold counters alone? | Three orthogonal threshold correlations, minus the fraction with activity on both sides, divided by four give a sharp lower bound on optical negativity for fixed signs. The full correlation matrix works too. |
+| [60U](#from-a-wave-to-a-detector-record) | Screen how sharply a reversed or preserved orientation can certify photon occupation without resolving photon number. | Next |
+| [60V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4358,7 +4359,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 60S.** One conserved difference removes the interference between matched and mismatched labels. A separate number comparison is costly.
 
-**Next assignment, 60T.** Screen a bound using only threshold detectors and complementary directions, with no occupation comparison.
+**Decision 857, 31 December 2026.** [60T](LocalExchange/handed.md) Three orthogonal threshold correlations, minus the fraction with activity on both sides, divided by four give a sharp lower bound on optical negativity for fixed signs. The full correlation matrix works too. The counters and calibrated axes are trusted. Multiphoton signals can give impossible qubit data within ordinary quantum optics.
+
+**Simplicity check after 60T.** Odd Pauli products come in both orientations. Transposition flips one. This eliminates the need to infer a physical pair of qubits.
+
+**Next assignment, 60U.** Screen how sharply a reversed or preserved orientation can certify photon occupation without resolving photon number.
 
 ## Define what light could minimize
 
@@ -6275,6 +6280,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[60R · How much can one harmonic hide?](LocalExchange/weights.md)** For arbitrary matched occupation states the sharp ideal threshold weight at harmonic k peaks at k² photons per side. Cancellation defeats exact inversion.
 
 **[60S · Testing a source that sometimes disagrees](LocalExchange/mismatch.md)** A double phase harmonic lower-bounds negativity for arbitrary two-mode inputs per side with a linear penalty for measured mismatches. One dial can give a false positive.
+
+**[60T · Two handedness signs and a quantitative test](LocalExchange/handed.md)** Three orthogonal threshold correlations, minus the fraction with activity on both sides, divided by four give a sharp lower bound on optical negativity for fixed signs. The full correlation matrix works too.
 
 ## Decide what survives
 
