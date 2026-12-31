@@ -6,7 +6,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Two runs share one reserve](LocalExchange/carryover.md) Eight payments then seven allow 66 setting lists. The reverse order allows 72. [Limits and next step](LocalExchange/README.md#research-record)
+**Current finding** · [Two descriptions of one loop](LocalExchange/twocaps.md) A single area phase requires integer action in supplied units. Ordinary continuous pulses need no such phase. [Limits and next step](LocalExchange/README.md#research-record)
 
 [What the source knows before the switch](LocalExchange/what-the-source-knows.md) A record of 15 heat payments can test what a source knew before the optical switch. The proposed comparison uses 4,545 launches. [Studies and replay](LocalExchange/README.md).
 
@@ -1059,6 +1059,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [68F · Can each complete run pay for a stronger test?](LocalExchange/wholeword.md) | A corrected run weight gives a conditional 95% comparison in 7,620 launches with .20 stored in total and .0001 energy tolerance. The proposed three-letter bonus fails on a bisector wave. |
 | [68G · What does pairwise distance miss about one common optical preparation?](LocalExchange/oneprogram.md) | The exact single-run count falls from a pairwise upper bound of 20 to 11 for ten payments. At 95% clean launches the sufficient size falls to 4,545. The target of halving 7,620 was missed. |
 | [68H · Can one finite reserve attain both individual run counts?](LocalExchange/carryover.md) | Eight payments then seven allow 66 setting lists. The reverse order allows 72. |
+| [68I · Does an unambiguous phase around a two-mode shape fix the action?](LocalExchange/twocaps.md) | A single area phase requires integer action in supplied units. Ordinary continuous pulses need no such phase. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
