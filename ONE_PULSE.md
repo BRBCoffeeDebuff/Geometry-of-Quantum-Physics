@@ -3281,6 +3281,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [How much can a small rapid ripple reveal?](OpticalStates/frequencycap.md) · With bounded energy and root mean square frequency the timing discrepancy falls at worst as the fourth root of the interruption error at a balanced finish. Weak rapid waves attain this exponent.
 
+## 747. What does the time surface measure?
+
+[What does the time surface measure?](OpticalStates/ringarrival.md) · Pricing a periodic record amplitude gives a sharp sixth-root guarantee. The field driving the counter and the amplitude of its records can give different costs on the same kind of surface.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
