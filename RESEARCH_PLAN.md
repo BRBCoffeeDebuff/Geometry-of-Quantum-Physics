@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 66J.** Screen and bound the energy that must escape on successful activation when pulse delays are distinguishable. Separate a full clock from finitely many tested shifts.
+**Current assignment — Note 66K.** Screen an energy bound from only finitely many verified delays. Test low-frequency teeth and derive a certificate robust to calibration error.
 
 ## Current assessment
 
@@ -156,14 +156,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 66I |
+| Criterion | Assessment after 66J |
 |---|---|
-| Proof | [66I](LocalExchange/redexit.md) A lower-frequency exit can pay for a material change. Two coherent inputs activate it with probabilities .89845 and .67234. Halving the gap at fixed rates preserves both. |
-| Simplicity | A circle of phases bounds the contrast directly from the fraction accepted. A two-channel scattering calculation closes the energy balance. |
-| Measurable distinction | [Design](LocalExchange/redexit-protocol.md) and [simulations](LocalExchange/redexit-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [66J](LocalExchange/turncost.md) For orthogonal whole-step delays, a fixed paid mark with activation p leaves at least p/2 energy units per success outside it. Near this minimum a large phase contrast is forced. |
+| Simplicity | Coloring one arc of a circle gives both an energy bill and a held-out fringe prediction. |
+| Measurable distinction | [Design](LocalExchange/turncost-protocol.md) and [simulations](LocalExchange/turncost-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The level spacing, photon, stable state and probability rule are supplied. No individual selection principle follows.
+**Current limit.** Five orthogonal launches can violate the full sequence bound. Sharp filters, an energy scale and an input law remain assumptions.
 
 ## Progress
 
@@ -1221,8 +1221,9 @@
 | [66G](LocalExchange/holdpulse.md) | Can a fixed resonant contact load a pulse and keep it for another pulse length? | One fixed resonance can keep at most one quarter after a wait as long as the drive. An equal-power phase change can leave zero. |
 | [66H](LocalExchange/tailcount.md) | How many internal modes does one late histogram require? | Two resonances retain 40.55% after an equal wait. A sum of late fractions of orthogonal inputs cannot exceed the number of internal amplitudes. |
 | [66I](LocalExchange/redexit.md) | When the material keeps a mark, what happens to the photon? | A lower-frequency exit can pay for a material change. Two coherent inputs activate it with probabilities .89845 and .67234. Halving the gap at fixed rates preserves both. |
-| [66J](#from-a-wave-to-a-detector-record) | Screen and bound the energy that must escape on successful activation when pulse delays are distinguishable. Separate a full clock from finitely many tested shifts. | Next |
-| [66K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [66J](LocalExchange/turncost.md) | How little can escape on the launches that raised a mark? | For orthogonal whole-step delays, a fixed paid mark with activation p leaves at least p/2 energy units per success outside it. Near this minimum a large phase contrast is forced. |
+| [66K](#from-a-wave-to-a-detector-record) | Screen an energy bound from only finitely many verified delays. Test low-frequency teeth and derive a certificate robust to calibration error. | Next |
+| [66L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5167,7 +5168,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 66I.** A circle of phases bounds the contrast directly from the fraction accepted. A two-channel scattering calculation closes the energy balance.
 
-**Next assignment, 66J.** Screen and bound the energy that must escape on successful activation when pulse delays are distinguishable. Separate a full clock from finitely many tested shifts.
+**Decision 1003, 31 December 2026.** [66J](LocalExchange/turncost.md) For orthogonal whole-step delays, a fixed paid mark with activation p leaves at least p/2 energy units per success outside it. Near this minimum a large phase contrast is forced. Five orthogonal launches can violate the full sequence bound. Sharp filters, an energy scale and an input law remain assumptions.
+
+**Simplicity check after 66J.** Coloring one arc of a circle gives both an energy bill and a held-out fringe prediction.
+
+**Next assignment, 66K.** Screen an energy bound from only finitely many verified delays. Test low-frequency teeth and derive a certificate robust to calibration error.
 
 ## Define what light could minimize
 
@@ -7376,6 +7381,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[66H · Counting storage modes from one late histogram](LocalExchange/tailcount.md)** Two resonances retain 40.55% after an equal wait. A sum of late fractions of orthogonal inputs cannot exceed the number of internal amplitudes.
 
 **[66I · What leaves when the atom keeps a mark?](LocalExchange/redexit.md)** A lower-frequency exit can pay for a material change. Two coherent inputs activate it with probabilities .89845 and .67234. Halving the gap at fixed rates preserves both.
+
+**[66J · How much energy must leave a successful detector?](LocalExchange/turncost.md)** For orthogonal whole-step delays, a fixed paid mark with activation p leaves at least p/2 energy units per success outside it. Near this minimum a large phase contrast is forced.
 
 ## Decide what survives
 
