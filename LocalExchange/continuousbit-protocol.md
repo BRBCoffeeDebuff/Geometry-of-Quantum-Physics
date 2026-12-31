@@ -16,6 +16,16 @@ Seek a criterion for an equilibrium distribution of hidden changes at one delay,
 
 If the gap exceeds .01, put the primary null budget halfway between the two limits. Design a linear test on independent resting triples and written pairs as in 65V with fixed weights before simulation. Permit .001 combined bias and report the sample size for sampling risk below .001 on each side. Use seed 65023. A rejection challenges the budget and calibrated classical rate model together. No thermal energy scale is derived.
 
+## Fixed scoring rule after proof, before sampling
+
+Use the [65V](restingbit.md) index convention. Take $u,v=(7\mp\sqrt{33})/16$, $r=(1/4-u)/(v-u)$, $s=(9/16-u)/(v-u)$, $\lambda=\log(s(1-r)/(r(1-s)))/(v-u)$, $M=(1-r)e^{\lambda u}+re^{\lambda v}$. Take budget $B=(\tfrac12\log(49/24)+9\lambda/16-\log M)/2$. Let $A+(1-x)(c_0+c_1x+c_2x^2)$ be the cubic matching $(1-x)e^{\lambda x}$ and its first derivative at both $u,v$.
+
+Use 3 million independent indices. Score
+$$
+ I[\lambda Y-\log M+1-B-(c_0+c_1(L+R)/2+c_2 LR)/M]-A/M .
+$$
+Reject for sample mean above .008. Use the minimum score for unresolved events and include all other errors and false-negative effects of invalids in the combined .001. No additional thresholds will count as primary tests. Include a finite connected model, a zero-contact control, a discrete equality case from 65V and a preparation at equilibrium conditional on zero.
+
 ## Search log
 
 ~~~text
