@@ -3129,6 +3129,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [What a delayed pulse can rule out](OpticalStates/delaycusp.md) · A response curve with a sharp onset can have finite surface cost. For a fixed finite-energy pulse the squared action distance to a translated copy is sublinear in delay. A bounded response to that distance would close the four-mode inference.
 
+## 709. Can a noisy dial still select the right pair?
+
+[Can a noisy dial still select the right pair?](OpticalStates/noisyangle.md) · On the two-meter rotation circle, a fixed reader can correct uniform jitter with up to 13.397% fully random angles. A Gaussian with the same contrast can fail. Such a reader with common positive support cannot implement every aligned setting.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
