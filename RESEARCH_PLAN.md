@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 64A.** Screen whether simultaneous measurements of a continuous deposit and an integer mark can force a single amount, allowing both silent transfer and random gain. Seek a test with bounded readings.
+**Current assignment — Note 64B.** Screen whether the same delay experiment instead determines an energy law that transforms with frequency. Test for a geometry of both spectral assignment and the physical amount without presupposing a quantum of action.
 
 ## Current assessment
 
@@ -122,14 +122,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 63Z |
+| Criterion | Assessment after 64A |
 |---|---|
-| Proof | [63Z](LocalExchange/clusters.md) The full count law has independent Poisson groups with rate proportional to wave action under calibrated symmetry, weak-field stability and convolution through one delay. Groups of any positive integer size remain possible. |
-| Simplicity | One delay now determines the form of the count law without a prescribed quiet probability. Two measured entries test for excess reports. |
-| Measurable distinction | [Design](LocalExchange/clusters-protocol.md) and [simulations](LocalExchange/clusters-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [64A](LocalExchange/pairedmark.md) A quiet flag paired with a continuous reading tests a fixed amount per Poisson mark using four bounded averages. Even perfect separate histograms can miss half the associations. |
+| Simplicity | A joint deposit and one bit suffice after separate count calibration and the joint delay law. |
+| Measurable distinction | [Design](LocalExchange/pairedmark-protocol.md) and [simulations](LocalExchange/pairedmark-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A group is a statistical representation. Exactly one report per group would still leave the retained energy undetermined.
+**Current limit.** The test needs a common apparatus record and a scalar payment under frequency changes. An ordinary calorimeter measures energy.
 
 ## Progress
 
@@ -1126,8 +1126,9 @@
 | [63X](LocalExchange/depthfilter.md) | Can sampling a harmonic surface at positive depth be an optical filter? | Harmonic depth gives the exponential tilt on normalization. A causal passive filter can match finite-band intensities but cannot preserve the exact waveform up to any finite delay. |
 | [63Y](LocalExchange/waitslice.md) | How much waiting does a causal approximation to geometric depth require? | To reproduce a harmonic slice to 1% absolute amplitude across all frequencies, a causal channel needs more than 9.47 depth units of delay. A passive construction suffices by 31.83. |
 | [63Z](LocalExchange/clusters.md) | Does a delay that preserves the whole count distribution force single events? | The full count law has independent Poisson groups with rate proportional to wave action under calibrated symmetry, weak-field stability and convolution through one delay. Groups of any positive integer size remain possible. |
-| [64A](#from-a-wave-to-a-detector-record) | Screen whether simultaneous measurements of a continuous deposit and an integer mark can force a single amount, allowing both silent transfer and random gain. Seek a test with bounded readings. | Next |
-| [64B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [64A](LocalExchange/pairedmark.md) | Can a quiet bit and a continuous reading certify one payment per count? | A quiet flag paired with a continuous reading tests a fixed amount per Poisson mark using four bounded averages. Even perfect separate histograms can miss half the associations. |
+| [64B](#from-a-wave-to-a-detector-record) | Screen whether the same delay experiment instead determines an energy law that transforms with frequency. Test for a geometry of both spectral assignment and the physical amount without presupposing a quantum of action. | Next |
+| [64C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4819,7 +4820,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 63Z.** One delay now determines the form of the count law without a prescribed quiet probability. Two measured entries test for excess reports.
 
-**Next assignment, 64A.** Screen whether simultaneous measurements of a continuous deposit and an integer mark can force a single amount, allowing both silent transfer and random gain. Seek a test with bounded readings.
+**Decision 942, 31 December 2026.** [64A](LocalExchange/pairedmark.md) A quiet flag paired with a continuous reading tests a fixed amount per Poisson mark using four bounded averages. Even perfect separate histograms can miss half the associations. The test needs a common apparatus record and a scalar payment under frequency changes. An ordinary calorimeter measures energy.
+
+**Simplicity check after 64A.** A joint deposit and one bit suffice after separate count calibration and the joint delay law.
+
+**Next assignment, 64B.** Screen whether the same delay experiment instead determines an energy law that transforms with frequency. Test for a geometry of both spectral assignment and the physical amount without presupposing a quantum of action.
 
 ## Define what light could minimize
 
@@ -6906,6 +6911,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[63Y · How long must the imitation wait?](LocalExchange/waitslice.md)** To reproduce a harmonic slice to 1% absolute amplitude across all frequencies, a causal channel needs more than 9.47 depth units of delay. A passive construction suffices by 31.83.
 
 **[63Z · A single delay permits groups of counts](LocalExchange/clusters.md)** The full count law has independent Poisson groups with rate proportional to wave action under calibrated symmetry, weak-field stability and convolution through one delay. Groups of any positive integer size remain possible.
+
+**[64A · What did the meter keep on a quiet trial?](LocalExchange/pairedmark.md)** A quiet flag paired with a continuous reading tests a fixed amount per Poisson mark using four bounded averages. Even perfect separate histograms can miss half the associations.
 
 ## Decide what survives
 
