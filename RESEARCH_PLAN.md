@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 59B.** Screen which calibration, if any, makes the recording cost insensitive to intermediate reports. Compare complete and partial revelations across different numbers of ports.
+**Current assignment — Note 59C.** Screen the minimum cost at unequal input against unambiguous discrimination. Look for a probe realizing it at every deadline and compare a fixed meter.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 59A](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 59B](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What can an earlier wave tell us about later answers?](OpticalStates/what-the-record-predicts.md) Writing errors and hidden meter noise have different physical effects. One sealed reading and two later signs test a shared plan. [Replay Notes 58U–58Z](OpticalStates/README.md#replay).
 
@@ -86,14 +86,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 59A |
+| Criterion | Assessment after 59B |
 |---|---|
-| Proof | [Derivation](OpticalStates/jumpcost-proof.md) and boundary of validity. |
-| Simplicity | Fair shares telescope to an endpoint variance. The surface cost adds a physical recorder to that ordinary calculation. |
-| Measurable distinction | [Tests](OpticalStates/jumpcost-check.md) and [results](OpticalStates/jumpcost-data.csv). |
+| Proof | [Derivation](OpticalStates/fairscale-proof.md) and boundary of validity. |
+| Simplicity | A single cross term explains when the expected recording cost is an endpoint measurement. |
+| Measurable distinction | [Tests](OpticalStates/fairscale-check.md) and [results](OpticalStates/fairscale-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The optimal history is ambiguous and a change of scale reverses the ranking.
+**Current limit.** The placement of the endpoint marks and the invariance of cost remain assumptions.
 
 ## Progress
 
@@ -961,8 +961,9 @@
 | [58Y](OpticalStates/pathforecast.md) | Can information about the path explain the prediction? | With fresh future occupation probes the signed score relative to ideal writing is at least the square of weighted relative contrast. A meter sharing probe noise can violate the bound. |
 | [58Z](OpticalStates/twosigns.md) | Which of the next two answers does the meter know better? | One signed reading and two later signs give zero mean difference for fresh identical probes and 0.1412 for a specified hidden list. A symmetric hidden plan can evade the test. |
 | [59A](OpticalStates/jumpcost.md) | Can a minimum-cost record select a sudden choice? | A sudden choice minimizes the leading cost of writing balanced shares at fixed interference loss. A gradual probe beats it when the wave writes the amplitude angle. |
-| [59B](#from-a-wave-to-a-detector-record) | Can a choice of scale remove the dependence on intermediate reports? | Next |
-| [59C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [59B](OpticalStates/fairscale.md) | Can a choice of scale remove the dependence on intermediate reports? | Equal expected costs for direct and staged reveals force a continuous display to average the endpoint marks. A bent display evades every balanced one-hint check. |
+| [59C](#from-a-wave-to-a-detector-record) | Will a biased input still favor a single sudden change? | Next |
+| [59D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4120,7 +4121,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 59A.** Fair shares telescope to an endpoint variance. The surface cost adds a physical recorder to that ordinary calculation.
 
-**Next assignment, 59B.** Screen which calibration, if any, makes the recording cost insensitive to intermediate reports. Compare complete and partial revelations across different numbers of ports.
+**Eight hundred and thirteenth decision, 31 December 2026.** [59B](OpticalStates/fairscale.md) identifies the additional calibration principle behind squared share costs and shows what balanced checks miss.
+
+**Simplicity check after 59B.** A single cross term explains when the expected recording cost is an endpoint measurement.
+
+**Next assignment, 59C.** Screen the minimum cost at unequal input against unambiguous discrimination. Look for a probe realizing it at every deadline and compare a fixed meter.
 
 ## Define what light could minimize
 
@@ -5949,6 +5954,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[58Z · A sealed number and two signs](OpticalStates/twosigns.md)** One signed reading and two later signs give zero mean difference for fresh identical probes and 0.1412 for a specified hidden list. A symmetric hidden plan can evade the test.
 
 **[59A · What the wave records matters](OpticalStates/jumpcost.md)** A sudden choice minimizes the leading cost of writing balanced shares at fixed interference loss. A gradual probe beats it when the wave writes the amplitude angle.
+
+**[59B · The scale that makes a hint free](OpticalStates/fairscale.md)** Equal expected costs for direct and staged reveals force a continuous display to average the endpoint marks. A bent display evades every balanced one-hint check.
 
 ## Decide what survives
 

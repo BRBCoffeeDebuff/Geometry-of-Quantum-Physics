@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [What the wave records matters](OpticalStates/jumpcost.md) A sudden choice minimizes the leading cost of writing balanced shares at fixed interference loss. A gradual probe beats it when the wave writes the amplitude angle.
+**Current finding** · [The scale that makes a hint free](OpticalStates/fairscale.md) Equal expected costs for direct and staged reveals force a continuous display to average the endpoint marks. A bent display evades every balanced one-hint check.
 
 [What can an earlier wave tell us about later answers?](OpticalStates/what-the-record-predicts.md) Writing errors and hidden meter noise have different physical effects. One sealed reading and two later signs test a shared plan. [Replay Notes 58U–58Z](OpticalStates/README.md#replay).
 
@@ -743,6 +743,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [58Y · Can information about the path explain the prediction?](OpticalStates/pathforecast.md) | With fresh future occupation probes the signed score relative to ideal writing is at least the square of weighted relative contrast. A meter sharing probe noise can violate the bound. |
 | [58Z · Which of the next two answers does the meter know better?](OpticalStates/twosigns.md) | One signed reading and two later signs give zero mean difference for fresh identical probes and 0.1412 for a specified hidden list. A symmetric hidden plan can evade the test. |
 | [59A · Can a minimum-cost record select a sudden choice?](OpticalStates/jumpcost.md) | A sudden choice minimizes the leading cost of writing balanced shares at fixed interference loss. A gradual probe beats it when the wave writes the amplitude angle. |
+| [59B · Can a choice of scale remove the dependence on intermediate reports?](OpticalStates/fairscale.md) | Equal expected costs for direct and staged reveals force a continuous display to average the endpoint marks. A bent display evades every balanced one-hint check. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

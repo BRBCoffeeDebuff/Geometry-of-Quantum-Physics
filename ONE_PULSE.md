@@ -3225,6 +3225,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [What the wave records matters](OpticalStates/jumpcost.md) · A sudden choice minimizes the leading cost of writing balanced shares at fixed interference loss. A gradual probe beats it when the wave writes the amplitude angle.
 
+## 733. The scale that makes a hint free
+
+[The scale that makes a hint free](OpticalStates/fairscale.md) · Equal expected costs for direct and staged reveals force a continuous display to average the endpoint marks. A bent display evades every balanced one-hint check.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

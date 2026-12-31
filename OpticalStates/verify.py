@@ -622,7 +622,8 @@ def main():
                        "signedhistory.py", "signedhistory_plot.py",
                        "pathforecast.py", "pathforecast_plot.py",
                        "twosigns.py", "twosigns_plot.py",
-                       "jumpcost.py", "jumpcost_plot.py"):
+                       "jumpcost.py", "jumpcost_plot.py",
+                       "fairscale.py", "fairscale_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))
