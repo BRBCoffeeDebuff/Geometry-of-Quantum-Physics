@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 62A.** Screen whether passive local dynamics can select the optimal ready mixture and boundary rotation in 61W. Compare a thermal preparation and a residual that can carry complementary energy. Check what fixes the absolute scale.
+**Current assignment — Note 62B.** Screen a finite-error replacement for exact conservation. Find the least off-resonant transition strength needed to remove every dark input and test whether an autonomous detuned contact can attain it.
 
 ## Current assessment
 
@@ -110,14 +110,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 61Z |
+| Criterion | Assessment after 62A |
 |---|---|
-| Proof | [61Z](LocalExchange/half-turn.md) One controlled phase and a known energy band give a sharp interval for the energy spread, including the change to a three-energy maximum and the full-turn ambiguity. |
-| Simplicity | The length of an average of clock hands bounds the spread without counting the hidden states. |
-| Measurable distinction | [Design](LocalExchange/half-turn-protocol.md) and [simulations](LocalExchange/half-turn-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [62A](LocalExchange/shells.md) Count the allowed pairs of starting and accepted states at matching energy. When this count just fits the input space, a positive success floor and a common mean force one payment at any crossing speed. |
+| Simplicity | Counting the allowed transitions removes an optimization assumption. Heating alone selects neither the spectrum nor the duration. |
+| Measurable distinction | [Design](LocalExchange/shells-protocol.md) and [simulations](LocalExchange/shells-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The measurement assumes a calibrated local energy coupling and the usual probability law. It cannot explain the value of an energy unit.
+**Current limit.** The claim assumes exact bare-energy conservation, a prepared empty meter and a verified count of all accepted states. The energy scale remains free.
 
 ## Progress
 
@@ -1062,8 +1062,9 @@
 | [61X](LocalExchange/near-minimum.md) | How close to the minimum must a receiver be to reveal its payment gap? | A nearly minimal crossing can bound the gap hidden in nearly equal means. For four modes and two accepted states the example excludes a gap of two units even after the calibration allowances. |
 | [61Y](LocalExchange/unread.md) | Can a return reveal how many different payments occurred? | Resolving the meter energy can lower a full return from one to one half. Light alone can return perfectly for exactly the same two payments. A common partial return still gives a one-sided test. |
 | [61Z](LocalExchange/half-turn.md) | What can a single phase setting tell us about the spread of the energy? | One controlled phase and a known energy band give a sharp interval for the energy spread, including the change to a three-energy maximum and the full-turn ambiguity. |
-| [62A](#from-a-wave-to-a-detector-record) | Screen whether passive local dynamics can select the optimal ready mixture and boundary rotation in 61W. Compare a thermal preparation and a residual that can carry complementary energy. Check what fixes the absolute scale. | Next |
-| [62B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [62A](LocalExchange/shells.md) | Can heating the receiver select the optimal crossing? | Count the allowed pairs of starting and accepted states at matching energy. When this count just fits the input space, a positive success floor and a common mean force one payment at any crossing speed. |
+| [62B](#from-a-wave-to-a-detector-record) | Screen a finite-error replacement for exact conservation. Find the least off-resonant transition strength needed to remove every dark input and test whether an autonomous detuned contact can attain it. | Next |
+| [62C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4541,7 +4542,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 61Z.** The length of an average of clock hands bounds the spread without counting the hidden states.
 
-**Next assignment, 62A.** Screen whether passive local dynamics can select the optimal ready mixture and boundary rotation in 61W. Compare a thermal preparation and a residual that can carry complementary energy. Check what fixes the absolute scale.
+**Decision 890, 31 December 2026.** [62A](LocalExchange/shells.md) Count the allowed pairs of starting and accepted states at matching energy. When this count just fits the input space, a positive success floor and a common mean force one payment at any crossing speed. The claim assumes exact bare-energy conservation, a prepared empty meter and a verified count of all accepted states. The energy scale remains free.
+
+**Simplicity check after 62A.** Counting the allowed transitions removes an optimization assumption. Heating alone selects neither the spectrum nor the duration.
+
+**Next assignment, 62B.** Screen a finite-error replacement for exact conservation. Find the least off-resonant transition strength needed to remove every dark input and test whether an autonomous detuned contact can attain it.
 
 ## Define what light could minimize
 
@@ -6524,6 +6529,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[61Y · Light can return while the meter pays two amounts](LocalExchange/unread.md)** Resolving the meter energy can lower a full return from one to one half. Light alone can return perfectly for exactly the same two payments. A common partial return still gives a one-sided test.
 
 **[61Z · How much can one interference fringe hide?](LocalExchange/half-turn.md)** One controlled phase and a known energy band give a sharp interval for the energy spread, including the change to a three-energy maximum and the full-turn ambiguity.
+
+**[62A · Which starting states can share a finish?](LocalExchange/shells.md)** Count the allowed pairs of starting and accepted states at matching energy. When this count just fits the input space, a positive success floor and a common mean force one payment at any crossing speed.
 
 ## Decide what survives
 

@@ -1,0 +1,10 @@
+model,tolerance,operator_error
+single shell,1e-05,5.802038738642e-06
+single shell,1e-08,7.187963668533e-09
+single shell,1e-12,7.729267523149e-13
+two shells,1e-05,2.053215689006e-05
+two shells,1e-08,2.14505445265e-08
+two shells,1e-12,2.453903441474e-12
+fourfold,1e-05,1.154697305017e-05
+fourfold,1e-08,1.444107935159e-08
+fourfold,1e-12,1.439367251462e-12

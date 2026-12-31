@@ -22,9 +22,9 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 
 **[Short guide · Does the quickest wave always pay the same amount?](what-a-contact-fixes.md)**
 
-[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md) · [60X](filters.md) · [60Y](angles-filter.md) · [60Z](profiles.md) · [61A](shutters.md) · [61B](motion.md) · [61C](leakage.md) · [61D](ordering.md) · [61E](open.md) · [61F](exceptions.md) · [61G](delayed.md) · [61H](memory.md) · [61I](remaining.md) · [61J](coherent.md) · [61K](purity.md) · [61L](two-windows.md) · [61M](budget.md) · [61N](volume.md) · [61O](dark-train.md) · [61P](after-click.md) · [61Q](mixed-ready.md) · [61R](nine-waves.md) · [61S](smallest.md) · [61T](range.md) · [61U](capacity.md) · [61V](one-link.md) · [61W](two-minima.md) · [61X](near-minimum.md) · [61Y](unread.md) · [61Z](half-turn.md)
+[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md) · [60X](filters.md) · [60Y](angles-filter.md) · [60Z](profiles.md) · [61A](shutters.md) · [61B](motion.md) · [61C](leakage.md) · [61D](ordering.md) · [61E](open.md) · [61F](exceptions.md) · [61G](delayed.md) · [61H](memory.md) · [61I](remaining.md) · [61J](coherent.md) · [61K](purity.md) · [61L](two-windows.md) · [61M](budget.md) · [61N](volume.md) · [61O](dark-train.md) · [61P](after-click.md) · [61Q](mixed-ready.md) · [61R](nine-waves.md) · [61S](smallest.md) · [61T](range.md) · [61U](capacity.md) · [61V](one-link.md) · [61W](two-minima.md) · [61X](near-minimum.md) · [61Y](unread.md) · [61Z](half-turn.md) · [62A](shells.md)
 
-**Next assignment 62A** · Screen whether passive local dynamics can select the optimal ready mixture and boundary rotation in 61W. Compare a thermal preparation and a residual that can carry complementary energy. Check what fixes the absolute scale.
+**Next assignment 62B** · Screen a finite-error replacement for exact conservation. Find the least off-resonant transition strength needed to remove every dark input and test whether an autonomous detuned contact can attain it.
 
 ## Replay
 
@@ -35,7 +35,7 @@ python3 -m pip install -r LocalExchange/requirements.txt
 python3 -B LocalExchange/verify.py
 ~~~
 
-The [checker](verify.py) copies the programs into temporary storage and compares 128 tables and 52 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
+The [checker](verify.py) copies the programs into temporary storage and compares 133 tables and 53 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
 
 Each note gives its own design and prior search, code, data, controls, tolerances and decision. Scripts share output conventions in [common.py](common.py). For 61F, run [61E](open.py) first to generate the [exact inputs](open-cells.csv) for [61F](exceptions.py). The checker does this automatically. Time evolutions use the stated inverse angular frequency. In the later studies the meter reading is calibrated independently from the time generator. Grid points are deterministic. The hypotheses concern unitary models and assume the Born readout. Statistical rules below are alternative, individually specified experiments. Choose the test before collecting data. If running several for a single claim, divide the desired family error by the number of tests and recalculate the stated sample sizes. Include missing records in the worst direction. Calibration failures require a separate error allocation.
 
@@ -560,3 +560,13 @@ The length of an average of clock hands bounds the spread without counting the h
 [Source 65eadb2c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/65eadb2c3e5f3f3d8c2a930827871df0d23411cf) · [Protocol 57557a08](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/57557a084441d71dbb6dbe4731fbcc769f382fba) · [Prior work and test design](half-turn-protocol.md) · [Program](half-turn.py) · [Data](half-turn-data.csv) · [Checks](half-turn-tests.csv) · [Probes](half-turn-probes.csv) · [Replay](README.md#replay)
 
 Next step at this checkpoint — Screen whether passive local dynamics can select the optimal ready mixture and boundary rotation in 61W. Compare a thermal preparation and a residual that can carry complementary energy. Check what fixes the absolute scale.
+
+### [62A · Which starting states can share a finish?](shells.md)
+
+Can heating the receiver select the optimal crossing? Count the allowed pairs of starting and accepted states at matching energy. When this count just fits the input space, a positive success floor and a common mean force one payment at any crossing speed.
+
+Counting the allowed transitions removes an optimization assumption. Heating alone selects neither the spectrum nor the duration. The claim assumes exact bare-energy conservation, a prepared empty meter and a verified count of all accepted states. The energy scale remains free.
+
+[Source 725ea0be](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/725ea0be1181d105141c2a305ee60577cb3af560) · [Protocol b786ea9a](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b786ea9aaaba5e272e72295c8d0a595a7b3ae07e) · [Prior work and test design](shells-protocol.md) · [Program](shells.py) · [Data](shells-data.csv) · [Designs](shells-tests.csv) · [Split](shells-split.csv) · [Refinement](shells-steps.csv) · [Durations](shells-time.csv) · [Replay](README.md#replay)
+
+Next step at this checkpoint — Screen a finite-error replacement for exact conservation. Find the least off-resonant transition strength needed to remove every dark input and test whether an autonomous detuned contact can attain it.
