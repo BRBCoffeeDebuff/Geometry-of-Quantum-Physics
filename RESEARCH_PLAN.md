@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 60J.** Screen whether two readings on randomized inputs bound both meter uncertainty and departures from one action scale, including hidden levels.
+**Current assignment — Note 60K.** Screen whether the mixing gap for two equal ladders has a simple sharp value independent of the number of levels.
 
 ## Current assessment
 
@@ -96,14 +96,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 60I |
+| Criterion | Assessment after 60J |
 |---|---|
-| Proof | [60I](LocalExchange/cross.md) One extra allowed transition forces two meter increments to agree if the total is conserved on that extra input. Full factorization suffices and is unnecessary. |
-| Simplicity | A crossed preparation tests a connection invisible from the empty receiver. |
-| Measurable distinction | [Design](LocalExchange/cross-protocol.md) and [simulations](LocalExchange/cross-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [60J](LocalExchange/forecast.md) One mean squared prediction error bounds intrinsic meter noise and disagreement with a common clock scale if the independently measured mixing gap is positive. |
+| Simplicity | A late choice and one scalar error replace an assumption of perfectly sharp readings. The control calibration still requires work. |
+| Measurable distinction | [Design](LocalExchange/forecast-protocol.md) and [simulations](LocalExchange/forecast-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A weak link can hide a large discrepancy. Exact reasoning assumed sharp local readings and conservation beyond the usual launch.
+**Current limit.** The preparation must cover the space, the late choice must be independent and the final meters must have no side channel. Constant readings pass.
 
 ## Progress
 
@@ -1005,8 +1005,9 @@
 | [60G](LocalExchange/race.md) | Is the earliest finisher ahead at every earlier stop? | At three steps a different contact delivers 44.44% by a fixed stop compared with 42.19% for the earliest finisher. The sharp general bound reduces to approximating one rotating phase. |
 | [60H](LocalExchange/carrier.md) | Can one resonant carrier remove the fast fork? | A single resonant carrier and all common drive and clock controls leave two fastest contacts with different distributions of a separately conserved reading. |
 | [60I](LocalExchange/cross.md) | Can one extra preparation certify one increment at a single pitch? | One extra allowed transition forces two meter increments to agree if the total is conserved on that extra input. Full factorization suffices and is unnecessary. |
-| [60J](#from-a-wave-to-a-detector-record) | Screen whether two readings on randomized inputs bound both meter uncertainty and departures from one action scale, including hidden levels. | Next |
-| [60K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [60J](LocalExchange/forecast.md) | Can one prediction error bound both blurred readings and a wrong energy ladder? | One mean squared prediction error bounds intrinsic meter noise and disagreement with a common clock scale if the independently measured mixing gap is positive. |
+| [60K](#from-a-wave-to-a-detector-record) | Screen whether the mixing gap for two equal ladders has a simple sharp value independent of the number of levels. | Next |
+| [60L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4305,7 +4306,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 60I.** A crossed preparation tests a connection invisible from the empty receiver.
 
-**Next assignment, 60J.** Screen whether two readings on randomized inputs bound both meter uncertainty and departures from one action scale, including hidden levels.
+**Decision 847, 31 December 2026.** [60J](LocalExchange/forecast.md) One mean squared prediction error bounds intrinsic meter noise and disagreement with a common clock scale if the independently measured mixing gap is positive. The preparation must cover the space, the late choice must be independent and the final meters must have no side channel. Constant readings pass.
+
+**Simplicity check after 60J.** A late choice and one scalar error replace an assumption of perfectly sharp readings. The control calibration still requires work.
+
+**Next assignment, 60K.** Screen whether the mixing gap for two equal ladders has a simple sharp value independent of the number of levels.
 
 ## Define what light could minimize
 
@@ -6202,6 +6207,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[60H · One pitch still allows a fork](LocalExchange/carrier.md)** A single resonant carrier and all common drive and clock controls leave two fastest contacts with different distributions of a separately conserved reading.
 
 **[60I · Preload one step to compare two prices](LocalExchange/cross.md)** One extra allowed transition forces two meter increments to agree if the total is conserved on that extra input. Full factorization suffices and is unnecessary.
+
+**[60J · Predict the sum before choosing the exchange](LocalExchange/forecast.md)** One mean squared prediction error bounds intrinsic meter noise and disagreement with a common clock scale if the independently measured mixing gap is positive.
 
 ## Decide what survives
 

@@ -6,9 +6,9 @@ We watch an initially empty receiver draw energy from a neighboring source. Whic
 
 **[Short guide · Does the quickest wave always pay the same amount?](what-a-contact-fixes.md)**
 
-[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md)
+[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md)
 
-**Next assignment 60J** · Screen whether two readings on randomized inputs bound both meter uncertainty and departures from one action scale, including hidden levels.
+**Next assignment 60K** · Screen whether the mixing gap for two equal ladders has a simple sharp value independent of the number of levels.
 
 ## Replay
 
@@ -19,7 +19,7 @@ python3 -m pip install -r LocalExchange/requirements.txt
 python3 -B LocalExchange/verify.py
 ~~~
 
-The [checker](verify.py) copies the programs into temporary storage and compares 19 tables and 9 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
+The [checker](verify.py) copies the programs into temporary storage and compares 21 tables and 10 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
 
 Each note gives its own design and prior search, code, data, controls, tolerances and decision. The scripts share only the output conventions in [common.py](common.py). All times use the stated inverse angular frequency, and energies are relative to the initially empty receiver. Grid points are deterministic. The hypotheses concern unitary models and assume the Born readout. Statistical rules below are alternative, individually specified experiments. Choose the test before collecting data. If running several for a single claim, divide the desired family error by the number of tests and recalculate the stated sample sizes. Include missing records in the worst direction. Calibration failures require a separate error allocation.
 
@@ -114,3 +114,13 @@ A crossed preparation tests a connection invisible from the empty receiver. A we
 [Source 8a8fbfee](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/8a8fbfee6498794d0913e60ad733333099ed4d07) · [Protocol 427e2102](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/427e21027f388686382bec0967f3446f2bdd43f5) · [Prior work and test design](cross-protocol.md) · [Program](cross.py) · [Data](cross-data.csv) · [Controls](cross-tests.csv) · [Replay](README.md#replay)
 
 Next step at this checkpoint — Screen whether two readings on randomized inputs bound both meter uncertainty and departures from one action scale, including hidden levels.
+
+### [60J · Predict the sum before choosing the exchange](forecast.md)
+
+Can one prediction error bound both blurred readings and a wrong energy ladder? One mean squared prediction error bounds intrinsic meter noise and disagreement with a common clock scale if the independently measured mixing gap is positive.
+
+A late choice and one scalar error replace an assumption of perfectly sharp readings. The control calibration still requires work. The preparation must cover the space, the late choice must be independent and the final meters must have no side channel. Constant readings pass.
+
+[Source ce17c02d](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ce17c02d6b19041d0be8cfc9a7402c1736dbfaca) · [Protocol 41b0150c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/41b0150c7defe39ca9ad432ec434a39f4a31a68f) · [Prior work and test design](forecast-protocol.md) · [Program](forecast.py) · [Data](forecast-data.csv) · [Broken assumptions](forecast-tests.csv) · [Replay](README.md#replay)
+
+Next step at this checkpoint — Screen whether the mixing gap for two equal ladders has a simple sharp value independent of the number of levels.
