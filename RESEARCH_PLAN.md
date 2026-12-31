@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 67G.** Screen whether monitoring both mixer energies can replace the fixed input per trial and how much pulse variation would restore the count law.
+**Current assignment — Note 67H.** Screen a longer sequence with arbitrary brightness and a randomly placed mixer probe. Determine when perfect cancellation is still possible.
 
 ## Current assessment
 
@@ -164,14 +164,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 67F |
+| Criterion | Assessment after 67G |
 |---|---|
-| Proof | [67F](LocalExchange/twodark.md) At the example repeat rate a unit split wave needs a dark flag on at least 2.38% of mixer trials. The noisy photon calculation gives 0.55%. |
-| Simplicity | Two deposits require enough light in one arm to spoil cancellation at a balanced mixer. |
-| Measurable distinction | [Design](LocalExchange/twodark-protocol.md) and [simulations](LocalExchange/twodark-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [67G](LocalExchange/bothlight.md) With half-unit stores and unit mean energy, perfect cancellation can fund independent symmetric two-gate reports up to 82.84% efficiency. Above that it fails. |
+| Simplicity | The sum and difference of the two waves bound the energy available at either lamp. |
+| Measurable distinction | [Design](LocalExchange/bothlight-protocol.md) and [simulations](LocalExchange/bothlight-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A fluctuating total can hide the imbalance. A threshold flag alone establishes no energy transfer.
+**Current limit.** The mean bound needs absolute energies. The finite-sample version needs a calibrated response even for unusually bright pulses.
 
 ## Progress
 
@@ -1252,8 +1252,9 @@
 | [67D](LocalExchange/paidpairs.md) | When an inefficient local reader can imitate the counts, can it pay for the whole record? | At 50% efficiency, every single-launch count table in the three settings admits a local rule. With a one-unit store per lamp, 84.21% of 64-launch photon records exceed the split-wave budget. |
 | [67E](LocalExchange/tiltbudget.md) | How much must the split vary to fund a record of full marks? | Equal average powers can hide every payment. The least diversion averaged 1.819% in the 64-launch simulation with one-unit stores and 50% efficiency. |
 | [67F](LocalExchange/twodark.md) | Can two full marks be paid while the other output of a recombiner stays dark? | At the example repeat rate a unit split wave needs a dark flag on at least 2.38% of mixer trials. The noisy photon calculation gives 0.55%. |
-| [67G](#from-a-wave-to-a-detector-record) | Screen whether monitoring both mixer energies can replace the fixed input per trial and how much pulse variation would restore the count law. | Next |
-| [67H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [67G](LocalExchange/bothlight.md) | Can both mixer energies replace exact unit inputs in the two-gate payment test? | With half-unit stores and unit mean energy, perfect cancellation can fund independent symmetric two-gate reports up to 82.84% efficiency. Above that it fails. |
+| [67H](#from-a-wave-to-a-detector-record) | Screen a longer sequence with arbitrary brightness and a randomly placed mixer probe. Determine when perfect cancellation is still possible. | Next |
+| [67I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5294,7 +5295,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 67F.** Two deposits require enough light in one arm to spoil cancellation at a balanced mixer.
 
-**Next assignment, 67G.** Screen whether monitoring both mixer energies can replace the fixed input per trial and how much pulse variation would restore the count law.
+**Decision 1026, 31 December 2026.** [67G](LocalExchange/bothlight.md) With half-unit stores and unit mean energy, perfect cancellation can fund independent symmetric two-gate reports up to 82.84% efficiency. Above that it fails. The mean bound needs absolute energies. The finite-sample version needs a calibrated response even for unusually bright pulses.
+
+**Simplicity check after 67G.** The sum and difference of the two waves bound the energy available at either lamp.
+
+**Next assignment, 67H.** Screen a longer sequence with arbitrary brightness and a randomly placed mixer probe. Determine when perfect cancellation is still possible.
 
 ## Define what light could minimize
 
@@ -7549,6 +7554,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[67E · How much energy must change sides?](LocalExchange/tiltbudget.md)** Equal average powers can hide every payment. The least diversion averaged 1.819% in the 64-launch simulation with one-unit stores and 50% efficiency.
 
 **[67F · Two marks and one dark port](LocalExchange/twodark.md)** At the example repeat rate a unit split wave needs a dark flag on at least 2.38% of mixer trials. The noisy photon calculation gives 0.55%.
+
+**[67G · Two meter readings can replace a fixed input](LocalExchange/bothlight.md)** With half-unit stores and unit mean energy, perfect cancellation can fund independent symmetric two-gate reports up to 82.84% efficiency. Above that it fails.
 
 ## Decide what survives
 
