@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 64O.** Return to the geometry of time. Screen whether an energy-resolving version of the single-delay count law can also assign arrival times with phase interference. Test the smallest pair of frequency bands and quantify the effect of finite energy resolution.
+**Current assignment — Note 64P.** Screen the noisy-label problem. Can a finite set of two-mode phase operations force the exact joint quantum visibility bound and the complete clock law without assuming quadratic responses or linear attenuation?
 
 ## Current assessment
 
@@ -126,14 +126,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 64N |
+| Criterion | Assessment after 64O |
 |---|---|
-| Proof | [64N](LocalExchange/twobatches.md) If action differs by 30% in the proposed example, 28 launches at one meter suffice to rule out a constant under tight energy budgets. In the earlier simulation, summing two meters hid the same variation. |
-| Simplicity | Keeping like colors together makes the difference exceed what one meter can save. An interval calculation gives the exact two-group threshold. |
-| Measurable distinction | [Design](LocalExchange/twobatches-protocol.md) and [simulations](LocalExchange/twobatches-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [64O](LocalExchange/beatlabel.md) Two phase alignments of one ideal delay remove every timing harmonic for sharp color labels if recombination preserves the tagged histograms. Separate time and energy lists miss a failure. |
+| Simplicity | One harmonic shrinks by at most a factor two while the available tagged intensity falls by four. No quadratic detector law is needed for this sharp-label result. |
+| Measurable distinction | [Design](LocalExchange/beatlabel-protocol.md) and [simulations](LocalExchange/beatlabel-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The guarantee assumes specified capacities, true energy readings and small absolute errors. Equal group averages can conceal variation within each group.
+**Current limit.** The paired balance and covariance are extra assumptions. A literal delay has additional phase variation across a finite band.
 
 ## Progress
 
@@ -1144,8 +1144,9 @@
 | [64L](LocalExchange/twoerrors.md) | Can delayed readouts bound both variation in amount and actual division? | Two random physical switches bound how much the total varied and how strongly it divided between two paths, even behind four finite stores. A leaked switch spoils the inference. |
 | [64M](LocalExchange/oneslope.md) | Can the same run estimate and check one action without prescribing its value? | One random switch tests variation in energy per angular frequency around an unknown common value. The ideal two-color simulation limits relative spread to 4.913%. |
 | [64N](LocalExchange/twobatches.md) | Can one meter disprove a common action without any switch? | If action differs by 30% in the proposed example, 28 launches at one meter suffice to rule out a constant under tight energy budgets. In the earlier simulation, summing two meters hid the same variation. |
-| [64O](#from-a-wave-to-a-detector-record) | Return to the geometry of time. Screen whether an energy-resolving version of the single-delay count law can also assign arrival times with phase interference. Test the smallest pair of frequency bands and quantify the effect of finite energy resolution. | Next |
-| [64P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [64O](LocalExchange/beatlabel.md) | What must one delay preserve for a color label to destroy a timing beat? | Two phase alignments of one ideal delay remove every timing harmonic for sharp color labels if recombination preserves the tagged histograms. Separate time and energy lists miss a failure. |
+| [64P](#from-a-wave-to-a-detector-record) | Screen the noisy-label problem. Can a finite set of two-mode phase operations force the exact joint quantum visibility bound and the complete clock law without assuming quadratic responses or linear attenuation? | Next |
+| [64Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4895,7 +4896,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 64N.** Keeping like colors together makes the difference exceed what one meter can save. An interval calculation gives the exact two-group threshold.
 
-**Next assignment, 64O.** Return to the geometry of time. Screen whether an energy-resolving version of the single-delay count law can also assign arrival times with phase interference. Test the smallest pair of frequency bands and quantify the effect of finite energy resolution.
+**Decision 956, 31 December 2026.** [64O](LocalExchange/beatlabel.md) Two phase alignments of one ideal delay remove every timing harmonic for sharp color labels if recombination preserves the tagged histograms. Separate time and energy lists miss a failure. The paired balance and covariance are extra assumptions. A literal delay has additional phase variation across a finite band.
+
+**Simplicity check after 64O.** One harmonic shrinks by at most a factor two while the available tagged intensity falls by four. No quadratic detector law is needed for this sharp-label result.
+
+**Next assignment, 64P.** Screen the noisy-label problem. Can a finite set of two-mode phase operations force the exact joint quantum visibility bound and the complete clock law without assuming quadratic responses or linear attenuation?
 
 ## Define what light could minimize
 
@@ -7010,6 +7015,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[64M · Can we check one action without supplying its value?](LocalExchange/oneslope.md)** One random switch tests variation in energy per angular frequency around an unknown common value. The ideal two-color simulation limits relative spread to 4.913%.
 
 **[64N · When one meter can rule out a common action](LocalExchange/twobatches.md)** If action differs by 30% in the proposed example, 28 launches at one meter suffice to rule out a constant under tight energy budgets. In the earlier simulation, summing two meters hid the same variation.
+
+**[64O · Can a perfect color label coexist with a timing beat?](LocalExchange/beatlabel.md)** Two phase alignments of one ideal delay remove every timing harmonic for sharp color labels if recombination preserves the tagged histograms. Separate time and energy lists miss a failure.
 
 ## Decide what survives
 
