@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 57T.** Screen whether the two-turn identity is stable as the surface cost approaches its minimum. Test fast weak phases against conserved winding, energy, measured clock averages and independent counts. Seek a stable alternative if necessary.
+**Current assignment — Note 57U.** Screen what could force whole counts from a finite occupied subspace. Remove the assumed fermion counting law. Test positive continuous receipts, fixed total, deterministic aligned preparations and consistency under regrouping detector modes. Determine what is needed for the determinant probabilities and for the physical unit.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 57S](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 57T](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [How far can one classical globe explain a qubit?](OpticalStates/what-the-globe-keeps.md) A point on a globe answers every binary question. Three lamps set the sharp contrast limit for arbitrary finite analyzers. [Replay Notes 57H–57P](OpticalStates/README.md#replay).
 
@@ -76,14 +76,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 57S |
+| Criterion | Assessment after 57T |
 |---|---|
-| Proof | [Derivation](OpticalStates/twoturnmatrix-proof.md) and boundary of validity. |
-| Simplicity | The geometric formula saves reconstructing two overlapping pulses when only the clock integrals are known. |
-| Measurable distinction | [Tests](OpticalStates/twoturnmatrix-check.md) and [results](OpticalStates/twoturnmatrix-data.csv). |
+| Proof | [Derivation](OpticalStates/turntail-proof.md) and boundary of validity. |
+| Simplicity | Two uses of harmonic filling bound a measured probability without fitting a pulse. The finite time mesh can miss both costs. |
+| Measurable distinction | [Tests](OpticalStates/turntail-check.md) and [results](OpticalStates/turntail-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The filled reference and exchange law are inputs. An ordinary phase ripple spoils the identity.
+**Current limit.** The filled sea and integer detection rule are still inputs. Control of unresolved harmonics is essential.
 
 ## Progress
 
@@ -917,8 +917,9 @@
 | [57Q](OpticalStates/twomoments.md) | Can finite precision test the noisy information penalty? | Two bounded averages for random orientations detect a strict information excess at every fixed imperfect positive contrast. At 90% contrast a conservative precision budget makes the test impractical. |
 | [57R](OpticalStates/oneturnmatrix.md) | What does one turn of a mixing surface actually quantize? | One turn at minimum harmonic cost gives a single output direction. Every signed channel weight is close to those of one direction with a sharp total error bound. A 70/30 split is still simultaneous for the continuous meter. |
 | [57S](OpticalStates/twoturnmatrix.md) | What clock readings determine the two-particle interference? | Minimal cost, energy and the mean in every channel basis miss a .32 split-rate difference. A second integral of phase speed gives a three-basis identity for clean two-particle drives. |
-| [57T](#from-a-wave-to-a-detector-record) | Can a vanishing extra cost hide a finite error in the clock formula? | Next |
-| [57U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [57T](OpticalStates/turntail.md) | Does a small excess cost rescue the clock formula? | Two drives can agree in clock energy, total squared phase speed and every mean while their split probabilities stay apart as the extra cost vanishes. Harmonic costs of the mixer and transformed analyzer give a stable interval. |
+| [57U](#from-a-wave-to-a-detector-record) | Can consistency of local receipts supply a counting law? | Next |
+| [57V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3935,7 +3936,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 57S.** The geometric formula saves reconstructing two overlapping pulses when only the clock integrals are known.
 
-**Next assignment, 57T.** Screen whether the two-turn identity is stable as the surface cost approaches its minimum. Test fast weak phases against conserved winding, energy, measured clock averages and independent counts. Seek a stable alternative if necessary.
+**Seven hundred and seventy-ninth decision, 31 December 2026.** [57T](OpticalStates/turntail.md) refutes the two-clock extrapolation at bounded energy and gives an error bar for a prediction made with the known harmonic formula for net charge noise.
+
+**Simplicity check after 57T.** Two uses of harmonic filling bound a measured probability without fitting a pulse. The finite time mesh can miss both costs.
+
+**Next assignment, 57U.** Screen what could force whole counts from a finite occupied subspace. Remove the assumed fermion counting law. Test positive continuous receipts, fixed total, deterministic aligned preparations and consistency under regrouping detector modes. Determine what is needed for the determinant probabilities and for the physical unit.
 
 ## Define what light could minimize
 
@@ -5696,6 +5701,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[57R · A turn and two receipts](OpticalStates/oneturnmatrix.md)** One turn at minimum harmonic cost gives a single output direction. Every signed channel weight is close to those of one direction with a sharp total error bound. A 70/30 split is still simultaneous for the continuous meter.
 
 **[57S · Two turns, two clocks](OpticalStates/twoturnmatrix.md)** Minimal cost, energy and the mean in every channel basis miss a .32 split-rate difference. A second integral of phase speed gives a three-basis identity for clean two-particle drives.
+
+**[57T · A small fast ripple](OpticalStates/turntail.md)** Two drives can agree in clock energy, total squared phase speed and every mean while their split probabilities stay apart as the extra cost vanishes. Harmonic costs of the mixer and transformed analyzer give a stable interval.
 
 ## Decide what survives
 

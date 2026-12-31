@@ -3089,6 +3089,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Two turns, two clocks](OpticalStates/twoturnmatrix.md) · Minimal cost, energy and the mean in every channel basis miss a .32 split-rate difference. A second integral of phase speed gives a three-basis identity for clean two-particle drives.
 
+## 699. A small fast ripple
+
+[A small fast ripple](OpticalStates/turntail.md) · Two drives can agree in clock energy, total squared phase speed and every mean while their split probabilities stay apart as the extra cost vanishes. Harmonic costs of the mixer and transformed analyzer give a stable interval.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
