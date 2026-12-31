@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 63V.** Screen whether conservation through an interferometer with one empty input and a fixed time delay can replace a quadratic wave cost. Test repeated delays and unresolved frequencies.
+**Current assignment — Note 63W.** Screen how accurately a finite series of imperfect delays constrains additivity, including unresolved nearby colors. Check whether ever more stages can backfire.
 
 ## Current assessment
 
@@ -120,14 +120,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 63U |
+| Criterion | Assessment after 63V |
 |---|---|
-| Proof | [63U](LocalExchange/scaled.md) A frequency rescaling removes the exponential bias for a meter with no transforming reference. A detector with its own velocity permits any slope. |
-| Simplicity | One scale change suffices within the classified family. Normalized energy and action both pass the scale comparison. |
-| Measurable distinction | [Design](LocalExchange/scaled-protocol.md) and [simulations](LocalExchange/scaled-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [63V](LocalExchange/onepath.md) One delay with one empty input fixes the action integral under time shifts, collinear boosts and a stability bound on every band. |
+| Simplicity | Separation of colors replaces both a quadratic-form postulate and a second illuminated input. No event probabilities enter. |
+| Measurable distinction | [Design](LocalExchange/onepath-protocol.md) and [simulations](LocalExchange/onepath-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Lorentz covariance of an entire experiment leaves the detector response open.
+**Current limit.** Exact conservation for arbitrary inputs and stability on very weak signals do substantial work. The scale and a count law remain open.
 
 ## Progress
 
@@ -1119,8 +1119,9 @@
 | [63S](LocalExchange/shuttle.md) | Can moving one spectral pattern between sources replace a universal sum meter? | Two separate readers and one reference shape suffice for the exponential classification. Arbitrary fixed reference noise and missing events are permitted. A shared tilt survives. |
 | [63T](LocalExchange/erasetag.md) | Can a remote choice remove the common frequency bias without assuming the answer? | Complete nominal steering with symmetric anticorrelation excludes the tilt. No-signalling alone permits a changed source assignment. A filter achieves the exact minimum failure fraction for the conditional rate test. |
 | [63U](LocalExchange/scaled.md) | Does a change of observer eliminate the remaining exponential bias? | A frequency rescaling removes the exponential bias for a meter with no transforming reference. A detector with its own velocity permits any slope. |
-| [63V](#from-a-wave-to-a-detector-record) | Screen whether conservation through an interferometer with one empty input and a fixed time delay can replace a quadratic wave cost. Test repeated delays and unresolved frequencies. | Next |
-| [63W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [63V](LocalExchange/onepath.md) | Can one empty port and one delay force the action of a wave? | One delay with one empty input fixes the action integral under time shifts, collinear boosts and a stability bound on every band. |
+| [63W](#from-a-wave-to-a-detector-record) | Screen how accurately a finite series of imperfect delays constrains additivity, including unresolved nearby colors. Check whether ever more stages can backfire. | Next |
+| [63X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4791,7 +4792,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 63U.** One scale change suffices within the classified family. Normalized energy and action both pass the scale comparison.
 
-**Next assignment, 63V.** Screen whether conservation through an interferometer with one empty input and a fixed time delay can replace a quadratic wave cost. Test repeated delays and unresolved frequencies.
+**Decision 937, 31 December 2026.** [63V](LocalExchange/onepath.md) One delay with one empty input fixes the action integral under time shifts, collinear boosts and a stability bound on every band. Exact conservation for arbitrary inputs and stability on very weak signals do substantial work. The scale and a count law remain open.
+
+**Simplicity check after 63V.** Separation of colors replaces both a quadratic-form postulate and a second illuminated input. No event probabilities enter.
+
+**Next assignment, 63W.** Screen how accurately a finite series of imperfect delays constrains additivity, including unresolved nearby colors. Check whether ever more stages can backfire.
 
 ## Define what light could minimize
 
@@ -6868,6 +6873,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[63T · What one missing tag in four can hide](LocalExchange/erasetag.md)** Complete nominal steering with symmetric anticorrelation excludes the tilt. No-signalling alone permits a changed source assignment. A filter achieves the exact minimum failure fraction for the conditional rate test.
 
 **[63U · What changes when a light pulse speeds up?](LocalExchange/scaled.md)** A frequency rescaling removes the exponential bias for a meter with no transforming reference. A detector with its own velocity permits any slope.
+
+**[63V · Why one delay can single out action](LocalExchange/onepath.md)** One delay with one empty input fixes the action integral under time shifts, collinear boosts and a stability bound on every band.
 
 ## Decide what survives
 
