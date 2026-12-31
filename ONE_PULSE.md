@@ -3317,6 +3317,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [An honest time stamp can be checked even if it fades](OpticalStates/wrongdate.md) · Two counts bound the launch mean without permanent records. A longer window gives a sharper lower limit including the observed error probability.
 
+## 756. Two moving pointers can keep one fixed date
+
+[Two moving pointers can keep one fixed date](OpticalStates/pairedshift.md) · Their spacing records a stable date and reaches the sharp accuracy-dependent mean clock cost for smooth waiting laws. The waiting probabilities still enter through the initial wave.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

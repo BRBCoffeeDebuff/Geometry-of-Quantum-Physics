@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 59Y.** Screen whether the large-grid error bound can actually be attained with a stable reading, one generator and a prescribed waiting law.
+**Current assignment — Note 59Z.** Price a genuine fixed energy transfer together with the clock. Test whether an optimum determines the amount per mark or only an average timing cost.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 59X](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 59Y](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Can a timestamp tell us where light went?](OpticalStates/what-silence-costs.md) The meter itself can generate the timing pattern. Checking its remaining energy can limit that effect even when an early burst is too fast to resolve. [Replay Notes 59M–59S](OpticalStates/README.md#replay).
 
@@ -92,14 +92,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 59X |
+| Criterion | Assessment after 59Y |
 |---|---|
-| Proof | [Derivation](OpticalStates/wrongdate-proof.md) and boundary of validity. |
-| Simplicity | Two adjacent stacked histories give a test using early correct reports and all mistakes. |
-| Measurable distinction | [Tests](OpticalStates/wrongdate-check.md) and [results](OpticalStates/wrongdate-data.csv). |
+| Proof | [Derivation](OpticalStates/pairedshift-proof.md) and boundary of validity. |
+| Simplicity | Both pointers advance, so their difference stays unchanged. A single Fourier wave sets the error. |
+| Measurable distinction | [Tests](OpticalStates/pairedshift-check.md) and [results](OpticalStates/pairedshift-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The same projective inspection must be used throughout. A timestamp added by the auditor defeats the test.
+**Current limit.** The record is exact on the grid only. Alternating allowed ticks violate the regularity assumption.
 
 ## Progress
 
@@ -990,8 +990,9 @@
 | [59V](OpticalStates/lastingdate.md) | How much does a date that stays readable cost? | With exact records on a grid, the least whole-clock mean angular frequency times one tick approaches π times the report probability for a fixed waiting law without a final atom. |
 | [59W](OpticalStates/datememory.md) | How many hidden states does a permanent date require? | Ten possible dates and a blank require 65 dimensions under exact retention in a closed pure-start meter. A minimum-size device can also reach the leading timing energy. |
 | [59X](OpticalStates/wrongdate.md) | Does a fallible first date still constrain the clock? | Two counts bound the launch mean without permanent records. A longer window gives a sharper lower limit including the observed error probability. |
-| [59Y](#from-a-wave-to-a-detector-record) | What is the least clock energy when some dates may be wrong? | Next |
-| [59Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [59Y](OpticalStates/pairedshift.md) | What is the least timing cost if some dates can be wrong? | Their spacing records a stable date and reaches the sharp accuracy-dependent mean clock cost for smooth waiting laws. The waiting probabilities still enter through the initial wave. |
+| [59Z](#from-a-wave-to-a-detector-record) | Does the sharp clock price fix how much energy is deposited? | Next |
+| [60A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4244,7 +4245,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 59X.** Two adjacent stacked histories give a test using early correct reports and all mistakes.
 
-**Next assignment, 59Y.** Screen whether the large-grid error bound can actually be attained with a stable reading, one generator and a prescribed waiting law.
+**Eight hundred and thirty-sixth decision, 31 December 2026.** [59Y](OpticalStates/pairedshift.md) attains the first-date bound with exact retention by translating two pointers together.
+
+**Simplicity check after 59Y.** Both pointers advance, so their difference stays unchanged. A single Fourier wave sets the error.
+
+**Next assignment, 59Z.** Price a genuine fixed energy transfer together with the clock. Test whether an optimum determines the amount per mark or only an average timing cost.
 
 ## Define what light could minimize
 
@@ -6119,6 +6124,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[59W · Why a still display needs moving parts](OpticalStates/datememory.md)** Ten possible dates and a blank require 65 dimensions under exact retention in a closed pure-start meter. A minimum-size device can also reach the leading timing energy.
 
 **[59X · An honest time stamp can be checked even if it fades](OpticalStates/wrongdate.md)** Two counts bound the launch mean without permanent records. A longer window gives a sharper lower limit including the observed error probability.
+
+**[59Y · Two moving pointers can keep one fixed date](OpticalStates/pairedshift.md)** Their spacing records a stable date and reaches the sharp accuracy-dependent mean clock cost for smooth waiting laws. The waiting probabilities still enter through the initial wave.
 
 ## Decide what survives
 
