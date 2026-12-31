@@ -2937,6 +2937,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One photon, a bypass and two ordinary counters](OpticalStates/splitbit.md) · A finite bypass reproduces the normalized sign test. Two threshold counters give a stronger gap at unit efficiency, but their simple difference loses the guarantee at and below 58.58%.
 
+## 661. What one dark click should cost
+
+[What one dark click should cost](OpticalStates/darkweight.md) · Two sharp click inequalities certify the optical transfer at every positive common efficiency. Two photons give the hardest false signal. Precision deteriorates at low efficiency.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
