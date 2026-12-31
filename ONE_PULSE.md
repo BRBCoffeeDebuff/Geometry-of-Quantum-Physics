@@ -3177,6 +3177,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Two late probes](OpticalStates/twolate.md) · Two meters distinguish a fixed half from a mixture of empty and full when disturbance and shared noise are bounded. A move of 0.30 suffices to hide the difference.
 
+## 721. The price of a long record
+
+[The price of a long record](OpticalStates/manylate.md) · A controller can imitate every sequence of calibrated occupation readings by waiting and jumping once. Adjacent pairs certify the exact minimum movement.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
