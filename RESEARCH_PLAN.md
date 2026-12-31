@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 67E.** Screen how much trial-to-trial variation in the incoming split is necessary to pay for independent full marks if only mean power is fixed.
+**Current assignment — Note 67F.** Screen whether interference with the same input can bound unobserved fluctuations in the energy shares independently of the payment record.
 
 ## Current assessment
 
@@ -164,14 +164,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 67D |
+| Criterion | Assessment after 67E |
 |---|---|
-| Proof | [67D](LocalExchange/paidpairs.md) At 50% efficiency, every single-launch count table in the three settings admits a local rule. With a one-unit store per lamp, 84.21% of 64-launch photon records exceed the split-wave budget. |
-| Simplicity | Add each lamp’s bills over any interval and compare them with the incoming halves plus one full store. |
-| Measurable distinction | [Design](LocalExchange/paidpairs-protocol.md) and [simulations](LocalExchange/paidpairs-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [67E](LocalExchange/tiltbudget.md) Equal average powers can hide every payment. The least diversion averaged 1.819% in the 64-launch simulation with one-unit stores and 50% efficiency. |
+| Simplicity | The cost of a whole record is a minimum-cost flow on the three lamp histories. |
+| Measurable distinction | [Design](LocalExchange/tiltbudget-protocol.md) and [simulations](LocalExchange/tiltbudget-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The test needs independent bounds on per-trial inputs and the energy consumed by a real mark. An externally powered flag escapes it.
+**Current limit.** The minimum allows a source to know the future. It cannot establish a physical mechanism or the actual split from mean powers.
 
 ## Progress
 
@@ -1250,8 +1250,9 @@
 | [67B](LocalExchange/decaytrain.md) | How small can the late tail be while the three earlier histories still match? | Three slots give 72.40% predicted disagreement with losses, versus 68.66% in the original flat train. |
 | [67C](LocalExchange/erasepath.md) | How much light survives a filter that removes the delay clue? | The best filter retains 87.5% for an ideal rectangular pulse over a quarter-width delay range. For frequencies bounded below, exact matching over an interval forces zero transmission. |
 | [67D](LocalExchange/paidpairs.md) | When an inefficient local reader can imitate the counts, can it pay for the whole record? | At 50% efficiency, every single-launch count table in the three settings admits a local rule. With a one-unit store per lamp, 84.21% of 64-launch photon records exceed the split-wave budget. |
-| [67E](#from-a-wave-to-a-detector-record) | Screen how much trial-to-trial variation in the incoming split is necessary to pay for independent full marks if only mean power is fixed. | Next |
-| [67F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [67E](LocalExchange/tiltbudget.md) | How much must the split vary to fund a record of full marks? | Equal average powers can hide every payment. The least diversion averaged 1.819% in the 64-launch simulation with one-unit stores and 50% efficiency. |
+| [67F](#from-a-wave-to-a-detector-record) | Screen whether interference with the same input can bound unobserved fluctuations in the energy shares independently of the payment record. | Next |
+| [67G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5284,7 +5285,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 67D.** Add each lamp’s bills over any interval and compare them with the incoming halves plus one full store.
 
-**Next assignment, 67E.** Screen how much trial-to-trial variation in the incoming split is necessary to pay for independent full marks if only mean power is fixed.
+**Decision 1024, 31 December 2026.** [67E](LocalExchange/tiltbudget.md) Equal average powers can hide every payment. The least diversion averaged 1.819% in the 64-launch simulation with one-unit stores and 50% efficiency. The minimum allows a source to know the future. It cannot establish a physical mechanism or the actual split from mean powers.
+
+**Simplicity check after 67E.** The cost of a whole record is a minimum-cost flow on the three lamp histories.
+
+**Next assignment, 67F.** Screen whether interference with the same input can bound unobserved fluctuations in the energy shares independently of the payment record.
 
 ## Define what light could minimize
 
@@ -7535,6 +7540,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[67C · The price of hiding a delay](LocalExchange/erasepath.md)** The best filter retains 87.5% for an ideal rectangular pulse over a quarter-width delay range. For frequencies bounded below, exact matching over an interval forces zero transmission.
 
 **[67D · Can each lamp pay for its marks?](LocalExchange/paidpairs.md)** At 50% efficiency, every single-launch count table in the three settings admits a local rule. With a one-unit store per lamp, 84.21% of 64-launch photon records exceed the split-wave budget.
+
+**[67E · How much energy must change sides?](LocalExchange/tiltbudget.md)** Equal average powers can hide every payment. The least diversion averaged 1.819% in the 64-launch simulation with one-unit stores and 50% efficiency.
 
 ## Decide what survives
 

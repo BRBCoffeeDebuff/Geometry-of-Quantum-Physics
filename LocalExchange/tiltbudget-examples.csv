@@ -1,0 +1,4 @@
+which,n,path,outside,minimum,now,number
+greedy,4,AB/A BC/B AB/A AB/B,0.5,0.5,1,48
+greedy,5,AB/- AB/A BC/B AB/A AB/B,0.5,0.5,1,1176
+external,5,AB/A AB/B AC/A AB/B AB/A,0.5,1,1,24
