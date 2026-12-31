@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 63Y.** Screen how much waiting is needed to approximate the harmonic slice, with a finite-band instrument bound and a constructive causal competitor.
+**Current assignment — Note 63Z.** Screen whether one empty-input delay test on a whole distribution of integer counts selects a single-action record or also permits simultaneous groups. Identify the extra premise and a measurable failure.
 
 ## Current assessment
 
@@ -120,14 +120,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 63X |
+| Criterion | Assessment after 63Y |
 |---|---|
-| Proof | [63X](LocalExchange/depthfilter.md) Harmonic depth gives the exponential tilt on normalization. A causal passive filter can match finite-band intensities but cannot preserve the exact waveform up to any finite delay. |
-| Simplicity | One boundary calculation relates the action, high-frequency suppression and lost intensity. A conventional filter already accounts for the conditional spectrum. |
-| Measurable distinction | [Design](LocalExchange/depthfilter-protocol.md) and [simulations](LocalExchange/depthfilter-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [63Y](LocalExchange/waitslice.md) To reproduce a harmonic slice to 1% absolute amplitude across all frequencies, a causal channel needs more than 9.47 depth units of delay. A passive construction suffices by 31.83. |
+| Simplicity | A single reversed pulse gives a checkable bound. The harmonic surface explains a smoothing operation without requiring an additional physical time direction. |
+| Measurable distinction | [Design](LocalExchange/waitslice-protocol.md) and [simulations](LocalExchange/waitslice-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** This is a linear causal obstruction. Finite samples, calibrated sources and general detectors require separate analysis.
+**Current limit.** The optimum constant is unknown. The probe loses its force on the narrow band. No travel time of light or detector action quantum has been derived.
 
 ## Progress
 
@@ -1122,8 +1122,9 @@
 | [63V](LocalExchange/onepath.md) | Can one empty port and one delay force the action of a wave? | One delay with one empty input fixes the action integral under time shifts, collinear boosts and a stability bound on every band. |
 | [63W](LocalExchange/limitsplit.md) | What does a finite precision conservation test really exclude? | Separated bands admit a finite error bound. For arbitrarily close bands a 40% additivity failure can coexist with arbitrarily good conservation per energy at one delay. |
 | [63X](LocalExchange/depthfilter.md) | Can sampling a harmonic surface at positive depth be an optical filter? | Harmonic depth gives the exponential tilt on normalization. A causal passive filter can match finite-band intensities but cannot preserve the exact waveform up to any finite delay. |
-| [63Y](#from-a-wave-to-a-detector-record) | Screen how much waiting is needed to approximate the harmonic slice, with a finite-band instrument bound and a constructive causal competitor. | Next |
-| [63Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [63Y](LocalExchange/waitslice.md) | How much waiting does a causal approximation to geometric depth require? | To reproduce a harmonic slice to 1% absolute amplitude across all frequencies, a causal channel needs more than 9.47 depth units of delay. A passive construction suffices by 31.83. |
+| [63Z](#from-a-wave-to-a-detector-record) | Screen whether one empty-input delay test on a whole distribution of integer counts selects a single-action record or also permits simultaneous groups. Identify the extra premise and a measurable failure. | Next |
+| [63[ onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4806,7 +4807,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 63X.** One boundary calculation relates the action, high-frequency suppression and lost intensity. A conventional filter already accounts for the conditional spectrum.
 
-**Next assignment, 63Y.** Screen how much waiting is needed to approximate the harmonic slice, with a finite-band instrument bound and a constructive causal competitor.
+**Decision 940, 31 December 2026.** [63Y](LocalExchange/waitslice.md) To reproduce a harmonic slice to 1% absolute amplitude across all frequencies, a causal channel needs more than 9.47 depth units of delay. A passive construction suffices by 31.83. The optimum constant is unknown. The probe loses its force on the narrow band. No travel time of light or detector action quantum has been derived.
+
+**Simplicity check after 63Y.** A single reversed pulse gives a checkable bound. The harmonic surface explains a smoothing operation without requiring an additional physical time direction.
+
+**Next assignment, 63Z.** Screen whether one empty-input delay test on a whole distribution of integer counts selects a single-action record or also permits simultaneous groups. Identify the extra premise and a measurable failure.
 
 ## Define what light could minimize
 
@@ -6889,6 +6894,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[63W · How a 40% error can escape a precise delay test](LocalExchange/limitsplit.md)** Separated bands admit a finite error bound. For arbitrarily close bands a 40% additivity failure can coexist with arbitrarily good conservation per energy at one delay.
 
 **[63X · Is the depth of a harmonic surface a travel time?](LocalExchange/depthfilter.md)** Harmonic depth gives the exponential tilt on normalization. A causal passive filter can match finite-band intensities but cannot preserve the exact waveform up to any finite delay.
+
+**[63Y · How long must the imitation wait?](LocalExchange/waitslice.md)** To reproduce a harmonic slice to 1% absolute amplitude across all frequencies, a causal channel needs more than 9.47 depth units of delay. A passive construction suffices by 31.83.
 
 ## Decide what survives
 
