@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 62E.** Screen a sharp lower bound on the strength of the two couplings needed at the reciprocal limit, including when a finite time can attain it. Challenge the limit of complete transfer using conservation of the full generator.
+**Current assignment — Note 62F.** Screen whether the two-moment bound survives several entrances, a degenerate extra channel or an unresolved set of modes. Identify which information about the hidden connectivity is indispensable.
 
 ## Current assessment
 
@@ -110,14 +110,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 62D |
+| Criterion | Assessment after 62E |
 |---|---|
-| Proof | [62D](LocalExchange/late.md) A fixed energy split and just two constant real couplings suffice to attain the reciprocal three-port limit for any positive interior pair of transfer probabilities at a chosen time. |
-| Simplicity | Matching two phase differences explains exact transfer without a time-dependent drive. Large rotation angles can be necessary for a given construction. |
-| Measurable distinction | [Design](LocalExchange/late-protocol.md) and [simulations](LocalExchange/late-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [62E](LocalExchange/strength.md) Two conserved moments give the sharp coupling strength needed for any prescribed interior split in a static three-mode junction. A finite time reaches the weakest contact exactly only for an odd-over-odd gap ratio. |
+| Simplicity | The coupling bound needs just the observed split and the two conserved moments. It survives removal of the minimum cross-talk assumption. |
+| Measurable distinction | [Design](LocalExchange/strength-protocol.md) and [simulations](LocalExchange/strength-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Elapsed time is tuned. Synchronized opposite detunings, finite strength, irreversible storage and the action scale require separate arguments.
+**Current limit.** The result assumes one detuned entrance, a fixed Hamiltonian and no extra links. It gives a ratio of energy scales and no universal quantum of action.
 
 ## Progress
 
@@ -1066,8 +1066,9 @@
 | [62B](LocalExchange/detuned.md) | What bare-energy mismatch is unavoidable when all waves must be seen? | For the split four-mode contact at a flat one-in-eight success rate, half of successes must change the total bare energy. The two changes cancel in the mean. |
 | [62C](LocalExchange/failed.md) | Do failed launches force extra energy changes? | Even failed launches must sometimes change bare energy. In a four-to-one ready mixture at 15% guaranteed success the all-launch minimum is 9.19%, rising to 12% with reciprocal transmission. |
 | [62D](LocalExchange/late.md) | Can a detuned three-mode contact attain the reciprocal limit exactly? | A fixed energy split and just two constant real couplings suffice to attain the reciprocal three-port limit for any positive interior pair of transfer probabilities at a chosen time. |
-| [62E](#from-a-wave-to-a-detector-record) | Screen a sharp lower bound on the strength of the two couplings needed at the reciprocal limit, including when a finite time can attain it. Challenge the limit of complete transfer using conservation of the full generator. | Next |
-| [62F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [62E](LocalExchange/strength.md) | How strongly must a detuned junction couple to its two entrances? | Two conserved moments give the sharp coupling strength needed for any prescribed interior split in a static three-mode junction. A finite time reaches the weakest contact exactly only for an odd-over-odd gap ratio. |
+| [62F](#from-a-wave-to-a-detector-record) | Screen whether the two-moment bound survives several entrances, a degenerate extra channel or an unresolved set of modes. Identify which information about the hidden connectivity is indispensable. | Next |
+| [62G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4561,7 +4562,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 62D.** Matching two phase differences explains exact transfer without a time-dependent drive. Large rotation angles can be necessary for a given construction.
 
-**Next assignment, 62E.** Screen a sharp lower bound on the strength of the two couplings needed at the reciprocal limit, including when a finite time can attain it. Challenge the limit of complete transfer using conservation of the full generator.
+**Decision 894, 31 December 2026.** [62E](LocalExchange/strength.md) Two conserved moments give the sharp coupling strength needed for any prescribed interior split in a static three-mode junction. A finite time reaches the weakest contact exactly only for an odd-over-odd gap ratio. The result assumes one detuned entrance, a fixed Hamiltonian and no extra links. It gives a ratio of energy scales and no universal quantum of action.
+
+**Simplicity check after 62E.** The coupling bound needs just the observed split and the two conserved moments. It survives removal of the minimum cross-talk assumption.
+
+**Next assignment, 62F.** Screen whether the two-moment bound survives several entrances, a degenerate extra channel or an unresolved set of modes. Identify which information about the hidden connectivity is indispensable.
 
 ## Define what light could minimize
 
@@ -6552,6 +6557,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[62C · Energy changes on launches that leave no mark](LocalExchange/failed.md)** Even failed launches must sometimes change bare energy. In a four-to-one ready mixture at 15% guaranteed success the all-launch minimum is 9.19%, rising to 12% with reciprocal transmission.
 
 **[62D · Several turns can reach the exact optical limit](LocalExchange/late.md)** A fixed energy split and just two constant real couplings suffice to attain the reciprocal three-port limit for any positive interior pair of transfer probabilities at a chosen time.
+
+**[62E · How two conserved quantities limit a split wave](LocalExchange/strength.md)** Two conserved moments give the sharp coupling strength needed for any prescribed interior split in a static three-mode junction. A finite time reaches the weakest contact exactly only for an odd-over-odd gap ratio.
 
 ## Decide what survives
 
