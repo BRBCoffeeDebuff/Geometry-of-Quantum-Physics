@@ -1,0 +1,6 @@
+case,n,xzx,other,score,min_ppt
+mixed start,3,1,0,0.75,-5.551115123126e-17
+polarized start,3,1,1,1,-0.25
+mixed start,4,1,1,1,-0.125
+biased middle,4,1,0,0.75,0
+correlated phases,4,0,0,0.5,0.000278987924773

@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 68Y.** Screen whether a train of pulses can exclude every mixture of fluctuating independent route phases. Seek the shortest train and an all-launches readout.
+**Current assignment — Note 68Z.** Screen whether a perfect three-pulse correlation forces a two-component wave inside any stationary memory or whether a larger hidden geometry can imitate it.
 
 ## Current assessment
 
@@ -176,14 +176,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 68X |
+| Criterion | Assessment after 68Y |
 |---|---|
-| Proof | [68X](LocalExchange/oddlevels.md) For a stationary energy-conserving interaction a doublet can give an antisymmetric pair half the time. A triplet is limited to three eighths. |
-| Simplicity | A single determinant constraint explains the gap. Recording one exchange sign suffices under the hypotheses. |
-| Measurable distinction | [Design](LocalExchange/oddlevels-protocol.md) and [simulations](LocalExchange/oddlevels-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [68Y](LocalExchange/firstfour.md) In a sector-uniform controlled memory the first two pulses admit correlated phases and the first three admit product mixtures. A single cell reaches both shortest separations. |
+| Simplicity | Two endpoint eigenbases explain why shorter experiments fail. One inequality on the middle pair supplies the test. |
+| Measurable distinction | [Design](LocalExchange/firstfour-protocol.md) and [simulations](LocalExchange/firstfour-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The thermal memory can remain completely ignorant of the route. A changing phase can mimic the maximum.
+**Current limit.** These limits use route-preserving contacts and trusted qubit analyzers. Bias in the memory can expose entanglement earlier.
 
 ## Progress
 
@@ -1308,8 +1308,9 @@
 | [68V](LocalExchange/privateread.md) | What survives when the splitter keeps a private record? | A hidden reset defeats the repeat test. For balanced routes and uniform signal output a perfectly readable fresh record forces at least 14.64% difference power. |
 | [68W](LocalExchange/trainpurity.md) | How long can a reused memory look like a fresh dephaser? | A fully mixed ring of k two-level cells can mimic fresh dephasing through exactly 2k balanced pulses. A joint purity measurement detects the limit without reading the memory. |
 | [68X](LocalExchange/oddlevels.md) | Can the outgoing pair reveal degeneracy in an equilibrium memory? | For a stationary energy-conserving interaction a doublet can give an antisymmetric pair half the time. A triplet is limited to three eighths. |
-| [68Y](#from-a-wave-to-a-detector-record) | Screen whether a train of pulses can exclude every mixture of fluctuating independent route phases. Seek the shortest train and an all-launches readout. | Next |
-| [68Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [68Y](LocalExchange/firstfour.md) | How many outgoing pulses are needed to exclude fluctuating phases or arbitrary mixtures of product states? | In a sector-uniform controlled memory the first two pulses admit correlated phases and the first three admit product mixtures. A single cell reaches both shortest separations. |
+| [68Z](#from-a-wave-to-a-detector-record) | Screen whether a perfect three-pulse correlation forces a two-component wave inside any stationary memory or whether a larger hidden geometry can imitate it. | Next |
+| [69A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5532,7 +5533,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 68X.** A single determinant constraint explains the gap. Recording one exchange sign suffices under the hypotheses.
 
-**Next assignment, 68Y.** Screen whether a train of pulses can exclude every mixture of fluctuating independent route phases. Seek the shortest train and an all-launches readout.
+**Decision 1070, 31 December 2026.** [68Y](LocalExchange/firstfour.md) In a sector-uniform controlled memory the first two pulses admit correlated phases and the first three admit product mixtures. A single cell reaches both shortest separations. These limits use route-preserving contacts and trusted qubit analyzers. Bias in the memory can expose entanglement earlier.
+
+**Simplicity check after 68Y.** Two endpoint eigenbases explain why shorter experiments fail. One inequality on the middle pair supplies the test.
+
+**Next assignment, 68Z.** Screen whether a perfect three-pulse correlation forces a two-component wave inside any stationary memory or whether a larger hidden geometry can imitate it.
 
 ## Define what light could minimize
 
@@ -7875,6 +7880,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[68W · Two pulses can hide a reused memory](LocalExchange/trainpurity.md)** A fully mixed ring of k two-level cells can mimic fresh dephasing through exactly 2k balanced pulses. A joint purity measurement detects the limit without reading the memory.
 
 **[68X · An odd number of states limits an exchange signal](LocalExchange/oddlevels.md)** For a stationary energy-conserving interaction a doublet can give an antisymmetric pair half the time. A triplet is limited to three eighths.
+
+**[68Y · The third pulse tests the phase story and the fourth tests entanglement](LocalExchange/firstfour.md)** In a sector-uniform controlled memory the first two pulses admit correlated phases and the first three admit product mixtures. A single cell reaches both shortest separations.
 
 ## Decide what survives
 
