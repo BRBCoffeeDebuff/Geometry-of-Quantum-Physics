@@ -14,9 +14,9 @@ Notes 60A–60G start from an empty receiver and a calibrated maximum step. Note
 
 **[Short guide · Does the quickest wave always pay the same amount?](what-a-contact-fixes.md)**
 
-[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md) · [60X](filters.md) · [60Y](angles-filter.md) · [60Z](profiles.md) · [61A](shutters.md) · [61B](motion.md) · [61C](leakage.md) · [61D](ordering.md) · [61E](open.md) · [61F](exceptions.md) · [61G](delayed.md) · [61H](memory.md) · [61I](remaining.md) · [61J](coherent.md)
+[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md) · [60X](filters.md) · [60Y](angles-filter.md) · [60Z](profiles.md) · [61A](shutters.md) · [61B](motion.md) · [61C](leakage.md) · [61D](ordering.md) · [61E](open.md) · [61F](exceptions.md) · [61G](delayed.md) · [61H](memory.md) · [61I](remaining.md) · [61J](coherent.md) · [61K](purity.md)
 
-**Next assignment 61K** · Screen the fastest protected detector with finite total sensitivity across temporal modes. Test whether the least mean lag can be attained exactly.
+**Next assignment 61L** · Screen finite-resolution bounds on the strongest response from a nonzero gap in mean lag. Seek a comparison that uses only a measured subset of pulse shapes.
 
 ## Replay
 
@@ -27,7 +27,7 @@ python3 -m pip install -r LocalExchange/requirements.txt
 python3 -B LocalExchange/verify.py
 ~~~
 
-The [checker](verify.py) copies the programs into temporary storage and compares 80 tables and 36 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
+The [checker](verify.py) copies the programs into temporary storage and compares 83 tables and 37 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
 
 Each note gives its own design and prior search, code, data, controls, tolerances and decision. Scripts share output conventions in [common.py](common.py). For 61F, run [61E](open.py) first to generate the [exact inputs](open-cells.csv) for [61F](exceptions.py). The checker does this automatically. Time evolutions use the stated inverse angular frequency. In the later studies the meter reading is calibrated independently from the time generator. Grid points are deterministic. The hypotheses concern unitary models and assume the Born readout. Statistical rules below are alternative, individually specified experiments. Choose the test before collecting data. If running several for a single claim, divide the desired family error by the number of tests and recalculate the stated sample sizes. Include missing records in the worst direction. Calibration failures require a separate error allocation.
 
@@ -392,3 +392,13 @@ A shift of the earliest occupied time gives the rank obstruction. Two phase-cont
 [Source 2ecaa32c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/2ecaa32cdc5bb0a97ce5ba1c12a99227ae99db8b) · [Protocol e43bbb01](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e43bbb01b3eaf63bce639b1c34708ce7c24a76fc) · [Prior work and test design](coherent-protocol.md) · [Program](coherent.py) · [Data](coherent-data.csv) · [Checks](coherent-tests.csv) · [Replay](README.md#replay)
 
 Next step at this checkpoint — Screen the fastest protected detector with finite total sensitivity across temporal modes. Test whether the least mean lag can be attained exactly.
+
+### [61K · A fastest response would spread across infinitely many modes](purity.md)
+
+Can a detector with finite total mode sensitivity reach the fastest protected lag? With fixed total sensitivity the shortest protected mean lag is an unattained infimum. Every approaching sequence loses response on even its best input mode.
+
+The sensitivity density approaches a unique staircase. Its saturated shifts force coherence between distinct times to disappear. This is an infinite-dimensional limit with exact ordering. It gives no numerical error allowance at finite distance from the ideal time.
+
+[Source 0fbef821](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/0fbef821578cf1a5b7b421d78410dd9a9bb12d49) · [Protocol d73e911a](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d73e911adf04a84f1783dfc00bfd01c1b0c95282) · [Prior work and test design](purity-protocol.md) · [Program](purity.py) · [Data](purity-data.csv) · [Matrices](purity-tests.csv) · [Controls](purity-controls.csv) · [Replay](README.md#replay)
+
+Next step at this checkpoint — Screen finite-resolution bounds on the strongest response from a nonzero gap in mean lag. Seek a comparison that uses only a measured subset of pulse shapes.
