@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [A clock law from distances between times](LocalExchange/clocklift.md) Exact stationarity of finite-rank pure-state matches implies one fixed frequency generator on a history. Stationarity alone fails for an oscillator with infinitely many levels. [Limits and next step](LocalExchange/README.md#research-record)
 
+[What a distance between times can tell us](LocalExchange/what-a-clock-distance-gives.md) If all pairs on a continuous pure history match according to elapsed time and the table has finite rank, a fixed wave equation exists on that history. An oscillator defeats the extension to unrestricted histories. [Studies and replay](LocalExchange/README.md).
+
 [What one lamp must remember about the sky](LocalExchange/one-lamp-and-the-sky.md) The twist of circular light forces some orthogonal internal responses in a receiver with no blind direction. One interference rate measures how much a fixed linear coupling explains. [Studies and replay](LocalExchange/README.md).
 
 [How much does a frequency carry?](LocalExchange/how-much-a-frequency-carries.md) If one high note has two possible charge levels and each low note has two, a pair of independent lows has at least three totals. This mismatch limits interference. [Studies and replay](LocalExchange/README.md).
