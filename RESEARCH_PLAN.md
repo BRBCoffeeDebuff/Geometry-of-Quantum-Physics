@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 69V.** Screen whether the same projection test survives partial loss of coherence to an inaccessible environment. Separate the receiver response from which-path information and seek a measurement using only visible records.
+**Current assignment — Note 69W.** Screen whether a visible handedness measurement can exclude any fixed linear electric response even if every other mode is hidden.
 
 ## Current assessment
 
@@ -183,14 +183,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 69U |
+| Criterion | Assessment after 69V |
 |---|---|
-| Proof | [69U](LocalExchange/skydraw.md) A weighted distribution of illumination pairs makes one bright rate measure the fraction of response captured by a fixed linear map of the three electric components. The 5,000-launch design meets both statistical targets. |
-| Simplicity | The calculation needs only the mean circular projector and the overlap of two incoming polarizations. |
-| Measurable distinction | [Design](LocalExchange/skydraw-protocol.md) and [simulations](LocalExchange/skydraw-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [69V](LocalExchange/armtags.md) Two interference rates give sharp bounds for two unequal implementations. Even every opposite-arm count can agree for linear fractions from 40% to 85%. |
+| Simplicity | One matching-direction control reveals how much the two-arm comparison can certify. |
+| Measurable distinction | [Design](LocalExchange/armtags-protocol.md) and [simulations](LocalExchange/armtags-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The test requires calibrated coherent comparisons. A discrete sky can hide a defect, and the measurement still assumes an output rule.
+**Current limit.** The complete response includes hidden labels. Visibility alone cannot count records.
 
 ## Progress
 
@@ -1338,8 +1338,9 @@
 | [69S](LocalExchange/slowbend.md) | Which receiver changes least as the ray turns? | With one helicity and no blind direction, minimizing peak ray speed fixes the three-dimensional spin-one response. Minimizing mean squared speed fails. |
 | [69T](LocalExchange/rightsign.md) | Can a signed right-angle fringe replace minimization? | An orientation-averaged signed fringe at 90° sharply limits the squared response outside the first angular sector. Saturation forces the ordinary response for uniform gain. |
 | [69U](LocalExchange/skydraw.md) | Can randomly separated pairs measure the ordinary response directly? | A weighted distribution of illumination pairs makes one bright rate measure the fraction of response captured by a fixed linear map of the three electric components. The 5,000-launch design meets both statistical targets. |
-| [69V](#from-a-wave-to-a-detector-record) | Screen whether the same projection test survives partial loss of coherence to an inaccessible environment. Separate the receiver response from which-path information and seek a measurement using only visible records. | Next |
-| [69W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [69V](LocalExchange/armtags.md) | What survives when an unseen record labels the two paths? | Two interference rates give sharp bounds for two unequal implementations. Even every opposite-arm count can agree for linear fractions from 40% to 85%. |
+| [69W](#from-a-wave-to-a-detector-record) | Screen whether a visible handedness measurement can exclude any fixed linear electric response even if every other mode is hidden. | Next |
+| [69X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5657,7 +5658,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 69U.** The calculation needs only the mean circular projector and the overlap of two incoming polarizations.
 
-**Next assignment, 69V.** Screen whether the same projection test survives partial loss of coherence to an inaccessible environment. Separate the receiver response from which-path information and seek a measurement using only visible records.
+**Decision 1093, 31 December 2026.** [69V](LocalExchange/armtags.md) Two interference rates give sharp bounds for two unequal implementations. Even every opposite-arm count can agree for linear fractions from 40% to 85%. The complete response includes hidden labels. Visibility alone cannot count records.
+
+**Simplicity check after 69V.** One matching-direction control reveals how much the two-arm comparison can certify.
+
+**Next assignment, 69W.** Screen whether a visible handedness measurement can exclude any fixed linear electric response even if every other mode is hidden.
 
 ## Define what light could minimize
 
@@ -8046,6 +8051,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[69T · One right angle with the sign retained](LocalExchange/rightsign.md)** An orientation-averaged signed fringe at 90° sharply limits the squared response outside the first angular sector. Saturation forces the ordinary response for uniform gain.
 
 **[69U · Two directions chosen to measure one fraction](LocalExchange/skydraw.md)** A weighted distribution of illumination pairs makes one bright rate measure the fraction of response captured by a fixed linear map of the three electric components. The 5,000-launch design meets both statistical targets.
+
+**[69V · What two paths can keep hidden](LocalExchange/armtags.md)** Two interference rates give sharp bounds for two unequal implementations. Even every opposite-arm count can agree for linear fractions from 40% to 85%.
 
 ## Decide what survives
 
