@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 71A.** Screen whether one unsharp local probe with a calibrated second moment suffices to enforce the same sharp field criterion.
+**Current assignment — Note 71B.** Screen whether one bounded effect that distinguishes a common scale can replace all moment calibration, and look for invariant blind subspaces.
 
 ## Current assessment
 
@@ -192,14 +192,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 70Z |
+| Criterion | Assessment after 71A |
 |---|---|
-| Proof | [70Z](LocalExchange/sharpcriterion.md) Sharp local field measurements exist exactly when all nonnegative integer weightings of the scale law are Hamburger determinate. In this case the real smear operators have unique closures as self-adjoint observables. |
-| Simplicity | The simultaneous extension problem reduces to a scalar moment criterion. Even an exponential gain is allowed. |
-| Measurable distinction | [Design](LocalExchange/sharpcriterion-protocol.md) and [simulations](LocalExchange/sharpcriterion-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [71A](LocalExchange/onemeter.md) One translated local meter with vector second-moment calibration and finite vacuum fourth moment suffices for the sharp field criterion under product locality. A blind generator matches all untagged vacuum readings. |
+| Simplicity | The reconstruction no longer presupposes a sharp family. The calibration is stronger than a single histogram. |
+| Measurable distinction | [Design](LocalExchange/onemeter-protocol.md) and [simulations](LocalExchange/onemeter-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The field domain and sharp locality assumptions are substantial. A larger instrument space can change the answer.
+**Current limit.** The form identity is required for products of apparatus operators. A larger probe space may lose it on compression.
 
 ## Progress
 
@@ -1378,8 +1378,9 @@
 | [70X](LocalExchange/samepowers.md) | Can a bounded reading disagree when all polynomial tests agree? | Two lognormal perturbations preserve every polynomial field expectation and give mean cosines of .194 and .631. Rare gains also defeat a finite-precision fourth-moment bound. |
 | [70Y](LocalExchange/sharpfields.md) | Does sharp locality constrain the tail of the hidden scale? | If sharp spacelike measurements commute on the same polynomial-cyclic field space, the common scale law is determinate. Four-particle packets exclude both lognormal examples. |
 | [70Z](LocalExchange/sharpcriterion.md) | Which random scales allow a sharp local field theory? | Sharp local field measurements exist exactly when all nonnegative integer weightings of the scale law are Hamburger determinate. In this case the real smear operators have unique closures as self-adjoint observables. |
-| [71A](#from-a-wave-to-a-detector-record) | Screen whether one unsharp local probe with a calibrated second moment suffices to enforce the same sharp field criterion. | Next |
-| [71B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [71A](LocalExchange/onemeter.md) | Can one noisy local probe force the sharp field criterion? | One translated local meter with vector second-moment calibration and finite vacuum fourth moment suffices for the sharp field criterion under product locality. A blind generator matches all untagged vacuum readings. |
+| [71B](#from-a-wave-to-a-detector-record) | Screen whether one bounded effect that distinguishes a common scale can replace all moment calibration, and look for invariant blind subspaces. | Next |
+| [71C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5824,7 +5825,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 70Z.** The simultaneous extension problem reduces to a scalar moment criterion. Even an exponential gain is allowed.
 
-**Next assignment, 71A.** Screen whether one unsharp local probe with a calibrated second moment suffices to enforce the same sharp field criterion.
+**Decision 1124, 31 December 2026.** [71A](LocalExchange/onemeter.md) One translated local meter with vector second-moment calibration and finite vacuum fourth moment suffices for the sharp field criterion under product locality. A blind generator matches all untagged vacuum readings. The form identity is required for products of apparatus operators. A larger probe space may lose it on compression.
+
+**Simplicity check after 71A.** The reconstruction no longer presupposes a sharp family. The calibration is stronger than a single histogram.
+
+**Next assignment, 71B.** Screen whether one bounded effect that distinguishes a common scale can replace all moment calibration, and look for invariant blind subspaces.
 
 ## Define what light could minimize
 
@@ -8275,6 +8280,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[70Y · What sharp local measurements add](LocalExchange/sharpfields.md)** If sharp spacelike measurements commute on the same polynomial-cyclic field space, the common scale law is determinate. Four-particle packets exclude both lognormal examples.
 
 **[70Z · When every local field reading is fixed](LocalExchange/sharpcriterion.md)** Sharp local field measurements exist exactly when all nonnegative integer weightings of the scale law are Hamburger determinate. In this case the real smear operators have unique closures as self-adjoint observables.
+
+**[71A · One noisy meter and a blind control](LocalExchange/onemeter.md)** One translated local meter with vector second-moment calibration and finite vacuum fourth moment suffices for the sharp field criterion under product locality. A blind generator matches all untagged vacuum readings.
 
 ## Decide what survives
 
