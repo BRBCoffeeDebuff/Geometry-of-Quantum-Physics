@@ -1,5 +1,7 @@
 # One pulse, two possible times, one detector record
 
+[How much energy did the detector keep?](LocalExchange/what-a-bit-can-tell.md) Two switches with different energy costs give identical wave histories. A separate phase measurement can distinguish them, even with the link active. [Proofs and replay](LocalExchange/README.md).
+
 [Can a passing wave leave a lasting record?](LocalExchange/what-stays-behind.md) One junction implements a prescribed measurement with no sweep or timed reset. A dark exit tests the other two contacts. The hardware still sets the payment. [Proofs and replay](LocalExchange/README.md).
 
 [What can we learn from the part of a wave that leaves?](LocalExchange/what-leaves-the-source.md) A quarter turn and a later energy reading test a receiver of unknown size. A simpler geometric check shows when the first reading is unnecessary. [Proofs, controls and replay](LocalExchange/README.md).

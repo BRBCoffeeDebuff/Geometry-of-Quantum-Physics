@@ -15,7 +15,7 @@ $$
 \omega |1\rangle\langle 1|\otimes I+I\otimes H_E(t)+V(t),\qquad
 V=X\otimes C_x(t)+Y\otimes C_y(t),\qquad \|V(t)\|\le g .
 $$
-The coefficients are Hermitian, with bounded piecewise continuous evolution as in [62W](disk.md). Each device acts on the bit by a channel independent of the experimenter's random choice. The hidden state is initially independent of both bit and reference. There is no access between preparation and the final read. An arbitrary unknown longitudinal field could change the very frequency being inferred and is excluded.
+The coefficients are Hermitian, with bounded measurable generators admitting a unitary propagator as in [62W](disk.md). Each device acts on the bit by a channel independent of the experimenter's random choice. The hidden state is initially independent of both bit and reference. There is no access between preparation and the final read. An arbitrary unknown longitudinal field could change the very frequency being inferred and is excluded.
 
 For a strategy with a private preparation label or an untouched reference and a final binary decision, form the probability of deciding for the lower frequency under the lower hypothesis **minus** that probability under the higher hypothesis. Take the infimum over allowed device pairs. Call the supremum of this guarantee over strategies $m$. The optimal equal-prior success is $(1+m)/2$. The strategy below also guarantees this success separately on each hypothesis.
 
@@ -67,7 +67,7 @@ At a minimizing $\lambda$, take the two [phase-averaged drives of 62Z](private.m
 $$
 u_x+i u_y=g f_0 e^{-i(\omega+2pg)t},
 $$
-where $f_0$ is a separate uniform four-phase register independent of the preparation. For positive principal $\Delta T$ use $-p$ for the lower frequency and $p$ for the higher. Reverse the signs for negative principal angle. In reflected coordinates with $r=\sqrt{L^2+\beta^2}$ the solved field gives
+where $f_0$ is a separate uniform four-phase register independent of the preparation. For positive $\operatorname{Arg} e^{i\Delta T}$ use $-p$ for the lower frequency and $p$ for the higher. Reverse the signs for negative principal angle. In reflected coordinates with $r=\sqrt{L^2+\beta^2}$ the solved field gives
 $$
 e^{i\beta}u(T)=\cos r+i(\beta/r)\sin r .
 $$

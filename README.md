@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Four simple probes match the best guarantee with an entangled reference](LocalExchange/product.md) For a bit with bounded transverse disturbance and an independent preparation, a single angle gives the exact one-use probability difference for $gT\le\pi/4$. At time 0.5 in the example the difference is 0.07726. [Limits and next step](LocalExchange/README.md#research-record)
 
+[How much energy did the detector keep?](LocalExchange/what-a-bit-can-tell.md) Two switches with different energy costs give identical wave histories. A separate phase measurement can distinguish them, even with the link active. [Proofs and replay](LocalExchange/README.md).
+
 [Can a passing wave leave a lasting record?](LocalExchange/what-stays-behind.md) One junction implements a prescribed measurement with no sweep or timed reset. A dark exit tests the other two contacts. The hardware still sets the payment. [Proofs and replay](LocalExchange/README.md).
 
 [What can we learn from the part of a wave that leaves?](LocalExchange/what-leaves-the-source.md) A quarter turn and a later energy reading test a receiver of unknown size. A simpler geometric check shows when the first reading is unnecessary. [Proofs, controls and replay](LocalExchange/README.md).

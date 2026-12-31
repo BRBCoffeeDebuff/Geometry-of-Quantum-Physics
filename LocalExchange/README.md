@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · Can a passing wave leave a lasting record?](what-stays-behind.md)**
+**[New guide · How much energy did the detector keep?](what-a-bit-can-tell.md)**
+
+Notes 62S–63A compare two different energy payments with identical ordinary wave records. One disk explains what a separate measurement can recover in the presence of hidden interactions.
+
+**[Previous guide · Can a passing wave leave a lasting record?](what-stays-behind.md)**
 
 Notes 62I–62R connect permanent departure, local memory, the energy of repeated marks and a junction implementing a whole measurement. The guide separates the geometric simplification from the quantum rules still assumed.
 
@@ -35,6 +39,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 63B** · Screen whether a passive, energy-conserving probe can distinguish the two energy splits while keeping the memory record intact. Compare access to a stable record with access only during passage and count what the probe must supply.
 
 ## Replay
+
+**31 December 2026 check through 63A.** From [the previous checkpoint](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/71aca660e4d0ba6c100093a44981064d7c1a1593) through [63A](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1e6692f50381442d5132bfc67f698855a70612a8), the nine new programs added 33 tables and nine figures. The full temporary replay reproduced all 229 tables and 79 figures byte for byte. This checks the recorded numerical results on this stack. The proofs and experimental assumptions require separate review.
 
 **31 December 2026 check through 62R.** From [62H](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e64231e00d636d64f34b55211ab48c05e2f20be8) through [62R](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3cce63e5af27772b96c813dfc06006036078e339), the new programs added 34 tables and ten figures. The complete chapter replay reproduced all 196 tables and 70 figures byte for byte in temporary storage. This checks numerical reproducibility on the recorded stack. No experiment was performed.
 
