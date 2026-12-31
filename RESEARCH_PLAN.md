@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 69Z.** Screen a dimension test from phase comparisons without assuming a dipole law. Audit fresh preparations and hidden mode stability.
+**Current assignment — Note 70A.** Screen what exact rotational symmetry adds to the phase winding. Ask whether it predicts the dimension, hidden overlap law or angular momentum transferred.
 
 ## Current assessment
 
@@ -183,14 +183,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 69Y |
+| Criterion | Assessment after 69Z |
 |---|---|
-| Proof | [69Y](LocalExchange/fivesky.md) Four fixed tensor amplitudes force at least 5.513% relative rms variation in reversed power. Five can give uniform reversal and then encode the spin-two direction sphere. |
-| Simplicity | A single intensity scan bounds the dimension of the hidden response under an explicit optical model. |
-| Measurable distinction | [Design](LocalExchange/fivesky-protocol.md) and [simulations](LocalExchange/fivesky-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [69Z](LocalExchange/twoshots.md) A matched-direction fringe and two repeated readings bound both response dimensions despite stable unequal arms. A phase slip can make one amplitude pass for five. |
+| Simplicity | One signed count statistic removes the fixed dipole law and gain fit. |
+| Measurable distinction | [Design](LocalExchange/twoshots-protocol.md) and [simulations](LocalExchange/twoshots-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A more general coupling needs only two amplitudes even for exact uniformity. None of these dimensions measures an amount of action.
+**Current limit.** Fresh repetitions and a common visible output mode remain physical requirements.
 
 ## Progress
 
@@ -1342,8 +1342,9 @@
 | [69W](LocalExchange/skyflip.md) | Can visible polarization alone exclude every fixed electric coupling? | Three visible polarization fractions give a sharp ceiling on the linear fit despite hidden outputs. For transverse light, 30% reversal leaves at least 10% unexplained by a raw fixed matrix. |
 | [69X](LocalExchange/compassring.md) | Does the ordinary transverse projection explain the apparent failure? | Ordinary projection permits up to six sevenths reversal. A difference of eight unnormalized counts still vanishes for projected electric dipoles, even with hidden labels. |
 | [69Y](LocalExchange/fivesky.md) | How much hidden space does a nearly uniform reversal require? | Four fixed tensor amplitudes force at least 5.513% relative rms variation in reversed power. Five can give uniform reversal and then encode the spin-two direction sphere. |
-| [69Z](#from-a-wave-to-a-detector-record) | Screen a dimension test from phase comparisons without assuming a dipole law. Audit fresh preparations and hidden mode stability. | Next |
-| [70A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [69Z](LocalExchange/twoshots.md) | Can two launches reveal hidden dimension without an angular law? | A matched-direction fringe and two repeated readings bound both response dimensions despite stable unequal arms. A phase slip can make one amplitude pass for five. |
+| [70A](#from-a-wave-to-a-detector-record) | Screen what exact rotational symmetry adds to the phase winding. Ask whether it predicts the dimension, hidden overlap law or angular momentum transferred. | Next |
+| [70B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5677,7 +5678,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 69Y.** A single intensity scan bounds the dimension of the hidden response under an explicit optical model.
 
-**Next assignment, 69Z.** Screen a dimension test from phase comparisons without assuming a dipole law. Audit fresh preparations and hidden mode stability.
+**Decision 1097, 31 December 2026.** [69Z](LocalExchange/twoshots.md) A matched-direction fringe and two repeated readings bound both response dimensions despite stable unequal arms. A phase slip can make one amplitude pass for five. Fresh repetitions and a common visible output mode remain physical requirements.
+
+**Simplicity check after 69Z.** One signed count statistic removes the fixed dipole law and gain fit.
+
+**Next assignment, 70A.** Screen what exact rotational symmetry adds to the phase winding. Ask whether it predicts the dimension, hidden overlap law or angular momentum transferred.
 
 ## Define what light could minimize
 
@@ -8074,6 +8079,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[69X · The eight directions a dipole must balance](LocalExchange/compassring.md)** Ordinary projection permits up to six sevenths reversal. A difference of eight unnormalized counts still vanishes for projected electric dipoles, even with hidden labels.
 
 **[69Y · How flat can four hidden modes look?](LocalExchange/fivesky.md)** Four fixed tensor amplitudes force at least 5.513% relative rms variation in reversed power. Five can give uniform reversal and then encode the spin-two direction sphere.
+
+**[69Z · Two launches can bound a hidden dimension](LocalExchange/twoshots.md)** A matched-direction fringe and two repeated readings bound both response dimensions despite stable unequal arms. A phase slip can make one amplitude pass for five.
 
 ## Decide what survives
 
