@@ -3057,6 +3057,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Four lamps and an octahedron](OpticalStates/fourcorners.md) · The optimal sphere reader chooses between the two highest tetrahedral projections. It reaches 95.98% visibility against 81.65% for random binary tests and 100% for the ideal quantum analyzer.
 
+## 691. Medians of shadows
+
+[Medians of shadows](OpticalStates/shadowmedian.md) · A projected weighted median gives the exact score bound. The worst case needs at most four sites. The universal visibility lies between 81.65% and 86.60% and is 86.60% in the plane.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
