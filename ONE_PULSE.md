@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[Can the geometry of a wave tell us when it arrives?](LocalExchange/what-a-boundary-predicts.md) Two arrows bound the early part of a flash. One timing measurement can predict a second pulse. A change of analyzer breaks the proposed fastest rule. [Proofs and replay](LocalExchange/README.md).
+
 [What does a clock spend when it reads light?](LocalExchange/what-the-clock-spends.md) A clock loses its starting phase while it can still compare neighboring pulses. Two receivers can make identical comparisons and store different energies. [Proofs and replay](LocalExchange/README.md).
 
 [Can the clock tell which turn it is on?](LocalExchange/what-a-clock-can-keep.md) Two sets of four dates predict an unseen interference pair. A deadline prices the longest path. An exact energy receipt would restrict the same clock. [Proofs and replay](LocalExchange/README.md).

@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · What does a clock spend when it reads light?](what-the-clock-spends.md)**
+**[New guide · Can the geometry of a wave tell us when it arrives?](what-a-boundary-predicts.md)**
+
+Notes 65K–65O connect the energy left outside a store with timing, and test the fastest causal response. [One counter](balanceprobe.md) · [Time and energy](timeleft.md) · [The harmonic surface](thresholdlag.md) · [A second pulse](otherpulse.md) · [Change the analyzer](whichbasis.md)
+
+**[Previous guide · What does a clock spend when it reads light?](what-the-clock-spends.md)**
 
 Notes 65E–65J test what a clock can read and a meter can retain. [Two energy bands](tworeceipts.md) · [Unequal levels](depositpolygon.md) · [Clock reuse](clockreuse.md) · [Adjacent signs](nextsign.md) · [Long sequences](relaylimit.md) · [Energy escape](missingheat.md)
 
@@ -71,6 +75,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 65P** · Screen whether independently readable copies of an exit record can single out its physical basis. Include imperfect copies, energy accounting and a comparison with coherent recombination before a mark is written.
 
 ## Replay
+
+**31 December 2026 check through 65O.** From the [65J checkpoint](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/eb4d4b1a5dafab7bf64506b5c7827d9d97d065d3) through [65O](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1b80a52d594068e3df59e076254ba7311d9825f7), five programs added 18 tables and five figures. The isolated replay through 65N reproduced all 451 tables and 144 figures byte for byte. A second run of the same checker on 65O reproduced its three tables and one figure. The [guide and error budget](what-a-boundary-predicts.md) compare the five proposals. The time and energy product and the linear wave sorter use different assumptions. All data are simulated.
 
 **31 December 2026 check through 65J.** From the [65D checkpoint](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ce7e14028b9c4d85ec167a96c35bfb30f0a5a4ba) through [65J](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f484d01e9643cad2409b2242334127ccd96d9343), six programs added 24 tables and six figures. An isolated run reproduced all 433 tables and 139 figures through 65I byte for byte. An isolated run of the same checker on 65J reproduced its three tables and one figure. Run **python3 -B LocalExchange/checks/relay_bound.py** separately for the long sequence certificate. It passed. The [reader guide and error budget](what-the-clock-spends.md) compare six prospective designs. No laboratory measurements were made.
 

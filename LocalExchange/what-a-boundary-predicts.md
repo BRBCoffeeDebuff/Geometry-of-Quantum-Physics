@@ -68,4 +68,16 @@ All five studies use standard wave or quantum dynamics. The geometry reduces som
 
 The linked notes give the individual sampling tests. For the five studies together, a conservative sum for false rejection under all stated models and bias assumptions is $e^{-25}+e^{-784}+3.6\times10^{-10}+(3+8+10)e^{-20}<4.4\times10^{-8}$. Add the risk of calibration failures. Broken controls and explorations do not count as further discoveries. No laboratory data have been taken.
 
+## Publication check after the calculations
+
+On 31 December 2026 the publication search identified [Baranov, Krasnok and Alù, Optica 4, 1457–1461 (2017)](https://doi.org/10.1364/OPTICA.4.001457) for the growing excitation used in [65M](thresholdlag-protocol.md). For the other four works the following searches did not reliably establish a newer journal record. The linked preprint versions in [65M](thresholdlag-protocol.md), [65N](otherpulse-protocol.md) and [65O](whichbasis-protocol.md) specify the texts consulted.
+
+~~~text
+"A fidelity measure for quantum states based on the matrix geometric mean" DOI Cree Sikora
+"On matrix generalization of Robinson" Gerstacker Ephremidze DOI published
+"coherent virtual absorption based on complex zero excitation" DOI optics
+"Optimal Quantum Measurements with respect to the Fidelity" Zhu Chen 2026 DOI
+"The local Dirichlet integral and applications" Mahzouli DOI 2026
+~~~
+
 **Next question.** If later observers can read separate copies of a record, does that fact select the physically meaningful exit basis? Check where the copying and the energy supply enter before attributing the result to geometry.
