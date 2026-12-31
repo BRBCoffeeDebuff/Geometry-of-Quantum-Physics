@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 65F.** Screen nonuniform reference populations. Can the total energy histogram and the deposit histogram together fix the strongest possible beat without measuring their joint allocation?
+**Current assignment — Note 65G.** Screen a two-level reference used repeatedly without recharge. Can an unchanged energy histogram hide the loss of a phase standard, and what follows for the sum of the measured contrasts?
 
 ## Current assessment
 
@@ -146,14 +146,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 65E |
+| Criterion | Assessment after 65F |
 |---|---|
-| Proof | [65E](LocalExchange/tworeceipts.md) With three equally populated reference levels and 10% exchanges on each pure input, the sharp beat contrast is 47.61%. Multiplying the separate limits gives a false 40% ceiling. |
-| Simplicity | Remove the two impossible edge payments and take the overlap of the remaining energy distributions. |
-| Measurable distinction | [Design](LocalExchange/tworeceipts-protocol.md) and [simulations](LocalExchange/tworeceipts-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [65F](LocalExchange/depositpolygon.md) The four-level example permits 48.94% contrast jointly, compared with 59.45% from the stronger separate limit. The binary decision polygon is established prior work. |
+| Simplicity | Drawing two paths replaces optimization over hidden assignments. A separate weighted count checks the worked example. |
+| Measurable distinction | [Design](LocalExchange/depositpolygon-protocol.md) and [simulations](LocalExchange/depositpolygon-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The measured gain and spacing are specified in quantum energy units. Their origin and the mechanism for one persistent mark are still open.
+**Current limit.** All output levels must be available. The full coherent reference and the two possible energy bands are supplied.
 
 ## Progress
 
@@ -1181,8 +1181,9 @@
 | [65C](LocalExchange/dialdeadline.md) | How long must a causal clock wait? | A four-position clock needs a maximum added delay of at least 26 slots to reach a combined score of 1.49. A forward optical network attains the bound. |
 | [65D](LocalExchange/dialmean.md) | Can a few very late reports buy a better clock? | For a four-position dial the sharp large-mean score loss is about 1.578 divided by mean delay squared in slots. A capped test keeps late reports. |
 | [65E](LocalExchange/tworeceipts.md) | How much beat can two measured deposits leave? | With three equally populated reference levels and 10% exchanges on each pure input, the sharp beat contrast is 47.61%. Multiplying the separate limits gives a false 40% ceiling. |
-| [65F](#from-a-wave-to-a-detector-record) | Screen nonuniform reference populations. Can the total energy histogram and the deposit histogram together fix the strongest possible beat without measuring their joint allocation? | Next |
-| [65G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [65F](LocalExchange/depositpolygon.md) | What can two separate energy histograms tell us together? | The four-level example permits 48.94% contrast jointly, compared with 59.45% from the stronger separate limit. The binary decision polygon is established prior work. |
+| [65G](#from-a-wave-to-a-detector-record) | Screen a two-level reference used repeatedly without recharge. Can an unchanged energy histogram hide the loss of a phase standard, and what follows for the sum of the measured contrasts? | Next |
+| [65H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5002,7 +5003,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 65E.** Remove the two impossible edge payments and take the overlap of the remaining energy distributions.
 
-**Next assignment, 65F.** Screen nonuniform reference populations. Can the total energy histogram and the deposit histogram together fix the strongest possible beat without measuring their joint allocation?
+**Decision 973, 31 December 2026.** [65F](LocalExchange/depositpolygon.md) The four-level example permits 48.94% contrast jointly, compared with 59.45% from the stronger separate limit. The binary decision polygon is established prior work. All output levels must be available. The full coherent reference and the two possible energy bands are supplied.
+
+**Simplicity check after 65F.** Drawing two paths replaces optimization over hidden assignments. A separate weighted count checks the worked example.
+
+**Next assignment, 65G.** Screen a two-level reference used repeatedly without recharge. Can an unchanged energy histogram hide the loss of a phase standard, and what follows for the sum of the measured contrasts?
 
 ## Define what light could minimize
 
@@ -7151,6 +7156,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[65D · What if only the average wait matters?](LocalExchange/dialmean.md)** For a four-position dial the sharp large-mean score loss is about 1.578 divided by mean delay squared in slots. A capped test keeps late reports.
 
 **[65E · The clock can help pay for a deposit](LocalExchange/tworeceipts.md)** With three equally populated reference levels and 10% exchanges on each pure input, the sharp beat contrast is 47.61%. Multiplying the separate limits gives a false 40% ceiling.
+
+**[65F · Two energy histograms give one polygon](LocalExchange/depositpolygon.md)** The four-level example permits 48.94% contrast jointly, compared with 59.45% from the stronger separate limit. The binary decision polygon is established prior work.
 
 ## Decide what survives
 
