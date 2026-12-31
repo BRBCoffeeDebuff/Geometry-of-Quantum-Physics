@@ -1,0 +1,5 @@
+model,all,allowed,min_margin,max_energy,replay_integral_failures,ordered_max,free_max
+"six directions, dim and full",4096,729,0.7071067811865,1044,638,6,12
+open,8,5,0.7071067811865,18,0,0,2
+open at 99 percent,8,8,0.005025125628141,18.06060606061,3,2,2
+"repeated axes, full rank mixtures",128,13,0.02761423749154,138.0555555556,4,,

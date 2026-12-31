@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 61D.** Screen whether ordering optical powers for every possible polarization can constrain the record without a detector gain bound. Compare with ordinary locality on the same settings.
+**Current assignment — Note 61E.** Screen the no-enhancement test on the squeezed source. Seek an exact ordinary local comparison on all nine setting pairs with a positive ordered-model violation.
 
 ## Current assessment
 
@@ -102,14 +102,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 61C |
+| Criterion | Assessment after 61D |
 |---|---|
-| Proof | [61C](LocalExchange/leakage.md) A strict optical margin and a uniform detector gain bound make the error linear in unwanted energy. Without a gain bound the score can stay at one half as that energy vanishes. |
-| Simplicity | One two-dimensional square completion replaces a direction measurement at each instant. |
-| Measurable distinction | [Design](LocalExchange/leakage-protocol.md) and [simulations](LocalExchange/leakage-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [61D](LocalExchange/ordering.md) For any finite list of nonzero optical effects, a common monotone receiver can realize exactly the local binary tables whose instructions respect matrix order. |
+| Simplicity | Matrix order replaces a search over waveforms. A fixed receiver using at most the square of the number of settings in time slots proves sufficiency. |
+| Measurable distinction | [Design](LocalExchange/ordering-protocol.md) and [simulations](LocalExchange/ordering-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A uniform incremental gain bound over hidden detector states is stronger than a calibration on typical pulses.
+**Current limit.** The converse allows unrestricted timing, energy and gain. Noncomparable effects impose no extra restrictions beyond locality.
 
 ## Progress
 
@@ -1031,8 +1031,9 @@
 | [61A](LocalExchange/shutters.md) | Can a finite library of temporal shutters certify that the receiver integrates each pulse? | Any prescribed finite span of scalar shutters admits an exact classical imitation within the twelve-setting comparison. Equal division costs at most twice the span dimension in cuts per laboratory. |
 | [61B](LocalExchange/motion.md) | How much polarization change must a classical time history hide? | The weak quantum score requires within-pulse polarization excursions on at least 0.1262% of draws in the pointwise monotone classical model. Spherical cap separation gives their minimum angles. |
 | [61C](LocalExchange/leakage.md) | Can unwanted wave energy replace an unobservable per-pulse angle? | A strict optical margin and a uniform detector gain bound make the error linear in unwanted energy. Without a gain bound the score can stay at one half as that energy vanishes. |
-| [61D](#from-a-wave-to-a-detector-record) | Screen whether ordering optical powers for every possible polarization can constrain the record without a detector gain bound. Compare with ordinary locality on the same settings. | Next |
-| [61E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [61D](LocalExchange/ordering.md) | Which click tables can a monotone receiver produce from a classical pulse? | For any finite list of nonzero optical effects, a common monotone receiver can realize exactly the local binary tables whose instructions respect matrix order. |
+| [61E](#from-a-wave-to-a-detector-record) | Screen the no-enhancement test on the squeezed source. Seek an exact ordinary local comparison on all nine setting pairs with a positive ordered-model violation. | Next |
+| [61F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4414,7 +4415,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 61C.** One two-dimensional square completion replaces a direction measurement at each instant.
 
-**Next assignment, 61D.** Screen whether ordering optical powers for every possible polarization can constrain the record without a detector gain bound. Compare with ordinary locality on the same settings.
+**Decision 867, 31 December 2026.** [61D](LocalExchange/ordering.md) For any finite list of nonzero optical effects, a common monotone receiver can realize exactly the local binary tables whose instructions respect matrix order. The converse allows unrestricted timing, energy and gain. Noncomparable effects impose no extra restrictions beyond locality.
+
+**Simplicity check after 61D.** Matrix order replaces a search over waveforms. A fixed receiver using at most the square of the number of settings in time slots proves sufficiency.
+
+**Next assignment, 61E.** Screen the no-enhancement test on the squeezed source. Seek an exact ordinary local comparison on all nine setting pairs with a positive ordered-model violation.
 
 ## Define what light could minimize
 
@@ -6351,6 +6356,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[61B · How far must the polarization move?](LocalExchange/motion.md)** The weak quantum score requires within-pulse polarization excursions on at least 0.1262% of draws in the pointwise monotone classical model. Spherical cap separation gives their minimum angles.
 
 **[61C · How much can a faint part of the pulse change the answer?](LocalExchange/leakage.md)** A strict optical margin and a uniform detector gain bound make the error linear in unwanted energy. Without a gain bound the score can stay at one half as that energy vanishes.
+
+**[61D · Which clicks can a wave and a receiver with memory imitate?](LocalExchange/ordering.md)** For any finite list of nonzero optical effects, a common monotone receiver can realize exactly the local binary tables whose instructions respect matrix order.
 
 ## Decide what survives
 

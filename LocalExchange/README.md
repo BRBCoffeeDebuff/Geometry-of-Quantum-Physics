@@ -12,9 +12,9 @@ Notes 60A–60G start from an empty receiver and a calibrated maximum step. Note
 
 **[Short guide · Does the quickest wave always pay the same amount?](what-a-contact-fixes.md)**
 
-[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md) · [60X](filters.md) · [60Y](angles-filter.md) · [60Z](profiles.md) · [61A](shutters.md) · [61B](motion.md) · [61C](leakage.md)
+[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md) · [60X](filters.md) · [60Y](angles-filter.md) · [60Z](profiles.md) · [61A](shutters.md) · [61B](motion.md) · [61C](leakage.md) · [61D](ordering.md)
 
-**Next assignment 61D** · Screen whether ordering optical powers for every possible polarization can constrain the record without a detector gain bound. Compare with ordinary locality on the same settings.
+**Next assignment 61E** · Screen the no-enhancement test on the squeezed source. Seek an exact ordinary local comparison on all nine setting pairs with a positive ordered-model violation.
 
 ## Replay
 
@@ -25,7 +25,7 @@ python3 -m pip install -r LocalExchange/requirements.txt
 python3 -B LocalExchange/verify.py
 ~~~
 
-The [checker](verify.py) copies the programs into temporary storage and compares 62 tables and 29 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
+The [checker](verify.py) copies the programs into temporary storage and compares 64 tables and 30 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
 
 Each note gives its own design and prior search, code, data, controls, tolerances and decision. The scripts share only the output conventions in [common.py](common.py). Time evolutions use the stated inverse angular frequency. In the later studies the meter reading is calibrated independently from the time generator. Grid points are deterministic. The hypotheses concern unitary models and assume the Born readout. Statistical rules below are alternative, individually specified experiments. Choose the test before collecting data. If running several for a single claim, divide the desired family error by the number of tests and recalculate the stated sample sizes. Include missing records in the worst direction. Calibration failures require a separate error allocation.
 
@@ -320,3 +320,13 @@ One two-dimensional square completion replaces a direction measurement at each i
 [Source 2f65bd73](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/2f65bd73f21c59d644c1e9a3210f0da426b49d9c) · [Protocol 9a979b9d](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9a979b9d5902d1255666b5bb77739db852d22ec2) · [Prior work and test design](leakage-protocol.md) · [Program](leakage.py) · [Data](leakage-data.csv) · [Controls](leakage-tests.csv) · [Replay](README.md#replay)
 
 Next step at this checkpoint — Screen whether ordering optical powers for every possible polarization can constrain the record without a detector gain bound. Compare with ordinary locality on the same settings.
+
+### [61D · Which clicks can a wave and a receiver with memory imitate?](ordering.md)
+
+Which click tables can a monotone receiver produce from a classical pulse? For any finite list of nonzero optical effects, a common monotone receiver can realize exactly the local binary tables whose instructions respect matrix order.
+
+Matrix order replaces a search over waveforms. A fixed receiver using at most the square of the number of settings in time slots proves sufficiency. The converse allows unrestricted timing, energy and gain. Noncomparable effects impose no extra restrictions beyond locality.
+
+[Source c60a9c57](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c60a9c573852f1a146d0eb81d8ebf5b2d293eeba) · [Protocol 2ae92cb4](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/2ae92cb47aece3c1644c21669bbc9ead8fa3c820) · [Prior work and test design](ordering-protocol.md) · [Program](ordering.py) · [Data](ordering-data.csv) · [Checks](ordering-tests.csv) · [Replay](README.md#replay)
+
+Next step at this checkpoint — Screen the no-enhancement test on the squeezed source. Seek an exact ordinary local comparison on all nine setting pairs with a positive ordered-model violation.
