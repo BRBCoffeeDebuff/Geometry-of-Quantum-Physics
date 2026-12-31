@@ -10,9 +10,9 @@ Notes 60A–60G start from an empty receiver and a calibrated maximum step. Note
 
 **[Short guide · Does the quickest wave always pay the same amount?](what-a-contact-fixes.md)**
 
-[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md) · [60X](filters.md) · [60Y](angles-filter.md) · [60Z](profiles.md) · [61A](shutters.md)
+[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md) · [60X](filters.md) · [60Y](angles-filter.md) · [60Z](profiles.md) · [61A](shutters.md) · [61B](motion.md)
 
-**Next assignment 61B** · Screen a quantitative lower bound on polarization movement in time for arbitrary monotone profile receivers that violate the dimming inequality.
+**Next assignment 61C** · Screen whether a measured energy in unwanted temporal modes and a calibrated response to weak extra light can replace the per-pulse angular bound.
 
 ## Replay
 
@@ -23,7 +23,7 @@ python3 -m pip install -r LocalExchange/requirements.txt
 python3 -B LocalExchange/verify.py
 ~~~
 
-The [checker](verify.py) copies the programs into temporary storage and compares 58 tables and 27 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
+The [checker](verify.py) copies the programs into temporary storage and compares 60 tables and 28 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
 
 Each note gives its own design and prior search, code, data, controls, tolerances and decision. The scripts share only the output conventions in [common.py](common.py). Time evolutions use the stated inverse angular frequency. In the later studies the meter reading is calibrated independently from the time generator. Grid points are deterministic. The hypotheses concern unitary models and assume the Born readout. Statistical rules below are alternative, individually specified experiments. Choose the test before collecting data. If running several for a single claim, divide the desired family error by the number of tests and recalculate the stated sample sizes. Include missing records in the worst direction. Calibration failures require a separate error allocation.
 
@@ -298,3 +298,13 @@ The standard bucket prediction uses one temporal integral. The imitation adds a 
 [Source c404659a](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c404659a707046d19620e94d9834f66b1450b3b2) · [Protocol 20d27ba2](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/20d27ba2c4ca821dfa555ea79dbfc9c429c0dba6) · [Prior work and test design](shutters-protocol.md) · [Program](shutters.py) · [Data](shutters-data.csv) · [Tests](shutters-tests.csv) · [Cuts](shutters-cuts.csv) · [Replay](README.md#replay)
 
 Next step at this checkpoint — Screen a quantitative lower bound on polarization movement in time for arbitrary monotone profile receivers that violate the dimming inequality.
+
+### [61B · How far must the polarization move?](motion.md)
+
+How much polarization change must a classical time history hide? The weak quantum score requires within-pulse polarization excursions on at least 0.1262% of draws in the pointwise monotone classical model. Spherical cap separation gives their minimum angles.
+
+Each failure requires the same Stokes path to visit two specified regions. No temporal response function needs fitting. This is a necessary condition on a hidden classical history. A dim interval can change direction rapidly at little energy cost.
+
+[Source 78b09035](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/78b09035f8b25dcd072f7a6ae38ce4d1d09920e9) · [Protocol e2f0b1a5](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e2f0b1a5b710d66ba0f2212bcfb28c98ed4acf24) · [Prior work and test design](motion-protocol.md) · [Program](motion.py) · [Data](motion-data.csv) · [Checks](motion-tests.csv) · [Replay](README.md#replay)
+
+Next step at this checkpoint — Screen whether a measured energy in unwanted temporal modes and a calibrated response to weak extra light can replace the per-pulse angular bound.

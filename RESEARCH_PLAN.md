@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 61B.** Screen a quantitative lower bound on polarization movement in time for arbitrary monotone profile receivers that violate the dimming inequality.
+**Current assignment — Note 61C.** Screen whether a measured energy in unwanted temporal modes and a calibrated response to weak extra light can replace the per-pulse angular bound.
 
 ## Current assessment
 
@@ -100,14 +100,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 61A |
+| Criterion | Assessment after 61B |
 |---|---|
-| Proof | [61A](LocalExchange/shutters.md) Any prescribed finite span of scalar shutters admits an exact classical imitation within the twelve-setting comparison. Equal division costs at most twice the span dimension in cuts per laboratory. |
-| Simplicity | The standard bucket prediction uses one temporal integral. The imitation adds a synchronized partition and three integrals without any gain in predictive reach. |
-| Measurable distinction | [Design](LocalExchange/shutters-protocol.md) and [simulations](LocalExchange/shutters-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [61B](LocalExchange/motion.md) The weak quantum score requires within-pulse polarization excursions on at least 0.1262% of draws in the pointwise monotone classical model. Spherical cap separation gives their minimum angles. |
+| Simplicity | Each failure requires the same Stokes path to visit two specified regions. No temporal response function needs fitting. |
+| Measurable distinction | [Design](LocalExchange/motion-protocol.md) and [simulations](LocalExchange/motion-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The construction allows polarization jumps and arbitrarily fine resolution. It has no universal exact partition for all measurable shutters.
+**Current limit.** This is a necessary condition on a hidden classical history. A dim interval can change direction rapidly at little energy cost.
 
 ## Progress
 
@@ -1027,8 +1027,9 @@
 | [60Y](LocalExchange/angles-filter.md) | Why can a dimmed field force clicks at other settings? | A single geometric comparison proves the three-rate inequality for arbitrary monotone scalar detectors and gives tight filter limits. Two million proposed pumps give 99.26% nominal power in the weak benchmark. |
 | [60Z](LocalExchange/profiles.md) | Does the three-rate test survive when the counter reads a time history? | The filter inequality survives changing polarization for convex sets of silent profiles. A detector that requires light in three intervals can match every uniform attenuation of the twelve-setting quantum table exactly. |
 | [61A](LocalExchange/shutters.md) | Can a finite library of temporal shutters certify that the receiver integrates each pulse? | Any prescribed finite span of scalar shutters admits an exact classical imitation within the twelve-setting comparison. Equal division costs at most twice the span dimension in cuts per laboratory. |
-| [61B](#from-a-wave-to-a-detector-record) | Screen a quantitative lower bound on polarization movement in time for arbitrary monotone profile receivers that violate the dimming inequality. | Next |
-| [61C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [61B](LocalExchange/motion.md) | How much polarization change must a classical time history hide? | The weak quantum score requires within-pulse polarization excursions on at least 0.1262% of draws in the pointwise monotone classical model. Spherical cap separation gives their minimum angles. |
+| [61C](#from-a-wave-to-a-detector-record) | Screen whether a measured energy in unwanted temporal modes and a calibrated response to weak extra light can replace the per-pulse angular bound. | Next |
+| [61D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4401,7 +4402,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 61A.** The standard bucket prediction uses one temporal integral. The imitation adds a synchronized partition and three integrals without any gain in predictive reach.
 
-**Next assignment, 61B.** Screen a quantitative lower bound on polarization movement in time for arbitrary monotone profile receivers that violate the dimming inequality.
+**Decision 865, 31 December 2026.** [61B](LocalExchange/motion.md) The weak quantum score requires within-pulse polarization excursions on at least 0.1262% of draws in the pointwise monotone classical model. Spherical cap separation gives their minimum angles. This is a necessary condition on a hidden classical history. A dim interval can change direction rapidly at little energy cost.
+
+**Simplicity check after 61B.** Each failure requires the same Stokes path to visit two specified regions. No temporal response function needs fitting.
+
+**Next assignment, 61C.** Screen whether a measured energy in unwanted temporal modes and a calibrated response to weak extra light can replace the per-pulse angular bound.
 
 ## Define what light could minimize
 
@@ -6334,6 +6339,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[60Z · A gate that remembers a dark instant](LocalExchange/profiles.md)** The filter inequality survives changing polarization for convex sets of silent profiles. A detector that requires light in three intervals can match every uniform attenuation of the twelve-setting quantum table exactly.
 
 **[61A · Why another shutter can fail](LocalExchange/shutters.md)** Any prescribed finite span of scalar shutters admits an exact classical imitation within the twelve-setting comparison. Equal division costs at most twice the span dimension in cuts per laboratory.
+
+**[61B · How far must the polarization move?](LocalExchange/motion.md)** The weak quantum score requires within-pulse polarization excursions on at least 0.1262% of draws in the pointwise monotone classical model. Spherical cap separation gives their minimum angles.
 
 ## Decide what survives
 
