@@ -2973,6 +2973,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Continuity at a join](OpticalStates/localblank.md) · Continuous stationary ergodic fluctuations satisfying two weak midpoint identities are jointly Gaussian. Different frequencies decouple, yet each may carry its own strength.
 
+## 670. One strength for every frequency
+
+[One strength for every frequency](OpticalStates/sheetstrength.md) · Disjoint temporal comparisons in an infinitesimal layer fix relative noise on a cycle. In continuous time one finite sharp average also excludes local derivative noise.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

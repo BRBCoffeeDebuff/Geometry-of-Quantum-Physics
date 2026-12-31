@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 56Q.** Screen whether locality in the other direction of the sheet forces a common action scale. Compare finite physical time lattices and a continuum with contact terms.
+**Current assignment — Note 56R.** Screen the ability of any reader of the random boundary alone to reproduce the full blank response to weak coherent displacements. Compare Wigner positivity and ordinary Gaussian detection.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 56P](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 56Q](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [How far can one source and three readers take us?](OpticalStates/what-one-source-tests.md) One three-way count and a two-path phase comparison test the input and the device under quantum assumptions. Their common geometry still needs a physical action scale. [Replay Notes 56E–56N](OpticalStates/README.md#replay).
 
@@ -70,14 +70,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 56P |
+| Criterion | Assessment after 56Q |
 |---|---|
-| Proof | [Derivation](OpticalStates/localblank-proof.md) and boundary of validity. |
-| Simplicity | A direct conditional moment argument removes the Markov and diffusion premises. It needs continuous paths and joint information beyond a single mode. |
-| Measurable distinction | [Tests](OpticalStates/localblank-check.md) and [results](OpticalStates/localblank-data.csv). |
+| Proof | [Derivation](OpticalStates/sheetstrength-proof.md) and boundary of validity. |
+| Simplicity | One fluctuation calibration now suffices for the symmetric current covariance. Continuity and conditional tests have replaced prior equal-law assumptions. |
+| Measurable distinction | [Tests](OpticalStates/sheetstrength-check.md) and [results](OpticalStates/sheetstrength-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A sampled rotation, jumps and a random overall strength defeat weaker assumptions. No quantum commutator or fixed action has been derived.
+**Current limit.** The overall strength, physical interpretation of auxiliary depth and individual outcomes remain unproved.
 
 ## Progress
 
@@ -882,8 +882,9 @@
 | [56N](OpticalStates/realbalance.md) | How much splitter imbalance can the source and transfer check tolerate? | The geometric mean of three measured fractions gives an exact imbalance factor. A mean-energy limit or one weak monitor controls the loss of confidence. |
 | [56O](OpticalStates/phasebridge.md) | Does the averaged minimum on every joined strip determine its noise? | Fixed-radius jumps can match every conditional mean on the common endpoints and all two-point covariances of the Gaussian strip. The midpoint rule selects the Poisson kernel among mixing phase processes. |
 | [56P](OpticalStates/localblank.md) | Can joint midpoint tests select a Gaussian without a prescribed diffusion? | Continuous stationary ergodic fluctuations satisfying two weak midpoint identities are jointly Gaussian. Different frequencies decouple, yet each may carry its own strength. |
-| [56Q](#from-a-wave-to-a-detector-record) | Does locality across the original time coordinate fix the relative strengths of different modes? | Next |
-| [56R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [56Q](OpticalStates/sheetstrength.md) | Can time locality tie the noise powers of all the wave modes together? | Disjoint temporal comparisons in an infinitesimal layer fix relative noise on a cycle. In continuous time one finite sharp average also excludes local derivative noise. |
+| [56R](#from-a-wave-to-a-detector-record) | Can an ordinary reading of the surface explain a dark, sensitive detector? | Next |
+| [56S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3781,7 +3782,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 56P.** A direct conditional moment argument removes the Markov and diffusion premises. It needs continuous paths and joint information beyond a single mode.
 
-**Next assignment, 56Q.** Screen whether locality in the other direction of the sheet forces a common action scale. Compare finite physical time lattices and a continuum with contact terms.
+**Seven hundred and fiftieth decision, 31 December 2026.** [56Q](OpticalStates/sheetstrength.md) recovers the minimum-action covariance up to one constant and exhibits the continuum contact ambiguity without a sharp gate.
+
+**Simplicity check after 56Q.** One fluctuation calibration now suffices for the symmetric current covariance. Continuity and conditional tests have replaced prior equal-law assumptions.
+
+**Next assignment, 56R.** Screen the ability of any reader of the random boundary alone to reproduce the full blank response to weak coherent displacements. Compare Wigner positivity and ordinary Gaussian detection.
 
 ## Define what light could minimize
 
@@ -5484,6 +5489,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[56O · One midpoint on a circle](OpticalStates/phasebridge.md)** Fixed-radius jumps can match every conditional mean on the common endpoints and all two-point covariances of the Gaussian strip. The midpoint rule selects the Poisson kernel among mixing phase processes.
 
 **[56P · Continuity at a join](OpticalStates/localblank.md)** Continuous stationary ergodic fluctuations satisfying two weak midpoint identities are jointly Gaussian. Different frequencies decouple, yet each may carry its own strength.
+
+**[56Q · One strength for every frequency](OpticalStates/sheetstrength.md)** Disjoint temporal comparisons in an infinitesimal layer fix relative noise on a cycle. In continuous time one finite sharp average also excludes local derivative noise.
 
 ## Decide what survives
 
