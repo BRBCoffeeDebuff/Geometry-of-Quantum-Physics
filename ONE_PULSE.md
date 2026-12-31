@@ -3169,6 +3169,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A gain after the file closes](OpticalStates/earlierrecord.md) · Literal rescaling would change an earlier variance from zero to 0.09. The normalized share works as a conditional probability with no change in the registered past.
 
+## 719. When a conditional wave forces whole readings
+
+[When a conditional wave forces whole readings](OpticalStates/wholepast.md) · A calibrated bounded receiver using the same rule on conditional shares must read zero or one. At 1% one-step discrepancy the sharp mean distance score at half input is 7.39%.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

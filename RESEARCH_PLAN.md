@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 58N.** Screen the converse for a noisy early receiver. Suppose it uses the same response law on the late-conditioned early share and the initial share. Does a single fixed informative future probe plus causal invariance force binary recordings, with what finite tolerance?
+**Current assignment — Note 58O.** Screen a physical substitute for conditional sufficiency. Compare two fresh calibrated probes of the late reserve with ordinary occupation monitoring. Bound visible fractional action from the joint table and test disturbance or shared noise as alternative causes of agreement.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 58M](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 58N](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What does a third port tell us about the Born rule?](OpticalStates/what-the-third-port-fixes.md) A second meter left undisturbed fixes the probabilities of a local gain probe under stated assumptions. Two ports alone miss a fourth-power alternative. [Replay Notes 58E–58L](OpticalStates/README.md#replay).
 
@@ -82,14 +82,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 58M |
+| Criterion | Assessment after 58N |
 |---|---|
-| Proof | [Derivation](OpticalStates/earlierrecord-proof.md) and boundary of validity. |
-| Simplicity | The posterior explains changing estimates without backwards transport. The joint occupation table needs no phase geometry once the responses are supplied. |
-| Measurable distinction | [Tests](OpticalStates/earlierrecord-check.md) and [results](OpticalStates/earlierrecord-data.csv). |
+| Proof | [Derivation](OpticalStates/wholepast-proof.md) and boundary of validity. |
+| Simplicity | A single future comparison over variable preparations forces the law only if the inferred share suffices to describe the earlier meter. |
+| Measurable distinction | [Tests](OpticalStates/wholepast-check.md) and [results](OpticalStates/wholepast-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** This excludes a literal rule for completed readings. It does not prohibit storing the pulse before adjusting it or explain why one event occurs.
+**Current limit.** The same conditional response is an additional premise. The proof supplies no physical action scale or trigger.
 
 ## Progress
 
@@ -943,8 +943,9 @@
 | [58K](OpticalStates/quietneighbor.md) | Can a second untouched meter determine the noise law? | With two occupied and two empty directions, preserving the neighbor's unconditional report frequencies forces affine gain probabilities and zero mean bias for an informative common rule. |
 | [58L](OpticalStates/faintport.md) | Does the same rule follow for one wave? | Three ports force the usual gain probabilities under an informative rule active at arbitrarily faint inputs. Two ports allow a fourth-power alternative. A threshold gives another exception. |
 | [58M](OpticalStates/earlierrecord.md) | Can normalized gain feedback physically rescale the past of a pulse? | Literal rescaling would change an earlier variance from zero to 0.09. The normalized share works as a conditional probability with no change in the registered past. |
-| [58N](#from-a-wave-to-a-detector-record) | Can causality and the conditional wave force a binary reading? | Next |
-| [58O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [58N](OpticalStates/wholepast.md) | Can causality and the conditional wave force a binary reading? | A calibrated bounded receiver using the same rule on conditional shares must read zero or one. At 1% one-step discrepancy the sharp mean distance score at half input is 7.39%. |
+| [58O](#from-a-wave-to-a-detector-record) | Can two late probes establish how much really remained? | Next |
+| [58P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4044,7 +4045,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 58M.** The posterior explains changing estimates without backwards transport. The joint occupation table needs no phase geometry once the responses are supplied.
 
-**Next assignment, 58N.** Screen the converse for a noisy early receiver. Suppose it uses the same response law on the late-conditioned early share and the initial share. Does a single fixed informative future probe plus causal invariance force binary recordings, with what finite tolerance?
+**Seven hundred and ninety-ninth decision, 31 December 2026.** [58N](OpticalStates/wholepast.md) proves binary recording from a conditional consistency premise and gives a sharp stability law by solving a sequential decision problem.
+
+**Simplicity check after 58N.** A single future comparison over variable preparations forces the law only if the inferred share suffices to describe the earlier meter.
+
+**Next assignment, 58O.** Screen a physical substitute for conditional sufficiency. Compare two fresh calibrated probes of the late reserve with ordinary occupation monitoring. Bound visible fractional action from the joint table and test disturbance or shared noise as alternative causes of agreement.
 
 ## Define what light could minimize
 
@@ -5845,6 +5850,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[58L · The third port matters](OpticalStates/faintport.md)** Three ports force the usual gain probabilities under an informative rule active at arbitrarily faint inputs. Two ports allow a fourth-power alternative. A threshold gives another exception.
 
 **[58M · A gain after the file closes](OpticalStates/earlierrecord.md)** Literal rescaling would change an earlier variance from zero to 0.09. The normalized share works as a conditional probability with no change in the registered past.
+
+**[58N · When a conditional wave forces whole readings](OpticalStates/wholepast.md)** A calibrated bounded receiver using the same rule on conditional shares must read zero or one. At 1% one-step discrepancy the sharp mean distance score at half input is 7.39%.
 
 ## Decide what survives
 
