@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 57O.** Screen whether the ideal trine forces a positive information excess for arbitrary classical records already reproducing all projective measurements. Distinguish one trine orientation from a family of rotations.
+**Current assignment — Note 57P.** Screen whether the optimal record for imperfect binary visibility can answer a trine at the same visibility. Determine whether a positive excess remains without ideal zeros.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 57N](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 57O](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Can we record a light pulse before choosing what to cancel?](OpticalStates/what-darkness-costs.md) Two late choices test a common classical record. A random interval fits every ideal cancellation and shows how its geometry differs from the wave’s. [Replay Notes 56Y–57G](OpticalStates/README.md#replay).
 
@@ -74,14 +74,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 57N |
+| Criterion | Assessment after 57O |
 |---|---|
-| Proof | [Derivation](OpticalStates/tworules-proof.md) and boundary of validity. |
-| Simplicity | The reader compares two or four labels. The stored direction remains continuous and the preparation law is imposed. |
-| Measurable distinction | [Tests](OpticalStates/tworules-check.md) and [results](OpticalStates/tworules-data.csv). |
+| Proof | [Derivation](OpticalStates/extrarecord-proof.md) and boundary of validity. |
+| Simplicity | Rotating the preparations over six disjoint patches connects a finite lamp score with average information. |
+| Measurable distinction | [Tests](OpticalStates/extrarecord-check.md) and [results](OpticalStates/extrarecord-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Full visibility fails above the trine threshold. A failure to fit a finite numerical library alone is inconclusive.
+**Current limit.** The lower bounds depend on the earlier stability theorem and exact binary behavior. They are not estimates of a physical memory size.
 
 ## Progress
 
@@ -910,8 +910,9 @@
 | [57L](OpticalStates/shadowmedian.md) | What visibility lets the cosine record serve every finite qubit analyzer? | A projected weighted median gives the exact score bound. The worst case needs at most four sites. The universal visibility lies between 81.65% and 86.60% and is 86.60% in the plane. |
 | [57M](OpticalStates/fourforces.md) | Is the triangle already the hardest measurement for one classical cosine record? | The globe serves every finite pure-input qubit analyzer up to visibility √3/2. The triangle rules out any larger universal value. A four-direction projection lemma closes the three-dimensional gap. |
 | [57N](OpticalStates/tworules.md) | Can a finite menu of simple decisions implement the universal visibility? | At visibility √3/2 a finite random mixture of great-circle decisions, choices between the highest two of four projections and fixed answers suffices. Up to 4m−3 branches serve m lamps. |
-| [57O](#from-a-wave-to-a-detector-record) | Is extra information required beyond the optimal binary recording? | Next |
-| [57P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [57O](OpticalStates/extrarecord.md) | Does a fixed trine cost more information than every binary analyzer? | Even one ideal trine forces a positive increase in the uniform-input information of any classical record already serving all ideal binary choices. The proved gap is small. |
+| [57P](#from-a-wave-to-a-detector-record) | What happens to the extra information when binary contrast is imperfect? | Next |
+| [57Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3907,7 +3908,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 57N.** The reader compares two or four labels. The stored direction remains continuous and the preparation law is imposed.
 
-**Next assignment, 57O.** Screen whether the ideal trine forces a positive information excess for arbitrary classical records already reproducing all projective measurements. Distinguish one trine orientation from a family of rotations.
+**Seven hundred and seventy-fourth decision, 31 December 2026.** [57O](OpticalStates/extrarecord.md) combines posterior stability with a randomized patch comparison to remove the assumption of a particular record law.
+
+**Simplicity check after 57O.** Rotating the preparations over six disjoint patches connects a finite lamp score with average information.
+
+**Next assignment, 57P.** Screen whether the optimal record for imperfect binary visibility can answer a trine at the same visibility. Determine whether a positive excess remains without ideal zeros.
 
 ## Define what light could minimize
 
@@ -5658,6 +5663,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[57M · The exact universal visibility](OpticalStates/fourforces.md)** The globe serves every finite pure-input qubit analyzer up to visibility √3/2. The triangle rules out any larger universal value. A four-direction projection lemma closes the three-dimensional gap.
 
 **[57N · Two recipes for every analyzer](OpticalStates/tworules.md)** At visibility √3/2 a finite random mixture of great-circle decisions, choices between the highest two of four projections and fixed answers suffices. Up to 4m−3 branches serve m lamps.
+
+**[57O · An information gap beyond binary tests](OpticalStates/extrarecord.md)** Even one ideal trine forces a positive increase in the uniform-input information of any classical record already serving all ideal binary choices. The proved gap is small.
 
 ## Decide what survives
 

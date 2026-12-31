@@ -3069,6 +3069,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Two recipes for every analyzer](OpticalStates/tworules.md) · At visibility √3/2 a finite random mixture of great-circle decisions, choices between the highest two of four projections and fixed answers suffices. Up to 4m−3 branches serve m lamps.
 
+## 694. An information gap beyond binary tests
+
+[An information gap beyond binary tests](OpticalStates/extrarecord.md) · Even one ideal trine forces a positive increase in the uniform-input information of any classical record already serving all ideal binary choices. The proved gap is small.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
