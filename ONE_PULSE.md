@@ -3293,6 +3293,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A normal waiting curve can conceal an energetic counter](OpticalStates/hiddenstart.md) · An autonomous meter with zero initial energy can approach exponential waiting and retain strong path timing. The missing cost appears as a growing excitation in the silent meter.
 
+## 750. Check what the silent detector is holding
+
+[Check what the silent detector is holding](OpticalStates/silentbudget.md) · A bound on excitation during silence and the early count probabilities can replace the initial rate estimate for an autonomous meter. Finite resolution leaves an explicit allowance for the first bin.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
