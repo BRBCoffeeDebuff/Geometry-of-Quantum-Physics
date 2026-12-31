@@ -2949,6 +2949,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Three readers and ten ways to divide the light](OpticalStates/threereaders.md) · A random complex direction and three independent copies of any count response give a sharp lower bound of one tenth mean squared error for every photon number except one.
 
+## 664. One lamp from continuous shares
+
+[One lamp from continuous shares](OpticalStates/continuousports.md) · The best common local rule on the uniform triangle lights above three sevenths. Even then the mean squared count error is one seventh.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
