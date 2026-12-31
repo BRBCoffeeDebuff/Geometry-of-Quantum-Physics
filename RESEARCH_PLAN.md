@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 64P.** Screen the noisy-label problem. Can a finite set of two-mode phase operations force the exact joint quantum visibility bound and the complete clock law without assuming quadratic responses or linear attenuation?
+**Current assignment — Note 64Q.** Screen the extension to many modes. Decide whether separating every pair with a short binary list of phase masks suffices, or whether higher-order responses can escape all these checks.
 
 ## Current assessment
 
@@ -126,14 +126,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 64O |
+| Criterion | Assessment after 64P |
 |---|---|
-| Proof | [64O](LocalExchange/beatlabel.md) Two phase alignments of one ideal delay remove every timing harmonic for sharp color labels if recombination preserves the tagged histograms. Separate time and energy lists miss a failure. |
-| Simplicity | One harmonic shrinks by at most a factor two while the available tagged intensity falls by four. No quadratic detector law is needed for this sharp-label result. |
-| Measurable distinction | [Design](LocalExchange/beatlabel-protocol.md) and [simulations](LocalExchange/beatlabel-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [64P](LocalExchange/fourphases.md) A one-pass detector can change its interference sensitivity with the input ratio. Repeating the same phase operation rules this out under exact balance for every input. |
+| Simplicity | Two alignments and two traversal counts replace an assumed attenuation law and a full family of measurement bases for this conditional result. |
+| Measurable distinction | [Design](LocalExchange/fourphases-protocol.md) and [simulations](LocalExchange/fourphases-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The paired balance and covariance are extra assumptions. A literal delay has additional phase variation across a finite band.
+**Current limit.** Continuity, blindness to common phase, the local mean law and exact balance on all amplitudes are premises. A finite test cannot establish those identities.
 
 ## Progress
 
@@ -1145,8 +1145,9 @@
 | [64M](LocalExchange/oneslope.md) | Can the same run estimate and check one action without prescribing its value? | One random switch tests variation in energy per angular frequency around an unknown common value. The ideal two-color simulation limits relative spread to 4.913%. |
 | [64N](LocalExchange/twobatches.md) | Can one meter disprove a common action without any switch? | If action differs by 30% in the proposed example, 28 launches at one meter suffice to rule out a constant under tight energy budgets. In the earlier simulation, summing two meters hid the same variation. |
 | [64O](LocalExchange/beatlabel.md) | What must one delay preserve for a color label to destroy a timing beat? | Two phase alignments of one ideal delay remove every timing harmonic for sharp color labels if recombination preserves the tagged histograms. Separate time and energy lists miss a failure. |
-| [64P](#from-a-wave-to-a-detector-record) | Screen the noisy-label problem. Can a finite set of two-mode phase operations force the exact joint quantum visibility bound and the complete clock law without assuming quadratic responses or linear attenuation? | Next |
-| [64Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [64P](LocalExchange/fourphases.md) | Can four mixer settings force a quadratic detector response? | A one-pass detector can change its interference sensitivity with the input ratio. Repeating the same phase operation rules this out under exact balance for every input. |
+| [64Q](#from-a-wave-to-a-detector-record) | Screen the extension to many modes. Decide whether separating every pair with a short binary list of phase masks suffices, or whether higher-order responses can escape all these checks. | Next |
+| [64R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4900,7 +4901,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 64O.** One harmonic shrinks by at most a factor two while the available tagged intensity falls by four. No quadratic detector law is needed for this sharp-label result.
 
-**Next assignment, 64P.** Screen the noisy-label problem. Can a finite set of two-mode phase operations force the exact joint quantum visibility bound and the complete clock law without assuming quadratic responses or linear attenuation?
+**Decision 957, 31 December 2026.** [64P](LocalExchange/fourphases.md) A one-pass detector can change its interference sensitivity with the input ratio. Repeating the same phase operation rules this out under exact balance for every input. Continuity, blindness to common phase, the local mean law and exact balance on all amplitudes are premises. A finite test cannot establish those identities.
+
+**Simplicity check after 64P.** Two alignments and two traversal counts replace an assumed attenuation law and a full family of measurement bases for this conditional result.
+
+**Next assignment, 64Q.** Screen the extension to many modes. Decide whether separating every pair with a short binary list of phase masks suffices, or whether higher-order responses can escape all these checks.
 
 ## Define what light could minimize
 
@@ -7017,6 +7022,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[64N · When one meter can rule out a common action](LocalExchange/twobatches.md)** If action differs by 30% in the proposed example, 28 launches at one meter suffice to rule out a constant under tight energy budgets. In the earlier simulation, summing two meters hid the same variation.
 
 **[64O · Can a perfect color label coexist with a timing beat?](LocalExchange/beatlabel.md)** Two phase alignments of one ideal delay remove every timing harmonic for sharp color labels if recombination preserves the tagged histograms. Separate time and energy lists miss a failure.
+
+**[64P · Four mixer settings force a quadratic mean on two modes](LocalExchange/fourphases.md)** A one-pass detector can change its interference sensitivity with the input ratio. Repeating the same phase operation rules this out under exact balance for every input.
 
 ## Decide what survives
 
