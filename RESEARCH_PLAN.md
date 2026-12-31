@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 64K.** Screen the simplest optical geometry for this comparison. Can one replace four meters by a single fixed analyzer with fewer outputs while retaining protection against bursts and memory?
+**Current assignment — Note 64L.** Screen a direct check of the amount and division of delivered energy behind finite stores. Can two measured imbalances bound both errors without assuming a fixed pulse energy or a discrete answer?
 
 ## Current assessment
 
@@ -124,14 +124,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 64J |
+| Criterion | Assessment after 64K |
 |---|---|
-| Proof | [64J](LocalExchange/pairroute.md) Two differences from four meters test continuous energy delivery with arbitrary pulses and finite storage. Discarding exceptional blocks produces a false positive. |
-| Simplicity | A random row measures fluctuations in the whole input. A random column measures one polarization component. Their comparison removes input moment calibration. |
-| Measurable distinction | [Design](LocalExchange/pairroute-protocol.md) and [simulations](LocalExchange/pairroute-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [64K](LocalExchange/twotilts.md) A two-angle test bounds the probability of an energy excursion by 4.45% for an adaptive continuous wave with limited stores. An ideal horizontal photon gives 32.71%. |
+| Simplicity | Two projections coincide at the best mean. Moving away permits fluctuations but incurs a calculable cost. This uses two meters and one random bit. |
+| Measurable distinction | [Design](LocalExchange/twotilts-protocol.md) and [simulations](LocalExchange/twotilts-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** We still need independent settings, calibrated optics, limited storage and bounded unaccounted flows. Whole particles or a powered readout can evade the test.
+**Current limit.** A specific preparation, honest energy readout and tight limits on uncounted power are required. Whole particles with ordinary stochastic routing agree here.
 
 ## Progress
 
@@ -1138,8 +1138,9 @@
 | [64H](LocalExchange/minpower.md) | How much energy must a continuous wave bring if meters can discard arbitrarily? | Even arbitrary loss in each port leaves a sharp minimum incident mean. At 85% capture the finite-band example requires at least 1.246 from a continuous-wave supply of mean 1.111. |
 | [64I](LocalExchange/sixaxes.md) | Can finite storage hide the imbalance of a continuous wave? | Half a unit in reserve defeats the two single-launch summaries. Three random polarization axes give a sequence test with finite storage under an input second-moment bound. |
 | [64J](LocalExchange/pairroute.md) | Can four meters test arbitrary bursts without calibrating the input? | Two differences from four meters test continuous energy delivery with arbitrary pulses and finite storage. Discarding exceptional blocks produces a false positive. |
-| [64K](#from-a-wave-to-a-detector-record) | Screen the simplest optical geometry for this comparison. Can one replace four meters by a single fixed analyzer with fewer outputs while retaining protection against bursts and memory? | Next |
-| [64L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [64K](LocalExchange/twotilts.md) | Can just two analyzer angles replace four meters? | A two-angle test bounds the probability of an energy excursion by 4.45% for an adaptive continuous wave with limited stores. An ideal horizontal photon gives 32.71%. |
+| [64L](#from-a-wave-to-a-detector-record) | Screen a direct check of the amount and division of delivered energy behind finite stores. Can two measured imbalances bound both errors without assuming a fixed pulse energy or a discrete answer? | Next |
+| [64M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4872,7 +4873,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 64J.** A random row measures fluctuations in the whole input. A random column measures one polarization component. Their comparison removes input moment calibration.
 
-**Next assignment, 64K.** Screen the simplest optical geometry for this comparison. Can one replace four meters by a single fixed analyzer with fewer outputs while retaining protection against bursts and memory?
+**Decision 952, 31 December 2026.** [64K](LocalExchange/twotilts.md) A two-angle test bounds the probability of an energy excursion by 4.45% for an adaptive continuous wave with limited stores. An ideal horizontal photon gives 32.71%. A specific preparation, honest energy readout and tight limits on uncounted power are required. Whole particles with ordinary stochastic routing agree here.
+
+**Simplicity check after 64K.** Two projections coincide at the best mean. Moving away permits fluctuations but incurs a calculable cost. This uses two meters and one random bit.
+
+**Next assignment, 64L.** Screen a direct check of the amount and division of delivered energy behind finite stores. Can two measured imbalances bound both errors without assuming a fixed pulse energy or a discrete answer?
 
 ## Define what light could minimize
 
@@ -6979,6 +6984,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[64I · What can two meters hide by saving energy?](LocalExchange/sixaxes.md)** Half a unit in reserve defeats the two single-launch summaries. Three random polarization axes give a sequence test with finite storage under an input second-moment bound.
 
 **[64J · Can four meters check the source as they measure it?](LocalExchange/pairroute.md)** Two differences from four meters test continuous energy delivery with arbitrary pulses and finite storage. Discarding exceptional blocks produces a false positive.
+
+**[64K · Two angles and one running total](LocalExchange/twotilts.md)** A two-angle test bounds the probability of an energy excursion by 4.45% for an adaptive continuous wave with limited stores. An ideal horizontal photon gives 32.71%.
 
 ## Decide what survives
 
