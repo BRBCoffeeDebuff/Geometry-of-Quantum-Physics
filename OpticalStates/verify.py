@@ -589,7 +589,8 @@ def main():
                        "twomoments.py", "twomoments_plot.py",
                        "oneturnmatrix.py", "oneturnmatrix_plot.py",
                        "twoturnmatrix.py", "twoturnmatrix_plot.py",
-                       "turntail.py", "turntail_plot.py"):
+                       "turntail.py", "turntail_plot.py",
+                       "onecalibration.py", "onecalibration_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

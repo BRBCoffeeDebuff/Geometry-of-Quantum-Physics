@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 57U.** Screen what could force whole counts from a finite occupied subspace. Remove the assumed fermion counting law. Test positive continuous receipts, fixed total, deterministic aligned preparations and consistency under regrouping detector modes. Determine what is needed for the determinant probabilities and for the physical unit.
+**Current assignment — Note 57V.** Screen whether unequal action amounts can coexist with exclusion and joint consistency. Treat two tagged inputs and two empty modes first. Derive the minimum collision probability when the amounts are resolvable. Identify which assumption an indistinguishable-sector exception would need.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 57T](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 57U](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [How far can one classical globe explain a qubit?](OpticalStates/what-the-globe-keeps.md) A point on a globe answers every binary question. Three lamps set the sharp contrast limit for arbitrary finite analyzers. [Replay Notes 57H–57P](OpticalStates/README.md#replay).
 
@@ -76,14 +76,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 57T |
+| Criterion | Assessment after 57U |
 |---|---|
-| Proof | [Derivation](OpticalStates/turntail-proof.md) and boundary of validity. |
-| Simplicity | Two uses of harmonic filling bound a measured probability without fitting a pulse. The finite time mesh can miss both costs. |
-| Measurable distinction | [Tests](OpticalStates/turntail-check.md) and [results](OpticalStates/turntail-data.csv). |
+| Proof | [Derivation](OpticalStates/onecalibration-proof.md) and boundary of validity. |
+| Simplicity | Two uses of ordinary Gleason and conditioning replace a full counting postulate. The calibrated full subspace and all-basis access are substantial premises. |
+| Measurable distinction | [Tests](OpticalStates/onecalibration-check.md) and [results](OpticalStates/onecalibration-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The filled sea and integer detection rule are still inputs. Control of unresolved harmonics is essential.
+**Current limit.** Actual whole counts, the common physical scale and the status of light remain open. Without the extra calibration continuous powers work.
 
 ## Progress
 
@@ -918,8 +918,9 @@
 | [57R](OpticalStates/oneturnmatrix.md) | What does one turn of a mixing surface actually quantize? | One turn at minimum harmonic cost gives a single output direction. Every signed channel weight is close to those of one direction with a sharp total error bound. A 70/30 split is still simultaneous for the continuous meter. |
 | [57S](OpticalStates/twoturnmatrix.md) | What clock readings determine the two-particle interference? | Minimal cost, energy and the mean in every channel basis miss a .32 split-rate difference. A second integral of phase speed gives a three-basis identity for clean two-particle drives. |
 | [57T](OpticalStates/turntail.md) | Does a small excess cost rescue the clock formula? | Two drives can agree in clock energy, total squared phase speed and every mean while their split probabilities stay apart as the extra cost vanishes. Harmonic costs of the mixer and transformed analyzer give a stable interval. |
-| [57U](#from-a-wave-to-a-detector-record) | Can consistency of local receipts supply a counting law? | Next |
-| [57V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [57U](OpticalStates/onecalibration.md) | Can one calibration force every occupation law? | For at least four modes, positive conserved receipts, deterministic full and empty directions and joint consistency force a common variance coefficient. One unsplit mixed output then fixes all the projection determinant probabilities. Three modes can fail. |
+| [57V](#from-a-wave-to-a-detector-record) | Can two distinguishable amounts avoid sharing a detector? | Next |
+| [57W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3940,7 +3941,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 57T.** Two uses of harmonic filling bound a measured probability without fitting a pulse. The finite time mesh can miss both costs.
 
-**Next assignment, 57U.** Screen what could force whole counts from a finite occupied subspace. Remove the assumed fermion counting law. Test positive continuous receipts, fixed total, deterministic aligned preparations and consistency under regrouping detector modes. Determine what is needed for the determinant probabilities and for the physical unit.
+**Seven hundred and eightieth decision, 31 December 2026.** [57U](OpticalStates/onecalibration.md) derives occupation probabilities from consistent receipt distributions after a single mixed-ray calibration and gives a three-mode fractional counterexample.
+
+**Simplicity check after 57U.** Two uses of ordinary Gleason and conditioning replace a full counting postulate. The calibrated full subspace and all-basis access are substantial premises.
+
+**Next assignment, 57V.** Screen whether unequal action amounts can coexist with exclusion and joint consistency. Treat two tagged inputs and two empty modes first. Derive the minimum collision probability when the amounts are resolvable. Identify which assumption an indistinguishable-sector exception would need.
 
 ## Define what light could minimize
 
@@ -5703,6 +5708,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[57S · Two turns, two clocks](OpticalStates/twoturnmatrix.md)** Minimal cost, energy and the mean in every channel basis miss a .32 split-rate difference. A second integral of phase speed gives a three-basis identity for clean two-particle drives.
 
 **[57T · A small fast ripple](OpticalStates/turntail.md)** Two drives can agree in clock energy, total squared phase speed and every mean while their split probabilities stay apart as the extra cost vanishes. Harmonic costs of the mixer and transformed analyzer give a stable interval.
+
+**[57U · One unsplit calibration](OpticalStates/onecalibration.md)** For at least four modes, positive conserved receipts, deterministic full and empty directions and joint consistency force a common variance coefficient. One unsplit mixed output then fixes all the projection determinant probabilities. Three modes can fail.
 
 ## Decide what survives
 

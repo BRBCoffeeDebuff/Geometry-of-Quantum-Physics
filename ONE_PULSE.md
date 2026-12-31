@@ -3093,6 +3093,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A small fast ripple](OpticalStates/turntail.md) · Two drives can agree in clock energy, total squared phase speed and every mean while their split probabilities stay apart as the extra cost vanishes. Harmonic costs of the mixer and transformed analyzer give a stable interval.
 
+## 700. One unsplit calibration
+
+[One unsplit calibration](OpticalStates/onecalibration.md) · For at least four modes, positive conserved receipts, deterministic full and empty directions and joint consistency force a common variance coefficient. One unsplit mixed output then fixes all the projection determinant probabilities. Three modes can fail.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
