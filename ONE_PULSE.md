@@ -3245,6 +3245,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One meter across overlapping groups](OpticalStates/overlapcost.md) · A common random order proves the exact minimum worst cost for any finite path count. Short lists attain it and beat occasional full revelation whenever more than two paths partly decohere.
 
+## 738. Choose an arm from the report
+
+[Choose an arm from the report](OpticalStates/unusedport.md) · A fixed spectator gives one sixth for both three-path meters. Choosing it from the report gives zero versus one quarter and sharply bounds the saving on aligned waves.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
