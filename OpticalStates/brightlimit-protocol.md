@@ -8,9 +8,13 @@ Use the [56Y experiment](allthresholds-proof.md) on one pair of preparations. Ho
 
 ## Prior work and access
 
-* [56Y's screen](allthresholds-protocol.md) covers Gaussian rearrangement, entropy control and exact comparison of ordered outputs. [56W](manymarks-proof.md) supplies an exact random writer for unlimited counts without feedback and [56U](counttail-proof.md) gives the normal quantile asymptotic for a fixed Poisson mean. [Harremoës, §8, Theorem 8](https://arxiv.org/pdf/1601.05179#page=24) ([Kybernetika](https://doi.org/10.14736/kyb-2016-6-0943)) relates Poisson tails to standard normal quantiles via signed likelihood. These estimates are prior work.
+* [56Y's screen](allthresholds-protocol.md) covers Gaussian rearrangement, entropy control and exact comparison of ordered outputs. [56W](manymarks-proof.md) supplies an exact random writer for unlimited counts without feedback and [56U](counttail-proof.md) gives the normal quantile asymptotic for a fixed Poisson mean. [Harremoës, §8, Corollary 3 Eq. 8](https://arxiv.org/pdf/1601.05179#page=25) ([Kybernetika](https://doi.org/10.14736/kyb-2016-6-0943)) relates Poisson tails to standard normal quantiles via signed likelihood. These estimates are prior work.
 * [On reverse hypercontractivity, Theorem 1.14](https://arxiv.org/pdf/1108.1210#page=5) concerns Markov mixing and two-set probabilities. [Second-order converses, Theorem 2.4](https://arxiv.org/pdf/1812.10129#page=19) considers a different hypothesis test with product samples. [Tsang, Prop. 3](https://arxiv.org/pdf/2103.08532#page=3) ([Quantum](https://doi.org/10.22331/q-2021-08-19-527)) treats a Poisson relative entropy. [One-bit quanta image sensor, Theorem 4](https://arxiv.org/pdf/2208.10350#page=10) considers saturation in an imaging setting. These comparisons do not by themselves determine the cost of exact synthesis after a fixed unobserved noise increment.
 * Search included reverse concentration, high-power signaling, censored counts, shot noise, control, detector saturation and optical imaging. Public references and selected citations only. No priority claim.
+
+## Further screen on precision
+
+[Ray and Schmidt-Hieber](https://arxiv.org/pdf/1608.01824#page=52) discuss approximate comparison with total variation and [one-bit sensor noise](https://arxiv.org/abs/2203.06086) concerns the measurement context. Indexed matches. Here the blank remains exact while the second input can incur an absolute probability error.
 
 ## Tests fixed here
 
@@ -35,4 +39,6 @@ Compare finite upper and lower bounds to [56Y's independently optimized values](
 14 site:arxiv.org exact inequalities Poisson tails normal signed log likelihood Harremoes Tusnady inequality Poisson Gaussian quantile upper lower bounds
 15 site:arxiv.org Poisson upper tail Chernoff bound tight Canonne simple tail bound Poisson distribution
 16 site:arxiv.org Poisson detector censoring saturation maximum number photons quantization QIS high photon limit noise
+17 site:arxiv.org Blackwell comparison approximate deficiency total variation simulation postprocessing binary statistical experiment randomization criterion Le Cam
+18 site:arxiv.org detection censoring very high brightness binary photon noise no observed zeros probability confidence limit quanta image sensors saturation Poisson
 ~~~
