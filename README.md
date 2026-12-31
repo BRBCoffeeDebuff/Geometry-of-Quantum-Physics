@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Two directions chosen to measure one fraction](LocalExchange/skydraw.md) A weighted distribution of illumination pairs makes one bright rate measure the fraction of response captured by a fixed linear map of the three electric components. The 5,000-launch design meets both statistical targets. [Limits and next step](LocalExchange/README.md#research-record)
 
+[What one lamp must remember about the sky](LocalExchange/one-lamp-and-the-sky.md) The twist of circular light forces some orthogonal internal responses in a receiver with no blind direction. One interference rate measures how much a fixed linear coupling explains. [Studies and replay](LocalExchange/README.md).
+
 [How much does a frequency carry?](LocalExchange/how-much-a-frequency-carries.md) If one high note has two possible charge levels and each low note has two, a pair of independent lows has at least three totals. This mismatch limits interference. [Studies and replay](LocalExchange/README.md).
 
 [What eight pulses tell us about a hidden record](LocalExchange/what-the-pulses-can-tell.md) With 0.15% negative interference checks, a reader outside all eight pulses can guess all four middle routes at most 9.236% of the time. The same record can sit at different energies. [Studies and replay](LocalExchange/README.md).

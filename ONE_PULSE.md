@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[What one lamp must remember about the sky](LocalExchange/one-lamp-and-the-sky.md) The twist of circular light forces some orthogonal internal responses in a receiver with no blind direction. One interference rate measures how much a fixed linear coupling explains. [Studies and replay](LocalExchange/README.md).
+
 [How much does a frequency carry?](LocalExchange/how-much-a-frequency-carries.md) If one high note has two possible charge levels and each low note has two, a pair of independent lows has at least three totals. This mismatch limits interference. [Studies and replay](LocalExchange/README.md).
 
 [What eight pulses tell us about a hidden record](LocalExchange/what-the-pulses-can-tell.md) With 0.15% negative interference checks, a reader outside all eight pulses can guess all four middle routes at most 9.236% of the time. The same record can sit at different energies. [Studies and replay](LocalExchange/README.md).

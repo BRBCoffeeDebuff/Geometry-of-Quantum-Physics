@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · How much does a frequency carry?](how-much-a-frequency-carries.md)**
+**[New guide · What one lamp must remember about the sky](one-lamp-and-the-sky.md)**
+
+Notes 69M–69U ask what a boundary must retain and what the twist of light forces a receiver to do. [Boundary](boundarykicks.md) · [Two copies](twinkick.md) · [Two axes](crossedpairs.md) · [Late pairing](latepair.md) · [Helicity](skyturn.md) · [Blind spots](skyport.md) · [Least peak](slowbend.md) · [Right angle](rightsign.md) · [Weighted pairs](skydraw.md)
+
+**[Previous guide · How much does a frequency carry?](how-much-a-frequency-carries.md)**
 
 Notes 69E–69L follow the source of a record and test whether a frequency fixes a conserved amount. [Supply](supplyphase.md) · [Relative signs](relativebits.md) · [Half a bit](halftrain.md) · [Reference](commonclock.md) · [Octave](octavesign.md) · [Exchange](octaveswap.md) · [Hidden charge](hiddenbill.md) · [Finite levels](finiteoctave.md)
 
@@ -135,6 +139,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 69V** · Screen whether the same projection test survives partial loss of coherence to an inaccessible environment. Separate the receiver response from which-path information and seek a measurement using only visible records.
 
 ## Replay
+
+**31 December 2026 check through 69U.** From the [69L guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/fa7d7e676b499c8842919bc47f1e8c3ce8a779b4) through [69U](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/90cbb3ec397e53d492534640ea82f857cab06aa8), an isolated replay of the nine new programs together reproduced 44 tables and nine figures byte for byte. Together with previous passes this covers 923 tables and 255 figures. The [guide](one-lamp-and-the-sky.md) separates phase, mechanical transfer and the receiver response.
 
 **31 December 2026 check through 69L.** From the [69D guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5829568c3dce5f94c21282ca625cf407d78911b9) through [69L](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3760a42a7a7d425dd8ead90d45802de0289a67e7), an isolated replay of the eight new programs together reproduced 34 tables and eight figures byte for byte. Together with previous passes this covers 879 tables and 246 figures. The [guide](how-much-a-frequency-carries.md) separates phase, charge and the number of available states.
 

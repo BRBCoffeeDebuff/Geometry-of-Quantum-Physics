@@ -38,7 +38,7 @@ Now drop covariance. Regard $f:R\mapsto v(R)$ as a unit vector in the space of s
 
 Use the polynomial model of spin j, the symmetric power of $2j$ two-component factors. Index 1 has $j+1$ up and $j-1$ down. At $\pi/2$ the two factors rotate into $(1+t)/\sqrt2$ and $(t-1)/\sqrt2$ in a polynomial coordinate t. The diagonal coefficient uses the same basis normalization on both sides, hence
 $$
-d^j_{11}(\pi/2)=2^{-j}[t^{j-1}](t^2-1)^{j-1}(1+t)^2.
+d^j_{11}(\pi/2)=2^{-j}[t^{j-1}]\, (t^2-1)^{j-1}(1+t)^2.
 $$
 For $B_k={2k\choose k}/4^k$ this is $(-1)^k B_k$ for $j=2k$ and $(-1)^k B_k/(2k+2)$ for $j=2k+1$. Since $B_{k+1}/B_k=(2k+1)/(2k+2)$, the largest entry is $1/2$ at $j=1$ and the largest outside it is $3/8$ at $j=4$. Consequently
 

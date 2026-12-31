@@ -10,19 +10,22 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 69L | What would advance the explanation |
+| Link in the argument | What survived through 69U | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
 | Wave and probabilities | [A shortest turn on all meridians](LocalExchange/meridians.md) forces ordinary or conjugate wave components. [Six pair transmissions](LocalExchange/twoloops.md) can fix the interference from two loops. | Derive the physical preparation and undisturbed transport. [Weak returns](LocalExchange/smallreturns.md) test imperfect angles but require calibrated illumination. |
-| Clock and energy | [One frequency can hide several conserved amounts](LocalExchange/hiddenbill.md). A [finite number of levels](LocalExchange/finiteoctave.md) at one frequency plus perfect independent division and addition at all frequencies forces a nonnegative charge to be proportional to frequency. | Justify the physical level count and the independent factors. Identify the generator of time and derive the action scale. |
+| Clock and energy | [Resolving charge rotations on a boundary](LocalExchange/boundarykicks.md) can supply a spectral count. [Two different axes](LocalExchange/crossedpairs.md) give another conditional route to one momentum per wave vector. | Establish which quantity generates translation. Control recoil and [shared fluctuations](LocalExchange/latepair.md). Derive the universal action scale. |
+| Angular response | [The twist of circular light](LocalExchange/skyturn.md) excludes one amplitude with no blind direction. [Minimum peak change](LocalExchange/slowbend.md) recovers the ordinary angular law and [one interference rate](LocalExchange/skydraw.md) tests it. | Explain which physical interactions realize the response. Separate hidden records from a loss of interference. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 69L.** Keep the [quarter-turn](LocalExchange/halftrain.md) explaining the half-bit limit on reading a long train and the [count of distinct totals](LocalExchange/finiteoctave.md). An independent bound on the high spectrum can replace a scale calibration. Whether a physical boundary supplies that bound is open.
+**Decision after 69U.** Keep the [two-axis argument](LocalExchange/crossedpairs.md) for conditional proportionality and the [weighted pair test](LocalExchange/skydraw.md) for angular response. Topological twist survives amplitude rescaling, so it cannot determine the amount transferred. Minimizing average squared change fails even for the angular law.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[What one lamp must remember about the sky](LocalExchange/one-lamp-and-the-sky.md) The twist of circular light forces some orthogonal internal responses in a receiver with no blind direction. One interference rate measures how much a fixed linear coupling explains. [Studies and replay](LocalExchange/README.md).
 
 [How much does a frequency carry?](LocalExchange/how-much-a-frequency-carries.md) If one high note has two possible charge levels and each low note has two, a pair of independent lows has at least three totals. This mismatch limits interference. [Studies and replay](LocalExchange/README.md).
 
@@ -1449,6 +1452,7 @@ This is the project's “time space” hypothesis. Its strongest form says the g
 | **What can a repeated reading prove?** | [68O–68V](LocalExchange/what-a-second-reading-writes.md) use the unused beam, visit order and interference to test projection and fresh storage. | The two-use result assumes the same operation on fresh private systems. Reusing a common earlier record changes the prediction. |
 | **What does a pulse train tell us?** | [68W–69D](LocalExchange/what-the-pulses-can-tell.md) constrain the memory behind repeated uses and how much a private reader can learn. | The emitter identification needs an exact sign and a fixed operation. Energy estimates use a calibrated meter and external drive. |
 | **How much does a frequency carry?** | [69E–69L](LocalExchange/how-much-a-frequency-carries.md) connect the information available from a common supply to tests of a fixed charge per frequency. | Extra levels can preserve all visible circuits. A count of detector outcomes cannot exclude them. |
+| **Can one lamp respond everywhere?** | [69M–69U](LocalExchange/one-lamp-and-the-sky.md) separate what momentum conservation, helicity topology and measured response imply. | The complete response may be inaccessible. No action unit follows from the phase twist. |
 | **Possible common explanation** | The same rule for composing adjacent regions predicts a phase, a causal response, a probability and a unit of action. | Write the map in both directions, identify what gets discarded, and exhibit a held-out test. Count all assumptions about the Hilbert space, probability, calibration, state, boundary clock, geometry and constants. Retire any claimed derivation that puts the answer into the encoding. |
 
 **Update after 44Z.** A prescribed waveform on a boundary and a table of chances require different data. [Minimizing the surface cost directly on the chances](OpticalStates/freerim.md) fails at 60°. Conversely, the [comb reconstruction](OpticalStates/teeth-proof.md) can determine every power while losing phase and timing information. Preserve a phase-sensitive comparison in any proposed physical encoding. [Distance and delay](OpticalStates/distance-and-delay.md) gives the worked examples.
