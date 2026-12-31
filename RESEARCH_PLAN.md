@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 61V.** Screen whether a small boundary or a limited number of couplings actually bounds the number of states behind a mark. Test a single contact reused over time and keep the full residual output.
+**Current assignment — Note 61W.** Screen the exact cost of forcing a uniform success probability through a small accepting sector. Determine what equality requires of the mixed preparation and whether minimizing both size and crossing cost now fixes a receipt.
 
 ## Current assessment
 
@@ -108,14 +108,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 61U |
+| Criterion | Assessment after 61V |
 |---|---|
-| Proof | [61U](LocalExchange/capacity.md) With a constant conditional mean and at most k physical accepting directions, different payments require N²p ≤ (k−1)² + 1. The coefficient is attained at every k ≥ 2 for suitable input sizes. Both fixed and fluctuating models can have minimum size. |
-| Simplicity | Two projections and the shared ready probabilities reduce the hidden-state question to the lengths of two intervals. |
-| Measurable distinction | [Design](LocalExchange/capacity-protocol.md) and [simulations](LocalExchange/capacity-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [61V](LocalExchange/one-link.md) An integrated sum of coupling strengths must cover the sum of transfer angles. A mixed ready state cannot attain the unrestricted minimum at positive success. One fixed link can nevertheless transfer every mode at the minimum and leave the energy payment ambiguous. |
+| Simplicity | A known mirror chain separates the number of links from the number of states in a receiver. |
+| Measurable distinction | [Design](LocalExchange/one-link-protocol.md) and [simulations](LocalExchange/one-link-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A physical upper dimension, an efficiency floor on all inputs and an energy readout remain necessary for this inference. No universal action follows.
+**Current limit.** The crossing cost leaves motion inside each side free. The sharp receipt can resolve directions outside the coherent image.
 
 ## Progress
 
@@ -1055,8 +1055,9 @@
 | [61S](LocalExchange/smallest.md) | Does the smallest absorbing sector fix the payment on each success? | At one success in eight, two minimum-size, energy-conserving receivers agree on all input means and wave overlaps. One pays two units and one pays one or three. Above that rate, with four inputs and two accepted directions, exact flatness and a common mean force a fixed payment. |
 | [61T](LocalExchange/range.md) | Can a nearly constant mean hide widely separated payments? | Above one success in eight on four modes, a two-direction receiver cannot conceal an arbitrarily large energy gap in nearly equal means. A common mixed preparation gives a sharp bound for even input dimension. |
 | [61U](LocalExchange/capacity.md) | At what success rate would a finite receiver have to pay one amount? | With a constant conditional mean and at most k physical accepting directions, different payments require N²p ≤ (k−1)² + 1. The coefficient is attained at every k ≥ 2 for suitable input sizes. Both fixed and fluctuating models can have minimum size. |
-| [61V](#from-a-wave-to-a-detector-record) | Screen whether a small boundary or a limited number of couplings actually bounds the number of states behind a mark. Test a single contact reused over time and keep the full residual output. | Next |
-| [61W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [61V](LocalExchange/one-link.md) | Does one boundary link limit the number of states behind a detector mark? | An integrated sum of coupling strengths must cover the sum of transfer angles. A mixed ready state cannot attain the unrestricted minimum at positive success. One fixed link can nevertheless transfer every mode at the minimum and leave the energy payment ambiguous. |
+| [61W](#from-a-wave-to-a-detector-record) | Screen the exact cost of forcing a uniform success probability through a small accepting sector. Determine what equality requires of the mixed preparation and whether minimizing both size and crossing cost now fixes a receipt. | Next |
+| [61X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4513,7 +4514,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 61U.** Two projections and the shared ready probabilities reduce the hidden-state question to the lengths of two intervals.
 
-**Next assignment, 61V.** Screen whether a small boundary or a limited number of couplings actually bounds the number of states behind a mark. Test a single contact reused over time and keep the full residual output.
+**Decision 885, 31 December 2026.** [61V](LocalExchange/one-link.md) An integrated sum of coupling strengths must cover the sum of transfer angles. A mixed ready state cannot attain the unrestricted minimum at positive success. One fixed link can nevertheless transfer every mode at the minimum and leave the energy payment ambiguous. The crossing cost leaves motion inside each side free. The sharp receipt can resolve directions outside the coherent image.
+
+**Simplicity check after 61V.** A known mirror chain separates the number of links from the number of states in a receiver.
+
+**Next assignment, 61W.** Screen the exact cost of forcing a uniform success probability through a small accepting sector. Determine what equality requires of the mixed preparation and whether minimizing both size and crossing cost now fixes a receipt.
 
 ## Define what light could minimize
 
@@ -6486,6 +6491,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[61T · A bound on hidden payment differences](LocalExchange/range.md)** Above one success in eight on four modes, a two-direction receiver cannot conceal an arbitrarily large energy gap in nearly equal means. A common mixed preparation gives a sharp bound for even input dimension.
 
 **[61U · A ceiling on success with hidden energy fluctuations](LocalExchange/capacity.md)** With a constant conditional mean and at most k physical accepting directions, different payments require N²p ≤ (k−1)² + 1. The coefficient is attained at every k ≥ 2 for suitable input sizes. Both fixed and fluctuating models can have minimum size.
+
+**[61V · One link can carry many waves](LocalExchange/one-link.md)** An integrated sum of coupling strengths must cover the sum of transfer angles. A mixed ready state cannot attain the unrestricted minimum at positive success. One fixed link can nevertheless transfer every mode at the minimum and leave the energy payment ambiguous.
 
 ## Decide what survives
 

@@ -18,9 +18,9 @@ Notes 60A–60G start from an empty receiver and a calibrated maximum step. Note
 
 **[Short guide · Does the quickest wave always pay the same amount?](what-a-contact-fixes.md)**
 
-[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md) · [60X](filters.md) · [60Y](angles-filter.md) · [60Z](profiles.md) · [61A](shutters.md) · [61B](motion.md) · [61C](leakage.md) · [61D](ordering.md) · [61E](open.md) · [61F](exceptions.md) · [61G](delayed.md) · [61H](memory.md) · [61I](remaining.md) · [61J](coherent.md) · [61K](purity.md) · [61L](two-windows.md) · [61M](budget.md) · [61N](volume.md) · [61O](dark-train.md) · [61P](after-click.md) · [61Q](mixed-ready.md) · [61R](nine-waves.md) · [61S](smallest.md) · [61T](range.md) · [61U](capacity.md)
+[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md) · [60X](filters.md) · [60Y](angles-filter.md) · [60Z](profiles.md) · [61A](shutters.md) · [61B](motion.md) · [61C](leakage.md) · [61D](ordering.md) · [61E](open.md) · [61F](exceptions.md) · [61G](delayed.md) · [61H](memory.md) · [61I](remaining.md) · [61J](coherent.md) · [61K](purity.md) · [61L](two-windows.md) · [61M](budget.md) · [61N](volume.md) · [61O](dark-train.md) · [61P](after-click.md) · [61Q](mixed-ready.md) · [61R](nine-waves.md) · [61S](smallest.md) · [61T](range.md) · [61U](capacity.md) · [61V](one-link.md)
 
-**Next assignment 61V** · Screen whether a small boundary or a limited number of couplings actually bounds the number of states behind a mark. Test a single contact reused over time and keep the full residual output.
+**Next assignment 61W** · Screen the exact cost of forcing a uniform success probability through a small accepting sector. Determine what equality requires of the mixed preparation and whether minimizing both size and crossing cost now fixes a receipt.
 
 ## Replay
 
@@ -31,7 +31,7 @@ python3 -m pip install -r LocalExchange/requirements.txt
 python3 -B LocalExchange/verify.py
 ~~~
 
-The [checker](verify.py) copies the programs into temporary storage and compares 112 tables and 47 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
+The [checker](verify.py) copies the programs into temporary storage and compares 116 tables and 48 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
 
 Each note gives its own design and prior search, code, data, controls, tolerances and decision. Scripts share output conventions in [common.py](common.py). For 61F, run [61E](open.py) first to generate the [exact inputs](open-cells.csv) for [61F](exceptions.py). The checker does this automatically. Time evolutions use the stated inverse angular frequency. In the later studies the meter reading is calibrated independently from the time generator. Grid points are deterministic. The hypotheses concern unitary models and assume the Born readout. Statistical rules below are alternative, individually specified experiments. Choose the test before collecting data. If running several for a single claim, divide the desired family error by the number of tests and recalculate the stated sample sizes. Include missing records in the worst direction. Calibration failures require a separate error allocation.
 
@@ -506,3 +506,13 @@ Two projections and the shared ready probabilities reduce the hidden-state quest
 [Source 4afda508](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4afda5087b9e2f253052ae3ce01b38cb7f117125) · [Protocol ab1cf7f1](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ab1cf7f1a3a2f642538d49b6a442b2a1afb51781) · [Prior work and test design](capacity-protocol.md) · [Program](capacity.py) · [Data](capacity-data.csv) · [Allocation checks](capacity-tests.csv) · [Controls](capacity-controls.csv) · [Replay](README.md#replay)
 
 Next step at this checkpoint — Screen whether a small boundary or a limited number of couplings actually bounds the number of states behind a mark. Test a single contact reused over time and keep the full residual output.
+
+### [61V · One link can carry many waves](one-link.md)
+
+Does one boundary link limit the number of states behind a detector mark? An integrated sum of coupling strengths must cover the sum of transfer angles. A mixed ready state cannot attain the unrestricted minimum at positive success. One fixed link can nevertheless transfer every mode at the minimum and leave the energy payment ambiguous.
+
+A known mirror chain separates the number of links from the number of states in a receiver. The crossing cost leaves motion inside each side free. The sharp receipt can resolve directions outside the coherent image.
+
+[Source ad17a529](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ad17a529466cbfdbec3d3f96947d83cc918c0bcb) · [Protocol fb1ad71b](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/fb1ad71bd764c2c71597d620bc92d42f86963afb) · [Prior work and test design](one-link-protocol.md) · [Program](one-link.py) · [Data](one-link-data.csv) · [Checks](one-link-tests.csv) · [Mixed cases](one-link-mixed.csv) · [Integration](one-link-steps.csv) · [Replay](README.md#replay)
+
+Next step at this checkpoint — Screen the exact cost of forcing a uniform success probability through a small accepting sector. Determine what equality requires of the mixed preparation and whether minimizing both size and crossing cost now fixes a receipt.
