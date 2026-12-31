@@ -12,9 +12,9 @@ Notes 60A–60G start from an empty receiver and a calibrated maximum step. Note
 
 **[Short guide · Does the quickest wave always pay the same amount?](what-a-contact-fixes.md)**
 
-[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md) · [60X](filters.md) · [60Y](angles-filter.md) · [60Z](profiles.md) · [61A](shutters.md) · [61B](motion.md) · [61C](leakage.md) · [61D](ordering.md) · [61E](open.md)
+[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md) · [60X](filters.md) · [60Y](angles-filter.md) · [60Z](profiles.md) · [61A](shutters.md) · [61B](motion.md) · [61C](leakage.md) · [61D](ordering.md) · [61E](open.md) · [61F](exceptions.md)
 
-**Next assignment 61F** · Screen whether the observed table fixes the smallest fraction of hidden responses that must break optical order. Seek an analytic criterion for when the six-term comparison suffices.
+**Next assignment 61G** · Screen how the distance between light histories and a relative delay affect the no-enhancement premise. Quantify which timing calibrations could protect the optical test.
 
 ## Replay
 
@@ -25,7 +25,7 @@ python3 -m pip install -r LocalExchange/requirements.txt
 python3 -B LocalExchange/verify.py
 ~~~
 
-The [checker](verify.py) copies the programs into temporary storage and compares 68 tables and 31 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
+The [checker](verify.py) copies the programs into temporary storage and compares 71 tables and 32 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
 
 Each note gives its own design and prior search, code, data, controls, tolerances and decision. The scripts share only the output conventions in [common.py](common.py). Time evolutions use the stated inverse angular frequency. In the later studies the meter reading is calibrated independently from the time generator. Grid points are deterministic. The hypotheses concern unitary models and assume the Born readout. Statistical rules below are alternative, individually specified experiments. Choose the test before collecting data. If running several for a single claim, divide the desired family error by the number of tests and recalculate the stated sample sizes. Include missing records in the worst direction. Calibration failures require a separate error allocation.
 
@@ -340,3 +340,13 @@ The six coincidence terms separate an optical ordering premise from ordinary loc
 [Source 637fb81f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/637fb81fcde208bf7a1fecb5bacb4897c602c416) · [Protocol 27d116fc](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/27d116fc2c49346a055dd7f71ec99ee6569f9b0d) · [Prior work and test design](open-protocol.md) · [Program](open.py) · [Data](open-data.csv) · [All cells](open-cells.csv) · [Local weights](open-weights.csv) · [Checks](open-tests.csv) · [Replay](README.md#replay)
 
 Next step at this checkpoint — Screen whether the observed table fixes the smallest fraction of hidden responses that must break optical order. Seek an analytic criterion for when the six-term comparison suffices.
+
+### [61F · How often would a local explanation have to break optical order?](exceptions.md)
+
+What fraction of local instructions must violate optical order? Exactly 0.63767% of the weak model’s local instruction pairs must violate optical order at minimum, to five decimal places in percent. A four-group criterion checks full compatibility.
+
+Two open bits reduce a nine-setting problem to a standard two-setting problem. A single exceptional pair attains both lower bounds in three examples. This is a cost of fitting hidden instructions, conditional on the model. It is not a directly measured detector failure rate.
+
+[Source 5941f8a7](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5941f8a747281cffa8e00b6fa3acb9bf9b92688c) · [Protocol fb4e3f3e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/fb4e3f3e29fa4ba9d943f92e374e6d394c7e31de) · [Prior work and test design](exceptions-protocol.md) · [Program](exceptions.py) · [Data](exceptions-data.csv) · [Exact cards](exceptions-cards.csv) · [Checks](exceptions-tests.csv) · [Replay](README.md#replay)
+
+Next step at this checkpoint — Screen how the distance between light histories and a relative delay affect the no-enhancement premise. Quantify which timing calibrations could protect the optical test.

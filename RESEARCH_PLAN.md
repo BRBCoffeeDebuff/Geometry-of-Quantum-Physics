@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 61F.** Screen whether the observed table fixes the smallest fraction of hidden responses that must break optical order. Seek an analytic criterion for when the six-term comparison suffices.
+**Current assignment — Note 61G.** Screen how the distance between light histories and a relative delay affect the no-enhancement premise. Quantify which timing calibrations could protect the optical test.
 
 ## Current assessment
 
@@ -102,14 +102,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 61E |
+| Criterion | Assessment after 61F |
 |---|---|
-| Proof | [61E](LocalExchange/open.md) An exact 15-card local model matches all 36 probabilities of the predicted weak source even as it violates the no-enhancement inequality by 0.01275346. |
-| Simplicity | The six coincidence terms separate an optical ordering premise from ordinary locality. The conventional source model is simpler than its tabular imitation. |
-| Measurable distinction | [Design](LocalExchange/open-protocol.md) and [simulations](LocalExchange/open-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [61F](LocalExchange/exceptions.md) Exactly 0.63767% of the weak model’s local instruction pairs must violate optical order at minimum, to five decimal places in percent. A four-group criterion checks full compatibility. |
+| Simplicity | Two open bits reduce a nine-setting problem to a standard two-setting problem. A single exceptional pair attains both lower bounds in three examples. |
+| Measurable distinction | [Design](LocalExchange/exceptions-protocol.md) and [simulations](LocalExchange/exceptions-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** All predictions are conditional on stated modes and receiver assumptions. The exact local fit covers only the chosen binary settings.
+**Current limit.** This is a cost of fitting hidden instructions, conditional on the model. It is not a directly measured detector failure rate.
 
 ## Progress
 
@@ -1033,8 +1033,9 @@
 | [61C](LocalExchange/leakage.md) | Can unwanted wave energy replace an unobservable per-pulse angle? | A strict optical margin and a uniform detector gain bound make the error linear in unwanted energy. Without a gain bound the score can stay at one half as that energy vanishes. |
 | [61D](LocalExchange/ordering.md) | Which click tables can a monotone receiver produce from a classical pulse? | For any finite list of nonzero optical effects, a common monotone receiver can realize exactly the local binary tables whose instructions respect matrix order. |
 | [61E](LocalExchange/open.md) | Can an optical inequality fail when the entire measured table is Bell local? | An exact 15-card local model matches all 36 probabilities of the predicted weak source even as it violates the no-enhancement inequality by 0.01275346. |
-| [61F](#from-a-wave-to-a-detector-record) | Screen whether the observed table fixes the smallest fraction of hidden responses that must break optical order. Seek an analytic criterion for when the six-term comparison suffices. | Next |
-| [61G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [61F](LocalExchange/exceptions.md) | What fraction of local instructions must violate optical order? | Exactly 0.63767% of the weak model’s local instruction pairs must violate optical order at minimum, to five decimal places in percent. A four-group criterion checks full compatibility. |
+| [61G](#from-a-wave-to-a-detector-record) | Screen how the distance between light histories and a relative delay affect the no-enhancement premise. Quantify which timing calibrations could protect the optical test. | Next |
+| [61H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4424,7 +4425,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 61E.** The six coincidence terms separate an optical ordering premise from ordinary locality. The conventional source model is simpler than its tabular imitation.
 
-**Next assignment, 61F.** Screen whether the observed table fixes the smallest fraction of hidden responses that must break optical order. Seek an analytic criterion for when the six-term comparison suffices.
+**Decision 869, 31 December 2026.** [61F](LocalExchange/exceptions.md) Exactly 0.63767% of the weak model’s local instruction pairs must violate optical order at minimum, to five decimal places in percent. A four-group criterion checks full compatibility. This is a cost of fitting hidden instructions, conditional on the model. It is not a directly measured detector failure rate.
+
+**Simplicity check after 61F.** Two open bits reduce a nine-setting problem to a standard two-setting problem. A single exceptional pair attains both lower bounds in three examples.
+
+**Next assignment, 61G.** Screen how the distance between light histories and a relative delay affect the no-enhancement premise. Quantify which timing calibrations could protect the optical test.
 
 ## Define what light could minimize
 
@@ -6365,6 +6370,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[61D · Which clicks can a wave and a receiver with memory imitate?](LocalExchange/ordering.md)** For any finite list of nonzero optical effects, a common monotone receiver can realize exactly the local binary tables whose instructions respect matrix order.
 
 **[61E · When a local table violates an optical inequality](LocalExchange/open.md)** An exact 15-card local model matches all 36 probabilities of the predicted weak source even as it violates the no-enhancement inequality by 0.01275346.
+
+**[61F · How often would a local explanation have to break optical order?](LocalExchange/exceptions.md)** Exactly 0.63767% of the weak model’s local instruction pairs must violate optical order at minimum, to five decimal places in percent. A four-group criterion checks full compatibility.
 
 ## Decide what survives
 
