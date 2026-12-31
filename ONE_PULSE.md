@@ -2989,6 +2989,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Choose the efficiency later](OpticalStates/lateefficiency.md) · An interval of detector efficiencies forces a quadratic relation between action and one scalar message under the stated Gaussian model. A finite rational menu admits a different construction.
 
+## 674. The second count
+
+[The second count](OpticalStates/counttail.md) · One fixed noisy surface can reproduce the chance of any count yet fail at two counts. No finite deterministic change of mean with the same Gaussian noise gives the entire Poisson law for even two distinct means.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
