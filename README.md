@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [How much can a faint part of the pulse change the answer?](LocalExchange/leakage.md) A strict optical margin and a uniform detector gain bound make the error linear in unwanted energy. Without a gain bound the score can stay at one half as that energy vanishes. [Limits and next step](LocalExchange/README.md#research-record)
 
+[What can a shutter miss?](LocalExchange/what-the-shutter-misses.md) Three count rates test an integrating receiver. A receiver that remembers dark intervals can match the quantum table even as the filters change. [Proofs, controls and replay](LocalExchange/README.md).
+
 [What can two counters tell us about one pair?](LocalExchange/what-the-counters-know.md) Six directions bound a single-pair contribution with calibrated counters. A classical wave and a different detector law match all twelve settings. [Proofs, controls and replay](LocalExchange/README.md).
 
 [Can three directions explain one quantum?](LocalExchange/what-the-mixer-sees.md) Three phase settings optimally test agreement between two meters. Continuous waves give the same optimum. [Research record and replay](LocalExchange/README.md).

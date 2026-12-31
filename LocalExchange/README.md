@@ -2,9 +2,11 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Why a clock was insufficient](../OpticalStates/what-a-date-costs.md) · [One pulse](../ONE_PULSE.md)
 
-Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. All results below concern ideal models or proposed tests. No measurements were made.
+Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · What can two counters tell us about one pair?](what-the-counters-know.md)**
+**[New guide · What can a shutter miss?](what-the-shutter-misses.md)**
+
+**[Previous guide · What can two counters tell us about one pair?](what-the-counters-know.md)**
 
 **[Earlier guide · Can three directions explain one quantum?](what-the-mixer-sees.md)**
 

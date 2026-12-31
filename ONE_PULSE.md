@@ -1,5 +1,7 @@
 # One pulse, two possible times, one detector record
 
+[What can a shutter miss?](LocalExchange/what-the-shutter-misses.md) Three count rates test an integrating receiver. A receiver that remembers dark intervals can match the quantum table even as the filters change. [Proofs, controls and replay](LocalExchange/README.md).
+
 [What can two counters tell us about one pair?](LocalExchange/what-the-counters-know.md) Six directions bound a single-pair contribution with calibrated counters. A classical wave and a different detector law match all twelve settings. [Proofs, controls and replay](LocalExchange/README.md).
 
 [Can three directions explain one quantum?](LocalExchange/what-the-mixer-sees.md) Three phase settings optimally test agreement between two meters. Continuous waves give the same optimum. [Research record and replay](LocalExchange/README.md).
