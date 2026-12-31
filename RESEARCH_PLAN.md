@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 65O.** Screen whether the fastest causal rule can be independent of the analyzer used to group the exits. Compare compatible bases and coherent recombinations.
+**Current assignment — Note 65P.** Screen whether independently readable copies of an exit record can single out its physical basis. Include imperfect copies, energy accounting and a comparison with coherent recombination before a mark is written.
 
 ## Current assessment
 
@@ -148,14 +148,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 65N |
+| Criterion | Assessment after 65O |
 |---|---|
-| Proof | [65N](LocalExchange/otherpulse.md) Equality on one growing probe fixes the separate group waveforms up to constant directions. At near equality a sum of squares bounds the error on a different probe. |
-| Simplicity | Dividing by a filter built from the measured bin averages turns the timing deficit into the squared length of all nonconstant terms. |
-| Measurable distinction | [Design](LocalExchange/otherpulse-protocol.md) and [simulations](LocalExchange/otherpulse-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [65O](LocalExchange/whichbasis.md) Only a constant causal column attains the timing ceiling in every basis. Positivity and rank of a symmetrized matrix decide whether even the lowest analyzer ceiling can be reached. |
+| Simplicity | Two measured coherence matrices expose a negative direction that separate counts cannot detect. |
+| Measurable distinction | [Design](LocalExchange/whichbasis-protocol.md) and [simulations](LocalExchange/whichbasis-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** An arbitrarily narrow pulse can evade the approximation. Unknown phases between groups matter on recombination.
+**Current limit.** The test needs a causal linear transfer, a delay-free analyzer and knowledge of the available internal directions. It explains neither an individual outcome nor a universal action.
 
 ## Progress
 
@@ -1192,8 +1192,9 @@
 | [65L](LocalExchange/timeleft.md) | How much energy has to remain outside a precisely timed deposit? | The sharp lower bound for the product of mean incident energy left outside the measured store and time spread is 1.37608 times the assumed action scale. It needs a translating time marginal and no excess payment at any frequency. |
 | [65M](LocalExchange/thresholdlag.md) | How much of a frequency-sorted pulse must emerge late? | For opposite 99% and 1% exit rates on the two calibrated frequency halves, at most 19.90% of the rising pulse has emerged by cutoff. Exact positive payment thresholds fail in this linear filter model. |
 | [65N](LocalExchange/otherpulse.md) | Can one fast probe fix the response to a different wave? | Equality on one growing probe fixes the separate group waveforms up to constant directions. At near equality a sum of squares bounds the error on a different probe. |
-| [65O](#from-a-wave-to-a-detector-record) | Screen whether the fastest causal rule can be independent of the analyzer used to group the exits. Compare compatible bases and coherent recombinations. | Next |
-| [65P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [65O](LocalExchange/whichbasis.md) | Can a fastest response select a physical exit basis? | Only a constant causal column attains the timing ceiling in every basis. Positivity and rank of a symmetrized matrix decide whether even the lowest analyzer ceiling can be reached. |
+| [65P](#from-a-wave-to-a-detector-record) | Screen whether independently readable copies of an exit record can single out its physical basis. Include imperfect copies, energy accounting and a comparison with coherent recombination before a mark is written. | Next |
+| [65Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5050,7 +5051,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 65N.** Dividing by a filter built from the measured bin averages turns the timing deficit into the squared length of all nonconstant terms.
 
-**Next assignment, 65O.** Screen whether the fastest causal rule can be independent of the analyzer used to group the exits. Compare compatible bases and coherent recombinations.
+**Decision 982, 31 December 2026.** [65O](LocalExchange/whichbasis.md) Only a constant causal column attains the timing ceiling in every basis. Positivity and rank of a symmetrized matrix decide whether even the lowest analyzer ceiling can be reached. The test needs a causal linear transfer, a delay-free analyzer and knowledge of the available internal directions. It explains neither an individual outcome nor a universal action.
+
+**Simplicity check after 65O.** Two measured coherence matrices expose a negative direction that separate counts cannot detect.
+
+**Next assignment, 65P.** Screen whether independently readable copies of an exit record can single out its physical basis. Include imperfect copies, energy accounting and a comparison with coherent recombination before a mark is written.
 
 ## Define what light could minimize
 
@@ -7217,6 +7222,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[65M · A causal price for sorting frequencies](LocalExchange/thresholdlag.md)** For opposite 99% and 1% exit rates on the two calibrated frequency halves, at most 19.90% of the rising pulse has emerged by cutoff. Exact positive payment thresholds fail in this linear filter model.
 
 **[65N · One fast reading predicts a second pulse](LocalExchange/otherpulse.md)** Equality on one growing probe fixes the separate group waveforms up to constant directions. At near equality a sum of squares bounds the error on a different probe.
+
+**[65O · The fastest rule fails under a change of analyzer](LocalExchange/whichbasis.md)** Only a constant causal column attains the timing ceiling in every basis. Positivity and rank of a symmetrized matrix decide whether even the lowest analyzer ceiling can be reached.
 
 ## Decide what survives
 

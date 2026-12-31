@@ -1,0 +1,28 @@
+coherence,device,basis,negative,positive,ceiling,min_eigen,early,integration_error
+0,saturate,direct,0.2,0.8,0.8,0.4,0.8,5.551124983352e-16
+0,saturate,balanced,0.5,0.5,1,0.4,0.8,5.551124983352e-16
+0,saturate,quarter,0.5,0.5,1,0.4,0.8,5.551124983352e-16
+0,constant profiles,direct,0.2,0.8,0.8,0.4,0.8,8.881788203747e-16
+0,constant profiles,balanced,0.5,0.5,1,0.4,0.8,8.881788203747e-16
+0,constant profiles,quarter,0.5,0.5,1,0.4,0.8,8.881788203747e-16
+0.24,saturate,direct,0.2,0.8,0.8,0.1,0.8,9.992007369145e-16
+0.24,saturate,balanced,0.74,0.74,1,0.1,0.8,9.992007369145e-16
+0.24,saturate,quarter,0.5,0.5,1,0.1,0.8,9.992007369145e-16
+0.24,constant profiles,direct,0.2,0.8,0.8,0.1,0.7295372041401,1.110223101436e-15
+0.24,constant profiles,balanced,0.74,0.74,1,0.1,0.7295372041401,1.110223101436e-15
+0.24,constant profiles,quarter,0.5,0.5,1,0.1,0.7295372041401,1.110223101436e-15
+0.32,saturate,direct,0.2,0.8,0.8,-5.551115123126e-17,0.8,8.881784655579e-16
+0.32,saturate,balanced,0.82,0.82,1,-5.551115123126e-17,0.8,8.881784655579e-16
+0.32,saturate,quarter,0.5,0.5,1,-5.551115123126e-17,0.8,8.881784655579e-16
+0.32,constant profiles,direct,0.2,0.8,0.8,-5.551115123126e-17,0.6246950475544,6.661338224805e-16
+0.32,constant profiles,balanced,0.82,0.82,1,-5.551115123126e-17,0.6246950475544,6.661338224805e-16
+0.32,constant profiles,quarter,0.5,0.5,1,-5.551115123126e-17,0.6246950475544,6.661338224805e-16
+0.38,constant profiles,direct,0.2,0.8,0.8,-0.075,0.3843530573929,4.440908309167e-16
+0.38,constant profiles,balanced,0.88,0.88,1,-0.075,0.3843530573929,4.440908309167e-16
+0.38,constant profiles,quarter,0.5,0.5,1,-0.075,0.3843530573929,4.440908309167e-16
+flat,saturate,direct,0.5,0.5,1,0.5,1,4.440892098501e-16
+flat,saturate,balanced,0.5,0.5,1,0.5,1,4.440892098501e-16
+flat,saturate,quarter,0.5,0.5,1,0.5,1,4.440892098501e-16
+flat,constant profiles,direct,0.5,0.5,1,0.5,1,3.330669073875e-16
+flat,constant profiles,balanced,0.5,0.5,1,0.5,1,3.330669073875e-16
+flat,constant profiles,quarter,0.5,0.5,1,0.5,1,3.330669073875e-16
