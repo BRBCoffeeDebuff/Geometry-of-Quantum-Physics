@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 58B.** Screen the exactly four-dimensional problem without the fifth blank. Look for a counterexample with the complete ideal histogram, or a proof that avoids the spare split. Track whether extra regularity or physical extension is necessary.
+**Current assignment — Note 58C.** Screen whether the time-history minimum or finite physical control cost can supply the missing smoothness in 58B. Test a square-root onset on the boundary against finite Dirichlet cost and finite speed. Distinguish an apparatus setting from elapsed time and an output probability from a field amplitude.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 58A](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 58B](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [When does one fluctuation fix a common amount?](OpticalStates/what-one-fluctuation-fixes.md) A surface selects a direction. Repeated readings test whether all occupied modes must carry the same amount. [Replay Notes 57Q–57X](OpticalStates/README.md#replay).
 
@@ -78,14 +78,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 58A |
+| Criterion | Assessment after 58B |
 |---|---|
-| Proof | [Derivation](OpticalStates/wholeframe-proof.md) and boundary of validity. |
-| Simplicity | One perfect support test replaces a family of assumed aligned calibrations. The conventional two-particle argument is shorter and takes the particle model as input. |
-| Measurable distinction | [Tests](OpticalStates/wholeframe-check.md) and [results](OpticalStates/wholeframe-data.csv). |
+| Proof | [Derivation](OpticalStates/fouronly-proof.md) and boundary of validity. |
+| Simplicity | A measurable extra turn replaces a spare mode. A smooth expectation also suffices but is an added premise. |
+| Measurable distinction | [Tests](OpticalStates/fouronly-check.md) and [results](OpticalStates/fouronly-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The spare blank must be available for real rotations. The observed count pattern and absolute amount remain inputs, with no proof yet for exactly four modes.
+**Current limit.** The ideal six rates and full consistency remain assumed. No construction or impossibility yet for the exact four-mode, single-setting case without further regularity.
 
 ## Progress
 
@@ -927,8 +927,9 @@
 | [57Y](OpticalStates/unsteady.md) | Can uneven signals hide behind a perfect split when full modes fluctuate? | The corrected split score can be exactly one with means 1.04 and 0.96. With bounded aligned noise a two-step comparison still forces all means together in the quiet limit. |
 | [57Z](OpticalStates/noiseshape.md) | Can finitely many aligned calibrations cover every direction? | For two occupied modes and two or more blanks, three axis variances bound the noise in every occupied direction. Two four-port settings or one five-port setting determine all first and second moments. One four-port histogram can conceal different fluctuations. |
 | [58A](OpticalStates/wholeframe.md) | When does observing just two whole readings force the entire two-mode law? | With an accessible spare blank, four tetrahedral meters restricted to two whole readings per trial force all projection determinant probabilities under the conservation and consistency assumptions. Even the six initial pair rates follow. |
-| [58B](#from-a-wave-to-a-detector-record) | Does the ideal tetrahedral test require a fifth mode? | Next |
-| [58C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [58B](OpticalStates/fouronly.md) | Can the spare blank in the perfect tetrahedron test be removed? | With the ideal six pair frequencies and only four modes, a 45-degree turn makes the double rate equal to an aligned variance divided by twice the square root of three. A zero rate suffices. Single-setting sufficiency remains open without an extra premise. |
+| [58C](#from-a-wave-to-a-detector-record) | Does the geometric cost rule out the required cusp? | Next |
+| [58D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3978,7 +3979,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 58A.** One perfect support test replaces a family of assumed aligned calibrations. The conventional two-particle argument is shorter and takes the particle model as input.
 
-**Next assignment, 58B.** Screen the exactly four-dimensional problem without the fifth blank. Look for a counterexample with the complete ideal histogram, or a proof that avoids the spare split. Track whether extra regularity or physical extension is necessary.
+**Seven hundred and eighty-seventh decision, 31 December 2026.** [58B](OpticalStates/fouronly.md) derives a two-setting test and a sufficient smoothness condition. A limited family reproduces the initial pattern with a cusp but lacks the all-bases extension needed for a counterexample.
+
+**Simplicity check after 58B.** A measurable extra turn replaces a spare mode. A smooth expectation also suffices but is an added premise.
+
+**Next assignment, 58C.** Screen whether the time-history minimum or finite physical control cost can supply the missing smoothness in 58B. Test a square-root onset on the boundary against finite Dirichlet cost and finite speed. Distinguish an apparatus setting from elapsed time and an output probability from a field amplitude.
 
 ## Define what light could minimize
 
@@ -5755,6 +5760,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[57Z · One four-port histogram can hide different noise](OpticalStates/noiseshape.md)** For two occupied modes and two or more blanks, three axis variances bound the noise in every occupied direction. Two four-port settings or one five-port setting determine all first and second moments. One four-port histogram can conceal different fluctuations.
 
 **[58A · When one pattern fixes all pair rates](OpticalStates/wholeframe.md)** With an accessible spare blank, four tetrahedral meters restricted to two whole readings per trial force all projection determinant probabilities under the conservation and consistency assumptions. Even the six initial pair rates follow.
+
+**[58B · One extra turn can replace a blank](OpticalStates/fouronly.md)** With the ideal six pair frequencies and only four modes, a 45-degree turn makes the double rate equal to an aligned variance divided by twice the square root of three. A zero rate suffices. Single-setting sufficiency remains open without an extra premise.
 
 ## Decide what survives
 

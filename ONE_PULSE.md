@@ -3121,6 +3121,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [When one pattern fixes all pair rates](OpticalStates/wholeframe.md) · With an accessible spare blank, four tetrahedral meters restricted to two whole readings per trial force all projection determinant probabilities under the conservation and consistency assumptions. Even the six initial pair rates follow.
 
+## 707. One extra turn can replace a blank
+
+[One extra turn can replace a blank](OpticalStates/fouronly.md) · With the ideal six pair frequencies and only four modes, a 45-degree turn makes the double rate equal to an aligned variance divided by twice the square root of three. A zero rate suffices. Single-setting sufficiency remains open without an extra premise.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
