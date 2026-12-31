@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 69N.** Screen whether a bounded range of continuously chosen phase rotations can remove the known charge band with a finite test.
+**Current assignment — Note 69O.** Screen whether conservation across different propagation directions can force a fixed action per wave vector without added charge rotations. Check recoil, covariance and unrestricted hidden labels.
 
 ## Current assessment
 
@@ -180,14 +180,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 69M |
+| Criterion | Assessment after 69N |
 |---|---|
-| Proof | [69M](LocalExchange/boundarykicks.md) One fixed register projection bounds how much charge lies outside D short intervals in a calibrated band. A shared compensating reference or a folded spectrum can hide every fluctuation. |
-| Simplicity | The projection and the sign check give one failure count without fitting spectral lines. |
-| Measurable distinction | [Design](LocalExchange/boundarykicks-protocol.md) and [simulations](LocalExchange/boundarykicks-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [69N](LocalExchange/twinkick.md) A continuous choice of bounded phase turns gives a band-independent spread test with two copies. Any countable menu can miss widely separated values. |
+| Simplicity | Comparing two copies directly removes the separate high-frequency system and the dimension estimate. |
+| Measurable distinction | [Design](LocalExchange/twinkick-protocol.md) and [simulations](LocalExchange/twinkick-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The coupling must act on the right system. A boundary that preserves optical labels alone need not preserve charge rotations.
+**Current limit.** The turns must couple selectively and match. Shared fluctuations can be completely invisible.
 
 ## Progress
 
@@ -1327,8 +1327,9 @@
 | [69K](LocalExchange/hiddenbill.md) | Can every clock-preserving circuit miss fluctuations in a separately conserved quantity? | All clock-preserving circuits on commensurate labels admit both a sharp and a fluctuating local charge model with the same means. The second model passes coherent conversion and exchange tests. |
 | [69L](LocalExchange/finiteoctave.md) | Can limited spectral capacity replace the octave scale calibration? | If a high input occupies at most D charge levels, perfect sign readout against D or more independent identical lows forces a fixed low charge. The finite-width and error bound is sharp at equal counts with no high tail. |
 | [69M](LocalExchange/boundarykicks.md) | Can a boundary count the charge levels of a single frequency? | One fixed register projection bounds how much charge lies outside D short intervals in a calibrated band. A shared compensating reference or a folded spectrum can hide every fluctuation. |
-| [69N](#from-a-wave-to-a-detector-record) | Screen whether a bounded range of continuously chosen phase rotations can remove the known charge band with a finite test. | Next |
-| [69O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [69N](LocalExchange/twinkick.md) | Can a single two-path comparison avoid an assumed maximum charge? | A continuous choice of bounded phase turns gives a band-independent spread test with two copies. Any countable menu can miss widely separated values. |
+| [69O](#from-a-wave-to-a-detector-record) | Screen whether conservation across different propagation directions can force a fixed action per wave vector without added charge rotations. Check recoil, covariance and unrestricted hidden labels. | Next |
+| [69P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5613,7 +5614,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 69M.** The projection and the sign check give one failure count without fitting spectral lines.
 
-**Next assignment, 69N.** Screen whether a bounded range of continuously chosen phase rotations can remove the known charge band with a finite test.
+**Decision 1085, 31 December 2026.** [69N](LocalExchange/twinkick.md) A continuous choice of bounded phase turns gives a band-independent spread test with two copies. Any countable menu can miss widely separated values. The turns must couple selectively and match. Shared fluctuations can be completely invisible.
+
+**Simplicity check after 69N.** Comparing two copies directly removes the separate high-frequency system and the dimension estimate.
+
+**Next assignment, 69O.** Screen whether conservation across different propagation directions can force a fixed action per wave vector without added charge rotations. Check recoil, covariance and unrestricted hidden labels.
 
 ## Define what light could minimize
 
@@ -7986,6 +7991,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[69L · How many totals can one frequency hide?](LocalExchange/finiteoctave.md)** If a high input occupies at most D charge levels, perfect sign readout against D or more independent identical lows forces a fixed low charge. The finite-width and error bound is sharp at equal counts with no high tail.
 
 **[69M · Counting the states a boundary must retain](LocalExchange/boundarykicks.md)** One fixed register projection bounds how much charge lies outside D short intervals in a calibrated band. A shared compensating reference or a folded spectrum can hide every fluctuation.
+
+**[69N · A dark port that compares two copies](LocalExchange/twinkick.md)** A continuous choice of bounded phase turns gives a band-independent spread test with two copies. Any countable menu can miss widely separated values.
 
 ## Decide what survives
 
