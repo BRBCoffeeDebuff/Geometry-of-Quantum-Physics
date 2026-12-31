@@ -2953,6 +2953,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One lamp from continuous shares](OpticalStates/continuousports.md) · The best common local rule on the uniform triangle lights above three sevenths. Even then the mean squared count error is one seventh.
 
+## 665. One source and two routes
+
+[One source and two routes](OpticalStates/onecurve.md) · Below 0.10 mean count error, the single-photon share is at least one minus seven times that error. The same readers bound phase-preserving transfer from two marginal rates.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 56L.** Screen a joint source and transfer test using one stable unknown reader response. Check whether the same data can remove both calibrations.
+**Current assignment — Note 56M.** Screen whether a fixed equal split and the same three readers can replace the entire random source mixer. Compare the risks of finite optical settings and a missing phase average.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 56K](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 56L](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What a blank input tells us about phase](OpticalStates/what-a-blank-tells-us.md) Ordinary optical geometry relates a change of routing to light emitted with the signal blocked. Four calibrated probes give a visible-output bound even with hidden exits. The quantum vacuum and action scale are inputs. [Replay Notes 55U–56D](OpticalStates/README.md#replay).
 
@@ -68,14 +68,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 56K |
+| Criterion | Assessment after 56L |
 |---|---|
-| Proof | [Derivation](OpticalStates/continuousports-proof.md) and boundary of validity. |
-| Simplicity | For the wave comparison alone an equal split is simpler. The random triangle also tests number mixtures. |
-| Measurable distinction | [Tests](OpticalStates/continuousports-check.md) and [results](OpticalStates/continuousports-data.csv). |
+| Proof | [Derivation](OpticalStates/onecurve-proof.md) and boundary of validity. |
+| Simplicity | Three averages under one stable response replace two external calibrations. The quantum number structure and a protected phase reference remain. |
+| Measurable distinction | [Tests](OpticalStates/onecurve-check.md) and [results](OpticalStates/onecurve-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** A shared winner or leaked setting invalidates the local bound. Neither test explains the action scale.
+**Current limit.** Response switching hides a phase reversal. The test does not explain action quantization.
 
 ## Progress
 
@@ -875,8 +875,9 @@
 | [56I](OpticalStates/freeclick.md) | Can we dispense with a detector model above one photon? | Matched count-dependent responses calibrated only on vacuum and one photon suffice. Three and four photons instead of zero and one can fake half the ideal bright signal at a silent dark port. |
 | [56J](OpticalStates/threereaders.md) | Can a random three-way splitter test the source before one-photon calibration? | A random complex direction and three independent copies of any count response give a sharp lower bound of one tenth mean squared error for every photon number except one. |
 | [56K](OpticalStates/continuousports.md) | Can a classical wave divided continuously always make one report? | The best common local rule on the uniform triangle lights above three sevenths. Even then the mean squared count error is one seventh. |
-| [56L](#from-a-wave-to-a-detector-record) | Can one experiment check the source and the device with uncalibrated readers? | Next |
-| [56M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [56L](OpticalStates/onecurve.md) | Can the same readers test both source and transfer without calibrating any photon response? | Below 0.10 mean count error, the single-photon share is at least one minus seven times that error. The same readers bound phase-preserving transfer from two marginal rates. |
+| [56M](#from-a-wave-to-a-detector-record) | Can one fixed splitter replace the random geometry without losing the joint test? | Next |
+| [56N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3753,7 +3754,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 56K.** For the wave comparison alone an equal split is simpler. The random triangle also tests number mixtures.
 
-**Next assignment, 56L.** Screen a joint source and transfer test using one stable unknown reader response. Check whether the same data can remove both calibrations.
+**Seven hundred and forty-fifth decision, 31 December 2026.** [56L](OpticalStates/onecurve.md) proves the sharp small-error source coefficient and two joint channel bounds without supplying the reader calibration.
+
+**Simplicity check after 56L.** Three averages under one stable response replace two external calibrations. The quantum number structure and a protected phase reference remain.
+
+**Next assignment, 56M.** Screen whether a fixed equal split and the same three readers can replace the entire random source mixer. Compare the risks of finite optical settings and a missing phase average.
 
 ## Define what light could minimize
 
@@ -5446,6 +5451,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[56J · Three readers and ten ways to divide the light](OpticalStates/threereaders.md)** A random complex direction and three independent copies of any count response give a sharp lower bound of one tenth mean squared error for every photon number except one.
 
 **[56K · One lamp from continuous shares](OpticalStates/continuousports.md)** The best common local rule on the uniform triangle lights above three sevenths. Even then the mean squared count error is one seventh.
+
+**[56L · One source and two routes](OpticalStates/onecurve.md)** Below 0.10 mean count error, the single-photon share is at least one minus seven times that error. The same readers bound phase-preserving transfer from two marginal rates.
 
 ## Decide what survives
 
