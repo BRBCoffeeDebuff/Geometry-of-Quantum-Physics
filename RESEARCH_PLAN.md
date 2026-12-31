@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 63E.** Screen whether the measured absence histories by themselves can certify the geometric bound or require phase information. Test a comparison with finite peak loss and bounded transitions.
+**Current assignment — Note 63F.** Screen whether adding a spare marked direction or changing the rotation path can respect the cap with finite coupling. Account for the time, extra states and energy this costs.
 
 ## Current assessment
 
@@ -116,14 +116,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 63D |
+| Criterion | Assessment after 63E |
 |---|---|
-| Proof | [63D](LocalExchange/arc.md) The complex overlap of two responses gives a sharp time and integrated-absence tradeoff with ideal end rotations. At duration $2\pi$ and unit separation perfect contrast costs 1.00770. |
-| Simplicity | Two disk coordinates and a one-dimensional integral bound arbitrary hidden systems. Two driven amplitudes and a spare marked direction attain the ideal limit. |
-| Measurable distinction | [Design](LocalExchange/arc-protocol.md) and [simulations](LocalExchange/arc-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [63E](LocalExchange/peak.md) Two intersecting disks bound how fast the response overlap can shrink. The 25% cap requires at least 4.73906 scaled time units for perfect contrast in the ideal limit. |
+| Simplicity | A free turn and a sequence of short arcs approach the bound. Identical occupation histories can still hide different contrasts. |
+| Measurable distinction | [Design](LocalExchange/peak-protocol.md) and [simulations](LocalExchange/peak-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The control can temporarily erase the mark. Arbitrarily fast end rotations and quantum event probabilities are assumed.
+**Current limit.** The finite implementation overshot the cap in the final rotation. Ideal within-pulse reliability was never tested by an endpoint check.
 
 ## Progress
 
@@ -1098,8 +1098,9 @@
 | [63B](LocalExchange/borrow.md) | Can a conserving probe tell how much energy an existing mark stores? | A common strictly conserving probe misses the split. A timed detuned cycle distinguishes the gaps and returns the bit, with 37.5% midpoint absence. |
 | [63C](LocalExchange/exposure.md) | How little time can a successful probe spend with the mark missing? | For one final event, overlap bounds the two integrated probabilities of a missing mark. A known smooth exchange reaches the mean-cost limit on the infinite time line. |
 | [63D](LocalExchange/arc.md) | What is the least integrated absence at a fixed duration and readout contrast? | The complex overlap of two responses gives a sharp time and integrated-absence tradeoff with ideal end rotations. At duration $2\pi$ and unit separation perfect contrast costs 1.00770. |
-| [63E](#from-a-wave-to-a-detector-record) | Screen whether the measured absence histories by themselves can certify the geometric bound or require phase information. Test a comparison with finite peak loss and bounded transitions. | Next |
-| [63F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [63E](LocalExchange/peak.md) | How soon can two gaps be distinguished if a mark must remain reliable at every time? | Two intersecting disks bound how fast the response overlap can shrink. The 25% cap requires at least 4.73906 scaled time units for perfect contrast in the ideal limit. |
+| [63F](#from-a-wave-to-a-detector-record) | Screen whether adding a spare marked direction or changing the rotation path can respect the cap with finite coupling. Account for the time, extra states and energy this costs. | Next |
+| [63G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4700,7 +4701,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 63D.** Two disk coordinates and a one-dimensional integral bound arbitrary hidden systems. Two driven amplitudes and a spare marked direction attain the ideal limit.
 
-**Next assignment, 63E.** Screen whether the measured absence histories by themselves can certify the geometric bound or require phase information. Test a comparison with finite peak loss and bounded transitions.
+**Decision 920, 31 December 2026.** [63E](LocalExchange/peak.md) Two intersecting disks bound how fast the response overlap can shrink. The 25% cap requires at least 4.73906 scaled time units for perfect contrast in the ideal limit. The finite implementation overshot the cap in the final rotation. Ideal within-pulse reliability was never tested by an endpoint check.
+
+**Simplicity check after 63E.** A free turn and a sequence of short arcs approach the bound. Identical occupation histories can still hide different contrasts.
+
+**Next assignment, 63F.** Screen whether adding a spare marked direction or changing the rotation path can respect the cap with finite coupling. Account for the time, extra states and energy this costs.
 
 ## Define what light could minimize
 
@@ -6743,6 +6748,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[63C · The minimum time a mark must be at risk](LocalExchange/exposure.md)** For one final event, overlap bounds the two integrated probabilities of a missing mark. A known smooth exchange reaches the mean-cost limit on the infinite time line.
 
 **[63D · How a deadline bends the least disturbing path](LocalExchange/arc.md)** The complex overlap of two responses gives a sharp time and integrated-absence tradeoff with ideal end rotations. At duration $2\pi$ and unit separation perfect contrast costs 1.00770.
+
+**[63E · A cap on temporary erasure imposes a minimum time](LocalExchange/peak.md)** Two intersecting disks bound how fast the response overlap can shrink. The 25% cap requires at least 4.73906 scaled time units for perfect contrast in the ideal limit.
 
 ## Decide what survives
 
