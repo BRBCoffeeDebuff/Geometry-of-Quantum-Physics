@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 66U.** Screen whether distinct but correlated detector efficiencies can give exact sole-mark fractions and characterize the required geometry.
+**Current assignment — Note 66V.** Screen whether exact power fractions can avoid coincidences with arbitrary local receiver responses and no prescribed attenuation law.
 
 ## Current assessment
 
@@ -158,14 +158,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 66T |
+| Criterion | Assessment after 66U |
 |---|---|
-| Proof | [66T](LocalExchange/samegain.md) A shared random response identical within each trial cannot give exact power fractions throughout an open region unless there are no sole marks. |
-| Simplicity | Squaring Taylor coefficients reduces a shared-noise problem to a factorial bound. |
-| Measurable distinction | [Design](LocalExchange/samegain-protocol.md) and [simulations](LocalExchange/samegain-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [66U](LocalExchange/simplexloss.md) Exact power fractions among sole marks for all coherent inputs force a uniform division of a random total efficiency at most one under conditional independent attenuation. The converse holds. |
+| Simplicity | The common integral is the volume under one simplex. The mean efficiency per port cannot exceed the reciprocal of their number. |
+| Measurable distinction | [Design](LocalExchange/simplexloss-protocol.md) and [simulations](LocalExchange/simplexloss-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Matched average calibrations do not imply matched responses on each launch.
+**Current limit.** One coherent photon on average at 70/30 still gives 2.75% coincidences for radius one. Energy per record is supplied separately.
 
 ## Progress
 
@@ -1234,8 +1234,9 @@
 | [66R](LocalExchange/onebrightness.md) | Can one fixed coherent brightness hide the failure at every splitter angle? | At one brightness a tuned receiver can match every angular fraction. No useful fixed matched pair can do so at two brightnesses. |
 | [66S](LocalExchange/threepowers.md) | Can a third port expose the mismatch at just one total brightness? | At one fixed brightness an open set of three-way divisions excludes every useful matched independent quantum mimic. At 99% one-photon efficiency a single 1:2:3 split gives a uniform score discrepancy above .000169 with quiet vacuum. |
 | [66T](LocalExchange/samegain.md) | Can identical shared drift restore the exact power ratios for two coherent inputs? | A shared random response identical within each trial cannot give exact power fractions throughout an open region unless there are no sole marks. |
-| [66U](#from-a-wave-to-a-detector-record) | Screen whether distinct but correlated detector efficiencies can give exact sole-mark fractions and characterize the required geometry. | Next |
-| [66V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [66U](LocalExchange/simplexloss.md) | Which joint efficiency laws make single marks follow the exact power shares? | Exact power fractions among sole marks for all coherent inputs force a uniform division of a random total efficiency at most one under conditional independent attenuation. The converse holds. |
+| [66V](#from-a-wave-to-a-detector-record) | Screen whether exact power fractions can avoid coincidences with arbitrary local receiver responses and no prescribed attenuation law. | Next |
+| [66W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5225,7 +5226,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 66T.** Squaring Taylor coefficients reduces a shared-noise problem to a factorial bound.
 
-**Next assignment, 66U.** Screen whether distinct but correlated detector efficiencies can give exact sole-mark fractions and characterize the required geometry.
+**Decision 1014, 31 December 2026.** [66U](LocalExchange/simplexloss.md) Exact power fractions among sole marks for all coherent inputs force a uniform division of a random total efficiency at most one under conditional independent attenuation. The converse holds. One coherent photon on average at 70/30 still gives 2.75% coincidences for radius one. Energy per record is supplied separately.
+
+**Simplicity check after 66U.** The common integral is the volume under one simplex. The mean efficiency per port cannot exceed the reciprocal of their number.
+
+**Next assignment, 66V.** Screen whether exact power fractions can avoid coincidences with arbitrary local receiver responses and no prescribed attenuation law.
 
 ## Define what light could minimize
 
@@ -7456,6 +7461,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[66S · What the third lamp changes](LocalExchange/threepowers.md)** At one fixed brightness an open set of three-way divisions excludes every useful matched independent quantum mimic. At 99% one-photon efficiency a single 1:2:3 split gives a uniform score discrepancy above .000169 with quiet vacuum.
 
 **[66T · When both lamps drift together](LocalExchange/samegain.md)** A shared random response identical within each trial cannot give exact power fractions throughout an open region unless there are no sole marks.
+
+**[66U · A second role for the simplex](LocalExchange/simplexloss.md)** Exact power fractions among sole marks for all coherent inputs force a uniform division of a random total efficiency at most one under conditional independent attenuation. The converse holds.
 
 ## Decide what survives
 
