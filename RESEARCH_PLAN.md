@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 61S.** Screen whether the minimum possible accepted dimension and an input-independent mean energy force a fixed individual payment. Require energy conservation and a specified residual system. Compare with the earlier clock and fastest-contact counterexamples.
+**Current assignment — Note 61T.** Screen a finite-precision version of the two-direction threshold. Seek a sharp bound from acceptance rates and mean-energy errors without assuming a calibrated energy gap. Test extra hidden dimensions.
 
 ## Current assessment
 
@@ -108,14 +108,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 61R |
+| Criterion | Assessment after 61S |
 |---|---|
-| Proof | [61R](LocalExchange/nine-waves.md) Nine fixed binary probabilities near one in eight can rule out one physical accepting state on four input modes without a delay assumption. Any eight exact rates of one in eight admit a one-state fit. |
-| Simplicity | Three pairs at three phases replace the delay-order premise. The argument uses the known Hesse geometry and rank reduction. |
-| Measurable distinction | [Design](LocalExchange/nine-waves-protocol.md) and [simulations](LocalExchange/nine-waves-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [61S](LocalExchange/smallest.md) At one success in eight, two minimum-size, energy-conserving receivers agree on all input means and wave overlaps. One pays two units and one pays one or three. Above that rate, with four inputs and two accepted directions, exact flatness and a common mean force a fixed payment. |
+| Simplicity | Two moment equations and a one-direction bound explain the sharp threshold. |
+| Measurable distinction | [Design](LocalExchange/smallest-protocol.md) and [simulations](LocalExchange/smallest-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** This is a bound on hidden output dimension within a quantum model. The size of a payment and its individual realization are unresolved.
+**Current limit.** The accepting dimension is a physical assumption. No fixed action scale or irreversible record is derived.
 
 ## Progress
 
@@ -1052,8 +1052,9 @@
 | [61P](LocalExchange/after-click.md) | Where can the wave survive a phase-insensitive click? | For a pure ready state and a flat response, each nonempty branch preserves the wave in its complete output. Monitoring leftover light limits the number of possible absorbing directions from below. |
 | [61Q](LocalExchange/mixed-ready.md) | How much room does one mark need with a mixed ready state? | At uniform acceptance one in eight on four input modes, two physical absorbing states suffice with a mixed ready state. One is impossible under closed isometric dynamics. |
 | [61R](LocalExchange/nine-waves.md) | Can nine probe waves rule out a single absorbing state without any delay comparison? | Nine fixed binary probabilities near one in eight can rule out one physical accepting state on four input modes without a delay assumption. Any eight exact rates of one in eight admit a one-state fit. |
-| [61S](#from-a-wave-to-a-detector-record) | Screen whether the minimum possible accepted dimension and an input-independent mean energy force a fixed individual payment. Require energy conservation and a specified residual system. Compare with the earlier clock and fastest-contact counterexamples. | Next |
-| [61T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [61S](LocalExchange/smallest.md) | Does the smallest absorbing sector fix the payment on each success? | At one success in eight, two minimum-size, energy-conserving receivers agree on all input means and wave overlaps. One pays two units and one pays one or three. Above that rate, with four inputs and two accepted directions, exact flatness and a common mean force a fixed payment. |
+| [61T](#from-a-wave-to-a-detector-record) | Screen a finite-precision version of the two-direction threshold. Seek a sharp bound from acceptance rates and mean-energy errors without assuming a calibrated energy gap. Test extra hidden dimensions. | Next |
+| [61U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4498,7 +4499,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 61R.** Three pairs at three phases replace the delay-order premise. The argument uses the known Hesse geometry and rank reduction.
 
-**Next assignment, 61S.** Screen whether the minimum possible accepted dimension and an input-independent mean energy force a fixed individual payment. Require energy conservation and a specified residual system. Compare with the earlier clock and fastest-contact counterexamples.
+**Decision 882, 31 December 2026.** [61S](LocalExchange/smallest.md) At one success in eight, two minimum-size, energy-conserving receivers agree on all input means and wave overlaps. One pays two units and one pays one or three. Above that rate, with four inputs and two accepted directions, exact flatness and a common mean force a fixed payment. The accepting dimension is a physical assumption. No fixed action scale or irreversible record is derived.
+
+**Simplicity check after 61S.** Two moment equations and a one-direction bound explain the sharp threshold.
+
+**Next assignment, 61T.** Screen a finite-precision version of the two-direction threshold. Seek a sharp bound from acceptance rates and mean-energy errors without assuming a calibrated energy gap. Test extra hidden dimensions.
 
 ## Define what light could minimize
 
@@ -6465,6 +6470,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[61Q · Two states can hold a four-slot click](LocalExchange/mixed-ready.md)** At uniform acceptance one in eight on four input modes, two physical absorbing states suffice with a mixed ready state. One is impossible under closed isometric dynamics.
 
 **[61R · Nine waves rule out one accepting state](LocalExchange/nine-waves.md)** Nine fixed binary probabilities near one in eight can rule out one physical accepting state on four input modes without a delay assumption. Any eight exact rates of one in eight admit a one-state fit.
+
+**[61S · The smallest receiver can still pay two amounts](LocalExchange/smallest.md)** At one success in eight, two minimum-size, energy-conserving receivers agree on all input means and wave overlaps. One pays two units and one pays one or three. Above that rate, with four inputs and two accepted directions, exact flatness and a common mean force a fixed payment.
 
 ## Decide what survives
 
