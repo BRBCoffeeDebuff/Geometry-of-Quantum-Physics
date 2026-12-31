@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 57X.** Screen dropping the equal full-mode unit assumption. Allow arbitrary deterministic amounts in a full subspace and test whether a single unsplit calibration at its brightest direction forces equality elsewhere. Challenge it with an unequal reference plus a continuous background.
+**Current assignment — Note 57Y.** Screen replacing deterministic aligned readings by a bound on their noise. Seek an error bound on the inferred full amounts or an explicit counterexample. Keep the total, all settings and joint consistency fixed first.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 57W](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 57X](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [How far can one classical globe explain a qubit?](OpticalStates/what-the-globe-keeps.md) A point on a globe answers every binary question. Three lamps set the sharp contrast limit for arbitrary finite analyzers. [Replay Notes 57H–57P](OpticalStates/README.md#replay).
 
@@ -76,14 +76,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 57W |
+| Criterion | Assessment after 57X |
 |---|---|
-| Proof | [Derivation](OpticalStates/finitecollision-proof.md) and boundary of validity. |
-| Simplicity | A known orthogonality construction on conditional tag events yields a short measured inequality. |
-| Measurable distinction | [Tests](OpticalStates/finitecollision-check.md) and [results](OpticalStates/finitecollision-data.csv). |
+| Proof | [Derivation](OpticalStates/commonheight-proof.md) and boundary of validity. |
+| Simplicity | One observed spread replaces a list of assumed equal amounts, at the price of exact consistency and a known space of steady modes. |
+| Measurable distinction | [Tests](OpticalStates/commonheight-check.md) and [results](OpticalStates/commonheight-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The result needs readable origins. It neither applies to unlabelled receipts nor sets a physical unit.
+**Current limit.** A filled fermion state meets the ideal premises. A bunched photon pair violates aligned steadiness. No derivation of the fluctuation, action scale or irreversible record.
 
 ## Progress
 
@@ -921,8 +921,9 @@
 | [57U](OpticalStates/onecalibration.md) | Can one calibration force every occupation law? | For at least four modes, positive conserved receipts, deterministic full and empty directions and joint consistency force a common variance coefficient. One unsplit mixed output then fixes all the projection determinant probabilities. Three modes can fail. |
 | [57V](OpticalStates/tagcollision.md) | Can unequal intact amounts stay apart? | For two identifiable inputs and four or more modes, aligned delivery and joint consistency force independent destinations. Three modes permit perfect avoidance. Different resolved amounts can serve as tags. |
 | [57W](OpticalStates/finitecollision.md) | Can a finite experiment expose the tag conflict? | Five calibrated settings require a worst collision rate of at least 1.47%. A 223-setting construction uses straight-through alignment alone. The tested 24-basis controls allow perfect avoidance. |
-| [57X](#from-a-wave-to-a-detector-record) | Can the apparatus itself require equal full amounts? | Next |
-| [57Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [57X](OpticalStates/commonheight.md) | Can one fluctuation force equal amounts across every full mode? | With steady full modes, a conserved total and consistent readings in every basis, twice one output’s standard deviation bounds every full amount from below. Reaching the average fixes all full amounts and the determinant probabilities. |
+| [57Y](#from-a-wave-to-a-detector-record) | How much noise can the full modes tolerate? | Next |
+| [57Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3955,7 +3956,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 57W.** A known orthogonality construction on conditional tag events yields a short measured inequality.
 
-**Next assignment, 57X.** Screen dropping the equal full-mode unit assumption. Allow arbitrary deterministic amounts in a full subspace and test whether a single unsplit calibration at its brightest direction forces equality elsewhere. Challenge it with an unequal reference plus a continuous background.
+**Seven hundred and eighty-third decision, 31 December 2026.** [57X](OpticalStates/commonheight.md) infers equal full readings from a maximal single-output fluctuation under exact assumptions. A dim all-or-nothing output alone fails. Global scale remains free.
+
+**Simplicity check after 57X.** One observed spread replaces a list of assumed equal amounts, at the price of exact consistency and a known space of steady modes.
+
+**Next assignment, 57Y.** Screen replacing deterministic aligned readings by a bound on their noise. Seek an error bound on the inferred full amounts or an explicit counterexample. Keep the total, all settings and joint consistency fixed first.
 
 ## Define what light could minimize
 
@@ -5724,6 +5729,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[57V · Two readable tags](OpticalStates/tagcollision.md)** For two identifiable inputs and four or more modes, aligned delivery and joint consistency force independent destinations. Three modes permit perfect avoidance. Different resolved amounts can serve as tags.
 
 **[57W · Five mixers test tags](OpticalStates/finitecollision.md)** Five calibrated settings require a worst collision rate of at least 1.47%. A 223-setting construction uses straight-through alignment alone. The tested 24-basis controls allow perfect avoidance.
+
+**[57X · One fluctuation bounds every full amount](OpticalStates/commonheight.md)** With steady full modes, a conserved total and consistent readings in every basis, twice one output’s standard deviation bounds every full amount from below. Reaching the average fixes all full amounts and the determinant probabilities.
 
 ## Decide what survives
 

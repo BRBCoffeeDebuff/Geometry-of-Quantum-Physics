@@ -3105,6 +3105,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Five mixers test tags](OpticalStates/finitecollision.md) · Five calibrated settings require a worst collision rate of at least 1.47%. A 223-setting construction uses straight-through alignment alone. The tested 24-basis controls allow perfect avoidance.
 
+## 703. One fluctuation bounds every full amount
+
+[One fluctuation bounds every full amount](OpticalStates/commonheight.md) · With steady full modes, a conserved total and consistent readings in every basis, twice one output’s standard deviation bounds every full amount from below. Reaching the average fixes all full amounts and the determinant probabilities.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

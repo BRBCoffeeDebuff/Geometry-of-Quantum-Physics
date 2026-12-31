@@ -592,7 +592,8 @@ def main():
                        "turntail.py", "turntail_plot.py",
                        "onecalibration.py", "onecalibration_plot.py",
                        "tagcollision.py", "tagcollision_plot.py",
-                       "finitecollision.py", "finitecollision_plot.py"):
+                       "finitecollision.py", "finitecollision_plot.py",
+                       "commonheight.py", "commonheight_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))
