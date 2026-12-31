@@ -3321,6 +3321,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Two moving pointers can keep one fixed date](OpticalStates/pairedshift.md) · Their spacing records a stable date and reaches the sharp accuracy-dependent mean clock cost for smooth waiting laws. The waiting probabilities still enter through the initial wave.
 
+## 757. The same clock can pay two different ways
+
+[The same clock can pay two different ways](OpticalStates/paidclock.md) · An energy-conserving change of interaction preserves the launch spectrum, every date probability and the mean gain. One device pays two units. The other pays one or three.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

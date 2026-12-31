@@ -646,7 +646,8 @@ def main():
                        "lastingdate.py", "lastingdate_plot.py",
                        "datememory.py", "datememory_plot.py",
                        "wrongdate.py", "wrongdate_plot.py",
-                       "pairedshift.py", "pairedshift_plot.py"):
+                       "pairedshift.py", "pairedshift_plot.py",
+                       "paidclock.py", "paidclock_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))
