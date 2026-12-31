@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Four error rates test a short deadline](LocalExchange/budgettime.md) In a calibrated six-unit comparison, at most two errors in each of four groups of 10,000 would reject the stated one-port model at family sampling risk 0.001. [Limits and next step](LocalExchange/README.md#research-record)
 
+[Can a pulse read a mark and leave it intact?](LocalExchange/what-a-return-costs.md) A fixed contact returns two waves with identical intensity histories and zero overlap. A beam equation gives the shortest duration, and four error rates test a faster claim. [Proofs and replay](LocalExchange/README.md).
+
 [How much energy did the detector keep?](LocalExchange/what-a-bit-can-tell.md) Two switches with different energy costs give identical wave histories. A separate phase measurement can distinguish them, even with the link active. [Proofs and replay](LocalExchange/README.md).
 
 [Can a passing wave leave a lasting record?](LocalExchange/what-stays-behind.md) One junction implements a prescribed measurement with no sweep or timed reset. A dark exit tests the other two contacts. The hardware still sets the payment. [Proofs and replay](LocalExchange/README.md).
