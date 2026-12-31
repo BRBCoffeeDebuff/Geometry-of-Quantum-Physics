@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 61M.** Screen an explicit bound on the strongest response to any unit waveform at a finite excess lag. Check whether a finite set of timing measurements can certify it.
+**Current assignment — Note 61N.** Screen whether a paired reference or a randomized probe can estimate the sensitivity fractions and test the order bound efficiently without assuming a known total trace.
 
 ## Current assessment
 
@@ -104,14 +104,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 61L |
+| Criterion | Assessment after 61M |
 |---|---|
-| Proof | [61L](LocalExchange/two-windows.md) Phase cycling gives a finite test of optical ordering without trace calibration. With calibrated total sensitivity a positive interference term forces a gap in the mean lag for separated probes. |
-| Simplicity | Completing the square picks the most informative relative amplitude. Two trace inequalities convert the observed discrepancy to time. |
-| Measurable distinction | [Design](LocalExchange/two-windows-protocol.md) and [simulations](LocalExchange/two-windows-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [61M](LocalExchange/budget.md) Three trace masses and specified optical orders bound the strongest response. Under full ordering it vanishes at least as fast as the square root of excess mean lag. |
+| Simplicity | Successive projections explain the loss of coherence and give a shorter proof of 61K. An unmeasured phase can still defeat the mass test in the absence of order. |
+| Measurable distinction | [Design](LocalExchange/budget-protocol.md) and [simulations](LocalExchange/budget-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The mean bound concerns a restricted pair of time intervals and can be loose. It does not cover a best mode of unknown shape.
+**Current limit.** The comparison needs total mode sensitivity or a calibrated bound. Estimating three normalized sums with independent mode probes can be prohibitively expensive.
 
 ## Progress
 
@@ -1042,8 +1042,9 @@
 | [61J](LocalExchange/coherent.md) | Can a receiver that stores wave amplitudes protect the same ordering? | With arbitrary incident waveforms a nonzero finite-rank response cannot enforce order for every positive delay in an interval. Two flashes can reverse the readings of receivers that agree on every isolated pulse. |
 | [61K](LocalExchange/purity.md) | Can a detector with finite total mode sensitivity reach the fastest protected lag? | With fixed total sensitivity the shortest protected mean lag is an unattained infimum. Every approaching sequence loses response on even its best input mode. |
 | [61L](LocalExchange/two-windows.md) | Can two timed probes turn the limiting argument into a finite check? | Phase cycling gives a finite test of optical ordering without trace calibration. With calibrated total sensitivity a positive interference term forces a gap in the mean lag for separated probes. |
-| [61M](#from-a-wave-to-a-detector-record) | Screen an explicit bound on the strongest response to any unit waveform at a finite excess lag. Check whether a finite set of timing measurements can certify it. | Next |
-| [61N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [61M](LocalExchange/budget.md) | Can three age intervals bound the response of the best possible waveform? | Three trace masses and specified optical orders bound the strongest response. Under full ordering it vanishes at least as fast as the square root of excess mean lag. |
+| [61N](#from-a-wave-to-a-detector-record) | Screen whether a paired reference or a randomized probe can estimate the sensitivity fractions and test the order bound efficiently without assuming a known total trace. | Next |
+| [61O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4462,7 +4463,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 61L.** Completing the square picks the most informative relative amplitude. Two trace inequalities convert the observed discrepancy to time.
 
-**Next assignment, 61M.** Screen an explicit bound on the strongest response to any unit waveform at a finite excess lag. Check whether a finite set of timing measurements can certify it.
+**Decision 876, 31 December 2026.** [61M](LocalExchange/budget.md) Three trace masses and specified optical orders bound the strongest response. Under full ordering it vanishes at least as fast as the square root of excess mean lag. The comparison needs total mode sensitivity or a calibrated bound. Estimating three normalized sums with independent mode probes can be prohibitively expensive.
+
+**Simplicity check after 61M.** Successive projections explain the loss of coherence and give a shorter proof of 61K. An unmeasured phase can still defeat the mass test in the absence of order.
+
+**Next assignment, 61N.** Screen whether a paired reference or a randomized probe can estimate the sensitivity fractions and test the order bound efficiently without assuming a known total trace.
 
 ## Define what light could minimize
 
@@ -6417,6 +6422,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[61K · A fastest response would spread across infinitely many modes](LocalExchange/purity.md)** With fixed total sensitivity the shortest protected mean lag is an unattained infimum. Every approaching sequence loses response on even its best input mode.
 
 **[61L · Two timed pulses put a lower bound on response time](LocalExchange/two-windows.md)** Phase cycling gives a finite test of optical ordering without trace calibration. With calibrated total sensitivity a positive interference term forces a gap in the mean lag for separated probes.
+
+**[61M · Three stretches of time constrain every pulse shape](LocalExchange/budget.md)** Three trace masses and specified optical orders bound the strongest response. Under full ordering it vanishes at least as fast as the square root of excess mean lag.
 
 ## Decide what survives
 
