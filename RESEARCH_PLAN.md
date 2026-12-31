@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 70Z.** Screen the converse. Which scale laws admit simultaneous sharp local fields, and can their existence force uniqueness of every real smear operator?
+**Current assignment — Note 71A.** Screen whether one unsharp local probe with a calibrated second moment suffices to enforce the same sharp field criterion.
 
 ## Current assessment
 
@@ -192,14 +192,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 70Y |
+| Criterion | Assessment after 70Z |
 |---|---|
-| Proof | [70Y](LocalExchange/sharpfields.md) If sharp spacelike measurements commute on the same polynomial-cyclic field space, the common scale law is determinate. Four-particle packets exclude both lognormal examples. |
-| Simplicity | A single approximation test exposes the extra assumption behind a sharp field readout. |
-| Measurable distinction | [Design](LocalExchange/sharpfields-protocol.md) and [simulations](LocalExchange/sharpfields-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [70Z](LocalExchange/sharpcriterion.md) Sharp local field measurements exist exactly when all nonnegative integer weightings of the scale law are Hamburger determinate. In this case the real smear operators have unique closures as self-adjoint observables. |
+| Simplicity | The simultaneous extension problem reduces to a scalar moment criterion. Even an exponential gain is allowed. |
+| Measurable distinction | [Design](LocalExchange/sharpcriterion-protocol.md) and [simulations](LocalExchange/sharpcriterion-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** This conditional proof still assumes a translation-covariant family of sharp measurements. Real detectors can have additional degrees of freedom.
+**Current limit.** The field domain and sharp locality assumptions are substantial. A larger instrument space can change the answer.
 
 ## Progress
 
@@ -1377,8 +1377,9 @@
 | [70W](LocalExchange/onecenter.md) | Can different directions hide different vacuum scales? | With the Maxwell two-point matrix and local cyclicity, central vacuum fluctuations reduce at all polynomial orders to one nonnegative scale. Clustering of one squared probe fixes it. |
 | [70X](LocalExchange/samepowers.md) | Can a bounded reading disagree when all polynomial tests agree? | Two lognormal perturbations preserve every polynomial field expectation and give mean cosines of .194 and .631. Rare gains also defeat a finite-precision fourth-moment bound. |
 | [70Y](LocalExchange/sharpfields.md) | Does sharp locality constrain the tail of the hidden scale? | If sharp spacelike measurements commute on the same polynomial-cyclic field space, the common scale law is determinate. Four-particle packets exclude both lognormal examples. |
-| [70Z](#from-a-wave-to-a-detector-record) | Screen the converse. Which scale laws admit simultaneous sharp local fields, and can their existence force uniqueness of every real smear operator? | Next |
-| [71A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [70Z](LocalExchange/sharpcriterion.md) | Which random scales allow a sharp local field theory? | Sharp local field measurements exist exactly when all nonnegative integer weightings of the scale law are Hamburger determinate. In this case the real smear operators have unique closures as self-adjoint observables. |
+| [71A](#from-a-wave-to-a-detector-record) | Screen whether one unsharp local probe with a calibrated second moment suffices to enforce the same sharp field criterion. | Next |
+| [71B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5819,7 +5820,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 70Y.** A single approximation test exposes the extra assumption behind a sharp field readout.
 
-**Next assignment, 70Z.** Screen the converse. Which scale laws admit simultaneous sharp local fields, and can their existence force uniqueness of every real smear operator?
+**Decision 1123, 31 December 2026.** [70Z](LocalExchange/sharpcriterion.md) Sharp local field measurements exist exactly when all nonnegative integer weightings of the scale law are Hamburger determinate. In this case the real smear operators have unique closures as self-adjoint observables. The field domain and sharp locality assumptions are substantial. A larger instrument space can change the answer.
+
+**Simplicity check after 70Z.** The simultaneous extension problem reduces to a scalar moment criterion. Even an exponential gain is allowed.
+
+**Next assignment, 71A.** Screen whether one unsharp local probe with a calibrated second moment suffices to enforce the same sharp field criterion.
 
 ## Define what light could minimize
 
@@ -8268,6 +8273,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[70X · All powers agree but a bounded reading differs](LocalExchange/samepowers.md)** Two lognormal perturbations preserve every polynomial field expectation and give mean cosines of .194 and .631. Rare gains also defeat a finite-precision fourth-moment bound.
 
 **[70Y · What sharp local measurements add](LocalExchange/sharpfields.md)** If sharp spacelike measurements commute on the same polynomial-cyclic field space, the common scale law is determinate. Four-particle packets exclude both lognormal examples.
+
+**[70Z · When every local field reading is fixed](LocalExchange/sharpcriterion.md)** Sharp local field measurements exist exactly when all nonnegative integer weightings of the scale law are Hamburger determinate. In this case the real smear operators have unique closures as self-adjoint observables.
 
 ## Decide what survives
 
