@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Identical signal light can hide a different preparation](LocalExchange/idler.md) An earlier reference distinguishes two sources with identical signal states in a standard counting test. A separable number mixture also passes, and an electronic veto can fake the violation. [Limits and next step](LocalExchange/README.md#research-record)
 
+[Can three directions explain one quantum?](LocalExchange/what-the-mixer-sees.md) Three phase settings optimally test agreement between two meters. Continuous waves give the same optimum. [Research record and replay](LocalExchange/README.md).
+
 [Does the quickest wave always pay the same amount?](LocalExchange/what-a-contact-fixes.md) Two receivers reach the same energy band in the shortest possible time and match at every power reading. Only one gives a fixed amount. [Proofs, controls and replay](LocalExchange/README.md).
 
 [Can the geometry of time explain a fixed detector payment?](OpticalStates/what-a-date-costs.md) Two pointers keep a lasting date at the least leading cost. Equal time histories and mean gains can still conceal different individual receipts. [Replay Notes 59T–59Z](OpticalStates/README.md#replay).

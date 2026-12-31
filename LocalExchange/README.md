@@ -2,7 +2,9 @@
 
 [Research plan](../RESEARCH_PLAN.md) · [Why a clock was insufficient](../OpticalStates/what-a-date-costs.md) · [One pulse](../ONE_PULSE.md)
 
-We watch an initially empty receiver draw energy from a neighboring source. Which features of individual receipts follow from the geometry of the time history? The size of the largest allowed step is independently calibrated. Its existence is a hypothesis. All results below concern ideal models or proposed tests. No measurements were made.
+Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. All results below concern ideal models or proposed tests. No measurements were made.
+
+**[New guide · Can three directions explain one quantum?](what-the-mixer-sees.md)**
 
 **[Short guide · Does the quickest wave always pay the same amount?](what-a-contact-fixes.md)**
 
@@ -21,7 +23,7 @@ python3 -B LocalExchange/verify.py
 
 The [checker](verify.py) copies the programs into temporary storage and compares 32 tables and 15 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
 
-Each note gives its own design and prior search, code, data, controls, tolerances and decision. The scripts share only the output conventions in [common.py](common.py). All times use the stated inverse angular frequency, and energies are relative to the initially empty receiver. Grid points are deterministic. The hypotheses concern unitary models and assume the Born readout. Statistical rules below are alternative, individually specified experiments. Choose the test before collecting data. If running several for a single claim, divide the desired family error by the number of tests and recalculate the stated sample sizes. Include missing records in the worst direction. Calibration failures require a separate error allocation.
+Each note gives its own design and prior search, code, data, controls, tolerances and decision. The scripts share only the output conventions in [common.py](common.py). Time evolutions use the stated inverse angular frequency. In the later studies the meter reading is calibrated independently from the time generator. Grid points are deterministic. The hypotheses concern unitary models and assume the Born readout. Statistical rules below are alternative, individually specified experiments. Choose the test before collecting data. If running several for a single claim, divide the desired family error by the number of tests and recalculate the stated sample sizes. Include missing records in the worst direction. Calibration failures require a separate error allocation.
 
 ## Research record
 
