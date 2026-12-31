@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 64L.** Screen a direct check of the amount and division of delivered energy behind finite stores. Can two measured imbalances bound both errors without assuming a fixed pulse energy or a discrete answer?
+**Current assignment — Note 64M.** Screen whether a common action follows from the energy check at different frequencies and from symmetry of the routing. Separate a universal constant from a fitted scale and seek the simplest counterexample.
 
 ## Current assessment
 
@@ -124,14 +124,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 64K |
+| Criterion | Assessment after 64L |
 |---|---|
-| Proof | [64K](LocalExchange/twotilts.md) A two-angle test bounds the probability of an energy excursion by 4.45% for an adaptive continuous wave with limited stores. An ideal horizontal photon gives 32.71%. |
-| Simplicity | Two projections coincide at the best mean. Moving away permits fluctuations but incurs a calculable cost. This uses two meters and one random bit. |
-| Measurable distinction | [Design](LocalExchange/twotilts-protocol.md) and [simulations](LocalExchange/twotilts-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [64L](LocalExchange/twoerrors.md) Two random physical switches bound how much the total varied and how strongly it divided between two paths, even behind four finite stores. A leaked switch spoils the inference. |
+| Simplicity | A reference subtraction checks the amount. The difference between two squared lengths checks division without assuming a particle. |
+| Measurable distinction | [Design](LocalExchange/twoerrors-protocol.md) and [simulations](LocalExchange/twoerrors-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A specific preparation, honest energy readout and tight limits on uncounted power are required. Whole particles with ordinary stochastic routing agree here.
+**Current limit.** This requires energies assignable before fresh routing, accurate conservation and a calibrated reference. A tiny division on every launch remains possible.
 
 ## Progress
 
@@ -1139,8 +1139,9 @@
 | [64I](LocalExchange/sixaxes.md) | Can finite storage hide the imbalance of a continuous wave? | Half a unit in reserve defeats the two single-launch summaries. Three random polarization axes give a sequence test with finite storage under an input second-moment bound. |
 | [64J](LocalExchange/pairroute.md) | Can four meters test arbitrary bursts without calibrating the input? | Two differences from four meters test continuous energy delivery with arbitrary pulses and finite storage. Discarding exceptional blocks produces a false positive. |
 | [64K](LocalExchange/twotilts.md) | Can just two analyzer angles replace four meters? | A two-angle test bounds the probability of an energy excursion by 4.45% for an adaptive continuous wave with limited stores. An ideal horizontal photon gives 32.71%. |
-| [64L](#from-a-wave-to-a-detector-record) | Screen a direct check of the amount and division of delivered energy behind finite stores. Can two measured imbalances bound both errors without assuming a fixed pulse energy or a discrete answer? | Next |
-| [64M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [64L](LocalExchange/twoerrors.md) | Can delayed readouts bound both variation in amount and actual division? | Two random physical switches bound how much the total varied and how strongly it divided between two paths, even behind four finite stores. A leaked switch spoils the inference. |
+| [64M](#from-a-wave-to-a-detector-record) | Screen whether a common action follows from the energy check at different frequencies and from symmetry of the routing. Separate a universal constant from a fitted scale and seek the simplest counterexample. | Next |
+| [64N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4877,7 +4878,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 64K.** Two projections coincide at the best mean. Moving away permits fluctuations but incurs a calculable cost. This uses two meters and one random bit.
 
-**Next assignment, 64L.** Screen a direct check of the amount and division of delivered energy behind finite stores. Can two measured imbalances bound both errors without assuming a fixed pulse energy or a discrete answer?
+**Decision 953, 31 December 2026.** [64L](LocalExchange/twoerrors.md) Two random physical switches bound how much the total varied and how strongly it divided between two paths, even behind four finite stores. A leaked switch spoils the inference. This requires energies assignable before fresh routing, accurate conservation and a calibrated reference. A tiny division on every launch remains possible.
+
+**Simplicity check after 64L.** A reference subtraction checks the amount. The difference between two squared lengths checks division without assuming a particle.
+
+**Next assignment, 64M.** Screen whether a common action follows from the energy check at different frequencies and from symmetry of the routing. Separate a universal constant from a fitted scale and seek the simplest counterexample.
 
 ## Define what light could minimize
 
@@ -6986,6 +6991,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[64J · Can four meters check the source as they measure it?](LocalExchange/pairroute.md)** Two differences from four meters test continuous energy delivery with arbitrary pulses and finite storage. Discarding exceptional blocks produces a false positive.
 
 **[64K · Two angles and one running total](LocalExchange/twotilts.md)** A two-angle test bounds the probability of an energy excursion by 4.45% for an adaptive continuous wave with limited stores. An ideal horizontal photon gives 32.71%.
+
+**[64L · How much arrived, and did it split?](LocalExchange/twoerrors.md)** Two random physical switches bound how much the total varied and how strongly it divided between two paths, even behind four finite stores. A leaked switch spoils the inference.
 
 ## Decide what survives
 
