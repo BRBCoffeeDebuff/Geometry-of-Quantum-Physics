@@ -15,6 +15,10 @@ Try force balance at a noncoplanar minimum. Require proof for endpoints before c
 
 If using numerical exploration, take seed 55713. Check resolved gradients to $10^{-6}$ absolute and compare values on symmetric families with [57L](shadowmedian-data.csv). Use analytical reductions for any universal conclusions. No raw statistical inference rests on these diagnostic calculations.
 
+## Subsequent checks
+
+Queries 12–15 followed the reduction to a projected triangle at the pole, after the force calculations suggested a different route. They gave no reliable match for the full comparison. The proof uses a weight perturbation at fixed locations. The earlier experiment with location gradients is retained as a check of the formulas, with no dependence on it in the conclusion. Check strict angular hypotheses and the transition to coinciding directions separately.
+
 ## Queries
 
 ~~~text
@@ -29,4 +33,8 @@ If using numerical exploration, take seed 55713. Check resolved gradients to $10
 9 site:arxiv.org conformal variation Euclidean tetrahedron Neumann Schlaefli angle derivative matrix dual volumes signature edge length formula
 10 site:arxiv.org weighted Euclidean Fermat torricelli points tetrahedra gradient vertices vector equilibrium weights Zachos
 11 site:arxiv.org qubit Werner spherical average 'median' weighted simulation geometry convex inequalities convex partition optimization response 2025 2026
+12 site:arxiv.org stereographic projection weighted median points circle triangle touches disk half sine inequality median of three projections angular force qubit hidden variables
+13 site:arxiv.org projected median tetrahedron sphere angular median sign second maximum projection mean width Kochen Specker qubit simulation noisy measurements trine sqrt3/2
+14 site:arxiv.org simulation qubit Werner proof threshold geometric lemma hemisphere triangle projections disk median sign dual average projection absolute 2026
+15 site:arxiv.org  qubit POVM 'Kochen-Specker model' all qubit measurement 'visibility' simulation uniform 0.866 universal cosine model receiver spherical 2026
 ~~~
