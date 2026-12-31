@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 58V.** Screen whether nonzero phase contrast and correlations across many delays force growing action even with a fixed phase deficit and exact writing. Vary the information available to meter noise.
+**Current assignment — Note 58W.** Screen whether hidden shared noise can approximate even the ideal conditional phase to arbitrarily small fixed error while preserving every label probability and exact bin calibration. Price a physical recording.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 58U](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 58V](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Does light move each time we learn where it is?](OpticalStates/what-the-probe-moves.md) An unpredictable phase check forces movement in a calibrated wave model. The time surface gives the cost of physically recording the estimate. [Replay Notes 58M–58T](OpticalStates/README.md#replay).
 
@@ -84,14 +84,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 58U |
+| Criterion | Assessment after 58V |
 |---|---|
-| Proof | [Derivation](OpticalStates/softrecording-proof.md) and boundary of validity. |
-| Simplicity | A sequence of ramps shows exactly what a fixed tolerance changes. |
-| Measurable distinction | [Tests](OpticalStates/softrecording-check.md) and [results](OpticalStates/softrecording-data.csv). |
+| Proof | [Derivation](OpticalStates/freshnoise-proof.md) and boundary of validity. |
+| Simplicity | One distribution of time triples generates both measured scores. Hidden independence remains an extra condition. |
+| Measurable distinction | [Tests](OpticalStates/freshnoise-check.md) and [results](OpticalStates/freshnoise-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Allowing the extra recorder to lag leaves the physical share dynamics untouched.
+**Current limit.** Earlier physical amounts can predict later noise even under exact calibration against all earlier reports.
 
 ## Progress
 
@@ -953,8 +953,9 @@
 | [58S](OpticalStates/recordedge.md) | Can we write everything the meter learns on the same sheet as the light? | Encoding the monitored share as fixed-scale averages of a wave primitive costs logarithmically growing mean action and linearly growing energy. Point samples alone have zero action infimum. |
 | [58T](OpticalStates/edgecheck.md) | Can we test the recording cost without checking every sequence? | A controller using only the latest sign matches adjacent readings and mean fringes at bounded surface cost. A matched dark output and a history statistic certify an action floor without assuming the full label law. |
 | [58U](OpticalStates/softrecording.md) | How finely must a wave record what a meter learns? | A causal recorder with any fixed positive mean square tolerance can keep both action and energy bounded. The leading action depends on the smaller of bin count and inverse mean square error. |
-| [58V](#from-a-wave-to-a-detector-record) | How much does fresh noise at each probe matter? | Next |
-| [58W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [58V](OpticalStates/freshnoise.md) | Can a meter remember too much? | Two scores drawn across many delays force growing action with fresh probes. A shared list can reproduce every sign statistic at bounded recording cost and positive contrast. |
+| [58W](#from-a-wave-to-a-detector-record) | Is any positive accuracy gap enough to expose the shared list? | Next |
+| [58X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4087,7 +4088,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 58U.** A sequence of ramps shows exactly what a fixed tolerance changes.
 
-**Next assignment, 58V.** Screen whether nonzero phase contrast and correlations across many delays force growing action even with a fixed phase deficit and exact writing. Vary the information available to meter noise.
+**Eight hundred and seventh decision, 31 December 2026.** [58V](OpticalStates/freshnoise.md) derives a many-delay bound and gives an explicit failure under the weaker calibration condition.
+
+**Simplicity check after 58V.** One distribution of time triples generates both measured scores. Hidden independence remains an extra condition.
+
+**Next assignment, 58W.** Screen whether hidden shared noise can approximate even the ideal conditional phase to arbitrarily small fixed error while preserving every label probability and exact bin calibration. Price a physical recording.
 
 ## Define what light could minimize
 
@@ -5904,6 +5909,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[58T · A dark output for the entire history](OpticalStates/edgecheck.md)** A controller using only the latest sign matches adjacent readings and mean fringes at bounded surface cost. A matched dark output and a history statistic certify an action floor without assuming the full label law.
 
 **[58U · A fixed writing tolerance](OpticalStates/softrecording.md)** A causal recorder with any fixed positive mean square tolerance can keep both action and energy bounded. The leading action depends on the smaller of bin count and inverse mean square error.
+
+**[58V · Noise with a memory](OpticalStates/freshnoise.md)** Two scores drawn across many delays force growing action with fresh probes. A shared list can reproduce every sign statistic at bounded recording cost and positive contrast.
 
 ## Decide what survives
 

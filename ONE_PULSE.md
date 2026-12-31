@@ -3201,6 +3201,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A fixed writing tolerance](OpticalStates/softrecording.md) · A causal recorder with any fixed positive mean square tolerance can keep both action and energy bounded. The leading action depends on the smaller of bin count and inverse mean square error.
 
+## 727. Noise with a memory
+
+[Noise with a memory](OpticalStates/freshnoise.md) · Two scores drawn across many delays force growing action with fresh probes. A shared list can reproduce every sign statistic at bounded recording cost and positive contrast.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
