@@ -27,3 +27,13 @@ One coupled combination of branches explains every mean. A second moment resolve
 [Source a1988a3c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a1988a3c014e056d0e7b6866b042e09950c376d9) · [Protocol c5eb8bbf](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c5eb8bbfb3f7fa049d6e548df4e8a9b7b94a88bb) · [Prior work and test design](fork-protocol.md) · [Program](fork.py) · [Data](fork-data.csv) · [Controls](fork-tests.csv)
 
 Next step — Screen how strongly a bound on a single exchange constrains the entire distribution of receipts from a known time history.
+
+### [60B · How much energy could the wave have delivered?](reach.md)
+
+What is the sharpest receipt bound given a wave history and a maximum step? The distance to a span of time derivatives bounds every receipt tail. A conserving chain attains every bound simultaneously, even with a finite budget.
+
+One projection replaces a search over all possible contacts. The core projector inequality is prior work. The exchange cap is supplied. Saturation is possible and has yet to be physically motivated.
+
+[Source ad0848b5](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ad0848b5aa62bfb72c5a8b1d4c8b41ef13f7891c) · [Protocol 712006f7](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/712006f7caae699871bc47c14de3e9bd2b047a1d) · [Prior work and test design](reach-protocol.md) · [Program](reach.py) · [Data](reach-data.csv) · [Controls](reach-tests.csv) · [Replay](README.md#replay)
+
+Next step — Screen whether a receiver approaching the mean ceiling must actually have equally spaced active energies.
