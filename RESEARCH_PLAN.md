@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 67U.** Screen whether recorded upper bounds on block or launch energy can reduce the required number of receivers while retaining arbitrary finite local reserves.
+**Current assignment — Note 67V.** Screen whether a fixed two-port mixer can handle every finite reserve and any positive absorption by looking for rare runs. Calculate the sensitivity to energy error.
 
 ## Current assessment
 
@@ -168,14 +168,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 67T |
+| Criterion | Assessment after 67U |
 |---|---|
-| Proof | [67T](LocalExchange/phasepeaks.md) A fixed mixer and sufficiently independent quarter-turns preserve the repeat test. Four-wise independence alone admits a false positive even with an exact energy audit. |
-| Simplicity | A high moment replaces a uniformly random mixer. The same low moment used for the average test cannot protect this tail. |
-| Measurable distinction | [Design](LocalExchange/phasepeaks-protocol.md) and [simulations](LocalExchange/phasepeaks-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [67U](LocalExchange/metered.md) A verified 1.02 energy ceiling per launch reduces the finite example to 32 receivers and ten launches. The block success bounds are 1.02% for the wave versus at least 28.59% for the photon model at 50% absorption. |
+| Simplicity | A single running heat total per receiver suffices with a time-resolved audit of total energy. |
+| Measurable distinction | [Design](LocalExchange/metered-protocol.md) and [simulations](LocalExchange/metered-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Many phase controls and precise relative powers are required. The broken model can exploit bright bursts.
+**Current limit.** An average power meter cannot verify the extra premise. A filtered sample can give a false success.
 
 ## Progress
 
@@ -1270,8 +1270,9 @@
 | [67R](LocalExchange/quartermix.md) | How much randomness does the quarter-turn experiment need? | Four-wise independence of phase choices suffices for a robust wave bound. An explicit control passes every triple check but focuses all energy in two ports. |
 | [67S](LocalExchange/repeatheat.md) | Can repeated heating test every finite reserve at any positive absorption? | For each finite local reserve and positive absorption, a growing random mixer can separate the wave bound and photon prediction. With one unit saved the example gives below .50% versus 42.57% per block. |
 | [67T](LocalExchange/phasepeaks.md) | Can random quarter-turns replace a uniformly random mixer in the repeat test? | A fixed mixer and sufficiently independent quarter-turns preserve the repeat test. Four-wise independence alone admits a false positive even with an exact energy audit. |
-| [67U](#from-a-wave-to-a-detector-record) | Screen whether recorded upper bounds on block or launch energy can reduce the required number of receivers while retaining arbitrary finite local reserves. | Next |
-| [67V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [67U](LocalExchange/metered.md) | Can a bound on the energy of each pulse replace thousands of modes? | A verified 1.02 energy ceiling per launch reduces the finite example to 32 receivers and ten launches. The block success bounds are 1.02% for the wave versus at least 28.59% for the photon model at 50% absorption. |
+| [67V](#from-a-wave-to-a-detector-record) | Screen whether a fixed two-port mixer can handle every finite reserve and any positive absorption by looking for rare runs. Calculate the sensitivity to energy error. | Next |
+| [67W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5370,7 +5371,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 67T.** A high moment replaces a uniformly random mixer. The same low moment used for the average test cannot protect this tail.
 
-**Next assignment, 67U.** Screen whether recorded upper bounds on block or launch energy can reduce the required number of receivers while retaining arbitrary finite local reserves.
+**Decision 1040, 31 December 2026.** [67U](LocalExchange/metered.md) A verified 1.02 energy ceiling per launch reduces the finite example to 32 receivers and ten launches. The block success bounds are 1.02% for the wave versus at least 28.59% for the photon model at 50% absorption. An average power meter cannot verify the extra premise. A filtered sample can give a false success.
+
+**Simplicity check after 67U.** A single running heat total per receiver suffices with a time-resolved audit of total energy.
+
+**Next assignment, 67V.** Screen whether a fixed two-port mixer can handle every finite reserve and any positive absorption by looking for rare runs. Calculate the sensitivity to energy error.
 
 ## Define what light could minimize
 
@@ -7653,6 +7658,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[67S · Repeated heating and finite storage](LocalExchange/repeatheat.md)** For each finite local reserve and positive absorption, a growing random mixer can separate the wave bound and photon prediction. With one unit saved the example gives below .50% versus 42.57% per block.
 
 **[67T · Rare peaks under random quarter-turns](LocalExchange/phasepeaks.md)** A fixed mixer and sufficiently independent quarter-turns preserve the repeat test. Four-wise independence alone admits a false positive even with an exact energy audit.
+
+**[67U · A ceiling on each launch](LocalExchange/metered.md)** A verified 1.02 energy ceiling per launch reduces the finite example to 32 receivers and ten launches. The block success bounds are 1.02% for the wave versus at least 28.59% for the photon model at 50% absorption.
 
 ## Decide what survives
 
