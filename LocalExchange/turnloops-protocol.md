@@ -18,6 +18,10 @@ Compare spin-two, weight-two spin-three, higher spins and coherent mixtures usin
 
 Primary test conditional on exact isotropy, finite span and the reversal winding. In a programmable analogue with fully accessible outputs, draw two uniform directions independently. Launch one and apply the matched filter for the other. Overall efficiency .8, constant gain. Null — at most .95 of squared norm in spin two. Aim to reject at 6,100 matches in 40,000 independent launches. Alternative pure spin two. Include absences, total absolute bias .002, require both risks below .001. Other tests diagnostic. A finite scan cannot itself prove exact isotropy.
 
+## Amendment after the primary risk calculation
+
+The planned alternative has binomial miss probability .00120019, above .001. Withdraw that design. Preserve it as the first variant. For a fresh experiment keep the same threshold fraction .1525 and use 150,000 launches with 22,875 matches, based on the tail bound $\exp(-2N\cdot.0055^2)$. Allocate .0005 per direction of error to this revised design. No reuse of earlier data and no joint rejection rule. This is a revision after calculation, not a successful initial registration.
+
 ## Search log
 
 ~~~text
