@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · What gets lost when we slide two waves together?](what-sliding-loses.md)**
+**[New guide · What can one delay tell us about a quantum of light?](what-one-delay-fixes.md)**
+
+Notes 63R–63Y separate the form of the conserved total from the probability of a frequency reading. One delay selects action under symmetry and stability assumptions. A [reversed pulse](waitslice.md) tests how closely a physical device can approximate a geometric construction.
+
+**[Previous guide · What gets lost when we slide two waves together?](what-sliding-loses.md)**
 
 Notes 63J–63Q compare a complete phase-sensitive receiver with fixed optics and relative timestamps. A pair of equally close waveforms exposes the limit of a shortest-distance rule. [Matched example and proof](closest.md) · [Numerical checks](closest-steps.csv) · [Integer certificate](checks/closest_bound.py).
 
@@ -47,6 +51,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 63Z** · Screen whether one empty-input delay test on a whole distribution of integer counts selects a single-action record or also permits simultaneous groups. Identify the extra premise and a measurable failure.
 
 ## Replay
+
+**31 December 2026 check through 63Y.** From the [63Q guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/8bef4523115bbb03e2fd163da86200b484e29052) through [63Y](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/946f59b078a68105e828523129cf90c7c4a5ffb8), eight programs added 24 tables and eight figures. The isolated replay reproduced all 308 tables and 103 figures byte for byte. Separately run **python3 -B LocalExchange/checks/slice_bound.py** to verify the two waiting limits and the finite-band score using rational bounds. The [reader guide](what-one-delay-fixes.md) separates the conserved wave action, spectral record and open question of one payment. All results are mathematical or simulated.
 
 **31 December 2026 check through 63Q.** From [63I guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f37c91f0495087e0c5f8a1499d1eb86350d8cb97) through [63Q](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/469a3076b0c27326145c3d1fcc07dd570aa1cac4), eight programs added 24 tables and eight figures. The isolated replay reproduced all 284 tables and 95 figures byte for byte. Separately, **python3 -B LocalExchange/checks/closest_bound.py** verifies the 63Q percentage with integer bounds. The [reader guide](what-sliding-loses.md) separates this mathematical result from the proposed laboratory comparison. No measured data were used.
 

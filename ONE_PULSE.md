@@ -1,5 +1,7 @@
 # One pulse, two possible times, one detector record
 
+[What can one delay tell us about a quantum of light?](LocalExchange/what-one-delay-fixes.md) A single interferometer can select the form of wave action. A common frequency bias can still pass every sum comparison. A timing bound tests a literal interpretation of the harmonic surface. [Proofs and replay](LocalExchange/README.md).
+
 [What gets lost when we slide two waves together?](LocalExchange/what-sliding-loses.md) Two changes have the same minimum distance and the same power spectrum. Without a shared launch clock one is invisible to a pair measurement and the other is detectable. [Proofs and replay](LocalExchange/README.md).
 
 [Can a pulse read a mark and leave it intact?](LocalExchange/what-a-return-costs.md) A fixed contact returns two waves with identical intensity histories and zero overlap. A beam equation gives the shortest duration, and four error rates test a faster claim. [Proofs and replay](LocalExchange/README.md).

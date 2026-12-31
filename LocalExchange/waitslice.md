@@ -2,7 +2,7 @@
 
 [Index](README.md) · [Prior work and test design](waitslice-protocol.md) · [Program](waitslice.py) · [Data](waitslice-data.csv) · [Integer bound](waitslice-certified.csv) · [Mesh](waitslice-steps.csv) · [Delay scan](waitslice-series.csv) · [Replay](README.md#replay)
 
-Suppose a device tries to produce the wave that appears a little way inside the [harmonic sheet](depthfilter.md). The desired answer begins to respond **before the pulse arrives**. Waiting shifts that early part backward relative to the eventual output peak but makes less of it fall before the input. How much waiting would buy an accurate imitation?
+Suppose a device tries to produce the wave that appears a little way inside the [harmonic sheet](depthfilter.md). The desired answer begins to respond **before the pulse arrives**. Waiting shifts the whole response later, so less of it falls before the input. How much waiting would buy an accurate imitation?
 
 **If the error must be at most 1% of unit amplitude at every frequency, a causal device must wait longer than 9.47 times the chosen depth. Waiting 31.83 times the depth suffices.** The best constant is unresolved. Both numbers are in time units divided by time units. These are engineering bounds on a specific waveform transformation, with no lower bound here on how long a photon takes to reach a detector.
 
@@ -48,7 +48,7 @@ $$
 $$
 For $d\ge1$ a constant times $x^3 e^{-x}$ dominates the first scaled integrand. Thus the optimal all-axis error is of order $1/d$ even with unbounded memory. A more sophisticated causal simulator can improve the coefficient.
 
-**Check on the numerical threshold.** At $d=9.47$, $L=5.235$, a [rational lower sum](waitslice-certified.csv) gives $W>0.0100034$. Keeping this **same probe** for every smaller $d$ only increases the integrand. This proves the stated necessity without needing a numerical root or optimality. To reproduce the certificate, partition $[0,20]$ at step $h=1/2048$, discard the tail and integrate $x^3$ exactly in each cell. Use the right endpoint in the denominator and bound $e^{-jh}$ below by $(1-h+h^2/2-h^3/6)^j$ by Taylor's theorem. Round down at each multiplication and lower sum term with $10^{28}$ fixed-point units. Use $\pi<355/113$. The ordinary numerical crossing near 9.47677 serves as a check.
+**Check on the numerical threshold.** At $d=9.47$, $L=5.235$, a [rational lower sum](waitslice-certified.csv) gives $W>0.0100034$. Keeping this **same probe** for every smaller $d$ only increases the integrand. This proves the stated necessity without needing a numerical root or optimality. To reproduce the certificate, partition $[0,20]$ at step $h=1/2048$, discard the tail and integrate $x^3$ exactly in each cell. Use the right endpoint in the denominator and bound $e^{-jh}$ below by $(1-h+h^2/2-h^3/6)^j$ by Taylor's theorem. Round down at each multiplication and lower sum term with $10^{28}$ fixed-point units. Use $\pi<355/113$. The ordinary numerical crossing near 9.47677 serves as a check. For the sufficient delay, a first attempt to use $\arctan(1/d)<1/d$ was slightly too loose at 31.83. Keeping the cubic and fifth-order terms in the alternating upper bound resolves the comparison.
 
 ## An instrument with finite bandwidth
 
@@ -67,6 +67,20 @@ when the probe has positive energy on the measured band. Projecting both pulses 
 At $d=1$ and $0.001\le|w|\le12$, the target score is 0.0722872 and the largest allowed absolute causal score from this test is 0.00151682. **At least 0.07088 amplitude error is required, rounded to five decimals.** The threshold concerns the worst frequency, not every frequency. For $1\le|w|\le2.125$ the omitted energy is 85.3%. The same test then gives zero lower bound. Both long-delay holdouts also give zero in the wider band. The exact obstruction on any open band in [63X](depthfilter.md) does not guarantee this probe will resolve it.
 
 To measure the score, synthesize the projected input with its original normalization and measure the output field coherently against the projected reversed reference. Equivalently, sweep complex transmission and integrate with the signed weights. Fix the clock, phase and gain by a separate through path. Bound spectral truncation, time window, phase error, leakage, sampling between tones, gain drift and random error together to 0.005 absolute on the score. With this verified budget a magnitude above 0.00652 challenges the stated passive causal model. A score differing from 0.0722872 by over 0.005 challenges the literal delayed slice. A wide passband and stable reference are significant experimental requirements. An apparent early response first calls for checks on pre-existing fields, amplification, timing and bandwidth. Standard linear quantum optics on coherent probes has the same mean field as classical filtering. A click-only reader cannot carry out this test.
+
+## Independent interval check
+
+Run **python3 -B LocalExchange/checks/slice_bound.py** from the repository root. This [second calculation](checks/slice_bound.py) uses rational arithmetic without imported simulation data. For $d\ge1$, the function $g(x)=1/[1+(d+Lx)^2]$ is convex since $g''(x)=2L^2[3(d+Lx)^2-1]g(x)^3$. Bound it below by a midpoint tangent and above by an endpoint chord on intervals of width $1/64$ up to 24. Integrate these lines against $x^3e^{-x}$ by the identity
+$$
+ \int_a^\infty x^k e^{-x}dx = e^{-a}\sum_{j=0}^k \frac{k!}{j!}a^j .
+$$
+Use monotonicity of $g$ on the tail and propagate alternating Taylor bounds for $e^{-1/64}$ with outward rounding. This independently confirms both limits for 1% error.
+
+At $d=L=1$ the positive-frequency integrand divided by $4/\pi$ is the real part of $e^{-(1+i)w}/(1+iw)^4$. Its complex derivative has magnitude below 6 for $w\ge0$. On $[0,0.001]$ the real part therefore differs from one by at most $6w$. On $[12,\infty)$ use $e^{-12}/w^4$. For the omitted probe norm omit the exponential and bound the low end by one. Subtracting these enclosures from the full-axis result gives
+$$
+ 0.07228<Z_B(M_1)<0.07230,\qquad \eta<0.00152 .
+$$
+With the unrounded rational bounds the required error on the broad band exceeds 0.07086. These checks bound mathematical integration error only. They say nothing about an instrument's calibration accuracy.
 
 ## Reproduction and decision
 
