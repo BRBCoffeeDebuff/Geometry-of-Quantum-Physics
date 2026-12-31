@@ -3217,6 +3217,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A test of path information](OpticalStates/pathforecast.md) · With fresh future occupation probes the signed score relative to ideal writing is at least the square of weighted relative contrast. A meter sharing probe noise can violate the bound.
 
+## 731. A sealed number and two signs
+
+[A sealed number and two signs](OpticalStates/twosigns.md) · One signed reading and two later signs give zero mean difference for fresh identical probes and 0.1412 for a specified hidden list. A symmetric hidden plan can evade the test.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

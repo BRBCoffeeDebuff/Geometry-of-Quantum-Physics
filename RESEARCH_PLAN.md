@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 58Z.** Screen a direct swap of two subsequent noisy reports against a sealed earlier reading. Find the smallest informative test and establish whether it catches every shared plan.
+**Current assignment — Note 59A.** Return to the physical selector. Screen whether minimizing the action of an actual record favors abrupt whole-path selection over continuous updates at the same measured dephasing history. Compare the grouping result in 34Y with the finite-resolution costs in 58U–58Z and test changes of what is recorded.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 58Y](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 58Z](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Does light move each time we learn where it is?](OpticalStates/what-the-probe-moves.md) An unpredictable phase check forces movement in a calibrated wave model. The time surface gives the cost of physically recording the estimate. [Replay Notes 58M–58T](OpticalStates/README.md#replay).
 
@@ -84,14 +84,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 58Y |
+| Criterion | Assessment after 58Z |
 |---|---|
-| Proof | [Derivation](OpticalStates/pathforecast-proof.md) and boundary of validity. |
-| Simplicity | Ordinary complementarity bounds how much foresight the path can supply. Full-history weights cost many launches. |
-| Measurable distinction | [Tests](OpticalStates/pathforecast-check.md) and [results](OpticalStates/pathforecast-data.csv). |
+| Proof | [Derivation](OpticalStates/twosigns-proof.md) and boundary of validity. |
+| Simplicity | The order test is much simpler than a full phase scan and rules out fewer alternatives. |
+| Measurable distinction | [Tests](OpticalStates/twosigns-check.md) and [results](OpticalStates/twosigns-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** This is a restricted apparatus test. Quantum devices can also have memory.
+**Current limit.** A sealed line measurement is an extra input and a null result cannot certify freshness.
 
 ## Progress
 
@@ -957,8 +957,9 @@
 | [58W](OpticalStates/softlook.md) | Can a hidden plan survive a more accurate phase test? | A meter sharing future noise passes exact report calibration and can approach the ideal phase at bounded recording action for every fixed positive error. Reusing the blur matters. |
 | [58X](OpticalStates/signedhistory.md) | Does a recorded wave already know later answers? | Bounded recording action forces a growing association between earlier heights and later signs beyond the earlier reports. One signed projection can reveal it. |
 | [58Y](OpticalStates/pathforecast.md) | Can information about the path explain the prediction? | With fresh future occupation probes the signed score relative to ideal writing is at least the square of weighted relative contrast. A meter sharing probe noise can violate the bound. |
-| [58Z](#from-a-wave-to-a-detector-record) | Can two later signs reveal shared noise without a whole history? | Next |
-| [59A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [58Z](OpticalStates/twosigns.md) | Which of the next two answers does the meter know better? | One signed reading and two later signs give zero mean difference for fresh identical probes and 0.1412 for a specified hidden list. A symmetric hidden plan can evade the test. |
+| [59A](#from-a-wave-to-a-detector-record) | Can a least-action record favor whole outcomes without presupposing jumps? | Next |
+| [59B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4107,7 +4108,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 58Y.** Ordinary complementarity bounds how much foresight the path can supply. Full-history weights cost many launches.
 
-**Next assignment, 58Z.** Screen a direct swap of two subsequent noisy reports against a sealed earlier reading. Find the smallest informative test and establish whether it catches every shared plan.
+**Eight hundred and eleventh decision, 31 December 2026.** [58Z](OpticalStates/twosigns.md) reduces the apparatus check to an order comparison and retains a shared-noise counterexample.
+
+**Simplicity check after 58Z.** The order test is much simpler than a full phase scan and rules out fewer alternatives.
+
+**Next assignment, 59A.** Return to the physical selector. Screen whether minimizing the action of an actual record favors abrupt whole-path selection over continuous updates at the same measured dephasing history. Compare the grouping result in 34Y with the finite-resolution costs in 58U–58Z and test changes of what is recorded.
 
 ## Define what light could minimize
 
@@ -5932,6 +5937,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[58X · What a signed record predicts](OpticalStates/signedhistory.md)** Bounded recording action forces a growing association between earlier heights and later signs beyond the earlier reports. One signed projection can reveal it.
 
 **[58Y · A test of path information](OpticalStates/pathforecast.md)** With fresh future occupation probes the signed score relative to ideal writing is at least the square of weighted relative contrast. A meter sharing probe noise can violate the bound.
+
+**[58Z · A sealed number and two signs](OpticalStates/twosigns.md)** One signed reading and two later signs give zero mean difference for fresh identical probes and 0.1412 for a specified hidden list. A symmetric hidden plan can evade the test.
 
 ## Decide what survives
 
