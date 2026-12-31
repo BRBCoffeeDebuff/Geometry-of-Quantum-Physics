@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 64F.** Screen a strict per-launch energy budget against the marked delay law. Quantify the least external energy, missed readings or calibration error needed to mimic the ideal records.
+**Current assignment — Note 64G.** Screen whether setting-independent random incident waves with faithful energy readouts can reproduce the delay law. Compare coincident deposits at one delay with one port at twice that delay, without a fixed energy cap.
 
 ## Current assessment
 
@@ -122,14 +122,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 64E |
+| Criterion | Assessment after 64F |
 |---|---|
-| Proof | [64E](LocalExchange/oneprize.md) Under the joint delay assumptions a single extremal score fixes the Poisson count law, excludes silent energy and fixes the action per mark in the total-record representation. |
-| Simplicity | The same pulse tests rate, multiplicity and action, without presupposing a simple Poisson counter. A continuous quiet penalty closes a false match. |
-| Measurable distinction | [Design](LocalExchange/oneprize-protocol.md) and [simulations](LocalExchange/oneprize-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [64F](LocalExchange/hardcap.md) Variance consistency at one delay with a proportional energy cap on every descendant forces deterministic retained energy. The reference coherent law exceeds even a generous fixed cap on 40.22% of launches. |
+| Simplicity | A variance estimate removes observer symmetry, special count laws and identical-copy assumptions from this obstruction. |
+| Measurable distinction | [Design](LocalExchange/hardcap-protocol.md) and [simulations](LocalExchange/hardcap-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Attainment is an extra observation. The result requires faithful records, prescribes the target scale and does not produce a microscopic event.
+**Current limit.** The cap concerns each launch. Conventional coherent-state energy fluctuates, and an additional reservoir or random source changes the comparison.
 
 ## Progress
 
@@ -1131,8 +1131,9 @@
 | [64C](LocalExchange/twoprices.md) | Can one broadband pulse test a single action without measuring individual colors? | Two bounded averages at suitably separated scales certify a common action in the calorimetric model. A mixture at 0.05, 0.5 and 40 can exactly mimic one unit at the usual ratio two. |
 | [64D](LocalExchange/logmatch.md) | Can one comparison test a common action by sliding the energy spectrum? | A calibrated one-count energy profile gives a sharp single-score bound on random action. The largest false match can occur a whole color spacing away. |
 | [64E](LocalExchange/oneprize.md) | Can one launch score check the count law, silent energy and amount together? | Under the joint delay assumptions a single extremal score fixes the Poisson count law, excludes silent energy and fixes the action per mark in the total-record representation. |
-| [64F](#from-a-wave-to-a-detector-record) | Screen a strict per-launch energy budget against the marked delay law. Quantify the least external energy, missed readings or calibration error needed to mimic the ideal records. | Next |
-| [64G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [64F](LocalExchange/hardcap.md) | Can a fixed energy allowance per launch produce the same joint record? | Variance consistency at one delay with a proportional energy cap on every descendant forces deterministic retained energy. The reference coherent law exceeds even a generous fixed cap on 40.22% of launches. |
+| [64G](#from-a-wave-to-a-detector-record) | Screen whether setting-independent random incident waves with faithful energy readouts can reproduce the delay law. Compare coincident deposits at one delay with one port at twice that delay, without a fixed energy cap. | Next |
+| [64H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4844,7 +4845,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 64E.** The same pulse tests rate, multiplicity and action, without presupposing a simple Poisson counter. A continuous quiet penalty closes a false match.
 
-**Next assignment, 64F.** Screen a strict per-launch energy budget against the marked delay law. Quantify the least external energy, missed readings or calibration error needed to mimic the ideal records.
+**Decision 947, 31 December 2026.** [64F](LocalExchange/hardcap.md) Variance consistency at one delay with a proportional energy cap on every descendant forces deterministic retained energy. The reference coherent law exceeds even a generous fixed cap on 40.22% of launches. The cap concerns each launch. Conventional coherent-state energy fluctuates, and an additional reservoir or random source changes the comparison.
+
+**Simplicity check after 64F.** A variance estimate removes observer symmetry, special count laws and identical-copy assumptions from this obstruction.
+
+**Next assignment, 64G.** Screen whether setting-independent random incident waves with faithful energy readouts can reproduce the delay law. Compare coincident deposits at one delay with one port at twice that delay, without a fixed energy cap.
 
 ## Define what light could minimize
 
@@ -6941,6 +6946,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[64D · Use the spectrum itself as the test](LocalExchange/logmatch.md)** A calibrated one-count energy profile gives a sharp single-score bound on random action. The largest false match can occur a whole color spacing away.
 
 **[64E · One score for the count and the energy together](LocalExchange/oneprize.md)** Under the joint delay assumptions a single extremal score fixes the Poisson count law, excludes silent energy and fixes the action per mark in the total-record representation.
+
+**[64F · A fixed budget leaves no fluctuating energy](LocalExchange/hardcap.md)** Variance consistency at one delay with a proportional energy cap on every descendant forces deterministic retained energy. The reference coherent law exceeds even a generous fixed cap on 40.22% of launches.
 
 ## Decide what survives
 
