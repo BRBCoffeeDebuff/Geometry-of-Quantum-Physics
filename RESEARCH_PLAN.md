@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 61H.** Screen whether causality and a calibrated response time alone restore optical order. Test one-sided delay and filter memory without assuming an incremental gain bound.
+**Current assignment — Note 61I.** Screen the finite-gate and reset cost of preserving optical order. Separate the receiver's actual initial state from the memory inferred by a late observer.
 
 ## Current assessment
 
@@ -102,14 +102,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 61G |
+| Criterion | Assessment after 61H |
 |---|---|
-| Proof | [61G](LocalExchange/delayed.md) A translated pulse train attains the overlap bound on excess energy. A strict throughput margin gives quadratic sensitivity to small delays with bounded gain. An abrupt gate defeats any receiver-independent guarantee. |
-| Simplicity | A single angle describes the energy comparison. For a pure delay, spectral width times delay is easier to calibrate than the surface action. |
-| Measurable distinction | [Design](LocalExchange/delayed-protocol.md) and [simulations](LocalExchange/delayed-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [61H](LocalExchange/memory.md) With unknown extra lag up to D and filtered transmission w, a causal linear power response protecting every monotone decision has mean lag at least D√w/(1−w). A staircase attains it. |
+| Simplicity | At 98% transmission a single exponential is within 0.002% of the minimum mean lag. Its decay rate gives a simpler calibration. |
+| Measurable distinction | [Design](LocalExchange/memory-protocol.md) and [simulations](LocalExchange/memory-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The surface cost alone fails at high carrier frequency. Converting the energy bound to click probabilities needs extra receiver physics.
+**Current limit.** The guarantee requires a common linear stage before the nonlinear decision and fails for an advance or a hard cutoff over unlimited observation times.
 
 ## Progress
 
@@ -1035,8 +1035,9 @@
 | [61E](LocalExchange/open.md) | Can an optical inequality fail when the entire measured table is Bell local? | An exact 15-card local model matches all 36 probabilities of the predicted weak source even as it violates the no-enhancement inequality by 0.01275346. |
 | [61F](LocalExchange/exceptions.md) | What fraction of local instructions must violate optical order? | Exactly 0.63767% of the weak model’s local instruction pairs must violate optical order at minimum, to five decimal places in percent. A four-group criterion checks full compatibility. |
 | [61G](LocalExchange/delayed.md) | Can the distance between time histories limit an apparent enhancement? | A translated pulse train attains the overlap bound on excess energy. A strict throughput margin gives quadratic sensitivity to small delays with bounded gain. An abrupt gate defeats any receiver-independent guarantee. |
-| [61H](#from-a-wave-to-a-detector-record) | Screen whether causality and a calibrated response time alone restore optical order. Test one-sided delay and filter memory without assuming an incremental gain bound. | Next |
-| [61I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [61H](LocalExchange/memory.md) | How fast can a causal receiver protect optical order against an unknown delay? | With unknown extra lag up to D and filtered transmission w, a causal linear power response protecting every monotone decision has mean lag at least D√w/(1−w). A staircase attains it. |
+| [61I](#from-a-wave-to-a-detector-record) | Screen the finite-gate and reset cost of preserving optical order. Separate the receiver's actual initial state from the memory inferred by a late observer. | Next |
+| [61J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4434,7 +4435,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 61G.** A single angle describes the energy comparison. For a pure delay, spectral width times delay is easier to calibrate than the surface action.
 
-**Next assignment, 61H.** Screen whether causality and a calibrated response time alone restore optical order. Test one-sided delay and filter memory without assuming an incremental gain bound.
+**Decision 871, 31 December 2026.** [61H](LocalExchange/memory.md) With unknown extra lag up to D and filtered transmission w, a causal linear power response protecting every monotone decision has mean lag at least D√w/(1−w). A staircase attains it. The guarantee requires a common linear stage before the nonlinear decision and fails for an advance or a hard cutoff over unlimited observation times.
+
+**Simplicity check after 61H.** At 98% transmission a single exponential is within 0.002% of the minimum mean lag. Its decay rate gives a simpler calibration.
+
+**Next assignment, 61I.** Screen the finite-gate and reset cost of preserving optical order. Separate the receiver's actual initial state from the memory inferred by a late observer.
 
 ## Define what light could minimize
 
@@ -6379,6 +6384,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[61F · How often would a local explanation have to break optical order?](LocalExchange/exceptions.md)** Exactly 0.63767% of the weak model’s local instruction pairs must violate optical order at minimum, to five decimal places in percent. A four-group criterion checks full compatibility.
 
 **[61G · How much can a slight delay change the optical test?](LocalExchange/delayed.md)** A translated pulse train attains the overlap bound on excess energy. A strict throughput margin gives quadratic sensitivity to small delays with bounded gain. An abrupt gate defeats any receiver-independent guarantee.
+
+**[61H · How fast can a receiver forget the pulse?](LocalExchange/memory.md)** With unknown extra lag up to D and filtered transmission w, a causal linear power response protecting every monotone decision has mean lag at least D√w/(1−w). A staircase attains it.
 
 ## Decide what survives
 

@@ -12,9 +12,9 @@ Notes 60A–60G start from an empty receiver and a calibrated maximum step. Note
 
 **[Short guide · Does the quickest wave always pay the same amount?](what-a-contact-fixes.md)**
 
-[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md) · [60X](filters.md) · [60Y](angles-filter.md) · [60Z](profiles.md) · [61A](shutters.md) · [61B](motion.md) · [61C](leakage.md) · [61D](ordering.md) · [61E](open.md) · [61F](exceptions.md) · [61G](delayed.md)
+[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md) · [60X](filters.md) · [60Y](angles-filter.md) · [60Z](profiles.md) · [61A](shutters.md) · [61B](motion.md) · [61C](leakage.md) · [61D](ordering.md) · [61E](open.md) · [61F](exceptions.md) · [61G](delayed.md) · [61H](memory.md)
 
-**Next assignment 61H** · Screen whether causality and a calibrated response time alone restore optical order. Test one-sided delay and filter memory without assuming an incremental gain bound.
+**Next assignment 61I** · Screen the finite-gate and reset cost of preserving optical order. Separate the receiver's actual initial state from the memory inferred by a late observer.
 
 ## Replay
 
@@ -25,7 +25,7 @@ python3 -m pip install -r LocalExchange/requirements.txt
 python3 -B LocalExchange/verify.py
 ~~~
 
-The [checker](verify.py) copies the programs into temporary storage and compares 74 tables and 33 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
+The [checker](verify.py) copies the programs into temporary storage and compares 76 tables and 34 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
 
 Each note gives its own design and prior search, code, data, controls, tolerances and decision. Scripts share output conventions in [common.py](common.py). For 61F, run [61E](open.py) first to generate the [exact inputs](open-cells.csv) for [61F](exceptions.py). The checker does this automatically. Time evolutions use the stated inverse angular frequency. In the later studies the meter reading is calibrated independently from the time generator. Grid points are deterministic. The hypotheses concern unitary models and assume the Born readout. Statistical rules below are alternative, individually specified experiments. Choose the test before collecting data. If running several for a single claim, divide the desired family error by the number of tests and recalculate the stated sample sizes. Include missing records in the worst direction. Calibration failures require a separate error allocation.
 
@@ -360,3 +360,13 @@ A single angle describes the energy comparison. For a pure delay, spectral width
 [Source 89b0b1d1](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/89b0b1d1def3c72bb3fd561defad50c0060e41f3) · [Protocol c316ab3e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c316ab3ef7a402cc8d39ea4bb4a5ee634bb73358) · [Prior work and test design](delayed-protocol.md) · [Program](delayed.py) · [Data](delayed-data.csv) · [Train](delayed-train.csv) · [Checks](delayed-tests.csv) · [Replay](README.md#replay)
 
 Next step at this checkpoint — Screen whether causality and a calibrated response time alone restore optical order. Test one-sided delay and filter memory without assuming an incremental gain bound.
+
+### [61H · How fast can a receiver forget the pulse?](memory.md)
+
+How fast can a causal receiver protect optical order against an unknown delay? With unknown extra lag up to D and filtered transmission w, a causal linear power response protecting every monotone decision has mean lag at least D√w/(1−w). A staircase attains it.
+
+At 98% transmission a single exponential is within 0.002% of the minimum mean lag. Its decay rate gives a simpler calibration. The guarantee requires a common linear stage before the nonlinear decision and fails for an advance or a hard cutoff over unlimited observation times.
+
+[Source 9739f012](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9739f012801b2fa8c44598dcae4083b18f18a3fe) · [Protocol 3cf6220f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3cf6220fc2c6ccc0be3a0cde4b0aeba4817f35e1) · [Prior work and test design](memory-protocol.md) · [Program](memory.py) · [Data](memory-data.csv) · [Checks](memory-tests.csv) · [Replay](README.md#replay)
+
+Next step at this checkpoint — Screen the finite-gate and reset cost of preserving optical order. Separate the receiver's actual initial state from the memory inferred by a late observer.
