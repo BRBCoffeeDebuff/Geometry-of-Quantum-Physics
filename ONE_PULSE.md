@@ -3029,6 +3029,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [How far must a pulse move a recording?](OpticalStates/movecost.md) · Five times the blank rate plus one tenth of the scaled squared transport bounds every pulse event after Gaussian smoothing, regardless of mode count. The ideal geometry budget gives 16.43% versus 18.95% for coherent counting.
 
+## 684. Two choices of what to cancel
+
+[Two choices of what to cancel](OpticalStates/twonulls.md) · At the design point the wave overlap is 0.607. Either test alone permits 0.702, while a common classical record permits at most 0.513.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
