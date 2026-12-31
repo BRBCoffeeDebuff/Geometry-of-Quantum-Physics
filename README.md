@@ -6,7 +6,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [One lamp and the directions it can see](LocalExchange/skyport.md) A receiver with gain everywhere on one helicity must produce some orthogonal success responses. For two fixed electric dipole outputs the least gain is at most half the largest, sharply. [Limits and next step](LocalExchange/README.md#research-record)
+**Current finding** · [The least angular change a receiver can make](LocalExchange/slowbend.md) With one helicity and no blind direction, minimizing peak ray speed fixes the three-dimensional spin-one response. Minimizing mean squared speed fails. [Limits and next step](LocalExchange/README.md#research-record)
 
 [How much does a frequency carry?](LocalExchange/how-much-a-frequency-carries.md) If one high note has two possible charge levels and each low note has two, a pair of independent lows has at least three totals. This mismatch limits interference. [Studies and replay](LocalExchange/README.md).
 
@@ -1103,6 +1103,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [69P · If we choose partners late, can we drop source independence?](LocalExchange/latepair.md) | Random partners test agreement inside a batch even with correlated labels. A common random action passes every such comparison. |
 | [69Q · Does the twist of circular polarization fix how much action passes?](LocalExchange/skyturn.md) | The known helicity twist gives the phase of a bent wave. It survives arbitrary changes in amplitude and therefore cannot fix a mechanical impulse. |
 | [69R · How many amplitudes must feed one all-sky indication?](LocalExchange/skyport.md) | A receiver with gain everywhere on one helicity must produce some orthogonal success responses. For two fixed electric dipole outputs the least gain is at most half the largest, sharply. |
+| [69S · Which receiver changes least as the ray turns?](LocalExchange/slowbend.md) | With one helicity and no blind direction, minimizing peak ray speed fixes the three-dimensional spin-one response. Minimizing mean squared speed fails. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
