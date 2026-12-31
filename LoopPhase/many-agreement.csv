@@ -1,0 +1,5 @@
+device,mean,min_edge,max_edge,same_edge,reshuffled
+pairs,0.25,-3.330669073875e-16,1,0.625,0.53125
+uniform,0.25,0.25,0.25,0.53125,0.53125
+random_phases,0.25,0,1,0.625,0.53125
+shared_phase_drift,0.25,0,1,1,

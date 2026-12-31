@@ -1,0 +1,3 @@
+test,bias,unsafe,design,sense,launches,cutoff,size,power,status,case,rate,replications,rejected
+mixed_optimized,0.002,0.8353333333333,0.878,at_least,1097,945,0.00983120228837,0.9555038490432,usable,bounded,0.8353333333333,50000,0.01016
+mixed_optimized,0.002,0.8353333333333,0.878,at_least,1097,945,0.00983120228837,0.9555038490432,usable,external,0.878,50000,0.95754

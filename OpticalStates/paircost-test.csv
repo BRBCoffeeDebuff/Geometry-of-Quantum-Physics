@@ -1,0 +1,2 @@
+n_each,bias,min_hit,max_joint_click,max_blank,size,alt_joint_click_max,miss
+30000,0.0003,348,88,61,0.04123483090449,0.001216455213742,0.0002011848138516

@@ -1,0 +1,13 @@
+model,sign,first,second,lone,combined
+incident_A,1,0,0,1,0
+incident_A,-1,0,0,1,0
+sharp,1,0.25,0.25,0.5,0.5
+sharp,-1,0.25,0.25,0.5,0.5
+aux_control,1,0.3125,0.3125,0.375,0.625
+aux_control,-1,0.3125,0.3125,0.375,0.625
+early_choice,1,0.3125,0.3125,0.375,0.625
+early_choice,-1,0.3125,0.3125,0.375,0.625
+uneven,1,1,0,0,1
+uneven,-1,1,0,0,1
+boundary,1,0.5,0.5,0,1
+boundary,-1,0.5,0.5,0,1

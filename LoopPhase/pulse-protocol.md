@@ -1,0 +1,61 @@
+# 29H · Can ordinary calibration pulses check a later energy label?
+
+28 December 2026 UTC · [Source 63097b9](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/63097b9e138ecc19db8612a495d5b706685286a1) · [Thermal loophole](thermal.md) · [Trusted clock comparator](clock.md)
+
+**Small claim.** Use two phase-randomized coherent inputs, with independently specified Poisson populations in the same clock sectors. Within each sector even the spectator state must match between preparations. Can two bounded averages of a destructive meter's report bound its wrong-label probability on a third specified mixture? No true label is observed. Seek the best uniform coefficient for an integer report among fixed single-trial losses in $[0,1]$ with arbitrary choice probabilities for the two preparations. Treat a continuous reading separately.
+
+## Prior evidence and what remains
+
+* [Pauwels et al.](https://arxiv.org/abs/2606.14365), 2026 preprint, Eqs. (2)–(3) and seven-intensity table in the experiment, use the detector's ability to guess a preparation to certify genuine resolution. A permutation of detector labels can preserve the guessing score. We want absolute assignment against an independently calibrated label. [Grygar et al.](https://doi.org/10.1364/OE.463786), [Fig. 1 and §2](https://arxiv.org/abs/2208.12521), use two thermal probes and vacuum to certify a different property of photon-number detector effects. [Hloušek et al.](https://doi.org/10.1103/PhysRevLett.126.043601), [open version](https://arxiv.org/abs/2101.03509), give the earlier detector test. These and detector tomography precede characterization using few ordinary probes.
+* [Kanamori, Hido and Sugiyama, JMLR 2009](https://www.jmlr.org/papers/volume10/kanamori09a/kanamori09a.pdf), §2.2, p. 1395, expansion of $J_0$ immediately after Eq. (1), is the closest algebraic identity. Squared error in a likelihood ratio can be estimated using expectations under two laws. In our application the training variable is an unobserved level and a possibly randomized report together. The cross term becomes a separate intensity. Count this idea as prior work.
+* [Reid and Williamson, JMLR 2011](https://www.jmlr.org/papers/v12/reid11a.html), [Theorems 7–8](https://arxiv.org/abs/0901.0356), relate proper scoring rules, regret and statistical information for binary experiments. The response function in this application can take arbitrarily many integer values. We seek a minimum penalty at **every wrong integer** relative to a separately specified target distribution. This is a different objective from guessing the incident brightness. Screened design of bounded scoring rules, forecast incentives, distinguishability and error estimates. No claim of priority for the optimization.
+* [Ozawa, npj Quantum Information](https://doi.org/10.1038/s41534-018-0113-z), [Theorem 3(v)](https://arxiv.org/abs/1806.03780), identifies dephased mean squared noise in a phase average. See [29B](clock-protocol.md) for noise, feedback and consistency references. We replace a controlled phase by preparation statistics, preserving the dependence on a trusted clock and dephasing.
+* Used open versions, scholarly indexing, publisher metadata and subsequent work where available. Exact equation numbers follow the open texts. Searches did not cover all citations or establish novelty.
+
+## Comparison fixed before extending the mathematics
+
+1. For a stable common conditional response, try a transformed squared error using powers of the ratio of the intensities. Test zero, arbitrary nonnegative real readings, integer labels, saturation, a blank, degeneracy, continuous versus finite phase averaging, and a brightness flag. Try to improve the integer penalty with bounded scores. Prove optimality or preserve a counterexample. Compare to a finite linear program, refining the label count, and evaluate tiny tail weights separately from numerical tolerances.
+2. Primary target mean one, two calibration means $H=2.25$ and $L=1.5$, independent random choice. Hold out the actual target-input error from the construction. Challenge with the wrong response redrawing a fresh Poisson answer of mean one, a meter reporting zero or double, a fraction of upward nearest-neighbor errors, rounding, and a device that knows the setting. Check other targets and both orders of control brightness relative to the target. Compare direct Fock-space evolution and detector effects to an independent classical conditional calculation. Nominal tolerance $10^{-9}$ for resolved examples. Keep finite-dimensional failures.
+3. Primary decision challenges a perfect integer meter against at least 10% errors at the target. Use size .01, power .95 and consider two budgets for absolute systematic error on the aggregate bounded score, .005 as in 29B and .0002 as a more demanding case. Check separately whether the 29B comparison of at most 1% versus at least 10% is possible from this score. Precompute any choice of weights before seeing test data. Account for count truncation, intensity uncertainty, residual coherence, side channels, source reset, no result and readout. No selection on successful reporting. Use the other scores as diagnostic calculations, not multiple significance tests.
+4. Separate the clock label, the late meter reading, and what a reservoir actually gained. Standard quantum optics computes the same probabilities. A classical counter with a supplied latent Poisson input can be a second comparator. Track assumptions and resource savings against the randomized reference of 29B.
+
+## Search ledger
+
+~~~text
+m4548  coherent state detector tomography two probe intensities self testing photon number resolving detector exact calibration Poisson generating functions diagonal POVM photon statistics finite probes
+m4549  certifying number resolving measurement with two coherent states phase randomized benchmark perfect detection photon number assignment fidelity detector response infinite outcomes
+m4550  quantum detector tomography finite coherent states detector characterization identification diagonal detector perfect matching Poisson distribution two intensities stochastic matrix equality Markov kernel
+m4551  Poisson thinning two input intensities stochastic kernel identity preserves two distributions strict likelihood ratio sufficiency quantum measurement certification photon number detector
+m4552  quantum optics certify ideal photon number resolving detector calibration few coherent states moment Laplace generating functions click detectors nonclassical detector certification
+m4553  photon detector tomography arbitrary two coherent probe states self characterization efficiencies number resolving homodyne click multiplexing measurement credentials 2026
+m4554  exponential tilting measure quadratic risk estimation two ensembles exponential squared error finite differences Robbins Poisson estimator Stein unbiased risk estimation transformed loss
+m4555  certify individual responses weighted mean square conditional risk importance sampling covariate shift two prior distributions likelihood ratio conditional variance Blackwell sufficiency posterior reconstruction
+m4556  quantum detector tomography self testing sharp observable two thermal probes displaced thermal states verify Fock measurement fidelity classical eigenstates mixtures
+m4557  quantum measurement sharpness via Fisher information preserved under coarse graining two states equality information loss fidelity relative entropy detector calibration conditional measurement
+m4558  Poisson mixtures verification reconstruction fidelity energy measurement exponential weights orthogonality nonparametric classifier photon detectors two intensities classical states calibration detector tomographic witnesses
+m4559  thermal light two thermal states quantum detector tomography non Gaussian witness Lachman Fiurasek two thermal probes photon counter calibration
+m4560  measurement of generating function photon number distributions using on off detectors no-click probability attenuation loss single moment Laplace transform two sources
+m4561  least squares importance fitting density ratio estimation uLSIF squared loss two distributions formula Sugiyama Kanamori direct density ratio identical under data processing f divergence
+m4562  Brier score regret squared loss binary scoring rule likelihood ratio calibration two simple hypothesis Bayes posterior variational chi-squared divergence projection data processing estimator two samples
+m4563  variational Pearson chi-square divergence maximal correlation estimate density ratio two distributions quantum measurement equality sharp quantum calibration classical channel information loss theorem Blackwell sufficient statistic
+m4564  quantum detector tomography calibration equality measurement data processing saturation quantum Fisher information eigenstates diagonal thermometer two input states accuracy
+m4565  quantum measurements statistical sufficiency equality functional Bures distance fidelity equality POVM distinguishability commuting two states Petz measurement saturation two diagonal mixtures recovery
+m4566  quantum approximate measurement state dependent calibration noise rms error Busch Ozawa two unsharp measurements POVM deviation measured in two states measurement operator difference rms cross term
+m4567  quantum detector tomography "two" thermal probes detector calibration thermal state photon counting Fiurasek detector witness Fock state diagonal 2025
+m4568  quantum calibration photon energy estimates Poisson error certification exact photon number resolving tomography thermal states two intensities weighted error least squares test optical detectors 2026
+m4569  controlled-phase interferometer energy verification Poisson distribution wrong label alarm measurement detector mismatch two coherent calibration probes error bound
+m4570  quantum detector tomography measurement with thermal light Fock detector diagonal no-click calibration photon number filtering thermal probe POVM self testing quantum measurement verification recent work
+m4571  quantum measurement noise rms error three state method Ozawa two state method joint measurements probabilistic estimation measurement theoretical 2019
+m4572  quantum analogue unbiased quadratic error observables Kolmogorov classical calibration direct Pearson divergence f-estimation likelihood ratio measurement test comparison ensembles
+m4573  photon counting black box detector measurement certification two-mode squeezed thermal probe reconstruction simple test 2026
+m4574  bounded optimal scoring rules maximize minimum incentive misreport differential privacy binary beliefs discrete posterior likelihood ratio adjacent reports proper scoring linear program
+m4575  optimal proper scoring rules truthful reporting maximizing minimum loss wrong report bounded reward discrete beliefs local adjacent constraints Brier Chen Yu
+m4576  strongly proper scoring rules maximal effort bounded binary ordered finite types misreporting regret lower bound least cost linear program limited liability
+m4577  Blackwell experiments two input distributions quantitative deficiency approximate reverse data processing total variation channel reconstruct labels likelihood ratio strict operator two priors
+m4578  optimal hypothesis test certification calibration photon resolving detectors two coherent states Pauwels genuine resolution 2026 number measurement assignment fidelity witness diagonal measurement
+m4579  Poisson statistical experiment truthful scoring rule one prior mixed Poisson two intensities displacement energy mismatch optimal witness bound detector quantum measurement
+m4580  bounded proper scoring rule separating strongly truthful scoring rules binary outcome generalization optimal contract adjacent incentive LP prior type weights
+m4581  Bayes risk proper scoring rule maximal discrimination 2 hypotheses discrete mechanism optimal score finite set posterior belief bounded payoff 2025 2026
+m4582  weak learner optimal scoring rule incentivizing precision finite belief bounded scoring rules robust mechanism peer prediction indicator threshold
+m4583  generalized proper scoring rule max min divergence bounded losses assignment errors two mixtures measurement certification classical statistics
+~~~

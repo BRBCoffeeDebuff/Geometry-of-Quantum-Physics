@@ -1,0 +1,13 @@
+# Checking the two error scales
+
+[Guide](edgecost.md) · [Proof](edgecost-proof.md) · [Protocol](edgecost-protocol.md)
+
+Run `python3 -B edgecost.py` and `python3 -B edgecost_plot.py` here using Python 3.12.14 and the [pinned stack](README.md#replay). [Calculation](edgecost.py) and [figure](edgecost_plot.py). Four deterministic tables and the figure reproduced byte for byte.
+
+* [Natural-log errors and budgets](edgecost-data.csv). Change frequency coordinate to $\arctan(\sqrt\lambda x)$ to keep the key region resolved. Solve for the multiplier and integrate the error at the near edge of the cosine. Use a scaled normal tail, factoring out $\Phi(-\sqrt F)$. In variable $y=\lambda s^2(1+z)$ the scaled CDF is at most $e^{-y}$, so omitting $y>90$ costs at most $e^{-90}/(\lambda s^2)$ in the scaled integral. At the highest budget the compact negative log divided by budget is .12514 and the squeezed negative log divided by its square root is 1.57785. These are properties of two implemented designs.
+* [Independent quadrature](edgecost-check.csv). Use 32, 128 and 512 Gauss points directly in frequency. Reconstruct the actual normalized direction, optical loss and mean shift, then average position errors without rescaling. A first absolute integration tolerance of $10^{-13}$ hid approximately .8% relative error at $n=1024$. Retain the warning and use $10^{-190}$ with relative tolerance $10^{-10}$ for the resolved check. Final mesh differences satisfy both absolute and relative $10^{-6}$. A coarse grid fails at the narrowest feature.
+* [Cut band](edgecost-cut.csv). Keep the original amplitude above cutoff $c$, discarding lower frequencies with no renormalization. The unlimited cost becomes $1/c+c-2$. The matched partner design approaches 98.01 at .01 cutoff. This is a control of the singular hypothesis.
+
+## Primary result is experimentally unresolved
+
+At incident mean excitation cap 16 use a blind choice of the [confined wave](edgecost-proof.md) with sign read in the selected output position or [47V](lostfield-check.md) with a protected partner of excitation 16 and ideal coherent binary decoding. Apply fair independent signs, account for every trial, calibrate phase, squeezing, spectral profile, actual power loss near the edge, acquisition time, partner retrieval, tails, missing responses and decision electronics separately. The [rates](edgecost-test.csv) .001111 and .001820 have overlapping .002 bias intervals. **No sample size** resolves those models uniformly at .01 error risks under that allowance. Even to separate their intervals requires bias below .000355 per model. Other budgets are numerical challenges only. No new observations or departure from quantum mechanics.

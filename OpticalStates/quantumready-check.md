@@ -1,0 +1,26 @@
+# What is covered by the entangled-memory test?
+
+[Reader guide](quantumready.md) · [Proof](quantumready-proof.md) · [Protocol](quantumready-protocol.md) · [Code](quantumready.py) · [Figure](quantumready_plot.py)
+
+From the root in the [optical environment](README.md#replay), run with assertions enabled.
+
+~~~sh
+OPENBLAS_NUM_THREADS=1 python3 -B OpticalStates/quantumready.py
+OPENBLAS_NUM_THREADS=1 python3 -B OpticalStates/quantumready_plot.py
+~~~
+
+## Checks with different failure modes
+
+* [Integer certificate](quantumready_certificate.py) and [cells](quantumready-cells.csv). The coordinate columns use hundredths. Degree conversion, subdivision and sign checks are exact. The central box checks a positive Hessian around a stationary zero. Removing that step would leave an unresolved interior zero. Changing the cuts during proof development mattered. The wider proposed Hessian rectangle $[.68,.79]\times[.06,.11]$ failed at $a=.76,t=.68,c=.06$ with negative determinant. Narrower cuts cover the same total domain using direct positivity further out.
+* [Arc](quantumready-arc.csv). For 31 parameter values and the two specified contacts, compare a scalar maximization of [45P](halfway-proof.md), the new line and the two physical projectors directly. Agreement within $10^{-9}$. The dual bound is a proof for all receivers. The attaining example need only be one receiver pair.
+* [Two-state search](quantumready-search.csv). Diagonalize the half effect as $P=\mathrm{diag}(x,y)$. Use the projection $Z^\dagger Z$ for $Z=(\sqrt P,\sqrt{I-P}\,W)$, with $W$ a real rotation. Take the same construction at both sites. For each pair of effects, explicitly compress with the two input vectors and find the largest eigenvalue of $A\otimes I+I\otimes B-kP\otimes Q$. This optimizes over all joint memory states for those effects. Differential evolution with seed 12 and tolerance $10^{-12}$ found the classical value within $10^{-8}$ for nine pairs of $s,k$. The plot fixes the two eigenvalues for $k=2.4$ and varies the rotation. An optimizer restricted to a family could miss a better strategy.
+* [Separate complex readouts](quantumready-random.csv). Independently drawn projectors of varying ranks on each side via complex normal QR, 100 pairs per row, generator seed 4517. Include unequal memory dimensions up to 6 and 7. Check the local operator bound for a randomly chosen positive multiplier and optimize the joint state exactly up to eigensolver precision. Numerical tolerances $10^{-9}$ for inequalities and $10^{-10}$ for the eigenvector score. No random sample determines the sharp value. The random settings are validation cases selected during analysis, without a blind empirical holdout.
+* [Broken controls](quantumready-limits.csv). A label that separately reveals full versus half allows a binary switch scoring 2, even if the nominal optical inputs are unchanged. It changes the measurement or supplies distinguishable information. Also, extrapolating the scalar proof to $k=6$ at the same overlap fails. With $u=1+\sqrt{k^2-k+1},a=k/u,p=q=.18$, the scalar envelope gives 1.30580 versus a classical maximum of about 1.29731. A loose envelope is not a pair of quantum measurements. The entire 45P curve with entangled memory remains open.
+
+## Physical comparison
+
+Use the [three interleaved settings, launch records, loss and dark model from 45P](halfway-check.md). A product of coherent output waves has the required input overlap at matched phase and shape for normalized action up to about 3.35. This is a bound on the full local **input accessible to each apparatus**. Verify power, pulse envelope, phase, gates, mode content and isolation from control labels independently. Separately characterize jitter, detector recovery and backgrounds. Challenge isolation by deliberately enabling a setting marker and checking that a receiver using it can beat the line. Require launch spacing and memory preparation consistent with independent trials for the statistical rule. The score theorem itself holds for each fixed shared initial state.
+
+Use one decision for both memory models. Keep every silent launch and simultaneous report. In the [reference records](halfway-record.csv) with .8 efficiency, .0002 independent dark probability and a one-photon source allowing 1% two-photon contamination, expected $S-2.4C-1.4$ is at least .195216. The nominal coherent probes and ordinary lossy counters give negative scores. The proved product-probe maximum is about $-.00665$. Retain the weaker predeclared zero bound, allowing .002 additive systematic error per probability, or .0088 on the score. Reject if the measured score exceeds .0976081 with [2,500 independent launches per setting](halfway-test.csv). The one-sided Hoeffding risks for the null and reference are each below .00621. Neither the nine exploratory optimizations nor any new slope is an additional decision on data.
+
+A violation would challenge the joint assumptions of independent product probes, guaranteed overlap, fixed local quantum readout and isolation. A one-photon source does not obey the input assumptions. Its split state carries correlations at the source. A laser and a photon at equal mean energy cannot be substituted for each other in this comparison. No physical measurements were taken.

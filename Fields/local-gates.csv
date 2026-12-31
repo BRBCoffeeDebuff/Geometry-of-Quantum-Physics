@@ -1,0 +1,2 @@
+d,cut,upper_low,upper_minus,upper_high,upper,t,dark_bound,lower,homodyne_z,best_quadrature,silent_global_hit,per_arm_bias,trials_per_arm,reject_if_zero_vacuum_and_hits_at_least
+0.0001,5.52620422318571,0.00279314350135786,0.000266273919698288,0.0597681575708342,0.0983721637707545,6400,9.91532142366537e-05,0.0572218238008165,3.89059188641309,0.00170347414348349,1,1e-05,40986,4219

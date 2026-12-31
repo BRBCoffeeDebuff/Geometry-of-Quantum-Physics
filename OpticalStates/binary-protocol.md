@@ -1,0 +1,41 @@
+# 38G · Is there a second penalty for measuring the incomplete record?
+
+29 December 2026 UTC · [Source e7e53e8](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e7e53e896b59597923ff8ba7115328f72c6c1263) · [Finite recording](memory.md) · [Vacuum calibration](filters.md)
+
+## Claim to screen
+
+For the fixed binary law $p(q)=\alpha e^{-\lambda\sum_j(u_j,q)^2}$ on coherent waves with $\|q\|^2\le M$, what is the smallest possible worst-case absolute **error in probability** with only the raw field in $(1-L,1)$? First allow exact knowledge of its mean on that interval, then allow just one fixed quantum effect in the interval algebra. Start with a single real unit template and the physically admissible prefactor from 38D. Can a simple exponential of the visible squared match meet the best classical error exactly? Check the logarithms of the two probability envelopes and the effect norm constraint. For a finite list ask at least for a sharp long-record limit.
+
+## Closest results and limits
+
+* [Foucart, §2, Eqs. 3–5 and Theorem 1](https://foucart.github.io/publi/OR_QuadraticQ_v3.pdf#page=3), [listed as provisionally accepted by PNAS](https://foucart.github.io/papers.html), takes the midpoint and half-range of a scalar quadratic target at fixed observations and treats global quadratic recovery in finite dimension. Take this optimal recovery principle as prior work. A monotone function changes the endpoints before taking their midpoint. Here an infinite-dimensional real projection leaves a finite-dimensional relevant part. A classical choice of midpoint is not necessarily the diagonal of one bounded effect.
+* [Jenčová, preprint §4, Theorem 3 and discussion](https://arxiv.org/pdf/1512.07016#page=18) gives statistical comparisons involving families of experiments and randomization. The problem here asks about a single binary response on an action ball. [Optimal fields, preprint Prop. 5.2](https://arxiv.org/pdf/2611.17948#page=28) and [finite-mode regional approximation, preprint around Prop. 2](https://arxiv.org/pdf/2612.10065#page=26) treat local Fisher information including coherent shifts. [Local detector inequality, preprint Eq. 13](https://arxiv.org/pdf/2601.10354#page=2) compares dark and signal probabilities. None of those metrics is the uniform bias of this target over finite displacements.
+* [38D and its sources](filters-protocol.md) already give the Gaussian effect and its physical parameter limits. [38F, §2](memory-proof.md) excludes exact finite-history recovery and brackets a classical error. The residual question is whether a common Gaussian rule stays inside both shifted error envelopes while respecting positivity and the vacuum bound, particularly when the full effect has norm one. Standard homodyne postprocessing, local linear projection and interval Green kernels are prior.
+* Searches covered classical and quantum approximation, restricted measurement sets, Gaussian response, uniform bias, comparisons of experiments and later work. Some papers were available only in preprint or search excerpts. No priority conclusion.
+
+## Fixed comparison
+
+1. Single shape, arbitrary visible fraction from zero through one, $0<\lambda\le1$, $0<\alpha\le\sqrt{1-\lambda/2}$, $M>0$. Include the saturated prefactor. Use the full ball with no independent energy limit. Compare the classical midpoint, exact local quantum effects, the unretuned visible prediction and a rule that has the preparation label. Test pairs differing only in invisible directions at nonzero common visible fields. Distinguish flat maxima and endpoint degeneracies. For several shapes test projection perturbation including its effect on the skew form and vacuum ceiling. Avoid inferring exact equality by repeating a one-dimensional proof independently.
+2. Use the primary arch and held-out odd shape of 38F at $M=\lambda=1$ and maximum prefactor. Use lengths 1, 2, 4, 8 and longer. Sweep synthetic missing fractions, $M=.1,1,4,16$, $\lambda=.25,1$ and lower vacuum factor. Target absolute $10^{-8}$ on resolved identities. Compare analytic optimizer, searched visible and hidden coordinates, and independent integration of the noisy response. Refine visible sampling and integration separately. Include the failed zero-visible comparison and an infeasible calibration control. Measure discrepancy in probabilities, with no fitting to simulated observations.
+3. For a finite-energy demonstration, combine the earlier bipolar pulse of 38F with a copy beginning **inside** the gate, normalized jointly to remain inside the unit ball for either relative sign. Use true signed mean drives supported in $(-2,0)$ and $(0,1)$ with opposite equal half-pulses. Signs are the only randomized change. Use equal unscaled coefficients and the largest common factor allowed by the two total actions. Measure the absolute blank contrast predicted on the primary full-history template versus zero for a fresh gate. Take the sign from the calculation before any data. Predeclare one midpoint and .003 adverse contrast error per model with .005 one-sided risk each. Do not use this design for inference if intervals overlap. Compare directly with ordinary homodyne plus a bounded acceptance function. All outputs, including misses, remain in the record.
+
+## Query log
+
+~~~text
+n9552  optimal recovery nonlinear scalar functional linear information Hilbert balls radius information worst case Chebyshev center exact quadratic functionals partial observations
+n9553  optimal recovery nonlinear functional exponential squared norm orthogonal projection ellipsoid input bounded Hilbert ball minimax information fiber oscillation
+n9554  site:arxiv.org optimal worst case approximation of quantum effect expectation values restricted measurement algebra uniform state family minimax quantum statistical comparison deficiencies coherent-state simulation
+n9555  site:arxiv.org coherent states energy constrained uniform approximation quantum measurement local algebra time limited modes quantum signal discrimination coherent measurement local effects detector response Haag
+n9556  site:arxiv.org coherent state binary measurement simulate displacement response Gaussian effects photon detection vacuum phase sensitive balanced homodyne probability noise exponential approximation
+n9557  statistical comparison quantum experiments deficiency binary test observable simulation norm Jenčová coherent states quantum Blackwell theory approximate comparison decision problems measurements
+n9558  optimal recovery quadratic form Foucart optimal algorithms tight minimax error ellipsoid linear observation classical worst case exact algorithms
+n9559  real local subspace quantum detector regional measurement coherent state causality local observable approximation measurement probability uniform vacuum dark counts waveform average pulse
+n9560  uniform approximation Gaussian response Husimi symbols by local effects Markov kernels expectation bias homodyne coherent state vacuum binary test integral noisy quadrature Gaussian POVM
+n9561  "Worst-Case-Optimal Estimation of a Quadratic Form" Foucart DOI worst-case recovery subsequent estimates quadratic functional 2026
+n9562  site:arxiv.org Gaussian continuous variables measurement simulation restricted effects Jencova quantum comparison binary experiments randomization criterion minimax deficiency 2025 2026
+n9563  site:arxiv.org detector locality coherent discrimination dark counts regional information local detector projection bound Gaussian measurements relativistic 2026
+n9564  "optimal recovery" exponential of quadratic functional partial orthogonal projection Gaussian kernel bias minimax nonlinear function ball radius logarithm supporting hyperplane
+n9565  site:arxiv.org minimax approximation common tangent gaussian shift exponential squared mean bounded nuisance gaussian distribution one noisy sample deterministic uniform error estimation bias bounded estimator
+n9566  site:arxiv.org minimax estimation Gaussian functional bounded projection bias uniform approximation Gaussian kernel e^{-x^2} shifted homodyne optimal estimation binary effect finite interval
+n9567  Gaussian superposition response homodyne Gaussian postselection exp(-quadrature) approximating detector POVM coherent input wavepacket minimax uniform Markov kernel
+~~~

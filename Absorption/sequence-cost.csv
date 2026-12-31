@@ -1,0 +1,3 @@
+test,case,bias,adverse,launches,cutoff,size,power,replications,rejected
+four_payments,bound,0.003,0.1356975107362,47,13,0.008208356032315,0.9592390379482,50000,0.0086
+four_payments,design,0.003,0.387625,47,13,0.008208356032315,0.9592390379482,50000,0.95852

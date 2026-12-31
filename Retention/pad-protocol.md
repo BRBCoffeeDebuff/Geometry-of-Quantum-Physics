@@ -1,0 +1,60 @@
+# 31A · Which measurement can check the energy left at the marked site?
+
+28 December 2026 UTC · [Source 533a9ee](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/533a9ee73a8c2ca73f6cf1bf5b81b28b30921a91) · [One available excitation](../Absorption/unit.md) · [Local lamps](../Absorption/lamps.md)
+
+## Smallest claim and prior art
+
+On a switched set of preparations measure the two field records of 30Z or a flag and a local calorimetric threshold. Can we certify a positive fraction of receiver launches with **both** one excitation's worth of total energy and a large fraction in the marked pad before reset? Permit arbitrary hidden outputs in the receiver and a continuous paid energy. Establish which part needs a trusted boundary. Challenge the common assumption that calibrating a few low-energy states certifies the entire low-energy region.
+
+* [Lita, Miller and Nam, J. Low Temp. Phys. 151 (2008)](https://doi.org/10.1007/s10909-007-9627-z), [p. 128, Fig. 3 and following paragraph](https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=32737#page=4), report 83% and 47% energy efficiencies from integrated pulses on a membrane and on silicon. [Swordy et al., preprint](https://arxiv.org/abs/2611.17350), Figs. 5–6 and pp. 6–7, separate energy resolution, collection and fluctuations in escaping phonons. Neither is a guarantee on every individual deposition. Their devices use electrical bias. [Wenner et al., PRL (2014)](https://doi.org/10.1103/PhysRevLett.112.210501), [Fig. 2 and p. 3](https://arxiv.org/abs/1311.1180), already compare reflected and released microwave energy. Coherent pulses and aggregate efficiencies answer a different question.
+* [Landau and Pollak, Bell Syst. Tech. J. (1961)](https://doi.org/10.1002/j.1538-7305.1961.tb03977.x), time and band concentration, via [Bosyk et al., PRA (2014)](https://doi.org/10.1103/PhysRevA.90.052114), [Theorem 1 and Appendix A, especially Lemma 2, Eq. (A6)](https://arxiv.org/abs/1406.3537). Treat the ray-angle bound for a projection and an effect as established. Apply the argument to the particular two events, with a proof independent of dimension. [Recent application, manuscript](https://arxiv.org/abs/2605.04484), Theorem 2, concerns confidence intervals for position and momentum. [Stable Qubit Readout, manuscript](https://arxiv.org/abs/2606.30462), Theorems 1 and 5, treats identification of population changes. The boundary and the energy sum are separate physical inputs here.
+* [Marvian and Spekkens, PRA (2016)](https://doi.org/10.1103/PhysRevA.94.052324), [Proposition 3, Eqs. (3.8)–(3.9)](https://arxiv.org/abs/1602.08049), supply the link between invariance and commutation. Compare the verification-operator [spectral inequality (1)](https://arxiv.org/abs/1909.08979), and [two-mode quantum detector tomography, Optics Express (2019)](https://doi.org/10.1364/OE.27.034416), [§2](https://arxiv.org/abs/1705.06441). A diagonal response law is a physical restriction. Prior repository checks cover [reverse thermal measurements](../LoopPhase/exchange.md), [incomplete memory reversal](../LoopPhase/memory.md), [frequency conversion](../Fields/energy.md) and [detector anticorrelation](../Absorption/lamps-protocol.md).
+* Search included the predecessor papers and later work on capture, calorimetry, quantum verification and uncertain readout. Some publisher text and citing lists were unavailable. Preprint references indicate the versions consulted. No priority claim for the mathematics or the measurement idea.
+
+## Freeze the comparison
+
+* Let $E_0=A_0\omega$ in a pair of equal-frequency oscillator modes. Use the identical 30Z protocol on a randomly interleaved field arm. Allow .005 adverse change in the probability of the one-energy sector between switch arms. The receiver and every hidden output start at minimum energy. No work enters during capture. Read the settled pads when the interactions are off. Check which conclusions remain if any premise is violated.
+* Designate two specific pads. Count success if exactly one flag appears and its own meter reports at least .95 in units of $E_0$. Retain both flags, both readings, timestamps and misses. Define the physical target at .90 on the **marked** pad. Permit a maximum of .01 false pass probability on the entire subspace failing this target, including superpositions. Compare arbitrary, energy-diagonal and incorrectly calibrated readers. Seek a lower bound above .40 on the intersection with the single-energy sector, even allowing coherence. Do not presume that a large total energy sits at one pad.
+* Fix 8,192 independent receiver launches. Require at least 7,373 successes for evidence that underlying pass probability exceeds .870, allowing .005 adverse mean shift in sampling and electronics. Size goal .0002 and power .95 for this test. Combine with 30Z using a union bound. Require an independent calibration check for any diagonal meter using monotonicity and additive noise, with explicit sample size, or identify the unverified premise.
+* Forecast a .95 single-excitation fraction, .05 vacuum, a = 1, balanced split and local response. An occupied site flags with probability .995, an empty one with .001, independent conditional on location. Independent .99 full retention given arrival, otherwise all energy to a hidden port. Two independent additive Gaussian readout errors of standard deviation .02. Ordinary quantum prediction by conditioning on the energy branch for the diagonal reader. A classical random carrier with identical paths and local response has the same flag and energy statistics. Continuous half delivery gives a comparison with identical mark statistics. No free parameters fitted to test data.
+* Try zero collection, partial payment, a meter that silently includes a second channel, a phase-sensitive reader and a deliberately powered source. Hold out .87 single occupancy, a .93 fraction retained per occupied trial, and .034 false acceptance for the mathematical checks. Compare analytical probabilities with integration and seeded trial records. Check all four flags, swap symmetry and conservation. Check the angle inequality by independent matrix calculations and direct optimization. Target $10^{-9}$ for identities and $10^{-6}$ for optimization, simultaneous 99% bands for simulations with separate refinement. No laboratory evidence is implied.
+
+## Search ledger
+
+~~~text
+n5801  single photon calorimetry energy escaping from absorber to substrate phonons loss TES measurement retained energy efficiency of quantum calorimeter capture
+n5802  certification single photon absorption no click reflected transmitted leaked photons energy conservation detector calorimeter local energy stored monitored complementary channels energy resolving
+n5803  calorimetric quantum jump detection incomplete monitoring heat reservoir dark photons measurement heat exchange full counting statistics
+n5804  single photon coherent energy absorption probability bounds output monitor quantum memory absorption loss decay channels cooperativity detector
+n5805  witness optical channel threshold detector lower bound photon number no-click inefficient detector energy constraint leakage subspace verification sampling test
+n5806  calorimetric energy collection efficiency TES tungsten photon energy escape measured electrothermal feedback energy optical photons phonons Lita Cabrera
+n5807  optical single photon detector calorimetry loss energy escaping phonons superconducting tunnel junction thermalization efficiency optical TES measured recent 2026
+n5808  inefficiency leakage quantum detectors monitor escaping photons heralded quantum memory single photon no reflected photons bound absorption energy heralding storage theory complete optical loss
+n5809  pole theorem photon darkness unmonitored modes coherent interference absorption eigenchannels scattering matrix coherent perfect absorption quantum no click
+n5810  probability bound state verification minimum detection probability outside target subspace spectral gap operator inequality effect fidelity quantum state verification
+n5811  quantum subspace verification spectral gap passing probability failure subspace bound theorem subspace projection detection false accepts
+n5812  energy test threshold detection large occupation lower bound finite-size photon number cut-off subspace energy test homodyne operator inequality optical quantum key distribution
+n5813  calibrating phase sensitive quantum detector tomography superposition single photon modes matrix minimum quantum efficiency interferometric detectors blind subspace efficiency mismatch POVM
+n5814  quantum verification of energy absorption quantum battery single photon waveguide intrinsic loss output energy efficiency stored quantum energy input-output energy balance single photon leakage cavity
+n5815  local energy split single photon absorption energy continuity photon absorption two separated atomic detectors entangled single particle local energy conservation local quantum measurements no double clicks
+n5816  "subspace verification" "spectral gap" strategy verification operator second eigenvalue code Zheng arxiv
+n5817  "single photon" detector efficiency "eigenvalues" POVM mode dependent photon detection van enk spectral decomposition
+n5818  "Catching Time-Reversed Microwave Photons" follow-up loss absorbed reflected energy storage efficiency measured release 2026
+n5819  "energy collection efficiency" Lita et al TES calorimeters 2026 optical photon detector energy escaping scintillation phonon measurement collecting thermal energy
+n5820  quantum memory storage efficiency retrieval lower bound on storage efficiency retrieval at most unity single photon efficiency input output resonator energy isolated mode retrieval storage parasitic
+n5821  non-destructive witness energy stored in quantum battery bound energy extracted passive readout release maximum energy charging efficiency single photon entanglement
+n5822  photon storage quantum memory efficiency measure delayed retrieved photon input optical storage rigorous single photon energy verification noiseless hidden output
+n5823  energy storage lower bound certification passive energy release controlled readout from pad isolator witness heat energy reservoir calibrate no overreport joint storage efficiency
+n5824  sharp lower bound probability subspace projection one measurement expectation known maximum for orthogonal subspace generalized Landau Pollak angle quantum fidelity POVM state measurement witness
+n5825  robust quantum state verification imperfect POVM spectral gap measurement angle leakage from target subspace tight bound quantum detector calibration error tomography witness
+n5826  energy verification threshold calorimeter finite energy estimation operator upper bound measurement accepts coherent below threshold subspace probability fidelity Landau Pollak inequality
+n5827  two projectors exclusive probabilities Landau Pollak inequality mixed states subspace POVMs de Vicente Bosyk optimal fidelity sine inequality tight
+n5828  "Geometric approach to extend Landau" DOI Bosyk optimal mixed states arccos projectors measurement errors subsequent work 2026
+n5829  "Stable Qubit Readout" arxiv quantum readout coherence identifiability robustness single measurement 2026
+n5830  "Landau-Pollak" uncertainty single effect fixed probability state verification tight lower bound quantum subspace directly cumulative probabilities Klyachko 2025
+n5831  quantum energy conservation operations diagonal energy dephasing covariance thermal operations energy coherences transport mode Marvian Spekkens theorem
+n5832  "How to quantify coherence" Marvian Spekkens 2016 translationally covariant measurements physical review DOI
+n5833  "Landau" "Pollak" 1961 Part II prolate spheroidal uncertainty principle Bell system DOI theorem
+n5834  Bosyk "Geometric approach to extend Landau" cited by uncertainty relations generalized measurement uncertainty recent 2025 2026
+n5835  "Characterization of entangling properties" "two-mode" DOI detector tomography 2018
+~~~

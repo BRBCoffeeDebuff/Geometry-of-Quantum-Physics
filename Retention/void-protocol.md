@@ -1,0 +1,60 @@
+# 31X · Can quiet intervals force a single time record?
+
+28 December 2026 UTC · [Source ea37577](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ea375774ad44b151bf7b0ea14a7664716c39690a) · [27F](../WaveHistory/halves-proof.md) · [31U](silent-proof.md)
+
+## Literature and smallest comparison
+
+The two earlier studies assume one exhaustive record. Remove this condition. Represent a launch by a finite set of distinct recorded times on a unit circle in cumulative packet weight, permitting an empty launch and multiple marks at one time. The circle represents the ability to change a cut, with no new time direction. Sample a uniformly placed interval. Measure the probability of a quiet interval, including empty launches. Ask whether a fresh-start law for quiet observations after half the weight and a range of half-silence probabilities force a single distinct time. Try to weaken full invariance of the record under permutations to properties of **empty arcs alone**.
+
+* [Daley and Vere-Jones, *An Introduction to the Theory of Point Processes* I, Springer, 2nd ed.](https://doi.org/10.1007/b97277), §3.4, Eqs. (3.4.15)–(3.4.16) give the forward-recurrence law through the tail of an interval length. [Hüsler, J. Applied Probability 23](https://doi.org/10.2307/3214176), abstract, studies gaps and coverage on a circle. [Kallenberg, *Probabilistic Symmetries and Invariance Principles*](https://doi.org/10.1007/0-387-28861-9), random-measure symmetries, and the indexed abstract of [On symmetrically distributed random measures](https://repository.lib.ncsu.edu/bitstreams/a5e1f0de-aa75-4780-ad17-cb081906ebd6/download) concern stronger invariances. The repository copy of the older paper was blocked by its host. We do not need its proof. No novelty claim for the gap identity or the independent-uniform conditional model.
+* [Experimental reconstruction of photon statistics without photon counting, PRL](https://doi.org/10.1103/PhysRevLett.95.063602), [Eq. (1)](https://arxiv.org/pdf/quant-ph/0502060) uses no-click probabilities as a generating function under independent per-photon thinning. [Fundamental limits with multiplexed detectors, manuscript](https://arxiv.org/pdf/2503.17480), Eqs. (6)–(11), uses optimization for missing number information. [Sekatski et al., Quantum](https://doi.org/10.22331/q-2022-12-13-875), [Eq. (2), §3.1](https://arxiv.org/pdf/2112.11370), and [30M](../Absorption/triple-proof.md) concern occupations under calibrated optics. A contiguous quiet interval can hide a cluster. Independent thinning, arbitrary permutation and time translation are different experiments.
+* Searched point processes, conditional truncation and rescaling, circular spacings, order statistics, random measures, photodetection, dead time and later photon statistics work. The closest physical uncertainty is whether a measured location is a photon, a joint bundle, or an instrument that reports only its first response. Some sources accessible only in snippets or author versions. No priority claim.
+
+## Comparison frozen before calculation
+
+1. Write $F(t)$ for the chance that all recorded positions fit inside a particular randomly placed arc of length t. Compare $F(t/2)$ to $F(1/2)F(t)$ including $t=0$. This tests a family of joint quiet observations, a weaker condition than a full state restart. Seek a threshold in the measured half probability for one distinct time. Do not insert a uniform distribution of individual marks unless derived or required for a control. Check empties, coincidences, arbitrary correlated marks, independent pairs and triples, a Poisson counter, instrument saturation, one fixed origin, and finite sampling of arc lengths. Distinguish uniform observations under a random cut from uniform times at the source.
+2. Derive a finite-resolution bound or an obstruction. Include separations $1/4,1/8,1/64$ and below resolution, arc lengths $1/4,1/8,1/16,1/32$ with a held-out $1/19$. Compare exact geometry to independent explicit arc tests, dense integration over origins and simulations. Require $10^{-9}$ identities, refined deterministic integration within $10^{-5}$, and 99% simultaneous simulation ranges. Include the ordinary calibrated one-photon model, independent thinning and dead time. Retain apparent successes with more than one actual arrival.
+3. For a practical **record** comparison consider one fresh independent uniform origin per launch, recording the flag for any report in the entire period and in a window of length $1/16$. Include all launches. Try a score twice the first flag minus 16 times the second. Test a null of at most .80 of launches with one reported time under a guaranteed minimum circular spacing of $1/16$ between distinct reported times. If that premise cannot be calibrated, seek a narrower spacing-dependent interpretation. Reject at mean at least .85 only if the bound holds. Compare to .04 empty, .90 single and .06 pairs separated by $1/8$, allowing .005 adverse systematic error on the mean score. Demand size below .01 and miss below .05. Simulate 65,536 and 524,288 trials with seeds 3124001–2. The larger run alone decides. Timing records are measurements of the same launch, not independent samples.
+
+## Search ledger
+
+~~~text
+n6529  point process uniform conditional property finite exchangeable invariant random measures conditional on total binomial point processes uniform thinning void probabilities temporal marks Kallenberg
+n6530  photon number distribution tomography variable efficiency no click generating function bound single photon probability two attenuations vacuum Bernoulli thinning on off detectors optimal bound
+n6531  nonclassicality on off detector two sets loss probabilities single photon probability lower bound no click Sekatski efficiency independent p_1 no click tomography
+n6532  exchangeable random measure Kallenberg uniform independently scattered conditional law finite marks iid atom locations permutation invariant random measure void events
+n6533  thinning point process characterizations dependence by no points in two subsets conditional on no points void probability binomial mixed sample exchangeable random union of intervals
+n6534  single photon certification multiple time bins detection dead time passive multiplexing single photon purity lower bound click statistics arbitrary efficiency two threshold detectors vacuum binomial thinning
+n6535  photon distribution estimation on off detector two efficiencies no click optimal bounds photon number probability generating function moment inequalities linear programming calibration
+n6536  finite point process on interval invariant under all measure preserving transformations conditional total iid uniform atom positions Kallenberg representation exchangeable measure theorem
+n6537  Kallenberg 1973 symmetrically distributed random measures exchangeability conditionally iid uniform representation theorem independently marked random measure [0,1] pdf
+n6538  mixed binomial point process characterization void probabilities thinning conditioning conditional uniform points fixed number exchangeability Kallenberg iid uniform conditional total n
+n6539  on off photodetection single photon proportion lower bound without photon numbering no click calibrated attenuation two efficiencies analytic lower bound on single photon probability generating function Sekatski
+n6540  optimal bounds variable efficiency method photon number probability p1 vacuum on off photodetection no click detector finite measurements two efficiencies nonclassicality photon statistics linear programming 2026
+n6541  point process exchangeable thinning conditional on no points subinterval scale invariance lack of memory number order statistics characterizing power distribution uniform mixed binomial
+n6542  characterize absence events exchangeable point processes randomly selected time bins photon statistics no click bin occupancy saturation time multiplexing photon number sub-binomial light
+n6543  random points on circle probability all in semicircle largest gap random rotation half circle arc covering dependent points geometric probability Wendel Stevens Whitworth circle spacings
+n6544  stationary point process void probability empty interval size biased gap distribution circle probability contains no points interval Palm inspection paradox contact distribution inter arrival
+n6545  conditional uniform order statistics exchangeable interval binomial process random point configuration circle self similar conditioning all points in half rescale distribution fractal
+n6546  intermittent empty interval probability point processes scaling equation conditional survival no point before time s renewal distribution order statistics point process stationarity thinning
+n6547  optics time bin antibunching single detection random temporal partition half pulse detector coincidence multiple arrival minimum temporal separation photon correlation time fluorescence dead time saturation two detectors
+n6548  coincident photon number correlations short pulse Mandel Q time bins random temporal mask versus passive beam splitter photon bunching correlation occupancy
+n6549  stationary simple point process empty interval probability convex derivative Palm interpoint distance void function interval theorem renewal stationary field one dimension gap Mathias Hellmund
+n6550  stationary simple point process void probability derivative interevent interval Palm one dimension Daley Vere-Jones equation empty interval spacing stationary forward recurrence times
+n6551  rotationally invariant point processes on circle empty arc function gaps random interval probability circle largest gap arc coverage spacings stationary dependent points
+n6552  conditional law given all points lie in subinterval invariance scaling order statistics stationary point processes on circle power function distribution spacings binomial characterization
+n6553  point process probability empty interval scales multiplicative self similarity persistence probability void intervals stationary point process random fractal β log periodic multiplicative half scaling circle
+n6554  fundamental limits 2503.17480 photon number statistics multiplexed on off detectors published DOI 0502060 experimental reconstruction of photon statistics without counting photons DOI
+~~~
+
+## Follow-up screen on correlated pairs
+
+Before testing the low-survival branch, compare [Demers and Young, *Escape rates and conditionally invariant measures*](https://math.nyu.edu/~lsy/papers/holes.pdf), Eq. (2) and the geometric construction following it on p. 4. A distribution can reproduce itself after losing mass. Geometric weights on successive inverse images are prior. The question here is whether this can coexist with a uniform origin and exactly two distinct marks, with a specified half survival. Compare a dyadic family to independent two and three arrivals, including the case of identical half rates. Check exact finite levels and a geometric mixture at half rate one eighth. No new rejection tests.
+
+~~~text
+n6555  cyclically exchangeable points on circle conditional both points in semicircle distribution invariant under doubling conditioned half restart fixed point distribution dyadic spacing
+n6556  stationary point process conditional given all points in half rescale restriction fixed point binomial conditional self similarity thinning uniform order statistics Cantor discrete measures
+n6557  tent map inverse branches killed Markov geometric stopping conditional invariant measures dyadic pairs full doubling map dyadic rational points gaps conditionally invariant measures atomic holes
+n6558  conditioning two random uniform points inside interval scaled stationary circle characterization conditional truncation independence homogeneous conditional measures two points 1/2 probability order statistics
+n6559  stationary point process self-similar void probability arcs functional equation F(x/2) F(x) maximum likelihood power-law distribution multiplicative circle arcs
+~~~

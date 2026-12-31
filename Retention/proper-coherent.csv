@@ -1,0 +1,4 @@
+gate,states,max_energy_error,central_preparation_error,alarm67
+external,10025,1,2.526722922747e-14,0.6836141526053
+conserving,10025,0,4.440892098501e-16,0
+wrap,10025,2.005,4.440892098501e-16,0

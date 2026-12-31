@@ -1,0 +1,33 @@
+"""39H. Pair statistics and joint extension for a bank of distinct receivers."""
+import numpy as np
+import matplotlib.pyplot as plt
+from common import read,style,ROOT,ink,blue,green,gray,orange
+style(plt)
+p=read("pairs-data")
+v=[z for z in read("pairs-vertices") if z["m"]=="6"]
+x,y=([100*float(z[key]) for z in v] for key in ("marginal","both"))
+t=100*float(p[0]["marginal"])
+fig,(ax,bx)=plt.subplots(1,2,figsize=(12.4,5.6),gridspec_kw={"width_ratios":[1.15,1]})
+fig.subplots_adjust(top=.72,bottom=.245,wspace=.27,left=.066,right=.973)
+fig.text(.032,.905,"Can one list of six answers explain every pair?",fontsize=19,weight="bold")
+fig.text(.033,.83,"Each launch goes to just two stations. Randomly change which two. Keep trials where neither or both respond.",color=gray)
+ax.fill_between(x,y,x,color=green,alpha=.12)
+ax.plot(x,y,color=green,lw=2.4)
+ax.plot(x,x,color=green,lw=1,alpha=.6)
+ax.scatter(x,y,s=47,color=green,zorder=5)
+ax.plot([t,t],[0,(t-100/6)/2.5],ls=":",color=orange,lw=2)
+ax.scatter([t],[0],s=70,color=orange,zorder=5)
+ax.text(8,10.3,"Fits a common list",color=green,fontsize=10,weight="bold")
+ax.text(12.8,1.45,"One mark",color=green,fontsize=9)
+ax.text(26.7,.03,"One photon",color=orange,fontsize=10,weight="bold")
+ax.text(19.75,4.15,"At least 3.15%",color=orange,fontsize=9)
+ax.set(xlim=(0,42),ylim=(-1,15),xlabel="Click rate per selected station (%)",ylabel="Coincidence rate (%)")
+ax.set_title("Six stations, enlarged near zero",weight="bold",pad=13,fontsize=12)
+m=np.arange(2,9)
+bx.bar(m,100/m,width=.67,color=[green]*3+[blue]*4)
+bx.axhline(t,color=orange,lw=2)
+bx.text(4.87,t+2.2,"Photon prediction   24.55%",color=orange,fontsize=10,weight="bold")
+bx.set(xticks=m,ylim=(0,53),xlabel="Number of available stations",ylabel="Maximum click rate (%)")
+bx.set_title("If there are no coincidences",weight="bold",pad=13,fontsize=12)
+fig.text(.033,.072,"A single photon in the model never triggers both receivers. Starting at five stations, the predicted rate is too high for a common list.",color=gray,fontsize=10.3)
+fig.savefig(ROOT/"pairs.png",dpi=180)

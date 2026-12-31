@@ -1,0 +1,23 @@
+# 38P · Numerical audit
+
+[Reader](stopping.md) · [General proof](stopping-proof.md) · [Exact cutoff theorem](stopping-atoms.md) · [Experimental design](stopping-test.md)
+
+Run with the [repository environment](README.md#replay) from the root. The [code](stopping.py) and [figure](stopping_plot.py) are deterministic, with no sampled launches or seed.
+
+~~~sh
+export OPENBLAS_NUM_THREADS=1
+python3 -B OpticalStates/stopping.py
+python3 -B OpticalStates/stopping_plot.py
+~~~
+
+## Independent checks and failures
+
+1. **Coverage.** The [recipe](stopping-recipe.csv) sieves multiples of odd squares. Independently enumerate every area up to the naive schedule cost that could zero at least one required cosine. For each candidate compute its kill set by exact integer arithmetic. Dynamic programming over bit masks finds both the smallest number of pulses and the least total area. Any longer single pulse is dominated for the area objective. For the count objective the same finite enumeration suffices because any nonempty kill set has a smallest member $s$ in the cutoff range. Two killed integers have ratio an odd square divided by an odd square, so both have the same class representative. Its shortest pulse includes the entire kill set. The [costs](stopping-cost.csv) agree for every cutoff 1 through 16. At 100,000 the computed fraction of required shots is 0.81064 and width divided by square root of cutoff is 2.54645.
+2. **Evolution.** Exponentiate the two-by-two exchange matrix separately for each number and pulse. Accumulate the probability of a first excitation and propagate the unnormalized ground component. Compare with the product of squared cosines and verify probability conservation. The [block results](stopping-data.csv) satisfy the $10^{-9}$ tolerance on all six cutoffs and four controls. Near-zero numbers below working precision are not evidence for exact zeros. The integer proof supplies those. At cutoff 4 a common 1% overdrive produces a largest miss of about $8.48\times10^{-6}$. Repeating the same $\pi/2$ area [misses four and sixteen](stopping-number.csv) with certainty. A pulse train designed for a cutoff need not work just one higher.
+3. **Coherent inputs.** The [truncation table](stopping-grid.csv) varies number cutoff separately from the physical design cutoff. Omitted probability is bounded by the Poisson survival function. For the 16 design and mean 8, truncating at 12 produces an apparent excess below $10^{-37}$ while omitting 6.38% of inputs. At 48 the tail is below $1.2\times10^{-22}$ and the excess is $3.3361\times10^{-12}$, stable through 160. The diagonal effect permits treating the initial number as a mixture for these probabilities, without assuming that an unmeasured coherent state has a definite initial number.
+4. **Cost is not fully specified by the bit.** [Reverse the list](stopping-trace.csv) while stopping on the first hit. At mean 8 the expected width through the 15th probe falls from 2.329 to 0.545. At mean 1 it rises from 4.816 to 4.828. The ground-branch cost and final no-hit rate are identical in the two orders. No claim about the optimal mean schedule.
+5. **Adaptive controls.** The [score checks](stopping-scores.csv) compare adaptive integration and Legendre orders 32 to 512 for the shift ensemble. For diagnostic controls use a stored quadrature $x\sim N(m,1)$ and $b_w(x)=\cos^2(wx/2)$. With probability $b_{0.6}(x)$ stop blank, otherwise try another blank at width 0.3 or 1.2 with a fresh probe. A separate random control chooses widths 0.6 and 1.62 equally. Integrating each conditional cosine analytically uses $\mathbb E\cos(wx)=e^{-w^2/2}\cos(wm)$. The random control gives an unpenalized contrast of 0.03365 exceeding the ideal one, but spends about a quarter of all launches on late blanks. The penalized score is negative. Resolved score errors at order 512 are below $10^{-9}$. The [risk estimate](stopping-test.csv) concerns physical independent trials.
+
+## What survived
+
+The projection onto vacuum is the shortest conventional account of the blank probability. It omits the physical interaction. Sequential exchange supplies a useful picture of how to register one excitation and why the empty branch is difficult. It assumes one oscillator, an energy gap, calibrated interactions, fresh atoms, projective readout and a stopping rule. The geometric angle simplifies the schedule. It neither derives the gap nor selects an actual outcome. A useful next comparison is an exactly solvable linear oscillator receiver that can exchange a complete mode. Locate which part of that device supplies its final discrete reading.

@@ -1,0 +1,28 @@
+# 40W · What to record and what could fail
+
+[Reader](timedpair.md) · [Prior work and fixed test](timedpair-protocol.md) · [Proof](timedpair-proof.md)
+
+## A conditional comparison
+
+Use the tapered one-excitation state, reference flight time and receivers in the proof. Fix $\Omega$ independently. For $\Omega/(2\pi)=10$ GHz, $W/\Omega=3.1831$ microseconds. Use two independent vacuum loss ports, then the splitter with vacuum spare. Keep all time stamps, no-click, one-arm, both-arm and invalid records for every scheduled launch. Set a score of one only for valid two-arm counts in the agreed gate. Give invalid trials zero, bound their rate and space launches to allow recovery. No selection on a return, a time match chosen after the trial or a successful detector event.
+
+Let $P_n$ be the occupation distribution **after** filtering and ideal time selection, before splitting. Identical time selection commutes with a constant splitter. For flat detection efficiency $\eta$, the both-blank and left-blank probabilities are $\sum P_n(1-\eta)^n$ and $\sum P_n(1-\eta/2)^n$. Right blank equals left blank. Subtraction gives either specified single and inclusion-exclusion gives both. Include independent dark probabilities by multiplying each blank by the corresponding no-dark factors. Any junction preserving a single incident excitation gives zero ideal doubles even with a finite gate. For the identity control the single rate is $\eta$ times the captured mass in the [table](timedpair-controls.csv), about .79997, the rest blank. For the 40U unitary the proof gives a lower bound on doubles. The two models both use ordinary quantum field theory. A classical wave with Poisson photodetection predicts $(1-e^{-\lambda_L})(1-e^{-\lambda_R})$ for both given the two integrated intensities in count units. Classical action alone does not fix those rates.
+
+**One proposed test.** Choose this window in advance, with no second decision for the longer window or the full-collection comparison. For 341 independent trials, 30 or more doubles reject the whole-excitation model. Fewer reject the specified octave model, under the calibration premises. With a separately warranted .005 bound on absolute error in the mean score under each model, midpoint .087281 and gap to either mean at least .082281, Hoeffding gives either one-sided risk at most .00988. See the [decision table](timedpair-test.csv). This is a pair of exclusions at opposite ends of the model range. Intermediate models need their own predictions. If testing several windows or both 40V and 40W separately, allocate the error over all tests before collecting data.
+
+The .005 allowance is hypothetical. Calibrate source purity and multiphoton fraction with a separate number test. Measure joint backgrounds, jitter, afterpulsing, recovery, correlated losses and cross-talk with empty gates, known number states and displaced pulses. Sweep the complex transfer through the occupied band and check above-band background. Bound preparation and receiver errors on the actual state, for example by adding a bound on contaminating fraction, trace distance for the prepared clean state and an operator norm bound on the coincidence effect error. Include phase and gain uncertainty. Independent calibration failure adds to statistical risk. Uncontrolled drift, missed launches or failure to meet this budget defeats the exclusion. No calibrated hardware or data are available here.
+
+## Numerical evidence and failures
+
+~~~sh
+export OPENBLAS_NUM_THREADS=1 MPLBACKEND=Agg
+python3 -B OpticalStates/timedpair.py
+python3 -B OpticalStates/timedpair_plot.py
+~~~
+
+Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0, Matplotlib 3.10.8. Deterministic. Six tables and one figure reproduced byte for byte in a fresh directory. [Curve](timedpair-curve.csv) and cut use elementary estimates independent of the following quadrature.
+
+* [Causal impulse](timedpair-impulse.csv) integrated in time agrees with the complex transfer to $10^{-9}$. Conjugating the response passes all power checks while reversing its time support. The complex error at the corner is one.
+* [Time calculation](timedpair-grid.csv) uses a zero-padded discrete Fourier transform and compares the time second moment to Gauss integration of spectral derivatives. For the whole pulse and two resolved spectator choices, relative errors are below $9.1\times10^{-6}$ at 65,536 samples. The spectator rows are densities, so their masses may exceed one. Time padding and frequency refinement have separate columns.
+* [Full integration](timedpair-data.csv) changes variables **after** taking the fixed-spectator derivative, using $E,z=k/E,r=p/(E-k)$ with Jacobian $E^2(1-z)$. Panels approach both share endpoints geometrically. Vary panel order, depth, total-frequency nodes and number of retained resonances separately. The final estimate of the moment divided by $W^2$ is .000293747, compared with .000293714 on the depth-14 row. This estimates an upper bound expression, not an observed loss or a certified error. Two total-frequency nodes give .000363 and are inadequate. The column named pair_mean is the inclusive count from states leaving a particle and a hole upon annihilation. It can exceed two.
+* [Whole-pulse controls](timedpair-controls.csv) at $W$ miss about $6.59\times10^{-8}$ of the incident norm in time for the sine pulse and .00159 for a sharp spectral box, exclusive of the filter loss. The box has infinite second time moment even after filtering since the transmitted spectrum jumps. Delaying the tapered pulse by $2W$ leaves only $3.17\times10^{-8}$ in the original gate. These finite-grid numbers illustrate the failure of a frequency-only test. The proof uses neither a finite time grid nor a specific count from these controls.

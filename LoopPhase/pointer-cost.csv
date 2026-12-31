@@ -1,0 +1,3 @@
+test,bias,unsafe,design,sense,launches,cutoff,size,power,status,case,rate,replications,rejection
+bright_and_label,0.002,0.02239459360016,0.148,at_least,69,6,0.004535075368564,0.9536367144511,usable,cap,0.02239459360016,50000,0.00388
+bright_and_label,0.002,0.02239459360016,0.148,at_least,69,6,0.004535075368564,0.9536367144511,usable,design,0.148,50000,0.95394

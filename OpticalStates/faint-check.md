@@ -1,0 +1,29 @@
+# 40D · Independent propagation and a finite test
+
+[Reader](faint.md) · [Proof](faint-proof.md) · [Protocol](faint-protocol.md) · [Replay](README.md#replay)
+
+## Calculation
+
+Run [faint.py](faint.py) and [faint_plot.py](faint_plot.py) with Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 and Matplotlib 3.10.8, as in the replay. No random draws. The [126 cases](faint-data.csv) cross seven blank limits and six budget rules with three designs. The column T stores the mean occupation $S$ of the proof. It has no relation to the sweep duration in Note 12. For a raw ratio $t$ set $S_0=\min(1,E(1+q)/(c\mathcal E))$ with $c=3$ for the guaranteed cap at every setting and $c=1$ otherwise. Use a root of $tS_0=d$ between $d$ and 0.2 when bracketed, else use the limiting endpoint. Set $S=(1-10^{-7})\min(S_0,d/t)$. This is a simple design, with slack in both constraints. In particular, the Gaussian and the bounded design have different guarantees.
+
+The main calculation uses the number basis Laguerre coefficients through level 40 for compact support and the analytic Gaussian expressions from [40B](drive.py) through 28. On the photon launch the diagonal weight at level $n\ge1$ is
+$$
+(1-q)^2[u n q^{n-1}+b(n+1)q^n]+(1-u-b)(1-q)q^n,
+$$
+where $b$ is the squared overlap with the partner direction. Weight by $|c_n|^2$ and sum to obtain the signal rate. Cross-check joint success by projecting the resulting pure state onto the whole vacuum. The Gaussian uses a separate radial integral in closed form.
+
+The [independent calculation](faint-grid.csv) uses log-gamma weights, new spectral nodes, and exponentiates the tridiagonal oscillator generator by its eigenvectors. Only the odd part contributes to the first angular harmonic, so the code evaluates sine directly even at $E=10^{-64}$. It applies this operator to a two-mode purification and an independent spectator. For the Gaussian, integrate in units of the probe width out to $\sqrt y=12$. This avoids an unresolved peak near zero. The 24-level coarse run with seven radial nodes per panel and ten retained thermal levels missed by up to 0.000523 relative in the rates. With 64 levels, 42 nodes, 26 retained levels and a finer independent spectral grid, the largest discrepancy was below $7.3\,10^{-14}$ across the three rates. Primary and held-out cases pass. These are convergence tests, without a claim of rigorous roundoff enclosure.
+
+A [time-domain check](faint-time.csv) evaluates derivatives by Fourier inversion. In the [40A cost integral](budgetline-cost.md) the mean uses $|g'|^2$. The absolute value of the same integral with $(g')^2$ gives the size of the angular modulation, by taking the two real components of the complex waveform. Multiply the sum by $1.5S/(1+q)$ to estimate the largest cost on the annulus. Refining spacing to 0.01 with 16,384 modes and stretched time cut 26 gives relative mean errors below $1.2\,10^{-9}$. The peak estimates are 1.5001 and 0.5003 for the primary compact designs. The first violates the stronger cap. The second leaves room because the proof uses a factor of three. The unbounded Gaussian also fails a limit on every setting, and the fixed-strength Gaussian control in the table exceeds the primary mean cap. No time stepping or sampling uncertainty enters these integrals.
+
+## Conservative numerical ceiling
+
+Use $\lambda=1094$ in §1. For $E=1$, put $r=100000/314159>1/\pi$. Monotonicity up to one and the positive exponential series give $m\le r/\sum_{j=0}^5 r^j/j!$. The [40A upward rational sum](budgetline_cert.py) with mesh 0.002 and its tail at 60 then imply [a ceiling of 0.083421293](faint-bound.csv) on $J$, rounded up. The floating minimum of the analytic envelope is 0.08330764. Only the ceiling has this directed check.
+
+## Prospective rejection
+
+Use independently interleaved calibrated cubic single photons and vacuum, the same controls and time window throughout. First bound the input momentum second moments and derivative Gram matrix from separate calibrations, including waveform tails, so the unconditional [energy expression](effort-proof.md#1-which-interaction-and-which-cost) is at most one after tolerances. For example, a nominal upper design value 0.95 allows a combined upward systematic error of 0.05 in $\hbar/\tau$. Check the excess outgoing energy on unsorted blank launches with a calibrated broadband energy measurement. A sample mean with no control of rare large pulses cannot certify this bound. A hard support limit and calibrated drive gains offer a separate way to certify it. Without this calibration the energy restriction is untested.
+
+Use the whole-field monitor of [40C](adjust-check.md) with click effect at least $0.8(I-|\Omega\rangle\langle\Omega|)$. For photon signal probability $p$ and signal **and** monitor click probability $j$, $J\ge p-j/0.8$. Observing evidence for $p>0.094$, $j<0.008$ and blank signal rate below 0.0001 gives $J>0.084$ and challenges the constrained interaction.
+
+Allow absolute systematic errors of 0.001 on photon rates and 0.000005 on blank rate. With 200,000 independent photon trials and two million blanks, require all three cuts, at least 19,281 photon signals, at most 1,320 joint monitor clicks and at most 160 blank signals. The [binomial calculation](faint-test.csv) gives summed one-sided size below 0.0466 and summed miss probability below 0.0048 at hypothetical rates 0.100, 0.002, 0.000060, including worst shifts. This is one prospective primary test, with other variants used for numerical checks. The guarantee assumes the stated deterministic calibration bounds. Allocate additional error and recompute the cuts for statistical calibration or additional tests. Missed modes, source mixtures, dead time, false counts, drift and hidden field channels could invalidate the assumptions. A failure of the ceiling would first challenge the apparatus description. No such observations have been made.

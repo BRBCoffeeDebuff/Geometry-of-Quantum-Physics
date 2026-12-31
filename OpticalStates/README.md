@@ -1,0 +1,2774 @@
+# 36–48 · From wave geometry to optical states and measurements
+
+[What must a meter remember about a light pulse?](what-a-meter-remembers.md) · [When can a wave give a definite answer?](when-a-wave-decides.md) · [What can light remember about a path?](what-light-records.md) · [Can a clock check that light deposited a whole unit?](what-a-clock-weighs.md) · [What can returning light tell us about the inside of a detector?](inside-the-meter.md) · [How much of a quantum state can a surface reveal?](from-silence.md) · [Where the geometry of a light pulse works and where it breaks](square-and-record.md) · [What can two counters learn from a wave?](local-light.md) · [Why a dark port can tell us more than a bright one](darkness-and-clicks.md) · [Can the time light spends in a device explain where it comes out?](distance-and-delay.md) · [The clock and the cost of a classical record](clock-and-information.md) · [Two and three paths, from the pulse to the amounts](angles-and-amounts.md) · **[What one signal tells us through 48M](one-signal.md)** · [The current argument and its limits](chain.md) · [Phase areas](pairing.md) · [Calibration](calibrate.md) · [Energy and destination](ports.md) · [What exits](outgoing.md) · [What is stored](local.md) · [The energy counterexample](forms.md) · [The distance picture](route.md) · [The clock sequence](isolate.md) · [The two-pass experiment](multi.md) · [Six-port experiment](rays.md) · [How the reference detector acquires numbers](../OutcomeGeometry/passive.md) · [Research plan](../RESEARCH_PLAN.md) · [Project index](../README.md)
+
+**[How three photons can evade three tests](manyalarm.md)** · [Three settings that expose a hidden pair](pairalarm.md) · [A surface can miss a second photon](collectone.md) · [Can a better starting split make one step certain?](onemove.md) · [One unit on average is a noisy payment](twopay.md) · [The average energy split misses a phase](latitude.md) · [What changes when the push has to come from somewhere?](finitering.md) · [One qubit changes the answer](turnmemory.md) · [Three histories that cannot all be erased in the same way](turnerase.md) · [When the longer interval is easier to erase](sumloop.md) · [The display is right. Can we put the source back together?](sumchannel.md) · [The meter says one. Did it also learn when?](quietsum.md) · [Reading a sum without knowing its schedule](sumwave.md) · [One long wave can replace a bank of readers](onepacket.md) · [Hearing the sign and missing the time](losttime.md) · [How much must we hear before a signal arrives?](earlylate.md) · [Why a sharp wave edge can help at high energy](edgecost.md) · [Which distance survives loss across a light pulse?](lostfield.md) · [Can more energy repair a lost part of a record?](lostdial.md) · [A cheaper ruler made from overlapping waves](foldedruler.md) · [Does a reliable meter force a common unit?](alltotals.md) · [One dividing line suffices when we can choose the wave](oneline.md) · [A wave shaped by the danger of a wrong reading](softmeter.md) · [When a wave can give a certain answer](wavecall.md) · [A hint about the noise can permit a certain answer](raretag.md) · [Can a warm pulse write a certain sign?](warmdecision.md) · [When the calibration error is larger than the signal](thermaltolerance.md) · [A pulse with a continuum of frequencies](openfield.md) · [Two tones and a single energy budget](twotones.md) · [Why a square root and why π?](boxfringe.md) · [Can a single fringe rule out small groups?](thinfringe.md) · [How many receivers must share entanglement?](depth.md) · [How many witnesses heard the same noise?](onenote.md) · [When does a little noise pay for itself?](softnoise.md) · [How much energy does a readable copy cost?](copyheat.md) · [When interference disappears, who has the record?](warmstrip.md) · [One moving charge cannot choose a different wave for every observer](onesky.md) · [A lasting record in the radiation?](softrecord.md) · [How to separate two neighboring receivers](randomgroups.md) · [One small clock instead of a trillion angles](phasewitness.md) · [When a finite list of angles is enough](finiteclock.md) · [A clock that only turns forward](windowclock.md) · [Weighing stored light with random phase shifts](randomstrength.md) · [A shorter delay and a second delay ask different questions](shortmask.md) · [The same average can hide different destinations](anchorpaths.md) · [How much energy must a moving memory have held?](movingmean.md) · [The two receivers can check each other](selfreference.md) · [Can a clock tell whether each pulse carried the same energy?](averageclock.md) · [Where was the energy while the clock was running?](during.md) · [A whole wave can go wrong while each path looks nearly right](coherentfault.md) · [Why more switches can save trials](crowding.md) · [Two delays give every receiver a place on a circle](arcaddress.md) · [Delay each body in turn](bothways.md) · [Three projections with unknown retrieval](threechecks.md) · [Two echoes constrain every input](twoecho.md) · [A clock for partial deposits](oneclock.md) · [One lamp can hide two different energy accounts](splitloss.md) · [One wave shape and eight phases](eightphases.md) · [Dim reference light can rule out mixtures](dimsphere.md) · [One brightness for a whole state](oneshell.md) · [One amplitude for several paths](jointscan.md) · [A dark spot under the microscope](oddtaps.md) · [What one missing count tells us](oneabsent.md) · [One acceptable answer at a time can still lead to an impossibility](emptyrow.md) · [The same lamp can leave different light behind](keepwave.md) · [Three matches that one wave distance cannot explain](threewaves.md) · [Why the middle term fades at a different rate](twodimmers.md) · [One setting can expose an impossible return](onesign.md) · [A record with an invisible extra answer](branchreturn.md) · [Can the drawing tell us how to set a detector?](matchcost.md) · [A fourth route for the light](onewatch.md) · [Can occasional bright flashes fool two counters?](pulsebudget.md) · [Turn each phase separately](separate.md) · [What does a quiet detector tell us?](vacuumtest.md) · [Does it matter where the entanglement is?](quantumready.md) · [How far is a half-power wave from the original?](halfway.md) · [How losses can conceal a local imitation](darkpair.md) · [How sharp must two independent detectors be?](softturn.md) · [A lamp that changes its mind](reversals.md) · [Why discarding light can tell us more](onecut.md) · [The cost of agreeing which lamp lights](quietshare.md) · [How much can a detector swap fix?](swapped.md) · [Both outputs bright with no doubles](brightcover.md) · [Many shutters and two shared controls](manyshutters.md) · [A shutter test for double detection](doublezero.md) · [When three detectors say more than two](fourports.md) · [What darkness tells us about a bright port](darksum.md) · [Three paths and the response of one beam](thirdbeam.md) · [Two paths test both angle and strength](twosizes.md) · [Random tilts expose hidden oscillations](tilts.md) · [A path test and a phase test](fourcopies.md) · [How many tones do we really need?](fewteeth.md) · [One beat period sets the limit](teeth.md) · [The shortest complete exit](lastwave.md) · [Remove the tick of the clock](lineclock.md) · [The fastest frequency sorter](fastring.md) · [Two readings of a clock](twodelays.md) · [What a reference beam can tell us](passdial.md) · [A surface that chooses the wrong fringe](freerim.md) · [How much the shared arrow must know](oneside.md) · [What the rim of a hemisphere can tell us](endbands.md) · [Transmitting a sequence of arrows](sendbits.md) · [Finite settings constrain a classical record](fewaxes.md) · [Information at imperfect visibility](contrastcost.md) · [The geometry of a minimum record](lean.md) · [The least a classical record must remember](bias.md) · [Which points were allowed to start?](region.md) · [The clock and the empty port disagree](armclock.md) · [A third path fixes the size of the step](thirdpath.md) · [One blank measured two ways](sameblank.md) · [The hidden ambiguity in a phase return](equalreturn.md) · [What conserving the mean can hide](changing.md) · [An amount and a destination from one sweep](divider.md) · [Two midpoint comparisons predict one unmeasured rate](halfturns.md) · [Measure small turns before taking a derivative](arcmean.md) · [How fast can a match turn into a miss?](localangle.md) · [What changes if the arrows have to fit together](commonrate.md) · [Reaching 70/30 in three steps](seventyrate.md) · [Three arrows and a fourth question](threepoints.md) · [Two fields share a jump](twosides.md) · [What keeps a globe of states from collapsing](raycost.md) · [A filling can stall](ballflow.md) · [Where one turn can come from](turnclass.md) · [Three paths can test unlimited harmonics](threearm.md) · [Two ways of mixing the inputs suffice](twomix.md) · [One receiving port and the right odds](oneport.md) · [A shortest loop can still miss both intended outputs](phaseedge.md) · [Three paths can reveal a missing sign](phasebill.md) · [Two ways of going around a triangle](phasepair.md) · [Every distance agrees. A signed detector disagrees.](signedcurve.md) · [Why measure energy twice?](foldenergy.md) · [A bound without fitting the clock](foldbound.md) · [One waveform can imitate extra copies](foldcopies.md) · [Repetition measured by curvature](pulsecurve.md) · [A curvature assigned to two controls](framecurve.md) · [Every fixed sequence follows from the separate currents](lowbands.md) · [At the ceiling the two controls force a third](maxpair.md) · [One pulse cannot be applied twice at the ceiling](repeatline.md) · [Two separated readings reveal a coupling](separated.md) · [Multiply the pulse profiles](mixedprobe.md) · [Two drives can fail to undo each other](twodrives.md) · [The average wave has an energy budget](meanpower.md) · [A variance condition can suffice at one cut](halfalgebra.md) · [A current can be forced to be Gaussian](shortcomm.md) · [An exactly silent tail is strong evidence in the ideal model](echotail.md) · [The blank agrees but the pulse leaves an echo](samefield.md) · [A smooth boundary can hide a ladder of frequencies](ripple.md) · [Time doubling selects the histogram but leaves the spectrum open](doubler.md) · [One passive filter can single out a Gaussian law](onefilter.md) · [Two sources with identical single-frequency readings](bandpairs.md) · [How much Gaussian noise would help?](noisefloor.md) · [A pair of times fails a quantum measurement test](pairweyl.md) · [Would the extra field carry heat?](heatports.md) · [A pair of times changes the answer](chords.md) · [A bounded test for very rare jumps](raretails.md) · [Random arrows on the surface](bulknoise.md) · [Can a minimum make a vacuum?](reflection.md) · [Calibrating two receivers with the source off](polarity.md) · [Two bits from two windows](twoprobes.md) · [Two windows recover a missing sign](twowindows.md) · [The lost sign of a wave](localenergy.md) · [The lamp that hides its triples](manyrows.md) · [A pair image with six missing entries](fourtimes.md) · [One photon can escape](inside.md) · [Split the light before storing it](twopoles.md) · [A sweep before a steady note](earlychirp.md) · [A floor from duration and bandwidth](spread.md) · [Why a moving clock can expose a hidden pair](randtime.md) · [One photon or sometimes two?](pairblind.md) · [The only pair of rates that works for every pure pulse](tworates.md) · [How much is one known total worth?](rankrow.md) · [How many ways must the chamber ring?](widths.md) · [One resonator, one deadline](polescan.md) · [What two brightness records can hide](blind.md) · [A clock can fix the cost](twogates.md) · [Same spectrum, different preparation costs](twinpower.md) · [A traveling wave that breaks the angle rule](lastterm.md) · [A fourth pair changes the answer](fourlinks.md) · [The angle selected by a wave](oneangle.md) · [Can hidden orbitals help the source?](helpers.md) · [The nearest start takes longer](detour.md) · [A test with two counters](totals.md) · [A missing particle and its partner](six.md) · [How much the shape can change](nearshape.md) · [Which wave can be made exactly?](whichwave.md) · [The ring and the traveling pulse](linewait.md) · [A half-period delay makes one wave](halftime.md) · [Can the mixer hide a bright burst?](burst.md) · [A measured minimum of pairs](fewpairs.md) · [One missing count in every r + 1 on average](neverpair.md) · [A nearly certain count can hide an uncertain wave](several.md) · [Why empty trials matter](resolved.md) · [The effect of small pulse errors](almost.md) · [One charge and one wave](wavecount.md) · [The cheapest pulse on an open line](onepole.md) · [One distinguishable change](quiet.md) · [One transfer at minimum energy](chargecost.md) · [A grid of charges](chargeplane.md) · [A finite listening time](timedpair.md) · [Two clicks above a finite cutoff](visible.md) · [A trap in testing scale symmetry](octaves.md) · [A local junction on a light ray](lightline.md) · [How early is too early?](earlyshare.md) · [Two versions of one light pulse](chirplimit.md) · [The clock and the hidden mark](sheettime.md) · [A fixed clock exposes a tradeoff](pairtime.md) · [The two edges of the energy map](fraction.md) · [A fixed payment breaks the light’s scale symmetry](charge.md) · [Two routes to the same wave phase](scaled.md) · [A shift on the octave ruler](doppler.md) · [What remains after a long wait](persist.md) · [Waiting after the drive](wait.md) · [When two steps join](tower.md) · [The accuracy needed to see the supply](accuracy.md) · [The phase that survives a random push](anglecost.md) · [The stock behind a push](reserve.md) · [A loop that favors photons over blanks](paircost.md) · [How little energy can the meter add?](faint.md) · [Retune the meter under a blank budget](adjust.md) · [Linear probes](drive.md) · [An interval ceiling](budgetline.md) · [The same interval, retuned](retune.md) · [Blank signals](alarms.md) · [Near vacuum](undo.md) · [Two components](twoaxis.md) · [What leaves after a signal](remains.md) · [Recognizing one photon](recognize.md) · [One curve for source and meter](matched.md) · [The cost of an adequate reply](replycost.md) · [The push from the meter](effort.md) · [How the quiet time helps](gatecost.md) · [An unknown pulse strength](pilot.md) · [Five bits for a return](message.md) · [The exact ending remembers the past](encode.md) · [Two levels and one switch](afford.md) · [The last possible time for the wave](ending.md) · [The least cost of finishing](finish.md) · [How long must the mixer wait?](prefix.md) · [One turn cannot split like a wave](turns.md) · [Two readings from six stations](pairs.md) · [A laser and a blank](reference.md) · [What the receiver can imitate](poisson.md) · [A bound for rare bright pulses](bright.md) · [A tangent and a chord](smooth.md) · [One step, many phases](focus.md) · [A sweep near the limit](chirp.md) · [A pulse has a bandwidth limit](band.md) · [A step without a circle](unwrapped.md) · [One neutral conductor](network.md) · [An extra answer on the circle](simplex.md) · [Two rings, one field](rings.md) · [What two holograms reveal](fringe.md) · [The light can pay for the step](debit.md) · [The detector that misses four](onehit.md) · [A traveling wave](moving.md) · [A rotor with inertia](fold.md) · [A shared step](spacing.md) · [A finite blank record](stopping.md) · [Two states and many pushes](pulses.md) · [A fixed action level](level.md) · [A histogram test](ceiling.md) · [A bit and a payment](payment.md) · [An early reading](meter.md) · [An independent clock](ticks.md) · [Two times on one beam](windows.md) · [When vacuum calibration matters](anchor.md) · [The optimum binary response](binary.md) · [A gate and a memory](memory.md) · [The energy limit](budget.md) · [The cost of two templates](filters.md) · [The blank probability fails](blank.md) · [A finite-energy test pair](partner.md) · [The sharp early limit](earliest.md) · [Two visible readings](spiral.md) · [Limits of finite memory](poles.md)
+
+**[Four sides of a square](gated.md)** · [The timing price of a full phase](deadline.md) · [Turning simultaneous memories](mixer.md) · [A moving cut](cut.md) · [Recovering phase from separated pulses](turning.md) · [Joining two parts of the sheet](seam.md)
+
+**[Testing another wave shape](orthogonal.md)** · [What comes out after a flag](herald.md) · [Ordinary pulses and matched sources](quarter.md) · [Shared payments](joint.md) · [One exact amount](symbol.md) · [Several colors](harmonics.md) · [A fresh meter](again.md) · [Independent splitting](split.md)
+
+**[From threshold measurements to an optical state](silent.md)** · [Why the area matters](attenuate.md) · [A weaker source](missing.md) · [Limits of ordinary waves](factors.md) · [Why repetition matters](copies.md) · [Check a clock pulse](ruler.md) · [Local test and proof](screen.md) · [Why the signed-average route needs care](parity.md)
+
+A wave is a useful probe. There can be other preparations that look very different from waves. Which probability rules can they have if they work in the same optical circuits?
+
+[How much geometry does a 70/30 prediction need?](winding-and-selection.md) connects Notes 43R–43Z. A harmonic filling and a probability calibration make different predictions about what can be inferred.
+
+[Can the shortest history tell us which detector fires?](curvature-and-time.md) connects Notes 43I–43Q. A loop can remain shortest and still change the distribution of readings. Coherent phase measurements recover information absent from distances.
+
+[What can two wave directions tell us about each other?](currents-and-order.md) connects Notes 42Z–43H. A common coefficient governs a change of order, a correlation between squared readings and the suppression of a repeated excitation.
+
+[What can an empty channel tell us about the geometry of light?](field-and-echo.md) connects Notes 42Q–42Y. It follows the one-filter proof, the sharp boundary bound and the delayed response that can expose a hidden frequency pattern.
+
+[Can the same surface describe a light pulse and an empty channel?](surface-and-vacuum.md) connects Notes 42J–42P, including the test that rejects non-Gaussian independent slope noise and the boundary pairs that survive it.
+
+[Which parts of a light pulse can a surface remember?](what-the-image-keeps.md) links Notes 42C–42I from the lost sign of a wave to the limits of photon counting.
+
+[What can a recording of light tell us?](shape-and-number.md) connects Notes 41T–42B from phase and preparation to the hidden photon pair and the two-detector comparison.
+
+[Which distance does a wave minimize?](which-distance.md) summarizes Notes 41L–41S, their experimental limits and the assumptions still needed.
+
+## Replay
+
+The [47U–48F verifier](verify_meter.py) reproduced 51 tables and twelve figures byte for byte in a clean temporary directory. [What must a meter remember about a light pulse?](what-a-meter-remembers.md) follows the surviving record from a measuring surface to a three-way return.
+
+~~~sh
+python3 -B OpticalStates/verify_meter.py
+~~~
+
+The [47K–47T verifier](verify_decisions.py) reproduced 47 tables and ten figures byte for byte in a clean temporary directory. [When can a wave give a definite answer?](when-a-wave-decides.md) connects the results, failed precision tests and open questions.
+
+~~~sh
+python3 -B OpticalStates/verify_decisions.py
+~~~
+
+The [47A–47J verifier](verify_records.py) reproduced 43 tables and ten figures byte for byte in a clean temporary directory. [What can light remember about a path?](what-light-records.md) explains the results and assumptions.
+
+~~~sh
+python3 -B OpticalStates/verify_records.py
+~~~
+
+The [46R–46Z verifier](verify_budget.py) reproduced 42 tables and nine figures byte for byte in a clean temporary directory. [What a phase reference adds to a mean budget](what-a-clock-weighs.md).
+
+~~~sh
+python3 -B OpticalStates/verify_budget.py
+~~~
+
+The [46I–46Q verifier](verify_deposit.py) reproduced 40 tables and nine figures byte for byte in a clean temporary directory. [What can returning light tell us about the inside of a detector?](inside-the-meter.md) connects the tests and their limits.
+
+~~~sh
+python3 -B OpticalStates/verify_deposit.py
+~~~
+
+The [46A–46H verifier](verify_return.py) reproduced 45 tables and eight figures byte for byte in a clean temporary directory. [How much of a quantum state can a surface reveal?](from-silence.md) explains how the eight comparisons fit together.
+
+~~~sh
+python3 -B OpticalStates/verify_return.py
+~~~
+
+The [45R–45Z verifier](verify_square.py) reproduced 52 tables and nine figures byte for byte in a disposable directory. [Where the geometry works and where it breaks](square-and-record.md) links the nine studies from the quiet arm to the three-return comparison.
+
+~~~sh
+python3 -B OpticalStates/verify_square.py
+~~~
+
+The [45K–45Q verifier](verify_local.py) reproduced 47 tables and seven figures byte for byte in a disposable directory. [What can two counters learn from a wave?](local-light.md) connects the boundary geometry, the price of shared instructions and the sharp quantum receiver test.
+
+~~~sh
+python3 -B OpticalStates/verify_local.py
+~~~
+
+The [45B–45J verifier](verify_clicks.py) reproduced 52 tables and nine figures byte for byte in a disposable directory. [Darkness and clicks](darkness-and-clicks.md) follows the proof and the counterexamples.
+
+~~~sh
+python3 -B OpticalStates/verify_clicks.py
+~~~
+
+The [44S–44Z verifier](verify_delay.py) reproduced 44 tables and eight figures byte for byte in a disposable directory. [Distance and delay](distance-and-delay.md) connects the geometry of a light history to tests of an optical sorter.
+
+~~~bash
+python3 -B OpticalStates/verify_delay.py
+~~~
+
+The [44J–44R verifier](verify_information.py) reproduced 47 tables and nine figures byte for byte in a disposable directory. [The clock and the cost of a classical record](clock-and-information.md) connects the proofs and failed controls.
+
+~~~sh
+python3 -B OpticalStates/verify_information.py
+~~~
+
+The [44A–44I verifier](verify_calibration.py) reproduced 56 tables and nine figures byte for byte in a disposable directory. [The shortest argument and its limits](angles-and-amounts.md) connects a wave fraction to equal spacing and the joint distribution.
+
+~~~sh
+python3 -B OpticalStates/verify_calibration.py
+~~~
+
+The [43R–43Z verifier](verify_winding.py) reproduced 55 tables and nine figures byte for byte in a disposable directory. [Results and limits](winding-and-selection.md) compare phase meters, surface geometry and binary tests.
+
+~~~sh
+python3 -B OpticalStates/verify_winding.py
+~~~
+
+The [43I–43Q verifier](verify_curvature.py) reproduced 49 tables and nine figures byte for byte in a disposable directory. [Results and limits](curvature-and-time.md) connect the pulse surface, time changes and phase meter. The baseline was [94c2187](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/94c218751f3f6041528b246037021fddaf19d3c0). The results run through [47d8f98](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/47d8f98). Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 and Matplotlib 3.10.8. See individual checks for study-specific settings and limitations.
+
+~~~sh
+python3 -B OpticalStates/verify_curvature.py
+~~~
+
+The [42Z–43H verifier](verify_currents.py) reproduced 45 tables and nine figures byte for byte in a disposable directory. [Results and limits](currents-and-order.md) cover the entire sequence.
+
+~~~sh
+python3 -B OpticalStates/verify_currents.py
+~~~
+
+The [42Q–42Y verifier](verify_noise.py) reproduced 39 tables and nine figures byte for byte in a disposable directory. The primary scripts and plots run in order. It checks the complete set of expected filenames and hashes without overwriting the tracked results.
+
+~~~sh
+python3 -B OpticalStates/verify_noise.py
+~~~
+
+For Notes 42J–42P the [window and vacuum verifier](verify_windows.py) reproduced 36 tables and seven figures byte for byte in a disposable directory.
+
+~~~sh
+python3 -B OpticalStates/verify_windows.py
+~~~
+
+For Notes 42C–42I the [capture verifier](verify_capture.py) regenerated 51 tables and seven figures byte for byte in a disposable directory.
+
+~~~sh
+python3 -B OpticalStates/verify_capture.py
+~~~
+
+For Notes 41T–42B the [scan verifier](verify_scans.py) regenerates 63 tables and nine figures in a disposable directory and checks all bytes.
+
+~~~sh
+python3 -B OpticalStates/verify_scans.py
+~~~
+
+For Notes 41L–41S the [focused verifier](verify_shapes.py) regenerates 51 tables and eight figures in a disposable directory and compares them byte for byte.
+
+~~~sh
+python3 -B OpticalStates/verify_shapes.py
+~~~
+
+For Notes 41D–41K the [focused verifier](verify_modes.py) regenerates 44 tables and eight figures in a disposable directory. It compares every byte to the repository copy. From the root run this command.
+
+~~~sh
+python3 -B OpticalStates/verify_modes.py
+~~~
+
+For the seven studies on phase, scaling and payment in 40H–40N, [the focused replay](verify_payment.py) recreates 44 tables and seven figures in a temporary directory and compares their hashes. With the dependencies below installed, run this command from the repository root.
+
+~~~sh
+python3 -B OpticalStates/verify_payment.py
+~~~
+
+From the repository root using Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0, Matplotlib 3.10.8 and mpmath 1.3.0 run
+
+~~~sh
+python3 -m venv /tmp/optics-env
+. /tmp/optics-env/bin/activate
+python3 -m pip install -r OpticalStates/requirements.txt
+python3 -B OpticalStates/verify.py
+~~~
+
+The [verifier](verify.py) copies scripts into a temporary directory and checks every CSV and figure byte for byte. Fonts and versions affect figure bytes. Individual scripts write beside their source. All results here are analytic or simulated. Randomized checks use fixed seeds in the scripts, including 360624 in 36X and 360626 in 36Z. See [the earlier record](../OutcomeGeometry/README.md) for reference detector simulations.
+
+## 36A · Does circuit consistency give the optical probability rule for superpositions?
+
+29 December 2026 UTC · [Source 8bc2884](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/8bc288405da54d3b4d16dff0b2b22cec964e7e97) · [Frozen comparison e35c8d4](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e35c8d453420eaaee33be941bfb2b5f19f9623a6) · [Closest result and search log](rays-protocol.md) · [Finding, derivation and test](rays.md) · [Data](rays-data.csv) · [Solver](rays.py) · [Plot](rays_plot.py)
+
+[Proof](rays-proof.md) applies [Aralov et al.](https://doi.org/10.1103/ktc9-9rjb), preprint Lemma 1 and Theorem 1, to a passive test in the opposite direction. [Instrument](rays-check.md), [phase and sign control](rays-phase.csv), [refinement](rays-refine.csv), [one and three modes](rays-extra.csv), [swap failure](rays-swap.csv). [Contrast](rays-test.csv) needs 4,152,435 gates per setting at .0001 adverse bias and .01 risk. Next assess local transformations.
+
+Run rays.py and rays_plot.py as in [Replay](#replay). Independent optical paths against analytic polynomials, $10^{-9}$ tolerance. Six tables and one figure replayed byte for byte.
+
+## 36B · What can an untouched reference tell us about a device?
+
+29 December 2026 UTC · [Source f958fdc](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f958fdcfb29044584c58b7c2c6963045b6f73fe7) · [Frozen comparison 5c7a42a](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5c7a42aa074a76e5f0ca3ac6c27ce882bef2b962) · [Closest result and search log](device-protocol.md) · [Finding, derivation and test](device.md) · [Data](device-data.csv) · [Solver](device.py) · [Plot](device_plot.py)
+
+[Proof](device-proof.md) specializes Wilson and Ormrod Theorem 2 and faithful probe duality. [Controls and comparison](device-check.md), [transpose](device-transpose.csv), [loss branches](device-branches.csv), [cutoff](device-cutoff.csv), [high-level reversals](device-flip.csv). [Contrast](device-test.csv) needs 51 triggers at .002 bias and .01 risk for the stated idealized laws. Next assess optimal reference sensitivity.
+
+Run device.py and device_plot.py as in [Replay](#replay). Deterministic path and operator calculations to $10^{-9}$. Twelve tables and two figures replayed byte for byte.
+
+## 36C · How accurately can one finite-energy source test an arbitrary optical process?
+
+29 December 2026 UTC · [Source a082156](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a0821566460c1bf51a09bd97ebda8067f96e68db) · [Frozen comparison 0d7e40b](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/0d7e40b101675c0cf2fae577a94139df0ddf21b4) · [Closest result and search log](probe-protocol.md) · [Finding, derivation and test](probe.md) · [Data](probe-data.csv) · [Solver](probe.py) · [Plot](probe_plot.py)
+
+[Proof](probe-proof.md) compares Caiaffa and Piani Theorem 1 and the earlier weighted Choi bound, Lemma A11 in arXiv:2003.08153. [Design](probe-check.md), [limits](probe-limits.csv), [endpoint](probe-endpoint.csv), [device comparisons](probe-random.csv), [phase failure](probe-flags.csv). [Level-eight flag](probe-test.csv) needs 18,894 launches at .00001 adverse bias and .01 directional risk. Next replace a few modes by a temporal boundary with all harmonics.
+
+Run probe.py and probe_plot.py as in [Replay](#replay), seed 36291. Independent linear programs to $10^{-8}$. Eighteen tables and three figures replayed byte for byte.
+
+## 36D · Can a single reference cover a complete harmonic boundary?
+
+29 December 2026 UTC · [Source 851575c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/851575c26a01592629a278b9a2df010b151a2923) · [Frozen comparison 443b7de](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/443b7ded7a171b29813a8d3cbeb3145276ec1446) · [Closest result and search log](boundary-protocol.md) · [Finding, derivation and test](boundary.md) · [Data](boundary-data.csv) · [Solver](boundary.py) · [Plot](boundary_plot.py)
+
+[Proof](boundary-proof.md) combines the chiral boson count, Eqs. 4.22–4.23 of arXiv:1909.02699, with DLMF 27.14.8. [Check](boundary-check.md), [thermal refinements](boundary-cutoff.csv), [finite bounds](boundary-bounds.csv), [universal examples](boundary-universal.csv), [phase scan](boundary-phase.csv). [Dedicated test](boundary-test.csv) needs 31 triggers at .002 adverse bias and .01 risk. Next restrict to passive spectral phases.
+
+Run boundary.py and boundary_plot.py as in [Replay](#replay). Exact enumeration to 128, thermal product and trace norm comparisons to $10^{-9}$. All 24 tables and four figures replayed byte for byte.
+
+## 36E · Can one wave constrain an entire passive phase device?
+
+29 December 2026 UTC · [Source 32f7c5e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/32f7c5edc83560853b23dfd3a2903fc5465d9902) · [Frozen comparison 147381b](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/147381b358f512945fc10d9a7fc8aeed8e513b78) · [Closest result and search log](phase-protocol.md) · [Finding, derivation and test](phase.md) · [Data](phase-data.csv) · [Solver](phase.py) · [Plot](phase_plot.py)
+
+[Proof](phase-proof.md) uses the temporal minimum of 33G and the unitary discrimination formula in Becker et al. Theorem 1. [Checks](phase-check.md), [lattice convergence](phase-sheet.csv), [Fock cutoff](phase-oscillator.csv), [causal resonator](phase-resonance.csv), [multiple harmonics](phase-two.csv). [Detection design](phase-test.csv) needs 10,911 gates at .0001 adverse bias and .01 risk. Next optimize a binary matched reading.
+
+Run phase.py and phase_plot.py as in [Replay](#replay). Independent Fourier, displacement and matrix calculations, absolute tolerance $10^{-9}$ on exact comparisons. Thirty tables and five figures replayed byte for byte.
+
+## 36F · Which preparation is best when only one binary match is read?
+
+29 December 2026 UTC · [Source 14603c1](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/14603c16e229f370e5da04bb0fbf790f919956b9) · [Frozen comparison 66db5d9](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/66db5d9cca58330b2d698c01fea71772e125ba7c) · [Closest result and search log](match-protocol.md) · [Finding, derivation and test](match.md) · [Data](match-data.csv) · [Solver](match.py) · [Plot](match_plot.py)
+
+[Proof](match-proof.md) applies the known single-reversal resource from Nair et al., Corollary 1, to the simultaneous comparison. [Design](match-check.md), [costs](match-cutoff.csv), [failure curve](match-curve.csv), [tensor checks](match-checks.csv). [Primary contrast](match-test.csv) needs 5,958 launches per setting at .002 adverse bias and .01 directional risk. Next count the reference energy.
+
+Run match.py and match_plot.py as in [Replay](#replay). Deterministic tensor and oscillator checks to $10^{-9}$. Thirty-five tables and six figures through 36F.
+
+## 36G · Can selective use of a bypass make a reference affordable?
+
+29 December 2026 UTC · [Source ed97669](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ed976691f5bbda887aa0150b1baa409c201ef62c) · [Frozen comparison 1e36c8f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1e36c8f6e2e03ad4978924db7186d5242474505d) · [Closest result and search log](bypass-protocol.md) · [Finding, derivation and test](bypass.md) · [Data](bypass-data.csv) · [Solver](bypass.py) · [Plot](bypass_plot.py)
+
+[Derivation](bypass-proof.md) applies independent rotation averaging as in Bartlett et al. §II A and distinguishes coherence within equal-energy sectors. [Check](bypass-check.md), [subsets](bypass-subsets.csv), [rotation averages](bypass-twirl.csv), [joint phase grid](bypass-grid.csv). [Primary classifications](bypass-test.csv) need 77 launches per setting at .002 bias and .01 family risk. Next examine the source of the temporal metric.
+
+Run bypass.py and bypass_plot.py as in [Replay](#replay). Finite occupation enumeration and unitary controls within $10^{-9}$. Forty tables and seven figures replayed byte for byte.
+
+## 36H · Does the time boundary select the action distance used in matching?
+
+29 December 2026 UTC · [Source c26d936](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c26d93655eb7c77cc2c1cec3364e224f353c4823) · [Frozen comparison afbe4d2](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/afbe4d2c9dcd650b74c57275c52815c76ad33d93) · [Closest result and search log](clock-protocol.md) · [Finding, derivation and test](clock.md) · [Data](clock-data.csv) · [Solver](clock.py) · [Plot](clock_plot.py)
+
+[Derivation](clock-proof.md) uses parallelogram polarization and coefficient comparison in the setting of Arazy and Fisher, Theorem 1. [Check](clock-check.md), [mesh](clock-mesh.csv), [band limits](clock-cutoff.csv), [broken controls](clock-control.csv), [conditioning](clock-cross.csv). [Primary classification](clock-test.csv) needs 155 launches at .002 bias and .01 directional risk. The source link in the frozen protocol had a mistyped hash suffix, corrected with the results. Next distinguish re-preparation from a single physical operation.
+
+Run clock.py and clock_plot.py as in [Replay](#replay). Spectral identities within $10^{-9}$ absolute error. Separate lattice bias. Forty-six tables and eight figures replayed byte for byte.
+
+## 36I · Can a device physically implement a general clock change without emitting into vacuum?
+
+29 December 2026 UTC · [Source 3d532f4](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3d532f49b8578a56ca6dad128815eab8a2b89c23) · [Frozen comparison a13770e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a13770e310f9d8386d4501c253d3556e1a76d685) · [Closest result and search log](emission-protocol.md) · [Finding, derivation and test](emission.md) · [Data](emission-data.csv) · [Solver](emission.py) · [Plot](emission_plot.py)
+
+[Proof](emission-proof.md) uses the negative-frequency integral of Dodonov Eqs. 22–25 and projection in Kouznetsov et al. Eqs. 5, 8–9. [Instrument](emission-check.md), [frequency and time grids](emission-mesh.csv), [modes](emission-modes.csv), [rare operation](emission-rare.csv), [separate one-mode solution](emission-verify.csv). [Gate test](emission-test.csv) uses 9,845 launches at .002 bias and .01 directional risk. Next examine saturation.
+
+Run emission.py and emission_plot.py as in [Replay](#replay). Absolute tolerances $10^{-8}$ on converged tests. Fifty-two tables and nine figures replayed byte for byte.
+
+## 36J · Can approaching the least emission fix the record distribution?
+
+29 December 2026 UTC · [Source 79a2246](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/79a2246b505f7d8f0a65e58e8c3c198142f32c6a) · [Frozen comparison 5ea5ff2](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5ea5ff2d427faae76dc5e5714676941878107576) · [Closest result and search log](minimum-protocol.md) · [Finding, derivation and test](minimum.md) · [Data](minimum-data.csv) · [Solver](minimum.py) · [Plot](minimum_plot.py)
+
+[Proof](minimum-proof.md) starts from Aolita et al. Eq. 8 and derives a gain-based bound. [Tests](minimum-check.md), [matrix cutoff](minimum-mesh.csv), [ladder isometry](minimum-ladder.csv), [coherent field check](minimum-field.csv). [Primary count test](minimum-test.csv) uses 13,639 gates at .002 bias and .01 directional risk. Next ask where the common probability geometry comes from.
+
+Run minimum.py and minimum_plot.py as in [Replay](#replay). Absolute tolerance $10^{-9}$ on converged checks. Fifty-seven tables and ten figures replayed byte for byte.
+
+## 36K · Can a physical comparison replace two assumptions about the geometry of probabilities?
+
+29 December 2026 UTC · [Source 3a1fa78](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3a1fa783e2e16fb51914af3311a18507ffb0d28b) · [Frozen comparison 6dc39db](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/6dc39dbc67279a388699cbb090c20cf3306ec4ec) · [Closest result and search log](parity-protocol.md) · [Finding, derivation and test](parity.md) · [Data](parity-data.csv) · [Solver](parity.py) · [Plot](parity_plot.py)
+
+[Proof](parity-proof.md) reverses the setting of the known exchange measurement in Eq. 8 of the [two-copy study](https://arxiv.org/pdf/2211.12992#page=2). [Checks](parity-check.md), [quadrature](parity-mesh.csv), [signed control](parity-signed.csv), [loss and cutoff](parity-counts.csv), [separate readings](parity-cats.csv), [refinement](parity-refine.csv). [Primary comparison](parity-test.csv) uses 189 launches at .002 bias and .01 directional risk. Next test closure under additional circuits.
+
+Run parity.py and parity_plot.py as in [Replay](#replay). Absolute tolerance $10^{-8}$ for converged checks. Sixty-four tables and eleven figures replayed byte for byte.
+
+## 36L · Can ordinary output probabilities force the missing positivity without identifying parity with a match?
+
+29 December 2026 UTC · [Source ac55557](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ac555575a488cf95cbbb44cbdade8fbe9725f36f) · [Frozen comparison 744987f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/744987fdfc3582d4a50e31eb6c220e11fb6af1c9) · [Closest result and search log](screen-protocol.md) · [Finding, derivation and test](screen.md) · [Data](screen-data.csv) · [Solver](screen.py) · [Plot](screen_plot.py)
+
+[Proof](screen-proof.md) credits Van Herstraeten and Chabaud Theorem 3 and Aralov et al. Theorem 1. [Instrument](screen-check.md), [local curves](screen-local.csv), [derivative grid](screen-mesh.csv), [jitter and failed double-precision check](screen-jitter.csv), [nine-port experiment](screen-many.csv), [cost](screen-cost.csv). [Test](screen-test.csv) uses 580 launches at .002 bias and .01 directional risk. Next try only silent events.
+
+Run screen.py and screen_plot.py as in [Replay](#replay). Target $10^{-8}$ absolute, higher precision check for small jitter. Seventy-one tables and twelve figures replayed byte for byte.
+
+## 36M · Can silent ports alone generate the local curvature test?
+
+29 December 2026 UTC · [Source 4ad3150](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4ad3150b52043149edb4c745d980bdf0e2929a7b) · [Frozen comparison 59ccefe](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/59ccefef8c2cf7740fbd4366544b7bc9495bde8b) · [Closest result and search log](silent-protocol.md) · [Finding, derivation and test](silent.md) · [Data](silent-data.csv) · [Solver](silent.py) · [Plot](silent_plot.py)
+
+[Proof](silent-proof.md) credits Rohde Fig. 4 and the threshold inclusion–exclusion formula. [Checks](silent-check.md), [radial integrals](silent-mesh.csv), [loss](silent-loss.csv), [source preparation](silent-source.csv). [Four-flag benchmark](silent-test.csv) uses 12,454 gates at .0005 additional bias and .01 directional risk. Next examine the integral used for ignoring outputs.
+
+Run silent.py and silent_plot.py as in [Replay](#replay). Absolute target $10^{-8}$ on converged event probabilities. Seventy-six tables and thirteen figures replayed byte for byte.
+
+## 36N · Can displacement symmetry and remote conditioning force the integral for ignoring a port?
+
+29 December 2026 UTC · [Source 015cf95](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/015cf95c0484c703f5d1a3514ee65eddc0755ed4) · [Frozen comparison 86a29a6](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/86a29a6460026d4e85fa13787a2577e1e7413ff9) · [Closest result and search log](area-protocol.md) · [Finding, derivation and test](area.md) · [Data](area-data.csv) · [Solver](area.py) · [Plot](area_plot.py)
+
+[Proof](area-proof.md) compares the normalized covariant observables of Kiukas et al. Eq. 4 with binary scans and the mode-overlap setting of Tiedau et al. Eq. 14. [Instrument](area-check.md), [joint bits](area-remote.csv), [radial scans](area-radial.csv), [random displacement](area-heat.csv), [finite range](area-truncation.csv). [Primary comparison](area-test.csv) needs 906 launches at .002 bias and .01 directional risk. Next examine attenuation.
+
+Run area.py and area_plot.py as in [Replay](#replay). Deterministic integrations with target $10^{-8}$ absolute. Eighty-two tables and fourteen figures reproduced byte for byte.
+
+## 36O · Can one ordinary attenuator calibrate the area of a whole quiet scan?
+
+29 December 2026 UTC · [Source 3154958](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3154958c3b76aad837dc4c6c047418ba68f3cbe2) · [Frozen comparison c01edfb](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c01edfb6e8ee92dcb85ec4e58eab0cc1f3e2855d) · [Closest result and search log](attenuate-protocol.md) · [Finding, derivation and test](attenuate.md) · [Data](attenuate-data.csv) · [Solver](attenuate.py) · [Plot](attenuate_plot.py)
+
+[Proof](attenuate-proof.md) uses the Gaussian response and conditional preparation. [Screen](attenuate-protocol.md) gives the prior forward optical formulas and coherent tomography. [Instrument](attenuate-check.md), [exchanged mixtures](attenuate-swap.csv), [Gaussian integrals](attenuate-mesh.csv), [repeated passes](attenuate-reset.csv), [conditional controls](attenuate-filter.csv). [Registered test](attenuate-test.csv) needs 1,521 launches at .002 bias and .01 risk. Next examine the auxiliary source.
+
+Run attenuate.py and attenuate_plot.py as in [Replay](#replay). Deterministic comparisons, $10^{-8}$ absolute tolerance. Eighty-eight tables and fifteen figures replayed byte for byte.
+
+## 36P · Can ordinary waves alone certify a multimode state?
+
+29 December 2026 UTC · [Source 22fcfbf](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/22fcfbf7c399738b5512c32fdee3c850c366ef58) · [Frozen comparison 763923c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/763923c142bab871c6d9649ed661fd75a1951859) · [Closest result and search log](factors-protocol.md) · [Finding, derivation and test](factors.md) · [Data](factors-data.csv) · [Solver](factors.py) · [Plot](factors_plot.py)
+
+[Proof](factors-proof.md), [instrument](factors-check.md), [tap limits](factors-taps.csv), [omitted tails](factors-tail.csv), [uniform gap and extension failure](factors-gap.csv). [Primary](factors-test.csv) needs 1,161,001 launches at ideal resolution. Next allow multiple copies.
+
+Run factors.py and factors_plot.py as in [Replay](#replay). Deterministic with $10^{-8}$ absolute target. Ninety-three tables and sixteen figures replayed byte for byte.
+
+## 36Q · Can identical copies supply the missing test?
+
+29 December 2026 UTC · [Source 222feb4](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/222feb442780a094e28ec7c5cf4a44b470ac097b) · [Frozen comparison 24759d2](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/24759d20b0b802d2c51b2e6e3237c600c6262e75) · [Closest result and search log](copies-protocol.md) · [Finding, derivation and test](copies.md) · [Data](copies-data.csv) · [Solver](copies.py) · [Plot](copies_plot.py)
+
+[Fixed-ceiling theorem](copies-proof.md) and [check](copies-check.md). [All searches](copies-starts.csv), [optimal rows found](copies-rows.csv), [rotation](copies-mix.csv), [parity histograms](copies-parity.csv). [Primary](copies-test.csv) uses 175 independent launches. Next test unrestricted repetition.
+
+Run copies.py and copies_plot.py as in [Replay](#replay). Seed 362901, $10^{-8}$ normalized threshold. Ninety-nine tables and seventeen figures replayed byte for byte.
+
+## 36R · Which one-mode pulse supplies the missing test?
+
+29 December 2026 UTC · [Source bcaab2e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/bcaab2ef3c1b337062f4fb0ea66e7d25186e3b4e) · [Frozen comparison 77b3523](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/77b3523144729c7cffc71c88b1f8491a5225338f) · [Closest result and search log](missing-protocol.md) · [Finding, derivation and test](missing.md) · [Data](missing-data.csv) · [Solver](missing.py) · [Plot](missing_plot.py)
+
+[Proof](missing-proof.md), [instrument](missing-check.md), [quiet integrals](missing-integral.csv), [loss](missing-loss.csv), [finite heralds](missing-herald.csv), [purity](missing-purity.csv), [false purity at large amplitude](missing-escape.csv). [Primary](missing-test.csv) needs 9,615 launches. [Reference correction](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b792dff) before testing. Next check whether a separate source is essential.
+
+Run missing.py and missing_plot.py as in [Replay](#replay). Deterministic at $10^{-8}$ absolute target. One hundred and six tables and eighteen figures replayed byte for byte.
+
+## 36S · Can a noisy reference select the pulse of a specified stretch?
+
+29 December 2026 UTC · [Source a8a2d88](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a8a2d88678e86dab4efdfa1ce26fd98978f591a3) · [Frozen comparison 84cc3ad](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/84cc3ad6d90c42d200e763379ba9acac86843372) · [Closest result and search log](ruler-protocol.md) · [Finding, derivation and test](ruler.md) · [Data](ruler-data.csv) · [Solver](ruler.py) · [Plot](ruler_plot.py)
+
+[Kernel proof and two-copy bound](ruler-proof.md), [measurement and error budget](ruler-check.md), [mesh](ruler-mesh.csv), [gain](ruler-curve.csv), [loss](ruler-loss.csv), [pairs](ruler-pairs.csv), [shared control](ruler-shared.csv). [Primary](ruler-test.csv) needs 3,279 launches. Next ask what would require optimality.
+
+Run ruler.py and ruler_plot.py as in [Replay](#replay). Seed 360519 only for the two-copy stress cases. Absolute target $10^{-8}$. One hundred and thirteen tables and nineteen figures replayed byte for byte.
+
+## 36T · Does physical reversibility alone explain the stretched pulse?
+
+29 December 2026 UTC · [Source ac35760](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ac35760eb1d23fb105d40e4756ee0d38856f2a2a) · [Frozen comparison 98ad728](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/98ad728982748903aced73fd5d50fa2eb1ab9ed3) · [Closest result and search log](reverse-protocol.md) · [Finding, derivation and test](reverse.md) · [Data](reverse-data.csv) · [Solver](reverse.py) · [Plot](reverse_plot.py)
+
+[Proof and countermodel](reverse-proof.md), [instrument](reverse-check.md), [quadrature](reverse-mesh.csv), [loss](reverse-sweep.csv), [fresh noise](reverse-noise.csv), [correlated stress cases](reverse-stress.csv). [Primary](reverse-test.csv) needs 114 launches per arm. Next classify reversible families under composition.
+
+Run reverse.py and reverse_plot.py as in [Replay](#replay). Deterministic with $10^{-8}$ absolute target. One hundred and nineteen tables and twenty figures replayed byte for byte.
+
+## 36U · Is fixed loss the only remaining freedom?
+
+29 December 2026 UTC · [Source e81d349](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e81d34972381fc4c6ee7f342260866c7f5f1edac) · [Frozen comparison 51bbd8c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/51bbd8c2af081d22fd79f495e0736d41625e9c1f) · [Closest result and search log](echo-protocol.md) · [Finding, derivation and test](echo.md) · [Data](echo-data.csv) · [Solver](echo.py) · [Plot](echo_plot.py)
+
+[Proof](echo-proof.md), [comparison](echo-check.md), [inferred scalar](echo-infer.csv), [broken controls](echo-broken.csv), [slope](echo-slope.csv), [non-Gaussian inputs](echo-other.csv). [Primary](echo-test.csv) needs 3,716 launches. Next test the attainable input space.
+
+Run echo.py and echo_plot.py as in [Replay](#replay). Deterministic, $10^{-8}$ target. One hundred and twenty-five tables and twenty-one figures replayed byte for byte.
+
+## 36V · Can all measured states really be described by one final loss?
+
+29 December 2026 UTC · [Source a35aa1e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a35aa1e9d9789a9c4542c21ffecce686b8cb8c3b) · [Frozen comparison 17e97d6](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/17e97d643c8c9930408a82fd6770130a8c1b8bde) · [Closest result and search log](latent-protocol.md) · [Finding, derivation and test](latent.md) · [Data](latent-data.csv) · [Solver](latent.py) · [Plot](latent_plot.py)
+
+[Proof](latent-proof.md), [finite contradiction](latent-check.md), [candidate](latent-prior.csv), [quadrature](latent-mesh.csv), [physical pairs](latent-pairs.csv), [dark counts](latent-loss.csv), [ordinary-wave endpoint](latent-zero.csv). [Primary](latent-test.csv) needs 47,970 launches. Next test reachability.
+
+Run latent.py and latent_plot.py as in [Replay](#replay). Deterministic, $10^{-8}$ absolute target. One hundred and thirty-two tables and twenty-two figures replayed byte for byte.
+
+## 36W · Does the same apparatus reach every optical state before loss?
+
+29 December 2026 UTC · [Source dd624c6](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/dd624c6937b253f18879bac48460ad12a8c45e88) · [Frozen comparison 2ee5d18](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/2ee5d183e84b8ca749ddb86c6562b006fcd2ca9b) · [Closest result and search log](prepare-protocol.md) · [Finding, derivation and test](prepare.md) · [Data](prepare-data.csv) · [Solver](prepare.py) · [Plot](prepare_plot.py)
+
+[Proof of density](prepare-proof.md), [phase experiment](prepare-check.md), [kernel](prepare-kernel.csv), [cutoffs](prepare-cut.csv), [ideal comparison](prepare-ideal.csv). [Primary](prepare-test.csv) needs 339,854 launches. Next test unknown devices on the dense family.
+
+Run prepare.py and prepare_plot.py as in [Replay](#replay). Deterministic with $10^{-8}$ absolute target. One hundred and thirty-seven tables and twenty-three figures replayed byte for byte.
+
+## 36X · Can ordinary randomization force continuous quantum dynamics?
+
+29 December 2026 UTC · [Source 8844c65](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/8844c65442ba1d1f3df69cbe91b84572c99b2188) · [Frozen comparison f339f07](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f339f0716675f694070b916d16720e8c2b3b2914) · [Closest result and search log](mixing-protocol.md) · [Finding, derivation and test](mixing.md) · [Data](mixing-data.csv) · [Solver](mixing.py) · [Plot](mixing_plot.py)
+
+[Weighted expansion and locality](mixing-proof.md), [instrument](mixing-check.md), [tail](mixing-tail.csv), [transpose](mixing-transpose.csv), [probe settings](mixing-probes.csv), [cutoffs](mixing-cut.csv). [Primary](mixing-test.csv) needs 475 launches per arm. Next test what the wave geometry supplies to the optical argument.
+
+Run mixing.py and mixing_plot.py as in [Replay](#replay). Seed 360624, $10^{-8}$ absolute target. One hundred and forty-three tables and twenty-four figures replayed byte for byte.
+
+## 36Y · Can a clock deformation isolate a single-mode stretch?
+
+29 December 2026 UTC · [Source 783c3e3](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/783c3e3eaccff4c066179de5cd80e1eb17444d8e) · [Frozen comparison 287fab6](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/287fab6af3fe769e120b4d6d56ba53814c80dbc4) · [Closest result and search log](isolate-protocol.md) · [Finding, derivation and test](isolate.md) · [Data](isolate-data.csv) · [Solver](isolate.py) · [Plot](isolate_plot.py)
+
+[Uniform proof](isolate-proof.md), [apparatus and audit](isolate-check.md), [grid and cutoff](isolate-cut.csv), [delay and bare clock](isolate-controls.csv). [Primary](isolate-test.csv) needs 635 repeats for the two specified mean laws. Next examine a finite active device with auxiliary modes.
+
+Run isolate.py and isolate_plot.py as in [Replay](#replay). Deterministic error target $10^{-8}$ on low inputs. One hundred and forty-seven tables and twenty-five figures replayed byte for byte.
+
+## 36Z · Can one finite multimode device supply the optical drive?
+
+29 December 2026 UTC · [Source 246983c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/246983c7467f3ad00da2c6d1c5a3ea4c7cf319ce) · [Frozen comparison b7f8cb8](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b7f8cb8c89f1bbcdbca888f145eb976bca8d2b90) · [Closest result and search log](multi-protocol.md) · [Finding, derivation and test](multi.md) · [Data](multi-data.csv) · [Solver](multi.py) · [Plot](multi_plot.py)
+
+[Proof and domain](multi-proof.md), [primary and audit](multi-check.md), [loop](multi-loop.csv), [noisy returns](multi-noise.csv), [rare errors](multi-rare.csv). [Design](multi-test.csv) calls for 14 launches after independent calibration. Next test the assumption that the action on displacements preserves oriented area.
+
+Run multi.py and multi_plot.py as in [Replay](#replay). Seed 360626 for the independent noise check, $10^{-9}$ matrix tolerance. The clean replay matched 152 tables and 26 figures byte for byte.
+
+## 37A · Can reversibility force the geometry of phase space?
+
+29 December 2026 UTC · [Source db5032d](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/db5032db1d84bb083f4920f36465ec904f9ae2ff) · [Frozen comparison 2806af2](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/2806af29bc140c9c7e6a248eb31582a76e9d5fc0) · [Closest result and search log](oriented-protocol.md) · [Finding, derivation and test](oriented.md) · [Data](oriented-data.csv) · [Solver](oriented.py) · [Plot](oriented_plot.py)
+
+[Proof](oriented-proof.md), [apparatus and error analysis](oriented-check.md), [classical area tests](oriented-area.csv), [magnification failure](oriented-scale.csv). [Decision](oriented-test.csv) compares a noisy conjugator with a bypass after calibration. Next test simultaneous control of several modes.
+
+Run oriented.py and oriented_plot.py as in [Replay](#replay). Deterministic $10^{-9}$ target. All 156 tables and 27 figures reproduced byte for byte.
+
+## 37B · Does a reversible optical device preserve every phase pairing?
+
+29 December 2026 UTC · [Source ed60dae](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ed60dae8a62e6894fb96b54244ddfe6da30ee112) · [Frozen comparison 911615d](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/911615df50255708d3baf7e742069e917d852aa0) · [Closest result and search log](pairing-protocol.md) · [Finding, derivation and test](pairing.md) · [Data](pairing-data.csv) · [Solver](pairing.py) · [Plot](pairing_plot.py)
+
+[Derivation](pairing-proof.md), [apparatus and audit](pairing-check.md), [circuits](pairing-words.csv), [step refinement](pairing-step.csv), [mixed bases](pairing-random.csv), [earlier failure](pairing-tap.csv). [Primary](pairing-test.csv) compares the active circuit with bypass. Next question the shift law on unknown inputs.
+
+Run pairing.py and pairing_plot.py as in [Replay](#replay). Seed 3702 and $10^{-8}$ slope tolerance. Clean replay matched 162 tables and 28 figures byte for byte.
+
+## 37C · Can tests on ordinary waves supply the displacement law?
+
+29 December 2026 UTC · [Source a0d39a1](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a0d39a15101471b0c8f8da16bb7ca22e0a75b67d) · [Frozen comparison dd3e4cd](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/dd3e4cd5fcbe7833ec9f4839d83a18651ebbfee4) · [Closest result and search log](calibrate-protocol.md) · [Finding, derivation and test](calibrate.md) · [Data](calibrate-data.csv) · [Solver](calibrate.py) · [Plot](calibrate_plot.py)
+
+[Proof and restricted counterexample](calibrate-proof.md), [apparatus](calibrate-check.md), [number cutoff](calibrate-cut.csv), [null settings](calibrate-null.csv), [smoothing](calibrate-blur.csv). [Primary](calibrate-test.csv) compares two controllers at half transmission. Next test finite-error stability.
+
+Run calibrate.py and calibrate_plot.py as in [Replay](#replay). Deterministic $10^{-8}$ absolute tolerance on the optical comparisons. Replay matched 167 tables and 29 figures byte for byte.
+
+## 37D · Can finite calibration error control predictions on unknown inputs?
+
+29 December 2026 UTC · [Source b21fc40](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b21fc409448b22b60406db1f6d95395109a9920e) · [Frozen comparison b1ca59d](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b1ca59d6b6291c21317527fbd709dfbb70edf55d) · [Closest result and search log](blur-protocol.md) · [Finding, derivation and test](blur.md) · [Data](blur-data.csv) · [Solver](blur.py) · [Plot](blur_plot.py)
+
+[Positive recipe and stability bound](blur-proof.md), [readout and cost](blur-check.md), [covariance](blur-cov.csv), [scalar failure](blur-witness.csv), [sharp bound](blur-stability.csv), [reference budget](blur-budget.csv). [Primary](blur-test.csv) distinguishes matched from independent controls. Next return to the energy meter.
+
+Run blur.py and blur_plot.py as in [Replay](#replay). Deterministic $10^{-8}$ optical tolerance. The clean replay matched 173 tables and 30 figures.
+
+## 37E · Can a single noise measurement fix the energy readings?
+
+29 December 2026 UTC · [Source c925aa7](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c925aa7d9241aa5c728875f5c56768f32f5521fb) · [Frozen comparison 41cd6d4](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/41cd6d488d089b71c8540d9fc72a4eb5ab8504c9) · [Closest result and search log](steps-protocol.md) · [Finding, derivation and test](steps.md) · [Data](steps-data.csv) · [Solver](steps.py) · [Plot](steps_plot.py)
+
+[Proof and error intervals](steps-proof.md), [instrument and audit](steps-check.md), [finite spacing](steps-depth.csv), [loss](steps-loss.csv), [phase control](steps-dark.csv), [rare levels](steps-tail.csv). [Primary](steps-test.csv) tests rounding only. Next seek a comparison at fixed finite depth.
+
+Run steps.py and steps_plot.py as in [Replay](#replay). Deterministic $10^{-9}$ moment and $10^{-5}$ slope goals. A first failed slope step is retained. Replay matched 179 tables and 31 figures.
+
+## 37F · Can two bounded averages at finite depth certify an energy meter?
+
+29 December 2026 UTC · [Source c5d4d93](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c5d4d937f5814c3709124bb68ee200851c44f235) · [Frozen comparison ced4ca0](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ced4ca07bb207ed2867b80de95cda1a7dc3d5577) · [Closest result and search log](finite-protocol.md) · [Finding, derivation and test](finite.md) · [Data](finite-data.csv) · [Solver](finite.py) · [Plot](finite_plot.py)
+
+[Finite identity](finite-proof.md), [instrument](finite-check.md), [two colors](finite-colors.csv), [superpositions](finite-rotation.csv), [tail](finite-tail.csv), [simulations](finite-samples.csv). [Primary](finite-test.csv) needs 2,785 launches per setting for ideal versus rounding. Next test the recipient as well as total.
+
+Run finite.py and finite_plot.py as in [Replay](#replay). Seed 3706, absolute target $10^{-9}$. Replay matched 185 tables and 32 figures byte for byte.
+
+## 37G · Can a finite-depth comparison test both recipient and amount?
+
+29 December 2026 UTC · [Source 8fbfd75](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/8fbfd75333dec53359816ef7a3ba8bbf9e9d8499) · [Frozen comparison 455bb73](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/455bb7304c7ef8d3512cedd80a13c790c2ecd16b) · [Closest result and search log](ports-protocol.md) · [Finding, derivation and test](ports.md) · [Data](ports-data.csv) · [Solver](ports.py) · [Plot](ports_plot.py)
+
+[Proof](ports-proof.md), [instrument](ports-check.md), [rotations](ports-sector.csv), [one-excitation precision](ports-scale.csv), [level crowding](ports-tail.csv). [Primary](ports-test.csv) takes 1,605,766 launches per setting. A swap alone takes 5,948 by a direct diagnostic. Next check the outgoing field and receiver.
+
+Run ports.py and ports_plot.py as in [Replay](#replay). Deterministic sums at four cutoffs, tolerance $10^{-9}$ and exact fractions. Replay matched 190 tables and 33 figures byte for byte.
+
+## 37H · Can a correct reading and an empty outgoing field establish a retained deposit?
+
+29 December 2026 UTC · [Source a82df09](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a82df0929382e4bb8ed2e8fe26600600eb5d8b5e) · [Frozen comparison 0d3f448](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/0d3f44843edce2e85d499b6a0b64030a5ce9dc1a) · [Closest result and search log](outgoing-protocol.md) · [Finding, derivation and test](outgoing.md) · [Data](outgoing-data.csv) · [Solver](outgoing.py) · [Plot](outgoing_plot.py)
+
+[Proof](outgoing-proof.md), [experiment](outgoing-check.md), [reference](outgoing-reference.csv), [stores](outgoing-balance.csv), [phase control](outgoing-phase.csv), [rare bursts](outgoing-tail.csv). The [primary monitor test](outgoing-test.csv) needs 13,091 launches. Next examine direct control of the local energy generator.
+
+Run outgoing.py and outgoing_plot.py as in [Replay](#replay). Deterministic sums and trace norms, tolerance $10^{-9}$. Replay matched 196 tables and 34 figures byte for byte.
+
+## 37I · Can a clock comparison test the physical energy on each pad?
+
+29 December 2026 UTC · [Source ccdef15](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ccdef15b7fa81abacb13f6c45863a842db10351b) · [Frozen comparison 85424ac](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/85424ac5c87bac3693ff9fd0228c8cb2a8c31b4b) · [Closest result and search log](local-protocol.md) · [Finding, derivation and test](local.md) · [Data](local-data.csv) · [Solver](local.py) · [Plot](local_plot.py)
+
+[Proof](local-proof.md), [assumptions](local-check.md), [angle grids](local-angles.csv), [simulations](local-samples.csv), [rotations](local-rotate.csv). [Primary](local-test.csv) requires 140 launches for a full swap with .005 bias. Next test whether the coherent wave calibration fixes the energy observable.
+
+Run local.py and local_plot.py as in [Replay](#replay). Seeds 3709 and 3710. Deterministic target $10^{-9}$ and simultaneous Hoeffding margins on 48 simulated runs. Replay matched 201 tables and 35 figures byte for byte.
+
+## 37J · Can classical wave energies fix a sharp energy observable?
+
+29 December 2026 UTC · [Source 8673a68](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/8673a6841ec520624edebb1fecddba3038715e74) · [Frozen comparison 15f2fe1](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/15f2fe1427c54b000db657e4d7447c3d1d1e95e9) · [Closest result and search log](forms-protocol.md) · [Finding, derivation and test](forms.md) · [Data](forms-data.csv) · [Solver](forms.py) · [Plot](forms_plot.py)
+
+[Proof and resolvent](forms-proof.md), [checks](forms-check.md), [finite spectrum](forms-spectrum.csv), [refinement](forms-grid.csv). [Primary](forms-test.csv) uses 3,920 launches under .005 bias. Next examine passive mixing of the energy distributions.
+
+Run forms.py and forms_plot.py as in [Replay](#replay). Deterministic spectral solves, targets $10^{-9}$ for identities and .001 for the infinite bounded score. Replay matched 205 tables and 36 figures byte for byte.
+
+## 37K · Does passive mixing determine energy readings from coherent inputs?
+
+29 December 2026 UTC · [Source 1a5faa6](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1a5faa65107977b14900083dd90785525f260276) · [Frozen comparison df6b50b](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/df6b50b5ba635026cfd119369594da6db8e71ea5) · [Closest result and search log](split-protocol.md) · [Finding, derivation and test](split.md) · [Data](split-data.csv) · [Solver](split.py) · [Plot](split_plot.py)
+
+[Proof](split-proof.md), [comparison](split-check.md), [spectral refinement](split-grid.csv), [operator check](split-operator.csv), [controls](split-controls.csv). [Primary](split-test.csv) uses 32,145 launches per setting. Next check whether repetition replaces sharpness.
+
+Run split.py and split_plot.py as in [Replay](#replay). Deterministic, tolerance $10^{-9}$ for finite identities. Replay matched 210 tables and 37 figures byte for byte.
+
+## 37L · Can repetition and splitting together force a fixed amount without assuming sharpness?
+
+29 December 2026 UTC · [Source f8e2633](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f8e26338c54edd4f86049732f074c6ca49cccdfc) · [Frozen comparison 146e25e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/146e25e25ea82983a2bebd76f61b14d11b1fc17b) · [Closest result and search log](again-protocol.md) · [Finding, derivation and test](again.md) · [Data](again-data.csv) · [Solver](again.py) · [Plot](again_plot.py)
+
+[Proof](again-proof.md), [design](again-check.md), [candidate states](again-state.csv), [superpositions](again-super.csv), [error budget](again-precision.csv), [missing records](again-missing.csv). [Primary](again-test.csv) uses 355 pairs in addition to calibration. Next test a boundary clock symmetry across harmonics.
+
+Run again.py and again_plot.py as in [Replay](#replay). Deterministic sums and quadrature at $10^{-9}$. Replay matched 216 tables and 38 figures byte for byte.
+
+## 37M · Can the geometry of a time boundary relate the steps of many colors?
+
+29 December 2026 UTC · [Source f739df8](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f739df8180123884d887cbaec0dc8fca75659e9a) · [Frozen comparison c414489](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c414489945e1185f3650f77274ec52768e275fea) · [Closest result and search log](harmonics-protocol.md) · [Finding, derivation and test](harmonics.md) · [Data](harmonics-data.csv) · [Solver](harmonics.py) · [Plot](harmonics_plot.py)
+
+[Proof](harmonics-proof.md), [comparison](harmonics-check.md), [coverage](harmonics-coverage.csv), [frequency and time grids](harmonics-grid.csv), [shape](harmonics-shape.csv), [hidden direction](harmonics-dark.csv). [Primary](harmonics-test.csv) requires 32,838 launches beyond split calibration. Next remove the optical representation if possible.
+
+Run harmonics.py and harmonics_plot.py as in [Replay](#replay). Deterministic target $10^{-9}$. Replay matched 222 tables and 39 figures byte for byte.
+
+## 37N · Can one visible nonblank symbol turn the distance law into fixed payments without the full optical reconstruction?
+
+29 December 2026 UTC · [Source 939af0e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/939af0eea6253a63c1b016dd45716ecee611eb30) · [Frozen comparison cb9fd42](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/cb9fd42781374989df8df40355d45fa3c343a818) · [Closest result and search log](symbol-protocol.md) · [Finding, derivation and test](symbol.md) · [Data](symbol-data.csv) · [Solver](symbol.py) · [Plot](symbol_plot.py)
+
+[Proof](symbol-proof.md), [checks](symbol-check.md), [geometry](symbol-geometry.csv), [counterexamples](symbol-controls.csv), [stability](symbol-stability.csv). [Primary](symbol-test.csv) needs 291 launches for two prescribed laws. Next examine colors and destinations.
+
+Run symbol.py and symbol_plot.py as in [Replay](#replay). Deterministic tolerance $10^{-9}$. Replay matched 227 tables and 40 figures byte for byte.
+
+## 37O · Can one time profile test both the step and its destination on ordinary waves?
+
+29 December 2026 UTC · [Source d29afc5](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d29afc50b9ac88e68e2e706158433c07d1b20c6d) · [Frozen comparison 0234fb7](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/0234fb70b7483b0be84666f3735b8b7e3e51e71b) · [Closest result and search log](joint-protocol.md) · [Finding, derivation and test](joint.md) · [Data](joint-data.csv) · [Solver](joint.py) · [Plot](joint_plot.py)
+
+[Proof](joint-proof.md), [finite bound](joint-finite.md), [instrument](joint-check.md), [refinement](joint-refine.csv), [subdivision](joint-grid.csv), [errors](joint-bias.csv), [profiles](joint-shape.csv). [Primary](joint-test.csv) needs 2,083 launches for two fixed alternatives. Next distinguish an actual one-payment preparation from conditional counting.
+
+Run joint.py and joint_plot.py as in [Replay](#replay). Deterministic tolerance $10^{-9}$. Replay matched 233 tables and 41 figures byte for byte.
+
+## 37P · Can two tested phases identify a one-payment preparation and its destination law?
+
+29 December 2026 UTC · [Source d031067](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d03106738463321530cc07f65c6e9b0aff39bb57) · [Frozen comparison 4249838](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4249838b8a39f771abc5ae81fff302803f5f5c7e) · [Closest result and search log](quarter-protocol.md) · [Finding, derivation and test](quarter.md) · [Data](quarter-data.csv) · [Solver](quarter.py) · [Plot](quarter_plot.py)
+
+[Proof](quarter-proof.md), [measurement](quarter-check.md), [phase errors](quarter-angle.csv), [faint probes](quarter-weak.csv), [counterexamples](quarter-controls.csv), [refinement](quarter-grid.csv). [Primary](quarter-test.csv) needs 70 second-phase launches for a specific blind alternative. Next study physical preparation.
+
+Run quarter.py and quarter_plot.py as in [Replay](#replay). Deterministic checks to $10^{-9}$. Replay matched 239 tables and 42 figures byte for byte.
+
+## 37Q · Can a physical flag prepare the reference without assuming a single excitation?
+
+29 December 2026 UTC · [Source 34f25fe](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/34f25fec71694060da1e4e7b2d97fe7c1c8c643c) · [Frozen comparison 6f0a525](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/6f0a52588e50d805d907300e5ecc4e2dd4673130) · [Closest result and search log](herald-protocol.md) · [Finding, derivation and test](herald.md) · [Data](herald-data.csv) · [Solver](herald.py) · [Plot](herald_plot.py)
+
+[Proof](herald-proof.md), [instrument](herald-check.md), [additional screen](herald-protocol.md#additional-screen-before-evaluating-the-random-wave-control), [loss](herald-loss.csv), [disturbance](herald-ignored.csv), [random waves](herald-wave.csv), [refinement](herald-grid.csv). [Primary](herald-test.csv) needs 59,274 launches for two specified laws. Next audit the common probability geometry.
+
+Run herald.py and herald_plot.py as in [Replay](#replay). Deterministic tolerance $10^{-9}$. Replay matched 245 tables and 43 figures byte for byte.
+
+## 37R · What physical check could justify the common geometry of ordinary and flagged pulses?
+
+29 December 2026 UTC · [Source 3ca1fd6](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3ca1fd6457f22c35cdbb244964cbcc28632daeca) · [Frozen comparison 8c0851e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/8c0851e76083adda38334a8bb2af9f228c0a2981) · [Closest result and search log](orthogonal-protocol.md) · [Finding, derivation and test](orthogonal.md) · [Data](orthogonal-data.csv) · [Solver](orthogonal.py) · [Plot](orthogonal_plot.py)
+
+[Proof](orthogonal-proof.md), [experiment](orthogonal-check.md), [overlap](orthogonal-angle.csv), [number cutoff](orthogonal-grid.csv), [independence](orthogonal-copies.csv). [Designs](orthogonal-test.csv) require 3,726,182 launches for the general test or 8,923 for just the two alternatives. Next return to the boundary formulation.
+
+Run orthogonal.py and orthogonal_plot.py as in [Replay](#replay). Deterministic tolerance $10^{-9}$. Replay matched 250 tables and 44 figures byte for byte.
+
+## 37S · Can joining two minimum-action fillings supply the missing probability geometry?
+
+29 December 2026 UTC · [Source aab3372](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/aab3372bf6f705322692a1ebd81cb132a78ffb39) · [Frozen comparison faf9197](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/faf91975512bcbffc71a8af58abfb7b6215b2cf1) · [Closest result and search log](seam-protocol.md) · [Finding, derivation and test](seam.md) · [Data](seam-data.csv) · [Solver](seam.py) · [Plot](seam_plot.py)
+
+[Proof](seam-proof.md), [experiment](seam-check.md), [bandwidth](seam-band.csv), [strip](seam-strip.csv), [direct lattice](seam-edges.csv), [refinement](seam-mesh.csv), [circle](seam-period.csv). [Design](seam-test.csv) requires 224,810 launches per sign. Next investigate continuation and phase.
+
+Run seam.py and seam_plot.py as in [Replay](#replay). Deterministic checks to $10^{-9}$ on finite identities. Mesh errors are separate. Replay matched 257 tables and 45 figures byte for byte.
+
+## 37T · Can the dependence across a cut recover the missing phase and the original distance?
+
+29 December 2026 UTC · [Source 5c44cae](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5c44caeee3979cedd698fe2d082d9ce99f39f878) · [Frozen comparison 1c92b8e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1c92b8e349a7c4fdc51051d0bdab25fabd47e43f) · [Closest result and search log](turning-protocol.md) · [Finding, derivation and test](turning.md) · [Data](turning-data.csv) · [Solver](turning.py) · [Plot](turning_plot.py)
+
+[Proof](turning-proof.md), [comparison](turning-check.md), [regulator](turning-limit.csv), [frequency cutoff](turning-band.csv), [stability](turning-stability.csv), [shift](turning-shift.csv). [Design](turning-test.csv) takes 9,764 launches for two loop laws. Next look for a real reconstruction using all cuts.
+
+Run turning.py and turning_plot.py as in [Replay](#replay). Deterministic identities to $10^{-9}$. Replay matched 263 tables and 46 figures byte for byte.
+
+## 37U · Can the collection of all cuts give the optical action directly in real time?
+
+29 December 2026 UTC · [Source 72d465f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/72d465f1f5d800baad86c19b91a0fdb747e76a05) · [Frozen comparison 2940ce1](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/2940ce13c8cb6444e35378b4d0059d8b2c8fa386) · [Closest result and search log](cut-protocol.md) · [Finding, derivation and test](cut.md) · [Data](cut-data.csv) · [Solver](cut.py) · [Plot](cut_plot.py)
+
+[Proof](cut-proof.md), [checks](cut-check.md), [real space](cut-real.csv), [rate range](cut-band.csv), [time refinement](cut-grid.csv). [Design](cut-test.csv) uses 23,012 independent launches for two engineered deadline laws. Next optimize the attainable phase.
+
+Run cut.py and cut_plot.py as in [Replay](#replay). Deterministic identities to $10^{-9}$. Replay matched 268 tables and 47 figures byte for byte.
+
+## 37V · Is the phase deficit unavoidable in an instantaneous mixture of causal exponential memories?
+
+29 December 2026 UTC · [Source fb29eb1](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/fb29eb173e26792614238dc95d00d529ab3ebf27) · [Frozen comparison 8a2fb92](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/8a2fb9203bc7b5ced759f50490462150cfd41870) · [Closest result and search log](mixer-protocol.md) · [Finding, derivation and test](mixer.md) · [Data](mixer-data.csv) · [Solver](mixer.py) · [Plot](mixer_plot.py)
+
+[Proof](mixer-proof.md), [controls](mixer-check.md), [rate grid](mixer-grid.csv), [finite-tone optimum](mixer-prior.csv). [Design](mixer-test.csv) gives 313 randomized trials for one specified mixer versus full rotation. Next test the timing price.
+
+Run mixer.py and mixer_plot.py as in [Replay](#replay). Deterministic identities to $10^{-9}$. Replay matched 272 tables and 48 figures byte for byte.
+
+## 37W · Can causal meters approach a full phase without indefinitely postponing the record?
+
+29 December 2026 UTC · [Source 33606dd](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/33606dd56dfc003c067f9e3b43a00353da1fb98b) · [Frozen comparison 436b66b](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/436b66b048d3f621a89a228ec0b6374000bbd56a) · [Closest result and search log](deadline-protocol.md) · [Finding, derivation and test](deadline.md) · [Data](deadline-data.csv) · [Solver](deadline.py) · [Plot](deadline_plot.py)
+
+[Proof and cascade construction](deadline-proof.md), [measurement](deadline-check.md), [leak sensitivity](deadline-leak.csv), [truncation](deadline-tail.csv), [rotation grid](deadline-grid.csv). [Design](deadline-test.csv) gives 1,708 optional binary readings under the ideal calibration. Directly check the silent input first. Next separate a signed area meter from the action channels.
+
+Run deadline.py and deadline_plot.py as in [Replay](#replay). Deterministic identities to $10^{-9}$. Replay matched 277 tables and 49 figures byte for byte.
+
+## 37X · Can an independent causal signed-area meter avoid the timing price and still be stable at finite deadlines?
+
+29 December 2026 UTC · [Source 37f0e2b](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/37f0e2b6c1d1fdbde7ce158b83cba8279830806b) · [Frozen comparison c4a95a0](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c4a95a093f7d6a7251d088c5b42d1ea62019dc07) · [Closest result and search log](gated-protocol.md) · [Finding, derivation and test](gated.md) · [Data](gated-data.csv) · [Solver](gated.py) · [Plot](gated_plot.py)
+
+[Proof and alternative](gated-proof.md), [instrument](gated-check.md), [integration](gated-grid.csv), [reference](gated-origin.csv), [rectangle](gated-rectangle.csv). [Design](gated-test.csv) gives 1,627 optional randomized readings for two meter rules. Next distinguish finite temporal reach from a finite number of variables.
+
+Run gated.py and gated_plot.py as in [Replay](#replay). Deterministic identities to $10^{-9}$. Replay matched 282 tables and 50 figures byte for byte.
+
+## 37Y · Does stable accumulation of the optical area need infinitely many linear memory variables?
+
+29 December 2026 UTC · [Source 394b0c1](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/394b0c1b0622929362f759852f66a230d5dc4c38) · [Frozen comparison 0c687ad](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/0c687ad0be25d3782b7e24a4f3420174debebede) · [Closest result and search log](poles-protocol.md) · [Finding, derivation and test](poles.md) · [Data](poles-data.csv) · [Solver](poles.py) · [Plot](poles_plot.py)
+
+[Proof](poles-proof.md), [measurement](poles-check.md), [frequency test](poles-band.csv), [integration](poles-grid.csv), [pole controls](poles-tail.csv). [Design](poles-test.csv) gives 64 optional binary readings for the two fixed rules. Next test whether two outputs of a distributed filter suffice.
+
+Run poles.py and poles_plot.py as in [Replay](#replay). Deterministic checks to $10^{-9}$. Replay matched 287 tables and 51 figures byte for byte.
+
+## 37Z · Can just two real readings encode both the optical distance and a calibrated signed area?
+
+29 December 2026 UTC · [Source 71de84a](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/71de84a45557b3f56fd26a3c8d5a88efc42c50bd) · [Frozen comparison ddd3337](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ddd3337fcf74b442e1c6c7ca3d440ff45482428d) · [Closest result and search log](spiral-protocol.md) · [Finding, derivation and test](spiral.md) · [Data](spiral-data.csv) · [Solver](spiral.py) · [Plot](spiral_plot.py)
+
+[Proof](spiral-proof.md), [measurement](spiral-check.md), [matched score](spiral-match.csv), [sampling](spiral-grid.csv), [memory cutoffs](spiral-age.csv). [Design](spiral-test.csv) uses 435 optional randomized readings. Next test whether this time profile is extremal.
+
+Regenerate deadline.py, then run spiral.py and spiral_plot.py as in [Replay](#replay). Deterministic identities to $10^{-9}$. Replay matched 292 tables and 52 figures byte for byte.
+
+## 38A · Which causal receiver delivers the most action by every deadline at fixed phase calibration?
+
+29 December 2026 UTC · [Source ad06d52](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ad06d52650f44a22d8097c8548ad55a185ea2dbe) · [Frozen comparison 5edd7b0](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5edd7b028fce232c146e4ca15395366647a3e5d3) · [Closest result and search log](earliest-protocol.md) · [Finding, derivation and test](earliest.md) · [Data](earliest-data.csv) · [Solver](earliest.py) · [Plot](earliest_plot.py)
+
+[Theorem](earliest-proof.md), [experimental design](earliest-check.md), [direct time calculation](earliest-time.csv), [future minimization](earliest-grid.csv), [sensitivity](earliest-sensitivity.csv). [Design](earliest-test.csv) uses 192 optional binary trials to compare a filter with its delayed version. Next test the physical costs of saturating the bound.
+
+Run earliest.py and earliest_plot.py as in [Replay](#replay). Deterministic identities to $10^{-9}$. Replay matched 297 tables and 53 figures byte for byte.
+
+## 38B · Can real finite-energy test pulses attain the deadline inequality?
+
+29 December 2026 UTC · [Source 713fc6c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/713fc6c4e8e09b842c9f67da3f031cde73f65c18) · [Frozen comparison 9414b80](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9414b80f0540c9fdf320294733fb33a074e0338d) · [Closest result and search log](partner-protocol.md) · [Finding, derivation and test](partner.md) · [Data](partner-data.csv) · [Solver](partner.py) · [Plot](partner_plot.py)
+
+[Proof](partner-proof.md), [experiment](partner-check.md), [drive traces](partner-drives.csv), [inverse check](partner-inverse.csv), [edge cost](partner-edge.csv), [finite closures](partner-grid.csv). [Unresolved binary design](partner-test.csv). Next test whether the minimum supplies a detector probability.
+
+Run partner.py and partner_plot.py as in [Replay](#replay). Deterministic exact checks to $10^{-9}$ and separate finite-resolution diagnostics. Replay matched 303 tables and 54 figures byte for byte.
+
+## 38C · Could the causal minimum itself set the probability of a blank detector record?
+
+29 December 2026 UTC · [Source 051e38e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/051e38eb8eb4a01768cfc9db174adce7b7162d12) · [Frozen comparison 569aab7](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/569aab72aae0d3da31165aef6fcfe929967896cb) · [Closest result and search log](blank-protocol.md) · [Finding, derivation and test](blank.md) · [Data](blank-data.csv) · [Solver](blank.py) · [Plot](blank_plot.py)
+
+[Proof](blank-proof.md), [test design](blank-check.md), [number-basis calculation](blank-fock.csv), [grid](blank-grid.csv), [controls](blank-controls.csv), [phase calibration](blank-score.csv), [sample size](blank-test.csv). Next consider a few calibrated pulse shapes with explicit vacuum noise.
+
+Run blank.py and blank_plot.py as in [Replay](#replay). Deterministic exact checks to $10^{-9}$. Replay matched 309 tables and 55 figures byte for byte.
+
+## 38D · What does vacuum noise cost for a detector comparing a few pulse shapes?
+
+29 December 2026 UTC · [Source 07065fc](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/07065fc2f028867613e008d7647109e9c235e209) · [Frozen comparison edd786b](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/edd786b7fc4f3d028f93a0c80d89303e5804e312) · [Closest result and search log](filters-protocol.md) · [Finding, derivation and test](filters.md) · [Data](filters-data.csv) · [Solver](filters.py) · [Plot](filters_plot.py)
+
+[Proof](filters-proof.md), [instrument](filters-check.md), [grid](filters-grid.csv), [number sums](filters-number.csv), [controls](filters-controls.csv), [window scan](filters-window.csv) and [sample size](filters-test.csv). Next constrain pulse energy as well as duration.
+
+Run filters.py and filters_plot.py as in [Replay](#replay). Deterministic exact checks to $10^{-9}$. Replay matched 315 tables and 56 figures byte for byte.
+
+## 38E · Can an energy budget restore a limit that duration alone misses?
+
+29 December 2026 UTC · [Source 5b929cd](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5b929cd4cd13e0b07bf05b376869183e1f38376c) · [Frozen comparison ca261e9](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ca261e998c16e4afc9242018ae797dccb9060293) · [Closest result and search log](budget-protocol.md) · [Finding, derivation and test](budget.md) · [Data](budget-data.csv) · [Solver](budget.py) · [Plot](budget_plot.py)
+
+[Proof](budget-proof.md), [checks](budget-check.md), [spectral grid](budget-grid.csv), [pair designs](budget-pairs.csv), [clock check](budget-clock.csv), [added extrapolation](budget-extrapolated.csv), [curve](budget-curve.csv), [conditional test](budget-test.csv). Next measure the dependence on physical wave history before the gate.
+
+Run budget.py and budget_plot.py as in [Replay](#replay). Deterministic order-one identity checks to $10^{-8}$, small probabilities in logarithms. Replay matched 322 tables and 57 figures byte for byte.
+
+## 38F · How much earlier field history does a two-template receiver actually need?
+
+29 December 2026 UTC · [Source 3cc1235](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3cc1235d2164f692d5deb78b778955d89fece406) · [Frozen comparison e36b77f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e36b77f9a6509d2604419b64ff27cd9284371969) · [Closest result and search log](memory-protocol.md) · [Finding, derivation and test](memory.md) · [Data](memory-data.csv) · [Solver](memory.py) · [Plot](memory_plot.py)
+
+[Proof](memory-proof.md), [instrument](memory-check.md), [pulse control](memory-pulse.csv), [projection series](memory-series.csv), [raw and corrected grids](memory-grid.csv), [sample size](memory-test.csv). Next separate the signed comparison error from the best possible binary measurement.
+
+Run memory.py and memory_plot.py as in [Replay](#replay). Deterministic absolute squared-error checks to $10^{-7}$. Replay matched 327 tables and 58 figures byte for byte.
+
+## 38G · Can a fresh quantum receiver approximate the history-dependent binary response as well as a processor given the mean field?
+
+29 December 2026 UTC · [Source e7e53e8](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e7e53e896b59597923ff8ba7115328f72c6c1263) · [Frozen comparison 9375974](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/937597418f68294cf88d8662dd3917714bbbaeda) · [Closest result and search log](binary-protocol.md) · [Finding, derivation and test](binary.md) · [Data](binary-data.csv) · [Solver](binary.py) · [Plot](binary_plot.py)
+
+[Proof](binary-proof.md), [experiment](binary-check.md), [parameter sweep](binary-sweep.csv), [grids](binary-grid.csv), [noise integration](binary-noise.csv), [local skew](binary-skew.csv), [broken calibration](binary-broken.csv), [sample size](binary-test.csv). Next hold the vacuum calibration fixed.
+
+Run binary.py and binary_plot.py as in [Replay](#replay). Deterministic resolved identities to $10^{-8}$ with separate numerical estimates of the pair geometry. Replay matched 334 tables and 59 figures byte for byte.
+
+## 38H · Does keeping the vacuum calibration break the equality with a noiseless processor?
+
+29 December 2026 UTC · [Source a36a025](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a36a0258a3ed25e6be2329af1b8b7e4b5abb2132) · [Frozen comparison 31392b8](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/31392b8ced9cc7e2db23612afaf6e44e283a4078) · [Closest result and search log](anchor-protocol.md) · [Finding, derivation and test](anchor.md) · [Data](anchor-data.csv) · [Solver](anchor.py) · [Plot](anchor_plot.py)
+
+[Proof](anchor-proof.md), [experiment](anchor-check.md), [number basis](anchor-fock.csv), [curves](anchor-curve.csv), [thresholds](anchor-accept.csv), [refinement](anchor-grid.csv), [sample size](anchor-test.csv). [Supplemental protocol c0ed4b7](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c0ed4b760a4c8ec9a9a90bd576c42d2a5340886d). Next examine two separated registrations on one field.
+
+Run anchor.py and anchor_plot.py as in [Replay](#replay). Deterministic resolved identities to $10^{-8}$. Replay matched 340 tables and 60 figures byte for byte.
+
+## 38I · Can two disjoint times supply independent registrations on a single field?
+
+29 December 2026 UTC · [Source a9c31cc](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a9c31ccd81575cb87b043f54719352bbe15acb58) · [Frozen comparison ec72700](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ec7270054645822b43661c1fbe1bc74d25cf084d) · [Closest result and search log](windows-protocol.md) · [Finding, derivation and test](windows.md) · [Data](windows-data.csv) · [Solver](windows.py) · [Plot](windows_plot.py)
+
+[Bounded-event theorem and field calculation](windows-proof.md), [all joint devices](windows-joint.md), [experimental design](windows-check.md), [lag scan](windows-lags.csv), [kernel refinement](windows-grid.csv), [positivity](windows-joint.csv), [curves](windows-curve.csv), [sample size](windows-test.csv). Next test an unlimited past.
+
+Run windows.py and windows_plot.py as in [Replay](#replay). Deterministic resolved checks to $10^{-8}$. Replay matched 346 tables and 61 figures byte for byte.
+
+## 38J · Can a clock sample independent readings by keeping the past?
+
+29 December 2026 UTC · [Source d440e1a](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d440e1a047c4b8b4613ff86b0e346a04ab8b8062) · [Frozen comparison 356defa](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/356defae5ad606b3acacb0f5572a5f5f4118143d) · [Closest result and search log](ticks-protocol.md) · [Finding, derivation and test](ticks.md) · [Data](ticks-data.csv) · [Solver](ticks.py) · [Plot](ticks_plot.py)
+
+[Proof](ticks-proof.md), [memory theorem](ticks-tail.md), [experiment](ticks-check.md), [folding](ticks-fold.csv), [phase and time grids](ticks-grid.csv), [finite memory](ticks-cut.csv), [direct drive](ticks-drive.csv), [waveforms](ticks-wave.csv), [sample size](ticks-test.csv). Next screen time-ordered measurement of overlapping histories.
+
+Run ticks.py and ticks_plot.py as in [Replay](#replay). Resolved spectral identities within $10^{-8}$, with separate errors on finite grids. Replay matched 353 tables and 62 figures byte for byte.
+
+## 38K · Can an actual meter release the independent readings at each tick?
+
+29 December 2026 UTC · [Source 842c350](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/842c3501024ca951f14418f405620b55383df125) · [Frozen comparison 8ea3f47](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/8ea3f47558493901efba3142e70089780aae8750) · [Closest result and search log](meter-protocol.md) · [Finding, derivation and test](meter.md) · [Data](meter-data.csv) · [Solver](meter.py) · [Plot](meter_plot.py)
+
+[Proof](meter-proof.md), [memory and work](meter-cost.md), [experimental design](meter-check.md), [power balance](meter-line.csv), [finite width](meter-width.csv), [wave equation](meter-wave.csv), [clock cuts](meter-clock.csv), [curves](meter-curve.csv), [sample size](meter-test.csv). Next distinguish occupation per attempt from occupation per signal.
+
+Run meter.py and meter_plot.py as in [Replay](#replay). Resolved endpoint checks to $10^{-8}$, separate finite-size and mesh errors. Replay matched 360 tables and 63 figures byte for byte.
+
+## 38L · Does the calibrated bit require a single outgoing excitation or even fix the mean cost?
+
+29 December 2026 UTC · [Source 2a3cb08](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/2a3cb085606b1a2e89f6a1ae01d031e460f16204) · [Frozen comparison 29b24f3](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/29b24f3c15678378d0f87577e8c004f6436cd5bc) · [Closest result and search log](payment-protocol.md) · [Finding, derivation and test](payment.md) · [Data](payment-data.csv) · [Solver](payment.py) · [Plot](payment_plot.py)
+
+[Proof](payment-proof.md), [experiment](payment-check.md), [bounds](payment-bounds.csv), [phase](payment-phase.csv), [truncation](payment-grid.csv), [alternatives](payment-alternatives.csv), [registered counts](payment-observed.csv), [sample size](payment-test.csv). Next release the calibration.
+
+Run payment.py and payment_plot.py as in [Replay](#replay). Resolved probabilities within $10^{-9}$, separate occupation tail errors. Replay matched 367 tables and 64 figures byte for byte.
+
+## 38M · Could a different calibration give exactly one outgoing excitation per signal?
+
+29 December 2026 UTC · [Source 71241b6](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/71241b6c310655febe1ba2074c3779cd71801b92) · [Frozen comparison 33898ea](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/33898ea08fbb12d2cdefc81f3e2d6c5d58c8ade2) · [Closest result and search log](ceiling-protocol.md) · [Finding, derivation and test](ceiling.md) · [Data](ceiling-data.csv) · [Solver](ceiling.py) · [Plot](ceiling_plot.py)
+
+[Sharp probability proof](ceiling-proof.md), [logarithmic cost](ceiling-cost.md), [test](ceiling-check.md), [independent histogram](ceiling-hist.csv), [finite-cost sequence](ceiling-ramp.csv), [rates](ceiling-curve.csv), [tail sampling](ceiling-test.csv). Next examine a deposit in the probe itself.
+
+Run ceiling.py and ceiling_plot.py as in [Replay](#replay). Resolved identities within $10^{-9}$ with separate quadrature, tail and transition-width controls. Replay matched 372 tables and 65 figures byte for byte.
+
+## 38N · Can the detector itself store exactly one fixed unit on every signal?
+
+29 December 2026 UTC · [Source 5857f00](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5857f00d4450debc4a2da7b109b60287bffad7f0) · [Frozen comparison c3e59f1](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c3e59f111b0d483d10198a4bc7968e925a1609f0) · [Closest result and search log](level-protocol.md) · [Finding, derivation and test](level.md) · [Data](level-data.csv) · [Solver](level.py) · [Plot](level_plot.py)
+
+[Proof](level-proof.md), [experiment](level-test.md), [numerical checks](level-check.md), [grids](level-grid.csv), [ordinary basis](level-vector.csv), [ladder](level-ladder.csv), [scores](level-scores.csv), [sample size](level-test.csv). Next examine finite control of a two-state probe.
+
+Run level.py and level_plot.py as in [Replay](#replay). Deterministic resolved probabilities agree within $10^{-9}$. Replay matched 378 tables and 66 figures byte for byte.
+
+## 38O · Can finite linear control of a two-state probe reproduce the return law?
+
+29 December 2026 UTC · [Source d4f23bd](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d4f23bdafce74f44d37da82a7c4c321e68199d46) · [Frozen comparison 959b67d](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/959b67d5f5bc847bd960f166495120a6d5f208b8) · [Closest result and search log](pulses-protocol.md) · [Finding, derivation and test](pulses.md) · [Data](pulses-data.csv) · [Solver](pulses.py) · [Plot](pulses_plot.py)
+
+[Width theorem and construction](pulses-proof.md), [experiment](pulses-test.md), [numerical audit](pulses-check.md), [control settings](pulses-controls.csv), [traces](pulses-trace.csv), [grids](pulses-grid.csv), [tests](pulses-scores.csv), [sample size](pulses-test.csv). Next remove the common width assumption.
+
+Run pulses.py and pulses_plot.py as in [Replay](#replay). Deterministic checks to $10^{-9}$ after refinement. Replay matched 384 tables and 67 figures byte for byte.
+
+## 38P · Can rare long runs or feedback give the exact Gaussian return?
+
+29 December 2026 UTC · [Source 3520a06](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3520a06911e18a534a827ab3745b9def96e75b58) · [Frozen comparison 20f74af](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/20f74af98b2b6bb2e1d81a1dd2e6874dbe991e71) · [Closest result and search log](stopping-protocol.md) · [Finding, derivation and test](stopping.md) · [Data](stopping-data.csv) · [Solver](stopping.py) · [Plot](stopping_plot.py)
+
+[Adaptive proof](stopping-proof.md), [optimal cutoff](stopping-atoms.md), [experiment](stopping-test.md), [checks](stopping-check.md), [areas](stopping-recipe.csv), [costs](stopping-cost.csv), [number controls](stopping-number.csv), [timing](stopping-trace.csv), [grids](stopping-grid.csv), [scores](stopping-scores.csv), [sample size](stopping-test.csv). Next compare phase pointers and a full mode swap.
+
+Run stopping.py and stopping_plot.py as in [Replay](#replay). Deterministic checks to $10^{-9}$ on resolved probabilities. Replay matched 392 tables and 68 figures byte for byte.
+
+## 38Q · Can a clock reading optical phase turns give an exact vacuum record?
+
+29 December 2026 UTC · [Source 935f62a](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/935f62afa164722a6d52d0c2c6295b2d75251408) · [Frozen comparison 32b6a18](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/32b6a186b32470ccb587174be9655b19a7e6fc3f) · [Closest result and search log](spacing-protocol.md) · [Finding, derivation and test](spacing.md) · [Data](spacing-data.csv) · [Solver](spacing.py) · [Plot](spacing_plot.py)
+
+[Proof and comparisons](spacing-proof.md), [experiment](spacing-test.md), [checks](spacing-check.md), [sums](spacing-sums.csv), [phase grid](spacing-grid.csv), [control](spacing-control.csv), [input weights](spacing-weights.csv), [optimized pointer](spacing-fit.csv), [traces](spacing-curve.csv), [sample size](spacing-test.csv). Next examine physical rotation and cost.
+
+Run spacing.py and spacing_plot.py as in [Replay](#replay). Deterministic checks to $10^{-9}$ on resolved identities. Replay matched 400 tables and 69 figures byte for byte.
+
+## 38R · Can the clock record a full turn at finite kinetic cost?
+
+29 December 2026 UTC · [Source d217651](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d2176512db88eccf02809ca1f083fa45e991725c) · [Frozen comparison 61b6bbe](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/61b6bbe07948ff3662dc686ed30aebcc9104f2e7) · [Closest result and search log](fold-protocol.md) · [Finding, derivation and test](fold.md) · [Data](fold-data.csv) · [Solver](fold.py) · [Plot](fold_plot.py)
+
+[Proof](fold-proof.md), [sharp coefficient](fold-price.md), [experiment and tests](fold-check.md), [grids](fold-grid.csv), [cutoffs](fold-trunc.csv), [orders](fold-orders.csv), [smoothing](fold-smooth.csv), [alternative preparation](fold-ready.csv), [cost](fold-price.csv), [independent calculation](fold-ode.csv), [sample size](fold-test.csv). Next let the rotor move during the interaction.
+
+Run fold.py and fold_plot.py as in [Replay](#replay). Resolved probabilities agree within $10^{-9}$, with the discontinuous amplitude sampling exception and correction recorded. Replay matched 409 tables and 70 figures byte for byte.
+
+## 38S · Does letting the rotor move give a directed record at finite work?
+
+29 December 2026 UTC · [Source 991da01](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/991da01499c632085df67893cc7d380ca148a39d) · [Frozen comparison a7f474c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a7f474cb9aced3051db6e058695a79e0a5bbc782) · [Closest result and search log](moving-protocol.md) · [Finding, derivation and test](moving.md) · [Data](moving-data.csv) · [Solver](moving.py) · [Plot](moving_plot.py)
+
+[Proof](moving-proof.md), [experimental and numerical checks](moving-check.md), [time traces](moving-trace.csv), [controls](moving-controls.csv), [momentum cutoffs](moving-grid.csv), [independent propagation](moving-rk.csv), [sample size](moving-test.csv). Next test a single conditional step for all occupied inputs.
+
+Run moving.py and moving_plot.py as in [Replay](#replay). Deterministic resolved checks agree within $10^{-9}$. Replay matched 415 tables and 71 figures byte for byte.
+
+## 38T · Can one rotor register exactly one step for any nonempty input in a controlled limit?
+
+29 December 2026 UTC · [Source da0efbe](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/da0efbe4d9ec3288d123b12b7448b5379793adc8) · [Frozen comparison 090162e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/090162e84e48b640e14be7b97ead01b3f19393c2) · [Closest result and search log](onehit-protocol.md) · [Finding, derivation and test](onehit.md) · [Data](onehit-data.csv) · [Solver](onehit.py) · [Plot](onehit_plot.py)
+
+[Proof](onehit-proof.md), [tests](onehit-check.md), [angles including the unstable design](onehit-angles.csv), [matched durations](onehit-compare.csv), [controls](onehit-controls.csv), [cutoffs](onehit-grid.csv), [independent propagation](onehit-rk.csv), [sample size](onehit-test.csv). Next test direct exchange of rotor and light excitations.
+
+Run onehit.py and onehit_plot.py as in [Replay](#replay). Deterministic resolved checks agree within $10^{-9}$. Replay matched 422 tables and 72 figures byte for byte.
+
+## 38U · Can the light itself pay for the step?
+
+29 December 2026 UTC · [Source e603a7b](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e603a7b399926be78384d701c91dcfa03b3e5a53) · [Frozen comparison f188c84](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f188c84e1637097fc7425390d7ce3a1661785538) · [Closest result and search log](debit-protocol.md) · [Finding, derivation and test](debit.md) · [Data](debit-data.csv) · [Solver](debit.py) · [Plot](debit_plot.py)
+
+[Proof](debit-proof.md), [phase diagnostic and test](debit-phase.md), [experimental and numerical checks](debit-check.md), [signed controls](debit-controls.csv), [strength](debit-strength.csv), [cutoff](debit-grid.csv), [product space](debit-rk.csv), [sample size](debit-test.csv), [phases](debit-phase.csv), [precision failure and fix](debit-precision.csv). The [initial comparison](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f188c84e1637097fc7425390d7ce3a1661785538) preceded the exploratory phase addition. Next test optical reconstruction of the phase.
+
+Run debit.py and debit_plot.py as in [Replay](#replay). Deterministic resolved checks agree within $10^{-9}$. Replay matched 430 tables and 73 figures byte for byte.
+
+## 38V · Can a hologram of the outgoing wave expose the phase cost of a step?
+
+29 December 2026 UTC · [Source c0c5d80](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c0c5d80ccb4a09b04771fda9ca9585a9e1cc3f3f) · [Frozen comparison 8fb95f2](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/8fb95f2dfd4a6e97fdcfef7175b3de7e282d1c6e) · [Closest result and search log](fringe-protocol.md) · [Finding, derivation and test](fringe.md) · [Data](fringe-data.csv) · [Solver](fringe.py) · [Plot](fringe_plot.py)
+
+[Proof and exact ambiguities](fringe-proof.md), [test and reproduction](fringe-check.md), [rotor coefficients](fringe-response.csv), [optical scores](fringe-camera.csv), [convergence](fringe-grid.csv), [matched controls](fringe-controls.csv), [hidden memory](fringe-hidden.csv), [launch counts](fringe-test.csv). [First frozen comparison](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/8fb95f2dfd4a6e97fdcfef7175b3de7e282d1c6e). Next reconnect energy matching to destination.
+
+Run fringe.py and fringe_plot.py as in [Replay](#replay). Deterministic resolved checks agree within $10^{-9}$. Replay matched 437 tables and 74 figures byte for byte.
+
+## 38W · Can energy matching select both the receiver and one step?
+
+29 December 2026 UTC · [Source 59e8ce3](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/59e8ce35950f995836056d7a0381bc76a8636885) · [Frozen comparison 84114ee](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/84114ee6771e8a2979cc4440c3ccd69604a650ea) · [Closest result and search log](rings-protocol.md) · [Finding, derivation and test](rings.md) · [Data](rings-data.csv) · [Solver](rings.py) · [Plot](rings_plot.py)
+
+[Proof](rings-proof.md), [experimental and numerical checks](rings-check.md), [controls](rings-controls.csv), [atomic comparator](rings-atom.csv), [energy scan](rings-scan.csv), [cutoffs](rings-grid.csv), [tensor evolution](rings-rk.csv), [launch counts](rings-test.csv). Next test minimum distance on the full set of possible deposits.
+
+Run rings.py and rings_plot.py as in [Replay](#replay). Deterministic resolved checks agree within $10^{-9}$. Replay matched 444 tables and 75 figures byte for byte.
+
+## 38X · Can a shortest-distance rule identify the possible deposits and can testing every pair certify the whole receiver?
+
+29 December 2026 UTC · [Source 3f903c7](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3f903c74353d272000da79ff6b35f1a30cf4e824) · [Frozen comparison 2eb5148](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/2eb514830138cfeb97b8abcad868560099d11254) · [Closest result and search log](simplex-protocol.md) · [Finding, derivation and test](simplex.md) · [Data](simplex-data.csv) · [Solver](simplex.py) · [Plot](simplex_plot.py)
+
+[Proof and sensitivity](simplex-proof.md), [tests](simplex-check.md), [energy scan](simplex-energy.csv), [trajectories](simplex-marks.csv), [cutoffs](simplex-grid.csv), [independent integration](simplex-rk.csv), [precision](simplex-test.csv). The [first frozen comparison](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/2eb5148) preceded the exploratory transition analysis. Next test a passive network realization.
+
+Run simplex.py and simplex_plot.py as in [Replay](#replay). Deterministic checks to $10^{-9}$. The six new tables and figure reproduced byte for byte in a disposable copy.
+
+## 38Y · Does ordinary passive coupling protect one receiver step?
+
+29 December 2026 UTC · [Source ba34256](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ba342566f8b290d5c46b03e9497735bf855cdd63) · [Frozen comparison 522a5b2](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/522a5b238d4fb8d3529a4a8ae887cd7a1cc40473) · [Closest result and search log](network-protocol.md) · [Finding, derivation and test](network.md) · [Data](network-data.csv) · [Solver](network.py) · [Plot](network_plot.py)
+
+[Proof](network-proof.md), [test and reproduction](network-check.md), [graph census](network-graphs.csv), [weighted networks](network-weighted.csv), [neutral center](network-star.csv), [exact inverse](network-control.csv), [precision](network-test.csv). Next compare continuous and discrete initial momentum.
+
+Run network.py and network_plot.py as in [Replay](#replay). Deterministic checks to $10^{-9}$. Replay matched 456 tables and 77 figures byte for byte.
+
+## 38Z · Does an unwrapped phase still give a step, and what does a reliable hit cost?
+
+29 December 2026 UTC · [Source aecdb1a](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/aecdb1a5966c317df221702347a24ceb41ec9b07) · [Frozen comparison 1f74f5f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1f74f5f17cc7c9a301e913f1b43f34631bb3f420) · [Closest result and search log](unwrapped-protocol.md) · [Finding, derivation and test](unwrapped.md) · [Data](unwrapped-data.csv) · [Solver](unwrapped.py) · [Plot](unwrapped_plot.py)
+
+[Proof](unwrapped-proof.md), [tests](unwrapped-check.md), [offset scan](unwrapped-scan.csv), [controls](unwrapped-control.csv), [mixture](unwrapped-mixture.csv), [limit](unwrapped-limit.csv), [refinements](unwrapped-grid.csv), [independent integrator](unwrapped-rk.csv), [precision](unwrapped-test.csv). Next test whether pulse shaping avoids the bandwidth cost.
+
+Run unwrapped.py and unwrapped_plot.py as in [Replay](#replay). Deterministic checks to $10^{-9}$. Replay matched 464 tables and 78 figures byte for byte.
+
+## 39A · Can a shaped pulse cover a whole band of starting momenta at little cost?
+
+29 December 2026 UTC · [Source 9f95017](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9f95017ce4386aa244072949cdc81649da3f005f) · [Frozen comparison 13daa9b](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/13daa9b390560955f4d955f4e9145c02adac7338) · [Closest result and search log](band-protocol.md) · [Finding, derivation and test](band.md) · [Data](band-data.csv) · [Solver](band.py) · [Plot](band_plot.py)
+
+[Proof](band-proof.md), [tests](band-check.md), [scan](band-scan.csv), [quadrature](band-grid.csv), [log integrals](band-log.csv), [time integrator](band-rk.csv), [imaginary offsets](band-vertical.csv), [precision](band-test.csv). Next test sharpness with a linear sweep.
+
+Run band.py and band_plot.py as in [Replay](#replay). Deterministic checks to $10^{-9}$. All seven tables and one figure reproduced byte for byte in a disposable copy.
+
+## 39B · Can a linear sweep approach the best possible average over the whole band?
+
+29 December 2026 UTC · [Source 4b630f7](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4b630f734f6c5c83defb82a292aa5581e894fe1e) · [Frozen comparison 2230d39](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/2230d39ff45dbfbdcc17bd410c117c2712c51c18) · [Closest result and search log](chirp-protocol.md) · [Finding, derivation and test](chirp.md) · [Data](chirp-data.csv) · [Solver](chirp.py) · [Plot](chirp_plot.py)
+
+[Proof](chirp-proof.md), [tests](chirp-check.md), [profiles](chirp-scan.csv), [offset integration](chirp-grid.csv), [time and cutoff](chirp-time.csv), [independent equation](chirp-rk.csv), [precision](chirp-test.csv). Next test preservation of the coherent wave.
+
+Run chirp.py and chirp_plot.py as in [Replay](#replay). Deterministic checks to $10^{-9}$. Replay matched 477 tables and 80 figures byte for byte.
+
+## 39C · Does an efficient sweep also preserve the shape of a coherent packet?
+
+29 December 2026 UTC · [Source 355e54f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/355e54f57db66d59007ad41ab8fb925f6d05e994) · [Frozen comparison 6d73078](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/6d730787e8e911ca01b759cc5493f5727e7aba92) · [Closest result and search log](focus-protocol.md) · [Finding, derivation and test](focus.md) · [Data](focus-data.csv) · [Solver](focus.py) · [Plot](focus_plot.py)
+
+[Additional prediction](focus-prediction.md), [proof](focus-proof.md), [test and precision](focus-check.md), [phase](focus-phase.csv), [limits](focus-limit.csv), [grid](focus-grid.csv), [translation scan](focus-peaks.csv), [time and cutoff](focus-time.csv), [independent amplitudes](focus-rk.csv), [design](focus-test.csv). Next release the assumed action ladder.
+
+Run focus.py and focus_plot.py as in [Replay](#replay). Deterministic checks to $10^{-9}$. Replay matched 485 tables and 81 figures byte for byte.
+
+## 39D · Can a continuous classical exchange traverse the same step under the same sweep?
+
+29 December 2026 UTC · [Source ff1a6cc](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ff1a6cc791342e4d3d0f05493aec412b857042df) · [Frozen comparison 6d306d9](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/6d306d9c106eb434069f4574ee744af25b1f2d38) · [Closest result and search log](smooth-protocol.md) · [Finding, derivation and test](smooth.md) · [Data](smooth-data.csv) · [Solver](smooth.py) · [Plot](smooth_plot.py)
+
+[Proof](smooth-proof.md), [test and replay](smooth-check.md), [phase records](smooth-sample.csv), [refinement](smooth-grid.csv), [motion](smooth-trace.csv), [independent equations](smooth-rk.csv), [uniform bound](smooth-average.csv), [changed sweep](smooth-follow.csv), [controls](smooth-control.csv), [precision](smooth-test.csv). Next release the fixed classical action.
+
+Run smooth.py and smooth_plot.py as in [Replay](#replay) after chirp.py. With the 39B input table, all nine new tables and one figure reproduced byte for byte in a disposable copy. Primary final momentum checked to $10^{-9}$.
+
+## 39E · Can rare bright pulses defeat the classical exclusion at fixed mean energy?
+
+29 December 2026 UTC · [Source cd3014a](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/cd3014a03ebfd57bae59f6a16958b1d591e2aab5) · [Frozen comparison 4bff399](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4bff3994b8d6d7dfd25b679d4663ae8d8fb6254d) · [Closest result and search log](bright-protocol.md) · [Finding, derivation and test](bright.md) · [Data](bright-data.csv) · [Solver](bright.py) · [Plot](bright_plot.py)
+
+[Proof](bright-proof.md), [comparison](bright-check.md), [cutoff](bright-cut.csv), [phase scan](bright-scan.csv), [refinement](bright-grid.csv), [amplitude checks](bright-check.csv), [heavy tails](bright-tail.csv), [precision](bright-test.csv). Next distinguish a classical canonical receiver from quantum detection of a coherent-state mixture.
+
+Run bright.py and bright_plot.py as in [Replay](#replay) after chirp.py. With the 39B table the seven new tables and figure reproduced byte for byte. Threshold checks to $10^{-9}$.
+
+## 39F · Does the monitor also separate one photon from mixtures of coherent light at a quantized receiver?
+
+29 December 2026 UTC · [Source 79749e5](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/79749e50248c2237b2c23aa5ac384f54935c04ad) · [Frozen comparison 6a6c91c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/6a6c91cc5c21852a0e0c51ad328eaaeb59cb34e5) · [Closest result and search log](poisson-protocol.md) · [Finding, derivation and test](poisson.md) · [Data](poisson-data.csv) · [Solver](poisson.py) · [Plot](poisson_plot.py)
+
+[Proof](poisson-proof.md), [test](poisson-check.md), [enclosures](poisson-bounds.csv), [controls](poisson-control.csv), [solver checks](poisson-frame.csv), [grid](poisson-grid.csv), [profiles](poisson-profiles.csv), [precision](poisson-test.csv). Next remove the trusted one- and two-photon response bounds.
+
+Run poisson.py and poisson_plot.py as in [Replay](#replay). Deterministic low-sector checks to $10^{-9}$. Replay matched 508 tables and 84 figures byte for byte.
+
+## 39G · Can we test the source with an unknown receiver and two simple references?
+
+29 December 2026 UTC · [Source 271678d](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/271678d5b1fcc065b97ec90f1ab8c5370a479d46) · [Frozen comparison 239a7a4](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/239a7a4b11bfeba55a4e195c8a161409c88afad9) · [Closest result and search log](reference-protocol.md) · [Finding, derivation and test](reference.md) · [Data](reference-data.csv) · [Solver](reference.py) · [Plot](reference_plot.py)
+
+[Proof](reference-proof.md), [decision and failures](reference-check.md), [controls](reference-control.csv), [refinement](reference-grid.csv), [profile](reference-profile.csv). Next try two simple clicks and randomized routing.
+
+Run reference.py and reference_plot.py as in [Replay](#replay) after poisson.py. All four tables and the plot reproduced byte for byte with that input. The primary linear program matched the analytical ceiling within $10^{-9}$.
+
+## 39H · Can two clicks on randomly paired detectors exclude a coherent mixture without calibrating their responses?
+
+29 December 2026 UTC · [Source 396a53e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/396a53e2ec8060ba953e220654962dafaec816f4) · [Frozen comparison a8bcdda](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a8bcddabb017ea4baf2d3998fa830d151c8a8ad1) · [Closest result and search log](pairs-protocol.md) · [Finding, derivation and test](pairs.md) · [Data](pairs-data.csv) · [Solver](pairs.py) · [Plot](pairs_plot.py)
+
+[Proof](pairs-proof.md), [decisions and controls](pairs-check.md), [propagation](pairs-split.csv), [polygon](pairs-vertices.csv), [precision](pairs-test.csv), [noise](pairs-noise.csv), [failures](pairs-controls.csv), [closure](pairs-bins.csv). Next return to the compactness of the time boundary.
+
+Run pairs.py and pairs_plot.py as in [Replay](#replay) after poisson.py. All seven tables and the figure reproduced byte for byte with that input. The splitter checks agree within $10^{-10}$.
+
+## 39I · Can compact time histories supply an integer while still letting light split?
+
+29 December 2026 UTC · [Source 514d3cc](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/514d3ccefb8e7ad2540acfa47bfd6932eacbe9b8) · [Frozen comparison b3262eb](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b3262ebf8af5f5fa44ab7c3becac6b8da541b626) · [Closest result and search log](turns-protocol.md) · [Finding, derivation and test](turns.md) · [Data](turns-data.csv) · [Solver](turns.py) · [Plot](turns_plot.py)
+
+[Proof](turns-proof.md), [comparison](turns-check.md), [grid](turns-grid.csv), [waveforms](turns-wave.csv), [controls](turns-controls.csv), [precision](turns-test.csv). Next impose causality on the fallback that mixes only oscillations.
+
+Run turns.py and turns_plot.py as in [Replay](#replay). Five tables and the figure reproduced byte for byte. The independent integer optimization matched the analytical cost within $10^{-9}$.
+
+## 39J · Can a live mixer preserve integer turns while treating all ordinary pulses correctly?
+
+29 December 2026 UTC · [Source 2310743](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/2310743f72359deb7e4e7b7ea64c4d5b730983aa) · [Frozen comparison 16d31fb](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/16d31fb46b4d2b0e3e97b2baa807dced4df560f7) · [Closest result and search log](prefix-protocol.md) · [Finding, derivation and test](prefix.md) · [Data](prefix-data.csv) · [Solver](prefix.py) · [Plot](prefix_plot.py)
+
+[Proof](prefix-proof.md), [instrument](prefix-check.md), [refinement](prefix-grid.csv), [energy cap](prefix-power.csv), [controls](prefix-controls.csv), [profiles](prefix-profile.csv), [precision](prefix-test.csv). Next relax the per-record cap to a mean.
+
+Run prefix.py and prefix_plot.py as in [Replay](#replay). Six tables and the figure reproduced byte for byte. The constrained optimization agreed within $10^{-8}$. Full replay through 39I matched 524 tables and 87 figures.
+
+## 39K · Can the early waveform alone test closure using only a mean energy budget?
+
+29 December 2026 UTC · [Source be2ba5d](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/be2ba5d51f4d3924fe18fda14414d101419d6d61) · [Frozen comparison 9cb4039](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9cb4039643dee8f3cd3dd7d56735d55b7f2fa5bf) · [Closest result and search log](finish-protocol.md) · [Finding, derivation and test](finish.md) · [Data](finish-data.csv) · [Solver](finish.py) · [Plot](finish_plot.py)
+
+[Proof](finish-proof.md), [measurement](finish-check.md), [distribution optimization](finish-grid.csv), [causal imitations](finish-controls.csv), [perturbations](finish-error.csv), [profile](finish-profile.csv), [precision](finish-test.csv). Next apply completion geometry to real optical traces with a finite last time.
+
+Run finish.py and finish_plot.py as in [Replay](#replay). Six tables and the figure reproduced byte for byte. Finite mean-constrained optimization matched the sharp bound within $10^{-8}$.
+
+## 39L · How much action must a pulse have when its compensating tail has a deadline?
+
+29 December 2026 UTC · [Source dd81354](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/dd813543cfaea92aa492daacbdf7e48dc2420465) · [Frozen comparison 3e80860](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3e80860cb4ad04366b1c021c28e42c9e0d4a8b24) · [Closest result and search log](ending-protocol.md) · [Finding, derivation and test](ending.md) · [Data](ending-data.csv) · [Solver](ending.py) · [Plot](ending_plot.py)
+
+[Proof](ending-proof.md), [test](ending-check.md), [convergence](ending-grid.csv), [waveform](ending-pulse.csv), [bandwidth](ending-band.csv), [profile](ending-profile.csv), [decision](ending-test.csv). Next impose finite energy on the optimization.
+
+Run ending.py and ending_plot.py as in [Replay](#replay). Six tables and the plot reproduced byte for byte. The two continuum calculations agreed within $10^{-8}$.
+
+## 39M · Can a simpler return keep the action advantage at a fixed energy budget?
+
+29 December 2026 UTC · [Source 70c16e7](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/70c16e7ae9471e1979523bb5280642a7b111c687) · [Frozen comparison ca00281](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ca00281320db0f46696769c1a28dfdf80cb29fa0) · [Closest result and search log](afford-protocol.md) · [Finding, derivation and test](afford.md) · [Data](afford-data.csv) · [Solver](afford.py) · [Plot](afford_plot.py)
+
+[Proof](afford-proof.md), [comparison](afford-check.md), [rational enclosure](afford-proof.csv), [waveform](afford-pulse.csv), [convergence](afford-grid.csv), [spectrum](afford-band.csv), [profile](afford-profile.csv). Next test memory and stability of the return map.
+
+Run afford.py and afford_plot.py as in [Replay](#replay) with ending.py present. Six tables and the figure reproduced byte for byte. Optimization cross-checks within $10^{-8}$. Clean replay through 39L matched 542 tables and 90 figures.
+
+## 39N · How much of the past can a minimum-cost ending encode?
+
+29 December 2026 UTC · [Source aafaf18](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/aafaf18120cb4bef3748f167b4c3cf9de924214b) · [Frozen comparison e9f4c81](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e9f4c816ced34ff9a6ca08b2db2d9a248d623391) · [Closest result and search log](encode-protocol.md) · [Finding, derivation and test](encode.md) · [Data](encode-data.csv) · [Solver](encode.py) · [Plot](encode_plot.py)
+
+[Proof](encode-proof.md), [continuum limits](encode-bounds.md), [checks](encode-check.md), [rational arrays](encode-rational.csv), [proof data](encode-proof.csv), [checker](encode_cert.py), [templates](encode-pulse.csv), [refinement](encode-grid.csv), [independent solve](encode-check.csv), [hidden histories](encode-hidden.csv), [precision](encode-noise.csv). Next count discrete messages.
+
+Run encode.py, encode_cert.py and encode_plot.py as in [Replay](#replay). Eight tables and the figure reproduced byte for byte. The two finite solves agreed within $10^{-8}$. The two primary performance bounds have separate integer checks.
+
+## 39O · How many distinct messages suffice at the time boundary?
+
+29 December 2026 UTC · [Source feb9b32](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/feb9b324af2ce2e9bdeaee00f05d3914c50012e8) · [Frozen comparison 9d416ce](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9d416ce6c3776a3faf58a95bee41926725c5453c) · [Closest result and search log](message-protocol.md) · [Finding, derivation and test](message.md) · [Data](message-data.csv) · [Solver](message.py) · [Plot](message_plot.py)
+
+[Proof](message-proof.md), [controls](message-check.md), [certificate](message_cert.py), [encoder and decoder](message_run.py), [rational arrays](message-rational.csv), [packing](message-pack.csv), [library](message-book.csv), [strip bounds](message-grid.csv), [examples](message-demo.csv). Next quantify the physical cost of reading one unknown wave.
+
+Run message.py and message_plot.py as in [Replay](#replay). Six tables and the figure reproduced byte for byte. The full replay through 39N matched 556 tables and 92 figures.
+
+## 39P · Can one unknown optical pulse supply the required information?
+
+29 December 2026 UTC · [Source 68a63e2](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/68a63e2113758ad7c5c472d5885e9561c8880fc2) · [Frozen comparison bdaad64](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/bdaad64edc89fbcfe3acc404f78e3119fd9faa82) · [Closest result and search log](pilot-protocol.md) · [Finding, derivation and test](pilot.md) · [Data](pilot-data.csv) · [Solver](pilot.py) · [Plot](pilot_plot.py)
+
+[Addendum before calculation](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c55a5cb111d1d709ec806b0dd79a66c0d99ed31a), [proof](pilot-proof.md), [phase reference](pilot-sign.md), [checks](pilot-check.md), [certificate](pilot_cert.py), [bounds](pilot-bounds.csv), [template](pilot-template.csv), [normal measurement risk](pilot-grid.csv), [sign tests](pilot-sign.csv), [design trials](pilot-design.csv), [instrument](pilot-bench.csv). Next restrict access to the raw field by a deadline.
+
+Run pilot.py and pilot_plot.py as in [Replay](#replay). Seven tables and the figure reproduced byte for byte. The independent photon-basis sign calculation agreed within $10^{-8}$.
+
+## 39Q · Does a deadline raise the number of coherent signals needed?
+
+29 December 2026 UTC · [Source 430b50a](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/430b50a755a81b58c0e7ca008a719f98c1a32064) · [Frozen comparison 1ca3e52](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1ca3e521feca0bb95bfb9b79e971c36e46702d8d) · [Closest result and search log](gatecost-protocol.md) · [Finding, derivation and test](gatecost.md) · [Data](gatecost-data.csv) · [Solver](gatecost.py) · [Plot](gatecost_plot.py)
+
+[Placement screen](gatecost-placement.md), [projection and timing](gatecost-proof.md), [threshold proof](gatecost-count.md), [physical check](gatecost-check.md), [bounds](gatecost-bounds.csv), [certificate](gatecost_cert.py), [finite filter](gatecost-filter.csv), [resolution](gatecost-grid.csv), [amplitude risk](gatecost-risk.csv), [gate placement](gatecost-curve.csv), [weight](gatecost-shape.csv), [ramps](gatecost-ramp.csv), [test](gatecost-test.csv). Next charge for a physical measurement.
+
+Run gatecost.py and gatecost_plot.py as in [Replay](#replay). Nine tables and the figure reproduced byte for byte. The shared checker also reproduced all eight outputs of 39P. The angular and Green integrals agreed with the endpoint derivative within $10^{-7}$ at the finest settings.
+
+## 39R · How much energy does a timed reading cost the detector?
+
+29 December 2026 UTC · [Source 0b3b670](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/0b3b670565e1372783a5daab10605eac4ee492cf) · [Frozen comparison 91637c8](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/91637c8f84147b12b0ac83837a55afebbbbc68ef) · [Closest result and search log](effort-protocol.md) · [Finding, derivation and test](effort.md) · [Data](effort-data.csv) · [Solver](effort.py) · [Plot](effort_plot.py)
+
+[Proof](effort-proof.md), [bounds and asymptotics](effort-bounds.md), [controls](effort-check.md), [trial weights](effort-trial.csv), [enclosures](effort-bounds.csv), [checker](effort_cert.py), [noise](effort-check.csv), [alternatives](effort-controls.csv), [resolution](effort-grid.csv), [weights](effort-shape.csv), [test](effort-test.csv). Next remove the assumption of a fixed sufficient precision.
+
+Run effort.py and effort_plot.py as in [Replay](#replay). Eight tables and one figure reproduced byte for byte. A separate cosine series checked the vacuum variance within $10^{-9}$.
+
+## 39S · How much meter energy does the actual reply require?
+
+29 December 2026 UTC · [Source 93c9b9d](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/93c9b9d33ad5cead447b96e80c00dcb1704ee383) · [Frozen comparison 9eab5aa](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9eab5aaa7e443ef027219d2a00f2b89010ab37ba) · [Closest result and search log](replycost-protocol.md) · [Finding, derivation and test](replycost.md) · [Data](replycost-data.csv) · [Solver](replycost.py) · [Plot](replycost_plot.py)
+
+[Proof](replycost-proof.md), [two converses](replycost-bounds.md), [tests](replycost-check.md), [quantization screen](replycost-grid.md), [joint budget](replycost-power.md), [levels](replycost-book.csv), [risks](replycost-risk.csv), [checks](replycost-check.csv), [blank rates](replycost-test.csv), [prior comparison](replycost-dp.csv), [trials](replycost-trial.csv), [witness](replycost-skew.csv), [enclosures](replycost-bounds.csv), [checker](replycost_cert.py), [dynamic program](replycost_dp.py). Next vary the incident shape at fixed mean energy.
+
+Run replycost.py and replycost_plot.py as in [Replay](#replay). Nine tables and one figure reproduced byte for byte. The earlier template passed sharper residual checks.
+
+## 39T · Can the same geometry select the source pulse and the reading?
+
+29 December 2026 UTC · [Source 4ac90ca](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4ac90ca2e84248cc09a65f6c7959d301b7aa6848) · [Frozen comparison 199be92](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/199be92c6e04b8a047a92c660fa121734f60110f) · [Closest result and search log](matched-protocol.md) · [Finding, derivation and test](matched.md) · [Data](matched-data.csv) · [Solver](matched.py) · [Plot](matched_plot.py)
+
+[Shape theorem](matched-proof.md), [bounds](matched-bounds.md), [checks](matched-check.md), [power screen](matched-joint.md), [method screen](matched-design.md), [trial coefficients](matched-trial.csv), [certificates](matched-bounds.csv), [checker](matched_cert.py), [joint budget](matched-joint.csv), [independent grid](matched-grid.csv), [curves](matched-shape.csv), [test](matched-test.csv). Next replace the amplitude task with one photon versus vacuum in the same optical mode.
+
+Run matched.py and matched_plot.py as in [Replay](#replay). Seven tables and one figure reproduced byte for byte. The complete optical replay through 39S also reproduced all 595 tables and 97 figures.
+
+## 39U · What can the same timed meter tell us about a single photon?
+
+29 December 2026 UTC · [Source 1b93e0a](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1b93e0acca68f6d44fc489b0e75bdcb8c40f4749) · [Frozen comparison 21c0a3c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/21c0a3c58920e79a7d49d2c268420ea1fb14a4c4) · [Closest result and search log](recognize-protocol.md) · [Finding, derivation and test](recognize.md) · [Data](recognize-data.csv) · [Solver](recognize.py) · [Plot](recognize_plot.py)
+
+[Proof](recognize-proof.md), [low false-alarm theorem](recognize-rare.md), [checks](recognize-check.md), [resource screen](recognize-cost.md), [finite trial](recognize-basis.csv), [enclosures](recognize-bounds.csv), [checker](recognize_cert.py), [resolution](recognize-grid.csv), [quadrature check](recognize-check.csv), [rare settings](recognize-rare.csv), [test](recognize-test.csv). Next inspect the conditional outgoing field on the same trials.
+
+Run recognize.py and recognize_plot.py as in [Replay](#replay). Seven tables and one figure reproduced byte for byte. The independent integration of the pointer states agreed within $4\,10^{-15}$ for the first fourteen levels.
+
+## 39V · When this meter signals, what remains in the outgoing light?
+
+29 December 2026 UTC · [Source f09451e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f09451e5d3b655b8cc49a283dee7e939439942f0) · [Frozen comparison d3477a7](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d3477a79f1eaaa3f2bf4151ef24067f3bafcd754) · [Closest result and search log](remains-protocol.md) · [Finding, derivation and test](remains.md) · [Data](remains-data.csv) · [Solver](remains.py) · [Plot](remains_plot.py)
+
+[Proof](remains-proof.md), [sharp empty-mode limits](remains-empty.md), [second counter](remains-check.md), [method screen](remains-method.md), [checker](remains_cert.py), [enclosures](remains-bounds.csv), [oscillator grid](remains-grid.csv), [quadrature](remains-integration.csv), [four records](remains-counter.csv), [proposed test](remains-test.csv). Next allow a second field component.
+
+Run remains.py and remains_plot.py as in [Replay](#replay) with the 39U finite trial. Six tables and one figure reproduced byte for byte.
+
+## 39W · Can a second meter help remove the photon?
+
+29 December 2026 UTC · [Source f6b08e9](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f6b08e963b1fcc1519c1d5b8d323ffd35d079793) · [Frozen comparison 1f514f6](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1f514f6efb4b6f0f141418863aef4d2133fb053b) · [Closest result and search log](twoaxis-protocol.md) · [Finding, derivation and test](twoaxis.md) · [Data](twoaxis-data.csv) · [Solver](twoaxis.py) · [Plot](twoaxis_plot.py)
+
+[Proof](twoaxis-proof.md), [calculations and test](twoaxis-check.md), [checker](twoaxis_cert.py), [bounds](twoaxis-bounds.csv), [grid](twoaxis-grid.csv), [four records](twoaxis-counter.csv), [error rates](twoaxis-test.csv), [curve](twoaxis-curve.csv). Next quantify how often a nearly empty output can occur.
+
+Run twoaxis.py and twoaxis_plot.py as in [Replay](#replay). Six tables and one figure reproduced byte for byte.
+
+## 39X · How often can a local pair leave almost perfect vacuum?
+
+29 December 2026 UTC · [Source c079238](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c079238f2b60811048b65f82a65ef4ae1d955ff5) · [Frozen comparison 168355e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/168355ed58d8a88c8eff56726c933da926333ad4) · [Closest result and search log](undo-protocol.md) · [Finding, derivation and test](undo.md) · [Data](undo-data.csv) · [Solver](undo.py) · [Plot](undo_plot.py)
+
+[Proof](undo-proof.md), [tests](undo-check.md), [commuting prior work](undo-commuting.md), [grid](undo-grid.csv), [commuting check](undo-commute.csv), [finite test](undo-test.csv), [curve](undo-curve.csv). Next impose a false alarm constraint.
+
+Run undo.py and undo_plot.py as in [Replay](#replay). Five tables and one figure reproduced byte for byte.
+
+## 39Y · How rare can blank signals be at nearly perfect removal?
+
+29 December 2026 UTC · [Source 5105a83](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5105a8340d522341354fa6ea3edcd34838c8844a) · [Frozen comparison be3ad15](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/be3ad151725fb22a2d1a6d52fcff56d2f353d822) · [Closest result and search log](alarms-protocol.md) · [Finding, derivation and test](alarms.md) · [Data](alarms-data.csv) · [Solver](alarms.py) · [Plot](alarms_plot.py)
+
+[Proof](alarms-proof.md), [test](alarms-check.md), [Gaussian trace screen](alarms-trace.md), [matrix checks](alarms-grid.csv), [thresholds](alarms-threshold.csv), [test design](alarms-test.csv), [angles](alarms-angle.csv), [cutoffs](alarms-curve.csv). Next widen the accessible set inside the same time window.
+
+Run alarms.py and alarms_plot.py as in [Replay](#replay). Six tables and one figure reproduced byte for byte. A full clean replay through 39W reproduced 621 tables and 101 figures. The two additions after it also have individual clean replays.
+
+## 39Z · Is the blank ratio a property of the gate or of a particular pair?
+
+29 December 2026 UTC · [Source 1f8bebd](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1f8bebdaf5e7efe775dda01e66562a831ae33909) · [Frozen comparison cc7877c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/cc7877c084049e06ac12405879542899c3c079d2) · [Closest result and search log](retune-protocol.md) · [Finding, derivation and test](retune.md) · [Data](retune-data.csv) · [Solver](retune.py) · [Plot](retune_plot.py)
+
+[Proof](retune-proof.md), [test](retune-check.md), [fixed component](retune-fixed.csv), [Fourier check](retune-time.csv), [grid](retune-grid.csv), [joint test](retune-test.csv), [carrier curve](retune-curve.csv). Next optimize joint success under a blank budget.
+
+Run retune.py and retune_plot.py as in [Replay](#replay). Six tables and one figure reproduced byte for byte.
+
+## 40A · How often can a local signal leave vacuum under a blank budget?
+
+29 December 2026 UTC · [Source 2dc46d2](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/2dc46d258905b7de051f312a2ddddc0f11068c31) · [Frozen comparison 70b5c8a](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/70b5c8a47584176fd8ee1b7b44c4bc2567158b25) · [Closest result and search log](budgetline-protocol.md) · [Finding, derivation and test](budgetline.md) · [Data](budgetline-data.csv) · [Solver](budgetline.py) · [Plot](budgetline_plot.py)
+
+[Proof](budgetline-proof.md), [frequency cost](budgetline-cost.md), [finite test and checks](budgetline-check.md), [rational checker](budgetline_cert.py), [ceiling](budgetline-bound.csv), [two computations](budgetline-grid.csv), [time calculation](budgetline-time.csv), [carriers](budgetline-carrier.csv), [matched cost](budgetline-same.csv), [test](budgetline-test.csv), [curve](budgetline-curve.csv). Next check whether the assumed operation can follow from the linear probes.
+
+Run budgetline.py and budgetline_plot.py as in [Replay](#replay). Eight tables and one figure reproduced byte for byte.
+
+## 40B · Can the local pointer dynamics implement the removal operation?
+
+29 December 2026 UTC · [Source af9d40c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/af9d40cd378803c65843d64c26c2f3d737a63929) · [Frozen comparison b138405](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b138405eba160f0882b4667a6cbc16fc9f5a82b4) · [Closest result and search log](drive-protocol.md) · [Finding, derivation and test](drive.md) · [Data](drive-data.csv) · [Solver](drive.py) · [Plot](drive_plot.py)
+
+[Proof](drive-proof.md), [calculation and test](drive-check.md), [independent matrix evolution](drive-grid.csv), [level controls](drive-levels.csv), [width scan](drive-curve.csv), [test design](drive-test.csv). Next retune the wave pair under the same blank budget.
+
+Run drive.py and drive_plot.py as in [Replay](#replay), using budgetline-data.csv from 40A. Five tables and one figure reproduced byte for byte.
+
+## 40C · What does the pointer restriction cost after retuning?
+
+29 December 2026 UTC · [Source e36e5d5](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e36e5d54c789b45290a36778e364c141549d0b44) · [Frozen comparison 140f3cd](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/140f3cd05eb11e19a1b061f2837fe596b8c5ed40) · [Closest result and search log](adjust-protocol.md) · [Finding, derivation and test](adjust.md) · [Data](adjust-data.csv) · [Solver](adjust.py) · [Plot](adjust_plot.py)
+
+[Proof](adjust-proof.md), [test](adjust-check.md), [checker](adjust_cert.py), [ceiling](adjust-bound.csv), [independent calculation](adjust-grid.csv), [angle control](adjust-angular.csv), [curve](adjust-curve.csv), [experimental rule](adjust-test.csv). Next constrain the energy delivered to the line.
+
+Run adjust.py and adjust_plot.py as in [Replay](#replay). Six tables and one figure reproduced byte for byte. Changes to shared code left all 40A and 40B outputs byte-identical.
+
+## 40D · How little energy can the meter add?
+
+29 December 2026 UTC · [Source 8a631ec](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/8a631ec79482f16c22f24d8c58df6500b0a4f9ca) · [Frozen comparison 208ae71](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/208ae718c2180cc86b84c98bd34e995ba14d21fd) · [Closest result and search log](faint-protocol.md) · [Finding, derivation and test](faint.md) · [Data](faint-data.csv) · [Solver](faint.py) · [Plot](faint_plot.py)
+
+[Proof](faint-proof.md), [checks](faint-check.md), [ceiling](faint-bound.csv), [propagation](faint-grid.csv), [physical wave check](faint-time.csv), [test](faint-test.csv). Next seek the coefficient when the energy and blank allowances shrink together.
+
+Run faint.py and faint_plot.py as in [Replay](#replay). The full replay through 40B reproduced 651 tables and 106 figures byte for byte. The 40C and 40D additions separately reproduced eleven tables and two figures.
+
+## 40E · Can one loop describe a whole bank of probes?
+
+29 December 2026 UTC · [Source 219af70](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/219af7027245d680eef9afae8b7b955cd3d9fe0a) · [Frozen comparison a41595c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a41595cd421dc98f57f2ca1305e24dd648488625) · [Closest result and search log](paircost-protocol.md) · [Finding, derivation and test](paircost.md) · [Data](paircost-data.csv) · [Solver](paircost.py) · [Plot](paircost_plot.py)
+
+[Proof](paircost-proof.md), [checks](paircost-check.md), [checker](paircost_cert.py), [bounds](paircost-bound.csv), [trials](paircost-trial.csv), [orders](paircost-grid.csv), [time integration](paircost-integral.csv), [number basis](paircost-fock.csv), [loop](paircost-loop.png), [disk check](paircost-disk.csv), [mesh](paircost-mesh.csv), [weights](paircost-shapes.csv), [test](paircost-test.csv). Next ask what pays for the push.
+
+Run paircost.py and paircost_plot.py as in [Replay](#replay). Ten tables and both figures reproduced byte for byte in a disposable copy.
+
+## 40F · What supply can pay for the push?
+
+29 December 2026 UTC · [Source 8cc4345](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/8cc4345dfb5916b8d0294ddc0c21e15333c978a8) · [Frozen comparison 15a260e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/15a260ee71c5f831cba3fc445df8e6c079ef18a7) · [Closest result and search log](reserve-protocol.md) · [Finding, derivation and test](reserve.md) · [Data](reserve-data.csv) · [Solver](reserve.py) · [Plot](reserve_plot.py)
+
+[Proof](reserve-proof.md), [reproduction and test](reserve-check.md), [checker](reserve_cert.py), [bounds](reserve-bound.csv), [ordered coupling](reserve-coupling.csv), [grid](reserve-grid.csv), [tail table](reserve-tail.csv), [test](reserve-test.csv). Next preserve phase coherence on a two-state input space while averaging the push angle.
+
+Run reserve.py and reserve_plot.py as in [Replay](#replay). Six tables and a figure reproduced byte for byte in a disposable copy.
+
+## 40G · Does a random push erase the cost of preserving phase?
+
+29 December 2026 UTC · [Source 827fa5d](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/827fa5db69fa03d4f852bd4fa4ebf76a7acf5f17) · [Frozen comparison 8b8dbad](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/8b8dbad4f9ab499d84b64c524531649d52365860) · [Closest result and search log](anglecost-protocol.md) · [Finding, derivation and test](anglecost.md) · [Data](anglecost-data.csv) · [Solver](anglecost.py) · [Plot](anglecost_plot.py)
+
+[Proof](anglecost-proof.md), [test and checks](anglecost-check.md), [allocation](anglecost-stock.csv), [optimization](anglecost-grid.csv), [phase comparison](anglecost-phase.csv), [prospective test](anglecost-test.csv). Next price controlled approximation.
+
+Run anglecost.py and anglecost_plot.py as in [Replay](#replay). The full run through 40E reproduced 672 tables and 110 figures byte for byte. The 40F and 40G additions separately reproduced eleven tables and two figures.
+
+## 40H · How much precision makes the supply visible?
+
+29 December 2026 UTC · [Source b293fc6](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b293fc6092bdd0da289764525303699149909940) · [Frozen comparison ddf225a](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ddf225a8b9a0f53fbd2d1c49c7c5111d620b13d3) · [Closest result and search log](accuracy-protocol.md) · [Finding, derivation and test](accuracy.md) · [Data](accuracy-data.csv) · [Solver](accuracy.py) · [Plot](accuracy_plot.py)
+
+[Proof](accuracy-proof.md), [checks and instrument](accuracy-check.md), [direct propagation](accuracy-grid.csv), [curve](accuracy-curve.csv), [proposed cuts](accuracy-test.csv). Next test whether a symmetry of the channel can replace an assumed energy ladder.
+
+Run accuracy.py and accuracy_plot.py per [Replay](#replay). Four tables and one figure reproduced byte for byte in a disposable copy.
+
+## 40I · Can the transferred phase force a ladder?
+
+29 December 2026 UTC · [Source a01c14b](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a01c14b8e9f51ac41d441f1f600e560e51b79970) · [Frozen comparison 4ad0cae](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4ad0caeeb91bd860ededffd640fd8ce0027ff2fe) · [Closest result and search log](tower-protocol.md) · [Finding, derivation and test](tower.md) · [Data](tower-data.csv) · [Solver](tower.py) · [Plot](tower_plot.py)
+
+[Proof](tower-proof.md), [instrument](tower-check.md), [propagation](tower-grid.csv), [bounds](tower-bound.csv), [sensitivity](tower-stability.csv), [coherent supply](tower-controller.csv), [controls](tower-controls.csv), [cuts](tower-test.csv). Next let the outputs evolve freely before comparing them.
+
+Run tower.py and tower_plot.py as in [Replay](#replay). Seven tables and a figure reproduced byte for byte in a disposable directory.
+
+## 40J · Can we remove the hidden clock?
+
+29 December 2026 UTC · [Source c31827d](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c31827deb147d6d5a416a386ce2706e8cb54997c) · [Frozen comparison e4f253f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e4f253fcc5b0b8b3643c48982842a81136595766) · [Closest result and search log](wait-protocol.md) · [Finding, derivation and test](wait.md) · [Data](wait-data.csv) · [Solver](wait.py) · [Plot](wait_plot.py)
+
+[Proof](wait-proof.md), [instrument](wait-check.md), [time integration](wait-grid.csv), [sampler](wait-sample.csv), [continuum](wait-continuous.csv), [controls](wait-controls.csv), [cuts](wait-test.csv). Next compare persistent readings with the free translation of a finite pulse.
+
+Run wait.py and wait_plot.py as in [Replay](#replay). Six tables and one figure reproduced byte for byte in a disposable directory.
+
+## 40K · Does interference persist as the clock window grows?
+
+29 December 2026 UTC · [Source 3481c35](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3481c35ecf261c8e3d304207231edb1e75d82129) · [Frozen comparison f0d40d1](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f0d40d1ff4186b677f682d4e3821362f312b67a9) · [Closest result and search log](persist-protocol.md) · [Finding, derivation and test](persist.md) · [Data](persist-data.csv) · [Solver](persist.py) · [Plot](persist_plot.py)
+
+[Proof](persist-proof.md), [readout](persist-check.md), [quadrature](persist-grid.csv), [direct evolution](persist-direct.csv), [sharp examples](persist-comb.csv), [gate](persist-gate.csv), [recurrence](persist-recurrence.csv), [cuts](persist-test.csv), [gate cuts](persist-cal.csv). Next test what follows from boost geometry alone.
+
+Run persist.py and persist_plot.py per [Replay](#replay). Eight tables and one figure reproduced byte for byte in a disposable directory.
+
+## 40L · Can changing observer expose a hidden clock?
+
+29 December 2026 UTC · [Source 0427dc0](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/0427dc0939efc133f32d18ea8e4e1df8acc7adb7) · [Frozen comparison 88655a8](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/88655a8583a67c2ed242670d338c8061dd6bbcf0) · [Closest result and search log](doppler-protocol.md) · [Finding, derivation and test](doppler.md) · [Data](doppler-data.csv) · [Solver](doppler.py) · [Plot](doppler_plot.py)
+
+[Proof](doppler-proof.md), [instrument](doppler-check.md), [interference](doppler-scale.csv), [propagation](doppler-grid.csv), [soft tail](doppler-tail.csv), [signed control](doppler-signed.csv), [bands](doppler-controls.csv), [cut](doppler-test.csv). Next compare the two orders of a wait and a change of scale.
+
+Run doppler.py and doppler_plot.py per [Replay](#replay). Seven tables and one figure reproduced byte for byte in a disposable directory.
+
+## 40M · Can two histories cancel the wave exactly?
+
+29 December 2026 UTC · [Source 437d8fc](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/437d8fca4272914f81150ec9d5e0d5ae3d21e5e4) · [Frozen comparison 08df7da](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/08df7da3d52b8f0769b79fd2112cbd57fd402e45) · [Closest result and search log](scaled-protocol.md) · [Finding, derivation and test](scaled.md) · [Data](scaled-data.csv) · [Solver](scaled.py) · [Plot](scaled_plot.py)
+
+[Operator converse](scaled-proof.md), [comparison](scaled-check.md), [quadrature](scaled-grid.csv), [curve](scaled-curve.csv), [false positives](scaled-controls.csv), [operator failures](scaled-diagnostic.csv), [cuts](scaled-test.csv). Next impose conservation during the interaction that would actually charge the clock.
+
+Run scaled.py and scaled_plot.py as in [Replay](#replay). Six tables and one figure reproduced byte for byte in a disposable directory.
+
+## 40N · Can the free wave’s symmetry survive a fixed payment?
+
+29 December 2026 UTC · [Source 9fefe5c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9fefe5c7aba8f515b02dd02320a6c7644847cb5d) · [Frozen comparison ee981b4](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ee981b422536d4b7693d67c1303d9be79bf898b3) · [Closest result and search log](charge-protocol.md) · [Finding, derivation and test](charge.md) · [Data](charge-data.csv) · [Solver](charge.py) · [Plot](charge_plot.py)
+
+[Proof](charge-proof.md), [measurement](charge-check.md), [grid](charge-grid.csv), [curve](charge-curve.csv), [controls](charge-controls.csv), [resolution](charge-resolution.csv), [cut](charge-test.csv). Next test a color-dependent energy debit at fixed action.
+
+Run charge.py and charge_plot.py per [Replay](#replay). Six tables and one figure reproduced byte for byte in a disposable directory. Combined replay of 40H–40N reproduced 44 tables and seven figures byte for byte.
+
+## 40O · Can every color divide exactly 60 / 40?
+
+29 December 2026 UTC · [Source 2fba1e3](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/2fba1e3913a698a4a7dfc4d175feb7950d0ed175) · [Frozen comparison e436e97](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e436e972b72f4e5011997037a329f893c33f92d7) · [Closest result and search log](fraction-protocol.md) · [Finding, derivation and test](fraction.md) · [Data](fraction-data.csv) · [Solver](fraction.py) · [Plot](fraction_plot.py)
+
+[Proof](fraction-proof.md), [test](fraction-check.md), [quadrature](fraction-grid.csv), [grid artifact](fraction-lattice.csv), [controls](fraction-controls.csv), [curve](fraction-curve.csv), [cut](fraction-test.csv). Next measure the time cost of a narrow share.
+
+Run fraction.py and fraction_plot.py per [Replay](#replay). Six tables and one figure reproduced byte for byte in a disposable directory.
+
+## 40P · Can two colors share a fast response?
+
+29 December 2026 UTC · [Source 74fc2a4](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/74fc2a400f4354a66ee56565c4070a5e26b3763a) · [Frozen comparison de6d667](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/de6d6673e16a3a95099f64d2384e822551edf434) · [Closest result and search log](pairtime-protocol.md) · [Finding, derivation and test](pairtime.md) · [Data](pairtime-data.csv) · [Solver](pairtime.py) · [Plot](pairtime_plot.py)
+
+[Proof](pairtime-proof.md), [checks](pairtime-check.md), [certificate](pairtime_bounds.py), [bounds](pairtime-bounds.csv), [grid](pairtime-grid.csv), [controls](pairtime-controls.csv), [shapes](pairtime-shapes.csv), [curve](pairtime-curve.csv), [cuts](pairtime-test.csv). Next examine the time tails.
+
+Run pairtime.py and pairtime_plot.py as in [Replay](#replay). Seven tables and one figure reproduced byte for byte in a disposable directory.
+
+## 40Q · Can a clock detect a mark that nobody reads?
+
+29 December 2026 UTC · [Source 301bb8e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/301bb8eac7f7075c4147e860c8782c18ee66e374) · [Frozen comparison 0c28e42](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/0c28e42d7966c73dff3fa4b715a6c8a00a75fb1c) · [Closest result and search log](sheettime-protocol.md) · [Finding, derivation and test](sheettime.md) · [Data](sheettime-data.csv) · [Solver](sheettime.py) · [Plot](sheettime_plot.py)
+
+[Proof](sheettime-proof.md), [checks](sheettime-check.md), [grid](sheettime-grid.csv), [timing](sheettime-launch.csv), [profiles](sheettime-profile.csv), [jumps](sheettime-jumps.csv), [tails](sheettime-tails.csv), [triangle](sheettime-tent.csv), [cut](sheettime-test.csv). Next examine the correlation cost of partial transfer.
+
+Run sheettime.py and sheettime_plot.py as in [Replay](#replay). Eight tables and one figure reproduced byte for byte in a disposable directory.
+
+## 40R · Could two incident phases force whole transfer?
+
+29 December 2026 UTC · [Source 6d61cf5](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/6d61cf561a01d31a49b47d2b86c826b5d70303e5) · [Frozen comparison 5baea94](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5baea94a2f2bc73917121c124c87c4c33b102b1d) · [Closest result and search log](chirplimit-protocol.md) · [Finding, derivation and test](chirplimit.md) · [Data](chirplimit-data.csv) · [Solver](chirplimit.py) · [Plot](chirplimit_plot.py)
+
+[Proof](chirplimit-proof.md), [checks](chirplimit-check.md), [matrix](chirplimit-matrix.csv), [grid](chirplimit-grid.csv), [lattice](chirplimit-lattice.csv), [loss](chirplimit-loss.csv), [scan](chirplimit-curve.csv), [test](chirplimit-test.csv). Next examine the causal premise.
+
+Run chirplimit.py and chirplimit_plot.py as in [Replay](#replay). Seven tables and one figure reproduced byte for byte in a disposable directory.
+
+## 40S · Can a clock enforce whole transfer?
+
+29 December 2026 UTC · [Source 29bc8fa](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/29bc8faf29de09da383c1a02002f7076e6356176) · [Frozen comparison 15d1278](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/15d1278890775efa6a418e828fe0079873e700df) · [Closest result and search log](earlyshare-protocol.md) · [Finding, derivation and test](earlyshare.md) · [Data](earlyshare-data.csv) · [Solver](earlyshare.py) · [Plot](earlyshare_plot.py)
+
+[Proof](earlyshare-proof.md), [checks](earlyshare-check.md), [grid](earlyshare-grid.csv), [apertures](earlyshare-window.csv), [delays](earlyshare-delay.csv), [curves](earlyshare-curve.csv), [test](earlyshare-test.csv). Next test field locality directly.
+
+Run earlyshare.py and earlyshare_plot.py as in [Replay](#replay). Six tables and one figure reproduced byte for byte in a disposable directory.
+
+## 40T · What can a local junction do without a time scale?
+
+29 December 2026 UTC · [Source ddbda43](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ddbda43ec3da7c2f86a29990aa8ecebd680a1fb8) · [Frozen comparison 65b1890](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/65b1890c67bc9e7a988df1d21d0dd3bfe8a10ade) · [Closest result and search log](lightline-protocol.md) · [Finding, derivation and test](lightline.md) · [Data](lightline-data.csv) · [Solver](lightline.py) · [Plot](lightline_plot.py)
+
+[Proof](lightline-proof.md), [checks](lightline-check.md), [sheet](lightline-capacity.csv), [calibration](lightline-calibration.csv), [grid](lightline-grid.csv), [curve](lightline-curve.csv), [cut](lightline-test.csv). Next relax continuous scale symmetry.
+
+Run lightline.py and lightline_plot.py per [Replay](#replay). The [combined verifier](verify_share.py) reproduced the 40 tables and six figures of 40O–40T byte for byte in a disposable directory.
+
+## 40U · Does exact doubling suffice for whole transfer?
+
+29 December 2026 UTC · [Source 15d874f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/15d874fcf5967f69a7d16a0b2278152b4d1a4c51) · [Frozen comparison ec9dc2f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ec9dc2ff321b2131947dd773a115166b3e098d56) · [Closest result and search log](octaves-protocol.md) · [Finding, derivation and test](octaves.md) · [Data](octaves-data.csv) · [Solver](octaves.py) · [Plot](octaves_plot.py)
+
+[Proof](octaves-proof.md), [checks](octaves-check.md), [integer bounds](octaves-bound.csv), [grid](octaves-grid.csv), [bands](octaves-bands.csv), [phase](octaves-phase.csv), [scan](octaves-curve.csv), [test](octaves-test.csv). Next bound what an actual finite receiver can see.
+
+Run octaves.py and octaves_plot.py per [Replay](#replay). The [combined verifier](verify_share.py) reproduced all 47 tables and seven figures of 40O–40U byte for byte.
+
+## 40V · Can both counters see the split?
+
+29 December 2026 UTC · [Source c389997](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c38999766384ec0df2f42daee57adacd7385234e) · [Frozen comparison 42a37bf](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/42a37bf66be469c5acc182f60e850012f2ed1e9f) · [Closest result and search log](visible-protocol.md) · [Finding, derivation and test](visible.md) · [Data](visible-bound.csv) · [Solver](visible.py) · [Plot](visible_plot.py)
+
+[Proof](visible-proof.md), [test](visible-check.md), [bounds](visible-bound.csv), [finite states](visible-finite.csv), [occupation probabilities](visible-events.csv), [convergence](visible-grid.csv), [curves](visible-curve.csv), [spectrum](visible-spectrum.csv), [clicks](visible-clicks.csv), [cut](visible-test.csv). Next check a finite observation window.
+
+Run visible.py and visible_plot.py per [Replay](#replay). Eight tables and a figure reproduced byte for byte in a disposable directory.
+
+## 40W · Can the counters stop listening?
+
+29 December 2026 UTC · [Source e23e130](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e23e130cc60f367d751f58eba49c6c7125337883) · [Frozen comparison 856d71b](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/856d71b1c5de65e1547d3ff0839095a8fddf7489) · [Closest result and search log](timedpair-protocol.md) · [Finding, derivation and test](timedpair.md) · [Data](timedpair-data.csv) · [Solver](timedpair.py) · [Plot](timedpair_plot.py)
+
+[Proof](timedpair-proof.md), [checks](timedpair-check.md), [grid](timedpair-grid.csv), [impulse](timedpair-impulse.csv), [controls](timedpair-controls.csv), [curve](timedpair-curve.csv), [cut](timedpair-test.csv). Next check compact charge lattices.
+
+Run timedpair.py and timedpair_plot.py as in [Replay](#replay). Six tables and one figure reproduced byte for byte in a disposable directory.
+
+## 40X · Would a grid of charges let a splitter turn freely?
+
+29 December 2026 UTC · [Source 94ebaac](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/94ebaac52b7ed900c6e57b0be5ffbf25b0097d29) · [Frozen comparison 9272e63](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9272e6362b2a42577ac503278eed9dd220fa80a6) · [Closest result and search log](chargeplane-protocol.md) · [Finding, derivation and test](chargeplane.md) · [Data](chargeplane-data.csv) · [Solver](chargeplane.py) · [Plot](chargeplane_plot.py)
+
+[Proof](chargeplane-proof.md), [test](chargeplane-check.md), [enhanced symmetries](chargeplane-enhanced.csv), [controls](chargeplane-controls.csv), [sublattices](chargeplane-index.csv), [curves](chargeplane-curve.csv), [cut](chargeplane-test.csv). Next test a charged pair of current directions.
+
+Run chargeplane.py and chargeplane_plot.py per [Replay](#replay). Six tables and one figure replayed byte for byte.
+
+## 40Y · When does the shortest charged drive deliver one?
+
+29 December 2026 UTC · [Source 79696e7](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/79696e7790b6993032b5632c0eebdca5d61acb37) · [Frozen comparison f80761d](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f80761d1d19e6922edd1e146c1ab43838ef92528) · [Closest result and search log](chargecost-protocol.md) · [Finding, derivation and test](chargecost.md) · [Data](chargecost-data.csv) · [Solver](chargecost.py) · [Plot](chargecost_plot.py)
+
+[Proof](chargecost-proof.md), [comparison](chargecost-check.md), [ports](chargecost-ports.csv), [errors](chargecost-defect.csv), [levels](chargecost-lattice.csv), [convergence](chargecost-grid.csv), [decision](chargecost-test.csv). Next remove the specified mean.
+
+Run chargecost.py and chargecost_plot.py per [Replay](#replay). Six tables and one figure replayed byte for byte.
+
+## 40Z · Can distinguishability replace the imposed mean transfer?
+
+29 December 2026 UTC · [Source 3bd7426](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3bd742609bdd6f42d53e6e658aeb7e5e47ea44b9) · [Frozen comparison a4bdbb9](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a4bdbb96e6bba2d5bb6d93c09138e356905cf58f) · [Closest result and search log](quiet-protocol.md) · [Finding, derivation and test](quiet.md) · [Data](quiet-data.csv) · [Solver](quiet.py) · [Plot](quiet_plot.py)
+
+[Proof](quiet-proof.md), [checks](quiet-check.md), [local data](quiet-curve.csv), [bounds](quiet-bound.csv), [perturbations](quiet-perturb.csv), [broken case](quiet-broken.csv), [refinement](quiet-grid.csv), [decision](quiet-test.csv). Next remove the fixed-period energy scale.
+
+Run quiet.py and quiet_plot.py per [Replay](#replay). Seven tables and one figure replayed byte for byte.
+
+## 41A · Can a surface replace the fixed clock?
+
+29 December 2026 UTC · [Source cde2bf8](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/cde2bf8ae2aacd21902fb1cafedd1e78d7610a14) · [Frozen comparison 394c775](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/394c77569e3afc39cf1f628b8f881ae46508a2cb) · [Closest result and search log](onepole-protocol.md) · [Finding, derivation and test](onepole.md) · [Data](onepole-data.csv) · [Solver](onepole.py) · [Plot](onepole_plot.py)
+
+[Proof](onepole-proof.md), [experiment](onepole-check.md), [event counts](onepole-count.csv), [angular checks](onepole-grid.csv), [finite windows](onepole-short.csv), [curves](onepole-curve.csv), [cut](onepole-test.csv). Next compare charge records with neutral wave quanta.
+
+Run onepole.py and onepole_plot.py per [Replay](#replay). Six tables and one figure reproduced. [Combined replay](verify_counts.py) includes this study.
+
+## 41B · Can one charge guarantee one neutral wave?
+
+29 December 2026 UTC · [Source d345deb](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d345debd7c4433e7f4f7d9612c5b22f864cdd8fd) · [Frozen comparison cd7fab4](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/cd7fab45b92a61de526636382dd044ccfb02e163) · [Closest result and search log](wavecount-protocol.md) · [Finding, derivation and test](wavecount.md) · [Data](wavecount-data.csv) · [Solver](wavecount.py) · [Plot](wavecount_plot.py)
+
+[Proof](wavecount-proof.md), [experiment](wavecount-check.md), [mode counts](wavecount-modes.csv), [grid](wavecount-grid.csv), [axes](wavecount-axes.csv), [best threshold](wavecount-best.csv), [mode filters](wavecount-filter.csv), [curves](wavecount-curve.csv), [decision](wavecount-test.csv). Next check stability of the result away from the optimum.
+
+Run wavecount.py and wavecount_plot.py per [Replay](#replay). [Combined verifier](verify_counts.py) reproduced 47 tables and seven figures for 40V–41B.
+
+## 41C · Can tiny pulse errors defeat the ceiling?
+
+29 December 2026 UTC · [Source b3e1358](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b3e135839a5d6fb3e109d7de2582fb1ee67f52d2) · [Frozen comparison 4004212](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4004212476ad349927c5e7f5774f166d95313cf0) · [Closest result and search log](almost-protocol.md) · [Finding, derivation and test](almost.md) · [Data](almost-data.csv) · [Solver](almost.py) · [Plot](almost_plot.py)
+
+[Proof](almost-proof.md), [checks](almost-check.md), [loops](almost-loops.csv), [adjusting the clock](almost-clock.csv), [disk integral](almost-disk.csv), [broken symmetry](almost-broken.csv), [bounds](almost-curve.csv), [test](almost-test.csv). Next test unrestricted drives with a specified neutral mode.
+
+Run almost.py and almost_plot.py per [Replay](#replay). [Combined verifier](verify_counts.py) reproduced 54 tables and eight figures for 40V–41C.
+
+## 41D · Can an arbitrary time-local mixer guarantee one quantum in a selected mode?
+
+29 December 2026 UTC · [Source e6ff16e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e6ff16eba987c0728c652480b906bde4ff74b0c8) · [Frozen comparison e7dbb1a](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e7dbb1a19c616dc8d045ef05790e38a0acd2bf70) · [Closest result and search log](resolved-protocol.md) · [Finding, derivation and test](resolved.md) · [Data](resolved-data.csv) · [Solver](resolved.py) · [Plot](resolved_plot.py)
+
+[Proof](resolved-proof.md), [checks](resolved-check.md), [occupations](resolved-probs.csv), [grid](resolved-grid.csv), [curve](resolved-curve.csv), [cut](resolved-test.csv). Next test several accepted modes.
+
+Run resolved.py and resolved_plot.py as in [Replay](#replay). Five tables and one figure reproduced byte for byte in a disposable directory.
+
+## 41E · Can several accepted wave modes guarantee one quantum?
+
+29 December 2026 UTC · [Source 062a902](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/062a902a00a6c65e01c8627d67c10b52acf30536) · [Frozen comparison 12d1588](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/12d158849dbdade576b5aa88a1cf4b92f84b7dbe) · [Closest result and search log](several-protocol.md) · [Finding, derivation and test](several.md) · [Data](several-data.csv) · [Solver](several.py) · [Plot](several_plot.py)
+
+[Proof](several-proof.md), [instrument and checks](several-check.md), [clock grid](several-grid.csv), [double drives](several-double.csv), [costs](several-cost.csv), [cut](several-test.csv). Next ask for a sharp bound under zero multiplicity.
+
+Run several.py and several_plot.py per [Replay](#replay). Five tables and one figure reproduced byte for byte in a disposable directory.
+
+## 41F · How often can a source succeed if two counts are forbidden?
+
+29 December 2026 UTC · [Source 366292f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/366292fbcbadf836495b65f591ffa7e5fd53e4e1) · [Frozen comparison f39e8c3](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f39e8c3f3349804a8010427c7d090442f5b40112) · [Closest result and search log](neverpair-protocol.md) · [Finding, derivation and test](neverpair.md) · [Data](neverpair-data.csv) · [Solver](neverpair.py) · [Plot](neverpair_plot.py)
+
+[Shorter joint proof](neverpair-proof.md), [checks](neverpair-check.md), [coherent gates](neverpair-coherence.csv), [grid](neverpair-grid.csv), [failure controls](neverpair-broken.csv), [cut](neverpair-test.csv). Next use a nonzero measured pair moment.
+
+Run neverpair.py and neverpair_plot.py per [Replay](#replay). Five tables and one figure reproduced byte for byte in a disposable directory.
+
+## 41G · Can a few multiples be allowed?
+
+29 December 2026 UTC · [Source 65aed81](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/65aed819d598a5236caf0dbf937358bc6437d3d6) · [Frozen comparison 45108c4](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/45108c493cfa5ddc814e0b3697e919467a50ea25) · [Closest result and search log](fewpairs-protocol.md) · [Finding, derivation and test](fewpairs.md) · [Data](fewpairs-data.csv) · [Solver](fewpairs.py) · [Plot](fewpairs_plot.py)
+
+[Proof](fewpairs-proof.md), [checks](fewpairs-check.md), [partial rotations](fewpairs-partial.csv), [grid](fewpairs-grid.csv), [curve](fewpairs-curve.csv), [cut](fewpairs-test.csv). Next ask if the need for an external grade cap can be removed.
+
+Run fewpairs.py and fewpairs_plot.py per [Replay](#replay). Five tables and one figure reproduced byte for byte in a disposable directory.
+
+## 41H · Can the source hide its pairs in arbitrarily rare bursts?
+
+29 December 2026 UTC · [Source fde9758](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/fde9758dd0c0383086594665a6467c164ccf4647) · [Frozen comparison b0910a3](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b0910a3d832c8fbc174df863b84b4ee5b3046c67) · [Closest result and search log](burst-protocol.md) · [Finding, derivation and test](burst.md) · [Data](burst-data.csv) · [Solver](burst.py) · [Plot](burst_plot.py)
+
+[Proof](burst-proof.md), [test](burst-check.md), [accuracy](burst-accuracy.csv), [large means](burst-stress.csv), [coherent state](burst-coherent.csv), [failure](burst-broken.csv), [bounds](burst-curve.csv), [cut](burst-test.csv). Next try a finite physical delay.
+
+Run burst.py and burst_plot.py per [Replay](#replay). Seven tables and one figure reproduced byte for byte in a disposable directory.
+
+## 41I · How long a delay can create one neutral wave?
+
+29 December 2026 UTC · [Source 415b338](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/415b33863e2d89d5bdf13327f43da24bc17aa6b2) · [Frozen comparison 59c96ff](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/59c96ffba6ccb6884af6f255091aa3f6bf3698b9) · [Closest result and search log](halftime-protocol.md) · [Finding, derivation and test](halftime.md) · [Data](halftime-data.csv) · [Solver](halftime.py) · [Plot](halftime_plot.py)
+
+[Proof](halftime-proof.md), [test](halftime-check.md), [cascades](halftime-cascade.csv), [errors](halftime-errors.csv), [frequency grid](halftime-clock.csv), [phase grid](halftime-phase.csv), [cut](halftime-test.csv). Next remove the physical frequency gap.
+
+Run halftime.py and halftime_plot.py per [Replay](#replay). Six tables and one figure reproduced byte for byte in a disposable directory.
+
+## 41J · Does the half-period result survive continuous frequencies?
+
+29 December 2026 UTC · [Source 16105ce](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/16105ce6a8a033e8473c1e661a3dbceb69bf19bd) · [Frozen comparison a695c6a](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a695c6ae0754befa04d347f737f125257cfd2e5a) · [Closest result and search log](linewait-protocol.md) · [Finding, derivation and test](linewait.md) · [Data](linewait-data.csv) · [Solver](linewait.py) · [Plot](linewait_plot.py)
+
+[Proof](linewait-proof.md), [checks](linewait-check.md), [mesh refinement](linewait-grid.csv), [mismatch](linewait-shape.csv), [two paths](linewait-curve.csv), [cut](linewait-test.csv). Next remove the assumed shape.
+
+Run linewait.py and linewait_plot.py per [Replay](#replay). The [combined verifier](verify_modes.py) reproduced all 38 tables and seven figures for Notes 41D–41J byte for byte.
+
+## 41K · Can one exact neutral wave select its own shape?
+
+29 December 2026 UTC · [Source 428aa28](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/428aa280a2dfb2439d0c0d6ece0d19afbcdb9b01) · [Frozen comparison fa22fde](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/fa22fdea16e15ebe43eb94880ba797891d19a8b4) · [Closest result and search log](whichwave-protocol.md) · [Finding, derivation and test](whichwave.md) · [Data](whichwave-data.csv) · [Solver](whichwave.py) · [Plot](whichwave_plot.py)
+
+[Proof](whichwave-proof.md), [controls](whichwave-check.md), [sampling](whichwave-grid.csv), [numerical search](whichwave-opt.csv), [coordinate failure](whichwave-edge.csv), [unequal weights](whichwave-more.csv), [cut](whichwave-test.csv). Next check stability without assuming the pulse is ideal.
+
+Run whichwave.py and whichwave_plot.py per [Replay](#replay). The expanded [combined verifier](verify_modes.py) reproduced 44 tables and eight figures for 41D–41K byte for byte in a disposable directory.
+
+## 41L · Does near-perfect preparation still select a pulse family?
+
+29 December 2026 UTC · [Source 9fdcd82](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9fdcd8226b182dd1f92f42352e8927876d0850dd) · [Frozen comparison eb78dd9](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/eb78dd903dedf55c0b27a2f4cdb44fe9e2f4b2fb) · [Closest result and search log](nearshape-protocol.md) · [Finding, derivation and test](nearshape.md) · [Data](nearshape-data.csv) · [Solver](nearshape.py) · [Plot](nearshape_plot.py)
+
+[Proof](nearshape-proof.md), [measurement](nearshape-check.md), [complex shapes](nearshape-other.csv), [clock](nearshape-clock.csv), [band](nearshape-band.csv), [refinement](nearshape-grid.csv), [cut](nearshape-test.csv). Next test a finite register without postselection.
+
+Run nearshape.py and nearshape_plot.py per [Replay](#replay). Six tables and one figure reproduced byte for byte in a disposable directory.
+
+## 41M · Can six measured orbitals challenge a free source?
+
+29 December 2026 UTC · [Source 3e32b75](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3e32b75f792d86cb5ccff063437b7fb181c84fb8) · [Frozen comparison 16d5302](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/16d5302c67591e40cfe49f6ccf762ba4cb302df8) · [Closest result and search log](six-protocol.md) · [Finding, derivation and test](six.md) · [Data](six-data.csv) · [Solver](six.py) · [Plot](six_plot.py)
+
+[Proof](six-proof.md), [checks](six-check.md), [sources](six-sources.csv), [rotations](six-curve.csv), [errors](six-errors.csv), [sampling](six-sampling.csv), [cut](six-test.csv). Next compare a collective readout.
+
+Run six.py and six_plot.py per [Replay](#replay). Six tables and one figure reproduced byte for byte in a disposable directory.
+
+## 41N · Can we replace six occupation flags by two totals?
+
+29 December 2026 UTC · [Source 9729c6f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9729c6f5ec2ff06c5e599d62eede14fdfe5f1224) · [Frozen comparison 35a4f74](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/35a4f74cfc22c6eda0570d1fa0bbc431d16ef100) · [Closest result and search log](totals-protocol.md) · [Finding, derivation and test](totals.md) · [Data](totals-data.csv) · [Solver](totals.py) · [Plot](totals_plot.py)
+
+[Proof](totals-proof.md), [design](totals-check.md), [sources](totals-sources.csv), [rotations](totals-curve.csv), [sectors](totals-sectors.csv), [loss](totals-loss.csv), [sampling](totals-sampling.csv), [cut](totals-test.csv). Next test physical access to the nearest-state path.
+
+Run totals.py and totals_plot.py per [Replay](#replay). Seven tables and one figure reproduced byte for byte in a disposable directory.
+
+## 41O · Is the closest free start the fastest?
+
+29 December 2026 UTC · [Source b83a37b](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b83a37b2c66e9de1c357c7d23115dde645736fec) · [Frozen comparison f4c5cb8](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f4c5cb865bddfa7d4ac6a30480ba0c59cec4969e) · [Closest result and search log](detour-protocol.md) · [Finding, derivation and test](detour.md) · [Data](detour-data.csv) · [Solver](detour.py) · [Plot](detour_plot.py)
+
+[Proof](detour-proof.md), [instrument](detour-check.md), [search](detour-search.csv), [refinement](detour-grid.csv), [starts](detour-starts.csv), [controls](detour-controls.csv), [cut](detour-test.csv). Next allow auxiliary modes.
+
+Run detour.py and detour_plot.py per [Replay](#replay). Six tables and one figure reproduced byte for byte in a disposable directory.
+
+## 41P · Can hidden orbitals shorten the optimal route?
+
+29 December 2026 UTC · [Source 3077c16](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3077c16193109bd2f57db8a50dda235f60d9bea1) · [Frozen comparison 4a17e3a](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4a17e3a8109dbfe2172d30514f5af488e45be17c) · [Closest result and search log](helpers-protocol.md) · [Finding, derivation and test](helpers.md) · [Data](helpers-data.csv) · [Solver](helpers.py) · [Plot](helpers_plot.py)
+
+[Proof](helpers-proof.md), [measurement](helpers-check.md), [couplings](helpers-curve.csv), [widths](helpers-width.csv), [costs](helpers-time.csv), [sampling](helpers-sampling.csv), [designs](helpers-test.csv), [precision](helpers-precision.csv). Next vary the three weights.
+
+Run helpers.py and helpers_plot.py per [Replay](#replay). Seven tables and one figure reproduced byte for byte in a disposable directory.
+
+## 41Q · Does a single amplitude set the cost?
+
+29 December 2026 UTC · [Source 1fc31ba](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1fc31ba4574c2ea82310a2e8340ce0fa24f7b2ec) · [Frozen comparison de0cf65](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/de0cf65d460b2126fa0c3c2c9bb3889ad6467c9b) · [Closest result and search log](oneangle-protocol.md) · [Finding, derivation and test](oneangle.md) · [Data](oneangle-data.csv) · [Solver](oneangle.py) · [Plot](oneangle_plot.py)
+
+[Proof](oneangle-proof.md), [instrument](oneangle-check.md), [boundary](oneangle-boundary.csv), [cofactors](oneangle-minors.csv), [auxiliaries](oneangle-aux.csv), [wave](oneangle-wave.csv), [quadrature](oneangle-grid.csv), [cut](oneangle-test.csv). Next test the fourth pair.
+
+Run oneangle.py and oneangle_plot.py per [Replay](#replay). Seven tables and one figure reproduced byte for byte in a disposable directory.
+
+## 41R · Does a fourth pair change the answer?
+
+29 December 2026 UTC · [Source dccd2d8](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/dccd2d85cb356e954216cc29638d8dfbbe43bac7) · [Frozen comparison e11b0ac](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e11b0ac2c11d18e47008cacd2e7aea5d00b0fb7b) · [Closest result and search log](fourlinks-protocol.md) · [Finding, derivation and test](fourlinks.md) · [Data](fourlinks-data.csv) · [Solver](fourlinks.py) · [Plot](fourlinks_plot.py)
+
+[Proof](fourlinks-proof.md), [instrument](fourlinks-check.md), [control matrices](fourlinks-controls.csv), [refinement](fourlinks-grid.csv), [bounds](fourlinks-cost.csv), [sampling](fourlinks-sampling.csv), [cut](fourlinks-test.csv). Next test the traveling-wave constraint.
+
+Run fourlinks.py and fourlinks_plot.py per [Replay](#replay). Six tables and one figure reproduced byte for byte in a disposable directory.
+
+## 41S · Can a traveling wave have the obstructed spectrum?
+
+29 December 2026 UTC · [Source 6cd8836](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/6cd8836001152f2c4748ba0d5edf166c39c78884) · [Frozen comparison c49374d](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c49374dbaba279711d7fac6feae0cb4c850464d4) · [Closest result and search log](lastterm-protocol.md) · [Finding, derivation and test](lastterm.md) · [Data](lastterm-data.csv) · [Solver](lastterm.py) · [Plot](lastterm_plot.py)
+
+[Proof](lastterm-proof.md), [checks](lastterm-check.md), [coefficients](lastterm-coeff.csv), [truncation](lastterm-plain.csv), [quadrature](lastterm-grid.csv), [modes](lastterm-modes.csv), [amplitudes](lastterm-profile.csv). Next test what boundary intensity determines.
+
+Run lastterm.py and lastterm_plot.py per [Replay](#replay). Six tables and one figure reproduced byte for byte in a disposable directory.
+
+## 41T · Does spectral intensity determine the preparation cost?
+
+29 December 2026 UTC · [Source 9cf9e26](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9cf9e26ddab57627846f7977247be0592b80a64c) · [Frozen comparison 6e44259](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/6e442595482df3749b03c706992f202ed70ba42e) · [Closest result and search log](twinpower-protocol.md) · [Finding, derivation and test](twinpower.md) · [Data](twinpower-data.csv) · [Solver](twinpower.py) · [Plot](twinpower_plot.py)
+
+[Derivation](twinpower-proof.md), [apparatus](twinpower-check.md), [root pairs](twinpower-checks.csv), [clock](twinpower-clock.csv), [profiles](twinpower-curves.csv), [quadrature](twinpower-grid.csv), [cut](twinpower-test.csv), [sampling](twinpower-sampling.csv). Next check time and frequency intensities together.
+
+Run twinpower.py and twinpower_plot.py per [Replay](#replay). Seven tables and one figure reproduced byte for byte in a disposable directory.
+
+## 41U · Do two intensity histograms recover a pulse?
+
+29 December 2026 UTC · [Source 2f20192](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/2f2019256908b898a30555f228cc2a8f6d77c7f4) · [Frozen comparison 70e7e7d](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/70e7e7d5d019ae35915d5a59e9f30f08088e2e9f) · [Closest result and search log](twogates-protocol.md) · [Finding, derivation and test](twogates.md) · [Data](twogates-data.csv) · [Solver](twogates.py) · [Plot](twogates_plot.py)
+
+[Proof](twogates-proof.md), [experiment](twogates-check.md), [quadrature](twogates-grid.csv), [partners](twogates-pauli.csv), [offset](twogates-drift.csv), [timing noise](twogates-jitter.csv), [holdout](twogates-holdout.csv), [sampling](twogates-sampling.csv), [cut](twogates-test.csv). Next examine mixtures.
+
+Run twogates.py and twogates_plot.py per [Replay](#replay). Eight tables and one figure reproduced byte for byte in a disposable directory.
+
+## 41V · What does a symmetric time window determine for mixtures?
+
+29 December 2026 UTC · [Source aa9f29e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/aa9f29e4ef7a7754e46f8561aa9e9e0ea7158ae3) · [Frozen comparison 936c910](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/936c9108cdc9dfab06d8a957516c48ed190d6b3f) · [Closest result and search log](blind-protocol.md) · [Finding, derivation and test](blind.md) · [Data](blind-pair.csv) · [Solver](blind.py) · [Plot](blind_plot.py)
+
+[Proof](blind-proof.md), [test](blind-check.md), [bins](blind-pair.csv), [rank](blind-rank.csv), [reconstruction](blind-inverse.csv), [finite errors](blind-sampling.csv), [phase](blind-phase.csv), [primary](blind-test.csv). Next try replacing the shaped reference with a passive resonator.
+
+Run blind.py and blind_plot.py per [Replay](#replay). Nine tables and one figure reproduced byte for byte.
+
+## 41W · Can one passive resonator see the hidden phase?
+
+29 December 2026 UTC · [Source dc914f3](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/dc914f3309a64c214146c78835d9e767b7c7f1df) · [Frozen comparison fe5dbbb](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/fe5dbbbcf2036df8a740ebea5cd2f24efc1ea83e) · [Closest result and search log](polescan-protocol.md) · [Finding, derivation and test](polescan.md) · [Data](polescan-data.csv) · [Solver](polescan.py) · [Plot](polescan_plot.py)
+
+[Proof](polescan-proof.md), [test](polescan-check.md), [rank](polescan-rank.csv), [delay](polescan-delay.csv), [propagation](polescan-time.csv), [band](polescan-grid.csv), [decision](polescan-test.csv). Next check the number of independent widths.
+
+Run polescan.py and polescan_plot.py per [Replay](#replay). Six tables and one figure reproduced byte for byte.
+
+## 41X · Can finitely many linewidths ever replace a continuous scan?
+
+29 December 2026 UTC · [Source 9d1cefa](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9d1cefacd2a80e002a4f6ddcdc445db6cd4f1c13) · [Frozen comparison 3942306](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3942306edcac9b84246903d8f7ef0ddcd40e4d68) · [Closest result and search log](widths-protocol.md) · [Finding, derivation and test](widths.md) · [Data](widths-data.csv) · [Solver](widths.py) · [Plot](widths_plot.py)
+
+[Proof](widths-proof.md), [test](widths-check.md), [sources](widths-cases.csv), [quadrature](widths-grid.csv), [pitch](widths-pitch.csv), [decision](widths-test.csv). Next remove the competing rank assumption.
+
+Run widths.py and widths_plot.py per [Replay](#replay). Five tables and one figure reproduced byte for byte.
+
+## 41Y · Can the chamber verify its own rank assumption?
+
+29 December 2026 UTC · [Source 9c55b5e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9c55b5ee406edf0dea9398e101ed3aa6ea0f92bd) · [Frozen comparison 6b601da](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/6b601da09211f738eacb68b0e30caa38087f4c6c) · [Closest result and search log](rankrow-protocol.md) · [Finding, derivation and test](rankrow.md) · [Data](rankrow-data.csv) · [Solver](rankrow.py) · [Plot](rankrow_plot.py)
+
+[Proof](rankrow-proof.md), [test](rankrow-check.md), [boundary refinement](rankrow-boundary.md), [controls](rankrow-cases.csv), [jump](rankrow-jump.csv), [overlap](rankrow-orthogonal.csv), [phase](rankrow-phase.csv), [power](rankrow-test.csv). Next classify pure-state designs.
+
+Run rankrow.py and rankrow_plot.py per [Replay](#replay). Seven tables and one figure reproduced byte for byte.
+
+## 41Z · Which two rates can certify one shape?
+
+29 December 2026 UTC · [Source 12c826f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/12c826f42c00be2950d46683a40017d434ce59fa) · [Frozen comparison f17d99b](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f17d99b268fd12b61cf4fb22593c938084d0f441) · [Closest result and search log](tworates-protocol.md) · [Finding, derivation and test](tworates.md) · [Data](tworates-data.csv) · [Solver](tworates.py) · [Plot](tworates_plot.py)
+
+[Proof](tworates-proof.md), [test](tworates-check.md), [spectrum](tworates-spectra.csv), [scans](tworates-scan.csv), [controls](tworates-broken.csv), [decision](tworates-test.csv), [refinement](tworates-fine.csv), [drift](tworates-drift.csv). Next return to the amount carried by a signal.
+
+Run tworates.py and tworates_plot.py per [Replay](#replay). Seven tables and one figure reproduced byte for byte.
+
+## 42A · Do all one-chamber counts certify exactly one excitation?
+
+29 December 2026 UTC · [Source 2683c57](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/2683c5764a634bd3d769f64e578b73191e9dab2e) · [Frozen comparison 5a58032](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5a5803253eac690ba7bc1aa736e0cc9c4fcbe762) · [Closest result and search log](pairblind-protocol.md) · [Finding, derivation and test](pairblind.md) · [Data](pairblind-data.csv) · [Solver](pairblind.py) · [Plot](pairblind_plot.py)
+
+[Proof](pairblind-proof.md), [test](pairblind-check.md), [rank](pairblind-rank.csv), [two filters](pairblind-checks.csv), [gate scan](pairblind-time.csv), [clicks](pairblind-clicks.csv), [cut](pairblind-test.csv), [sampling](pairblind-sampling.csv). Next vary the deadline.
+
+Run pairblind.py and pairblind_plot.py per [Replay](#replay). Eight tables and one figure reproduced byte for byte.
+
+## 42B · Can a moving deadline expose every hidden pair?
+
+29 December 2026 UTC · [Source 1727520](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/17275202f7e1f10897f496f58d36ee405db7aa32) · [Frozen comparison 7321080](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/7321080cd5e6a2c088cb9a421ddbaa6bbee84fc8) · [Closest result and search log](randtime-protocol.md) · [Finding, derivation and test](randtime.md) · [Data](randtime-data.csv) · [Solver](randtime.py) · [Plot](randtime_plot.py)
+
+[Proof](randtime-proof.md), [failed test](randtime-check.md), [ODE](randtime-ode.csv), [timing](randtime-time.csv), [quadrature](randtime-grid.csv), [averages](randtime-window.csv), [cut](randtime-test.csv). Next bound pair sensitivity under physical constraints.
+
+Run randtime.py and randtime_plot.py per [Replay](#replay). Six tables and one figure reproduced byte for byte.
+
+## 42C · Can a measured pulse duration and bandwidth give a usable lower bound on pair detection?
+
+29 December 2026 UTC · [Source 5d96856](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5d96856b88b287a414009b742406d9b33fd36317) · [Frozen comparison 29664d3](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/29664d3237a433a2d3fb2a8ffa169a246c3641be) · [Closest result and search log](spread-protocol.md) · [Finding, derivation and test](spread.md) · [Data](spread-data.csv) · [Solver](spread.py) · [Plot](spread_plot.py)
+
+[Proof](spread-proof.md), [test](spread-check.md), [quadrature](spread-grid.csv), [time solver](spread-ode.csv), [identity](spread-dual.csv), [reference errors](spread-escape.csv), [scan](spread-width.csv), [power](spread-test.csv), [sampling](spread-sampling.csv). Next check whether retuning can improve the exponent.
+
+Run spread.py and spread_plot.py per [Replay](#replay). Eight tables and a figure reproduced byte for byte.
+
+## 42D · Is the cubic penalty intrinsic to one chamber?
+
+29 December 2026 UTC · [Source 0c08266](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/0c08266af586386900590afef8a9bb8013303434) · [Frozen comparison 1b5d5ec](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1b5d5ecbc2a418194f3e4bf9dc827749cd1f0f8e) · [Closest result and search log](earlychirp-protocol.md) · [Finding, derivation and test](earlychirp.md) · [Data](earlychirp-data.csv) · [Solver](earlychirp.py) · [Plot](earlychirp_plot.py)
+
+[Proof](earlychirp-proof.md), [fixed comparison](earlychirp-check.md), [retuning](earlychirp-retune.csv), [quadrature](earlychirp-grid.csv), [edge check](earlychirp-tail.csv), [test](earlychirp-test.csv). Next compare independent chambers.
+
+Run earlychirp.py and earlychirp_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 42E · What does a second independent chamber buy?
+
+29 December 2026 UTC · [Source 9a54df8](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9a54df8d29b0d3dda957208dd264174e5bdc55b1) · [Frozen comparison d02f109](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d02f1091337a1a56347c8c61a2a1fb8e7965167d) · [Closest result and search log](twopoles-protocol.md) · [Finding, derivation and test](twopoles.md) · [Data](twopoles-data.csv) · [Solver](twopoles.py) · [Plot](twopoles_plot.py)
+
+[Proof](twopoles-proof.md), [test](twopoles-check.md), [controls](twopoles-signs.csv), [grid](twopoles-grid.csv), [counts](twopoles-clicks.csv). Next replace moments by window fractions.
+
+Run twopoles.py and twopoles_plot.py per [Replay](#replay). Eight tables and a figure reproduced byte for byte.
+
+## 42F · How much of the wave must be inside two measured windows?
+
+29 December 2026 UTC · [Source a082422](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a0824225a51cfe18d7afc300c5ce0ff17292b6f4) · [Frozen comparison 63ebbeb](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/63ebbeba94fd10196d4c7300ced0e5cdcb39ca68) · [Closest result and search log](inside-protocol.md) · [Finding, derivation and test](inside.md) · [Data](inside-data.csv) · [Solver](inside.py) · [Plot](inside_plot.py)
+
+[Proof](inside-proof.md), [checks](inside-check.md), [edge](inside-edge.csv), [receiver data](inside-data.csv), [test](inside-test.csv). Next ask what the whole pair image determines.
+
+Run inside.py and inside_plot.py per [Replay](#replay). Six tables and a figure reproduced byte for byte.
+
+## 42G · Can a chamber image contain a whole pair state?
+
+29 December 2026 UTC · [Source 16edc1a](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/16edc1a2af205e5171f2d32e10d393db35209801) · [Frozen comparison 9266904](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/92669047ad445f5148a133a253396d733538487a) · [Closest result and search log](fourtimes-protocol.md) · [Finding, derivation and test](fourtimes.md) · [Data](fourtimes-data.csv) · [Solver](fourtimes.py) · [Plot](fourtimes_plot.py)
+
+[Proof](fourtimes-proof.md), [receiver](fourtimes-check.md), [rank](fourtimes-rank.csv), [endpoint audit](fourtimes-endpoints.csv), [clicks](fourtimes-clicks.csv). Next test larger occupations.
+
+Run fourtimes.py and fourtimes_plot.py per [Replay](#replay). Nine tables and a figure reproduced byte for byte.
+
+## 42H · How many distinct wave comparisons are needed for more photons?
+
+29 December 2026 UTC · [Source 13004d1](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/13004d12db5b0c19bfd8b851b5791679d50989a0) · [Frozen comparison dc14a10](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/dc14a1042e5c0ee3b56637837cee9134be6e869d) · [Closest result and search log](manyrows-protocol.md) · [Finding, derivation and test](manyrows.md) · [Data](manyrows-data.csv) · [Solver](manyrows.py) · [Plot](manyrows_plot.py)
+
+[Proof](manyrows-proof.md), [checks](manyrows-check.md), [partitions](manyrows-counts.csv), [occupations](manyrows-occupancy.csv), [counts](manyrows-clicks.csv). Next return to the geometric distance itself.
+
+Run manyrows.py and manyrows_plot.py per [Replay](#replay). Nine tables and a figure reproduced byte for byte.
+
+## 42I · Do all the local energy comparisons recover the time-boundary distance?
+
+29 December 2026 UTC · [Source b214185](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b214185f529bcdc5c65839a361b6a5f3c1ece312) · [Frozen comparison d2b7d6c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d2b7d6c6e802f2129bad7cb4bf60ba052ef91b0b) · [Closest result and search log](localenergy-protocol.md) · [Finding, derivation and test](localenergy.md) · [Data](localenergy-data.csv) · [Solver](localenergy.py) · [Plot](localenergy_plot.py)
+
+[Proof](localenergy-proof.md), [calculation](localenergy-check.md), [band edge](localenergy-cut.csv), [phase control](localenergy-control.csv), [test](localenergy-test.csv). Next examine the joint state of separated intervals.
+
+Run localenergy.py and localenergy_plot.py per [Replay](#replay). Six tables and a figure reproduced byte for byte.
+
+## 42J · Can two separated regions recover the missing sign?
+
+29 December 2026 UTC · [Source f8a6870](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f8a6870fdc63468846e89b25c48bf5e9a17caf9f) · [Frozen comparison 7a582ce](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/7a582ceebd14ba34d7dd760c823d6457b77b662a) · [Closest result and search log](twowindows-protocol.md) · [Finding, derivation and test](twowindows.md) · [Data](twowindows-data.csv) · [Solver](twowindows.py) · [Plot](twowindows_plot.py)
+
+[Proof](twowindows-proof.md), [measurement](twowindows-check.md), [resolution](twowindows-grid.csv), [regulator](twowindows-regulator.csv), [test](twowindows-test.csv). Next compare two direct local probes.
+
+Run twowindows.py and twowindows_plot.py per [Replay](#replay). Six tables and a figure reproduced byte for byte.
+
+## 42K · Can two commuting local probes replace an entire joint entropy calculation?
+
+29 December 2026 UTC · [Source 9a3bfac](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9a3bfacad77b2c7b492fd9f5199a7bbf7d71fbb2) · [Frozen comparison dc6db99](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/dc6db9957c526767b1afb28fed8acefa14c31232) · [Closest result and search log](twoprobes-protocol.md) · [Finding, derivation and test](twoprobes.md) · [Data](twoprobes-data.csv) · [Solver](twoprobes.py) · [Plot](twoprobes_plot.py)
+
+[Proof](twoprobes-proof.md), [decision](twoprobes-check.md), [simulation](twoprobes-sampling.csv), [follow-up](twoprobes-followup.csv), [test](twoprobes-test.csv). Next remove the common polarity convention if possible.
+
+Run twoprobes.py and twoprobes_plot.py per [Replay](#replay). Seven tables and a figure reproduced byte for byte.
+
+## 42L · Can vacuum fluctuations align the signs of two receivers?
+
+29 December 2026 UTC · [Source 9e0abcd](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9e0abcdcdebcf5f282051f9663937de2b2766b15) · [Frozen comparison d99642d](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d99642d233f4f12d766eae7efdc5a73c6c69ec92) · [Closest result and search log](polarity-protocol.md) · [Finding, derivation and test](polarity.md) · [Data](polarity-data.csv) · [Solver](polarity.py) · [Plot](polarity_plot.py)
+
+[Proof](polarity-proof.md), [decision](polarity-check.md), [modes](polarity-modes.csv), [array](polarity-chain.csv). Next check whether the blank itself follows from the geometry.
+
+Run polarity.py and polarity_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 42M · Can the time-boundary minimum generate the assumed free vacuum?
+
+29 December 2026 UTC · [Source de94433](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/de944338b12fb3585b70795733d0428d72f937a3) · [Frozen comparison dbd571e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/dbd571e948c92788804ace9e69326f186221d0d0) · [Closest result and search log](reflection-protocol.md) · [Finding, derivation and test](reflection.md) · [Data](reflection-data.csv) · [Solver](reflection.py) · [Plot](reflection_plot.py)
+
+[Proof](reflection-proof.md), [comparison](reflection-check.md), [modes](reflection-gram.csv), [simulation](reflection-sampling.csv). Next remove the radial-law premise if possible.
+
+Run reflection.py and reflection_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 42N · Can conformally invariant random arrows on the surface produce the free vacuum?
+
+29 December 2026 UTC · [Source 46bc348](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/46bc3486c889b70b591e0b2bf5709f6f68707925) · [Frozen comparison c8803f3](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c8803f396433cc546fd9d514a25f029aa103420d) · [Closest result and search log](bulknoise-protocol.md) · [Finding, derivation and test](bulknoise.md) · [Data](bulknoise-data.csv) · [Solver](bulknoise.py) · [Plot](bulknoise_plot.py)
+
+[Proof](bulknoise-proof.md), [comparison](bulknoise-check.md), [resolution](bulknoise-refinement.csv), [one probe](bulknoise-probe.csv). Next test the fourth-moment assumption.
+
+Run bulknoise.py and bulknoise_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 42O · Can heavy tails evade the Gaussian selection rule?
+
+29 December 2026 UTC · [Source 5d6c95d](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5d6c95d91106586d68136e13e5a0a4dcc2c972b5) · [Frozen comparison b0d9f97](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b0d9f9711b65d03b2764b63553ffb50ba8c5e470) · [Closest result and search log](raretails-protocol.md) · [Finding, derivation and test](raretails.md) · [Data](raretails-data.csv) · [Solver](raretails.py) · [Plot](raretails_plot.py)
+
+[Proof](raretails-proof.md), [comparison](raretails-check.md), [precision control](raretails-precision.csv), [cosine](raretails-probe.csv). Next remove the auxiliary independence assumption if possible.
+
+Run raretails.py and raretails_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 42P · Without independent surface patches, is the real boundary law unique?
+
+29 December 2026 UTC · [Source 158bda0](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/158bda0b392ed458d20caa9b8437ac9917a713a0) · [Frozen comparison 16ba551](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/16ba551aba535baaa43fffc36c3c0f674387128e) · [Closest result and search log](chords-protocol.md) · [Finding, derivation and test](chords.md) · [Data](chords-data.csv) · [Solver](chords.py) · [Plot](chords_plot.py)
+
+[Proof](chords-proof.md), [comparison](chords-check.md), [sampling](chords-sampling.csv), [matrix](chords-reflection.csv). Next ask which space the physical Hamiltonian acts on.
+
+Run chords.py and chords_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 42Q · Does a second mathematical field imply twice the measured heat?
+
+29 December 2026 UTC · [Source b43c8da](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b43c8daa18df15a35e9f17882eae82f785797793) · [Frozen comparison c674533](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c674533962f3b9953793d048c1042c93b6e6be84) · [Closest result and search log](heatports-protocol.md) · [Finding, derivation and test](heatports.md) · [Data](heatports-data.csv) · [Solver](heatports.py) · [Plot](heatports_plot.py)
+
+[Proof](heatports-proof.md), [test](heatports-check.md), [contact variations](heatports-contacts.csv), [simulation](heatports-sampling.csv). Next test whether the pair law is itself an admissible quantum current law.
+
+Run heatports.py and heatports_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 42R · Can a canonical quantum field give the paired law on all linear readings?
+
+29 December 2026 UTC · [Source d39a1cc](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d39a1cca56f44f1de117c59c3e337def2e3a10e9) · [Frozen comparison d1da25f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d1da25ffaeca2a746a85ea5b1823f1319f428ae8) · [Closest result and search log](pairweyl-protocol.md) · [Finding, derivation and test](pairweyl.md) · [Data](pairweyl-data.csv) · [Solver](pairweyl.py) · [Plot](pairweyl_plot.py)
+
+[Proof](pairweyl-proof.md), [experiment](pairweyl-check.md), [loss](pairweyl-loss.csv), [sampling](pairweyl-sampling.csv). Next ask what independent noise can change.
+
+Run pairweyl.py and pairweyl_plot.py per [Replay](#replay). Six tables and a figure reproduced byte for byte.
+
+## 42S · Can Gaussian noise make the paired law a quantum field state?
+
+29 December 2026 UTC · [Source 5e295c0](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5e295c0f2bd68b9dee96c18b33d38f033a7e89f5) · [Frozen comparison e8b8aca](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e8b8acadec6863c845ab89d19c0baa945fc83643) · [Closest result and search log](noisefloor-protocol.md) · [Finding, derivation and test](noisefloor.md) · [Data](noisefloor-data.csv) · [Solver](noisefloor.py) · [Plot](noisefloor_plot.py)
+
+[Proof](noisefloor-proof.md), [test](noisefloor-check.md), [rates](noisefloor-limits.csv), [energy](noisefloor-energy.csv). Next compare finite bandwidth and power.
+
+Run noisefloor.py and noisefloor_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 42T · How much power would the paired law cost in one frequency band?
+
+30 December 2026 UTC · [Source 08555b9](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/08555b96f7002fa94a10dddc9e7c8a95b44cebb0) · [Frozen comparison b38e06e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b38e06eb1e5e5aed8433a29b4b3b7fc515e661c2) · [Closest result and search log](bandpairs-protocol.md) · [Finding, derivation and test](bandpairs.md) · [Data](bandpairs-data.csv) · [Solver](bandpairs.py) · [Plot](bandpairs_plot.py)
+
+[Proof](bandpairs-proof.md), [test](bandpairs-check.md), [correlations](bandpairs-cov.csv), [score](bandpairs-score.csv). Next ask which passive symmetries select the ordinary blank.
+
+Run bandpairs.py and bandpairs_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 42U · Does one lossless phase filter single out the Gaussian boundary law?
+
+30 December 2026 UTC · [Source 7d426c0](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/7d426c0a33ef24ae8a63f605ba0001d6552bfeb4) · [Frozen comparison 7573581](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/7573581f9ee2e9c5deec5d48a69bda79a1ff7ca2) · [Closest result and search log](onefilter-protocol.md) · [Finding, derivation and test](onefilter.md) · [Data](onefilter-data.csv) · [Solver](onefilter.py) · [Plot](onefilter_plot.py)
+
+[Proof](onefilter-proof.md), [test](onefilter-check.md), [scores](onefilter-score.csv), [band costs](onefilter-band.csv). Next remove continuous scaling and the given spectral cost.
+
+Run onefilter.py and onefilter_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 42V · Can one filter and time doubling work without a given noise spectrum?
+
+30 December 2026 UTC · [Source 87b8036](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/87b8036e8ac673b43af29c275b38dfdc406a54a4) · [Frozen comparison 9d01113](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9d0111300c245ea4d64ebb5cc97092b073e71af9) · [Closest result and search log](doubler-protocol.md) · [Finding, derivation and test](doubler.md) · [Data](doubler-data.csv) · [Solver](doubler.py) · [Plot](doubler_plot.py)
+
+[Proof](doubler-proof.md), [test](doubler-check.md), [octave control](doubler-contrast.csv). Next add positivity for reflected tests and bound this freedom.
+
+Run doubler.py and doubler_plot.py per [Replay](#replay). Three tables and a figure reproduced byte for byte.
+
+## 42W · How large can a repeating boundary ripple be with positive reflection?
+
+30 December 2026 UTC · [Source de9432c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/de9432c2d6b7be7c0098572cfc7e287062a34be6) · [Frozen comparison f92ed8a](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f92ed8abd0ceb7ca8dab387d6b56cf4639db6bd9) · [Closest result and search log](ripple-protocol.md) · [Finding, derivation and test](ripple.md) · [Data](ripple-data.csv) · [Solver](ripple.py) · [Plot](ripple_plot.py)
+
+[Proof](ripple-proof.md), [tests](ripple-check.md), [spectra](ripple-data.csv), [precision](ripple-score.csv). Next test physical consistency of the implied channel.
+
+Run ripple.py and ripple_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 42X · What singles out the smooth free field in real time?
+
+30 December 2026 UTC · [Source e6bc9e0](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e6bc9e0c081f812c24aafcd430b2d86edd034c8c) · [Frozen comparison 71d7e95](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/71d7e95524b70dd8ebcdb7103be6bbea0dc7bbcf) · [Closest result and search log](samefield-protocol.md) · [Finding, derivation and test](samefield.md) · [Data](samefield-data.csv) · [Solver](samefield.py) · [Plot](samefield_plot.py)
+
+[Proof](samefield-proof.md), [test](samefield-check.md), [energy](samefield-energy.csv), [tent identity](samefield-tent.csv). The [follow-up screening](samefield-protocol.md) of the Allan variance control was recorded in 0e29eb6. Next test how much of the time response is needed.
+
+Run samefield.py and samefield_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 42Y · Can one pulse with an exactly finite response tail certify the smooth field?
+
+30 December 2026 UTC · [Source 0d3565c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/0d3565c14c30cf3f5fa34bd49b29c46f00bf395a) · [Frozen comparison 50dc195](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/50dc1959a0da0fd671b486e4e0c2ad84ef8ee287) · [Closest result and search log](echotail-protocol.md) · [Finding, derivation and test](echotail.md) · [Data](echotail-data.csv) · [Solver](echotail.py) · [Plot](echotail_plot.py)
+
+[Proof](echotail-proof.md), [test](echotail-check.md), [time checks](echotail-checks.csv), [precision](echotail-score.csv). Next examine the Gaussian and local-field premises themselves.
+
+Run echotail.py and echotail_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 42Z · Can locality and positive energy replace the Gaussian premise?
+
+30 December 2026 UTC · [Source 972eff9](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/972eff9cd25a2691e8ea1aed1f74370396c202c2) · [Frozen comparison c697622](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c6976229ba3472daaa8bb6f7311765181958534d) · [Closest result and search log](shortcomm-protocol.md) · [Finding, derivation and test](shortcomm.md) · [Data](shortcomm-data.csv) · [Solver](shortcomm.py) · [Plot](shortcomm_plot.py)
+
+[Proof](shortcomm-proof.md), [fermion and blank tests](shortcomm-check.md), [commutator control](shortcomm-central.csv), [sampling](shortcomm-sampling.csv). Next examine whether the fourth-order premise can be reduced.
+
+Run shortcomm.py and shortcomm_plot.py per [Replay](#replay). Six tables and a figure reproduced byte for byte.
+
+## 43A · Can one variance condition replace the fourth-order bound?
+
+30 December 2026 UTC · [Source e4746af](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e4746af0baf2bc1476c05a91398ebb29a906831b) · [Frozen comparison 00c5e1f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/00c5e1fa5fb7bd87d1d7dca9c8b46c9b10d7581c) · [Closest result and search log](halfalgebra-protocol.md) · [Finding, derivation and test](halfalgebra.md) · [Data](halfalgebra-data.csv) · [Solver](halfalgebra.py) · [Plot](halfalgebra_plot.py)
+
+[Proof](halfalgebra-proof.md), [tests](halfalgebra-check.md), [signs](halfalgebra-score.csv), [sampling](halfalgebra-sampling.csv). Next look for a physical energy condition.
+
+Run halfalgebra.py and halfalgebra_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 43B · Does an energy budget force the free current?
+
+30 December 2026 UTC · [Source 7561ced](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/7561ced15c2941f4b1a1f2f4b252482ce823961e) · [Frozen comparison 05de721](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/05de721c143a0b68835c4c3855123e105f38b307) · [Closest result and search log](meanpower-protocol.md) · [Finding, derivation and test](meanpower.md) · [Data](meanpower-data.csv) · [Solver](meanpower.py) · [Plot](meanpower_plot.py)
+
+[Proof](meanpower-proof.md), [test](meanpower-check.md), [broken controls](meanpower-break.csv), [sampling](meanpower-sampling.csv). Next try the same budget for several polarizations.
+
+Run meanpower.py and meanpower_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 43C · Does one power limit force independent polarizations?
+
+30 December 2026 UTC · [Source 79386f1](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/79386f1e4a846550045e9bd3c941d6f6a871fb18) · [Frozen comparison c1f3f47](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c1f3f47b3742a0c6f89574e49a4afd85757fb5fb) · [Closest result and search log](twodrives-protocol.md) · [Finding, derivation and test](twodrives.md) · [Data](twodrives-data.csv) · [Solver](twodrives.py) · [Plot](twodrives_plot.py)
+
+[Proof](twodrives-proof.md), [test](twodrives-check.md), [angular scan](twodrives-angle.csv), [sampling](twodrives-sampling.csv). Next seek a minimal mixed probe.
+
+Run twodrives.py and twodrives_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 43D · Can one mixed probe certify joint Gaussian behavior?
+
+30 December 2026 UTC · [Source dbb1ee6](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/dbb1ee60704586c730257b296d426954c967b7c2) · [Frozen comparison d5711c7](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d5711c74f901743b35e53452f0a3cbe9e8282882) · [Closest result and search log](mixedprobe-protocol.md) · [Finding, derivation and test](mixedprobe.md) · [Data](mixedprobe-data.csv) · [Solver](mixedprobe.py) · [Plot](mixedprobe_plot.py)
+
+[Proof](mixedprobe-proof.md), [test](mixedprobe-check.md), [failures](mixedprobe-controls.csv), [sampling](mixedprobe-sampling.csv). Next seek a test on separate windows.
+
+Run mixedprobe.py and mixedprobe_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 43E · Can separated readings reveal order dependence?
+
+30 December 2026 UTC · [Source cc4fdfb](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/cc4fdfb648b8543bda3a0d96261ab81a27dbe682) · [Frozen comparison b019e5c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b019e5caecc117d6d1d188be848f1b3c3f5bc2ff) · [Closest result and search log](separated-protocol.md) · [Finding, derivation and test](separated.md) · [Data](separated-data.csv) · [Solver](separated.py) · [Plot](separated_plot.py)
+
+[Proof](separated-proof.md), [test](separated-check.md), [cutoff](separated-resolution.csv), [sampling](separated-sampling.csv). Next bound the coefficient.
+
+Run separated.py and separated_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 43F · How large can the mixed response be?
+
+30 December 2026 UTC · [Source a24295f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a24295f0c7f6ec6846bb45fb36efa698f7964bad) · [Frozen comparison f612af5](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f612af5901bdc09b03637a2f73a16f3a38054514) · [Closest result and search log](repeatline-protocol.md) · [Finding, derivation and test](repeatline.md) · [Data](repeatline-data.csv) · [Solver](repeatline.py) · [Plot](repeatline_plot.py)
+
+[Proof](repeatline-proof.md), [instrument](repeatline-check.md), [truncation](repeatline-cut.csv), [sampling](repeatline-sampling.csv). Next test rigidity at the maximum.
+
+Run repeatline.py and repeatline_plot.py per [Replay](#replay). Six tables and a figure reproduced byte for byte.
+
+## 43G · Does maximal response determine the whole current algebra?
+
+30 December 2026 UTC · [Source a813d28](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a813d283bf0b09fed1a5c5a58561866090ed7ef7) · [Frozen comparison 35e88b5](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/35e88b58487b0aa89210c9f32e84f9316759155b) · [Closest result and search log](maxpair-protocol.md) · [Finding, derivation and test](maxpair.md) · [Data](maxpair-data.csv) · [Solver](maxpair.py) · [Plot](maxpair_plot.py)
+
+[Proof](maxpair-proof.md), [test](maxpair-check.md), [records](maxpair-instrument.csv), [sampling](maxpair-sampling.csv). Next examine the longer-word premise.
+
+Run maxpair.py and maxpair_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 43H · Can the extra energy assumption be removed?
+
+30 December 2026 UTC · [Source 9eceb44](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9eceb441c409219baaaba931ff93d9b960c0d35e) · [Frozen comparison 21344b7](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/21344b747545043146524c29717a3cc031062c87) · [Closest result and search log](lowbands-protocol.md) · [Finding, derivation and test](lowbands.md) · [Data](lowbands-data.csv) · [Solver](lowbands.py) · [Plot](lowbands_plot.py)
+
+[Proof](lowbands-proof.md), [checks](lowbands-check.md), [zero-frequency failure](lowbands-zero.csv), [rung estimates](lowbands-data.csv). Next compare the internal algebra with geometric curvature.
+
+Run lowbands.py and lowbands_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 43I · Can a measured interaction determine a curvature?
+
+30 December 2026 UTC · [Source 94c2187](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/94c218751f3f6041528b246037021fddaf19d3c0) · [Frozen comparison bb9329d](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/bb9329db93d908d73588b3f40a00dccc13b52e41) · [Closest result and search log](framecurve-protocol.md) · [Finding, derivation and test](framecurve.md) · [Data](framecurve-data.csv) · [Solver](framecurve.py) · [Plot](framecurve_plot.py)
+
+[Proof](framecurve-proof.md), [check](framecurve-check.md), [triangles](framecurve-triangles.csv), [sampling](framecurve-sampling.csv). Next study the actual state surface.
+
+Run framecurve.py and framecurve_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 43J · What curvature do the prepared states have?
+
+30 December 2026 UTC · [Source 54c3d46](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/54c3d4611e9bf10969cce5c5741d2ebc07d5aad3) · [Frozen comparison 8bb954d](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/8bb954d3444f973426e9a1ec9aaaeca1c4479d30) · [Closest result and search log](pulsecurve-protocol.md) · [Finding, derivation and test](pulsecurve.md) · [Data](pulsecurve-data.csv) · [Solver](pulsecurve.py) · [Plot](pulsecurve_plot.py)
+
+[Proof](pulsecurve-proof.md), [test](pulsecurve-check.md), [integrals](pulsecurve-shapes.csv), [sampling](pulsecurve-sampling.csv). Next separate pulse repetition from hidden copies.
+
+Run pulsecurve.py and pulsecurve_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 43K · Can changing a pulse imitate extra internal channels?
+
+30 December 2026 UTC · [Source 5bc946c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5bc946c61e0ebfbc4ede3932a0fe406c10611a41) · [Frozen comparison 9dde442](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9dde442fcd4690d1951f2bb1ceba569550748813) · [Closest result and search log](foldcopies-protocol.md) · [Finding, derivation and test](foldcopies.md) · [Data](foldcopies-data.csv) · [Solver](foldcopies.py) · [Plot](foldcopies_plot.py)
+
+[Proof](foldcopies-proof.md), [test](foldcopies-check.md), [energy](foldcopies-energy.csv), [sampling](foldcopies-sampling.csv). Next bound errors in the restricted description.
+
+Run foldcopies.py and foldcopies_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 43L · Does near-minimum cost bound the error in copy records?
+
+30 December 2026 UTC · [Source c9fc6d0](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c9fc6d009b586b7de9752fdb71731fd659e32924) · [Frozen comparison f187e7e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f187e7e6b78afff51917d0e4516e178cf894aef2) · [Closest result and search log](foldbound-protocol.md) · [Finding, derivation and test](foldbound.md) · [Data](foldbound-data.csv) · [Solver](foldbound.py) · [Plot](foldbound_plot.py)
+
+[Proof](foldbound-proof.md), [test](foldbound-check.md), [fast probes](foldbound-fast.csv), [sampling](foldbound-sampling.csv). Next examine energy limits.
+
+Run foldbound.py and foldbound_plot.py per [Replay](#replay). Six tables and a figure reproduced byte for byte.
+
+## 43M · Can measured energy certify agreement without a pointwise speed limit?
+
+30 December 2026 UTC · [Source 9152ae5](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9152ae5dea5385e0cc901355be27a3b927b03702) · [Frozen comparison f53c47f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f53c47f4bb2c99abb37a5a27cb7fd18ba2176605) · [Closest result and search log](foldenergy-protocol.md) · [Finding, derivation and test](foldenergy.md) · [Data](foldenergy-data.csv) · [Solver](foldenergy.py) · [Plot](foldenergy_plot.py)
+
+[Proof](foldenergy-proof.md), [test](foldenergy-check.md), [thin steps](foldenergy-step.csv), [sampling](foldenergy-sampling.csv). Next check the role of orientation in the pulse surface.
+
+Run foldenergy.py and foldenergy_plot.py per [Replay](#replay). Six tables and a figure reproduced byte for byte.
+
+## 43N · Does a full map of pulse distances fix which circular combination repeats?
+
+30 December 2026 UTC · [Source 9439a01](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9439a01d76fe40c6bfc0e95e4c10d0cbd28e35d7) · [Frozen comparison e784d0b](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e784d0b587843938c51e647a26a4af10f8df1261) · [Closest result and search log](signedcurve-protocol.md) · [Finding, derivation and test](signedcurve.md) · [Data](signedcurve-data.csv) · [Solver](signedcurve.py) · [Plot](signedcurve_plot.py)
+
+[Proof](signedcurve-proof.md), [test](signedcurve-check.md), [cutoff](signedcurve-depth.csv), [pulse](signedcurve-pulse.csv), [sampling](signedcurve-sampling.csv). Next test oriented geometry.
+
+Run signedcurve.py and signedcurve_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 43O · What extra phase information determines a signed repeat?
+
+30 December 2026 UTC · [Source f78642f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f78642f97a710856b0b026c656f5c764803ddeca) · [Frozen comparison 7d2ab59](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/7d2ab5933e5dc3ee6ca94a354664115783312c03) · [Closest result and search log](phasepair-protocol.md) · [Finding, derivation and test](phasepair.md) · [Data](phasepair-data.csv) · [Solver](phasepair.py) · [Plot](phasepair_plot.py)
+
+[Proof](phasepair-proof.md), [test](phasepair-check.md), [Berry field](phasepair-berry.csv), [triples](phasepair-cycle.csv), [sampling](phasepair-sampling.csv). Next test a phase register.
+
+Run phasepair.py and phasepair_plot.py per [Replay](#replay). Six tables and a figure reproduced byte for byte.
+
+## 43P · Can one coherently controlled pulse expose the hidden sign and fix an action unit?
+
+30 December 2026 UTC · [Source bc822b0](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/bc822b0769fdf8f115b50d6dfd864719961e6516) · [Frozen comparison 0424bde](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/0424bde62e9be0f3885b14e0ddd2060bad93b441) · [Closest result and search log](phasebill-protocol.md) · [Finding, derivation and test](phasebill.md) · [Data](phasebill-data.csv) · [Solver](phasebill.py) · [Plot](phasebill_plot.py)
+
+[Proof](phasebill-proof.md), [test](phasebill-check.md), [controls](phasebill-control.csv), [median](phasebill-median.csv), [sampling](phasebill-sampling.csv). Next compare fixed-holonomy minima.
+
+Run phasebill.py and phasebill_plot.py per [Replay](#replay). Seven tables and a figure reproduced byte for byte.
+
+## 43Q · Which minimum, if any, forces two adjacent shifts at fixed loop phase?
+
+30 December 2026 UTC · [Source a7e90e9](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a7e90e91ee9837952f6a5410f22d0457b365e0dd) · [Frozen comparison 9cd63b9](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9cd63b9611144576cce20bf7583bd2e0e5a98ebd) · [Closest result and search log](phaseedge-protocol.md) · [Finding, derivation and test](phaseedge.md) · [Data](phaseedge-data.csv) · [Solver](phaseedge.py) · [Plot](phaseedge_plot.py)
+
+[Proof](phaseedge-proof.md), [test](phaseedge-check.md), [speed](phaseedge-speed.csv), [sampling](phaseedge-sampling.csv). Next test joint phase rotations.
+
+Run phaseedge.py and phaseedge_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 43R · What turns separate binary responses into exactly one receiving port?
+
+30 December 2026 UTC · [Source f7bb187](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f7bb1872ffc1d0664155b3d9861cef4d4684e4db) · [Frozen comparison 43996da](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/43996daffa5e35f2e77fe34f5c92d087828c1746) · [Closest result and search log](oneport-protocol.md) · [Finding, derivation and test](oneport.md) · [Data](oneport-data.csv) · [Solver](oneport.py) · [Plot](oneport_plot.py)
+
+[Proof](oneport-proof.md), [test](oneport-check.md), [average](oneport-average.csv), [controls](oneport-controls.csv), [sampling](oneport-sampling.csv). Next ask whether two fixed bases suffice.
+
+Run oneport.py and oneport_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 43S · Can two fixed mixers replace the random choice of basis?
+
+30 December 2026 UTC · [Source b457a1d](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b457a1d2345a04ef8db46b2f091f45d063f59978) · [Frozen comparison 27be025](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/27be0255e3f81918b9f3c9b2db61f5c566c9c4cb) · [Closest result and search log](twomix-protocol.md) · [Finding, derivation and test](twomix.md) · [Data](twomix-data.csv) · [Solver](twomix.py) · [Plot](twomix_plot.py)
+
+[Proof](twomix-proof.md), [test](twomix-check.md), [direct paths](twomix-path.csv), [aliases](twomix-alias.csv), [sampling](twomix-sampling.csv). Next test randomized control phases.
+
+Run twomix.py and twomix_plot.py per [Replay](#replay). Eight tables and a figure reproduced byte for byte.
+
+## 43T · Can a few paths per trial expose arbitrarily high harmonics?
+
+30 December 2026 UTC · [Source 3d35208](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3d352088529430b072788bb958cc8adef9ff9337) · [Frozen comparison 0b2e4eb](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/0b2e4eb52229f3dde8a8354b5e0b0e15a99ef4b1) · [Closest result and search log](threearm-protocol.md) · [Finding, derivation and test](threearm.md) · [Data](threearm-data.csv) · [Solver](threearm.py) · [Plot](threearm_plot.py)
+
+[Proof](threearm-proof.md), [check](threearm-check.md), [high harmonics](threearm-random.csv), [partitions](threearm-masks.csv), [sampling](threearm-sampling.csv). Next challenge the assumed total turn.
+
+Run threearm.py and threearm_plot.py per [Replay](#replay). Six tables and a figure reproduced byte for byte.
+
+## 43U · Can the common turn be deduced from ray geometry?
+
+30 December 2026 UTC · [Source f29084e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f29084ef1d07e234ae2c97751becb8e715b9f552) · [Frozen comparison 6418b81](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/6418b812cf93cd54ffe1d8e820dadc663ddbcf4f) · [Closest result and search log](turnclass-protocol.md) · [Finding, derivation and test](turnclass.md) · [Data](turnclass-data.csv) · [Solver](turnclass.py) · [Plot](turnclass_plot.py)
+
+[Proof](turnclass-proof.md), [checks](turnclass-check.md), [fiber and ray tests](turnclass-loops.csv), [stability](turnclass-near.csv), [sampling](turnclass-sampling.csv). Next ask how a minimum might be selected.
+
+Run turnclass.py and turnclass_plot.py per [Replay](#replay). Six tables and a figure reproduced byte for byte.
+
+## 43V · Can a boundary relaxation law select the minimum?
+
+30 December 2026 UTC · [Source deea9b1](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/deea9b11d17e8142c99a7b7768d7e34fff20997d) · [Frozen comparison 0cf2172](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/0cf2172efe674c6cfbc8b28e7fc38efb84c35967) · [Closest result and search log](ballflow-protocol.md) · [Finding, derivation and test](ballflow.md) · [Data](ballflow-data.csv) · [Solver](ballflow.py) · [Plot](ballflow_plot.py)
+
+[Proof](ballflow-proof.md), [checks](ballflow-check.md), [time](ballflow-time.csv), [sampling](ballflow-sampling.csv). Next remove the common phase convention.
+
+Run ballflow.py and ballflow_plot.py per [Replay](#replay). Seven tables and a figure reproduced byte for byte.
+
+## 43W · Can the phase cost select a ray map without a common phase reference?
+
+30 December 2026 UTC · [Source 1d2ed0c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1d2ed0c5098cd8763ac61d589c3a85ef28ad934c) · [Frozen comparison afb39b4](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/afb39b46f12f7546d508762797eb807ce8a8c86f) · [Closest result and search log](raycost-protocol.md) · [Finding, derivation and test](raycost.md) · [Data](raycost-data.csv) · [Solver](raycost.py) · [Plot](raycost_plot.py)
+
+[Proof](raycost-proof.md), [checks](raycost-check.md), [direct scans](raycost-scans.csv), [offset failure](raycost-offsets.csv), [sampling](raycost-sampling.csv). Next seek one interior calculation on the space of rays.
+
+Run raycost.py and raycost_plot.py per [Replay](#replay). Six tables and a figure reproduced byte for byte.
+
+## 43X · Can one three-dimensional harmonic problem encode the ray cost?
+
+30 December 2026 UTC · [Source b036bee](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b036beeff433346a0274f2a651de841421a55b30) · [Frozen comparison e4bad00](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e4bad00fa9e0487c74d456ceec0739a8773be7f0) · [Closest result and search log](twosides-protocol.md) · [Finding, derivation and test](twosides.md) · [Data](twosides-data.csv) · [Solver](twosides.py) · [Plot](twosides_plot.py)
+
+[Proof](twosides-proof.md), [checks](twosides-check.md), [boundary controls](twosides-outer.csv), [sampling](twosides-sampling.csv). Next replace the assumed overlap with frequencies.
+
+Run twosides.py and twosides_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 43Y · Can one angle constrain the entire probability table?
+
+30 December 2026 UTC · [Source ee12a34](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ee12a34086fdee46f30f12ac9fd51ccf1d11a429) · [Frozen comparison de63723](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/de6372324de98eb8e6723e9f5d213b130696e3d7) · [Closest result and search log](threepoints-protocol.md) · [Finding, derivation and test](threepoints.md) · [Data](threepoints-data.csv) · [Solver](threepoints.py) · [Plot](threepoints_plot.py)
+
+[Proof](threepoints-proof.md), [checks](threepoints-check.md), [stress tests](threepoints-stress.csv), [sampling](threepoints-sampling.csv). Next test whether the continuum premise can be reduced for a specific target.
+
+Run threepoints.py and threepoints_plot.py per [Replay](#replay). Six tables and a figure reproduced byte for byte.
+
+## 43Z · Can finite trine comparisons pin down a 70/30 prediction?
+
+30 December 2026 UTC · [Source 8482891](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/84828915dc57c72d4296625839908d62f4abb82f) · [Frozen comparison d313d27](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d313d27ddfed427ffd8cb6543a91f52678f85042) · [Closest result and search log](seventyrate-protocol.md) · [Finding, derivation and test](seventyrate.md) · [Data](seventyrate-data.csv) · [Solver](seventyrate.py) · [Plot](seventyrate_plot.py)
+
+[Proof](seventyrate-proof.md), [checks](seventyrate-check.md), [precision](seventyrate-precision.csv), [sampling](seventyrate-sampling.csv). Next compare one common geometry with separate four-setting assumptions.
+
+Run seventyrate.py and seventyrate_plot.py per [Replay](#replay). Six tables and a figure reproduced byte for byte.
+
+## 44A · How much precision does a single common geometry buy?
+
+30 December 2026 UTC · [Source 4cafffc](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4cafffc02b7063bf87fe26d8c958752d3d19a18b) · [Frozen comparison 1e692cf](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1e692cf1e525d7d4f08dd883eb989c1aac30fa04) · [Closest result and search log](commonrate-protocol.md) · [Finding, derivation and test](commonrate.md) · [Data](commonrate-data.csv) · [Solver](commonrate.py) · [Plot](commonrate_plot.py)
+
+[Proof](commonrate-proof.md), [checks](commonrate-check.md), [exact coefficients](commonrate-exact.csv), [precision](commonrate-sampling.csv). Next examine whether local angular resolution could replace the strong global premise.
+
+Run commonrate.py and commonrate_plot.py per [Replay](#replay). Eight tables and a figure reproduced byte for byte.
+
+## 44B · Can a bound on local angular sensitivity replace global consistency?
+
+30 December 2026 UTC · [Source 0793e0e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/0793e0ea08be5321c735b694400b88d256ad94e3) · [Frozen comparison bfed070](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/bfed0707912ad34354884667adae265024dcf7e8) · [Closest result and search log](localangle-protocol.md) · [Finding, derivation and test](localangle.md) · [Data](localangle-data.csv) · [Solver](localangle.py) · [Plot](localangle_plot.py)
+
+[Proof](localangle-proof.md), [checks](localangle-check.md), [chains](localangle-chain.csv), [sampling](localangle-sampling.csv). Next average finite steps before taking the limit.
+
+Run localangle.py and localangle_plot.py per [Replay](#replay). Six tables and a figure reproduced byte for byte.
+
+## 44C · Can a mean small-step miss rate determine the whole table?
+
+30 December 2026 UTC · [Source 702a058](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/702a058e8601e9ae8116b9a1250c154359286047) · [Frozen comparison 58118c9](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/58118c92c431acfce6a9f0e18b40f00018b4dc63) · [Closest result and search log](arcmean-protocol.md) · [Finding, derivation and test](arcmean.md) · [Data](arcmean-data.csv) · [Solver](arcmean.py) · [Plot](arcmean_plot.py)
+
+[Proof](arcmean-proof.md), [checks](arcmean-check.md), [resolution](arcmean-staircase.csv), [precision](arcmean-precision.csv), [sampling](arcmean-sampling.csv). Next target a fixed angle with unequal steps.
+
+Run arcmean.py and arcmean_plot.py per [Replay](#replay). Six tables and a figure reproduced byte for byte.
+
+## 44D · Can a weighted chain predict 70/30 without measuring the target?
+
+30 December 2026 UTC · [Source ea56613](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ea566130e56a197cb58306a991e1fcc245bfa1db) · [Frozen comparison 03cc7b8](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/03cc7b8e27c323aad7a7c01ddf5328e34cc3a460) · [Closest result and search log](halfturns-protocol.md) · [Finding, derivation and test](halfturns.md) · [Data](halfturns-data.csv) · [Solver](halfturns.py) · [Plot](halfturns_plot.py)
+
+[Proof](halfturns-proof.md), [checks](halfturns-check.md), [score](halfturns-joint.csv), [sampling](halfturns-sampling.csv). Next examine amounts as well as rates.
+
+Run halfturns.py and halfturns_plot.py per [Replay](#replay). Seven tables and a figure reproduced byte for byte.
+
+## 44E · Can the same splitter geometry force a fixed amount and its destination?
+
+30 December 2026 UTC · [Source 08bce87](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/08bce878a72019072edc57f6c0eb826b9147e076) · [Frozen comparison 5e83b19](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5e83b1980a6699bf1d6b8ed6cc1ee0004acbc875) · [Closest result and search log](divider-protocol.md) · [Finding, derivation and test](divider.md) · [Data](divider-data.csv) · [Solver](divider.py) · [Plot](divider_plot.py)
+
+[Proof](divider-proof.md), [checks](divider-check.md), [wave calculation](divider-wave.csv), [controls](divider-data.csv), [test](divider-test.csv). Next weaken conservation.
+
+Run divider.py and divider_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 44F · How much conservation does a splitter need?
+
+30 December 2026 UTC · [Source eae0dff](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/eae0dff8ba663ebef832c34bec814fd6029f3a9b) · [Frozen comparison 2978539](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/29785391bceca7c06a63a2e6695554083c673fca) · [Closest result and search log](changing-protocol.md) · [Finding, derivation and test](changing.md) · [Data](changing-data.csv) · [Solver](changing.py) · [Plot](changing_plot.py)
+
+[Proof](changing-proof.md), [checks](changing-check.md), [tail data](changing-tail.csv), [test](changing-test.csv). Next test phase returns.
+
+Run changing.py and changing_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 44G · Can an equal return after equal wave displacements replace the optimality assumption?
+
+30 December 2026 UTC · [Source c05e877](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c05e8777ebb9a031353e939059b9f1d4b8faee11) · [Frozen comparison 22b833a](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/22b833aaaa31ee02ac3984fcc68b0fb6fef885e5) · [Closest result and search log](equalreturn-protocol.md) · [Finding, derivation and test](equalreturn.md) · [Data](equalreturn-data.csv) · [Solver](equalreturn.py) · [Plot](equalreturn_plot.py)
+
+[Proof](equalreturn-proof.md), [checks](equalreturn-check.md), [return comparisons](equalreturn-matched.csv), [test](equalreturn-test.csv). Next identify full return with an empty-port measurement.
+
+Run equalreturn.py and equalreturn_plot.py per [Replay](#replay). Six tables and a figure reproduced byte for byte.
+
+## 44H · Does identifying the return with the same empty-port event simplify the explanation?
+
+30 December 2026 UTC · [Source 839b6b3](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/839b6b3f10e8f6ea66a76eeaaad77900fd061074) · [Frozen comparison eb8ebda](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/eb8ebda369d26a3f9419f0e3c58677f69baccd1c) · [Closest result and search log](sameblank-protocol.md) · [Finding, derivation and test](sameblank.md) · [Data](sameblank-data.csv) · [Solver](sameblank.py) · [Plot](sameblank_plot.py)
+
+[Proof](sameblank-proof.md), [checks](sameblank-check.md), [noise](sameblank-noise.csv), [comparison](sameblank-test.csv). Next try a third path.
+
+Run sameblank.py and sameblank_plot.py per [Replay](#replay). Six tables and a figure reproduced byte for byte.
+
+## 44I · Can three paths remove the assumption about the mean?
+
+30 December 2026 UTC · [Source 56cd2d0](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/56cd2d0bd6bd3b1d1be69cc1617d19587385df17) · [Frozen comparison 778a848](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/778a8487e0a1d18ebaa63de10a4fb91782ac92cd) · [Closest result and search log](thirdpath-protocol.md) · [Finding, derivation and test](thirdpath.md) · [Data](thirdpath-data.csv) · [Solver](thirdpath.py) · [Plot](thirdpath_plot.py)
+
+[Proof](thirdpath-proof.md), [checks](thirdpath-check.md), [three-arm test](thirdpath-test.csv), [control](thirdpath-control.csv). Next investigate the physical phase law.
+
+Run thirdpath.py and thirdpath_plot.py per [Replay](#replay). Seven tables and a figure reproduced byte for byte.
+
+## 44J · What connects a probability histogram to coherent return?
+
+30 December 2026 UTC · [Source a4e87c1](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a4e87c1280f9b3a9884d9fafe854cfde7ab7624a) · [Frozen comparison d82b03e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d82b03e23789650fdc35774fda2a10c3aa868b4a) · [Closest result and search log](armclock-protocol.md) · [Finding, derivation and test](armclock.md) · [Data](armclock-data.csv) · [Solver](armclock.py) · [Plot](armclock_plot.py)
+
+[Proof](armclock-proof.md), [tests](armclock-check.md), [dynamics](armclock-data.csv), [decision](armclock-test.csv). Next test return to a region.
+
+Run armclock.py and armclock_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 44K · Can a phase-space return event explain the clock rule?
+
+30 December 2026 UTC · [Source 85ef6f4](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/85ef6f46a8611bd4c223026599ef6ce6fde107c2) · [Frozen comparison 7337ec7](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/7337ec7f412ee78acd5c334abb4a6d0e8bea446c) · [Closest result and search log](region-protocol.md) · [Finding, derivation and test](region.md) · [Data](region-data.csv) · [Solver](region.py) · [Plot](region_plot.py)
+
+[Proof](region-proof.md), [checks](region-check.md), [chains](region-data.csv), [decision](region-test.csv). Next price preparation bias.
+
+Run region.py and region_plot.py per [Replay](#replay). Six tables and a figure reproduced byte for byte.
+
+## 44L · What is the least information a classical preparation must carry?
+
+30 December 2026 UTC · [Source 3e4efa5](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3e4efa5bd82412baa06b75c335971667163246e6) · [Frozen comparison 46bb1e6](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/46bb1e6b69912ea233b1542ec31533c24ae1c0b1) · [Closest result and search log](bias-protocol.md) · [Finding, derivation and test](bias.md) · [Data](bias-data.csv) · [Solver](bias.py) · [Plot](bias_plot.py)
+
+[Proof](bias-proof.md), [checks](bias-check.md), [convergence](bias-data.csv), [trial design](bias-test.csv). Next audit equality and near equality.
+
+Run bias.py and bias_plot.py per [Replay](#replay). Seven tables and a figure reproduced byte for byte.
+
+## 44M · Is the cosine hemisphere forced at the information minimum?
+
+30 December 2026 UTC · [Source 293d9a6](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/293d9a6e93e3eacbdebe46bcdd95c84b58fb85fa) · [Frozen comparison a306895](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a30689552e34de3ec89a1888657af30bd20e88eb) · [Closest result and search log](lean-protocol.md) · [Finding, derivation and test](lean.md) · [Data](lean-data.csv) · [Solver](lean.py) · [Plot](lean_plot.py)
+
+[Proof](lean-proof.md), [tests](lean-check.md), [flags](lean-data.csv), [harmonics](lean-harmonics.csv). Next vary the observed contrast.
+
+Run lean.py and lean_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 44N · How much information is required when the target probabilities are noisy?
+
+30 December 2026 UTC · [Source 1ab72ce](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1ab72ce55e15b9478222003d2d7ae06f7876b1e4) · [Frozen comparison a2a320f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a2a320fdac81138a4734963c1b0aac716a54ae9f) · [Closest result and search log](contrastcost-protocol.md) · [Finding, derivation and test](contrastcost.md) · [Data](contrastcost-data.csv) · [Solver](contrastcost.py) · [Plot](contrastcost_plot.py)
+
+[Proof](contrastcost-proof.md), [checks](contrastcost-check.md), [precision](contrastcost-grid.csv), [crossings](contrastcost-threshold.csv). Next use only finite settings.
+
+Run contrastcost.py and contrastcost_plot.py per [Replay](#replay). Eight tables and a figure reproduced byte for byte.
+
+## 44O · Can a finite apparatus witness the information cost?
+
+30 December 2026 UTC · [Source 14460bd](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/14460bd32e4a09a4a1be533fbd70b549638ae53b) · [Frozen comparison 2180cb1](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/2180cb1a7dfbb3b034809b5815ede05243966f18) · [Closest result and search log](fewaxes-protocol.md) · [Finding, derivation and test](fewaxes.md) · [Data](fewaxes-data.csv) · [Solver](fewaxes.py) · [Plot](fewaxes_plot.py)
+
+[Proof](fewaxes-proof.md), [checks](fewaxes-check.md), [settings](fewaxes-settings.csv), [decision](fewaxes-test.csv). Next distinguish the hidden record from an actual message.
+
+Run fewaxes.py and fewaxes_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 44P · Can we translate the mutual information bound into a communication cost?
+
+30 December 2026 UTC · [Source 7d806c7](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/7d806c796863ab28e5466b6ee447753003e0e59b) · [Frozen comparison 50239a7](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/50239a7d4417af11e463801a60041d16f8a4ecee) · [Closest result and search log](sendbits-protocol.md) · [Finding, derivation and test](sendbits.md) · [Data](sendbits-data.csv) · [Solver](sendbits.py) · [Plot](sendbits_plot.py)
+
+[Proof](sendbits-proof.md), [checks](sendbits-check.md), [words](sendbits-words.csv), [rates](sendbits-rates.csv). Next remove the full target table.
+
+Run sendbits.py and sendbits_plot.py per [Replay](#replay). Three tables and a figure reproduced byte for byte.
+
+## 44Q · Does least information predict the missing angles?
+
+30 December 2026 UTC · [Source 09982e3](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/09982e3106f05f44e8e42d384b4d881e78fdb88e) · [Frozen comparison f42ad37](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f42ad37138fbdc559d04495da98cd60bac4286e4) · [Closest result and search log](endbands-protocol.md) · [Finding, derivation and test](endbands.md) · [Data](endbands-data.csv) · [Solver](endbands.py) · [Plot](endbands_plot.py)
+
+[Proof](endbands-proof.md), [checks](endbands-check.md), [costs](endbands-cost.csv), [decision](endbands-test.csv). Next ask how far the information result extends to two separated laboratories.
+
+Run endbands.py and endbands_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 44R · How much setting dependence does a classical singlet model need?
+
+30 December 2026 UTC · [Source 6c6285e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/6c6285e3419d655a0db49715b325564a3f4769bf) · [Frozen comparison 86a69b2](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/86a69b2a9e1b442d118e1905f180c92e329f4b3e) · [Closest result and search log](oneside-protocol.md) · [Finding, derivation and test](oneside.md) · [Data](oneside-data.csv) · [Solver](oneside.py) · [Plot](oneside_plot.py)
+
+[Proof](oneside-proof.md), [checks](oneside-check.md), [marginals](oneside-runs.csv), [decision](oneside-test.csv). Next return to boundary action and the origin of the probability law.
+
+Run oneside.py and oneside_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 44S · Can the same least-action surface choose the binary response?
+
+30 December 2026 UTC · [Source 45d8c9c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/45d8c9cd1c7bc1c9a9e20de059a04b8464e14ff0) · [Frozen comparison 4d89354](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4d8935472e8c143f343aa4002c979b68ac873c41) · [Closest result and search log](freerim-protocol.md) · [Finding, derivation and test](freerim.md) · [Data](freerim-data.csv) · [Solver](freerim.py) · [Plot](freerim_plot.py)
+
+[Proof](freerim-proof.md), [checks](freerim-check.md), [grid](freerim-grid.csv), [precision](freerim-test.csv). Next test whether a bounded analytic response forces the missing phase structure.
+
+Run freerim.py and freerim_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 44T · Can a passive phase response replace the unit-arrow assumption?
+
+30 December 2026 UTC · [Source 36e3eae](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/36e3eae41ebbd29aa3dba3fb7caea4364f21fc3f) · [Frozen comparison a990971](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a9909714e7d2468b3771a5da5efe726d536b9e66) · [Closest result and search log](passdial-protocol.md) · [Finding, derivation and test](passdial.md) · [Data](passdial-data.csv) · [Solver](passdial.py) · [Plot](passdial_plot.py)
+
+[Proof](passdial-proof.md), [checks](passdial-check.md), [coefficients](passdial-filter.csv), [decision](passdial-test.csv). Next compare both endpoint delays for a direct intensity measurement.
+
+Run passdial.py and passdial_plot.py per [Replay](#replay). Six tables and a figure reproduced byte for byte.
+
+## 44U · Can two measured delays determine the entire fringe?
+
+30 December 2026 UTC · [Source b1c2dfa](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b1c2dfa7c9e9c6d8a4075610167a4f9b85961394) · [Frozen comparison 6344b30](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/6344b30b6eb11ea5ccdf8f87ed8f31b500817b52) · [Closest result and search log](twodelays-protocol.md) · [Finding, derivation and test](twodelays.md) · [Data](twodelays-data.csv) · [Solver](twodelays.py) · [Plot](twodelays_plot.py)
+
+[Proof](twodelays-proof.md), [checks](twodelays-check.md), [tails](twodelays-pulse.csv), [decision](twodelays-test.csv). Next release the choice of operating frequencies and increase the number of outputs.
+
+Run twodelays.py and twodelays_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 44V · Does the fastest many-port device choose its own equal spacing?
+
+30 December 2026 UTC · [Source 30fda33](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/30fda33b9cca0841d6f24bc3311672a80c9f2b66) · [Frozen comparison 3176dbf](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3176dbf5ca7aeecf2dd538d75cd95da229325e4c) · [Closest result and search log](fastring-protocol.md) · [Finding, derivation and test](fastring.md) · [Data](fastring-data.csv) · [Solver](fastring.py) · [Plot](fastring_plot.py)
+
+[Proof](fastring-proof.md), [checks](fastring-check.md), [designs](fastring-summary.csv), [decision](fastring-test.csv). Next remove the common time step.
+
+Run fastring.py and fastring_plot.py per [Replay](#replay). Seven tables and a figure reproduced byte for byte.
+
+## 44W · Does the chord law survive without a shared clock step?
+
+30 December 2026 UTC · [Source 5cea184](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5cea184b5d929f5037c39e6058294ae6876a87ef) · [Frozen comparison 68dec4e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/68dec4e8a3148c84194467a7afa9c4c2734ad8c4) · [Closest result and search log](lineclock-protocol.md) · [Finding, derivation and test](lineclock.md) · [Data](lineclock-data.csv) · [Solver](lineclock.py) · [Plot](lineclock_plot.py)
+
+[Proof](lineclock-proof.md), [checks](lineclock-check.md), [spacing certificate](lineclock-certificate.csv), [duration](lineclock-memory.csv). Next use a hard deadline.
+
+Run lineclock.py and lineclock_plot.py per [Replay](#replay). Seven tables and a figure reproduced byte for byte.
+
+## 44X · Does the fastest complete exit select the same fringe?
+
+30 December 2026 UTC · [Source 0189871](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/0189871c9e60ac81cb7c3a09c9de2dd242f833b4) · [Frozen comparison 4f016aa](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4f016aa78ba89a3c5bb1bb9030b46db559903c5f) · [Closest result and search log](lastwave-protocol.md) · [Finding, derivation and test](lastwave.md) · [Data](lastwave-data.csv) · [Solver](lastwave.py) · [Plot](lastwave_plot.py)
+
+[Proof](lastwave-proof.md), [checks](lastwave-check.md), [circuits](lastwave-circuits.csv), [decision](lastwave-test.csv). Next test repeated settings.
+
+Run lastwave.py and lastwave_plot.py per [Replay](#replay). Six tables and a figure reproduced byte for byte.
+
+## 44Y · How long does it take to sort a whole frequency comb?
+
+30 December 2026 UTC · [Source 542af8e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/542af8e872c1214c0182ab55bfb1f08cdd2c3f24) · [Frozen comparison 4b3035d](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4b3035d4c9a8acd727c241d617cfa04e37d5b5a6) · [Closest result and search log](teeth-protocol.md) · [Finding, derivation and test](teeth.md) · [Data](teeth-data.csv) · [Solver](teeth.py) · [Plot](teeth_plot.py)
+
+[Proof](teeth-proof.md), [checks](teeth-check.md), [ranks](teeth-rank.csv), [decision](teeth-test.csv). Next obtain a finite inference bound.
+
+Run teeth.py and teeth_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 44Z · How many imperfect tones suffice to infer the middle reading?
+
+30 December 2026 UTC · [Source 6da9993](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/6da9993d4c86a1fcf3be6f4509a514b3a27bdad4) · [Frozen comparison 4d76e6c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4d76e6c812615302bfd5b5f2816f1614e4ec1d94) · [Closest result and search log](fewteeth-protocol.md) · [Finding, derivation and test](fewteeth.md) · [Data](fewteeth-data.csv) · [Solver](fewteeth.py) · [Plot](fewteeth_plot.py)
+
+[Proof](fewteeth-proof.md), [checks](fewteeth-check.md), [shift](fewteeth-shift.csv), [budget](fewteeth-test.csv). Next ask about detector probabilities themselves.
+
+Run fewteeth.py and fewteeth_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 45A · Does the same time bound hold for a detector click?
+
+30 December 2026 UTC · [Source 211d52e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/211d52e3c96cf2b8183064ab824380af0cd20b5f) · [Frozen comparison 68c81a1](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/68c81a1f63f7bcbd828a329d0f1143ea9650edc0) · [Closest result and search log](fourcopies-protocol.md) · [Finding, derivation and test](fourcopies.md) · [Data](fourcopies-data.csv) · [Solver](fourcopies.py) · [Plot](fourcopies_plot.py)
+
+[Proof](fourcopies-proof.md), [checks](fourcopies-check.md), [blocking](fourcopies-masks3.csv), [decision](fourcopies-test.csv). Next vary the tilt pairs.
+
+Run fourcopies.py and fourcopies_plot.py per [Replay](#replay). Six tables and a figure reproduced byte for byte.
+
+## 45B · Can variable tilts give the replacement test a usable tolerance?
+
+30 December 2026 UTC · [Source 6397724](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/63977241418663b7ea8d9e71ce56d9264e5be438) · [Frozen comparison 605e927](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/605e92773abc16bdcd123ddfcf7710f1365d17e3) · [Closest result and search log](tilts-protocol.md) · [Finding, derivation and test](tilts.md) · [Data](tilts-data.csv) · [Solver](tilts.py) · [Plot](tilts_plot.py)
+
+[Proof](tilts-proof.md), [checks](tilts-check.md), [certificate](tilts-exact.csv), [decision](tilts-test.csv). Next connect phase to amplitude.
+
+Run tilts.py and tilts_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 45C · Can two paths determine how interference scales with strength?
+
+30 December 2026 UTC · [Source 74e9450](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/74e945047678fa5d1c30f4c384187b6dae5341e5) · [Frozen comparison 6a07439](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/6a07439b1a9aafdf675409b161f893a4dbc0200d) · [Closest result and search log](twosizes-protocol.md) · [Finding, derivation and test](twosizes.md) · [Data](twosizes-data.csv) · [Solver](twosizes.py) · [Plot](twosizes_plot.py)
+
+[Proof](twosizes-proof.md), [checks](twosizes-check.md), [moments](twosizes-exact.csv), [decision](twosizes-test.csv). Next recover the isolated probability.
+
+Run twosizes.py and twosizes_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 45D · Can a path test recover the response to one beam on its own?
+
+30 December 2026 UTC · [Source 49c6b1c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/49c6b1ce5f8c987cf959e620140c7afe269c4dbc) · [Frozen comparison 9dfc33f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9dfc33f497ef4df49df0c2826f13b80a3cdf78d1) · [Closest result and search log](thirdbeam-protocol.md) · [Finding, derivation and test](thirdbeam.md) · [Data](thirdbeam-data.csv) · [Solver](thirdbeam.py) · [Plot](thirdbeam_plot.py)
+
+[Proof](thirdbeam-proof.md), [checks](thirdbeam-check.md), [finite coefficients](thirdbeam-witness.csv), [omissions](thirdbeam-lp.csv). Next remove resultant sufficiency.
+
+Run thirdbeam.py and thirdbeam_plot.py per [Replay](#replay). Seven tables and a figure reproduced byte for byte.
+
+## 45E · Can perfect darkness replace the assumption that only the total wave matters?
+
+30 December 2026 UTC · [Source e9db124](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e9db12429ab18801b5e0e7dfa28caf765ce4ff3f) · [Frozen comparison 48a7f50](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/48a7f50960b602443676b49d55b3f685dbb3763e) · [Closest result and search log](darksum-protocol.md) · [Finding, derivation and test](darksum.md) · [Data](darksum-data.csv) · [Solver](darksum.py) · [Plot](darksum_plot.py)
+
+[Proof](darksum-proof.md), [checks](darksum-check.md), [linear programs](darksum-lp.csv), [test](darksum-test.csv). Next investigate the physical price of removing the amplitude limit.
+
+Run darksum.py and darksum_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 45F · Does an output splitter remove the remaining amplitude restriction?
+
+30 December 2026 UTC · [Source a6d673e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a6d673ec48e87e52acdb39de505c62ab03051ab3) · [Frozen comparison 939695b](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/939695bb9b97c3003f3e9ad0cc16d522954861f7) · [Closest result and search log](fourports-protocol.md) · [Finding, derivation and test](fourports.md) · [Data](fourports-data.csv) · [Solver](fourports.py) · [Plot](fourports_plot.py)
+
+[Proof](fourports-proof.md), [checks](fourports-check.md), [linear programs](fourports-lp.csv), [decision](fourports-test.csv). Next examine original output groups.
+
+Run fourports.py and fourports_plot.py per [Replay](#replay). Six tables and a figure reproduced byte for byte.
+
+## 45G · Do the separate detector laws force exactly one record across the original outputs?
+
+30 December 2026 UTC · [Source dc2a619](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/dc2a619f799fe366fe22e3bd847fd20debbf64bc) · [Frozen comparison cac511b](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/cac511b0cdfec787ccceb7119af4c0b30c3e8c15) · [Closest result and search log](doublezero-protocol.md) · [Finding, derivation and test](doublezero.md) · [Data](doublezero-data.csv) · [Solver](doublezero.py) · [Plot](doublezero_plot.py)
+
+[Proof](doublezero-proof.md), [checks](doublezero-check.md), [records](doublezero-masks.csv), [decision](doublezero-test.csv). Next distribute the target over more paths.
+
+Run doublezero.py and doublezero_plot.py per [Replay](#replay). Six tables and a figure reproduced byte for byte.
+
+## 45H · Can small shutter groups test a nearly full-strength target?
+
+30 December 2026 UTC · [Source 6a09dfc](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/6a09dfc08bc183bce76f8696e2f7af9d00f6b8dc) · [Frozen comparison 5b8cdde](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5b8cdde8e23db48cacf37fd963e1b6cb2ed2c959) · [Closest result and search log](manyshutters-protocol.md) · [Finding, derivation and test](manyshutters.md) · [Data](manyshutters-data.csv) · [Solver](manyshutters.py) · [Plot](manyshutters_plot.py)
+
+[Proof](manyshutters-proof.md), [checks and correction](manyshutters-check.md), [rare events](manyshutters-rare.csv), [detector predictions](manyshutters-pred.csv). Next seek a full-power layout.
+
+Run manyshutters.py and manyshutters_plot.py per [Replay](#replay). Six tables and a figure reproduced byte for byte.
+
+## 45I · Can the controls themselves form part of a fully transmitted signal?
+
+30 December 2026 UTC · [Source fe22cfc](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/fe22cfcd74a4ff1adde6aa6991c1bdb68eb23dac) · [Frozen comparison d301292](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d30129254a1ec737c42ca75ae5da7682774d7ffe) · [Closest result and search log](brightcover-protocol.md) · [Finding, derivation and test](brightcover.md) · [Data](brightcover-data.csv) · [Solver](brightcover.py) · [Plot](brightcover_plot.py)
+
+[Proof](brightcover-proof.md), [checks](brightcover-check.md), [matrix](brightcover-matrix.csv), [decision](brightcover-test.csv). Next test the shared blank.
+
+Run brightcover.py and brightcover_plot.py per [Replay](#replay). Eight tables and a figure reproduced byte for byte.
+
+## 45J · Can an independent blank measurement explain the joint path rule?
+
+30 December 2026 UTC · [Source a297972](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a297972d2f3a7498171f65ba83d57232a194dcbc) · [Frozen comparison f74b62f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f74b62fcfb1cab5e4d2ee23576aa2886d2d43444) · [Closest result and search log](swapped-protocol.md) · [Finding, derivation and test](swapped.md) · [Data](swapped-circuit.csv) · [Solver](swapped.py) · [Plot](swapped_plot.py)
+
+[Derivation](swapped-proof.md), [experiment](swapped-check.md), [sectors](swapped-blocks.csv), [decision](swapped-test.csv). Next seek a physical source for the joint blank.
+
+Run swapped.py and swapped_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 45K · Can a local absorption rule make the shared blank inevitable?
+
+30 December 2026 UTC · [Source ceb19b0](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ceb19b0593189654f85a92fa3471dd315c589c92) · [Frozen comparison ab81bb1](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ab81bb1a07cc66b85656ab7b23147f5e8697dab0) · [Closest result and search log](quietshare-protocol.md) · [Finding, derivation and test](quietshare.md) · [Data](quietshare-data.csv) · [Solver](quietshare.py) · [Plot](quietshare_plot.py)
+
+[Proof](quietshare-proof.md), [checks](quietshare-check.md), [finite designs](quietshare-test.csv), [simpler design](quietshare-quick.csv). Next compare full splits without a dump.
+
+Run quietshare.py and quietshare_plot.py per [Replay](#replay). Seven tables and a figure reproduced byte for byte.
+
+## 45L · Does keeping all the light hide the cost of coordination?
+
+30 December 2026 UTC · [Source 787d53a](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/787d53aa8f4853e09698a3f8ad54102857e3532e) · [Frozen comparison f4a338f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f4a338fbc48945a7f755a7d73529e61d21c7e594) · [Closest result and search log](onecut-protocol.md) · [Finding, derivation and test](onecut.md) · [Data](onecut-data.csv) · [Solver](onecut.py) · [Plot](onecut_plot.py)
+
+[Proof](onecut-proof.md), [test](onecut-check.md), [vertices](onecut-vertices.csv), [trial cuts](onecut-cuts.csv). Next test the physical price of response reversals.
+
+Run onecut.py and onecut_plot.py per [Replay](#replay). Eight tables and a figure reproduced byte for byte.
+
+## 45M · Does a finite number of response reversals remove the digit loophole?
+
+30 December 2026 UTC · [Source e9f2ab0](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e9f2ab0c03f0a0ae284ea416f76dad940c184eec) · [Frozen comparison 64a77c8](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/64a77c8b01f9b41b4427708c7242363b548e9e46) · [Closest result and search log](reversals-protocol.md) · [Finding, derivation and test](reversals.md) · [Data](reversals-data.csv) · [Solver](reversals.py) · [Plot](reversals_plot.py)
+
+[Proof](reversals-proof.md), [physical tests and reset correction](reversals-check.md), [finite optimizations](reversals-small.csv), [bandwidth](reversals-band.csv). Next replace a switch count by a conditional response speed.
+
+Run reversals.py and reversals_plot.py per [Replay](#replay). Six tables and a figure reproduced byte for byte.
+
+## 45N · Can finite sensitivity of a local detector prevent perfect exclusion?
+
+30 December 2026 UTC · [Source eef5648](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/eef5648b90d621feaa06ba4c00ffa95d987722a7) · [Frozen comparison d3f501b](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d3f501bbed2759f588cdd93775983b51cd2ef887) · [Closest result and search log](softturn-protocol.md) · [Finding, derivation and test](softturn.md) · [Data](softturn-data.csv) · [Solver](softturn.py) · [Plot](softturn_plot.py)
+
+[Proof](softturn-proof.md), [instrument](softturn-check.md), [simulation](softturn-mc.csv), [decision](softturn-test.csv). Next study coincidence alone at imperfect efficiency.
+
+Run softturn.py and softturn_plot.py per [Replay](#replay). Six tables and a figure reproduced byte for byte.
+
+## 45O · Can analytic local responses hide coincidences behind ordinary losses?
+
+30 December 2026 UTC · [Source bdcfced](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/bdcfced3311a350b2c96fcd9303acd15478884b2) · [Frozen comparison 1bdf189](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1bdf189661a9fd419e874dd4faf19281bf8f26ae) · [Closest result and search log](darkpair-protocol.md) · [Finding, derivation and test](darkpair.md) · [Data](darkpair-data.csv) · [Solver](darkpair.py) · [Plot](darkpair_plot.py)
+
+[Proof](darkpair-proof.md), [experiment](darkpair-check.md), [higher degrees](darkpair-high.csv), [trial costs](darkpair-test.csv). Next test the wave distance directly.
+
+Run darkpair.py and darkpair_plot.py per [Replay](#replay). Eight tables and a figure reproduced byte for byte.
+
+## 45P · Can the distance between light histories bound simultaneous reports?
+
+30 December 2026 UTC · [Source 83b876a](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/83b876a1fa1826d465568e05c4c5b4dbb1b1d47f) · [Frozen comparison df09426](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/df094262400320440ecc69e0e33078c82dea832c) · [Closest result and search log](halfway-protocol.md) · [Finding, derivation and test](halfway.md) · [Data](halfway-data.csv) · [Solver](halfway.py) · [Plot](halfway_plot.py)
+
+[Proof](halfway-proof.md), [controls](halfway-check.md), [mixtures](halfway-lp.csv), [decision](halfway-test.csv). Next drop the classical shared-record restriction.
+
+Run halfway.py and halfway_plot.py per [Replay](#replay). Seven tables and a figure reproduced byte for byte.
+
+## 45Q · Can a shared quantum memory defeat the local wave test?
+
+30 December 2026 UTC · [Source 4c8b824](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4c8b824c542161550dbcdaff26f71abf61f8bc7c) · [Frozen comparison fd329e1](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/fd329e1a0634e1064e77ada837139bccee10085d) · [Closest result and search log](quantumready-protocol.md) · [Finding, derivation and test](quantumready.md) · [Data](quantumready-arc.csv) · [Solver](quantumready.py) · [Plot](quantumready_plot.py)
+
+[Proof](quantumready-proof.md), [integer certificate](quantumready_certificate.py), [checks](quantumready-check.md), [cells](quantumready-cells.csv), [decision](halfway-test.csv). Next test one fixed measurement on three probes including vacuum.
+
+Run quantumready.py and quantumready_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 45R · How much can a quiet vacuum add to the two-wave test?
+
+30 December 2026 UTC · [Source 9794b6f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9794b6f70b5203d2876ebdb1a65eb8252026b5a6) · [Frozen comparison 837cb74](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/837cb74feaf4512ff095bf05873549c1cfedd96b) · [Closest result and search log](vacuumtest-protocol.md) · [Finding, derivation and test](vacuumtest.md) · [Data](vacuumtest-data.csv) · [Solver](vacuumtest.py) · [Plot](vacuumtest_plot.py)
+
+[Proof](vacuumtest-proof.md), [controls](vacuumtest-check.md), [truncation](vacuumtest-expansion.csv), [decision](vacuumtest-test.csv). Next test independently randomized phases.
+
+Run vacuumtest.py and vacuumtest_plot.py per [Replay](#replay). Six tables and a figure reproduced byte for byte.
+
+## 45S · Can independent phase randomization simplify the two-receiver test?
+
+30 December 2026 UTC · [Source b62ee77](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b62ee77b308391bc5f80eb6f6fbd2b0b9260984f) · [Frozen comparison 185cb0a](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/185cb0a9590c1879f55cdef42d3f4ed1b00cfa22) · [Closest result and search log](separate-protocol.md) · [Finding, derivation and test](separate.md) · [Data](separate-data.csv) · [Solver](separate.py) · [Plot](separate_plot.py)
+
+[Proof](separate-proof.md), [checks](separate-check.md), [rational certificate](separate_exact.py), [joint records](separate-record.csv), [decision](separate-test.csv). Next remove the fixed strength assumption.
+
+Run separate.py and separate_plot.py per [Replay](#replay). Seven tables and a figure reproduced byte for byte.
+
+## 45T · What if the coherent pulse changes on every launch?
+
+30 December 2026 UTC · [Source 1ae0b6c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1ae0b6c3e64a00e476d20be1cc3f35a92fca1319) · [Frozen comparison 27c577f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/27c577ffc8cdbf93f6013d3f685a97236c6e6a5b) · [Closest result and search log](pulsebudget-protocol.md) · [Finding, derivation and test](pulsebudget.md) · [Data](pulsebudget-data.csv) · [Solver](pulsebudget.py) · [Plot](pulsebudget_plot.py)
+
+[Proof](pulsebudget-proof.md), [exact checker](pulsebudget_exact.py), [validation](pulsebudget-check.md), [grid](pulsebudget-grid.csv), [decision](pulsebudget-test.csv). Next replace the hypothetical bounded monitor with an optical calibration.
+
+Run pulsebudget.py and pulsebudget_plot.py per [Replay](#replay). Six tables and a figure reproduced byte for byte.
+
+## 45U · Can one trusted on/off measurement remove the mean budget?
+
+30 December 2026 UTC · [Source 825db80](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/825db80ef0105569ef70c9cf9ff38ad649549023) · [Frozen comparison 9480635](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9480635379e631e877043edfd4df63c0dbba9a04) · [Closest result and search log](onewatch-protocol.md) · [Finding, derivation and test](onewatch.md) · [Data](onewatch-data.csv) · [Solver](onewatch.py) · [Plot](onewatch_plot.py)
+
+[Proof](onewatch-proof.md), [validation](onewatch-check.md), [certificate](onewatch_exact.py), [decision](onewatch-test.csv). Next ask whether distance can set the monitor calibration directly.
+
+Run onewatch.py and onewatch_plot.py per [Replay](#replay). Six tables and a figure reproduced byte for byte.
+
+## 45V · Can the distance itself specify a four-route comparison without phase randomization?
+
+30 December 2026 UTC · [Source e3b12b2](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e3b12b29daacdd41f5e98aa32374ca9006cc1353) · [Frozen comparison b836929](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b8369299fff59bd435049feb4f61830878d1a8f3) · [Closest result and search log](matchcost-protocol.md) · [Finding, derivation and test](matchcost.md) · [Data](matchcost-data.csv) · [Solver](matchcost.py) · [Plot](matchcost_plot.py)
+
+[Proof](matchcost-proof.md), [control failures](matchcost-check.md), [time geometry](matchcost-rim.csv), [decision](matchcost-test.csv). Next examine the operational origin of the angle bound.
+
+Run matchcost.py and matchcost_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 45W · Can geometry of a reversible record explain the binary probability bound?
+
+30 December 2026 UTC · [Source 870ca2c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/870ca2c00ba0f59ff3bba40c63b1c51c4bc43e2c) · [Frozen comparison 202d717](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/202d717e11cabcd9f785914d663a5517b50f217b) · [Closest result and search log](branchreturn-protocol.md) · [Finding, derivation and test](branchreturn.md) · [Data](branchreturn-data.csv) · [Solver](branchreturn.py) · [Plot](branchreturn_plot.py)
+
+[Proof](branchreturn-proof.md), [controls](branchreturn-check.md), [path rates](branchreturn-rail.csv), [decision](branchreturn-test.csv). Next test signed attenuation of the branches.
+
+Run branchreturn.py and branchreturn_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 45X · Can one adjustable filter replace the assumed geometry of the whole state space?
+
+30 December 2026 UTC · [Source 4308cea](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4308cea4dc0a500f734b8466dce385611017a932) · [Frozen comparison b47b514](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b47b5140c093be652bb56fd948726a46a4b350dd) · [Closest result and search log](onesign-protocol.md) · [Finding, derivation and test](onesign.md) · [Data](onesign-data.csv) · [Solver](onesign.py) · [Plot](onesign_plot.py)
+
+[Proof](onesign-proof.md), [checks](onesign-check.md), [decision](onesign-test.csv). Next test how filters compose.
+
+Run onesign.py and onesign_plot.py per [Replay](#replay). Six tables and a figure reproduced byte for byte.
+
+## 45Y · Why should a reversible filter dim interference by the square root of its power transmission?
+
+30 December 2026 UTC · [Source 0fdf664](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/0fdf664180be70d8603d9cefb764f5f6cb8192dc) · [Frozen comparison b12a165](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b12a165acc3c654010c013d55a60bc8208f01190) · [Closest result and search log](twodimmers-protocol.md) · [Finding, derivation and test](twodimmers.md) · [Data](twodimmers-data.csv) · [Solver](twodimmers.py) · [Plot](twodimmers_plot.py)
+
+[Proof](twodimmers-proof.md), [controls](twodimmers-check.md), [decision](twodimmers-test.csv). Next examine the origin of the return geometry.
+
+Run twodimmers.py and twodimmers_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 45Z · Can a common boundary geometry explain the assumed return pairing?
+
+30 December 2026 UTC · [Source 3ddee0f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3ddee0ff614b0d28a1794da473654fbb090b9747) · [Frozen comparison 1bc614f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1bc614ff3a0a082af4f4481ca2fee64e5c9f9a2d) · [Closest result and search log](threewaves-protocol.md) · [Finding, derivation and test](threewaves.md) · [Data](threewaves-data.csv) · [Solver](threewaves.py) · [Plot](threewaves_plot.py)
+
+[Proof](threewaves-proof.md), [checks](threewaves-check.md), [published comparison](threewaves-prior.csv), [decision](threewaves-test.csv). Next examine the blank filter.
+
+Run threewaves.py and threewaves_plot.py per [Replay](#replay). Six tables and a figure reproduced byte for byte.
+
+## 46A · Can the boundary geometry determine the action of a filter that distinguishes the blank?
+
+30 December 2026 UTC · [Source 942f74b](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/942f74ba9481a07bfdb28c44009ae9e750c00168) · [Frozen comparison 43254c9](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/43254c94ed8bef068a454fb4d192fe600a090825) · [Closest result and search log](keepwave-protocol.md) · [Finding, derivation and test](keepwave.md) · [Data](keepwave-data.csv) · [Solver](keepwave.py) · [Plot](keepwave_plot.py)
+
+[Proof](keepwave-proof.md), [controls](keepwave-check.md), [decision](keepwave-test.csv). Next remove the assumption of positive operator scans.
+
+Run keepwave.py and keepwave_plot.py per [Replay](#replay). Six tables and a figure reproduced byte for byte.
+
+## 46B · Does the return argument really need positivity for tests beyond the original waves?
+
+30 December 2026 UTC · [Source 36768d4](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/36768d46f2763298fd0c20a68add84a2dd6aaf98) · [Frozen comparison 324efe2](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/324efe24de3ac3800da41ecf6f4d1ef4e10d8383) · [Closest result and search log](emptyrow-protocol.md) · [Finding, derivation and test](emptyrow.md) · [Data](emptyrow-data.csv) · [Solver](emptyrow.py) · [Plot](emptyrow_plot.py)
+
+[Proof](emptyrow-proof.md), [controls](emptyrow-check.md), [finite reach](emptyrow-tail.csv), [decision](emptyrow-test.csv). Next simplify the optical consistency requirement.
+
+Run emptyrow.py and emptyrow_plot.py per [Replay](#replay). Six tables and a figure reproduced byte for byte.
+
+## 46C · Can one balanced mixer replace the growing family of optical comparisons?
+
+30 December 2026 UTC · [Source 9fc3a9b](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9fc3a9bdd8b0ef1423848d829ea3a4e6eccfbe7a) · [Frozen comparison ad96411](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ad96411c1ac47d2245f48432b7766a2a4c61688a) · [Closest result and search log](oneabsent-protocol.md) · [Finding, derivation and test](oneabsent.md) · [Data](oneabsent-data.csv) · [Solver](oneabsent.py) · [Plot](oneabsent_plot.py)
+
+[Proof](oneabsent-proof.md), [simulation and decision](oneabsent-check.md), [finite-power data](oneabsent-output.csv), [instability](oneabsent-weak.csv). Next examine the smoothness requirement.
+
+Run oneabsent.py and oneabsent_plot.py per [Replay](#replay). Seven tables and a figure reproduced byte for byte.
+
+## 46D · Can instrument consistency supply the missing smoothness of the wave comparison?
+
+30 December 2026 UTC · [Source e732093](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e7320930e209c1b50aa99d1a8e08a3f8b7b99470) · [Frozen comparison fccf6a8](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/fccf6a8e062d2c5fbe072f59504ef13b85289d74) · [Closest result and search log](oddtaps-protocol.md) · [Finding, derivation and test](oddtaps.md) · [Data](oddtaps-data.csv) · [Solver](oddtaps.py) · [Plot](oddtaps_plot.py)
+
+[Proof](oddtaps-proof.md), [checks and first comparison](oddtaps-check.md), [precision](oddtaps-bound.csv), [decision](oddtaps-test.csv). Next test several modes and rotations.
+
+Run oddtaps.py and oddtaps_plot.py per [Replay](#replay). Six tables and a figure reproduced byte for byte.
+
+## 46E · What must be mixed to recover one joint state from several one-mode pictures?
+
+30 December 2026 UTC · [Source 4ba98ab](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4ba98ab9313648ba9218ecadf81d8b0728272401) · [Frozen comparison c04787b](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c04787bc36b0e729ddd0ea1f03b59ce4788887dc) · [Closest result and search log](jointscan-protocol.md) · [Finding, derivation and test](jointscan.md) · [Data](jointscan-data.csv) · [Solver](jointscan.py) · [Plot](jointscan_plot.py)
+
+[Proof](jointscan-proof.md), [checks](jointscan-check.md), [decision](jointscan-test.csv). Next ask whether one fixed total brightness suffices.
+
+Run jointscan.py and jointscan_plot.py per [Replay](#replay). Six tables and a figure reproduced byte for byte.
+
+## 46F · Does a single reference brightness determine the full joint wave?
+
+30 December 2026 UTC · [Source d062047](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d062047d2f571d3dcf647daca24744fcb275670d) · [Frozen comparison 9b93358](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9b933582406c7711ea4dae200d17b76105e71647) · [Closest result and search log](oneshell-protocol.md) · [Finding, derivation and test](oneshell.md) · [Data](oneshell-data.csv) · [Solver](oneshell.py) · [Plot](oneshell_plot.py)
+
+[Proof](oneshell-proof.md), [checks](oneshell-check.md), [decision](oneshell-test.csv). Next test the pure-state promise.
+
+Run oneshell.py and oneshell_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 46G · Can a single reference strength separate a pure target from any mixture?
+
+30 December 2026 UTC · [Source 3d8641c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3d8641c40f4dcd8e8d7c2fb194a0c7dd8307cada) · [Frozen comparison cf8ab7a](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/cf8ab7aa8d1460700ad82d6edf9f4b3e0a8aec7f) · [Closest result and search log](dimsphere-protocol.md) · [Finding, derivation and test](dimsphere.md) · [Data](dimsphere-data.csv) · [Solver](dimsphere.py) · [Plot](dimsphere_plot.py)
+
+[Proof](dimsphere-proof.md), [checks](dimsphere-check.md), [decision](dimsphere-test.csv). Next seek a finite test of a nonblank target.
+
+Run dimsphere.py and dimsphere_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 46H · Can a few phase settings certify a single excitation in a known pulse?
+
+30 December 2026 UTC · [Source 6ddaad1](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/6ddaad1792c8f7591f87eb4d0a0942ea5b444890) · [Frozen comparison 2bf706a](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/2bf706a97b795df54d1da8425f6788b94db009f7) · [Closest result and search log](eightphases-protocol.md) · [Finding, derivation and test](eightphases.md) · [Data](eightphases-data.csv) · [Solver](eightphases.py) · [Plot](eightphases_plot.py)
+
+[Proof](eightphases-proof.md), [checks](eightphases-check.md), [decision](eightphases-test.csv). Next compare an optical certificate with an actual energy record.
+
+Run eightphases.py and eightphases_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 46I · Can a certified input and all optical outputs fix the energy gained by one meter?
+
+30 December 2026 UTC · [Source 7081329](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/708132988fd898eac3a81ed563d5fa9106cb18f8) · [Frozen comparison 67a4ce7](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/67a4ce783490e0b1a82c48eae4562ff40e05f472) · [Closest result and search log](splitloss-protocol.md) · [Finding, derivation and test](splitloss.md) · [Data](splitloss-data.csv) · [Solver](splitloss.py) · [Plot](splitloss_plot.py)
+
+[Proof](splitloss-proof.md), [checks](splitloss-check.md), [decision](splitloss-test.csv). Next test the minimum extra access required to distinguish the deposits.
+
+Run splitloss.py and splitloss_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 46J · Can a local clock phase reveal how much energy entered the named body?
+
+30 December 2026 UTC · [Source c194381](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c194381b93b9b502e4f9fde734dd35b0ad298dda) · [Frozen comparison b55e658](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b55e658d24530fd1c33064e6546e8155ab248e2e) · [Closest result and search log](oneclock-protocol.md) · [Finding, derivation and test](oneclock.md) · [Data](oneclock-data.csv) · [Solver](oneclock.py) · [Plot](oneclock_plot.py)
+
+[Proof](oneclock-proof.md), [checks](oneclock-check.md), [decision](oneclock-test.csv). Next replace the controlled clock with a measured return.
+
+Run oneclock.py and oneclock_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 46K · Can two returns determine whole transfer and the path weights on an input plane?
+
+30 December 2026 UTC · [Source dd2a94e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/dd2a94e0ba2171dadbdd81d10ea6bde8665af3dd) · [Frozen comparison 628a945](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/628a9457308954dc0a428e69259bc5a7f4ec580f) · [Closest result and search log](twoecho-protocol.md) · [Finding, derivation and test](twoecho.md) · [Data](twoecho-data.csv) · [Solver](twoecho.py) · [Plot](twoecho_plot.py)
+
+[Proof](twoecho-proof.md), [checks](twoecho-check.md), [decision](twoecho-test.csv). Next remove the trusted inverse.
+
+Run twoecho.py and twoecho_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 46L · Can optical tests identify the orientation despite an unknown recovery channel?
+
+30 December 2026 UTC · [Source 7ca7149](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/7ca7149207980ff494c709e395900b9073d90430) · [Frozen comparison 9ddba00](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9ddba006366642208c09fb4df8dbbfa27814b951) · [Closest result and search log](threechecks-protocol.md) · [Finding, derivation and test](threechecks.md) · [Data](threechecks-data.csv) · [Solver](threechecks.py) · [Plot](threechecks_plot.py)
+
+[Proof](threechecks-proof.md), [checks](threechecks-check.md), [decision](threechecks-test.csv). Next test a conjugate local phase.
+
+Run threechecks.py and threechecks_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 46M · Does reversing the local phase restore square-root precision with unknown retrieval?
+
+30 December 2026 UTC · [Source f83b81e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f83b81e2635e0cb471408dd1db6302fa5db9073d) · [Frozen comparison 0d11bf9](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/0d11bf90d11890e4bda171c529109c154bdde973) · [Closest result and search log](bothways-protocol.md) · [Finding, derivation and test](bothways.md) · [Data](bothways-data.csv) · [Solver](bothways.py) · [Plot](bothways_plot.py)
+
+[Proof](bothways-proof.md), [checks](bothways-check.md), [decision](bothways-test.csv). Next try delaying groups of possible recipients.
+
+Run bothways.py and bothways_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 46N · Can delaying groups of receivers together constrain the whole multipath energy law?
+
+30 December 2026 UTC · [Source 1b87a84](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1b87a84580ed8767efbbfa204e4f7d1194d1ea79) · [Frozen comparison 0624d9c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/0624d9cd9ef0c77f9a8b56cb9243aa927de50189) · [Closest result and search log](arcaddress-protocol.md) · [Finding, derivation and test](arcaddress.md) · [Data](arcaddress-data.csv) · [Solver](arcaddress.py) · [Plot](arcaddress_plot.py)
+
+[Proof](arcaddress-proof.md), [checks](arcaddress-check.md), [decision](arcaddress-test.csv). Next test whether crowding is avoidable.
+
+Run arcaddress.py and arcaddress_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 46O · How fast must the worst case deteriorate with two patterns?
+
+30 December 2026 UTC · [Source a1fc5e9](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a1fc5e9aaa2f4db66c349e6aaccd173fc0e92f14) · [Frozen comparison 5da89b0](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5da89b0df8e47283714d7e5f279b90431e25d0f5) · [Closest result and search log](crowding-protocol.md) · [Finding, derivation and test](crowding.md) · [Data](crowding-data.csv) · [Solver](crowding.py) · [Plot](crowding_plot.py)
+
+[Proof](crowding-proof.md), [checks](crowding-check.md), [decision](crowding-test.csv). Next test the coherent-input loophole.
+
+Run crowding.py and crowding_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 46P · Can coherent combinations still hide major errors?
+
+30 December 2026 UTC · [Source b173984](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b17398422afe8304c56cf7f2bf6f7a6849218f0b) · [Frozen comparison 202f461](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/202f4618684654d4cc68ea02f81535ec083fca8e) · [Closest result and search log](coherentfault-protocol.md) · [Finding, derivation and test](coherentfault.md) · [Data](coherentfault-data.csv) · [Solver](coherentfault.py) · [Plot](coherentfault_plot.py)
+
+[Proof](coherentfault-proof.md), [checks](coherentfault-check.md), [decision](coherentfault-test.csv). Next remove the frozen storage assumption.
+
+Run coherentfault.py and coherentfault_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 46Q · Does the light tell us where the energy was throughout a moving storage process?
+
+30 December 2026 UTC · [Source 1f7a5f4](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1f7a5f47a7af4ca4f977d4ab5876e1948e732924) · [Frozen comparison bbda4c4](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/bbda4c4fce191da6c896f2d62f453971c0a98450) · [Closest result and search log](during-protocol.md) · [Finding, derivation and test](during.md) · [Data](during-data.csv) · [Solver](during.py) · [Plot](during_plot.py)
+
+[Proof](during-proof.md), [checks](during-check.md), [decision](during-test.csv). Next challenge the sharp budget.
+
+Run during.py and during_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 46R · Can the same boundary clock justify the sharp energy budget used in the shortest-arc argument?
+
+30 December 2026 UTC · [Source aea9339](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/aea933986775cc65964fd4d4d5792cdfbafbdefb) · [Frozen comparison ff903b4](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ff903b45c65d76f913ea503ce510bc68e211d885) · [Closest result and search log](averageclock-protocol.md) · [Finding, derivation and test](averageclock.md) · [Data](averageclock-data.csv) · [Solver](averageclock.py) · [Plot](averageclock_plot.py)
+
+[Proof](averageclock-proof.md), [checks](averageclock-check.md), [decision](averageclock-test.csv). Next remove the added bypass.
+
+Run averageclock.py and averageclock_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 46S · Can the local phase comparisons supply their own energy reference?
+
+30 December 2026 UTC · [Source aafbd7a](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/aafbd7ac4e2cc4049c0bd442d82cb0cfdcac0a5f) · [Frozen comparison cacb0b3](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/cacb0b32d7534d9690d95fa789687d04fa1801b4) · [Closest result and search log](selfreference-protocol.md) · [Finding, derivation and test](selfreference.md) · [Data](selfreference-data.csv) · [Solver](selfreference.py) · [Plot](selfreference_plot.py)
+
+[Proof](selfreference-proof.md), [checks](selfreference-check.md), [decision](selfreference-test.csv). Next allow motion and variable totals.
+
+Run selfreference.py and selfreference_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 46T · Can a mean budget still constrain the location during motion?
+
+30 December 2026 UTC · [Source bea1e01](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/bea1e01c040cb77d3bc2830d278f2f27c44a79a6) · [Frozen comparison f3becee](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f3becee1e740ee06267d1a99e25211acf70c04ba) · [Closest result and search log](movingmean-protocol.md) · [Finding, derivation and test](movingmean.md) · [Data](movingmean-data.csv) · [Solver](movingmean.py) · [Plot](movingmean_plot.py)
+
+[Proof](movingmean-proof.md), [checks](movingmean-check.md), [decision](movingmean-test.csv). Next test many receivers with a single mean budget.
+
+Run movingmean.py and movingmean_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 46U · Can two local patterns still suffice for many paths when only the average energy is known?
+
+30 December 2026 UTC · [Source 01857ec](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/01857ecc51171a89a0057a15b94bdcc13ea9db39) · [Frozen comparison 6ed9891](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/6ed98913e646c3e03a9254c949fcb85d52100104) · [Closest result and search log](anchorpaths-protocol.md) · [Finding, derivation and test](anchorpaths.md) · [Data](anchorpaths-data.csv) · [Solver](anchorpaths.py) · [Plot](anchorpaths_plot.py)
+
+[Proof](anchorpaths-proof.md), [checks](anchorpaths-check.md), [direct comparison](anchorpaths-test.csv). Next ask what shortening the two delays can accomplish.
+
+Run anchorpaths.py and anchorpaths_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 46V · Does shortening a delay remove the invisible energy substitution with just two patterns?
+
+30 December 2026 UTC · [Source 1ab5c60](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1ab5c60414a8d352982d8321911493566b172d1b) · [Frozen comparison 64c5bbc](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/64c5bbc094974ee408bf0f4aec66b7b3cc1afb9a) · [Closest result and search log](shortmask-protocol.md) · [Finding, derivation and test](shortmask.md) · [Data](shortmask-data.csv) · [Solver](shortmask.py) · [Plot](shortmask_plot.py)
+
+[Proof](shortmask-proof.md), [checks](shortmask-check.md), [decision](shortmask-test.csv). Next test random strengths and the boundary energy integral.
+
+Run shortmask.py and shortmask_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 46W · Can a distribution of delays replace the derivative at zero?
+
+30 December 2026 UTC · [Source 62a199f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/62a199f372828cdaec6732907ffdc90ff35a052f) · [Frozen comparison b38b542](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b38b542eaca3b24f92ce871412bd2f6a4cfb86c3) · [Closest result and search log](randomstrength-protocol.md) · [Finding, derivation and test](randomstrength.md) · [Data](randomstrength-data.csv) · [Solver](randomstrength.py) · [Plot](randomstrength_plot.py)
+
+[Proof](randomstrength-proof.md), [checks](randomstrength-check.md), [decision](randomstrength-test.csv). Next test bounded positive controls.
+
+Run randomstrength.py and randomstrength_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 46X · Do the random angles have to be unlimited or signed?
+
+30 December 2026 UTC · [Source 3184bce](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3184bced58867d00f38307abc34bd1c0b50dbe87) · [Frozen comparison 95229e2](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/95229e2dad9e01799b1cfeaa67da12677ec48d59) · [Closest result and search log](windowclock-protocol.md) · [Finding, derivation and test](windowclock.md) · [Data](windowclock-data.csv) · [Solver](windowclock.py) · [Plot](windowclock_plot.py)
+
+[Proof](windowclock-proof.md), [checks](windowclock-check.md), [decision](windowclock-test.csv). Next test an exact finite menu of controls.
+
+Run windowclock.py and windowclock_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 46Y · Can finitely many strengths ever suffice exactly?
+
+30 December 2026 UTC · [Source d9a010f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d9a010f1e9cc35e363fb59bd1a93802e03d08690) · [Frozen comparison b4c602f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b4c602f56c548405d707a74e23a78bf2aeaad8de) · [Closest result and search log](finiteclock-protocol.md) · [Finding, derivation and test](finiteclock.md) · [Data](finiteclock-data.csv) · [Solver](finiteclock.py) · [Plot](finiteclock_plot.py)
+
+[Proof](finiteclock-proof.md), [checks](finiteclock-check.md), [decision](finiteclock-test.csv). Next compare coherent phase control.
+
+Run finiteclock.py and finiteclock_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 46Z · How much does a coherent phase reference simplify the test?
+
+30 December 2026 UTC · [Source 5567ca5](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5567ca58307675a4234489afe1e082b10585973c) · [Frozen comparison 8175449](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/8175449cc2e4a59f0dd235a427d92204fb381a57) · [Closest result and search log](phasewitness-protocol.md) · [Finding, derivation and test](phasewitness.md) · [Data](phasewitness-data.csv) · [Solver](phasewitness.py) · [Plot](phasewitness_plot.py)
+
+[Proof](phasewitness-proof.md), [checks](phasewitness-check.md), [decision](phasewitness-test.csv). Next compare random on or off patterns.
+
+Run phasewitness.py and phasewitness_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 47A · Can randomized groups of receivers replace precise analog phase patterns?
+
+30 December 2026 UTC · [Source 526aba1](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/526aba1e64f1f0565ab463d39515bcc8df30465e) · [Frozen comparison 412efd6](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/412efd6b701590679093ded643dbc09bfadd4127) · [Closest result and search log](randomgroups-protocol.md) · [Finding, derivation and test](randomgroups.md) · [Data](randomgroups-data.csv) · [Solver](randomgroups.py) · [Plot](randomgroups_plot.py)
+
+[Proof](randomgroups-proof.md), [checks](randomgroups-check.md), [decision](randomgroups-test.csv). Next study whether radiation can create a lasting distinction between branches.
+
+Run randomgroups.py and randomgroups_plot.py per [Replay](#replay). Four tables and one figure reproduced byte for byte.
+
+## 47B · Can the geometry of a time history turn a finite energy into a durable record?
+
+30 December 2026 UTC · [Source c564a5f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c564a5f47d3dd340dece46cbb9622b321ef1a269) · [Frozen comparison a42901a](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a42901ac0ff387cce4119fb3486ba24ebb0728c8) · [Closest result and search log](softrecord-protocol.md) · [Finding, derivation and test](softrecord.md) · [Data](softrecord-data.csv) · [Solver](softrecord.py) · [Plot](softrecord_plot.py)
+
+[Proof](softrecord-proof.md), [certificate and checks](softrecord-check.md), [decision](softrecord-test.csv). Next constrain all directions by a single real source.
+
+Run softrecord.py and softrecord_plot.py per [Replay](#replay). Seven tables and a figure reproduced byte for byte.
+
+## 47C · Does one moving charge attain the best time waveform in every direction?
+
+30 December 2026 UTC · [Source b353b89](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b353b89f97e29b5b6f44625fe874575ecb52d61b) · [Frozen comparison 9d8459f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9d8459fcf34ef621642b8b427bb178f84794caef) · [Closest result and search log](onesky-protocol.md) · [Finding, derivation and test](onesky.md) · [Data](onesky-data.csv) · [Solver](onesky.py) · [Plot](onesky_plot.py)
+
+[Proof](onesky-proof.md), [checks](onesky-check.md), [decision](onesky-test.csv). Next let the incident environment carry thermal noise.
+
+Run onesky.py and onesky_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 47D · Does lost interference guarantee that the environment holds a readable record?
+
+30 December 2026 UTC · [Source e7e0ea7](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e7e0ea7af787def6c7e9750e815afe453f327440) · [Frozen comparison 4729e86](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4729e86baa2a9e945fe0b8f8e7ab788e26831055) · [Closest result and search log](warmstrip-protocol.md) · [Finding, derivation and test](warmstrip.md) · [Data](warmstrip-data.csv) · [Solver](warmstrip.py) · [Plot](warmstrip_plot.py)
+
+[Proof](warmstrip-proof.md), [checks](warmstrip-check.md), [decision](warmstrip-test.csv). Next compare costs for several observers.
+
+Run warmstrip.py and warmstrip_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 47E · How much energy does a readable copy cost?
+
+30 December 2026 UTC · [Source 9e7388f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9e7388f41a3c8d4fd94adfc8a5cbbda1192c74e4) · [Frozen comparison afe90a9](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/afe90a95d62cd26c45aa9a1de84bdf35390f7083) · [Closest result and search log](copyheat-protocol.md) · [Finding, derivation and test](copyheat.md) · [Data](copyheat-data.csv) · [Solver](copyheat.py) · [Plot](copyheat_plot.py)
+
+[Proof](copyheat-proof.md), [checks](copyheat-check.md), [decision](copyheat-test.csv). Next compare weaker correlations.
+
+Run copyheat.py and copyheat_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 47F · Can sharing a little noise pay for itself?
+
+30 December 2026 UTC · [Source db889cc](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/db889cc83be77fe2b2c3936babcdfe7efaaab142) · [Frozen comparison e14bca7](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e14bca72c6328c58691a870a76c438ee2b522611) · [Closest result and search log](softnoise-protocol.md) · [Finding, derivation and test](softnoise.md) · [Data](softnoise-data.csv) · [Solver](softnoise.py) · [Plot](softnoise_plot.py)
+
+[Proof](softnoise-proof.md), [checks](softnoise-check.md), [test](softnoise-test.csv). Next allow collective squeezing.
+
+Run softnoise.py and softnoise_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 47G · Can many readers keep the interference alive?
+
+30 December 2026 UTC · [Source 4e7d799](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4e7d799d99f509f4934c882ba4d07505afc713cb) · [Frozen comparison e6518a6](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e6518a6b54ffc0aeed482876a1349ec9f325e799) · [Closest result and search log](onenote-protocol.md) · [Finding, derivation and test](onenote.md) · [Data](onenote-data.csv) · [Solver](onenote.py) · [Plot](onenote_plot.py)
+
+[Proof](onenote-proof.md), [checks](onenote-check.md), [test](onenote-test.csv). Next bound entanglement depth.
+
+Run onenote.py and onenote_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 47H · How many receivers must share entanglement?
+
+30 December 2026 UTC · [Source 2ea8165](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/2ea816515918297be6781454609c41ba4f2d8175) · [Frozen comparison c08fc26](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c08fc26a09e12a9b1abb22da99dc1cfa38f5b4d6) · [Closest result and search log](depth-protocol.md) · [Finding, derivation and test](depth.md) · [Data](depth-data.csv) · [Solver](depth.py) · [Plot](depth_plot.py)
+
+[Proof](depth-proof.md), [checks](depth-check.md), [decision](depth-test.csv). Next test visibility directly without Gaussian assumptions.
+
+Run depth.py and depth_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 47I · Can interference alone exclude small groups?
+
+30 December 2026 UTC · [Source 0ce5222](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/0ce522246cfda6790bbd7a8295e79f0ea650798b) · [Frozen comparison 77c801c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/77c801cfa0d1f4dd154a8e0e81170e10829b4a95) · [Closest result and search log](thinfringe-protocol.md) · [Finding, derivation and test](thinfringe.md) · [Data](thinfringe-data.csv) · [Solver](thinfringe.py) · [Plot](thinfringe_plot.py)
+
+[Proof](thinfringe-proof.md), [checks](thinfringe-check.md), [test](thinfringe-test.csv). Next close the gap in the leading coefficient.
+
+Run thinfringe.py and thinfringe_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 47J · What fixes the rate at which an interference record fades?
+
+30 December 2026 UTC · [Source f8eaec5](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f8eaec54e106df84bc620e27811650f6b21a7d6b) · [Frozen comparison edd5115](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/edd51158e73a676cef1b1c0fc869faa8bdd1fbd1) · [Closest result and search log](boxfringe-protocol.md) · [Finding, derivation and test](boxfringe.md) · [Data](boxfringe-data.csv) · [Solver](boxfringe.py) · [Plot](boxfringe_plot.py)
+
+[Theorem](boxfringe-proof.md), [checks](boxfringe-check.md), [two receivers](boxfringe-pair.csv). Next test two frequencies at the same difference energy.
+
+Run boxfringe.py and boxfringe_plot.py per [Replay](#replay). Three tables and a figure reproduced byte for byte.
+
+## 47K · Does the shape of the pulse matter when the receiver has many frequencies?
+
+30 December 2026 UTC · [Source d7a304f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d7a304f53bddd46544ebbf2cd1ca0886613a4333) · [Frozen comparison 8b6df40](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/8b6df406c854f105349ef8ebbcb0e43a4d53acb6) · [Closest result and search log](twotones-protocol.md) · [Finding, derivation and test](twotones.md) · [Data](twotones-data.csv) · [Solver](twotones.py) · [Plot](twotones_plot.py)
+
+[Proof](twotones-proof.md), [checks](twotones-check.md), [decision](twotones-test.csv). Next remove the finite-mode assumption.
+
+Run twotones.py and twotones_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 47L · What happens to the best interference when a pulse has a continuum of frequencies?
+
+30 December 2026 UTC · [Source d0ccc78](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d0ccc78646c9973fd3893276fdd37ec094fc4c4d) · [Frozen comparison aa3c470](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/aa3c4701b6ef9ed81a71c3451679537670279a11) · [Closest result and search log](openfield-protocol.md) · [Finding, derivation and test](openfield.md) · [Data](openfield-data.csv) · [Solver](openfield.py) · [Plot](openfield_plot.py)
+
+[Proof](openfield-proof.md), [checks](openfield-check.md), [decision](openfield-test.csv). Next stress-test the thermal premise.
+
+Run openfield.py and openfield_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 47M · How precisely would a receiver need to be calibrated?
+
+30 December 2026 UTC · [Source fde7937](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/fde7937d1386ef87416df171faec4b833fbb5c82) · [Frozen comparison 8de2488](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/8de2488f162835f2c23394b8e4dd18d7e146bb7e) · [Closest result and search log](thermaltolerance-protocol.md) · [Finding, derivation and test](thermaltolerance.md) · [Data](thermaltolerance-data.csv) · [Solver](thermaltolerance.py) · [Plot](thermaltolerance_plot.py)
+
+[Proof](thermaltolerance-proof.md), [checks](thermaltolerance-check.md), [test](thermaltolerance-test.csv). Next return to a single stable record.
+
+Run thermaltolerance.py and thermaltolerance_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 47N · Can an ordinary warm pulse write a certain sign?
+
+30 December 2026 UTC · [Source 496cb84](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/496cb849dfcd8ec9104d5d3ec037d525dc0eebac) · [Frozen comparison a22b64c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a22b64c1c6a3bbd64d24fafb8e41dd5e6f477d66) · [Closest result and search log](warmdecision-protocol.md) · [Finding, derivation and test](warmdecision.md) · [Data](warmdecision-data.csv) · [Solver](warmdecision.py) · [Plot](warmdecision_plot.py)
+
+[Bound](warmdecision-proof.md), [checks](warmdecision-check.md), [decision](warmdecision-test.csv). Next test a correlated or tagged background.
+
+Run warmdecision.py and warmdecision_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 47O · Can a hint about the background make an exact record possible?
+
+30 December 2026 UTC · [Source 186a939](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/186a939e665436b0f8858853c41ca06d52bf4a49) · [Frozen comparison f3322b6](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f3322b615b26bb58e09d5514fd9f5db651257ba6) · [Closest result and search log](raretag-protocol.md) · [Finding, derivation and test](raretag.md) · [Data](raretag-data.csv) · [Solver](raretag.py) · [Plot](raretag_plot.py)
+
+[Proof](raretag-proof.md), [checks](raretag-check.md), [test](raretag-test.csv). Next remove photon counting from the readout.
+
+Run raretag.py and raretag_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 47P · Can wave readings alone replace the excitation counter?
+
+30 December 2026 UTC · [Source c0588a4](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c0588a4c3acfbecc6334608e9a40b87a12083afd) · [Frozen comparison 7ecc732](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/7ecc732a56bb7741f4f533842d979ac4001e4157) · [Closest result and search log](wavecall-protocol.md) · [Finding, derivation and test](wavecall.md) · [Data](wavecall-data.csv) · [Solver](wavecall.py) · [Plot](wavecall_plot.py)
+
+[Proof](wavecall-proof.md), [checks](wavecall-check.md), [decision](wavecall-test.csv). Next optimize for noise.
+
+Run wavecall.py and wavecall_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 47Q · Which wave is best for a noisy sign reading?
+
+30 December 2026 UTC · [Source 7a51871](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/7a51871a1955367ac89a845914d138d7d75dbead) · [Frozen comparison f7d1adb](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f7d1adbe24b160ea54d38717c1348372d96ece9f) · [Closest result and search log](softmeter-protocol.md) · [Finding, derivation and test](softmeter.md) · [Data](softmeter-data.csv) · [Solver](softmeter.py) · [Plot](softmeter_plot.py)
+
+[Proof](softmeter-proof.md), [checks](softmeter-check.md), [comparison](softmeter-data.csv). Next allow disconnected decision sets.
+
+Run softmeter.py and softmeter_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 47R · Can a more complicated map of readings improve the answer?
+
+30 December 2026 UTC · [Source 8ac9865](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/8ac98656bf63fbf1f9268645b9f59e323ebd6a4d) · [Frozen comparison 795c906](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/795c906c475f918b5ff5a4c813af1bde7fda8879) · [Closest result and search log](oneline-protocol.md) · [Finding, derivation and test](oneline.md) · [Data](oneline-data.csv) · [Solver](oneline.py) · [Plot](oneline_plot.py)
+
+[Proof](oneline-proof.md), [checks](oneline-check.md), [control](oneline-fixed.csv). Next read all sums on one dial.
+
+Run oneline.py and oneline_plot.py after softmeter.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 47S · Does reliable readout of all sums require a common step?
+
+30 December 2026 UTC · [Source e98210e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e98210e4c53e9a1574c9c5230e531162bef6c415) · [Frozen comparison 9c42307](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9c42307f305d4fc5c7a1ee3468d61e8c5ae079b3) · [Closest result and search log](alltotals-protocol.md) · [Finding, derivation and test](alltotals.md) · [Data](alltotals-data.csv) · [Solver](alltotals.py) · [Plot](alltotals_plot.py)
+
+[Proof](alltotals-proof.md), [checks](alltotals-check.md), [test](alltotals-test.csv). Next allow general quantum readings.
+
+Run alltotals.py and alltotals_plot.py after softmeter.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 47T · Can a coherent meter read every step more cheaply?
+
+30 December 2026 UTC · [Source 4c4fae9](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4c4fae958a07eebcd619143a18ae3f1ca3feb5a3) · [Frozen comparison c655d38](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c655d38b88b8a02ddfcfb89fc6501132ebffc7d9) · [Closest result and search log](foldedruler-protocol.md) · [Finding, derivation and test](foldedruler.md) · [Data](foldedruler-data.csv) · [Solver](foldedruler.py) · [Plot](foldedruler_plot.py)
+
+[Proof](foldedruler-proof.md), [checks](foldedruler-check.md), [prices](foldedruler-data.csv). Next allow loss after each shift.
+
+Run foldedruler.py and foldedruler_plot.py per [Replay](#replay). Six tables and a figure reproduced byte for byte.
+
+## 47U · Can a little loss be overcome by preparing a more energetic pointer?
+
+30 December 2026 UTC · [Source 2eed23e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/2eed23e273c7695d3ff546bdb091f86a31bdcfac) · [Frozen comparison 5b8c222](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5b8c222ef8ab734f9dc5f9df093e505cb4d68ed5) · [Closest result and search log](lostdial-protocol.md) · [Finding, derivation and test](lostdial.md) · [Data](lostdial-data.csv) · [Solver](lostdial.py) · [Plot](lostdial_plot.py)
+
+[Proof](lostdial-proof.md), [checks](lostdial-check.md), [test](lostdial-test.csv). Next let different frequencies suffer different losses.
+
+Run lostdial.py and lostdial_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 47V · What distance between two light histories survives a frequency-dependent loss?
+
+30 December 2026 UTC · [Source 8fded5e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/8fded5e85278ddfa04fbca7da1b1dc7029516185) · [Frozen comparison 1268bbf](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1268bbf292f1793283aeb68b1e5de3ff00fbf376) · [Closest result and search log](lostfield-protocol.md) · [Finding, derivation and test](lostfield.md) · [Data](lostfield-data.csv) · [Solver](lostfield.py) · [Plot](lostfield_plot.py)
+
+[Proof](lostfield-proof.md), [checks](lostfield-check.md), [test](lostfield-test.csv). Next bound the actual cost of approaching certainty.
+
+Run lostfield.py and lostfield_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 47W · How quickly can a reader approach certainty near a transparent frequency?
+
+30 December 2026 UTC · [Source bc3c0c8](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/bc3c0c8b4e22fa2b4f38e83facbd5fa71827ecc0) · [Frozen comparison bb1c4e8](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/bb1c4e8ce6072eadc095b991bcf90166b44c8c14) · [Closest result and search log](edgecost-protocol.md) · [Finding, derivation and test](edgecost.md) · [Data](edgecost-data.csv) · [Solver](edgecost.py) · [Plot](edgecost_plot.py)
+
+[Proof](edgecost-proof.md), [checks](edgecost-check.md), [test](edgecost-test.csv). Next impose a finite collection time.
+
+Run edgecost.py and edgecost_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 47X · How much time must the reader collect before and after the pulse?
+
+30 December 2026 UTC · [Source d7e3349](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d7e3349c57378837d92311962cb9ebe9ea5b1190) · [Frozen comparison 12affa0](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/12affa048e2f7ec0c275fb06b9b3b84525688fda) · [Closest result and search log](earlylate-protocol.md) · [Finding, derivation and test](earlylate.md) · [Data](earlylate-data.csv) · [Solver](earlylate.py) · [Plot](earlylate_plot.py)
+
+[Proof](earlylate-proof.md), [checks](earlylate-check.md), [test](earlylate-test.csv). Next remove the known arrival bin.
+
+Run earlylate.py and earlylate_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 47Y · Can we tell the sign of a pulse while missing its time?
+
+30 December 2026 UTC · [Source 024fb5f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/024fb5f1c11aaaae670d0de958bd33ac6ee265f9) · [Frozen comparison de0e56f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/de0e56fd069ebb9dba9b608b1172bdf8c0031a39) · [Closest result and search log](losttime-protocol.md) · [Finding, derivation and test](losttime.md) · [Data](losttime-data.csv) · [Solver](losttime.py) · [Plot](losttime_plot.py)
+
+[Proof](losttime-proof.md), [checks](losttime-check.md), [test](losttime-test.csv). Next seek the minimum excitation per possible arrival.
+
+Run losttime.py and losttime_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 47Z · How much energy per possible arrival is really needed to read the sign?
+
+30 December 2026 UTC · [Source 24a094a](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/24a094aba501ed0dad151aea808c56d2776fd0cd) · [Frozen comparison f07ff02](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f07ff02a81a442b5ebef078c13c8b2d0b6cec70e) · [Closest result and search log](onepacket-protocol.md) · [Finding, derivation and test](onepacket.md) · [Data](onepacket-data.csv) · [Solver](onepacket.py) · [Plot](onepacket_plot.py)
+
+[Proof](onepacket-proof.md), [checks](onepacket-check.md), [trial](onepacket-test.csv). Next read a distributed sum.
+
+Run onepacket.py and onepacket_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 48A · Can a single long wave read a sum spread across many different times?
+
+30 December 2026 UTC · [Source 50f61a2](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/50f61a20527e07171bda0be5987cc388e4efb7b3) · [Frozen comparison debe1d2](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/debe1d2d8cc96efb2db3a6b5ef65c85903a007f1) · [Closest result and search log](sumwave-protocol.md) · [Finding, derivation and test](sumwave.md) · [Data](sumwave-data.csv) · [Solver](sumwave.py) · [Plot](sumwave_plot.py)
+
+[Proof](sumwave-proof.md), [checks](sumwave-check.md), [trial](sumwave-test.csv). Next check coherence of the unrecorded times.
+
+Run sumwave.py and sumwave_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 48B · Does recording just a sum preserve interference between equal totals?
+
+30 December 2026 UTC · [Source 9ea0ea2](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9ea0ea2a8cbd07a04884b52175e53ce2146d9999) · [Frozen comparison 371fdbd](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/371fdbd05bbdfbc6c02b9e23ee103b110d573ab6) · [Closest result and search log](quietsum-protocol.md) · [Finding, derivation and test](quietsum.md) · [Data](quietsum-data.csv) · [Solver](quietsum.py) · [Plot](quietsum_plot.py)
+
+[Proof](quietsum-proof.md), [checks](quietsum-check.md), [trial](quietsum-test.csv). Next test the full instrument.
+
+Run quietsum.py and quietsum_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 48C · Can the same meter preserve an arbitrary superposition inside each total?
+
+30 December 2026 UTC · [Source 1dfc954](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1dfc95441aa9a91715f878d4b4bef0a51418e73f) · [Frozen comparison 4f3e7ee](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4f3e7eec681bb04e4b3180635ef425331076ebe4) · [Closest result and search log](sumchannel-protocol.md) · [Finding, derivation and test](sumchannel.md) · [Data](sumchannel-data.csv) · [Solver](sumchannel.py) · [Plot](sumchannel_plot.py)
+
+[Proof](sumchannel-proof.md), [checks](sumchannel-check.md), [decision](sumchannel-test.csv). Next compare one reused oscillator.
+
+Run sumchannel.py and sumchannel_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 48D · Does keeping the sum in one oscillator remove the cost of erasing time?
+
+30 December 2026 UTC · [Source f9f21bc](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f9f21bc7ae29788207783ce2eba2c6a183b933aa) · [Frozen comparison 2e693a8](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/2e693a8a118d6e1de8f63ab073fd4770f4b71c19) · [Closest result and search log](sumloop-protocol.md) · [Finding, derivation and test](sumloop.md) · [Data](sumloop-data.csv) · [Solver](sumloop.py) · [Plot](sumloop_plot.py)
+
+[Proof](sumloop-proof.md), [checks](sumloop-check.md), [trial](sumloop-test.csv). Next turn one kick by a quarter cycle.
+
+Run sumloop.py and sumloop_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 48E · Can one erase histories in both quadratures when the lost field has just one mode?
+
+30 December 2026 UTC · [Source 7a35764](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/7a35764f81e01249865c4198771c2741edcae7bf) · [Frozen comparison 9c91b0a](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9c91b0a72eb45b25c2f38c092701822e2a52bb47) · [Closest result and search log](turnerase-protocol.md) · [Finding, derivation and test](turnerase.md) · [Data](turnerase-data.csv) · [Solver](turnerase.py) · [Plot](turnerase_plot.py)
+
+[Proof](turnerase-proof.md), [checks](turnerase-check.md), [decision](turnerase-test.csv). Next permit a coherent message.
+
+Run turnerase.py and turnerase_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 48F · How large a coherent memory is needed to erase three histories?
+
+30 December 2026 UTC · [Source 7593e4b](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/7593e4b9b255c7cf0e9dadb12cce1d3d59b19c88) · [Frozen comparison 3936cb6](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3936cb60bf5e025c83bab308e3c55d33aa7b5452) · [Closest result and search log](turnmemory-protocol.md) · [Finding, derivation and test](turnmemory.md) · [Data](turnmemory-data.csv) · [Solver](turnmemory.py) · [Plot](turnmemory_plot.py)
+
+[Proof](turnmemory-proof.md), [checks](turnmemory-check.md), [trial](turnmemory-test.csv). Next replace external kicks by exchange with a finite store.
+
+Run turnmemory.py and turnmemory_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 48G · Does the area rule survive when a finite optical store supplies the kicks?
+
+30 December 2026 UTC · [Source f7cfa8a](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f7cfa8aab127766ed4d85ce050f4940288fa5cba) · [Frozen comparison 3217e5c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3217e5c623bf28beaca456b547796ba209ba40a8) · [Closest result and search log](finitering-protocol.md) · [Finding, derivation and test](finitering.md) · [Data](finitering-data.csv) · [Solver](finitering.py) · [Plot](finitering_plot.py)
+
+[Proof](finitering-proof.md), [checks](finitering-check.md), [trial](finitering-test.csv). Next constrain the population imbalance.
+
+Run finitering.py and finitering_plot.py per [Replay](#replay). Three tables and a figure reproduced byte for byte.
+
+## 48H · Does a specified energy split determine which coherent message can repair the three histories?
+
+30 December 2026 UTC · [Source 15e8daf](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/15e8dafc331c96d6a4c5e111faba7edca3aeed21) · [Frozen comparison b476aea](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b476aeae68d2472a68cef3e30d5586d194ff8186) · [Closest result and search log](latitude-protocol.md) · [Finding, derivation and test](latitude.md) · [Data](latitude-data.csv) · [Solver](latitude.py) · [Plot](latitude_plot.py)
+
+[Proof](latitude-proof.md), [checks](latitude-check.md), [test](latitude-test.csv). Next probe the actual transfer.
+
+Run latitude.py and latitude_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 48I · Can the order phase predict a definite transfer of energy between the two modes?
+
+30 December 2026 UTC · [Source 3b9161b](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3b9161be572fdac8ff1b86a084eb89597dfd7776) · [Frozen comparison c1d3d90](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c1d3d909b6a01d9775ddeb865829e4b2b5bea625) · [Closest result and search log](twopay-protocol.md) · [Finding, derivation and test](twopay.md) · [Data](twopay-data.csv) · [Solver](twopay.py) · [Plot](twopay_plot.py)
+
+[Proof](twopay-proof.md), [checks](twopay-check.md), [decision](twopay-test.csv). Next optimize exact single-transfer probability.
+
+Run twopay.py and twopay_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 48J · Can a different initial split make exactly one transfer nearly certain?
+
+30 December 2026 UTC · [Source d9ebe16](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d9ebe16b260d0dad10032b9e9bb8391e81cd4f5f) · [Frozen comparison d2c3ba9](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d2c3ba93f89d71227e6cc579ed18ae0b595af667) · [Closest result and search log](onemove-protocol.md) · [Finding, derivation and test](onemove.md) · [Data](onemove-data.csv) · [Solver](onemove.py) · [Plot](onemove_plot.py)
+
+[Proof](onemove-proof.md), [checks](onemove-check.md), [decision](onemove-test.csv). Next allow multimode collection.
+
+Run onemove.py and onemove_plot.py per [Replay](#replay). Five tables and a figure reproduced byte for byte.
+
+## 48K · Can many optical modes make one unit certain without preparing it upstream?
+
+30 December 2026 UTC · [Source fb280ff](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/fb280ff1924cb9b781432b7a41dc5af780a769f2) · [Frozen comparison b3cfe1b](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b3cfe1b898398b9db3092b6082f1b440ee219fb5) · [Closest result and search log](collectone-protocol.md) · [Finding, derivation and test](collectone.md) · [Data](collectone-data.csv) · [Solver](collectone.py) · [Plot](collectone_plot.py)
+
+[Proof](collectone-proof.md), [checks](collectone-check.md), [test](collectone-test.csv). Next rotate the phase of the delayed copy.
+
+Run collectone.py and collectone_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 48L · Can changing a delay phase expose every hidden second photon at one output?
+
+30 December 2026 UTC · [Source bc50097](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/bc50097d510e9b4bdea2ff867f14ee05eb5c9142) · [Frozen comparison d226ab1](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d226ab193480c40586251a4045ff8627309f5c64) · [Closest result and search log](pairalarm-protocol.md) · [Finding, derivation and test](pairalarm.md) · [Data](pairalarm-data.csv) · [Solver](pairalarm.py) · [Plot](pairalarm_plot.py)
+
+[Proof](pairalarm-proof.md), [checks](pairalarm-check.md), [decision](pairalarm-test.csv). Next test higher counts.
+
+Run pairalarm.py and pairalarm_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.
+
+## 48M · Does the three-phase mechanism extend to more than two hidden arrivals?
+
+30 December 2026 UTC · [Source b775807](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b775807f35b72a013eb8389dfb34fc3603726a06) · [Frozen comparison f82ed11](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f82ed11df3f61c22275adec61a406d2d36d95245) · [Closest result and search log](manyalarm-protocol.md) · [Finding, derivation and test](manyalarm.md) · [Data](manyalarm-data.csv) · [Solver](manyalarm.py) · [Plot](manyalarm_plot.py)
+
+[Proof](manyalarm-proof.md), [checks](manyalarm-check.md), [trial](manyalarm-test.csv). Next let the phase vary by time slot.
+
+Run manyalarm.py and manyalarm_plot.py per [Replay](#replay). Four tables and a figure reproduced byte for byte.

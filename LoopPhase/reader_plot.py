@@ -1,0 +1,36 @@
+"""29Z. Equal process matrices, different accessible information."""
+import matplotlib.pyplot as plt
+import numpy as np
+from common import ROOT,read,style,blue,green,orange,gray,ink
+style(plt)
+data=[row for row in read("reader-data") if row["N"]=="3" and row["coherent"]=="1"]
+fig,(a,b)=plt.subplots(1,2,figsize=(11.8,5.17),gridspec_kw={"width_ratios":[.94,1.16]})
+fig.subplots_adjust(left=.078,right=.965,bottom=.214,wspace=.34,top=.681)
+fig.text(.032,.92,"One returned wave, two different memories",weight="bold",fontsize=17)
+fig.text(.032,.839,"A surface with three energy gaps can carry two shifted copies of the reference. Changing the balance leaves the returned wave unchanged.",color=gray,fontsize=10.6)
+a.set_title("Two possible preparations",loc="left",weight="bold",fontsize=12,pad=12)
+x=np.arange(4)
+a.bar(x-.178,[50,0,50,0],color=blue,width=.33,label="One sequence")
+a.bar(x+.178,[25]*4,color=green,width=.33,label="Equal coherent copies")
+a.set_xticks(range(4))
+a.set_xlabel("Apparatus energy in gap units",labelpad=7)
+a.set_ylabel("Initial probability (%)")
+a.set_ylim(0,67)
+a.legend(frameon=False,loc="upper center",bbox_to_anchor=(.5,1.074),ncol=2,fontsize=9.4,
+         handlelength=1.,columnspacing=1.4)
+a.grid(axis="y",alpha=.12)
+b.set_title("How often can the reader be right?",loc="left",weight="bold",fontsize=12,pad=12)
+t=np.linspace(0,1,601)
+b.plot(t,50+100*5*np.sqrt(5*t*(1-t))/18,color=green,lw=2)
+b.scatter([float(r["t"]) for r in data],[100*float(r["guess"]) for r in data],color=green,s=14,zorder=3)
+b.axhline(50,color=blue,ls="--",lw=1.5)
+b.axhline(100*float(data[0]["unrestricted"]),color=gray,ls=":",lw=1.8)
+b.text(.5,95.6,"With unrestricted phase access",ha="center",color=gray,fontsize=10)
+b.text(.5,83.4,"81.06% without an outside clock",ha="center",color=green,weight="bold",fontsize=10)
+b.text(.5,52.6,"50% after randomizing the relative phase",ha="center",color=blue,fontsize=9.8)
+b.set_xlabel("Fraction in the even sequence",labelpad=7)
+b.set_ylabel("Best guess accuracy (%)")
+b.set_ylim(46,101)
+b.set_xlim(-.02,1.02)
+fig.text(.032,.031,"Every setting returns the correct time sign on 97.22% of sign tests and swaps the two frequencies on 27.78% of frequency tests.",fontsize=10,color=gray)
+fig.savefig(ROOT/"reader.png",dpi=180)

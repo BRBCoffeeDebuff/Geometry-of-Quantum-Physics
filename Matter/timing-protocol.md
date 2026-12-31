@@ -1,0 +1,97 @@
+# 25F · Which coincidence rule preserves the sign?
+
+28 December 2026 UTC · Input c88e1b21a4dda891d50f2df64cc6b99ae739e632 · [Exchange comparison](exchange.md)
+
+**Smallest claim.** With one independent photon per input, a balanced lossless mixer and a parallel-versus-orthogonally-labeled comparison, a hard coincidence cutoff on detection-time difference can give an excess even for product inputs. Seek the sharp upper bound on that excess per launched pair. Determine which nonnegative weights prevent reversal, how jitter affects the conclusion and what a pair of real threshold detectors could report.
+
+## Screen before derivation and computation
+
+* [Legero et al., Appl. Phys. B, Fig. 2 and Eq. 29](https://arxiv.org/pdf/quant-ph/0308024) predict structured joint timing and distinguish time resolution from an integrated dip. [Legero et al., PRL 93 (2004), Fig. 3](https://arxiv.org/pdf/quant-ph/0406096) observed the beat with triggered photons.
+* [Specht et al., Nat. Photonics (2009), Fig. 2b–c](https://arxiv.org/pdf/0905.4583) measured suppression and enhancement with phase-shaped photons, separating halves and omitting some times. The sign change under selection is established. Our question fixes a symmetric gate solely on the time difference, uses every launch in the denominator and varies the input to maximize the absolute excess.
+* [Cimini et al., PRA 104 (2021), Eq. 11](https://arxiv.org/pdf/2109.09368) derive separability inequalities for the scanned interferogram under an integrated coincidence model. [Scott et al., PRA 102 (2020), Eqs. 8–9](https://arxiv.org/pdf/2005.14696) distinguish using all outputs from only coincidences. [Walstra et al., Phys. Rev. Applied 26 (2026), Eq. 4 and Figs. 2–3](https://arxiv.org/pdf/2602.18156) treat finite windows for dispersive biphotons. Our claim is a worst case over independent product inputs.
+* [Li and Madiman, Combin. Probab. Comput., Thm. 3.1](https://arxiv.org/pdf/1601.03927) compare probabilities of close sums and differences by packing. We ask for a quadratic form with signed or complex weights of bounded total absolute mass. [Kolountzakis and Révész, manuscript, Eq. 29, Remarks 4–5](https://arxiv.org/pdf/math/0312218) give the Turán bound on the integral of a positive definite function supported in an interval. Maximal area of a triangular weight is prior mathematics.
+* [Bulmer et al., PRA 106 (2022), Eqs. 4,13 and App. C](https://arxiv.org/pdf/2202.04600) provide the Fock-input threshold generating function. [Gouzien et al., PRA 98 (2018), Eq. 4](https://arxiv.org/pdf/1807.00722) model jitter and first detection. Our coarse electronics model latches the first occupied successful slot, then jitters its time tag. [Grangier et al., EPL (1986), Fig. 2](https://doi.org/10.1209/0295-5075/1/4/004) gave a triggered one-input anticorrelation test, as recorded in [Note 16](../PhaseRouting/FollowUp/experiments.md). This two-input test concerns exchange, not splitting one photon into two counts.
+
+Backward and forward checks by title, physical observable, phase shaping, accidental coincidence, partial postselection, matrix kernels, sharp probability inequalities, interval graphs and signed integrals. Preprints, journal abstracts and web indexing were available unevenly. Priority of the residual bound is unverified.
+
+## Frozen tests
+
+1. Balanced instantaneous splitter with equal path lengths. Compare parallel and orthogonally labeled inputs with the same time profiles and detector response. Record the expectation of a weight $W(t_L-t_R)$ per trial, zero if either detector misses. Full weight 1, hard window $|\Delta|\le4.5$ ns and triangle $(1-|\Delta|/4.5\,\mathrm{ns})_+$. Use parallel minus labeled for all contrasts. The ideal quantum all-time contrast is nonpositive for product inputs, zero for orthogonal temporal profiles. Independent classical pulses with randomized relative phase give half the exchange contrast for normalized intensity products under matched unit energies. They require a separate photodetection law. Distinguishable noninteracting particles predict zero label contrast.
+2. Target hard-window maximum excess $1/12$ per ideal pair. Try four non-overlapping time modes at 0,3,6,9 ns with common probabilities $(1,2,2,1)/6$. The first photon has all positive real amplitudes. The second flips signs on slots 2 and 4. Also check equal signs and a one-slot shift with no overlap as simple controls. For the latter control use two different single occupied slots. Use independent continuous random sample locations and random real and complex signed vectors, seed 250006, 2048 trials. Check the proof's reduction to a short path and a deliberately failed gate with unequal detector offsets. Probabilities and positive-semidefinite checks have absolute tolerance $10^{-10}$.
+3. Pulsed source in the same modes, independently on each input, with 0, 1 or 2 photons of probabilities 0.02, 0.97, 0.01. All photons in a port share that port's wave. Threshold efficiencies 0.82 left and 0.78 right. Independent dark trigger probability 0.0001 per detector per active slot. Active slots only, dead time 30 ns, trials 100 ns apart and detector fully recovered at each trial. First triggering slot per detector recorded once, with independent random reported time error of −0.25, 0 or +0.25 ns of probabilities 0.1,0.8,0.1. Compare ideal, these settings, and separate controls with a 3 ns relative offset and tenfold multiphoton probability (take the additional probability from the single-photon component). Include hard and triangular rules separately. No subtraction of accidental events.
+4. Compare direct creation-operator expansion and independent permanent no-click probabilities at every joint time threshold. Test all nine input occupations and both polarizations. Keep the full marginal, joint and missed records. Demand normalization and agreement to $10^{-10}$. Retain deliberately broken cases. These are exact discrete models apart from floating point. Do not claim that the pulse spacing approximates an experimental continuous bandwidth without calibration.
+5. Prospective two-setting experiment, 60,000 independent trigger trials in each polarization condition. The two primary contrasts use the hard and triangle readings on the same records. Simultaneous 95% intervals on the four bounded means, maximum absolute bias 0.005 on each mean, independently verified. No other variant is a confirmatory test. Include unconditional singles and double rates as diagnostics. Reject the specified prediction only outside the calibrated intervals. A raw positive sign by itself is insufficient evidence of nonstandard exchange or entanglement.
+
+## Queries
+
+28 December 2026 UTC. Scholarly search m319, m342 and m363. Web otherwise. Includes unsuccessful queries.
+
+~~~text
+m303  site:arxiv.org Hong Ou Mandel interference coincidence time window anti bunching uncorrelated photons separable temporal states entanglement witness negative exchange integral time resolved quantum beat gate
+m304  site:arxiv.org Hong Ou Mandel temporal postselection "antibunching" narrow coincidence window frequency detuning quantum beat product photons negative visibility peak time resolved artificial entanglement
+m305  site:arxiv.org "Hong-Ou-Mandel" window "visibility" coincidence threshold timing postselection detector response two photon quantum beats distinguishable time bins entanglement witness
+m306  site:arxiv.org "Hong-Ou-Mandel" separable "peak" apparent "antibunching" temporal detection windows anti-coalescence witness Legero photon beats time delayed gating
+m307  site:arxiv.org time-resolved two-photon interference Bell coincidence time window flip sign quantum beat two independent photons polarization entanglement postselection Legero 2026
+m308  site:arxiv.org positive definite kernel time coincidence windows quantum optics "triangular" entanglement detection HOM dip swap witness time bin filtering correlated clicks
+m309  site:arxiv.org entanglement witness Hong-Ou-Mandel detection finite resolution response efficiency distinguishable limits coincidence time window positive partial transpose filtering anti-coalescence
+m310  site:arxiv.org swap witnesses partial transposition Hong Ou Mandel photon arm coincidence time difference gate local filters positive map postselect entanglement arbitrary mixed states
+m311  "coincidence window" "antibunching" Hong-Ou-Mandel beat independent photon interference finite time gates apparent bunching false positives separable
+m312  "Hong-Ou-Mandel" "triangular" coincidence window weight positive definite temporal gate two photons time difference quantum beats positive Fourier transform
+m313  "time window" "Hong-Ou-Mandel" interference peak width lower negative visibility coincidence window quantum beats gate reversal separable states
+m314  site:arxiv.org "HOM" "coincidence window" time resolved quantum light emission jitter imperfect photon detectors pulse integrated HOM visibility estimator reference normalization multiphoton contaminants 2025 2026
+m315  site:arxiv.org "Hong-Ou-Mandel" "detection window" temporal filtering time resolved visibility photon pairs distinguishability binning quantum interference beam splitter dark counts jitter afterpulsing dead time
+m316  site:arxiv.org Hong Ou Mandel independent photons exchange visibility negative interference separable anti coalescence time gating joint detection kernel Fourier difference positive semidefinite
+m317  site:arxiv.org delayed coincidence selection "time-bin" "Hong-Ou-Mandel" positive visibility envelope random windows conditional peak entanglement witness
+m318  site:arxiv.org Hong Ou Mandel entanglement witness beat note timing resolution post-selected time bins false witness efficient time tag photons exchange separability 2025 2026
+m319  quantum interference peak Hong Ou Mandel time gated delayed photons positive-definite time coincidence windows entanglement witnessing temporal postselection independent antisymmetric
+m320  site:arxiv.org Turan extremal problem positive definite functions interval triangle integral maximum compact support equality Boas Kolountzakis Revesz
+m321  site:arxiv.org positive definite kernel rectangular gate triangle function Turan interval compactly supported spectral Bartlett taper variance triangular apodization positive semidefinite
+m322  site:arxiv.org "coincidence" "triangular" time window postselection loophole Bell paired detection bin jitter photons edges counter efficiency time tags time bins random origin
+m323  site:arxiv.org coincidence timing postselection shaped entanglement witness "Hong-Ou-Mandel" artificial enhancement detection errors irrelevant peak spectral entanglement positive kernel
+m324  "dispersive Hong-Ou-Mandel interference" finite coincidence windows quantum peak Walstra 2026 postselection distinguishable product inputs
+m325  site:arxiv.org "coincidence" "apparent" negative visibility HOM peak temporal postselection anti-bunching unentangled photons Legero detuned positive joint detection excess distinguishable
+m326  site:arxiv.org Hong Ou Mandel "peak" temporal filtering incoherent photons accidental postselection antibunching separable states witness two photon exchange spectral phase temporal phase shift anti-coalescence separable inputs timed bins
+m327  site:arxiv.org Hong Ou Mandel interference "entanglement witness" antisymmetric wavefunction "coincidence" frequency detection filtered masking joint intensity two-photon switch separable upper bound general POVM
+m328  "quantum beat" "coincidence window" two-photon interference "HOM" peak negative visibility false coincidence filtered time gating 2025 2026
+m329  "Hong-Ou-Mandel" "anti-coalescence" "time" temporal bins detector gate linearly separable photonic wavepackets product photon singles filtered coincidence witness entanglement false positive
+m330  site:arxiv.org HOM visibility coincidence window "peak" "separable" biphoton "positive" entangled separability opposite jitter phase matching integral spectral filter
+m331  site:arxiv.org two-photon entanglement witness postselection coincidence gates linear optics filtering joint positive definite kernel coherent photons exchange delay swap witness nonlocal filtering projection entanglement
+m332  site:arxiv.org "Hong-Ou-Mandel" "triangular" temporal resolution coincidence positive-definite kernel multiphoton anti-bunching detection response jitter nonlocal timing gates integral
+m333  site:arxiv.org electronic jitter detector response convolution HOM interference anti-dip photon visibility sinc rectangular gate probability Kiraz photons timing Legero postselection coincidence window jitter
+m334  site:arxiv.org timing detectors "first click" "Hong-Ou-Mandel" dark counts source impurity time recovery threshold coincidence multiphoton source inefficiency detectors pulsed quantum optics single photon tomography
+m335  site:arxiv.org no click probability input Fock permanents generating functions counting statistics threshold detectors click optical networks boson sampling binned output probabilities lossy interferometer vacuum projections
+m336  site:arxiv.org permanent generating function subset photon counting indistinguishable multiport linear optical networks binning boson sampling photon numbers probability no clicks threshold detector distinguishability
+m337  site:arxiv.org time-dependent detector jitter POVM single photon threshold beamsplitter coincidence detection response time dark counts multiphoton noise first clicks
+m338  site:arxiv.org time resolved photons threshold detection Hong Ou Mandel raw visibility pulsed single photons dark counts multiphoton coherent no click ratio jitter coincidence efficient visibility analytic
+m339  site:arxiv.org "positive definite" time bin coincidence detector selection kernel pulse entanglement witness swap HOM positive-semidefinite visibility coincidence window Bell test time slot
+m340  site:arxiv.org triangular positive-definite overlap Turan extremal "interval" kernel time weighting coincidence detection peak photon Bartlett window spectral estimation negative side lobes
+m341  site:arxiv.org Hong Ou Mandel false positive entanglement witness postselection biased coincidences antisymmetric spectrum photons positive maps gate local filter joint probability peak visibility >0
+m342  time resolved Hong Ou Mandel interference negative visibility incoherent coincidence time window rectangular gate Fourier positivity entanglement separable inputs product states
+m343  site:arxiv.org HOM postselection entanglement false positive partial distinguishability visibility "Walstra" timing quantum interference two photon quantum beats Legero 2026 density matrix
+m344  site:arxiv.org Hong Ou Mandel dip time-bin encoding "quantum beat" frequency mismatch post selection temporal modes phase pulses detectors time resolved shape programmable spectral phase sign shape temporal modes
+m345  site:arxiv.org Hong Ou Mandel visibility negative "peak" opposite photons distinguishable coincidence unentangled condition temporal filtering product states window separability proof Wigner
+m346  site:arxiv.org single photon anticorrelation experiments Grangier heralded pulsed single photon beamsplitter multiphoton emission dark counts detection to compare HOM time window visibility independent photons
+m347  site:arxiv.org "Turán" extremal problem interval group positive definite maximal normalized integral Fejer block positive semidefinite sinc autocorrelation
+m348  single photon "phase" "shaping" interference time-resolved shape anti-coalescence photon phase jumps Legero Kuhn Hong Ou Mandel Modelling intrinsically deterministic interactions photon shape optical phases symmetry experiments
+m348  site:arxiv.org photon phase shaping "Hong-Ou-Mandel" phase flips wavepacket partial interference spatial temporal mode parity time bins phase modulation biphoton peak entanglement Dayan
+m349  sharp lower bound quadratic form indicator distance interval signed measure mass total variation negative energy -1/6 positive definite integral Fourier kernel extremal signed distance probability
+m350  "unit interval graph" quadratic form min "l1" adjacency plus identity signed measure lower bound maximum copositive negative probability kernel total variation
+m351  site:arxiv.org Motzkin Straus signed measures interval graphs sharp lower bound difference probabilities P(|X-Y|≤1) kernel positive negative parts two distributions self pair distances
+m352  site:arxiv.org sharp probability inequalities concentration independent difference autocorrelation small balls P(X+Y) comparison probability sums differences close independent Karasev Madiman Li constant
+m353  "distance" "probability" "sharp" P(|X-Y|<1) symmetric comparison cross measure math negative kernel Kolmogorov Motzkin-Straus sum differences Sidorenko
+m354  "interval graph" minimize quadratic form adjacent weights signed "Motzkin" copositive signed graph largest negative eigenvalue L1 weights extremum
+m355  site:arxiv.org signed Motzkin-Straus theorem negative quadratic form signed graphs unit interval graphs maximum eigenvalue p-spectral radius p=1 clique zeros
+m356  site:arxiv.org "Turan" signed measure optimal energy rectangle kernel distances pairs boxcar energy minimum L1 norm sharp negative autocorrelation kernel uniform interval SDP
+m357  site:arxiv.org Ramsey geometry maximizing probability difference iid two distributions sharp bounds unit distance interval probability small ball Katona sum difference extremal
+m358  site:arxiv.org "Hong-Ou-Mandel" maximum "peak" unentangled photons coincidence time window upper bound anti-coalescence separable product photon manipulation temporal filters exchange negative visibility
+m359  site:arxiv.org Grothendieck norm 1 negative minimum integral kernel indicator |x-y|<1 signed vector quadratic form optimal boxcar function integral autocorrelation
+m360  site:arxiv.org probability sum difference "1/6" maximal gap P(|X+Y|≤1)-P(|X-Y|≤1) probability small ball independent real random variables extreme 1/3
+m361  "probability" difference "P(|X+Y|" 1/3 1/6 maximum gap inequality close random variables concentration probability sum difference sharp additive bound Sidorenko Siegmund Schultze
+m362  site:arxiv.org graph cubic sum quadratic form on simplex path graph largest negative min x squared minus 2 adjacent x_i x_j sharp restricted l1 Cliques Pn matrix
+m363  sharp negative quadratic form signed measure indicator kernel unit interval difference probabilities Hong Ou Mandel coincidence window mathematical physics optimal separation bound
+m364  site:arxiv.org autocorrelation integral extremal lower bound triangle box convolution signed L1 kernel min average real part negative positive definite functions Turan
+m365  "small ball" probability "difference" "sum" additive inequalities maximum difference P(X+Y) P(X-Y) sharp constant real iid sums Siegmund Schultze
+m366  site:arxiv.org extreme indefinite kernels maximum mean discrepancy uniform boxcar kernel negative energy bounded random variables equal versus different laws x y support
+m367  "rectangular" "Hong–Ou–Mandel" interference "coincidence window" visibility negative independent entanglement witness false anti-bunching contribution maximum contrast frequency detuning phase
+m368  site:arxiv.org "anti-coalescence" photon "temporal" time filter coincidence anti-dip peak entanglement witness arbitrary window sharp measurement bound
+~~~

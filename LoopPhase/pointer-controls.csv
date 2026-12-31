@@ -1,0 +1,3 @@
+test,ideal,observed,defect,rate
+read twice,0.75,0.5,prior flag can become blank,0.06698729810778
+rotated reader,0.7476450724155,0.7476450724155,reports on initial blank,0.580025658386

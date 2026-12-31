@@ -1,0 +1,4 @@
+paths,candidate_assignments,after_pair_test,after_triangle_test,rejected
+3,16,4,4,12
+4,4096,64,32,4064
+5,16777216,4096,512,16776704

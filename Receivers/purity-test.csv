@@ -1,0 +1,2 @@
+K,trials,p1,pair_pass,random_purity,expected_delta,aligned_pass,random_pass,aligned_coinc,random_coinc,empirical,false_alarm,miss
+16,16384,0.5350283390789,0.2862553236175,0.029892205262,0.1124679008943,4700,4600,0,1797,0.1096801757812,3.571284964164e-05,1.986269861748e-43

@@ -1,0 +1,4 @@
+case,s,k,benchmark,score
+envelope_only,0.75,6,1.297313696903,1.305800005816
+setting_leak,0.75,2.4,1.393346104538,2
+ordinary_photon,different_input,2.4,,1.6

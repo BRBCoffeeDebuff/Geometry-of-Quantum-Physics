@@ -1,0 +1,54 @@
+# 29N · What changes when two observers get a record?
+
+28 December 2026 UTC · [Source e7a4ff2](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e7a4ff2b43aae6c7d65e6f4b233ea8f420beb504) · [Single-observer result](arrival-proof.md)
+
+**Question.** Two separated observers each try to name a uniformly chosen arrival. Can both attain the limit imposed by neighboring interference? Compare a shared noisy answer to two readings independent conditional on the arrival. Measure agreement, individual accuracy and a fringe score on different preparations of the same apparatus. Allow nonuniform errors. Seek a sharp upper bound that uses observed disagreement as well as contrast. Avoid assuming the actual time of selection.
+
+## Precedents
+
+* [Uffink and Hilgevoord, Physica B 1988](https://arxiv.org/abs/quant-ph/9904003), Eqs. (4), (7)–(8) and following compatibility discussion, already bound interference by overlap of square roots of probabilities. [Fuchs and Caves, Open Systems & Information Dynamics 1995](https://arxiv.org/abs/quant-ph/9604001), Eq. (6), give the optimized relation to fidelity. Apply these ideas to a joint report and the unconditional four-phase readout from [29M](arrival.md).
+* [Zwolak, Riedel and Zurek, PRL 2014](https://doi.org/10.1103/PhysRevLett.112.140406), [Eqs. (6)–(8) and assumptions preceding (6)](https://arxiv.org/abs/1312.5373), treat independent environmental components and discrimination errors in redundancy estimates. [Le and Olaya-Castro, PRL 2019](https://doi.org/10.1103/PhysRevLett.122.010403), [Eqs. (8)–(9)](https://arxiv.org/abs/1803.08936), specify perfect distinguishability and strong independence. [Feller et al., PRL 2021](https://doi.org/10.1103/PhysRevLett.126.188901), [counterexample and corrected theorem (b′)](https://arxiv.org/abs/2101.09186), show why three or more fragments require attention beyond pairwise independence. We fix two reported distributions. Statistical independence of the reports is weaker than factorization of the two quantum states.
+* [Ozawa, Sci. Rep. 2024](https://doi.org/10.1038/s41598-024-65927-z), [Theorem 1 and Methods Example 2](https://arxiv.org/abs/1911.10893), already distinguishes agreement on a sharp observable from the failure for generalized measurements. [Tran et al., 2026 preprint](https://arxiv.org/abs/2610.07568), Fig. 1 and Sec. I, compare direct and apparatus-mediated information. Redundant recording and agreement are established subjects.
+* [29M and its sources](arrival-protocol.md) give the one-coordinate bound, symmetric records and the circle kernel. Search also covered two-site localization, multiple observers, measurement disturbance, trial shuffling, and later extensions of the redundancy conditions. The targeted question concerns imperfect classical records, joint guessing and disagreement at fixed local contrast. Open manuscripts, abstracts and indexed citations were used. No priority claim or exhaustive coverage.
+
+## Frozen comparison
+
+1. Use one fixed finite quantum channel with arbitrary hidden modes and an explicit vacuum. Inputs are either a secret uniform named slot or the four-phase neighboring probes of 29M. The two reporters have separate registers. They cannot see the analyzer, the slot or the preparation program. Include losses in the contrast and apply a predeclared completion rule for missing reports. Compare the ordinary quantum isometry and a conditional table of reports. Check which bounds are achievable physically. Include the possibility of a single hidden classical answer copied twice.
+2. Attempt sharpness for the arithmetic mean of correct guess rates at fixed disagreement. Use the clock energy matrix from 29M with one or two output positions weighted. Compare spectra, explicit readout probabilities and an independent optimization. Probe sizes 2, 3, 4, 8, 16 and 32, asymmetric and missing records, extreme contrasts, graph symmetries, zero and complete disagreement. Algebra tolerance $10^{-8}$. Check whether the homogeneous product formula survives nonuniform errors. State precisely what remains unproved.
+3. Match all single-observer reports and the entire returned wave channel between the arms if possible. Use n = 8 and the optimal 29M pointer at 1% single-marker error. For the primary contrast compare independent reports with 20% replacement by the same shared noisy report using an unobserved extra register if necessary. Compare agreement within a trial to agreement across two independent repeats of the same slot. Use a fair random choice of which to score, one-sided size .01, power .95, combined bias .002 per tested probability. Predeclare same-slot repeat blocks and keep every attempted block. Challenge with a biased prior, shared drift and independent missing data. Other comparisons are diagnostics.
+4. Separate copying an answer, two fresh measurements, and redundant access to a phase. Distinguish a classical table compatible with observations from proof that it existed at a definite earlier time.
+
+## Search ledger
+
+~~~text
+m4730  quantum Darwinism redundant records shared classical label conditional independence environment spectrum broadcast structure Le Olaya Castro objectivity strong independence
+m4731  quantum Darwinism quantum Chernoff rate product environment conditional states decoherence factor multiple independent observers distinguishability discord Zurek Zwolak
+m4732  wave particle duality multiple observers which path information distinct detectors redundant records visibility quantum Darwinism two path Englert guessing probabilities
+m4733  multipath interference which path measurement sequential observers independent uncorrelated path detectors coherence multiply distinguishability error entropy environment conditional distinguishability
+m4734  trade-off visibility and distributed which way information environment sectors distinguishability independent detectors noisy copying macrofractions quantum Darwinism
+m4735  agreement probability for separated observers minimum error state discrimination binary noisy measurements maximum disagreement fidelity environment repeated measurement pointer records joint observers objectivity
+m4736  redundant record origins classical correlations copies vs independent conditional mutual information Strong Quantum Darwinism equivalent spectrum broadcast comment 2020 strong independence joint
+m4737  entanglement branching measurements redundant record quantum Darwinism experiment photonic environment fragments observers decoherence irreversibility quantum eraser 2025 2026
+m4738  tight bounds multipath wave particle duality guessing path probability Hellinger distance adjacent cyclic markers distinguishability independent environments many observers
+m4739  classical channel and environment recorded outcomes equality quantum Darwinism two observers agreement Ozawa intersubjectivity unsharp observables noisy measurements 2026
+m4740  quantum Darwinism objectivity agreement correlations conditional independence records without redundant environments distinguishability trace distance 2026 2025 non-identically distributed
+m4741  path guessing probability Helstrom measurement equality which path information coherence attenuation multiple copies paths discrimination quantum information disturbance duality
+m4742  disturbance lower bound interference visibility which path measurement conditional pointer probabilities classical fidelity Bahattacharyya coefficient greater than visibility Englert Uffink generalized measurements interferometers multi path
+m4743  which way information two detectors visibility product fidelity equality saturation trail asymmetry rough estimates multiplicative visibility path information multiple independent observers
+m4744  quantum Darwinism correlations independent noisy readouts two observers error correction bounds agreement what can classical record claim visibility coherence environments photonic experiment
+m4745  quantum multiple observers agreement intersubjectivity unsharp joint measurability Ozawa identical measurements joint probability noisy disagreement 2025 2026
+m4746  state verification sharp first eigenvalue stability Cauchy Schwarz discrete interpolation sharpened inequality Gram kernel reproducibility rank one measurement path guessing equality probability phase cost
+m4747  simultaneous optimal discrimination nonorthogonal pure states mutual agreement many independent observers guessing beauty information no communication minimum error product POVM
+m4748  quantum theory broadcasting noisy measurement identical pointer result mutually unbiased non sharp repeatability copying quantum darwinism distinguishability probability conditional product broadcast structure
+m4749  saturation ambiguity duality relations guessing probability wave particle for multipath symmetric detectors Bagan 2018 equality cases
+m4750  path information quantitative wave particle duality multi observer agreement disagreement guessing probability quantum memory uncertainty tradeoff interference visibility markers measurement outcomes Bhattacharyya
+m4751  interference visibility and path predictability classical fidelity of which way detector outcomes Kraus measurement tradeoff mean interference contrast Wootters Kraus probability representation
+m4752  tight error disturbance relations sequential generalized measurement joint measurement optimal guessing statistics minimization disturbance square root instrument Lueders nondemolition which way probabilities
+m4753  cycle graph two point interaction discrete Schroedinger two impurities positive eigenvector separation largest eigenvalue bound two sites delta Kronig Penney discrete ring
+m4754  discrete Sobolev interpolation lattice sharp inequality two point restriction finite graph best constant cycle adjacent centered two values positive kernel Green function
+m4755  multipath duality decoherence function distinguishability tight joint probability guessing simultaneous observers partial functionals eigenvalue discrimination error trade-off agreement quantum Darwinism 2026
+m4756  two observers which way duality redundancy conditional correct guessing probabilities Hilbert space classical fidelity statistics noiseless copying pointer errors agreement distance
+m4757  two independent detectors which way fringe visibility equality maximum overlap product Bhattacharyya coefficients joint experimental setup optimal path discrimination 2026
+m4758  conditional independence same trial shuffled trial exact paired test permutation agreement subtract chance Cohen kappa randomized independent product conditional overlap repeated measurement observer agreement swapped trial
+m4759  two point localization eigenvalues matrix Birman Schwinger rank two perturbation tight binding Green function graph impurity lattice two delta interaction
+~~~

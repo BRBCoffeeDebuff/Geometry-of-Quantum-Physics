@@ -1,0 +1,5 @@
+model,label_error,visibility,source_return,trace_distance
+ideal,0,1,1,0
+phase,0,1,0,1
+stored,0,0,0.125,0.875
+wrong,1,1,1,1

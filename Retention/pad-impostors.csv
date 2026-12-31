@@ -1,0 +1,4 @@
+model,paid,hidden,work,equal_weight
+pad,0.9405,0.0095,0,1
+chamber,0,0.95,0,1
+battery,0.9405,0.95,0.9405,1

@@ -1,0 +1,2 @@
+photons,blanks,photon_bias,blank_bias,min_hit,max_joint,max_blank,size,miss_at_alternative
+100000,2000000,0.001,5e-06,24389,1029,160,0.04647195847708,0.004836515928057

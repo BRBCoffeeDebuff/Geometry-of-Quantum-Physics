@@ -1,0 +1,7 @@
+case,marked,bright,dark,nominal,apparent
+balanced,0.5,1,0,0.5,0
+incomplete_bright,0.5,0.2,0,0.1,0.4
+unbalanced_mixer,0.9,1,0,0.5,0.4
+setting_dependent_input,1,1,0,0.5,0.5
+local_battery,1,1,0,0.5,0.5
+single_path,1,0.5,0.5,1,-2.22044604925e-16

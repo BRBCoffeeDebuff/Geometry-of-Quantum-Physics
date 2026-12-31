@@ -1,0 +1,2 @@
+trials,null_diff,alternative,bias_per_arm,threshold,false_alarm,miss,n_for_001
+1024,0,0.5,0.02,0.25,4.886366794087e-20,2.443183397043e-20,173

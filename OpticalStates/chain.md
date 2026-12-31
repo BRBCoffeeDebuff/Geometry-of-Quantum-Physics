@@ -1,0 +1,691 @@
+# What the clock explains and what the detector adds
+
+[What must a meter remember about a light pulse?](what-a-meter-remembers.md) · [When can a wave give a definite answer?](when-a-wave-decides.md) · [What can light remember about a path?](what-light-records.md) · [Can a clock check that light deposited a whole unit?](what-a-clock-weighs.md) · [What can returning light tell us about the inside of a detector?](inside-the-meter.md) · [How much of a quantum state can a surface reveal?](from-silence.md) · [Where the geometry of a light pulse works and where it breaks](square-and-record.md) · [What can two counters learn from a wave?](local-light.md) · [Short guide through 48M](one-signal.md) · [Project index](../README.md) · [The distance picture](route.md) · [Proofs, data and code](README.md) · [Live research plan](../RESEARCH_PLAN.md)
+
+**We have a geometric comparison of light signals and a conditional reconstruction of optical quantum mechanics. We still lack a physical explanation of why one detector takes one fixed amount of action.** Follow one pulse from its wave shape to a pair of receivers.
+
+[Why a dark port can tell us more than a bright one](darkness-and-clicks.md) traces how cancellation constrains single counts, why coincidences need a second argument and what the boundary must explain.
+
+[Can the time light spends in a device explain where it comes out?](distance-and-delay.md) connects the shortest delays, the inverse squared distance rule and the failure of a surface to predict a click.
+
+[The clock and the cost of a classical record](clock-and-information.md) tests which links can follow from reversible dynamics and how the same calculation applies to two laboratories.
+
+[The argument for equally spaced readings](angles-and-amounts.md) starts with the displaced wave fraction and compares direct empty ports with full return after reversal.
+
+## What is the distance between two versions of the pulse?
+
+Put the two recordings on the same clock. Subtract them and integrate the signed difference. For a repeating signal with zero average, the resulting trace can live on a circle. Imagine it as the height of the rim of a sheet. Adjust the inside until the integral of squared slope is as small as possible.
+
+The rim determines the entire minimum. In the [calibrated convention](clock-proof.md) the cost counts the energy of the difference in each frequency band divided by its angular frequency. This is a squared distance between **histories**, in units of action. An equal-energy difference at twice the frequency costs half as much.
+
+This is the part of holography we can use directly here. Data on a boundary determine a field in an auxiliary interior once its equation is specified. It leaves open whether any real apparatus constructs that field. A [physical hologram](../WaveHistory/hologram.md) needs phase information. A [gravity argument](../WaveHistory/window-proof.md) needs further physical assumptions. The [shortest arrival rule](../TemporalPaths/minimum.md) fails even for ordinary interference. The calculation says nothing about a shorter physical route through time.
+
+We can also ask which comparisons would select this particular distance. [Independent comparisons, a balanced mixer and a symmetry of the disk](clock.md) select an exponential of minus the cost divided by a calibrated action. It is an extra hypothesis that this is the chance a real detector stays quiet. Ordinary quantum optics predicts that response for displaced coherent light with the appropriate efficiency.
+
+## Does the sheet describe a live receiver?
+
+[Joining two reflected pieces](seam.md) gives a positive comparison with a catch. It gets smaller when the pulse moves away from the join. The original distance stays the same. To recover the conventional phase from that real interaction we can [choose a frequency direction and impose a locality condition](turning.md). Real comparisons across a gap alone can miss a cost proportional to ordinary field energy.
+
+There is also a real-time way to get the whole distance. [Slide the cut along the pulse](cut.md) and the calculation becomes a collection of fading memories. The total is the same whether we add their squares or first combine them with suitable weights and square the result. The amount available by a deadline differs. [Turning the simultaneous readings](mixer.md) recovers part of the signed phase. More stages can help.
+
+**One short test explains the price.** Play a waveform that begins after noon, then in a separate run play its broadband quarter turn. Can a gain-free rotation of the first record agree with the second? Everything recorded on the second run before noon is missing from the first. Agreement at 99% of the full oriented comparison leaves at most $1-0.99^2=1.99\%$ of the squared norm there. This [timing limit](deadline.md) assumes a common causal receiver that preserves action. On stored waveforms the conventional two-component calculation can use future data. A known repeating tone is a different problem again.
+
+**A simpler alternative is to measure the signed area separately.** Imagine the two signals moving a pen horizontally and vertically. Keep its position from the start and add up the triangles it sweeps. This gives the full phase geometry directly. [Four separated sides of a square](gated.md) show why resetting the pen between moves loses the result. Keeping an origin forever can instead give huge partial readings even at fixed total action. A collection of fading memories with an explicit gain can give stable readings if it covers arbitrarily long times.
+
+## Does the least distance tell us whether the detector fires?
+
+Imagine stopping the clock at noon. The part of the wave we have already seen is fixed. Minimize the cost of two waves, one continuing that history and one starting at noon, with a reward for matching their phase. This [minimum](earliest.md) is the most action a receiver of the specified kind can report by noon. A [rotating memory](spiral.md) with just two visible readings attains it using the past alone. Two output numbers can hide a great deal of memory. [A finite collection of ordinary linear oscillators](poles.md) cannot meet the exact stability and area requirements with the specified readout. [A real test pulse](partner.md) can approach the minimum with a controlled finite ending.
+
+Now make a stronger guess. Suppose each additional unit of this early action multiplies the chance of a blank display by the same factor. [Four phases of one pulse](blank.md) disprove that guess for a fixed quantum detector at the chosen calibration. The two pairs of opposite signs should differ in their blank rates by at least 6.59 percentage points according to the guess. The quantum limit with the same vacuum check is 3.30 points. There are no measured data. The minimum can guide a wave comparison without being a detector probability.
+
+**What if we pick two pulse shapes?** A [more restricted detector rule](filters.md) can work. Turn the first template by a quarter cycle. Compare how much of it lines up with the second. At unit sensitivity every 2% of missing overlap costs at least 1% probability of a nonblank response on vacuum. A full pair describes one oscillator in its ground state. An incomplete pair sees noise. Faster oscillations can make the mismatch arbitrarily small even in a short time window.
+
+[Limiting the pulse energy](budget.md) closes that loophole. In the stretched clock coordinate, fast oscillations cost the least near the middle of the interval. This gives a design rule for wave comparisons. It presupposes the action unit and the detector's response to a match.
+
+## Can the detector really start at noon?
+
+[Finish a pulse just before noon](memory.md). By design the raw mean field thereafter is zero. A fresh detector sees the same local statistics as on vacuum. A detector already following the wave's history can still respond. The two-shape example predicts a 12.79 percentage point difference in blank rates. Testing this requires comparing a complete earlier pulse to vacuum and accounting for any field that leaks into the gate.
+
+The sheet picture helps quantify the missing information. Allow an edge weight only where the recorder was on. Its best match comes from minimizing the slope cost inside. Extend the recording into the past and repeat. The difference gives the squared error from forgetting. For a balanced shape with equal positive and negative area, a distant offset mostly cancels. This sharply reduces the memory needed for a signed wave comparison.
+
+**Does quantum measurement noise make the memory problem worse?** [One exact comparison](binary.md) says that with one shape, the answer depends on what we ask for. Allow the fresh receiver to change its vacuum rate. A noisy quadrature and a bounded rule for accepting a blank can then match the smallest worst-case probability error achievable with an exact description of the mean field on that interval. This does not give access to the mean field on any individual launch.
+
+**Keep the response to empty trials fixed.** A [random sign test](anchor.md) breaks the equality between a quantum detector and an exact field processor. A faint visible wave can reinforce a large hidden wave. Reversing both signs preserves this reinforcement, but the average response of any fixed quantum detector changes only quadratically in the faint amplitude near vacuum.
+
+**Fresh meters can share fluctuations.** In [two disjoint windows](windows.md) the smoothest interior extensions of the two weights have overlapping slopes. A sign reversal changes the probability of two blanks while keeping both individual rates fixed. An independent new preparation is an extra physical resource.
+
+**An independent clock can require a long memory.** Give every fractional phase advance per tick equal weight and the arrows cancel at all whole ticks. [Choosing the phase](ticks.md) can keep the filter entirely in the past. No finite start or exponentially accurate short-memory approximation works under the stated energy conditions.
+
+**Read one probe while the other listens.** The [signed area of the two boundary weights](meter.md) gives the disturbance one probe transmits to the other. Their interior slopes measure a different overlap. The independent clock kills both terms. A ground projection gives the desired bit, with energy supplied by the controls.
+
+**Keep the bit, change the outgoing wave.** Two [minimum-cost updates](payment.md) agree on every reporting probability and disagree on parity. A phase choice at a zero changes the chance of one excitation without changing the mean cost. No unique payment follows.
+
+**Drop the signal law.** If every signal leaves one matched excitation, [the signals alone overfill the tails](ceiling.md) of an unchanged vacuum histogram. At the reference rate even the best free response cannot reach 98%. The occupation cost of approaching the optimum diverges on the blank branch.
+
+**Test what the probe stores.** If the wave translates the pointer, comparing two possible pushes is equivalent to applying their difference. With the calibrated blank law, [one state](level.md) can hold at most 66.97% of signals. Four can hold 99.51%. Counting a light on the panel hides this distinction. A specially programmed nonlinear rotation reproduces the blank law with a single signal state. That alternative has to supply the stored action and the rotation.
+
+**Change the axis between pushes.** A [program of twelve rotations](pulses.md) closely imitates the Gaussian reading over a chosen range. At a larger input all twelve rotations complete a turn and the detector returns to ready. Even when no two turns repeat together, the total strength limits how fast the response can vary. The oscillator explains the same calibration more simply.
+
+**Let the detector choose when to stop.** [An atom in a cavity](stopping.md) can take one excitation from a nonempty pulse. An unchanged atom may have handed the energy back. Within a specified class of bounded linear interactions, letting some launches run arbitrarily long cannot produce an exact Gaussian blank probability through finite records. This leaves room for exact tests if the photon number has a known cutoff.
+
+**Use the same clock for every sum.** A [bounded range of phase settings](spacing.md) limits how many inputs can make the clock cancel. Perfect recognition of zero under repeated addition forces a common spacing. A pointer with finite variance but no hard bound on its range can evade this result. It does not fix how much energy a detector stores.
+
+**Inspect the rotating pointer.** A [phase that rises and falls](fold.md) gives exactly the same blank rates as a full ramp. Let the return take just one tenth of the ring. About 80% of trials deliver one positive momentum unit. The opposite motion hidden in the rest makes the mean exactly zero. A perfect endpoint shift by a discontinuous ramp would require infinite kinetic energy halfway through the imprint.
+
+**Let the rotor move.** A [weak traveling potential](moving.md) produces a forward transfer on 99.23% of one-unit inputs at the two-revolution setting. It returns to ready for 94.12% of two-unit inputs. The full calculation accounts for both torque and the work done by the drive.
+
+**When the ring moves.** [Three pushes](onehit.md) with the middle one shifted by a quarter cycle nearly cover one, two and three. Four is still missed. More pushes move the miss farther away at the cost of time. The light supplies the strength setting and keeps its energy.
+
+**An absorber.** In the [exchange calculation](debit.md), the energy of the ring grows quadratically and the energy available from light grows linearly. Only zero and one step balance. A long sequence can favor the first step with vanishing switch work. A [residual angle](debit-phase.md) in the surviving light distinguishes it from simple coherent subtraction.
+
+**Two optical arrows.** [A reference beam](fringe.md) turns phase into a measurable intensity difference. The area made by the arrows at two brightnesses is unchanged by a common delay. That gives a test of the ring calculation. Even a complete scan of mean waves can miss hidden matter records.
+
+**One step on each.** Two excitations can pay one step on [each of two rings](rings.md). Making the pair cost extra can suppress the second step. Counting only total motion instead lets opposite motions cancel. The same incident wave is consistent with all three.
+
+**An energy circle.** [Three intended marks](simplex.md) can share their energy with a fourth, even when each pair passes. The energy test has a minimum-distance interpretation. A different argument is needed to find how often the extra answer appears.
+
+**A physical cost.** [One neutral conductor](network.md) links all the terminals. Individual capacitors store the energy of each charge. A capacitor to ground stores the energy of the sum. Choosing equal capacitances maximizes the gap to unwanted integer marks. Continuously variable charges break that argument.
+
+**One step can also occur on a line.** A [repeated wave](unwrapped.md) can supply the same momentum change everywhere. For a fixed spread of starting momenta a weak rectangular pulse eventually misses almost every time. To keep the transfer efficient, the receiver wave has to spread over more and more periods. A set of rings with random offsets mimics every periodic reading.
+
+**Which starting momenta can one pulse reach?** A [boundary estimate](band.md) limits the average. A frequency scan makes more momenta respond, but the common pulse in the example cannot pass 26.54% on average at the given cost. With advance information the controller can tune the pulse on each launch and reach 99.93%.
+
+**A simple sweep works, at a price in time.** A [linear change of pitch](chirp.md) approaches the best possible average at fixed integrated squared strength. A receiver at either edge sees only half a passage. Extending the sweep slightly makes the limit uniform. No finite pulse reaches the ceiling exactly.
+
+**A transferred wave can lose its shape.** An [interference test](focus.md) recovers the phase after a sweep. A shift alone eventually fails to match the original coherent wave. Extra free evolution restores most of it. A small angle between opposite starting momenta detects an intermediate state invisible in the two-state prediction.
+
+**What if action flows continuously?** [The same energy graph](smooth.md) gives two matching conditions. The quantum exchange connects the ends of a chord. The classical receiver starts on the tangent. The program tuned for the chord can leave it nearly at rest. A different program takes it continuously from zero to one.
+
+**Brief bright launches can help, up to a point.** A [necessary energy](bright.md) for each classical hit limits how often a fluctuation can make a mark. A separate energy meter on randomly diverted launches tests this without an upper bound on the mean. The quantum response depends on the choice of receiver, too.
+
+**Change only the receiver.** With a quantum receiver [a laser passes the previous cut](poisson.md). The comparison against a continuous receiver by itself cannot certify the light. In ordinary quantum optics we can set a stronger cut if we trust the one- and two-photon responses. Where an exact one-count meter is available, its separate test needs much less data.
+
+**Let the receiver be unknown.** [Compare four rates](reference.md) using a laser and a blank. Even the best fixed receiver cannot make an ordinary mixture of laser pulses score above 8.12 points. One photon and the calculated sweep give 17.46. Keep a separate bright warning and scramble the phase.
+
+**Compare different pairs.** [Two readings chosen from six stations](pairs.md) can test whether one list of potential answers suffices, without a number monitor. A common list with no double clicks has at most one yes. For the predicted single-station rate, such lists would need at least 3.15% doubles. A photon gives zero in the model. A tag on either route can fake the effect.
+
+**Try to make the time boundary count.** [Wrap its integrated signal around a dial](turns.md). Its net turn is zero for all the original pulses. On a steady one-turn input, closed outputs matching both signed means cost at least 41.42% more energy. An interior constrained to the dial has a divergent cost. A shrinking hand removes that divergence by adding a radial degree of freedom.
+
+**Choose the ending late.** [A steady signal and a reversing one](prefix.md) may start the same. A causal device must give both the same early response. For a choice at three quarters, per-record closure and energy limit that response to 0.530 along the balanced direction. The ordinary reversing pulse calls for 0.750. A delay can resolve the conflict.
+
+**Allow occasional expensive outputs.** The [nearest whole-turn endpoint](finish.md) gives an energy bill for each early observation. A device allowed one energy unit on average can reproduce the ordinary early trace on at most 39.77% of launches. The result is sharp. This analogue uses a steady input and a prescribed circumference that ordinary optical pulses do not supply.
+
+**Return to the measured light.** [Set a last time](ending.md) for its signed waveform to balance. Redraw the clock to send that instant to infinity. The same harmonic surface gives the new lower limit on action. For a unit box the most economical ending in action has infinite ordinary energy at both edges.
+
+**Limit the available energy.** [Two levels](afford.md) are enough to get within 0.01757 action units of the best possible ending at energy 2.25. Starting the return strongly puts opposite pushes close together. Reversing their order, at the same energy, raises the action from 0.80489 to 0.97457.
+
+**How much must the surface remember?** [The ideal response at a fixed energy price](encode.md) determines the whole past even when its signed area already vanishes. Recovery is unstable. To approach the best cost on every allowed signal, a controller needs just two changing readings plus fixed templates. One continuous number fails the stated accuracy.
+
+**How much information has to cross the cut?** At a fixed energy price and tolerance, [five bits suffice and four fail](message.md). Eighteen pasts need different answers. A library of 32 returns covers the entire input class. This counts the message between two devices with fixed clocks, calibrated meters and power.
+
+**Can the controller actually read the input?** For one known shape of unknown signed strength, [ten coherent preparations fail and eleven suffice](pilot.md) at the specified mean cost, brightness and ideal phase access. If only the sign is missing, [the reference pulse matters](pilot-sign.md). We count the empty trials. This imports the quantum overlap and the measurement law.
+
+**Is the detector listening long enough?** [About 72% of the information remains](gatecost.md) if we observe the raw field only while the signal is present. Fifteen preparations are needed for the earlier task. Starting early can cut the count to twelve. A decision that can wait may benefit from a centered recording. The shortest wave consistent with the recording sets the information limit.
+
+**What does the measurement cost?** [An endpoint pointer](effort.md) sends energy back along the line even on a blank. A bank of correlated probes cannot improve its optimal precision per energy budget under this coupling. Adding a cost for the slope of the measuring weight to the sheet calculation gives the best shape.
+
+**A decision can need less precision.** [Score the reply itself](replycost.md) and a gentler pointer suffices. When light and meter are both charged, the cheapest count for a Gaussian reading is eighteen. A separate preparation rule put integers into the question.
+
+**Use the same curve twice.** [Optimize the light and the meter together](matched.md). The shape that maximizes the full action is never the best one to read within the time of the pulse. A single minimum on the sheet splits the energy between source and meter.
+
+**A precise amplitude reading can miss almost every photon.** [Keep the same pointer](recognize.md) and allow 100 false alarms per million blank trials. Even its best final measurement recognizes only about 1,218 of a million prepared photons. The outgoing line gains mean energy from this interaction.
+
+**A yes need not mean absorption.** [Count the light after the meter](remains.md). Even on yes trials the original mode holds at least one photon on average. The pointer sends a wave back into the line.
+
+**Can we leave the line empty?** [Two meters](twoaxis.md) can select a nearly empty field. For this pulse, correlations with light outside the gate forbid exact vacuum on any positive fraction of launches under a strictly local operation.
+
+**How often can the line be almost empty?** [A single angle](undo.md) determines how quickly the best success probability drops with the required accuracy for this measured pair. The operation attaining the leading rate can signal more often on blanks.
+
+**What is the signal worth?** [One area](alarms.md) predicts the minimum ratio of blank signals to photon signals in the limit of nearly perfect removal for a fixed pair. A revised inverse reaches it while retaining the leading rate.
+
+**What does the time window really limit?** [Change the two wave shapes](retune.md) inside a fixed gate. At high carrier the meter rarely signals on the given photon. The blank response falls even faster, and increasingly little light remains on the selected trials.
+
+**How frequently can we select an empty output?** [Weight the components by the noise they admit](budgetline.md). A single oscillator can approach the leading bound on every operation in the time window. At useful false alarm rates use the finite integrals, since their limiting formula converges slowly.
+
+**Can two linear probes perform the instruction?** [Combine the pushes coherently](drive.md). The entire rule is possible at reduced probability. The response to a particular photon can be larger if other levels may signal too.
+
+**[Retune the meter under a blank budget](adjust.md)** At one false signal per 10,000 the fixed smooth design reaches 7.41% joint success. Retuning gives 10.79% and changing the exponent gives 11.08%. The upper limit on a single push is 11.37%.
+
+**[How little energy can the meter add?](faint.md)** Energy per launch can tend to zero while the leading joint rate survives. The cost of all attempts divided by successes must diverge.
+
+**[A loop that favors photons over blanks](paircost.md)** Two real weights attain the weak limit of any number of these probes. An ordinary harmonic filling gives the leading blank rate after subtracting twice the loop area.
+
+**[The stock behind a push](reserve.md)** A unit displacement adds one quantum on average. Matching number histograms for every input through sixteen needs 3.27935 quanta ready on average. No fixed supply matches all inputs.
+
+**[The phase that survives a random push](anglecost.md)** On vacuum and one photon the unit push needs 1.368 quanta ready on average for counts alone and 1.552 to preserve the entire random-angle operation. Both use the same average gain of one.
+
+**[The accuracy needed to see the supply](accuracy.md)** To preserve the same limiting requirement on the controller, a tenfold reduction in mean photon gain requires a hundredfold reduction in the allowed probability error.
+
+**[When two steps join](tower.md)** A single extra clock can imitate two joined steps. The test works if we can exclude that clock independently.
+
+**[Waiting after the drive](wait.md)** A hidden clock can be excluded from the free evolution by design. Separate waits reveal two nearby intervals. A continuum can still imitate sharp lines.
+
+**[What remains after a long wait](persist.md)** With a bound on spectral density, doubling the time window divides the allowed four-copy contrast by eight. Without a quantitative condition a continuum can fade arbitrarily slowly.
+
+**[A shift on the octave ruler](doppler.md)** Two inputs and a calibrated change of frequency scale replace a spectral density assumption. A detector clock can lie outside the scaling law.
+
+**[Two routes to the same wave phase](scaled.md)** A scale change and a compensating wait can erase the wave contribution exactly. A clock running on the table throughout both histories disappears as well.
+
+**[A fixed payment breaks the light’s scale symmetry](charge.md)** Two orders can give 70% excitation in both cases while the outgoing light distinguishes every paid run. A separate reservoir can restore the symmetry of the measured rates.
+
+**[The two edges of the energy map](fraction.md)** An exact interior share is a line of zero area in two continuous energy coordinates. Empty states give the two axes their own probability.
+
+**[A fixed clock exposes a tradeoff](pairtime.md)** One fixed clock gives a 1.97 percentage point advantage to retuning the wave with color. Rescaling the clock erases the gap.
+
+**[The clock and the hidden mark](sheettime.md)** A persistent mark of which half of the allowed range a share occupies limits timing coincidence. Reversing phase can mimic a loss of coherence on a single test.
+
+**[Two versions of one light pulse](chirplimit.md)** A quadratic phase adds a cross term to the two outputs. Finite lists of product waves cannot describe both chirps if both outputs receive energy in a continuous pair.
+
+**[How early is too early?](earlyshare.md)** A box that can never borrow energy is more restricted than one that merely balances at the end. With the specified readings the stronger law rules out a pair for unrestricted inputs.
+
+**[A local junction on a light ray](lightline.md)** In an ideal free field, locality and exact scale symmetry reduce reversible routing to a rotation or reflection. The mixing angle and the quantum source remain inputs.
+
+**[A trap in testing scale symmetry](octaves.md)** A junction can repeat exactly every octave and still create additional excitations. A second exact scale ratio such as three changes the conclusion.
+
+**[Two clicks above a finite cutoff](visible.md)** A mean squared chord predicts where the energy goes. Its geometry bounds two-click events even with low frequencies missing.
+
+**[A finite listening time](timedpair.md)** One derivative bound controls lost coincidences. A delayed pulse defeats a test based on spectral intensities alone.
+
+**[A grid of charges](chargeplane.md)** A compact two-current model has a sharp 75% ceiling for a 30° rotation test. A permutation of twelve hidden axes can imitate the target exactly.
+
+**[One transfer at minimum energy](chargecost.md)** A single filled source and a minimum-energy drive turn a calibrated mean of one into one transfer on every ideal trial. The output direction stays free.
+
+**[One distinguishable change](quiet.md)** At minimum energy a perfectly distinguishable free-fermion signal moves one particle between orthogonal directions. The two named receivers can still look unchanged in a quarter of trials.
+
+**[The cheapest pulse on an open line](onepole.md)** A harmonic surface counts excitations of a filled line. Its minimum selects a common Lorentzian shape for the particle and vacancy with a constant determinant. A physical action unit is still assumed.
+
+**[One charge and one wave](wavecount.md)** The cleanest charged pulse cannot guarantee one neutral wave quantum. Linear filtering gives a sharp supremum of 68.39% under the stated assumptions.
+
+**[The effect of small pulse errors](almost.md)** The upper bound on single-wave counts survives small defects. In three channels the explicit bound requires careful independent calibration of the source.
+
+**[Why empty trials matter](resolved.md)** Even unrestricted time-local mixing cannot guarantee one quantum in a chosen density wave. A selective swap of two energy levels can do so.
+
+**[A nearly certain count can hide an uncertain wave](several.md)** A finite bank cannot always return one quantum. With 100 mixed channels and 99 accepted modes, a simple drive can already succeed 99% of the time.
+
+**[One missing count in every r + 1 on average](neverpair.md)** If the apparatus forbids multiple readings, r active modes give at most r/(r+1) singles. A coherent mean field can only decrease this ceiling.
+
+**[A measured minimum of pairs](fewpairs.md)** At the first harmonic a centered mean of .85 in two accepted modes forces at least .05029 ordered pairs per trial. A double contributes two.
+
+**[Can the mixer hide a bright burst?](burst.md)** A fixed number of modes at the same harmonic has a uniform gap from certainty even without a grade cap. The explicit gap is hard to measure.
+
+**[A half-period delay makes one wave](halftime.md)** In the periodic model the shortest route is an arc in channel space. A physical path difference of half a period can align the vacancy with the particle and produce one density quantum every time.
+
+**[The ring and the traveling pulse](linewait.md)** Half a period works on the ring. On an open line no finite delay span converts this charged pair into a single neutral wave with certainty. Longer filters can approach it.
+
+**[Which wave can be made exactly?](whichwave.md)** With unrestricted free orbital control, an exact single neutral wave and quiet background force the same pulse family as the earlier geometric minimum. Width, time, stream and the action unit remain free.
+
+**[How much the shape can change](nearshape.md)** A 99% global single-wave fidelity forces at least 97% agreement with a member of the pulse family. Two orthogonal pulses can look almost identical after selecting a narrow band.
+
+**[A missing particle and its partner](six.md)** In four equally likely frames, independent fermions can match a particle to its vacancy in at most half of all trials. A free source matches perfectly if five ninths of launches are discarded.
+
+**[A test with two counters](totals.md)** Three settings suffice. A free source can produce strong interference after mixing, but only at the cost of direct count fluctuations.
+
+**[The nearest start takes longer](detour.md)** The fastest pairwise route starts with one promoted particle. In the closest starting frame the target includes a configuration differing in all three occupations. This extra transfer costs time.
+
+**[Can hidden orbitals help the source?](helpers.md)** Extra fermion orbitals cannot buy a shorter route when the budget covers all of them. The local target can be tested with no condition on the other outputs.
+
+**[The angle selected by a wave](oneangle.md)** For one through three matched pairs, the least cost is the angle to the strongest single move. A pulse mixing the first and third shapes gives exactly 36 degrees.
+
+**[A fourth pair changes the answer](fourlinks.md)** In four pairs the same exchange links are stronger with two promotions than with one. Even a different time-dependent pairwise control cannot attain the small-angle prediction.
+
+**[A traveling wave that breaks the angle rule](lastterm.md)** One normalized traveling density wave realizes the four-pair counterexample. This is a result about the control of a state in a fermion model. Its interpretation as a physical route for light remains open.
+
+**[Same spectrum, different preparation costs](twinpower.md)** Spectrometry misses a phase that changes the required interaction. For pulses in the first three shapes, one calibrated mode probability fixes the cost.
+
+**[A clock can fix the cost](twogates.md)** An early fraction resolves the cost at a known origin. Opposite phases can still give identical time and spectral intensities.
+
+**[What two brightness records can hide](blind.md)** An opposite quarter turn can leave both images identical even for orthogonal pulses. One phase comparison completes three-mode tomography.
+
+**[One resonator, one deadline](polescan.md)** A ringing chamber sees hidden phase. Exact recovery on an open scan has no uniform precision guarantee.
+
+**[How many ways must the chamber ring?](widths.md)** Two continuous pitch scans per independent source shape suffice. Removing one can hide orthogonal inputs.
+
+**[How much is one known total worth?](rankrow.md)** A calibrated total saves a row and allows the instrument to check a rank promise against all positive competitors.
+
+**[The only pair of rates that works for every pure pulse](tworates.md)** To exclude arbitrary mixtures with two complete scans and a known total, the rates must be in a ratio of two.
+
+**[One photon or sometimes two?](pairblind.md)** Every single-chamber scan at one time can miss pairs. Two broadband counters can see them.
+
+**[Why a moving clock can expose a hidden pair](randtime.md)** Randomizing the actual gate can remove an exact ambiguity. The calibrated broadband test remains simpler for these sources.
+
+**[A floor from duration and bandwidth](spread.md)** Both second moments give a floor. A direct splitter has much better sensitivity in the promised experiment.
+
+**[A sweep before a steady note](earlychirp.md)** An early chirp produces a worst-case pair that no single static chamber can capture with better asymptotic power.
+
+**[Split the light before storing it](twopoles.md)** Two independently tuned chambers improve the worst-case power. Broadband counting remains much simpler if shape is irrelevant.
+
+**[One photon can escape](inside.md)** Two finite window fractions can replace long-tail moment assumptions. One escaping photon sets a sharp threshold.
+
+**[A pair image with six missing entries](fourtimes.md)** Four times show why one chamber identifies every mixture of at most two pair waves and can miss a mixture of three.
+
+**[The lamp that hides its triples](manyrows.md)** Every setting of one chamber can miss a triple. Independently timed filters reduce the number needed to detect arbitrary higher occupations.
+
+**[The lost sign of a wave](localenergy.md)** Every connected-interval comparison to vacuum can agree for waves with very different action. A reference exposes the sign.
+
+**[Two windows recover a missing sign](twowindows.md)** For a free coherent current, comparing two windows together recovers relative signs lost on every connected interval.
+
+**[Two bits from two windows](twoprobes.md)** Two sign bits distinguish the two promised pulses. Paired analogue moments recover field products at Lebesgue points under stable blank calibration.
+
+**[Calibrating two receivers with the source off](polarity.md)** The blank can align real signs. Two fixed windows require a fourth power in separation. More receivers change the cost.
+
+**[Can a minimum make a vacuum?](reflection.md)** Two statistical assumptions determine Gaussian noise. Reflection of a derivative recovers the conventional current. The scale remains free.
+
+**[Random arrows on the surface](bulknoise.md)** The minimum and conformal symmetry allow non-Gaussian noise. Positive reflected lengths exclude it under specified independence, slope and moment assumptions.
+
+**[A bounded test for very rare jumps](raretails.md)** Even jumps with infinite fourth moment fail positive reflection for the independent local slope model. Finite variance suffices.
+
+**[A pair of times changes the answer](chords.md)** Opposite endpoint pairs pass positive reflection and every separated current test. Their full stochastic law differs. No modified local quantum outcome follows.
+
+**[Would the extra field carry heat?](heatports.md)** One or two fully connected modes give different heat. An uncoupled mode evades every test on the visible field alone.
+
+**[A pair of times fails a quantum measurement test](pairweyl.md)** Two bounded readings exclude the paired law as a canonical current at every nonzero commutator scale. A fixed short measurement can miss this.
+
+**[How much Gaussian noise would help?](noisefloor.md)** An entire vacuum contribution works for the abstract measurement rules. The predicted scale invariance costs too much energy at small scales.
+
+**[Two sources with identical single-frequency readings](bandpairs.md)** Shared time pairs and independent pairs give distinct two-frequency readings even with every one-frequency test fixed. Both have standard optical realizations.
+
+**[One passive filter can single out a Gaussian law](onefilter.md)** If time stretching and one phase response preserve all linear readings, distant independence forces a Gaussian law at the given variance.
+
+**[Time doubling selects the histogram but leaves the spectrum open](doubler.md)** One filter and repeated time doubling force Gaussianity with stationarity and clustering. A repeating spectrum can still escape every octave comparison.
+
+**[A smooth boundary can hide a ladder of frequencies](ripple.md)** Under time doubling and positive derivative reflection every boundary cost lies within 2.620 parts per million of the normalized harmonic cost. The reconstructed frequencies can still be discrete.
+
+**[The blank agrees but the pulse leaves an echo](samefield.md)** Exact locality selects the familiar smooth spectrum. One drive and a delayed reading separate two channels with identical triangular blank distributions at every width. Energy balance alone misses silent bands.
+
+**[An exactly silent tail is strong evidence in the ideal model](echotail.md)** A single compact drive and a nonzero compact readout suffice for exact late-time rigidity. At finite precision every equal-width triangular test can miss an 80% spectral modulation.
+
+**[A current can be forced to be Gaussian](shortcomm.md)** The familiar single current follows from chiral locality, a unique positive-energy vacuum and a short-distance bound on one commutator. This still assumes a quantum field.
+
+**[A variance condition can suffice at one cut](halfalgebra.md)** A short-pulse variance bound forces Gaussian correlations if the field is compatible with bounded local operations on either side of one cut.
+
+**[The average wave has an energy budget](meanpower.md)** A bound on the energy of the mean signal yields the short-probe estimate for a single local quantum field.
+
+**[Two drives can fail to undo each other](twodrives.md)** Two spin currents agree with independent fields along every fixed axis. Four drives return the blank with probability .607 versus 1.
+
+**[Multiply the pulse profiles](mixedprobe.md)** One mixed response per pair controls all profiles under the energy and locality assumptions. The exact zero test requires a limit.
+
+**[Two separated readings reveal a coupling](separated.md)** The mixed coefficient can be read from two disjoint intervals with positive weights. A conventional spin model gives .00827 excess in a normalized fourth moment.
+
+**[One pulse cannot be applied twice at the ceiling](repeatline.md)** The same mixed coefficient controls a time-separated correlation and exclusion of a repeated excitation. A different shape allows repeats.
+
+**[At the ceiling the two controls force a third](maxpair.md)** At maximal coupling the two fields generate a spin current under the four-insertion budget. Two models below it match fourth moments and split at sixth order.
+
+**[Every fixed sequence follows from the separate currents](lowbands.md)** Positive energy and mutual locality extend single-component bounds to every fixed finite word. The stronger premise in 43G is unnecessary.
+
+**[A curvature assigned to two controls](framecurve.md)** The measured mixed coefficient determines curvature in the internal group. Equal values give blank probabilities of 1 and .798545 at a finite rotation.
+
+**[Repetition measured by curvature](pulsecurve.md)** Curvature at the blank equals three times the relative deficit of the repeat vector, under the current hypotheses. In the spin example one and two cycles give 3 and 1.5.
+
+**[One waveform can imitate extra copies](foldcopies.md)** Folding the time boundary at minimum cost copies a family of current operations exactly. The physical clock distinguishes a uniform double fold by odd excitation energy.
+
+**[A bound without fitting the clock](foldbound.md)** A small phase cost excess controls particle and hole counts at bounded sensitivity. Fast pulses can preserve a finite error.
+
+**[Why measure energy twice?](foldenergy.md)** Two energy limits suffice even for one-way clocks with extreme compression. Either alone fails.
+
+**[Every distance agrees. A signed detector disagrees.](signedcurve.md)** Distances can give the mean of two responses while leaving their signs unresolved.
+
+**[Two ways of going around a triangle](phasepair.md)** All continuous loops in a pulse plane can have zero geometric phase while three directly compared states reveal a sign.
+
+**[Three paths can reveal a missing sign](phasebill.md)** A three-path meter can distinguish the mirrors perfectly. The smoothest choice of phase reference puts zero at a median of the shifts.
+
+**[A shortest loop can still miss both intended outputs](phaseedge.md)** A 70/30 loop keeps its geometric minimum yet sends 6.912% to other shifts. A stricter speed and phase condition gives sharp bounds.
+
+**[One receiving port and the right odds](oneport.md)** A single common phase turn plus the least joint cost forces one shift. Changing input bases detects hidden changes to the odds.
+
+**[Two ways of mixing the inputs suffice](twomix.md)** The ordinary and balanced bases force linearity for two inputs with a complete meter. Four phase settings can miss the effect entirely.
+
+**[Three paths can test unlimited harmonics](threearm.md)** One monitored port sees exactly a quarter of the unwanted two-component weight under continuous random settings.
+
+**[Where one turn can come from](turnclass.md)** At minimum cost a double turn needs three output modes for two inputs. With only two modes a nonconstant ray response forces one turn up to orientation.
+
+**[A filling can stall](ballflow.md)** Two complex controls live on the boundary of a four-ball. Its harmonic filling measures their average phase cost, yet a purely cubic response never relaxes.
+
+**[What keeps a globe of states from collapsing](raycost.md)** Centered pure outputs at least phase cost preserve every ray angle. Mere invertibility allows almost all the points to crowd into a tiny cap.
+
+**[Two fields share a jump](twosides.md)** The best interior and exterior fields recover the ray cost. Weighting individual binary comparisons at all scales can give infinite noise variance.
+
+**[Three arrows and a fourth question](threepoints.md)** A measured mean at one angle can force the qubit table under a four-setting condition. A continuous false table fools every three-setting Gram check.
+
+**[Reaching 70/30 in three steps](seventyrate.md)** Three trine shapes force one rotationally averaged rate at exact calibration. Its finite precision cost can overwhelm a direct test.
+
+**[What changes if the arrows have to fit together](commonrate.md)** A common contrast geometry makes the error linear in calibration uncertainty. Reversing the analyzer by swapping answers makes 70% a ceiling on the rotational mean at the chosen setting.
+
+**[How fast can a match turn into a miss?](localangle.md)** If the measured angle never outruns a short turn, reaching a perfect opposite forces the usual qubit rule. Checking only almost everywhere can miss a singular distortion.
+
+**[Measure small turns before taking a derivative](arcmean.md)** Small turns with random starting points expose hidden motion when measured before averaging. A single finite resolution still misses some continuous alternatives.
+
+**[Two midpoint comparisons predict one unmeasured rate](halfturns.md)** Measure two shorter turns and predict a 70% match under angular triangles. A randomized score can miss a distortion when this geometric assumption fails.
+
+**[An amount and a destination from one sweep](divider.md)** If two scales agree and a splitter preserves the total distribution, whole amounts and binomial shares follow together. Neither the equality nor the physical value of the unit is established.
+
+**[What conserving the mean can hide](changing.md)** A bounded stopping rule hides the wrong allocation. Rare, very large totals can even hide fractional readings at the geometric minimum.
+
+**[The hidden ambiguity in a phase return](equalreturn.md)** At fixed total, smooth probabilities, phase calibration and a return depending only on the wave displacement imply whole units and binomial shares. A spurious zero requires a sharp turn.
+
+**[One blank measured two ways](sameblank.md)** Equating direct and reversed empty events fixes binomial phase labels without smoothness. A calibrated mean and one injective clock then fix equal action steps.
+
+**[A third path fixes the size of the step](thirdpath.md)** A two-port comparison and one additional multiport phase rule force equally spaced readings and their joint probabilities. Ordinary quantum mechanics gives the same answer.
+
+**[The clock and the empty port disagree](armclock.md)** A reversible classical spin tracks an arm phase perfectly. Its squared mean can be one while the displaced port is never empty.
+
+**[Which points were allowed to start?](region.md)** Return to a fixed region cannot produce the one-unit curve with a uniform population floor. A cosine preparation can.
+
+**[The least a classical record must remember](bias.md)** For uniform qubit directions, the cosine model reaches an information lower bound. This uses the measured table and does not explain the origin of the probabilities.
+
+**[The geometry of a minimum record](lean.md)** Recover the hemisphere direction from the receiver's original decision probabilities. Rare extra clues prevent a uniform stability result.
+
+**[Information at imperfect visibility](contrastcost.md)** Randomizing some of the ideal arrows uniformly is less economical than changing the entire preparation density. Both give identical rates.
+
+**[Finite settings constrain a classical record](fewaxes.md)** A worst-angle calculation misses a one-bit threshold at 128 directions. Charging the average rounding loss recovers it.
+
+**[Transmitting a sequence of arrows](sendbits.md)** The optimal rate under independent preparations and separate questions follows from the record bound and known shared-randomness coding. A faster truncated implementation fails.
+
+**[What the rim of a hemisphere can tell us](endbands.md)** Nearby angular questions test only the rim. Redistributing the interior saves information and changes the prediction at 60°.
+
+**[How much the shared arrow must know](oneside.md)** The ideal singlet needs .278652 bits of dependence on one setting in this classical family. Local marginals distinguish models with identical product correlations.
+
+**[A surface that chooses the wrong fringe](freerim.md)** Fix the correct answers within 15° of either end. The energy-minimizing scalar response still differs by nearly 15 percentage points at 60°.
+
+**[What a reference beam can tell us](passdial.md)** A matched reference arm with the right local bend gives the cosine. The ordinary intensity readout of a five-delay circuit can have the same bend and a different response.
+
+**[Two readings of a clock](twodelays.md)** The shortest sum of group delays at two perfectly routed settings determines the whole power fringe. Timing constrains a device, without choosing a detector on an individual trial.
+
+**[The fastest frequency sorter](fastring.md)** A shortest-delay design fixes all output powers from the distances to its operating points. With three freely chosen settings the marks form a regular triangle.
+
+**[Remove the tick of the clock](lineclock.md)** The inverse-square formula survives on a frequency line, while universal equal spacing fails. A resonator wins the group-delay contest and has no finite last exit.
+
+**[The shortest complete exit](lastwave.md)** At the earliest possible final exit the whole power curve is fixed. Even a very faint long echo can defeat the prediction at one tone.
+
+**[One beat period sets the limit](teeth.md)** A passive device sorting every tone cyclically must give the Fourier powers until a full beat period fits. At that boundary one extra shape survives.
+
+**[How many tones do we really need?](fewteeth.md)** Twenty-four calibrated tones suffice for a tight power interval with a certified short impulse. A frequency shift gives an unavoidable square-root sensitivity.
+
+**[A path test and a phase test](fourcopies.md)** A threefold phase response passes every path-blocking contrast. An ideal four-arm replacement excludes it, yet very high multiples can pass approximately.
+
+**[Random tilts expose hidden oscillations](tilts.md)** Continuous random choices protect average interference against arbitrarily high harmonics. Independent repeats avoid a false discrepancy from detection noise.
+
+**[Two paths test both angle and strength](twosizes.md)** Two merger checks force a signed projection for the interaction with a reference. A five-turn rule passes every fixed-radius check but fails aligned doubling.
+
+**[Three paths and the response of one beam](thirdbeam.md)** If the detector sees only the resultant, two blocking tests suffice to fix its full response. A steep continuous edge can defeat one family alone.
+
+**[What darkness tells us about a bright port](darksum.md)** Zero events at exact cancellation force a squared law where opposite contributions fit, assuming fixed pair interactions and arbitrarily weak probes. Strong individual paths can evade every cancellation.
+
+**[When three detectors say more than two](fourports.md)** Three equal outputs can extend the low-transmission law through the full range. A model that passes every two-output comparison can fail to have consistent joint records.
+
+**[A shutter test for double detection](doublezero.md)** Individual probabilities need not fix coincidences. A prior quantum-cover theorem and two cancellation paths give a conditional zero test in one device.
+
+**[Many shutters and two shared controls](manyshutters.md)** Splitting the target leaves more light for the actual test. It also makes small coincidence errors much harder to bound.
+
+**[Both outputs bright with no doubles](brightcover.md)** Fourteen paths give a balanced, fully transmitted wave. Darkness in 72 settings excludes double detection if the joint rate has at most pair terms.
+
+**[How much can a detector swap fix?](swapped.md)** The shortcut through silent trials is circular at fixed marginal sum. Randomly interchanging two unequal counters can still reduce a ten-point bias to half a point.
+
+**[The cost of agreeing which lamp lights](quietshare.md)** Allowing the unused light to leave through a third port exposes a precise minimum amount of pre-existing correlation in a local model.
+
+**[Why discarding light can tell us more](onecut.md)** The full-split test permits a compact binary rule. Adding one amount of loss at several settings forces an ordered threshold at perfect efficiency.
+
+**[A lamp that changes its mind](reversals.md)** Rare instructions can reverse often as power increases. The correlation cost still diverges at perfect precision under any fixed mean allowance.
+
+**[How sharp must two independent detectors be?](softturn.md)** The sensitivity needed by a smooth local imitation is bounded from below by three groups of launch records. A known statistical mixture saturates the ideal curve.
+
+**[How losses can conceal a local imitation](darkpair.md)** At 80% efficiency six common instructions with smooth responses can fake the counts. A first-harmonic restriction instead forces a measurable double rate.
+
+**[How far is a half-power wave from the original?](halfway.md)** The boundary distance limits simultaneous detector decisions if it bounds the response for each initial condition. A known average alone does not suffice.
+
+**[Does it matter where the entanglement is?](quantumready.md)** Even entangled counters cannot beat a sharp local limit for product inputs near the 80% example. A split photon changes the incoming state.
+
+**[What does a quiet detector tell us?](vacuumtest.md)** A counter silent on the vacuum can see only the part of each probe perpendicular to it. A small dark probability instead permits interference at the amplitude scale.
+
+**[Turn each phase separately](separate.md)** At normalized action 3.8 the two independent phase controls give a sharp continuous-phase minimum of 15.56% doubles for 80% full readings. A common rotation preserves relative information.
+
+**[Can occasional bright flashes fool two counters?](pulsebudget.md)** Even when the receivers know each intensity, a capped average of 3.8 and full readings averaging 80% force at least 15.23% doubles with independently randomized continuous phases.
+
+**[A fourth route for the light](onewatch.md)** A weak trusted monitor can replace the brightness budget. The conventional two-attenuation alternative is shorter when the same counter is trusted at both settings.
+
+**[Can the drawing tell us how to set a detector?](matchcost.md)** The squared distance between the hypothetical pair of full waves and the actual pair of half waves sets a monitor efficiency of 3 − 2√2. Neither phase control nor brightness estimation is needed.
+
+**[A record with an invisible extra answer](branchreturn.md)** Two lamps can preserve their statistics while a hidden path label reduces the chance of a return. Test the lengths of the two record branches separately.
+
+**[One setting can expose an impossible return](onesign.md)** A half-turn followed by dimming tests two competing explanations of repeatable records. It gives a weaker test without a geometry for every state.
+
+**[Why the middle term fades at a different rate](twodimmers.md)** A dimmer that can be undone up to uniform loss fixes the interference rate under a reciprocal return geometry. A hidden phase defeats a power-only check.
+
+**[Three matches that one wave distance cannot explain](threewaves.md)** Each filtered state can match the original 80% of the time while their mutual match is only 36%. This is too low even for a common random mixture of Gaussian histories.
+
+**[The same lamp can leave different light behind](keepwave.md)** A hidden parity mark changes the joint return at unit strength from about 40% to 23%. No change of the displayed flag is required.
+
+**[One acceptable answer at a time can still lead to an impossibility](emptyrow.md)** A table with a perfect return on one input would require a probability of minus two ninths when two copies interfere. Testing specific joint outcomes recovers the intended state.
+
+**[What one missing count tells us](oneabsent.md)** A fixed splitter, a quiet arm and a weak tap connect a smooth probability scan to a pure optical amplitude. A random sign on bright waves defeats the approximate converse.
+
+**[A dark spot under the microscope](oddtaps.md)** Some radial pictures pass the local equation but require negative probabilities when a small fraction of light is shared among enough counters.
+
+**[One amplitude for several paths](jointscan.md)** Mixing four samples resolves the relative sense of two phase dials. Separate counts alone can miss a phase reversal.
+
+**[One brightness for a whole state](oneshell.md)** A fixed total reference strength suffices to identify a pure state under the phase assumptions. A particular sign can still require exponentially many quiet tests.
+
+**[Dim reference light can rule out mixtures](dimsphere.md)** Below a sharp strength an optical sphere separates every pure state from all positive competitors. The trace is essential. Even the blank loses its guarantee at the threshold.
+
+**[One wave shape and eight phases](eightphases.md)** Eight settings put a sharp bound on a single excitation in a known wave shape. The bound presumes the quantum projection rule and does not measure a deposit.
+
+**[One lamp can hide two different energy accounts](splitloss.md)** Even conserving devices with identical light and lamp records can differ by 42 percentage points in local single-excitation gain.
+
+**[A clock for partial deposits](oneclock.md)** A full-turn interference test is blind to the choice of endpoint and sensitive to every partial value under an exact energy cap.
+
+**[Two echoes constrain every input](twoecho.md)** At an exact half-turn a bright path and dark balanced ray force complementary endpoint energies, up to exchanging the recipients. An incorrect retrieval can fake the result.
+
+**[Three projections with unknown retrieval](threechecks.md)** Three ideal optical checks identify the local energy orientation. A ten percent routing error can hide behind one failed projection in ten thousand.
+
+**[Delay each body in turn](bothways.md)** Conjugate local phases expose hidden routing errors. Under a closed two-body budget one may delay the other body to reverse the relative phase.
+
+**[Two delays give every receiver a place on a circle](arcaddress.md)** Whole deposits fall on a circle. Splits land inside it. Two delay patterns suffice with exact quantum measurements but become difficult to read as paths crowd together.
+
+**[Why more switches can save trials](crowding.md)** Any two bounded delay patterns crowd together as the path count grows. Redundant binary delays can reduce ideal launch costs from fifth-power to linear growth.
+
+**[A whole wave can go wrong while each path looks nearly right](coherentfault.md)** A coherent exchange can send a wave entirely to the wrong bank. Balanced delay patterns control the worst error on superpositions under the stated quantum assumptions.
+
+**[Where was the energy while the clock was running?](during.md)** The two shortest arcs use up the phase budget even when the storage device moves. Finite precision only constrains a time average. A complete brief excursion can hide.
+
+**[Can a clock tell whether each pulse carried the same energy?](averageclock.md)** Positivity and an independent mean bound make a single calibrated relative phase informative about an unbounded total. A full turn can be blind to a blank pulse.
+
+**[The two receivers can check each other](selfreference.md)** Two local quarter turns and one mean account force whole stationary deposits at perfect comparison. A deceptive retrieval shows how costly the inference can be.
+
+**[How much energy must a moving memory have held?](movingmean.md)** Two shortest-arc bounds share one conserved total. A bound on the average can then force the same amount every time. Unaccounted drive work defeats the inference.
+
+**[The same average can hide different destinations](anchorpaths.md)** Perfect optical returns at 32 paths can mask a badly misplaced deposit. Two patterns work with a changed calibration, three with equal weights.
+
+**[A shorter delay and a second delay ask different questions](shortmask.md)** A 49-path family defeats every single short duration. Keeping the memory fixed while testing a sequence of strengths instead forces correct storage under a mean cap.
+
+**[Weighing stored light with random phase shifts](randomstrength.md)** A random rotation law relates three optical probabilities to the amount stored and its location under a mean budget. The first finite test lacks sensitivity.
+
+**[A clock that only turns forward](windowclock.md)** Positive bounded angles suffice in principle. Uniform sampling on one radian distinguishes a named 49-path fault more readily than concentrating near zero.
+
+**[When a finite list of angles is enough](finiteclock.md)** A relative error bound closes the gap between samples. A trillion settings suffice in our 49-path example, with no claim that this is necessary.
+
+**[One small clock instead of a trillion angles](phasewitness.md)** Adding a coherent switch removes the optical grid. Two shortest-arc comparisons bound amount and location, but near neighbors can almost cancel.
+
+**[How to separate two neighboring receivers](randomgroups.md)** Randomly group receivers and compare two opposite inputs. The specified 49-path split gives 1.07% failure. A general guarantee costs much more precision.
+
+**[A lasting record in the radiation?](softrecord.md)** At fixed energy and duration the sharp squared distance for a balanced coherent record falls about 42% with a second moment constraint. A spectral proof orders the optimal shapes.
+
+**[One moving charge cannot choose a different wave for every observer](onesky.md)** A full-sky constraint lowers the maximum coherent record at fixed radiation budget. An odd waveform component exposes the change in time from opposite directions.
+
+**[When interference disappears, who has the record?](warmstrip.md)** A warm field can destroy almost all contrast and carry little usable information. The same harmonic strip with a fixed or free edge distinguishes the tasks.
+
+**[How much energy does a readable copy cost?](copyheat.md)** Independent receivers need a minimum signal energy to keep some interference. One correlated design improves the signal budget and loses the saving in preparation.
+
+**[When does a little noise pay for itself?](softnoise.md)** Weak anticorrelation lowers the price of preserving contrast in an ideal thermal oscillator array. Passive mixing still loses contrast as the array grows.
+
+**[How many witnesses heard the same noise?](onenote.md)** A single squeezed coordinate can preserve interference in an arbitrarily large thermal array. Even an optimal reader cannot average away the shared error.
+
+**[How many receivers must share entanglement?](depth.md)** The collective variance excludes groups of five or fewer in the sixteen-mode design. A common random number can fool a Gaussian inference from interference.
+
+**[Can a single fringe rule out small groups?](thinfringe.md)** One setting can test entanglement depth with a calibrated displacement and local noise. Shared rare waves disprove the exponential decay inferred from joint Gaussian noise.
+
+**[Why a square root and why π?](boxfringe.md)** The first standing wave fixes the exact rate of contrast loss with many locally thermal receivers at bounded entanglement depth. The action unit cancels from the leading coefficient in energy units.
+
+**[Two tones and a single energy budget](twotones.md)** A thermal receiver sets a circular boundary in energy coordinates. Two tones tested separately can share rare excursions inside a larger square.
+
+**[A pulse with a continuum of frequencies](openfield.md)** The sharp energy law survives in an open thermal field. A matched wave packet in each band and a common noise constraint suffice for the two bounds.
+
+**[When the calibration error is larger than the signal](thermaltolerance.md)** Rare shared errors can set the entire visibility limit. Counting readings in one bounded range gives a separate finite test without trusting unbounded tails.
+
+**[Can a warm pulse write a certain sign?](warmdecision.md)** Fresh thermal pulses cannot certify an exact sign in finite rounds. A pilot and photon check can approach the leading energy bound for very small error.
+
+**[A hint about the noise can permit a certain answer](raretag.md)** A threshold label can reach the leading gain of arbitrary side information while leaving the local thermal background unchanged. Many more attempts are needed as the label gets rarer.
+
+**[When a wave can give a certain answer](wavecall.md)** A confined seed costs finite energy and separates two ideal readings. The edge loses its advantage against a squeezed wave in the planned noisy test.
+
+**[A wave shaped by the danger of a wrong reading](softmeter.md)** Charging the starting wave for the chance of a sign mistake yields the best single-threshold design. Noise mismatch can reverse the gain.
+
+**[One dividing line suffices when we can choose the wave](oneline.md)** A speed limit for a moving window on the dial and a wave energy bound settle the joint optimization. With the preparation fixed a single cut can fail badly.
+
+**[Does a reliable meter force a common unit?](alltotals.md)** Uniformly positive success at naming every sum forces a common step. The same reasoning applies to a classical scale and fails for a fixed tolerance.
+
+**[A cheaper ruler made from overlapping waves](foldedruler.md)** The signs of overlapping waves can cancel at every integer shift. At spacing two the minimum preparation excitation drops from .79846 to about .16974 with coherent measurement.
+
+**[Can more energy repair a lost part of a record?](lostdial.md)** An equivalent coherent pulse gives a sharp error floor even for unlimited initial energy. Returning the missing port permits an exact reading at finite energy.
+
+**[Which distance survives loss across a light pulse?](lostfield.md)** Matching both incident and collected distances still allows different reading errors. The least cost to simulate the signal from unused ports accounts for the difference.
+
+**[Why a sharp wave edge can help at high energy](edgecost.md)** A confined wave eventually outperforms every Gaussian preparation at a quadratic transparency edge. The gain assumes very long wave packets.
+
+**[How much must we hear before a signal arrives?](earlylate.md)** Earlier readings carry no sign information on their own. Keeping them can make the later joint reading more accurate. The shorter side of the window limits the gain.
+
+**[Hearing the sign and missing the time](losttime.md)** Two shifted staircases differ only over a short interval. That leaves timing mistakes even when the sign can be read almost perfectly.
+
+**[One long wave can replace a bank of readers](onepacket.md)** A flat central section collects the same signal at every time. Gentle ends protect the phase comparison, while fixed extra loss spoils it.
+
+**[Reading a sum without knowing its schedule](sumwave.md)** One temporal mode can read all calibrated sums. Uniformly spreading the momentum angle costs more than distinguishing two signs.
+
+**[The meter says one. Did it also learn when?](quietsum.md)** A small error on every sum can coexist with strong loss of phase. One missing beam forces a separate preparation cost to preserve coherence.
+
+**[The display is right. Can we put the source back together?](sumchannel.md)** Correct totals and perfect pair contrast can hide zero return. A test with an outside reference gives a sharp leading cost for protecting the complete measurement.
+
+**[When the longer interval is easier to erase](sumloop.md)** With two leaks the largest recoverable fringe depends on the fraction of the leakage between two times. The longest interval can be easier to erase.
+
+**[Three histories that cannot all be erased in the same way](turnerase.md)** Every pair alone can recover. At half a phase turn the best common return is two thirds if the correction uses a classical message.
+
+**[One qubit changes the answer](turnmemory.md)** At half a turn one qubit raises the possible return from two thirds to nearly one. The limiting dimension is the denominator of the phase fraction.
+
+**[What changes when the push has to come from somewhere?](finitering.md)** Exact correction can need every energy split. Near equal sharing one phase per path can approach perfect return, with an initial spread larger than the mean gain.
+
+**[The average energy split misses a phase](latitude.md)** At a specified imbalance the limiting area is the projected rectangle. Averaging the split first can give the wrong memory requirement.
+
+**[One unit on average is a noisy payment](twopay.md)** A 32-excitation store with mean transfer one gives that amount in only 37.4% of trials. A geometric uncertainty bound limits improving two settings simultaneously.
+
+**[Can a better starting split make one step certain?](onemove.md)** At calibrated weak exchange no input split beats an empty receiver for one net gain. Both ends tie. A differently calibrated complete swap breaks this rule.
+
+**[A surface can miss a second photon](collectone.md)** The smoothest temporal mode gives the best single count. A second photon with alternating signs can make nearly the same record.
+
+**[Three settings that expose a hidden pair](pairalarm.md)** At one observed output a choice among three phases raises the worst pair alarm from .09% to 13.45% for eight slots and one internal state.
+
+**[How three photons can evade three tests](manyalarm.md)** Four settings expose a third photon with probability at least 3.125% at any length. No common-phase choice raises that uniform floor.
+
+## The short route from a wave to two readings
+
+**First count the silences on complete pulses.** Suppose the direct reading has the same distribution as the sum of independent readings on equal pieces of the wave. Under repeated subdivision an ordinary pulse behaves statistically like a Poisson number of positive payments. There can be no payment, exactly one, or several. The amount of each payment might still vary.
+
+Now suppose each output's silence probability is the exponential of minus its squared distance from silence, and the whole apparatus obeys the same rule. The [activity rates add](joint.md) because the output modes are orthogonal. One shared payment would count twice at the ports and only once overall. That would spoil the addition. Two separate payments in the same gate remain possible.
+
+**Check the amount separately.** Measure how often an exact mark occurs on a calibrated ruler. A growing sum of positive increments can hit that mark only once. With [one reference fully represented by wave comparisons](symbol.md), this observation can fix the whole payment distribution up to an integer choice of step. A finite bin can hide a continuum. The [alternative with two continuous scores](joint-proof.md) checks a specified step. Neither argument explains why nature should choose a universal action scale.
+
+**An ordinary pulse at strength one** is blank 36.79% of the time. It gives one payment 36.79% of the time and more than one 26.42% of the time. A 70/30 analyzer puts a single payment into the first port with probability .70, conditional on exactly one. Those weights came from the individual silence rates.
+
+## What if the source is meant to supply exactly one?
+
+A different argument uses the [quarter turn](quarter.md). Assume a test for a particular nonblank report and a preparation that passes it with certainty. Require all these matched probabilities to fit the same inner product geometry as the Gaussian wave comparisons. Probe with a faint tone. Among the few nonblank responses, the fraction giving the specified report should tend to one. Repeat after a quarter turn of phase.
+
+The first changes seen at these two phases give perpendicular vectors. Their average has length one. Both measured responses together require the matched preparation to point exactly along this average. Comparing two such averages gives the squared overlap of their wave shapes. For disjoint tests meaning one calibrated amount at a named port and zero elsewhere, the probabilities now add to one on **the reference preparation**. At 70/30 the first probability is .70 on all such launches. There is no selection of successful detector trials.
+
+The shortest quantum calculation begins with one normalized excitation, transforms its amplitudes and squares them. This geometric argument asks when we are entitled to substitute that excitation for an actual preparation. It still assumes we have a source of the matched reference. A successful wave test alone cannot tell if a separate source emits a blank.
+
+## Can we prepare that reference?
+
+Start with a dim pulse. Randomize its common phase and keep the relative phase between the paths. Ask a device to [flag a nonempty pulse before the final measurement](herald.md). Check the outgoing light by comparing it with four phases of the original wave shape and with silence. It matters that the flag comes first. Even a device that swallows the entire pulse can give the expected flag rate.
+
+Suppose the outgoing preparations also fit in the same probability geometry, with length at most one. The five readings then bound the distance to the desired reference. In one simulated setting the probability of a flag is 9.52%. The measurements give an overlap of at least 89.10% on success. Knowing the exact quantum device model would give 95.08%. In the ideal weak limit the overlap tends to one while the expected number of attempts diverges.
+
+This is a conditional route from a drawing of a wave to an optical preparation and a routing law. The geometric filling of a boundary, an inner product between tests, and a device that removes vacuum are three distinct ingredients. A [fixed-phase input cannot survive a perfect vacuum check unchanged in every comparison](herald-proof.md#4-a-stronger-disturbance-claim-fails). Randomizing the common phase changes that conclusion.
+
+## The most informative failure
+
+A [meter that responds to total count and ignores the mode](orthogonal.md) gives exactly the desired response for **every** comparison with the original wave shape, even if the outgoing pulse is missing. Give it a second wave shape with zero overlap with the first. For input strength .1 and comparison strength one, it still gives a match on 35.86% of flagged launches. The ideal preparation gives zero. This is a concrete reason to test what the apparatus is comparing.
+
+Under the common geometry the nine measured probabilities must fit a vector of length at most one. The rival needs squared length 1.376. Its failure is visible to that test under the assumed calibration. At a different strength it slips through. The [two-copy histogram argument](parity.md) can justify the visible norm under a stronger experimental law. A finite check can reject inconsistent responses but cannot establish the law for all waveforms.
+
+## What happens if the pulse is stretched and then restored?
+
+Resolve one tone into cosine and sine. Double the first and halve the second. A quarter turn swaps their roles. Repeat the same stretch. The original wave is restored apart from the turn. Now try with an empty input. Did the machine make light along the way?
+
+| At gain two | Empty input, one pass, chance of silence | Two passes with the turn |
+|---|---:|---:|
+| Reversible ordinary wave labels | 100% | 100% |
+| Ideal optical stretch before half transmission | 83.86% | 100% |
+| Ideal optical stretch at full transmission | 80% | 100% |
+
+All three give the same return. [Exchange a reference and a blank](reverse.md) to tell them apart. The [one-mode argument](echo.md) needs just one additional quiet rate to select the transmission **within the assumed family**.
+
+Two different results explain the role of the stretch.
+
+* **How to change a recorded wave.** A [smooth change of clock plus a shared phase turn](isolate.md) can approach the stretch while canceling unwanted tones. A literal time delay fails. This is a powered waveform operation. The time deformation used for this purpose differs from the disk symmetry that leaves the distance unchanged.
+* **How to constrain what a detector sees.** A [finite multimode drive](multi.md) can supply the stretch in two passes under strong conditions. In particular, adding a reference must translate the *entire* measured response as specified. Equal measured input distributions must remain interchangeable. With an exact blank return, all controllable active directions share one effective transmission. Rare disturbances can hide large energy behind an almost perfect return.
+
+The first result does **not** imply the second. A device can add centered random disturbances while getting every average waveform right.
+
+## What is recovered if the extra physical rules hold?
+
+A quiet scan measures the chance of no response for each reference setting. Each mode takes two real settings. Assume actual quiet or click records, independent composition, the [rule for ignoring a port](attenuate.md), calibrated displacements and passive mixing. The following steps spend progressively stronger assumptions.
+
+| Question | What else the argument uses | What follows |
+|---|---|---|
+| Could a measured scan hide an impossible source behind a loss? | Positive common transmission, local drive acting on joint inputs, conditioning, any finite number of modes and stages | [One unique positive quantum state](latent.md) before that effective loss for each available preparation. At zero transmission ordinary random labels remain possible. |
+| How much of the state space can we reach? | Repeated copies, increasing gain, conditional preparation and acceptance of arbitrarily rare successes | [Dense preparation](prepare.md) before loss. In one example, reaching 99.36% weight in the target costs about 46 million launches per success. |
+| How may an additional device transform those states? | Interchangeability even for countable mixtures with finite mean occupation, all output flags and independent use beside a reference | [A unique quantum instrument](mixing.md) on the represented domain and its continuous extension. Finite delivered energy need not mean finite average preparation cost. |
+
+A conventional physicist can start with states, evolution and measurement operators and obtain the optical predictions more quickly. The reconstruction helps identify which experimental consistencies constrain those operators. None of these simulations distinguishes the reconstruction from ordinary quantum optics.
+
+## Does the machine have to preserve phase geometry?
+
+Draw a small square in the two reference settings for one mode. [A reversible device that changes the centered blank response](oriented.md) must preserve its area under the measured shift and substitution rules. With a reference it also has to preserve the direction around the square. A reversible magnifier that violates the area rule would restrict every available preparation to ordinary random waves. This argument uses a two-sided inverse on observed distributions. A high return rate by itself cannot supply that inverse.
+
+For a machine mixing several tones, preserving the volume of a box is too weak. Choose any two changes to the settings. Add the signed areas they span in all the cosine and sine planes. [A spare empty input](pairing.md) lets us check that sum. Run the device backward, mix in a little of the spare, then run forward. At zero mixing the detector must stay quiet with certainty. The curve must be level there because a slope would give a probability above 100% on one side. Applying this to circuits using up to three passes and their reversals forces preservation of all these areas under the calibrated rules. This removes the assumed area law in the earlier multimode argument.
+
+Calibrating on familiar waves only requires care. [Add a random reference and subtract its predicted contribution](calibrate.md) to extend the exact shift tests to unfamiliar pulses given interchangeability of the relevant mixtures. The procedure changes the physical experiment. A raw device may still misbehave at exceptional settings. With noisy calibration, [deliberately blurring the readout](blur.md) can give a more reliable comparison at lower resolution.
+
+## Can we check the amount and the recipient?
+
+Suppose a meter reports energies in two arms of the same color. We choose a candidate step size externally. A proposed spacing is something we can test against the display, even if it can give any real value.
+
+1. [Check the total](finite.md). Launch phase-randomized waves at two known brightnesses. Dimming changes the weights of the possible input occupations in a known way. Two averages over the readings give the mean squared discrepancy in the corresponding scores. This replaces an earlier [slope and noise comparison](steps.md).
+2. [Check the names](ports.md). Cross the two displays. The total stays right. Now dim the two arms differently. Half power on the first arm and three eighths on the second give different weights to one step in each arm. Also check the distance from the proposed steps. Without that last check a fractional report on the second display can mimic a full step on the first.
+
+At exact agreement, under the optical assumptions, these tests fix the reported probabilities even for a superposition. In conventional optics we could just assume the usual energy measurement and compute those probabilities. The test asks whether a particular device deserves that description. Real data only give error bounds. Very rare signals could still be reported completely incorrectly.
+
+## How far into the receiver can we follow the energy?
+
+First, [watch all the optical exits](outgoing.md). Suppose each mode is watched with positive efficiency. Exact silence above background for the brighter calibration mixture would imply an empty monitored field on every input under the fixed optical rules. Every occupation pattern in the input has some weight. Their probabilities of leaving light behind cannot cancel. But three devices can give the same reports and empty exits while storing the energy on the named pad, the opposite pad or in a hidden chamber.
+
+Next, [give each pad its own clock setting](local.md). Compare the phase caused by the input to the phase caused by the stored energy. Use the report to undo the expected shift on each side. Choose the shifts independently. If all three quantities agree, the two paths of a reference probe line up. With a common shift a swap is invisible. With independent shifts the first two devices in the example give zero and 26.71% failures on the calibration mixture.
+
+This is a standard interference technique. It replaces a local conservation assumption with a demanding control. The phase must respond to the actual pad energy, even when the display is wrong. A battery could pay the correct pad while the light goes into a hidden chamber. The test checks how much was stored at the time of inspection. To identify its source we need a complete physical balance.
+
+## Can the energy scale come from ordinary waves?
+
+Imagine that we know the mean energy of every ordinary coherent wave. [Two sharp energy observables](forms.md) can give all those same means and still yield different readings. The alternative allows a wave with a slowly decaying tail to have finite energy. The price is an infinite variance on a standard calibration mixture. This is a mathematical counterexample to using the mean alone.
+
+For a single sharp oscillator we can recover the usual ladder by requiring finite variance on one phase-randomized coherent pulse of positive brightness, together with the mean calibration on all waves. Another way is to require the whole energy law to be invariant under a phase turn of any input. Neither route tells us how many joules correspond to one step. The calibration still supplies that number. A sharp measurement on a complicated receiver need not act like a sharp measurement on its input.
+
+There is also a [split-meter argument](split.md) for sharp and noisy receivers in the reconstructed optical theory. [Reading again on a fresh meter](again.md) helps exclude some random payments. A [retimed pulse with all the harmonics](harmonics.md) checks one common step across a finite band after additional calibrations. The exact clock shape is unnecessary and equal shares give a more sensitive test of the weakest color.
+
+## A minimum that constrains storage
+
+The [two shortest arcs](during.md) concern waves obtained by starting a local phase perturbation at different times. Under ideal calibrated tests the shared budget leaves no room for a detour. A pulse can still visit another receiver briefly while passing any fixed positive tolerance. The [nine-study comparison](inside-the-meter.md) separates the optical method from an actual calorimeter and from the minimum for the original time signal.
+
+## Where the chain breaks
+
+1. The area test fixes a relation between changes of wave settings. It leaves the absolute action unit free. The distance between histories does not by itself supply the probability of a quiet detector.
+2. The [classical routing model](../PhaseRouting/README.md) still permits rescaling and partial transfers at finite duration. The optical reconstruction uses additional statistical and composition assumptions. The pad test also needs a calibrated relation between phase shifts and energy.
+3. The account assumes there are definite records to compare. It leaves open how one stable record forms, how matter interacts and how propagation in spacetime arises.
+
+The [next investigation](../RESEARCH_PLAN.md) follows this question. Can phase changes within a pulse prevent a row of hidden photons from cancelling?

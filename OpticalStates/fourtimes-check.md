@@ -1,0 +1,33 @@
+# 42G · Comparing the two mixtures in a triggered experiment
+
+[Reader's guide](fourtimes.md) · [Proof](fourtimes-proof.md) · [Search and frozen comparison](fourtimes-protocol.md)
+
+## One test, selected from theory
+
+Use the two rank-three sources of [step 5](fourtimes-proof.md#5-sharpness-with-ordinary-positive-frequency-amplitudes) in one input of a balanced splitter. The other input is vacuum. Both sources send exactly one pair per trigger, in the same spatial and polarization channel. Choose the mixture independently per launch with the specified weights and stabilize the relative phase **within** each superposition. This is a state specification. Producing these joint spectra with the required purity is a separate, unverified experimental capability.
+
+The receiver is linear, starts empty in the remote past and is tuned before the pulse arrives. In the [fixed design](fourtimes-settings.csv) the two physical frequencies are 11.774 and 6.550 in inverse clock units, amplitude decays .489 and .495, stops 3.184 and −.086. Hold the earlier mode for 3.270 units before releasing both. A negative time is before the nominal center. Use independent on/off counters with efficiencies .70 and .60 including release and dark probability .001 each in a common gate. Associate both counts with their original trigger. Retain late events, blanks, and all multiple records. Independently calibrate trigger jitter, losses over the hold, leakage from other modes, source impurities and relative phase errors, acceptance window, dead time, recovery, afterpulses and correlated dark events. Hard spectral edges give long time tails. Pulse separation and the finite switch-on time must enter the error budget.
+
+For either density $\rho$, let $\tau$ be its trace-one marginal, $m(r)=r\tau r^*$ for the complex storage row $r$, and $J(r,s)$ the expectation of the product of the two row effects in $\rho$. Passive splitting gives one in each with probability $J(r,s)/2$ and two in the first register with probability $J(r,r)/4$. Threshold saturation makes the first marginal genuine click probability $\ell=.70m(r)-.70^2J(r,r)/4$, similarly $h$ for the second. Let $j=.70\times.60J(r,s)/2$. With independent dark probability $d$ the observed double rate is $d^2+d(1-d)(\ell+h)+(1-d)^2j$. The two observed marginal rates are $d+(1-d)\ell,d+(1-d)h$.
+
+| Source | Neither | Left only | Right only | Both |
+|---|---:|---:|---:|---:|
+| Plus | .905825 | .046449 | .042776 | .004950 |
+| Minus | .901170 | .051104 | .047431 | .000295 |
+
+The mean of $Y=(C_L-d)(C_R-d)$ is $(1-d)^2j$. For 8,531 independent launches of one unknown source, select plus at average score at least .002524680549, minus otherwise. Use the [full decision precision](fourtimes-test.csv). The predicted gap is .00465524. The [bounded-score Chernoff rule](spread-check.md#score-and-rejection-rule) uses the two predicted means .00019706 and .00485230 shifted inward by $10^{-5}$ each, giving error at most .01 on either promised source. This systematic allowance is a required calibration target. A mismatch challenges the respective preparation and receiver description. If the assumptions or bias bound cannot be verified, the error claim does not apply.
+
+The scan and refinements used only model predictions, with no measured events. Freeze the rounded settings for this one follow-up before collecting data. No other comparison is confirmatory. The theoretical alternatives in the [click table](fourtimes-clicks.csv) show what different hardware could buy.
+
+* Match the two chambers to the first setting. The score gap vanishes.
+* Instead project each arm onto a controlled superposition of spectral modes. In the orthonormal basis of step 5 use left row coefficients $(1,i)/\sqrt2$ on derivative modes 3 and 4, right row $(1,-i)/\sqrt2$ on ordinary modes 1 and 2. The gap is .03115, with minus now higher. The same bound gives 980 launches, excluding the cost of coherent mode sorting. Removing both quarter turns erases this distinction. A joint projector on the entire plus subspace would work in one ideal trial but is a different measurement again.
+* A classical amplitude obeys the same chamber equation. Classical beams with the same first-order intensity and independent Poisson counts conditional on random intensities would require a separate joint law for those intensities. The two specified pair densities already use quantum mechanics. The experiment tests the sufficiency of the receiver image within that theory.
+
+## Independent audits
+
+1. [Spectra of the matrices](fourtimes-states.csv) verify rank three and orthogonal supports. [Six endpoint integrals](fourtimes-endpoints.csv) computed from the physical time waves at four chosen times give a hidden matrix with three eigenvalues of each sign. At four quadrature nodes a shared entry is wrongly as large as .00145. At 64 it is below $7\times10^{-18}$ while complementary entries have magnitude .00024617.
+2. [Random scans](fourtimes-rank.csv), seed 4206, use 48, 256 and 2,048 settings for the Hermitian measurement matrix on the **six-dimensional** span. At relative singular cutoff $10^{-10}$ the common row has rank 35 out of 36, and independent rows give 36. All common-row occupancy discrepancies are below $2\times10^{-16}$. Removing the middle minus sign from the three-term design gives discrepancies up to .01669 in double storage. The independent gap column precedes the splitter factor. Only the continuous proof treats all possible inputs.
+3. [Exploratory design](fourtimes-search.csv) samples 256, 2,048 and 8,192 independent pairs of settings in the box $[-5,6]$ for time, $[-5,5]$ for carrier-relative pitch and $[.25,2.5]$ for decay. Refine three starts per sample with bounded L-BFGS-B on absolute stored-probability difference via a fixed local sign. The best found gap is .0111061 including the splitter. No optimality is claimed. In the [plot data](fourtimes-data.csv) the two same-row columns precede the splitter, and are halved in the plot for matched arms.
+4. [Refinement](fourtimes-grid.csv) compares spectral integration of top hats with direct DOP853 evolution of the analytic envelopes and their derivatives, starting 27 decay times earlier. Omitted past amplitude is bounded by $e^{-27}$ for each normalized mode. Four nodes give spectral errors above $3\times10^{-5}$. The refined amplitudes agree within $1.4\times10^{-12}$ and probabilities within $2\times10^{-14}$, below the $10^{-7}$ target. Grids are deterministic. The random search measures no experimental variance.
+
+Run [fourtimes.py](fourtimes.py) and [fourtimes_plot.py](fourtimes_plot.py) under [Replay](README.md#replay). Nine tables and a figure reproduced byte for byte.

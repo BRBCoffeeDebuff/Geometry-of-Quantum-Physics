@@ -1,0 +1,15 @@
+# Checking the loss floor
+
+[Guide](lostdial.md) · [Proof](lostdial-proof.md) · [Protocol](lostdial-protocol.md)
+
+Use Python 3.12.14 and the [pinned stack](README.md#replay). Run `python3 -B lostdial.py` and `python3 -B lostdial_plot.py` in this directory. [Computation](lostdial.py) and [plot](lostdial_plot.py) reproduced five tables and the figure byte for byte. No random trials.
+
+* [Limits](lostdial-data.csv). At separation 2 and half power, vacuum at the signal input gives binary error .102470. The best infimum with a protected partner is .0350633. Returning the lost mode and applying the inverse mixer restores the translation with numerical residual below $10^{-14}$. Perfect identification then uses the [47T preparation and measurement](foldedruler.md), a different control from reading a displaced vacuum state.
+* [Finite resources](lostdial-cost.csv). Propagate six real quadratures through preparation, mixing and the decoding squeezer. The extracted covariance block and its cross block agree with an independent vacuum mode within $5\times10^{-14}$. Compare its mean displacement with the analytic effective spacing. Includes the held-out loss fractions and spacings. Only a particular construction is tested at finite excitation.
+* [Circle integrals](lostdial-grid.csv). Compare Fourier summation with a positive wrapped Gaussian sum at 32 through 2048 angular sites. Absolute differences below $10^{-7}$ in tested cases. [Noncyclic blocks](lostdial-block.csv). Form the actual Toeplitz Gram matrix of 8 through 512 coherent states and compute success of the square-root measurement by squaring diagonal entries of its positive square root. The average error at 512 differs from the primary infinite answer by .0001572, down from .01006 at eight. Middle levels approach the limit faster. The right panel of the figure is for these coherent comparison states. No assertion of finite-block optimality.
+
+## One challenge to the implementation
+
+Randomize two neighboring shifts independently with equal probability. Blind the receiver to the choice and record one declaration per start. Verify spacing at most 2.01 and power transmission at most .502 independently. Verify an independent vacuum port, no earlier record after the unknown shift, isolation of the reflected beam and one use only. Count all absent answers as errors. Allow a further .002 absolute probability uncertainty including preparation leakage, trial selection, dark events and readout mistakes. The ordinary channel has error at least .0317688 even with the favorable allowances. A purported perfect reader with only .002 error from imperfections is a deliberately incompatible comparator.
+
+For [313 independent starts](lostdial-test.csv), four or more errors reject that near-perfect claim, fewer challenge the stipulated lossy channel. Worst one-sided risks .00385 and .00992. A surprisingly accurate record calls first for an audit of the accessible modes and advance knowledge. No test here distinguishes the geometric calculation from quantum mechanics. No experimental data.

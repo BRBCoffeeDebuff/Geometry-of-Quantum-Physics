@@ -1,0 +1,24 @@
+name,length,strings,separable,reason,min_PT,accounts
+phase_average,2,4,1,passes,0,00-11 uses 1 needs 4 of 4
+two_radii,2,4,1,passes,0.005453902114,00-11 uses 2 needs 50 of 68
+phase_average,3,8,1,passes,-6.770156196e-17,000-111 uses 1 needs 36 of 36
+two_radii,3,8,1,passes,-8.844221196e-17,000-111 uses 2 needs 10404/5 of 2340
+phase_average,4,16,1,passes,-9.133736741e-17,0000-1111 uses 1 needs 576 of 576
+two_radii,4,16,1,passes,-1.015193161e-16,0000-1111 uses 2 needs 148032 of 148032
+phase_average,5,32,1,passes,-1.680755038e-16,00000-11111 uses 1 needs 14400 of 14400
+two_radii,5,32,1,passes,-2.652544463e-16,00000-11111 uses 2 needs 14760000 of 14760000
+phase_average,6,64,1,passes,-3.591191728e-16,000000-111111 uses 1 needs 518400 of 518400
+two_radii,6,64,1,passes,-4.177631264e-16,000000-111111 uses 2 needs 2123884800 of 2123884800
+endpoints,3,2,1,passes,0,
+missing_endpoint,2,3,0,support mismatch,-0.2060113296,
+missing_middle,3,7,0,support mismatch,-0.1145625337,
+phase_failure,3,8,0,ratio mismatch,-0.125,
+tiny_nonzero,3,8,0,ratio mismatch,-6.59320341e-17,
+mixed_block_pure_impostor,2,2,0,support mismatch,-0.5,
+insufficient,4,7,0,singular obstruction,-0.05917336605,0000-1100 uses 1 needs 1 of 1
+touch,4,7,1,passes,0,0000-1100 uses 1 needs 1 of 2 / 1100-1111 uses 1 needs 1 of 1
+spare,4,7,1,passes,0,0000-1100 uses 1 needs 1 of 4 / 1100-1111 uses 3 needs 1/3 of 1
+singular_ok,4,16,1,passes,-1.14778062e-16,0000-1111 uses 1 needs 1 of 1
+singular_fail,4,16,0,singular obstruction,-0.2028486919,
+negative_pivot,4,16,0,negative pivot,-0.2028486919,
+zero_trap,5,5,1,passes,0,00001-01101 uses 1 needs 1 of 4

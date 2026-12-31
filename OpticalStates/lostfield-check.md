@@ -1,0 +1,14 @@
+# Checking a waveform simulation cost
+
+[Explanation](lostfield.md) · [Proof](lostfield-proof.md) · [Protocol](lostfield-protocol.md)
+
+Run `python3 -B lostfield.py` and `python3 -B lostfield_plot.py` here with Python 3.12.14 and [pinned libraries](README.md#replay). [Solver](lostfield.py) uses [47U](lostdial.py) for the two-mode covariance propagation and coherent comparisons. [Plot](lostfield_plot.py). Four tables and a figure reproduced byte for byte.
+
+* [Mode comparisons](lostfield-data.csv). Use seed 47022 for fixed complex rotations of the input and output coordinates. Compare the explicit spectral integral, a generalized Hermitian eigenproblem and actual covariance and displacement propagation on the selected pair. Agreement within $10^{-7}$ including a held-out four-mode channel and two cases with an exact transparent mode. The projected receiver using the collected signal itself as mode can be suboptimal. For the split example at 16 its effective squared separation falls from 1.74224 to 1.38889. With no excitation both designs give .5. At unrestricted energy the limiting costs are 1 and 2.125.
+* [Continuum](lostfield-edge.csv). Compare the analytic integrals and adaptive quadrature to $10^{-7}$. Compute log errors directly to avoid underflow. [Cutoff and mesh](lostfield-check.csv). At one million excitations per prepared mode the flat signal gives 1568.80. Omitting just the first .001 of the band removes 785.40. A coarse 128-point midpoint rule on the full interval gives only 597.68. Even 32768 points on the truncated interval can miss .019 in the cost. The grid does not simulate independent starts.
+
+## Proposed blind check
+
+Select one of the two procedures in advance, unknown to the scorer. Each procedure uses its own matched signal and retained partner, calibrated to 16 excitations per mode, with a two-mode decoding squeezer and ideal equal-prior binary measurement on the extracted mode. Supply the unknown sign freshly and uniformly. Keep every start including missed responses. Calibrate the spectral distribution, phase reference, transmissions, input vacuum ports, idler retention, total timing and receiver error on independent data. Same total excitation does not guarantee equal energy in joules for different colors. These are tests of two specified procedures, not a comparison against every finite-energy receiver.
+
+Under a combined .002 bound on absolute error probability, [32 or more errors in 428 independent starts](lostfield-test.csv) reject the split prediction in favor of half transmission. Fewer reject the latter against the split procedure. Worst binomial risks .00944 and .00961. Uncontrolled model error invalidates the comparison. Ordinary quantum mechanics predicts the same difference. No physical trials or verification of the assumed ideal binary measurement.
