@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 67J.** Screen whether genuine bright-port payments and a known mean source energy can replace a lower response bound on the mixer monitors.
+**Current assignment — Note 67K.** Screen how to choose the direct probability when the storage bound and detection efficiency change. Find the best guaranteed separation within the payment test.
 
 ## Current assessment
 
@@ -164,14 +164,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 67I |
+| Criterion | Assessment after 67J |
 |---|---|
-| Proof | [67I](LocalExchange/refillcap.md) A bright range of three units covers a half-unit store for this inequality. A two-unit range can miss a refill. |
-| Simplicity | One incoming gate can pay one mark and fill the whole store. |
-| Measurable distinction | [Design](LocalExchange/refillcap-protocol.md) and [simulations](LocalExchange/refillcap-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [67J](LocalExchange/paidchoice.md) The noisy photon score is .90125. Divisible waves with half-unit stores and at most one input unit on average are bounded by .87268. |
+| Simplicity | A two-by-two matrix limits the energy available for repeated direct marks and bright output marks together. |
+| Measurable distinction | [Design](LocalExchange/paidchoice-protocol.md) and [simulations](LocalExchange/paidchoice-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A nominal 95% counting efficiency does not guarantee the uniform meter response. Ordinary clipped Poisson counts can miss that bound.
+**Current limit.** The test requires real energy consumption, independent switch choices and a calibrated source bound. It loses the gap at 95% absorption.
 
 ## Progress
 
@@ -1255,8 +1255,9 @@
 | [67G](LocalExchange/bothlight.md) | Can both mixer energies replace exact unit inputs in the two-gate payment test? | With half-unit stores and unit mean energy, perfect cancellation can fund independent symmetric two-gate reports up to 82.84% efficiency. Above that it fails. |
 | [67H](LocalExchange/equalfeed.md) | How often can equal waves pay a whole sequence, and can one surprise probe test the bill? | With a half-unit reserve, perfect cancellation is compatible with independent reports up to 68.75% over sixteen gates and two thirds in the long run. |
 | [67I](LocalExchange/refillcap.md) | What meter range covers a mark and the refill it can hide? | A bright range of three units covers a half-unit store for this inequality. A two-unit range can miss a refill. |
-| [67J](#from-a-wave-to-a-detector-record) | Screen whether genuine bright-port payments and a known mean source energy can replace a lower response bound on the mixer monitors. | Next |
-| [67K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [67J](LocalExchange/paidchoice.md) | Can randomized routing and actual payments replace the mixer response calibration? | The noisy photon score is .90125. Divisible waves with half-unit stores and at most one input unit on average are bounded by .87268. |
+| [67K](#from-a-wave-to-a-detector-record) | Screen how to choose the direct probability when the storage bound and detection efficiency change. Find the best guaranteed separation within the payment test. | Next |
+| [67L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5309,7 +5310,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 67I.** One incoming gate can pay one mark and fill the whole store.
 
-**Next assignment, 67J.** Screen whether genuine bright-port payments and a known mean source energy can replace a lower response bound on the mixer monitors.
+**Decision 1029, 31 December 2026.** [67J](LocalExchange/paidchoice.md) The noisy photon score is .90125. Divisible waves with half-unit stores and at most one input unit on average are bounded by .87268. The test requires real energy consumption, independent switch choices and a calibrated source bound. It loses the gap at 95% absorption.
+
+**Simplicity check after 67J.** A two-by-two matrix limits the energy available for repeated direct marks and bright output marks together.
+
+**Next assignment, 67K.** Screen how to choose the direct probability when the storage bound and detection efficiency change. Find the best guaranteed separation within the payment test.
 
 ## Define what light could minimize
 
@@ -7570,6 +7575,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[67H · One surprise probe and the cost of a long record](LocalExchange/equalfeed.md)** With a half-unit reserve, perfect cancellation is compatible with independent reports up to 68.75% over sixteen gates and two thirds in the long run.
 
 **[67I · What the meter has to cover](LocalExchange/refillcap.md)** A bright range of three units covers a half-unit store for this inequality. A two-unit range can miss a refill.
+
+**[67J · One switch, two ways to fund a mark](LocalExchange/paidchoice.md)** The noisy photon score is .90125. Divisible waves with half-unit stores and at most one input unit on average are bounded by .87268.
 
 ## Decide what survives
 
