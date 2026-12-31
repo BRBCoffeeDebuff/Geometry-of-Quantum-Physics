@@ -2929,6 +2929,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Four phase settings and one quiet output](OpticalStates/darkcarry.md) · A bound on mean blank photons and a phase response imply sharp delivery and entanglement guarantees. Rare bright outputs defeat replacing the mean by a nonempty fraction.
 
+## 659. One sign can test an entire two-state message
+
+[One sign can test an entire two-state message](OpticalStates/onesignmode.md) · Uniform phase sampling and a sign of the field give sharp transfer bounds without blank-energy estimates. Four evenly spaced settings alone can mistake five photons for one.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

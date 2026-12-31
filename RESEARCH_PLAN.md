@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 56F.** Screen whether a bounded sign measurement of the outgoing quadrature, averaged over phase, can certify the same code without a separate blank test or an energy bound.
+**Current assignment — Note 56G.** Screen the exact quantum measurement of a finite optical reference and balanced number difference. Can one keep a rigorous sign test without an infinitely strong local oscillator?
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 56E](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 56F](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What a blank input tells us about phase](OpticalStates/what-a-blank-tells-us.md) Ordinary optical geometry relates a change of routing to light emitted with the signal blocked. Four calibrated probes give a visible-output bound even with hidden exits. The quantum vacuum and action scale are inputs. [Replay Notes 55U–56D](OpticalStates/README.md#replay).
 
@@ -68,14 +68,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 56E |
+| Criterion | Assessment after 56F |
 |---|---|
-| Proof | [Derivation](OpticalStates/darkcarry-proof.md) and boundary of validity. |
-| Simplicity | A single angle bound certifies an output channel after assuming the quantum code. It does not explain why that code occurs. |
-| Measurable distinction | [Tests](OpticalStates/darkcarry-check.md) and [results](OpticalStates/darkcarry-data.csv). |
+| Proof | [Derivation](OpticalStates/onesignmode-proof.md) and boundary of validity. |
+| Simplicity | A one-bit decision replaces high dynamic range. The oscillator sign, continuous phase distribution and prepared two-state code remain inputs. |
+| Measurable distinction | [Tests](OpticalStates/onesignmode-check.md) and [results](OpticalStates/onesignmode-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** An unrestricted blank photon mean cannot be bounded from finitely many quiet threshold records.
+**Current limit.** A finite reference need not behave like an ideal quadrature meter for arbitrarily bright inputs. Unverified setting leakage breaks the proof.
 
 ## Progress
 
@@ -869,8 +869,9 @@
 | [56C](OpticalStates/blankphase.md) | Can a quarter-turn change the routing of a passive optical device? | Two complete output power profiles bound the required signal gain and, in conventional Gaussian optics, the photon yield on a blank. The bounds are sharp. One missing port can defeat both inferences. |
 | [56D](OpticalStates/seenblank.md) | Can we infer blank light at visible outputs alone? | Absolute strengths from four vacuum and one-photon superpositions give a sharp blank photon floor at just the collected outputs, even for a nonlinear device. An exactly dark blank forces the two mean responses to be quarter-turns. |
 | [56E](OpticalStates/darkcarry.md) | Can a dark blank and two phase differences certify the transfer of one photon? | A bound on mean blank photons and a phase response imply sharp delivery and entanglement guarantees. Rare bright outputs defeat replacing the mean by a nonempty fraction. |
-| [56F](#from-a-wave-to-a-detector-record) | Can a detector recording just the sign of a field rule out the bright tail? | Next |
-| [56G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [56F](OpticalStates/onesignmode.md) | Can an output sign test certify quantum transfer without an energy cutoff? | Uniform phase sampling and a sign of the field give sharp transfer bounds without blank-energy estimates. Four evenly spaced settings alone can mistake five photons for one. |
+| [56G](#from-a-wave-to-a-detector-record) | How much optical reference must be supplied to turn this sign into two actual detector readings? | Next |
+| [56H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3723,7 +3724,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 56E.** A single angle bound certifies an output channel after assuming the quantum code. It does not explain why that code occurs.
 
-**Next assignment, 56F.** Screen whether a bounded sign measurement of the outgoing quadrature, averaged over phase, can certify the same code without a separate blank test or an energy bound.
+**Seven hundred and thirty-ninth decision, 31 December 2026.** [56F](OpticalStates/onesignmode.md) replaces the unbounded output means with a one-bit test and a sharp gap to every higher pair in an ideal oscillator.
+
+**Simplicity check after 56F.** A one-bit decision replaces high dynamic range. The oscillator sign, continuous phase distribution and prepared two-state code remain inputs.
+
+**Next assignment, 56G.** Screen the exact quantum measurement of a finite optical reference and balanced number difference. Can one keep a rigorous sign test without an infinitely strong local oscillator?
 
 ## Define what light could minimize
 
@@ -5404,6 +5409,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[56D · Four preparations tell us what an empty input must produce](OpticalStates/seenblank.md)** Absolute strengths from four vacuum and one-photon superpositions give a sharp blank photon floor at just the collected outputs, even for a nonlinear device. An exactly dark blank forces the two mean responses to be quarter-turns.
 
 **[56E · Four phase settings and one quiet output](OpticalStates/darkcarry.md)** A bound on mean blank photons and a phase response imply sharp delivery and entanglement guarantees. Rare bright outputs defeat replacing the mean by a nonempty fraction.
+
+**[56F · One sign can test an entire two-state message](OpticalStates/onesignmode.md)** Uniform phase sampling and a sign of the field give sharp transfer bounds without blank-energy estimates. Four evenly spaced settings alone can mistake five photons for one.
 
 ## Decide what survives
 
