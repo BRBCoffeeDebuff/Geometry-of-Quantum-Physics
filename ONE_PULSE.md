@@ -2913,6 +2913,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A fair choice and a balanced mixer](OpticalStates/oneanglelaw.md) · Equal event rates for every perpendicular pair before and after one balanced mixing angle force quadratic probabilities in real dimension at least three. Average errors have sharp dimension-independent bounds.
 
+## 655. How much interference does a slow reader lose?
+
+[How much interference does a slow reader lose?](OpticalStates/beattime.md) · For adjacent harmonics the shortest positive average that hides a simultaneous turn also keeps the strongest possible beat. At an octave it retains only 57.7% of the amplitude.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
