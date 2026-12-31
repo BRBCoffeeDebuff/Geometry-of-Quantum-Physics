@@ -3233,6 +3233,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [When silence moves an estimate](OpticalStates/biasedjump.md) · The known unambiguous receiver also minimizes share movement for known bias. A fixed binary meter minimizing worst-case cost instead reveals the path occasionally.
 
+## 735. When a shorter list costs less
+
+[When a shorter list costs less](OpticalStates/shortlist.md) · At half coherence on three equal paths an exclusion costs one sixth while occasional whole revelation costs one third. Nested lists attain the sharp bound at every deadline.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
