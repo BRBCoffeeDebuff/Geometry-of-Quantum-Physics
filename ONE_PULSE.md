@@ -3297,6 +3297,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Check what the silent detector is holding](OpticalStates/silentbudget.md) · A bound on excitation during silence and the early count probabilities can replace the initial rate estimate for an autonomous meter. Finite resolution leaves an explicit allowance for the first bin.
 
+## 751. A mark can keep its timing when the payment changes
+
+[A mark can keep its timing when the payment changes](OpticalStates/markcell.md) · A stationary cell can record a beat inside a degenerate energy sector. The same timing and path law admits a continuum of mark energies.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

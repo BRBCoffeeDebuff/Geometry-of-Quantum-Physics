@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 59T.** Screen which time and path laws survive a passive energy-conserving implementation with no external phase reference. Identify the costs of the clock, the durable mark and a reset separately.
+**Current assignment — Note 59U.** Price the tick sequence using a single autonomous Hamiltonian bounded below. Start with a scalar exponential silent amplitude and permanently distinguishable cells.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 59S](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 59T](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [Can a timestamp tell us where light went?](OpticalStates/what-silence-costs.md) The meter itself can generate the timing pattern. Checking its remaining energy can limit that effect even when an early burst is too fast to resolve. [Replay Notes 59M–59S](OpticalStates/README.md#replay).
 
@@ -92,14 +92,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 59S |
+| Criterion | Assessment after 59T |
 |---|---|
-| Proof | [Derivation](OpticalStates/silentbudget-proof.md) and boundary of validity. |
-| Simplicity | The same remaining-time evolution can be started partway through the run. Its mean cost can be checked by random interruption. |
-| Measurable distinction | [Tests](OpticalStates/silentbudget-check.md) and [results](OpticalStates/silentbudget-data.csv). |
+| Proof | [Derivation](OpticalStates/markcell-proof.md) and boundary of validity. |
+| Simplicity | A two-block unitary transfers the chosen payment with the same contraction on the continuing branch. |
+| Measurable distinction | [Tests](OpticalStates/markcell-check.md) and [results](OpticalStates/markcell-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The result needs an autonomous jump instrument and a calibrated energy scale. Its conservative constants limit experimental sensitivity.
+**Current limit.** The cell sequence assumes an ordered supply of blanks and a step clock.
 
 ## Progress
 
@@ -985,8 +985,9 @@
 | [59Q](OpticalStates/selftimer.md) | Can a detector supply its own clock? | Starting energy and the initial count rate control the whole time and path law of an autonomous absorbing meter. Two internal levels attain the sixth-root exponent. |
 | [59R](OpticalStates/hiddenstart.md) | Can a regular waiting law replace the initial rate? | An autonomous meter with zero initial energy can approach exponential waiting and retain strong path timing. The missing cost appears as a growing excitation in the silent meter. |
 | [59S](OpticalStates/silentbudget.md) | Can a random energy check replace an inaccessible initial rate? | A bound on excitation during silence and the early count probabilities can replace the initial rate estimate for an autonomous meter. Finite resolution leaves an explicit allowance for the first bin. |
-| [59T](#from-a-wave-to-a-detector-record) | Does the timing mechanism still work when the detector and record must conserve energy together? | Next |
-| [59U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [59T](OpticalStates/markcell.md) | Can a detector conserve energy on every tick and still reveal a path by timing? | A stationary cell can record a beat inside a degenerate energy sector. The same timing and path law admits a continuum of mark energies. |
+| [59U](#from-a-wave-to-a-detector-record) | How expensive is a clock that supplies an exact sequence of opportunities? | Next |
+| [59V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4219,7 +4220,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 59S.** The same remaining-time evolution can be started partway through the run. Its mean cost can be checked by random interruption.
 
-**Next assignment, 59T.** Screen which time and path laws survive a passive energy-conserving implementation with no external phase reference. Identify the costs of the clock, the durable mark and a reset separately.
+**Eight hundred and thirty-first decision, 31 December 2026.** [59T](OpticalStates/markcell.md) separates the additive payment from the generator supplying the ticks. A nondegenerate meter with one invertible silent operator has nonincreasing report probabilities.
+
+**Simplicity check after 59T.** A two-block unitary transfers the chosen payment with the same contraction on the continuing branch.
+
+**Next assignment, 59U.** Price the tick sequence using a single autonomous Hamiltonian bounded below. Start with a scalar exponential silent amplitude and permanently distinguishable cells.
 
 ## Define what light could minimize
 
@@ -6084,6 +6089,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[59R · A normal waiting curve can conceal an energetic counter](OpticalStates/hiddenstart.md)** An autonomous meter with zero initial energy can approach exponential waiting and retain strong path timing. The missing cost appears as a growing excitation in the silent meter.
 
 **[59S · Check what the silent detector is holding](OpticalStates/silentbudget.md)** A bound on excitation during silence and the early count probabilities can replace the initial rate estimate for an autonomous meter. Finite resolution leaves an explicit allowance for the first bin.
+
+**[59T · A mark can keep its timing when the payment changes](OpticalStates/markcell.md)** A stationary cell can record a beat inside a degenerate energy sector. The same timing and path law admits a continuum of mark energies.
 
 ## Decide what survives
 
