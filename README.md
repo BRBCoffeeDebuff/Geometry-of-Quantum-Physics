@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Keep one lamp dim and open the other shutter](LocalExchange/dimarm.md) If the dim lamp lights on 20% of launches and gets one ninth of sole marks, at least 10% of launches light both lamps. The bound is sharp. [Limits and next step](LocalExchange/README.md#research-record)
 
+[What does a 70/30 result actually tell us?](LocalExchange/what-seventy-means.md) A uniform split of detector efficiency can reproduce every fraction among single marks. Counting blanks and coincidences exposes the difference. [Tests, limits and replay](LocalExchange/README.md).
+
 [What comes out when light leaves a mark?](LocalExchange/what-leaves.md) A softer outgoing photon can pay for a material change. Four checks on the incident pulse and an energy budget predict which of two phases should write more often. [Proofs and replay](LocalExchange/README.md).
 
 [Can the wave choose a detector and pay for the mark?](LocalExchange/what-raises-a-mark.md) A second button press can reduce the marked fraction from 45% to 9%. A separate test shows how a small bias hidden inside a blank display can imitate a coherent receiver. [Proofs and replay](LocalExchange/README.md).

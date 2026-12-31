@@ -30,7 +30,7 @@ At fixed total, changing the splitter also changes B's input. Stability then has
 
 ## One instrument, two settings
 
-Use the [uniform complementary attenuators](simplexloss.md) with coherent means $(4,.5)$ just before attenuation. Put the independent shutter after the splitter on A. Do not renormalize the other input. In the model B lights on $r_0=1-2(1-e^{-.5})=.2130613$ of launches. The zero-score lower bound on coincidences with A open is .114694… . Standard Poisson counting with those attenuators gives the stronger prediction below.
+Use the [uniform complementary attenuators](simplexloss.md) with coherent means $(4,.5)$ just before attenuation. Put the independent shutter after the splitter on A. Do not renormalize the other input. In the model B lights on $r_0=1-2(1-e^{-.5})=.2130613$ of launches. The zero-score lower bound on coincidences with A open is about .114694. Standard Poisson counting with those attenuators gives the stronger prediction below.
 
 | A setting | A alone | B alone | Both | Neither | Total B |
 |---|---:|---:|---:|---:|---:|
