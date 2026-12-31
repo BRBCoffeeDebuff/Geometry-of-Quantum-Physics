@@ -20,7 +20,8 @@ with TemporaryDirectory() as scratch:
     env["MPLCONFIGDIR"] = str(work/"matplotlib")
     env["XDG_CACHE_HOME"] = str(work/"cache")
     copyfile(root/"common.py", work/"common.py")
-    for p in sorted(root.glob("*.py")):
+    # Note 61F reads 61E's exact cells. Rebuild that input from source first.
+    for p in sorted(root.glob("*.py"), key=lambda p: (p.name == "exceptions.py", p.name)):
         if p.name in {"common.py","verify.py"}:
             continue
         copyfile(p, work/p.name)
