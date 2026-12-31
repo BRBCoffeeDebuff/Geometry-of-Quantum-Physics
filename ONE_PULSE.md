@@ -3237,6 +3237,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [When a shorter list costs less](OpticalStates/shortlist.md) · At half coherence on three equal paths an exclusion costs one sixth while occasional whole revelation costs one third. Nested lists attain the sharp bound at every deadline.
 
+## 736. One meter for unknown inputs
+
+[One meter for unknown inputs](OpticalStates/anyinput.md) · For three and four paths short lists minimize worst total share movement. Dividing by the full reveal price admits every calibrated mask family.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
