@@ -3021,6 +3021,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Average the noise and keep the wave](OpticalStates/averagepulse.md) · Sixteen independent copies and a fresh Gaussian blank bound the two-count rate by 14.71% at ideal calibration versus 20.57% in ordinary coherent optics. The pulse law may be singular.
 
+## 682. One splitter and one lamp
+
+[One splitter and one lamp](OpticalStates/oneattenuator.md) · A single attenuated input of arbitrary law gives a click ceiling of 11.09% with a hidden uniform phase and a calibrated classical pair. Ordinary coherent counting predicts 18.95%.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
