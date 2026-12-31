@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 65G.** Screen a two-level reference used repeatedly without recharge. Can an unchanged energy histogram hide the loss of a phase standard, and what follows for the sum of the measured contrasts?
+**Current assignment — Note 65H.** Screen comparison of each sign with its predecessor. Can a receiver using only a two-level memory sustain relative phase readings while it pays each meter on time?
 
 ## Current assessment
 
@@ -146,14 +146,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 65F |
+| Criterion | Assessment after 65G |
 |---|---|
-| Proof | [65F](LocalExchange/depositpolygon.md) The four-level example permits 48.94% contrast jointly, compared with 59.45% from the stronger separate limit. The binary decision polygon is established prior work. |
-| Simplicity | Drawing two paths replaces optimization over hidden assignments. A separate weighted count checks the worked example. |
-| Measurable distinction | [Design](LocalExchange/depositpolygon-protocol.md) and [simulations](LocalExchange/depositpolygon-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [65G](LocalExchange/clockreuse.md) With a two-level reference and secret independent signs, the best cumulative contrast grows as the square root of the number of pulses. The clock populations can stay exactly unchanged. |
+| Simplicity | One angle prices both the current contrast and the remaining coherence, even with degenerate memory. |
+| Measurable distinction | [Design](LocalExchange/clockreuse-protocol.md) and [simulations](LocalExchange/clockreuse-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** All output levels must be available. The full coherent reference and the two possible energy bands are supplied.
+**Current limit.** The clock is the only reusable energy store and the input signs stay hidden. Fresh phase references change the answer.
 
 ## Progress
 
@@ -1182,8 +1182,9 @@
 | [65D](LocalExchange/dialmean.md) | Can a few very late reports buy a better clock? | For a four-position dial the sharp large-mean score loss is about 1.578 divided by mean delay squared in slots. A capped test keeps late reports. |
 | [65E](LocalExchange/tworeceipts.md) | How much beat can two measured deposits leave? | With three equally populated reference levels and 10% exchanges on each pure input, the sharp beat contrast is 47.61%. Multiplying the separate limits gives a false 40% ceiling. |
 | [65F](LocalExchange/depositpolygon.md) | What can two separate energy histograms tell us together? | The four-level example permits 48.94% contrast jointly, compared with 59.45% from the stronger separate limit. The binary decision polygon is established prior work. |
-| [65G](#from-a-wave-to-a-detector-record) | Screen a two-level reference used repeatedly without recharge. Can an unchanged energy histogram hide the loss of a phase standard, and what follows for the sum of the measured contrasts? | Next |
-| [65H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [65G](LocalExchange/clockreuse.md) | Can an unchanged ladder keep reading phase indefinitely? | With a two-level reference and secret independent signs, the best cumulative contrast grows as the square root of the number of pulses. The clock populations can stay exactly unchanged. |
+| [65H](#from-a-wave-to-a-detector-record) | Screen comparison of each sign with its predecessor. Can a receiver using only a two-level memory sustain relative phase readings while it pays each meter on time? | Next |
+| [65I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5007,7 +5008,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 65F.** Drawing two paths replaces optimization over hidden assignments. A separate weighted count checks the worked example.
 
-**Next assignment, 65G.** Screen a two-level reference used repeatedly without recharge. Can an unchanged energy histogram hide the loss of a phase standard, and what follows for the sum of the measured contrasts?
+**Decision 974, 31 December 2026.** [65G](LocalExchange/clockreuse.md) With a two-level reference and secret independent signs, the best cumulative contrast grows as the square root of the number of pulses. The clock populations can stay exactly unchanged. The clock is the only reusable energy store and the input signs stay hidden. Fresh phase references change the answer.
+
+**Simplicity check after 65G.** One angle prices both the current contrast and the remaining coherence, even with degenerate memory.
+
+**Next assignment, 65H.** Screen comparison of each sign with its predecessor. Can a receiver using only a two-level memory sustain relative phase readings while it pays each meter on time?
 
 ## Define what light could minimize
 
@@ -7158,6 +7163,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[65E · The clock can help pay for a deposit](LocalExchange/tworeceipts.md)** With three equally populated reference levels and 10% exchanges on each pure input, the sharp beat contrast is 47.61%. Multiplying the separate limits gives a false 40% ceiling.
 
 **[65F · Two energy histograms give one polygon](LocalExchange/depositpolygon.md)** The four-level example permits 48.94% contrast jointly, compared with 59.45% from the stronger separate limit. The binary decision polygon is established prior work.
+
+**[65G · A clock can lose phase without losing mean energy](LocalExchange/clockreuse.md)** With a two-level reference and secret independent signs, the best cumulative contrast grows as the square root of the number of pulses. The clock populations can stay exactly unchanged.
 
 ## Decide what survives
 
