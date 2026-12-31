@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · What do two copies of a record prove?](what-two-records-prove.md)**
+**[New guide · Did the detector keep its answer?](what-a-record-keeps.md)**
+
+Notes 65U–65Z test the lifetime and cost of a detector record. [Memory](keptbit.md) · [Three readings](restingbit.md) · [Continuous thermal cost](continuousbit.md) · [Triangle](threebits.md) · [Later changes](laterbit.md) · [Hidden switches](insidebit.md)
+
+**[Previous guide · What do two copies of a record prove?](what-two-records-prove.md)**
 
 Notes 65P–65T separate readable information from reversibility and test the energy supply. [Disagreement](separatereaders.md) · [Invisible phase](hiddenphase.md) · [Payment](paidcopies.md) · [Joint table](supplytable.md) · [Direct exchange](oneexchange.md)
 
@@ -79,6 +83,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 66A** · Return to formation of the record. Screen whether a local thermal activation mechanism driven by a wave history can force both squared port weights and a fixed transfer. Keep dark events and reverse transitions and compare a conventional absorber.
 
 ## Replay
+
+**31 December 2026 check through 65Z.** From the [65T checkpoint](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/117f45c05cfbb0fb5b14421f252776a4e80ecf73) through [65Z](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/724e5fdca63fd6017de5830ba8d3aa5a55b9af29), six studies added 22 tables and six figures. A full isolated replay through 65X reproduced 485 tables and 154 figures byte for byte. Separate runs of the same checker on 65Y and 65Z each reproduced four tables and one figure. Those last two programs were verified in isolated copies while the larger replay was running. The [guide and combined error budget](what-a-record-keeps.md) distinguish thermal modeling from a theory of the first outcome. All data are simulated.
 
 **31 December 2026 check through 65T.** From the [65O checkpoint](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/83010828a8a8bf86583caa06f0e4099e71fb5e78) through [65T](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/437995b712812bdde56c8de88f0c6bd36f3dbcc3), five studies added 17 tables and five figures. The full isolated run through 65S reproduced 467 tables and 149 figures byte for byte. A separate run of the same checker with the final 65T program and common utilities reproduced its four tables and one figure. The [guide and combined error budget](what-two-records-prove.md) compare the five designs. All trials are simulated.
 
@@ -1669,7 +1675,7 @@ Next step at this checkpoint — Screen how many actual display switches can occ
 
 ### [65Z · What happens between the readings?](insidebit.md)
 
-How many times did the bit actually switch between readings? Three equilibrium readings give a sharp lower bound on the mean number of display changes. Except for a single relaxation rate, the same full table permits arbitrarily many changes on average.
+How many times did the bit actually switch between readings? Three equilibrium readings give a sharp lower bound on the mean number of display changes. When the early correlations require more than one spectral value, the same table permits arbitrarily many changes on average.
 
 A quarter-interval test avoids counting every switch. It exposes a gate that preserves every whole-tick reading. Endpoint agreement can mask erasure followed by restoration. No heat per switch or cause of a first mark follows.
 

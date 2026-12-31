@@ -6,7 +6,7 @@ A recorded zero can look exactly right while the hardware behind it is still mov
 
 Watch a resting detector three times, equally spaced. When the middle reading is zero, count how often one neighbor is different, and how often **both** are different. Then write a definite zero in fresh experiments and see how often it changes over the same interval.
 
-In a worked example the change rate rises from 25% at rest to 56.25% after writing. Those two rates alone require at least **.22034** units of hidden free energy in units of $k_BT$. The third reading raises the minimum to **.35688**. An explicit three-state model attains it. This is a cost of preparing a distribution, conditional on the model. It is neither a fixed packet of action nor the energy lost as heat in a single trial.
+In a worked example the change rate rises from 25% at rest to 56.25% after writing. Those two rates alone require at least **.22034** times $k_BT$ in hidden free energy. The third reading raises the minimum to **.35688**. An explicit three-state model attains it. This is a cost of preparing a distribution, conditional on the model. It is neither a fixed packet of action nor the energy lost as heat in a single trial.
 
 ![The third resting reading sharpens the cost. Independent reversible examples give a lower bound, often well below the actual cost.](restingbit.png)
 

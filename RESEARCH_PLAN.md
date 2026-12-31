@@ -10,19 +10,21 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 65T | What would advance the explanation |
+| Link in the argument | What survived through 65Z | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [A surface of least squared slope](LocalExchange/what-one-delay-fixes.md) represents continuous action. [Harmonic extension](LocalExchange/thresholdlag.md) also predicts a timing limit from spectral sorting. | Explain why a universal spacing should survive rescaling the wave. A boundary description alone allows continuous amplitudes. |
 | Wave and probabilities | [Phase balance](LocalExchange/fourphases.md) can force quadratic means. The [finite precision counterexample](LocalExchange/tinyripple.md) prevents assuming this from near balance alone. | Derive the physical balance and predict the probabilities of zero, one and multiple records with independently fixed couplings. |
 | Clock and energy | [One coherent counter](LocalExchange/balanceprobe.md) preserves phase when measuring an energy difference. [A translating timestamp](LocalExchange/timeleft.md) limits the amount a passive store can keep. | Derive a causal contact and account for hidden energy, reset and the supply scale. |
-| Outcome and record | [Continuous routing](PhaseRouting/FollowUp/README.md) admits splits. [Two memories](LocalExchange/what-two-records-prove.md) bound interference, yet their direct readings can miss a phase that controls reversal. | Derive the selection of a single record. Predict its persistence under a delayed probe and account for the reservoir, losses and reset. |
+| Outcome and record | [Continuous routing](PhaseRouting/FollowUp/README.md) admits splits. [Two memories](LocalExchange/what-two-records-prove.md) can miss a recoverable phase. [Three readings](LocalExchange/what-a-record-keeps.md) bound later agreement but can hide many switches. | Derive the formation of one mark. Account for its probability, energy, lifetime, reverse transitions and reset. |
 
-**Decision after 65T.** Keep the [boundary calculation](LocalExchange/what-a-boundary-predicts.md) for wave timing and the [geometric bound](LocalExchange/separatereaders.md) for competing records. Neither picks a unique detector. Different apparatus phases can give the same direct readings and different recoveries. A [shorter exchange test](LocalExchange/oneexchange.md) checks the preparation using a known coupling. It leaves the energy scale and measurement rule as inputs.
+**Decision after 65Z.** Keep the [boundary calculation](LocalExchange/what-a-boundary-predicts.md) for wave timing and the [triangle](LocalExchange/threebits.md) for detector memory. They answer different questions. The wave and writing payment alone cannot fix a record's lifetime. The [later prediction](LocalExchange/laterbit.md) and [early test](LocalExchange/insidebit.md) require passive measurements and homogeneous thermal relaxation. Return to the original creation of the mark, retaining the thermal controls as independent checks.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[Did the detector keep its answer?](LocalExchange/what-a-record-keeps.md) Two detectors agree on every pattern of three readings. One kept its answer throughout 62% of intervals and the other only 34%. A triangle tests when a thermal model is possible. [Proofs and replay](LocalExchange/README.md).
 
 [What do two copies of a record prove?](LocalExchange/what-two-records-prove.md) Two memories can agree on every direct test and differ in how much interference we can restore. A joint energy reading and one exchange pulse test a hidden phase relation. [Proofs and replay](LocalExchange/README.md).
 
@@ -154,9 +156,9 @@
 
 | Criterion | Assessment after 65Z |
 |---|---|
-| Proof | [65Z](LocalExchange/insidebit.md) Three equilibrium readings give a sharp lower bound on the mean number of display changes. Except for a single relaxation rate, the same full table permits arbitrarily many changes on average. |
+| Proof | [65Z](LocalExchange/insidebit.md) Three equilibrium readings give a sharp lower bound on the mean number of display changes. When the early correlations require more than one spectral value, the same table permits arbitrarily many changes on average. |
 | Simplicity | A quarter-interval test avoids counting every switch. It exposes a gate that preserves every whole-tick reading. |
-| Measurable distinction | [Design](LocalExchange/insidebit-protocol.md) and [simulations](LocalExchange/insidebit-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Measurable distinction | [Design](LocalExchange/insidebit-protocol.md) and [simulations](LocalExchange/insidebit-data.csv) compare constant thermal rates with a clocked gate. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
 **Current limit.** Endpoint agreement can mask erasure followed by restoration. No heat per switch or cause of a first mark follows.
@@ -1207,7 +1209,7 @@
 | [65W](LocalExchange/continuousbit.md) | How much extra cost follows from a thermal memory running continuously? | The same four readings force hidden free energy above .42284 thermal units for continuous reversible rates. The discrete minimum was .35688. Four connected states approach the higher limit. |
 | [65X](LocalExchange/threebits.md) | Can three readings rule out every reversible thermal rate model? | Three inequalities characterize every stationary binary triple compatible with continuous detailed balance. A connected model needs at most four states, and the exact minimum follows from two variances for positive flow. |
 | [65Y](LocalExchange/laterbit.md) | What can the first three readings predict at any later delay? | For the worked early triple, the sharp endpoint change range after twelve delays runs from .28571 to .44245. Connected models approach both limits with all eight frequencies fixed. |
-| [65Z](LocalExchange/insidebit.md) | How many times did the bit actually switch between readings? | Three equilibrium readings give a sharp lower bound on the mean number of display changes. Except for a single relaxation rate, the same full table permits arbitrarily many changes on average. |
+| [65Z](LocalExchange/insidebit.md) | How many times did the bit actually switch between readings? | Three equilibrium readings give a sharp lower bound on the mean number of display changes. When the early correlations require more than one spectral value, the same table permits arbitrarily many changes on average. |
 | [66A](#from-a-wave-to-a-detector-record) | Return to formation of the record. Screen whether a local thermal activation mechanism driven by a wave history can force both squared port weights and a fixed transfer. Keep dark events and reverse transitions and compare a conventional absorber. | Next |
 | [66B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
@@ -1308,6 +1310,7 @@ This is the project's “time space” hypothesis. Its strongest form says the g
 | **What does a phase record say about stored energy?** | [65E–65J](LocalExchange/what-the-clock-spends.md) separate a repeated clock reading from comparison with the previous pulse. All phase reports and the final clock can agree with fourfold different energy gains. | Bound the actual gain event by event. Check what happens to phase when an observer reads the total energy. Include heat, losses and work by the reader. |
 | **Can the geometry of time select a detector?** | [65K–65O](LocalExchange/what-a-boundary-predicts.md) use a boundary surface to price delay and predict another pulse. Even the best analyzer can give an unattainable timing ceiling. | Test whether physically separate readable records select a basis and identify which dynamics actually write them. |
 | **What do the copies establish?** | [65P–65T](LocalExchange/what-two-records-prove.md) bound the interference available after imperfect records, exhibit an invisible phase and give an energy test that tolerates extra levels. | Calibrate initial accuracy and energy. Test how long a record survives and which dynamics control that time. |
+| **Did the record survive?** | [65U–65Z](LocalExchange/what-a-record-keeps.md) give a triangle for three resting readings, a hidden free energy bound and sharp predictions before and after the sampling interval. A return to the same display can conceal many flips. | Test formation of the first mark with measured dark rates, reverse transitions, coupling and energy transfer. |
 | **Possible common explanation** | The same rule for composing adjacent regions predicts a phase, a causal response, a probability and a unit of action. | Write the map in both directions, identify what gets discarded, and exhibit a held-out test. Count all assumptions about the Hilbert space, probability, calibration, state, boundary clock, geometry and constants. Retire any claimed derivation that puts the answer into the encoding. |
 
 **Update after 44Z.** A prescribed waveform on a boundary and a table of chances require different data. [Minimizing the surface cost directly on the chances](OpticalStates/freerim.md) fails at 60°. Conversely, the [comb reconstruction](OpticalStates/teeth-proof.md) can determine every power while losing phase and timing information. Preserve a phase-sensitive comparison in any proposed physical encoding. [Distance and delay](OpticalStates/distance-and-delay.md) gives the worked examples.
@@ -5112,7 +5115,7 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 65Y.** Two early endpoint comparisons bound any later one. A single family realizes the full interval at each fixed later delay.
 
-**Decision 993, 31 December 2026.** [65Z](LocalExchange/insidebit.md) Three equilibrium readings give a sharp lower bound on the mean number of display changes. Except for a single relaxation rate, the same full table permits arbitrarily many changes on average. Endpoint agreement can mask erasure followed by restoration. No heat per switch or cause of a first mark follows.
+**Decision 993, 31 December 2026.** [65Z](LocalExchange/insidebit.md) Three equilibrium readings give a sharp lower bound on the mean number of display changes. When the early correlations require more than one spectral value, the same table permits arbitrarily many changes on average. Endpoint agreement can mask erasure followed by restoration. No heat per switch or cause of a first mark follows.
 
 **Simplicity check after 65Z.** A quarter-interval test avoids counting every switch. It exposes a gate that preserves every whole-tick reading.
 
@@ -7306,7 +7309,7 @@ Recover ray optics, classical field transport and detector behavior in their app
 
 **[65Y · How much can a later reading differ?](LocalExchange/laterbit.md)** For the worked early triple, the sharp endpoint change range after twelve delays runs from .28571 to .44245. Connected models approach both limits with all eight frequencies fixed.
 
-**[65Z · What happens between the readings?](LocalExchange/insidebit.md)** Three equilibrium readings give a sharp lower bound on the mean number of display changes. Except for a single relaxation rate, the same full table permits arbitrarily many changes on average.
+**[65Z · What happens between the readings?](LocalExchange/insidebit.md)** Three equilibrium readings give a sharp lower bound on the mean number of display changes. When the early correlations require more than one spectral value, the same table permits arbitrarily many changes on average.
 
 ## Decide what survives
 

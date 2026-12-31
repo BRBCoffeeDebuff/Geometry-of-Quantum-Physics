@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[Did the detector keep its answer?](LocalExchange/what-a-record-keeps.md) Two detectors agree on every pattern of three readings. One kept its answer throughout 62% of intervals and the other only 34%. A triangle tests when a thermal model is possible. [Proofs and replay](LocalExchange/README.md).
+
 [What do two copies of a record prove?](LocalExchange/what-two-records-prove.md) Two memories can agree on every direct test and differ in how much interference we can restore. A joint energy reading and one exchange pulse test a hidden phase relation. [Proofs and replay](LocalExchange/README.md).
 
 [Can the geometry of a wave tell us when it arrives?](LocalExchange/what-a-boundary-predicts.md) Two arrows bound the early part of a flash. One timing measurement can predict a second pulse. A change of analyzer breaks the proposed fastest rule. [Proofs and replay](LocalExchange/README.md).
