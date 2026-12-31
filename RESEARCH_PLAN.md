@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 64C.** Screen whether one broad pulse and a calibrated mean and quiet fraction can force a constant action per mark with no frequency tagging. Seek a sharp finite error test.
+**Current assignment — Note 64D.** Screen a simpler test using the shape of the measured energy spectrum on exactly one count. Try a single bounded comparison with an independently calibrated log-frequency profile, including resolution and unseen losses.
 
 ## Current assessment
 
@@ -122,14 +122,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 64B |
+| Criterion | Assessment after 64C |
 |---|---|
-| Proof | [64B](LocalExchange/colorcost.md) With energy transforming like frequency, a fixed delay and calibrated Poisson counts give an action-weighted mixture of frequencies times a common random payment, plus possible silent energy. |
-| Simplicity | The same time delay supplies spectral additivity and amplitude scaling. A separate frequency choice law is unnecessary for this total-energy representation. |
-| Measurable distinction | [Design](LocalExchange/colorcost-protocol.md) and [simulations](LocalExchange/colorcost-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [64C](LocalExchange/twoprices.md) Two bounded averages at suitably separated scales certify a common action in the calorimetric model. A mixture at 0.05, 0.5 and 40 can exactly mimic one unit at the usual ratio two. |
+| Simplicity | The spectral range gives a sufficient score ratio. The inference uses one pulse without resolving its individual colors. |
+| Measurable distinction | [Design](LocalExchange/twoprices-protocol.md) and [simulations](LocalExchange/twoprices-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The inferred frequency need not be a measured tag. Neither the mean energy nor conservation in distribution fixes the amount of action per count.
+**Current limit.** An accurately known mean would already rule out the wide-band impostor. Uniform tail bounds need substantially higher precision than a comparison of two models.
 
 ## Progress
 
@@ -1128,8 +1128,9 @@
 | [63Z](LocalExchange/clusters.md) | Does a delay that preserves the whole count distribution force single events? | The full count law has independent Poisson groups with rate proportional to wave action under calibrated symmetry, weak-field stability and convolution through one delay. Groups of any positive integer size remain possible. |
 | [64A](LocalExchange/pairedmark.md) | Can a quiet bit and a continuous reading certify one payment per count? | A quiet flag paired with a continuous reading tests a fixed amount per Poisson mark using four bounded averages. Even perfect separate histograms can miss half the associations. |
 | [64B](LocalExchange/colorcost.md) | What energy law survives a fixed delay when a change of observer changes energy? | With energy transforming like frequency, a fixed delay and calibrated Poisson counts give an action-weighted mixture of frequencies times a common random payment, plus possible silent energy. |
-| [64C](#from-a-wave-to-a-detector-record) | Screen whether one broad pulse and a calibrated mean and quiet fraction can force a constant action per mark with no frequency tagging. Seek a sharp finite error test. | Next |
-| [64D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [64C](LocalExchange/twoprices.md) | Can one broadband pulse test a single action without measuring individual colors? | Two bounded averages at suitably separated scales certify a common action in the calorimetric model. A mixture at 0.05, 0.5 and 40 can exactly mimic one unit at the usual ratio two. |
+| [64D](#from-a-wave-to-a-detector-record) | Screen a simpler test using the shape of the measured energy spectrum on exactly one count. Try a single bounded comparison with an independently calibrated log-frequency profile, including resolution and unseen losses. | Next |
+| [64E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4829,7 +4830,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 64B.** The same time delay supplies spectral additivity and amplitude scaling. A separate frequency choice law is unnecessary for this total-energy representation.
 
-**Next assignment, 64C.** Screen whether one broad pulse and a calibrated mean and quiet fraction can force a constant action per mark with no frequency tagging. Seek a sharp finite error test.
+**Decision 944, 31 December 2026.** [64C](LocalExchange/twoprices.md) Two bounded averages at suitably separated scales certify a common action in the calorimetric model. A mixture at 0.05, 0.5 and 40 can exactly mimic one unit at the usual ratio two. An accurately known mean would already rule out the wide-band impostor. Uniform tail bounds need substantially higher precision than a comparison of two models.
+
+**Simplicity check after 64C.** The spectral range gives a sufficient score ratio. The inference uses one pulse without resolving its individual colors.
+
+**Next assignment, 64D.** Screen a simpler test using the shape of the measured energy spectrum on exactly one count. Try a single bounded comparison with an independently calibrated log-frequency profile, including resolution and unseen losses.
 
 ## Define what light could minimize
 
@@ -6920,6 +6925,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[64A · What did the meter keep on a quiet trial?](LocalExchange/pairedmark.md)** A quiet flag paired with a continuous reading tests a fixed amount per Poisson mark using four bounded averages. Even perfect separate histograms can miss half the associations.
 
 **[64B · What does a blue count cost?](LocalExchange/colorcost.md)** With energy transforming like frequency, a fixed delay and calibrated Poisson counts give an action-weighted mixture of frequencies times a common random payment, plus possible silent energy.
+
+**[64C · Why a score and its square can both miss the error](LocalExchange/twoprices.md)** Two bounded averages at suitably separated scales certify a common action in the calorimetric model. A mixture at 0.05, 0.5 and 40 can exactly mimic one unit at the usual ratio two.
 
 ## Decide what survives
 
