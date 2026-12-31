@@ -3145,6 +3145,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Six delays and a frequency floor](OpticalStates/sixdelays.md) · A stationary sorter cannot use the delays. A clocked one capped at half per port needs 5/12 cycle per step above the edge. Removing the cap permits 1/4.
 
+## 713. Between the clock marks
+
+[Between the clock marks](OpticalStates/betweenticks.md) · At the minimum the two dimmest meters collect at least 0.615 at every midpoint. Even with cost 0.43, a uniform scan forces more than 28% of launches above 0.05 under the calibrated cap.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

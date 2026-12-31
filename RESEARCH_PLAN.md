@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 58H.** Screen continuous arrival times. For a capped sorter at the least frequency cost, predict the fractional readings between the six calibrated delays. Seek a stable test that allows a small excess of incident frequency cost and identify whether a smooth arrival law can ever give exact pairs.
+**Current assignment — Note 58I.** Screen fluctuating local gains as a mechanism for whole records. For a plane of occupied wave shapes, change one port gain at a time, reorthogonalize and insist its mean power stay unchanged. Test whether that one local rule fixes all pair probabilities or assumes the usual quantum measurement law.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 58G](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 58H](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [What can four meters settle?](OpticalStates/what-four-meters-settle.md) A binary pattern can fix all pair probabilities under strict conditions. A delayed control pulse tests the required sensitivity. [Replay Notes 57Y–58D](OpticalStates/README.md#replay).
 
@@ -80,14 +80,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 58G |
+| Criterion | Assessment after 58H |
 |---|---|
-| Proof | [Derivation](OpticalStates/sixdelays-proof.md) and boundary of validity. |
-| Simplicity | The Fourier clock is a simpler way to count the needed distinguishable wave shapes. A timed sorter and the choice of delay remain inputs. |
-| Measurable distinction | [Tests](OpticalStates/sixdelays-check.md) and [results](OpticalStates/sixdelays-data.csv). |
+| Proof | [Derivation](OpticalStates/betweenticks-proof.md) and boundary of validity. |
+| Simplicity | A finite Fourier sum predicts a complete held-out curve but does not supply the discrete times or a physical clock. |
+| Measurable distinction | [Tests](OpticalStates/betweenticks-check.md) and [results](OpticalStates/betweenticks-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The cost is a frequency relative to a calibrated edge. Clock work and action scale have separate origins.
+**Current limit.** A smooth arrival law cannot produce exact pairs by the linear positive-frequency mechanism. Thresholds or adaptive dynamics need separate laws.
 
 ## Progress
 
@@ -935,8 +935,9 @@
 | [58E](OpticalStates/sameinstant.md) | Can a cost for sharing one instant select whole deposits? | The best two low meters still collect 0.42265 together at total two. Zero contact also allows a repeated port with probability one sixth. |
 | [58F](OpticalStates/returnmodes.md) | Can unresolved modes imitate whole pairs? | Six ordinary shapes pass the trace tests and give all six whole pairs. A two-round return bounds the imitation rate sharply even without a mode count. |
 | [58G](OpticalStates/sixdelays.md) | Can a time shift alone encode six whole pairs? | A stationary sorter cannot use the delays. A clocked one capped at half per port needs 5/12 cycle per step above the edge. Removing the cap permits 1/4. |
-| [58H](#from-a-wave-to-a-detector-record) | What would the same pulse do between the six delays? | Next |
-| [58I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [58H](OpticalStates/betweenticks.md) | What would the same pulse do between the six delays? | At the minimum the two dimmest meters collect at least 0.615 at every midpoint. Even with cost 0.43, a uniform scan forces more than 28% of launches above 0.05 under the calibrated cap. |
+| [58I](#from-a-wave-to-a-detector-record) | Can a local gain update turn a plane into a pair of whole readings? | Next |
+| [58J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4011,7 +4012,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 58G.** The Fourier clock is a simpler way to count the needed distinguishable wave shapes. A timed sorter and the choice of delay remain inputs.
 
-**Next assignment, 58H.** Screen continuous arrival times. For a capped sorter at the least frequency cost, predict the fractional readings between the six calibrated delays. Seek a stable test that allows a small excess of incident frequency cost and identify whether a smooth arrival law can ever give exact pairs.
+**Seven hundred and ninety-third decision, 31 December 2026.** [58H](OpticalStates/betweenticks.md) predicts the whole pulse scan at equality and bounds the frequency of visible splits despite timing and calibration errors.
+
+**Simplicity check after 58H.** A finite Fourier sum predicts a complete held-out curve but does not supply the discrete times or a physical clock.
+
+**Next assignment, 58I.** Screen fluctuating local gains as a mechanism for whole records. For a plane of occupied wave shapes, change one port gain at a time, reorthogonalize and insist its mean power stay unchanged. Test whether that one local rule fixes all pair probabilities or assumes the usual quantum measurement law.
 
 ## Define what light could minimize
 
@@ -5800,6 +5805,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[58F · Two trips through the sorter](OpticalStates/returnmodes.md)** Six ordinary shapes pass the trace tests and give all six whole pairs. A two-round return bounds the imitation rate sharply even without a mode count.
 
 **[58G · Six delays and a frequency floor](OpticalStates/sixdelays.md)** A stationary sorter cannot use the delays. A clocked one capped at half per port needs 5/12 cycle per step above the edge. Removing the cap permits 1/4.
+
+**[58H · Between the clock marks](OpticalStates/betweenticks.md)** At the minimum the two dimmest meters collect at least 0.615 at every midpoint. Even with cost 0.43, a uniform scan forces more than 28% of launches above 0.05 under the calibrated cap.
 
 ## Decide what survives
 
