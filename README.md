@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [The first to finish can be behind early](LocalExchange/race.md) At three steps a different contact delivers 44.44% by a fixed stop compared with 42.19% for the earliest finisher. The sharp general bound reduces to approximating one rotating phase. [Limits and next step](LocalExchange/README.md#research-record)
 
+[Does the quickest wave always pay the same amount?](LocalExchange/what-a-contact-fixes.md) Two receivers reach the same energy band in the shortest possible time and match at every power reading. Only one gives a fixed amount. [Proofs, controls and replay](LocalExchange/README.md).
+
 [Can the geometry of time explain a fixed detector payment?](OpticalStates/what-a-date-costs.md) Two pointers keep a lasting date at the least leading cost. Equal time histories and mean gains can still conceal different individual receipts. [Replay Notes 59T–59Z](OpticalStates/README.md#replay).
 
 [Can a timestamp tell us where light went?](OpticalStates/what-silence-costs.md) The meter itself can generate the timing pattern. Checking its remaining energy can limit that effect even when an early burst is too fast to resolve. [Replay Notes 59M–59S](OpticalStates/README.md#replay).
@@ -776,6 +778,16 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [59X · Does a fallible first date still constrain the clock?](OpticalStates/wrongdate.md) | Two counts bound the launch mean without permanent records. A longer window gives a sharper lower limit including the observed error probability. |
 | [59Y · What is the least timing cost if some dates can be wrong?](OpticalStates/pairedshift.md) | Their spacing records a stable date and reaches the sharp accuracy-dependent mean clock cost for smooth waiting laws. The waiting probabilities still enter through the initial wave. |
 | [59Z · Does the least clock price select an energy per mark?](OpticalStates/paidclock.md) | An energy-conserving change of interaction preserves the launch spectrum, every date probability and the mean gain. One device pays two units. The other pays one or three. |
+
+| Read the local exchange studies | What to look for |
+|---|---|
+| [60A · Can a strict bound on one exchange force a unique payment?](LocalExchange/fork.md) | A single conserving contact can preserve every wave overlap, the exchange cap and the complete mean curve while changing final variance from zero to 9/64. |
+| [60B · What is the sharpest receipt bound given a wave history and a maximum step?](LocalExchange/reach.md) | The distance to a span of time derivatives bounds every receipt tail. A conserving chain attains every bound simultaneously, even with a finite budget. |
+| [60C · When does an optimal average force a physical ladder?](LocalExchange/alignment.md) | Zero shortfall forces every occupied derivative direction onto its own energy step. A small shortfall bounds off-ladder readings. Even exact optimality can leave a one-in-nine chance of receiving nothing. |
+| [60D · Can the whole distance history and power curve identify optimality?](LocalExchange/angles.md) | Identical ray distances, spectrum, exchange cap and power can conceal a 0.4608-step difference in the possible average. A three-time interference product separates the two models. |
+| [60E · Does the fastest possible transfer to a distant band fix the receipt?](LocalExchange/fastest.md) | The earliest certain crossing of n steps takes nπ divided by the occupied frequency width. Equality fixes binomial band probabilities at every time and permits different individual receipts. |
+| [60F · How many receipts can already exceed the step at an early time?](LocalExchange/early.md) | With no direct launch coupling past the threshold the crossing probability is at most the fourth power of a sine. One interior equality fixes the wave spectrum. |
+| [60G · Is the earliest finisher ahead at every earlier stop?](LocalExchange/race.md) | At three steps a different contact delivers 44.44% by a fixed stop compared with 42.19% for the earliest finisher. The sharp general bound reduces to approximating one rotating phase. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

@@ -4,15 +4,22 @@
 
 We watch an initially empty receiver draw energy from a neighboring source. Which features of individual receipts follow from the geometry of the time history? The size of the largest allowed step is independently calibrated. Its existence is a hypothesis. All results below concern ideal models or proposed tests. No measurements were made.
 
+**[Short guide · Does the quickest wave always pay the same amount?](what-a-contact-fixes.md)**
+
+[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md)
+
+**Next assignment 60H** · Compare the two fastest contacts with a common measured source oscillation and independently calibrated contact response. [Starting literature and earlier failures](what-a-contact-fixes.md#what-is-still-missing).
+
 ## Replay
 
 Run from the repository root with Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 and Matplotlib 3.10.8. Use an isolated environment. Run each program only in a disposable copy when preserving old tables. The checker uses a private temporary directory.
 
 ~~~sh
 python3 -m pip install -r LocalExchange/requirements.txt
-OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py
 python3 -B LocalExchange/verify.py
 ~~~
+
+The [checker](verify.py) copies the programs into temporary storage and compares 15 tables and seven figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
 
 Each note gives its own design and prior search, code, data, controls, tolerances and decision. The scripts share only the output conventions in [common.py](common.py). All times use the stated inverse angular frequency, and energies are relative to the initially empty receiver. Grid points are deterministic. The hypotheses concern unitary models and assume the Born readout. Statistical rules below are alternative, individually specified experiments. Choose the test before collecting data. If running several for a single claim, divide the desired family error by the number of tests and recalculate the stated sample sizes. Include missing records in the worst direction. Calibration failures require a separate error allocation.
 
@@ -26,7 +33,7 @@ One coupled combination of branches explains every mean. A second moment resolve
 
 [Source a1988a3c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a1988a3c014e056d0e7b6866b042e09950c376d9) · [Protocol c5eb8bbf](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c5eb8bbfb3f7fa049d6e548df4e8a9b7b94a88bb) · [Prior work and test design](fork-protocol.md) · [Program](fork.py) · [Data](fork-data.csv) · [Controls](fork-tests.csv)
 
-Next step — Screen how strongly a bound on a single exchange constrains the entire distribution of receipts from a known time history.
+Next step at this checkpoint — Screen how strongly a bound on a single exchange constrains the entire distribution of receipts from a known time history.
 
 ### [60B · How much energy could the wave have delivered?](reach.md)
 
@@ -36,7 +43,7 @@ One projection replaces a search over all possible contacts. The core projector 
 
 [Source ad0848b5](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ad0848b5aa62bfb72c5a8b1d4c8b41ef13f7891c) · [Protocol 712006f7](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/712006f7caae699871bc47c14de3e9bd2b047a1d) · [Prior work and test design](reach-protocol.md) · [Program](reach.py) · [Data](reach-data.csv) · [Controls](reach-tests.csv) · [Replay](README.md#replay)
 
-Next step — Screen whether a receiver approaching the mean ceiling must actually have equally spaced active energies.
+Next step at this checkpoint — Screen whether a receiver approaching the mean ceiling must actually have equally spaced active energies.
 
 ### [60C · An optimal average can force equal spacing](alignment.md)
 
@@ -46,7 +53,7 @@ One scalar equality identifies a whole active ladder at generic times, with no c
 
 [Source 73e07c95](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/73e07c95afa374bbf1ac7c0d94cc05763c4db9bd) · [Protocol 265830bd](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/265830bdaf6899f2eb84bb6f1f83eb17471d7001) · [Prior work and test design](alignment-protocol.md) · [Program](alignment.py) · [Data](alignment-data.csv) · [Controls](alignment-tests.csv) · [Replay](README.md#replay)
 
-Next step — Screen whether pairwise distances through time plus the complete mean curve suffice to recognize an optimal contact.
+Next step at this checkpoint — Screen whether pairwise distances through time plus the complete mean curve suffice to recognize an optimal contact.
 
 ### [60D · All the distances can miss a phase loop](angles.md)
 
@@ -56,7 +63,7 @@ Three measured phases around a closed triangle reveal what the pairwise angles l
 
 [Source 77a0a323](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/77a0a323c1870b4cc1bde84a93b4ef129b65090c) · [Protocol 0c8750c1](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/0c8750c11627f91137dfbbc106d3e4e9acb737ef) · [Prior work and test design](angles-protocol.md) · [Program](angles.py) · [Data](angles-data.csv) · [Controls](angles-tests.csv) · [Replay](README.md#replay)
 
-Next step — Screen whether a shortest transfer time at fixed frequency bandwidth selects an amount, including transfers into a whole energy band.
+Next step at this checkpoint — Screen whether a shortest transfer time at fixed frequency bandwidth selects an amount, including transfers into a whole energy band.
 
 ### [60E · The fastest crossing fixes a band](fastest.md)
 
@@ -66,7 +73,7 @@ A polynomial with one sign forces all the frequencies. A product of identical ro
 
 [Source b698ddcf](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b698ddcfb2ec4bece8c01c16d292056f061081b1) · [Protocol f8c78b63](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f8c78b63d9063c66bcfb9a31eb7cc54eea329898) · [Prior work and test design](fastest-protocol.md) · [Program](fastest.py) · [Data](fastest-data.csv) · [Controls](fastest-tests.csv) · [Replay](README.md#replay)
 
-Next step — Screen the sharp finite-error bound for passing one maximum step, including before the earliest complete crossing.
+Next step at this checkpoint — Screen the sharp finite-error bound for passing one maximum step, including before the earliest complete crossing.
 
 ### [60F · One launch in four at half time](early.md)
 
@@ -76,7 +83,7 @@ A straight line subtracted from a rotating phase gives a sharp bound without inf
 
 [Source 5e2f9e20](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5e2f9e20b7ef12b66886c99b6ff03f36abd78035) · [Protocol cfe5a92e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/cfe5a92e8e279a38a1f38c31dd608b3c18239b9d) · [Prior work and test design](early-protocol.md) · [Program](early.py) · [Data](early-data.csv) · [Controls](early-tests.csv) · [Search](early-search.csv) · [Replay](README.md#replay)
 
-Next step — Screen whether the fastest complete crossing also maximizes the early delivered fraction for three or more steps.
+Next step at this checkpoint — Screen whether the fastest complete crossing also maximizes the early delivered fraction for three or more steps.
 
 ### [60G · The first to finish can be behind early](race.md)
 
@@ -86,4 +93,4 @@ The two-step sine law fails at higher distances. A polynomial approximation repl
 
 [Source 5171a1bb](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5171a1bbbf0a77991433921173aafe119bfc0186) · [Protocol 93389787](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/93389787e3afd91c024d0f9696a3a3597acfb8b9) · [Prior work and test design](race-protocol.md) · [Program](race.py) · [Data](race-data.csv) · [Controls](race-tests.csv) · [Replay](README.md#replay)
 
-Next step — Screen whether a measured source oscillation and a stationary resonant contact can tie the allowed energy step to that oscillation without assuming a quantum of action.
+Next step at this checkpoint — Screen whether a measured source oscillation and a stationary resonant contact can tie the allowed energy step to that oscillation without assuming a quantum of action.

@@ -17,7 +17,8 @@ def outputs(where):
 
 with TemporaryDirectory() as scratch:
     work = Path(scratch)
-    env["MPLCONFIGDIR"] = str(work/"cache")
+    env["MPLCONFIGDIR"] = str(work/"matplotlib")
+    env["XDG_CACHE_HOME"] = str(work/"cache")
     copyfile(root/"common.py", work/"common.py")
     for p in sorted(root.glob("*.py")):
         if p.name in {"common.py","verify.py"}:
