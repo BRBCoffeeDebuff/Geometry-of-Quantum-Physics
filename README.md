@@ -6,6 +6,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [How much must reach a meter that can waste energy?](LocalExchange/minpower.md) Even arbitrary loss in each port leaves a sharp minimum incident mean. At 85% capture the finite-band example requires at least 1.246 from a continuous-wave supply of mean 1.111. [Limits and next step](LocalExchange/README.md#research-record)
 
+[Can the wave itself pay for each count?](LocalExchange/what-the-wave-can-pay.md) Two settings bound the energy a continuous wave must supply even when receivers waste energy. A separate comparison tests whether every mark carries the same action. [Proofs and replay](LocalExchange/README.md).
+
 [What can one delay tell us about a quantum of light?](LocalExchange/what-one-delay-fixes.md) A single interferometer can select the form of wave action. A common frequency bias can still pass every sum comparison. A timing bound tests a literal interpretation of the harmonic surface. [Proofs and replay](LocalExchange/README.md).
 
 [What gets lost when we slide two waves together?](LocalExchange/what-sliding-loses.md) Two changes have the same minimum distance and the same power spectrum. Without a shared launch clock one is invisible to a pair measurement and the other is detectable. [Proofs and replay](LocalExchange/README.md).

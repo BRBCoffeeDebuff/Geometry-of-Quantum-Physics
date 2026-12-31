@@ -76,6 +76,15 @@ The incident mean is $1.01\times1.1=1.111$. A single captured excitation contrib
 
 **Check without the mesh.** Short ports are balanced in total, so two detected excitations separate with unconditional probability $0.03\eta^2/2$. At most 1.2 energy is lost from the maximum then. Thus $\mathbb E X\ge1.111\eta-0.018\eta^2$. The long minus probability is symmetric about the band center and its mean on the band is $[1+\sin(0.2\tau)/(0.2\tau)]/2>0.99323$ by the alternating sine expansion, $\tau=\pi/2.2$. Therefore $\mathbb E Y>1.111\eta\times0.99323$. At 85%, (1) requires more than 1.2447, comfortably above the available 1.111.
 
+**An independent certificate at all three efficiencies.** Write $h=0.1$, $z=\omega-1.1$ and $s(z)=\sin(\tau z)$. Conditional on two captured marks at frequencies $\omega,\omega'$, the probability of separation is $(1-s(z)s(z'))/2$. For independent uniform frequencies, $\mathbb E\min(\omega,\omega')=1+2h/3$. The expectation of that minimum times $s(z)s(z')$ is
+$$
+ K=\int_{-h}^h\left[\frac{\cos(\tau t)-\cos(\tau h)}{2h\tau}\right]^2dt
+ =\frac{h[1+2\cos^2(\tau h)]-3\sin(2\tau h)/(2\tau)}{4h^2\tau^2}.
+$$
+To obtain the integral, write the minimum as the lower edge plus the integral of the indicators that both frequencies exceed a common level. The lower-edge term drops out by oddness of $s$. Thus $\mathbb E X=1.111\eta-0.03\eta^2(1+2h/3-K)/2$. Run **python3 -B LocalExchange/checks/energy_bound.py**. [Rational interval bounds](checks/energy_bound.py) using alternating series give a linear minimum strictly between 1.246017 and 1.246018 at 85% capture.
+
+There is a complementary upper bound on what (2) can demand. Each statistic is stochastically dominated by the total captured energy in both ports. The latter has the same law at both settings under uniform independent loss. Thus both ordered quantiles lie below the corresponding total quantile. Since $C(t,t)=4t/3$ and $C$ is increasing in each variable, (2) is at most $4\eta M/3$ in this preparation. At 70% even the full marginal comparison cannot force an excess. The contrast between the two efficiencies survives without relying on a numerical transport calculation.
+
 For the primary design clip each energy statistic at 2.4, including zero for invalid or missing signals, and count every launched pulse. Clipping can only lower the left side. Independently bound the incident mean from above, including missed pulses and tails without applying that clip to the input estimate. Calibrate actual retained energy and any offset, dark, recovery, stray input and arm matching errors. A bound on the transfer mismatch must apply to the occupied modes. For example an output amplitude operator error at most $\rho$ in each tested map increases the corresponding energy ceiling by at most $(2\rho+\rho^2)T$ from the norm triangle inequality. Include its weighted contribution in the systematic budget.
 
 With combined systematic allowance 0.025 on the linear excess over the independently bounded mean, reject the passive model for an excess above 0.06. At 100,000 independent launches per setting the one-sided sampling risk for (1) is at most

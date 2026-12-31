@@ -1,5 +1,7 @@
 # One pulse, two possible times, one detector record
 
+[Can the wave itself pay for each count?](LocalExchange/what-the-wave-can-pay.md) Two settings bound the energy a continuous wave must supply even when receivers waste energy. A separate comparison tests whether every mark carries the same action. [Proofs and replay](LocalExchange/README.md).
+
 [What can one delay tell us about a quantum of light?](LocalExchange/what-one-delay-fixes.md) A single interferometer can select the form of wave action. A common frequency bias can still pass every sum comparison. A timing bound tests a literal interpretation of the harmonic surface. [Proofs and replay](LocalExchange/README.md).
 
 [What gets lost when we slide two waves together?](LocalExchange/what-sliding-loses.md) Two changes have the same minimum distance and the same power spectrum. Without a shared launch clock one is invisible to a pair measurement and the other is detectable. [Proofs and replay](LocalExchange/README.md).
