@@ -599,7 +599,8 @@ def main():
                        "wholeframe.py", "wholeframe_plot.py",
                        "fouronly.py", "fouronly_plot.py",
                        "delaycusp.py", "delaycusp_plot.py",
-                       "noisyangle.py", "noisyangle_plot.py"):
+                       "noisyangle.py", "noisyangle_plot.py",
+                       "sameinstant.py", "sameinstant_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

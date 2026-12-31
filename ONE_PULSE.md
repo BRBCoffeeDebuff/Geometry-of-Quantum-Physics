@@ -3133,6 +3133,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Can a noisy dial still select the right pair?](OpticalStates/noisyangle.md) · On the two-meter rotation circle, a fixed reader can correct uniform jitter with up to about 13.4% fully random angles. A Gaussian with the same contrast can fail. Such a reader with common positive support cannot implement every aligned setting.
 
+## 710. A shared instant and a shared exit
+
+[A shared instant and a shared exit](OpticalStates/sameinstant.md) · The best two low meters still collect 0.42265 together at total two. Zero contact also allows a repeated port with probability one sixth.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
