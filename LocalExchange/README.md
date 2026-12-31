@@ -14,9 +14,9 @@ Notes 60A–60G start from an empty receiver and a calibrated maximum step. Note
 
 **[Short guide · Does the quickest wave always pay the same amount?](what-a-contact-fixes.md)**
 
-[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md) · [60X](filters.md) · [60Y](angles-filter.md) · [60Z](profiles.md) · [61A](shutters.md) · [61B](motion.md) · [61C](leakage.md) · [61D](ordering.md) · [61E](open.md) · [61F](exceptions.md) · [61G](delayed.md) · [61H](memory.md) · [61I](remaining.md) · [61J](coherent.md) · [61K](purity.md) · [61L](two-windows.md) · [61M](budget.md) · [61N](volume.md)
+[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md) · [60X](filters.md) · [60Y](angles-filter.md) · [60Z](profiles.md) · [61A](shutters.md) · [61B](motion.md) · [61C](leakage.md) · [61D](ordering.md) · [61E](open.md) · [61F](exceptions.md) · [61G](delayed.md) · [61H](memory.md) · [61I](remaining.md) · [61J](coherent.md) · [61K](purity.md) · [61L](two-windows.md) · [61M](budget.md) · [61N](volume.md) · [61O](dark-train.md)
 
-**Next assignment 61O** · Screen both sides of the volume bound, including unexpectedly dark inputs. Check whether delay ordering adds information beyond the determinant on equally spaced pulses.
+**Next assignment 61P** · Screen where phase information must survive when the binary detector response is exactly flat. Separate a reversible description of the whole device from accessible optical outputs, and test which conclusions survive finite precision.
 
 ## Replay
 
@@ -27,7 +27,7 @@ python3 -m pip install -r LocalExchange/requirements.txt
 python3 -B LocalExchange/verify.py
 ~~~
 
-The [checker](verify.py) copies the programs into temporary storage and compares 91 tables and 40 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
+The [checker](verify.py) copies the programs into temporary storage and compares 94 tables and 41 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
 
 Each note gives its own design and prior search, code, data, controls, tolerances and decision. Scripts share output conventions in [common.py](common.py). For 61F, run [61E](open.py) first to generate the [exact inputs](open-cells.csv) for [61F](exceptions.py). The checker does this automatically. Time evolutions use the stated inverse angular frequency. In the later studies the meter reading is calibrated independently from the time generator. Grid points are deterministic. The hypotheses concern unitary models and assume the Born readout. Statistical rules below are alternative, individually specified experiments. Choose the test before collecting data. If running several for a single claim, divide the desired family error by the number of tests and recalculate the stated sample sizes. Include missing records in the worst direction. Calibration failures require a separate error allocation.
 
@@ -432,3 +432,13 @@ Each new pulse must add a component that the previous pulses cannot cancel. The 
 [Source 771002db](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/771002db501e4beffa3c63f10718d7fc362e4c62) · [Protocol 0f4256b2](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/0f4256b2deabd95958385571be1d2a4729da7a5e) · [Prior work and test design](volume-protocol.md) · [Program](volume.py) · [Data](volume-data.csv) · [Tests](volume-tests.csv) · [Probes](volume-probes.csv) · [Replay](README.md#replay)
 
 Next step at this checkpoint — Screen both sides of the volume bound, including unexpectedly dark inputs. Check whether delay ordering adds information beyond the determinant on equally spaced pulses.
+
+### [61O · A pulse train can be too dark](dark-train.md)
+
+Do equal time steps constrain both unusually bright and unusually dark readings? Equal spacing tightens both bounds on a receiver that never favors the weaker delayed pulse. A coherent receiver and a power receiver still match all three grouped rates.
+
+For a known cancellation one delay is enough. For an unknown waveform two calibration rates bound a whole span under the order premise. Passing the comparison fails to certify even the assumed optical order. A phase can hide in a grouped average.
+
+[Source 8d31fdda](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/8d31fddad823482c64231396153f3bbee8c46150) · [Protocol 00f38b7c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/00f38b7ce6f3c632a8832d19ebe85e953cbc99dc) · [Prior work and test design](dark-train-protocol.md) · [Program](dark-train.py) · [Data](dark-train-data.csv) · [Matrix checks](dark-train-tests.csv) · [Probes](dark-train-probes.csv) · [Replay](README.md#replay)
+
+Next step at this checkpoint — Screen where phase information must survive when the binary detector response is exactly flat. Separate a reversible description of the whole device from accessible optical outputs, and test which conclusions survive finite precision.
