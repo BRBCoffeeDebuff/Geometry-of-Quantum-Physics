@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 65A.** Screen the cost of attaching a cycle number or an absolute timestamp to a nearly optimal phase and date dial. Seek a sharp operational bound.
+**Current assignment — Note 65B.** Screen a quantitative spread bound for a translating timestamp using the interference of two visits. Test sharpness and compare actual clock realizations.
 
 ## Current assessment
 
@@ -128,14 +128,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 64Z |
+| Criterion | Assessment after 65A |
 |---|---|
-| Proof | [64Z](LocalExchange/lastdate.md) The sum of two score shortfalls bounds the lost phase contrast between the endpoints they never compare. The linear coefficient is sharp. |
-| Simplicity | Swapping two dates selects a single direction and gives the coefficient directly. |
-| Measurable distinction | [Design](LocalExchange/lastdate-protocol.md) and [simulations](LocalExchange/lastdate-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [65A](LocalExchange/cycledate.md) For four positions, reading the visit perfectly costs .13335 in the sum of the two window scores. The two-path estimate gives only .0625. |
+| Simplicity | Two endpoint directions and permutation of the intervening dates reduce the exact tradeoff to one scalar minimization. |
+| Measurable distinction | [Design](LocalExchange/cycledate-protocol.md) and [simulations](LocalExchange/cycledate-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The same measurement and date convention must apply in both windows. Maximal scores do not determine a unique receiver.
+**Current limit.** The optimal analyzer is a finite measurement. Its bit is weaker than a real timestamp. The registered test has insufficient guaranteed power under the declared bias.
 
 ## Progress
 
@@ -1158,8 +1158,9 @@
 | [64X](LocalExchange/guessdate.md) | How many dates can a detector tell apart while reporting energy? | With eight orthogonal dates and 64 calibrated uniform energy bins, the probability of a correct date is at most .17099 even for an arbitrary time decoder. |
 | [64Y](LocalExchange/datepairs.md) | Can a finite superposition test replace the entire spectral calibration? | The known phase and path tradeoff can be read with pairs of delayed pulses and an arbitrary second label. A hidden preparation bit can fake a large excess. |
 | [64Z](LocalExchange/lastdate.md) | Do two overlapping date tests force the missing interference? | The sum of two score shortfalls bounds the lost phase contrast between the endpoints they never compare. The linear coefficient is sharp. |
-| [65A](#from-a-wave-to-a-detector-record) | Screen the cost of attaching a cycle number or an absolute timestamp to a nearly optimal phase and date dial. Seek a sharp operational bound. | Next |
-| [65B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [65A](LocalExchange/cycledate.md) | What does it cost to identify the visit to the same dial position? | For four positions, reading the visit perfectly costs .13335 in the sum of the two window scores. The two-path estimate gives only .0625. |
+| [65B](#from-a-wave-to-a-detector-record) | Screen a quantitative spread bound for a translating timestamp using the interference of two visits. Test sharpness and compare actual clock realizations. | Next |
+| [65C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4958,7 +4959,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 64Z.** Swapping two dates selects a single direction and gives the coefficient directly.
 
-**Next assignment, 65A.** Screen the cost of attaching a cycle number or an absolute timestamp to a nearly optimal phase and date dial. Seek a sharp operational bound.
+**Decision 968, 31 December 2026.** [65A](LocalExchange/cycledate.md) For four positions, reading the visit perfectly costs .13335 in the sum of the two window scores. The two-path estimate gives only .0625. The optimal analyzer is a finite measurement. Its bit is weaker than a real timestamp. The registered test has insufficient guaranteed power under the declared bias.
+
+**Simplicity check after 65A.** Two endpoint directions and permutation of the intervening dates reduce the exact tradeoff to one scalar minimization.
+
+**Next assignment, 65B.** Screen a quantitative spread bound for a translating timestamp using the interference of two visits. Test sharpness and compare actual clock realizations.
 
 ## Define what light could minimize
 
@@ -7097,6 +7102,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[64Y · Two dates at a time replace a full spectral calibration](LocalExchange/datepairs.md)** The known phase and path tradeoff can be read with pairs of delayed pulses and an arbitrary second label. A hidden preparation bit can fake a large excess.
 
 **[64Z · Two date windows predict an untested interference pair](LocalExchange/lastdate.md)** The sum of two score shortfalls bounds the lost phase contrast between the endpoints they never compare. The linear coefficient is sharp.
+
+**[65A · What a cycle counter costs a clock dial](LocalExchange/cycledate.md)** For four positions, reading the visit perfectly costs .13335 in the sum of the two window scores. The two-path estimate gives only .0625.
 
 ## Decide what survives
 
