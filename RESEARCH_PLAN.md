@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 60K.** Screen whether the mixing gap for two equal ladders has a simple sharp value independent of the number of levels.
+**Current assignment — Note 60L.** Screen whether a single passive optical mixer with random phases can replace independent control of every total sector on a physical pair of modes.
 
 ## Current assessment
 
@@ -96,14 +96,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 60J |
+| Criterion | Assessment after 60K |
 |---|---|
-| Proof | [60J](LocalExchange/forecast.md) One mean squared prediction error bounds intrinsic meter noise and disagreement with a common clock scale if the independently measured mixing gap is positive. |
-| Simplicity | A late choice and one scalar error replace an assumption of perfectly sharp readings. The control calibration still requires work. |
-| Measurable distinction | [Design](LocalExchange/forecast-protocol.md) and [simulations](LocalExchange/forecast-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [60K](LocalExchange/scramble.md) On matching finite ladders a uniform redistribution within each total gives the optimal gap of two thirds for three or more labels. A common quadratic error attains it. |
+| Simplicity | Subtracting adjacent conditional averages turns the inverse problem into a weighted path with a known spectrum. |
+| Measurable distinction | [Design](LocalExchange/scramble-protocol.md) and [simulations](LocalExchange/scramble-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The preparation must cover the space, the late choice must be independent and the final meters must have no side channel. Constant readings pass.
+**Current limit.** The constant requires matched ladders and full access to the sectors. A simple swap can miss every common nonlinear error.
 
 ## Progress
 
@@ -1006,8 +1006,9 @@
 | [60H](LocalExchange/carrier.md) | Can one resonant carrier remove the fast fork? | A single resonant carrier and all common drive and clock controls leave two fastest contacts with different distributions of a separately conserved reading. |
 | [60I](LocalExchange/cross.md) | Can one extra preparation certify one increment at a single pitch? | One extra allowed transition forces two meter increments to agree if the total is conserved on that extra input. Full factorization suffices and is unnecessary. |
 | [60J](LocalExchange/forecast.md) | Can one prediction error bound both blurred readings and a wrong energy ladder? | One mean squared prediction error bounds intrinsic meter noise and disagreement with a common clock scale if the independently measured mixing gap is positive. |
-| [60K](#from-a-wave-to-a-detector-record) | Screen whether the mixing gap for two equal ladders has a simple sharp value independent of the number of levels. | Next |
-| [60L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [60K](LocalExchange/scramble.md) | How strong can a late resonant test be on two equal clocks? | On matching finite ladders a uniform redistribution within each total gives the optimal gap of two thirds for three or more labels. A common quadratic error attains it. |
+| [60L](#from-a-wave-to-a-detector-record) | Screen whether a single passive optical mixer with random phases can replace independent control of every total sector on a physical pair of modes. | Next |
+| [60M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4310,7 +4311,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 60J.** A late choice and one scalar error replace an assumption of perfectly sharp readings. The control calibration still requires work.
 
-**Next assignment, 60K.** Screen whether the mixing gap for two equal ladders has a simple sharp value independent of the number of levels.
+**Decision 848, 31 December 2026.** [60K](LocalExchange/scramble.md) On matching finite ladders a uniform redistribution within each total gives the optimal gap of two thirds for three or more labels. A common quadratic error attains it. The constant requires matched ladders and full access to the sectors. A simple swap can miss every common nonlinear error.
+
+**Simplicity check after 60K.** Subtracting adjacent conditional averages turns the inverse problem into a weighted path with a known spectrum.
+
+**Next assignment, 60L.** Screen whether a single passive optical mixer with random phases can replace independent control of every total sector on a physical pair of modes.
 
 ## Define what light could minimize
 
@@ -6209,6 +6214,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[60I · Preload one step to compare two prices](LocalExchange/cross.md)** One extra allowed transition forces two meter increments to agree if the total is conserved on that extra input. Full factorization suffices and is unnecessary.
 
 **[60J · Predict the sum before choosing the exchange](LocalExchange/forecast.md)** One mean squared prediction error bounds intrinsic meter noise and disagreement with a common clock scale if the independently measured mixing gap is positive.
+
+**[60K · Two thirds of the calibration error must show](LocalExchange/scramble.md)** On matching finite ladders a uniform redistribution within each total gives the optimal gap of two thirds for three or more labels. A common quadratic error attains it.
 
 ## Decide what survives
 

@@ -6,9 +6,9 @@ We watch an initially empty receiver draw energy from a neighboring source. Whic
 
 **[Short guide · Does the quickest wave always pay the same amount?](what-a-contact-fixes.md)**
 
-[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md)
+[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md)
 
-**Next assignment 60K** · Screen whether the mixing gap for two equal ladders has a simple sharp value independent of the number of levels.
+**Next assignment 60L** · Screen whether a single passive optical mixer with random phases can replace independent control of every total sector on a physical pair of modes.
 
 ## Replay
 
@@ -19,7 +19,7 @@ python3 -m pip install -r LocalExchange/requirements.txt
 python3 -B LocalExchange/verify.py
 ~~~
 
-The [checker](verify.py) copies the programs into temporary storage and compares 21 tables and 10 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
+The [checker](verify.py) copies the programs into temporary storage and compares 23 tables and 11 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
 
 Each note gives its own design and prior search, code, data, controls, tolerances and decision. The scripts share only the output conventions in [common.py](common.py). All times use the stated inverse angular frequency, and energies are relative to the initially empty receiver. Grid points are deterministic. The hypotheses concern unitary models and assume the Born readout. Statistical rules below are alternative, individually specified experiments. Choose the test before collecting data. If running several for a single claim, divide the desired family error by the number of tests and recalculate the stated sample sizes. Include missing records in the worst direction. Calibration failures require a separate error allocation.
 
@@ -124,3 +124,13 @@ A late choice and one scalar error replace an assumption of perfectly sharp read
 [Source ce17c02d](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ce17c02d6b19041d0be8cfc9a7402c1736dbfaca) · [Protocol 41b0150c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/41b0150c7defe39ca9ad432ec434a39f4a31a68f) · [Prior work and test design](forecast-protocol.md) · [Program](forecast.py) · [Data](forecast-data.csv) · [Broken assumptions](forecast-tests.csv) · [Replay](README.md#replay)
 
 Next step at this checkpoint — Screen whether the mixing gap for two equal ladders has a simple sharp value independent of the number of levels.
+
+### [60K · Two thirds of the calibration error must show](scramble.md)
+
+How strong can a late resonant test be on two equal clocks? On matching finite ladders a uniform redistribution within each total gives the optimal gap of two thirds for three or more labels. A common quadratic error attains it.
+
+Subtracting adjacent conditional averages turns the inverse problem into a weighted path with a known spectrum. The constant requires matched ladders and full access to the sectors. A simple swap can miss every common nonlinear error.
+
+[Source 3f7eb6c2](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3f7eb6c2e480b2c91091a076e2521b160e143bf4) · [Protocol 630385f4](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/630385f403b8c97c9f83085e3bf39ebdc9f5f844) · [Prior work and test design](scramble-protocol.md) · [Program](scramble.py) · [Data](scramble-data.csv) · [Spectrum and controls](scramble-tests.csv) · [Replay](README.md#replay)
+
+Next step at this checkpoint — Screen whether a single passive optical mixer with random phases can replace independent control of every total sector on a physical pair of modes.
