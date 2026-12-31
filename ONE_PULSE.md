@@ -2905,6 +2905,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [What random snapshots tell us about the times between them](OpticalStates/turntimes.md) · Small errors over enough random times constrain a common turn over the whole interval, even if signs were refitted. The instantaneous rate can still disagree without limit.
 
+## 653. Why two real components per path?
+
+[Why two real components per path?](OpticalStates/leastpairs.md) · Perfectly reachable ports and an indistinguishable partner for every input require at least two real coordinates per port. Equality forces phase planes. One extra coordinate can break them.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

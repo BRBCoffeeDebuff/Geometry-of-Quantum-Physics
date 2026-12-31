@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 55Z.** Screen the least real dimension of a universally ambiguous power model with individually attainable ports. Start with arbitrary effects and test the penalty for extra dimensions.
+**Current assignment — Note 56A.** Screen a comparison of two equal mixtures related by a balanced rotation of real input waves. Test whether it can force quadratic event frequencies before assuming phase planes.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 55Y](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 55Z](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [How far can a surface take us from a wave to one mark?](OpticalStates/what-a-circle-selects.md) A centered real wave of unit length that minimizes the average disk cost on all input circles must respond linearly. Even perfect linearity leaves the physical phase planes open. [Replay Notes 55K–55T](OpticalStates/README.md#replay).
 
@@ -66,14 +66,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 55Y |
+| Criterion | Assessment after 55Z |
 |---|---|
-| Proof | [Derivation](OpticalStates/turntimes-proof.md) and boundary of validity. |
-| Simplicity | A fixed turn can be checked with a time coverage argument. Refitting signs is costly and timing must be genuinely continuous. |
-| Measurable distinction | [Tests](OpticalStates/turntimes-check.md) and [results](OpticalStates/turntimes-data.csv). |
+| Proof | [Derivation](OpticalStates/leastpairs-proof.md) and boundary of validity. |
+| Simplicity | The count of pairs follows from dimension economy, a different minimum from surface energy. Extra coordinates are allowed by the wave equation. |
+| Measurable distinction | [Tests](OpticalStates/leastpairs-check.md) and [results](OpticalStates/leastpairs-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The conclusion concerns finite-time motion, without a constraint on the physical energy or a microscopic count.
+**Current limit.** The partner law, quadratic readings and a dimension selection principle remain physical inputs.
 
 ## Progress
 
@@ -861,8 +861,9 @@
 | [55W](OpticalStates/onepartner.md) | Do two indistinguishable inputs already force a continuous phase symmetry? | With all real two-component path powers known, a second input beyond global sign for every input forces a common phase turn. Many partners almost everywhere do not suffice. |
 | [55X](OpticalStates/twotimes.md) | Can two times force a shared phase rule for the entire evolution? | With a fixed real generator and less than a quarter-cycle of maximum rotation, universal power ambiguity at two times forces complex unitary evolution. The limit is sharp. |
 | [55Y](OpticalStates/turntimes.md) | Can randomly timed power tests certify one common turn without a frequency bound? | Small errors over enough random times constrain a common turn over the whole interval, even if signs were refitted. The instantaneous rate can still disagree without limit. |
-| [55Z](#from-a-wave-to-a-detector-record) | Can the number of real components in each path follow from the measurement requirements? | Next |
-| [56A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [55Z](OpticalStates/leastpairs.md) | Can two real components per port follow from the measurement requirements? | Perfectly reachable ports and an indistinguishable partner for every input require at least two real coordinates per port. Equality forces phase planes. One extra coordinate can break them. |
+| [56A](#from-a-wave-to-a-detector-record) | Can a single mixing angle force the squared law on real preparations? | Next |
+| [56B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3690,7 +3691,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 55Y.** A fixed turn can be checked with a time coverage argument. Refitting signs is costly and timing must be genuinely continuous.
 
-**Next assignment, 55Z.** Screen the least real dimension of a universally ambiguous power model with individually attainable ports. Start with arbitrary effects and test the penalty for extra dimensions.
+**Seven hundred and thirty-third decision, 31 December 2026.** [55Z](OpticalStates/leastpairs.md) finds the sharp dimension threshold and an aggregate peak-power deficit of at least one below it. The assumptions include real quadratic readings.
+
+**Simplicity check after 55Z.** The count of pairs follows from dimension economy, a different minimum from surface energy. Extra coordinates are allowed by the wave equation.
+
+**Next assignment, 56A.** Screen a comparison of two equal mixtures related by a balanced rotation of real input waves. Test whether it can force quadratic event frequencies before assuming phase planes.
 
 ## Define what light could minimize
 
@@ -5359,6 +5364,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[55X · When two snapshots determine the phase rule](OpticalStates/twotimes.md)** With a fixed real generator and less than a quarter-cycle of maximum rotation, universal power ambiguity at two times forces complex unitary evolution. The limit is sharp.
 
 **[55Y · What random snapshots tell us about the times between them](OpticalStates/turntimes.md)** Small errors over enough random times constrain a common turn over the whole interval, even if signs were refitted. The instantaneous rate can still disagree without limit.
+
+**[55Z · Why two real components per path?](OpticalStates/leastpairs.md)** Perfectly reachable ports and an indistinguishable partner for every input require at least two real coordinates per port. Equality forces phase planes. One extra coordinate can break them.
 
 ## Decide what survives
 
