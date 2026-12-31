@@ -8,9 +8,9 @@ Notes 60A–60G start from an empty receiver and a calibrated maximum step. Note
 
 **[Short guide · Does the quickest wave always pay the same amount?](what-a-contact-fixes.md)**
 
-[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md)
+[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md)
 
-**Next assignment 60S** · Screen whether independent phase scans and measured mismatches can replace the perfect-source assumption.
+**Next assignment 60T** · Screen a bound using only threshold detectors and complementary directions, with no occupation comparison.
 
 ## Replay
 
@@ -21,7 +21,7 @@ python3 -m pip install -r LocalExchange/requirements.txt
 python3 -B LocalExchange/verify.py
 ~~~
 
-The [checker](verify.py) copies the programs into temporary storage and compares 38 tables and 18 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
+The [checker](verify.py) copies the programs into temporary storage and compares 40 tables and 19 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
 
 Each note gives its own design and prior search, code, data, controls, tolerances and decision. The scripts share only the output conventions in [common.py](common.py). Time evolutions use the stated inverse angular frequency. In the later studies the meter reading is calibrated independently from the time generator. Grid points are deterministic. The hypotheses concern unitary models and assume the Born readout. Statistical rules below are alternative, individually specified experiments. Choose the test before collecting data. If running several for a single claim, divide the desired family error by the number of tests and recalculate the stated sample sizes. Include missing records in the worst direction. Calibration failures require a separate error allocation.
 
@@ -206,3 +206,13 @@ A binomial random walk replaces optimization over every photon sector. Its weigh
 [Source 22951275](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/229512752314d94c65080402970731da14c368da) · [Protocol f50d1b37](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f50d1b37f4355c193e616a8c7e687964f765bffc) · [Prior work and test design](weights-protocol.md) · [Program](weights.py) · [Data](weights-data.csv) · [Checks](weights-tests.csv) · [Replay](README.md#replay)
 
 Next step at this checkpoint — Screen whether independent phase scans and measured mismatches can replace the perfect-source assumption.
+
+### [60S · Testing a source that sometimes disagrees](mismatch.md)
+
+Can two independent phase dials replace the assumption of perfect copies? A double phase harmonic lower-bounds negativity for arbitrary two-mode inputs per side with a linear penalty for measured mismatches. One dial can give a false positive.
+
+One conserved difference removes the interference between matched and mismatched labels. A separate number comparison is costly. The number check and phase calibration are trusted. Taking the same few phases repeatedly can spoil the bound.
+
+[Source 268d31e8](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/268d31e89a0fcc718581a141485a987ec8b439d2) · [Protocol b935fb2e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b935fb2e414864661e7a049c729718bb88aa5c24) · [Prior work and test design](mismatch-protocol.md) · [Program](mismatch.py) · [Data](mismatch-data.csv) · [Checks](mismatch-tests.csv) · [Replay](README.md#replay)
+
+Next step at this checkpoint — Screen a bound using only threshold detectors and complementary directions, with no occupation comparison.

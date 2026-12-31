@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 60S.** Screen whether independent phase scans and measured mismatches can replace the perfect-source assumption.
+**Current assignment — Note 60T.** Screen a bound using only threshold detectors and complementary directions, with no occupation comparison.
 
 ## Current assessment
 
@@ -98,14 +98,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 60R |
+| Criterion | Assessment after 60S |
 |---|---|
-| Proof | [60R](LocalExchange/weights.md) For arbitrary matched occupation states the sharp ideal threshold weight at harmonic k peaks at k² photons per side. Cancellation defeats exact inversion. |
-| Simplicity | A binomial random walk replaces optimization over every photon sector. Its weights also control aliased scans. |
-| Measurable distinction | [Design](LocalExchange/weights-protocol.md) and [simulations](LocalExchange/weights-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [60S](LocalExchange/mismatch.md) A double phase harmonic lower-bounds negativity for arbitrary two-mode inputs per side with a linear penalty for measured mismatches. One dial can give a false positive. |
+| Simplicity | One conserved difference removes the interference between matched and mismatched labels. A separate number comparison is costly. |
+| Measurable distinction | [Design](LocalExchange/mismatch-protocol.md) and [simulations](LocalExchange/mismatch-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Exact matching remains a source premise. A flat fringe can hide an entangled state.
+**Current limit.** The number check and phase calibration are trusted. Taking the same few phases repeatedly can spoil the bound.
 
 ## Progress
 
@@ -1016,8 +1016,9 @@
 | [60P](LocalExchange/paired.md) | How much of a pair phase can two yes/no counters see? | Balanced aligned analyzers maximize the distinction between coherent pairs and their complete occupation dephasing for one on/off counter per side. Two clicks change from 2.45% to 4.61% in the design. |
 | [60Q](LocalExchange/fading.md) | How well can a phase scan measure coherence when the phase drifts? | An exact phase scan recovers the drift law and twirled negativity for calibrated equal squeezed pairs. The best uniform error exponent is the ratio of logarithms of two radii. |
 | [60R](LocalExchange/weights.md) | What remains if each occupation has its own phase? | For arbitrary matched occupation states the sharp ideal threshold weight at harmonic k peaks at k² photons per side. Cancellation defeats exact inversion. |
-| [60S](#from-a-wave-to-a-detector-record) | Screen whether independent phase scans and measured mismatches can replace the perfect-source assumption. | Next |
-| [60T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [60S](LocalExchange/mismatch.md) | Can two independent phase dials replace the assumption of perfect copies? | A double phase harmonic lower-bounds negativity for arbitrary two-mode inputs per side with a linear penalty for measured mismatches. One dial can give a false positive. |
+| [60T](#from-a-wave-to-a-detector-record) | Screen a bound using only threshold detectors and complementary directions, with no occupation comparison. | Next |
+| [60U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4353,7 +4354,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 60R.** A binomial random walk replaces optimization over every photon sector. Its weights also control aliased scans.
 
-**Next assignment, 60S.** Screen whether independent phase scans and measured mismatches can replace the perfect-source assumption.
+**Decision 856, 31 December 2026.** [60S](LocalExchange/mismatch.md) A double phase harmonic lower-bounds negativity for arbitrary two-mode inputs per side with a linear penalty for measured mismatches. One dial can give a false positive. The number check and phase calibration are trusted. Taking the same few phases repeatedly can spoil the bound.
+
+**Simplicity check after 60S.** One conserved difference removes the interference between matched and mismatched labels. A separate number comparison is costly.
+
+**Next assignment, 60T.** Screen a bound using only threshold detectors and complementary directions, with no occupation comparison.
 
 ## Define what light could minimize
 
@@ -6268,6 +6273,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[60Q · Two radii and a disappearing fringe](LocalExchange/fading.md)** An exact phase scan recovers the drift law and twirled negativity for calibrated equal squeezed pairs. The best uniform error exponent is the ratio of logarithms of two radii.
 
 **[60R · How much can one harmonic hide?](LocalExchange/weights.md)** For arbitrary matched occupation states the sharp ideal threshold weight at harmonic k peaks at k² photons per side. Cancellation defeats exact inversion.
+
+**[60S · Testing a source that sometimes disagrees](LocalExchange/mismatch.md)** A double phase harmonic lower-bounds negativity for arbitrary two-mode inputs per side with a linear penalty for measured mismatches. One dial can give a false positive.
 
 ## Decide what survives
 
