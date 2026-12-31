@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 68D.** Screen unequal overlap between the two analyzer bases. Test whether changing the angle can suppress long runs without a four-letter score, including failures and the feedback control.
+**Current assignment — Note 68E.** Screen using a smaller certified reserve with closer analyzers. Test whether several disjoint runs can be combined without knowing which lamp held energy.
 
 ## Current assessment
 
@@ -170,14 +170,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 68C |
+| Criterion | Assessment after 68D |
 |---|---|
-| Proof | [68C](LocalExchange/shortwords.md) A four-letter score after six repeats gives an unconditional test with finite energy error. Its conservative photon advantage disappears even at 99.99% reliable launches. |
-| Simplicity | The fractional balance survives small errors, but the four-letter weights are less intuitive than the ideal count. |
-| Measurable distinction | [Design](LocalExchange/shortwords-protocol.md) and [simulations](LocalExchange/shortwords-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [68D](LocalExchange/tiltedports.md) At squared overlap .56 full ten-payment runs cost an isolated wave at least 1.6 defective blocks per run in expectation. A source with previous-setting information can still reproduce the ideal law. |
+| Simplicity | The new score counts runs and defects. It avoids the four-letter table. |
+| Measurable distinction | [Design](LocalExchange/tiltedports-protocol.md) and [simulations](LocalExchange/tiltedports-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The short comparison requires impractically low loss and does not address larger reserves.
+**Current limit.** This design needs .00001 energy tolerance. At .999 and .95 good-gate probability its conservative photon score fails.
 
 ## Progress
 
@@ -1281,8 +1281,9 @@
 | [68A](LocalExchange/freshpulse.md) | What if the pulses are independent as well as isolated? | Independent pulses recover the one-ray count with fixed connections and arbitrary finite reserves. A source that keeps one random aim without feedback fools the finite test. |
 | [68B](LocalExchange/halfstore.md) | Can an isolated source hide a split with half a unit in reserve? | An isolated but arbitrarily correlated source cannot reproduce perfect independent photon payments in two fixed unbiased bases with at most half a unit stored in total. Long runs force excess alternating triples. |
 | [68C](LocalExchange/shortwords.md) | Can a short record force a difference after allowing outright failures? | A four-letter score after six repeats gives an unconditional test with finite energy error. Its conservative photon advantage disappears even at 99.99% reliable launches. |
-| [68D](#from-a-wave-to-a-detector-record) | Screen unequal overlap between the two analyzer bases. Test whether changing the angle can suppress long runs without a four-letter score, including failures and the feedback control. | Next |
-| [68E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [68D](LocalExchange/tiltedports.md) | Does a small change of angle remove the four-letter test? | At squared overlap .56 full ten-payment runs cost an isolated wave at least 1.6 defective blocks per run in expectation. A source with previous-setting information can still reproduce the ideal law. |
+| [68E](#from-a-wave-to-a-detector-record) | Screen using a smaller certified reserve with closer analyzers. Test whether several disjoint runs can be combined without knowing which lamp held energy. | Next |
+| [68F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5418,7 +5419,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 68C.** The fractional balance survives small errors, but the four-letter weights are less intuitive than the ideal count.
 
-**Next assignment, 68D.** Screen unequal overlap between the two analyzer bases. Test whether changing the angle can suppress long runs without a four-letter score, including failures and the feedback control.
+**Decision 1049, 31 December 2026.** [68D](LocalExchange/tiltedports.md) At squared overlap .56 full ten-payment runs cost an isolated wave at least 1.6 defective blocks per run in expectation. A source with previous-setting information can still reproduce the ideal law. This design needs .00001 energy tolerance. At .999 and .95 good-gate probability its conservative photon score fails.
+
+**Simplicity check after 68D.** The new score counts runs and defects. It avoids the four-letter table.
+
+**Next assignment, 68E.** Screen using a smaller certified reserve with closer analyzers. Test whether several disjoint runs can be combined without knowing which lamp held energy.
 
 ## Define what light could minimize
 
@@ -7719,6 +7724,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[68B · A half-unit reserve leaves a trace in the sequence](LocalExchange/halfstore.md)** An isolated but arbitrarily correlated source cannot reproduce perfect independent photon payments in two fixed unbiased bases with at most half a unit stored in total. Long runs force excess alternating triples.
 
 **[68C · Ten launches and a penalty for missed payments](LocalExchange/shortwords.md)** A four-letter score after six repeats gives an unconditional test with finite energy error. Its conservative photon advantage disappears even at 99.99% reliable launches.
+
+**[68D · A tilted analyzer makes the count simpler](LocalExchange/tiltedports.md)** At squared overlap .56 full ten-payment runs cost an isolated wave at least 1.6 defective blocks per run in expectation. A source with previous-setting information can still reproduce the ideal law.
 
 ## Decide what survives
 
