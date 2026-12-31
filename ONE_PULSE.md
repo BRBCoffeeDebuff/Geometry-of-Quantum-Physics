@@ -3221,6 +3221,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A sealed number and two signs](OpticalStates/twosigns.md) · One signed reading and two later signs give zero mean difference for fresh identical probes and 0.1412 for a specified hidden list. A symmetric hidden plan can evade the test.
 
+## 732. What the wave records matters
+
+[What the wave records matters](OpticalStates/jumpcost.md) · A sudden choice minimizes the leading cost of writing balanced shares at fixed interference loss. A gradual probe beats it when the wave writes the amplitude angle.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
