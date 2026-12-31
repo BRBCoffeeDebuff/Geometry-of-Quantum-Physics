@@ -1,0 +1,12 @@
+setting,deposit,extra_heat,displayed,paths,consistent_05
+subtract,1,0,1,1536,1
+subtract,1,0,1.05,1536,1
+subtract,0.25,0,0.25,1536,1
+subtract,0.25,0,0.3,1536,1
+separate,1,0,1,1536,1
+separate,1,0,1.05,1536,1
+detuned,1,0,0.96,205,1
+detuned,1,0,1.04,2458,1
+detuned,1,0,1.12,409,1
+hidden,0.25,0.75,1,1536,0
+hidden,0.25,0.75,1.05,1536,0

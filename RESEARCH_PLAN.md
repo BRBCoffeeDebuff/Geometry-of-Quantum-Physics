@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 65K.** Screen whether a measurement of total energy and the final clock can bound the energy retained in a single event without spoiling the phase comparison. Include finite resolution and escaping heat.
+**Current assignment — Note 65L.** Screen the energy cost of a translating time record when only a mean loss is known. Does a support limit on the retained energy force a sharp product of mean energy left over and timing spread?
 
 ## Current assessment
 
@@ -148,14 +148,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 65J |
+| Criterion | Assessment after 65K |
 |---|---|
-| Proof | [65J](LocalExchange/missingheat.md) The original and adjacent sign limits survive energy loss with only one persistent gap. The complete observed histories and continuing clock can agree when the stored energies are 1, .25 or zero in gap units. |
-| Simplicity | Separating the two paths with the same spent energy explains which phase can continue to the next pulse. |
-| Measurable distinction | [Design](LocalExchange/missingheat-protocol.md) and [simulations](LocalExchange/missingheat-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [65K](LocalExchange/balanceprobe.md) A coherent counter with bins dividing the clock gap preserves the old history and continuing state. Subtract measured escape to bound each retained gain if unmeasured heat has a hard limit. |
+| Simplicity | An energy shift on two systems reduces to one shift on the outputs that leave. |
+| Measurable distinction | [Design](LocalExchange/balanceprobe-protocol.md) and [simulations](LocalExchange/balanceprobe-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A phase report does not determine an amount of stored energy. Further access to the escaping system or another clock changes the model.
+**Current limit.** A hidden heat channel can imitate the entire record. The source scale, counter control and heat bound remain inputs.
 
 ## Progress
 
@@ -1188,8 +1188,9 @@
 | [65H](LocalExchange/nextsign.md) | Can each pulse supply the phase for the next one? | Two immediate comparisons on three pulses allow 72.00% mean accuracy. A stationary initial memory still permits 69.24% indefinitely on relative signs. |
 | [65I](LocalExchange/relaylimit.md) | What can an arbitrarily long train of adjacent comparisons sustain? | Two directions at each of two energies beat the best repeated angle. An exact example reaches 69.317% accuracy and the long-run ceiling for general memory is 70.20%. |
 | [65J](LocalExchange/missingheat.md) | Can phase measurements force an amount of stored energy? | The original and adjacent sign limits survive energy loss with only one persistent gap. The complete observed histories and continuing clock can agree when the stored energies are 1, .25 or zero in gap units. |
-| [65K](#from-a-wave-to-a-detector-record) | Screen whether a measurement of total energy and the final clock can bound the energy retained in a single event without spoiling the phase comparison. Include finite resolution and escaping heat. | Next |
-| [65L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [65K](LocalExchange/balanceprobe.md) | Can we bound a single deposit without destroying the next phase comparison? | A coherent counter with bins dividing the clock gap preserves the old history and continuing state. Subtract measured escape to bound each retained gain if unmeasured heat has a hard limit. |
+| [65L](#from-a-wave-to-a-detector-record) | Screen the energy cost of a translating time record when only a mean loss is known. Does a support limit on the retained energy force a sharp product of mean energy left over and timing spread? | Next |
+| [65M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5030,7 +5031,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 65J.** Separating the two paths with the same spent energy explains which phase can continue to the next pulse.
 
-**Next assignment, 65K.** Screen whether a measurement of total energy and the final clock can bound the energy retained in a single event without spoiling the phase comparison. Include finite resolution and escaping heat.
+**Decision 978, 31 December 2026.** [65K](LocalExchange/balanceprobe.md) A coherent counter with bins dividing the clock gap preserves the old history and continuing state. Subtract measured escape to bound each retained gain if unmeasured heat has a hard limit. A hidden heat channel can imitate the entire record. The source scale, counter control and heat bound remain inputs.
+
+**Simplicity check after 65K.** An energy shift on two systems reduces to one shift on the outputs that leave.
+
+**Next assignment, 65L.** Screen the energy cost of a translating time record when only a mean loss is known. Does a support limit on the retained energy force a sharp product of mean energy left over and timing spread?
 
 ## Define what light could minimize
 
@@ -7189,6 +7194,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[65I · An internal direction improves the sustained comparison](LocalExchange/relaylimit.md)** Two directions at each of two energies beat the best repeated angle. An exact example reaches 69.317% accuracy and the long-run ceiling for general memory is 70.20%.
 
 **[65J · Identical phase histories can hide different stored energies](LocalExchange/missingheat.md)** The original and adjacent sign limits survive energy loss with only one persistent gap. The complete observed histories and continuing clock can agree when the stored energies are 1, .25 or zero in gap units.
+
+**[65K · One subtraction preserves the next phase reading](LocalExchange/balanceprobe.md)** A coherent counter with bins dividing the clock gap preserves the old history and continuing state. Subtract measured escape to bound each retained gain if unmeasured heat has a hard limit.
 
 ## Decide what survives
 
