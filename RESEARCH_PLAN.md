@@ -1027,7 +1027,7 @@
 | [60Y](LocalExchange/angles-filter.md) | Why can a dimmed field force clicks at other settings? | A single geometric comparison proves the three-rate inequality for arbitrary monotone scalar detectors and gives tight filter limits. Two million proposed pumps give 99.26% nominal power in the weak benchmark. |
 | [60Z](LocalExchange/profiles.md) | Does the three-rate test survive when the counter reads a time history? | The filter inequality survives changing polarization for convex sets of silent profiles. A detector that requires light in three intervals can match every uniform attenuation of the twelve-setting quantum table exactly. |
 | [61A](#from-a-wave-to-a-detector-record) | Screen whether a finite collection of selective shutters can exclude the entire class of monotone temporal receivers when their resolution is unknown. | Next |
-| [60[ onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [61B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
