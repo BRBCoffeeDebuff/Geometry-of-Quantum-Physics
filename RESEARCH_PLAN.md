@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 66T.** Screen whether one common fluctuating detector response can restore exact proportionality over an open set of input powers.
+**Current assignment — Note 66U.** Screen whether distinct but correlated detector efficiencies can give exact sole-mark fractions and characterize the required geometry.
 
 ## Current assessment
 
@@ -158,14 +158,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 66S |
+| Criterion | Assessment after 66T |
 |---|---|
-| Proof | [66S](LocalExchange/threepowers.md) At one fixed brightness an open set of three-way divisions excludes every useful matched independent quantum mimic. At 99% one-photon efficiency a single 1:2:3 split gives a uniform score discrepancy above .000169 with quiet vacuum. |
-| Simplicity | Three independent blank probabilities and a finite difference replace a brightness sweep. |
-| Measurable distinction | [Design](LocalExchange/threepowers-protocol.md) and [simulations](LocalExchange/threepowers-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [66T](LocalExchange/samegain.md) A shared random response identical within each trial cannot give exact power fractions throughout an open region unless there are no sole marks. |
+| Simplicity | Squaring Taylor coefficients reduces a shared-noise problem to a factorial bound. |
+| Measurable distinction | [Design](LocalExchange/samegain-protocol.md) and [simulations](LocalExchange/samegain-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A nonmonotone receiver can evade the planned precision. The result assumes product receiver statistics.
+**Current limit.** Matched average calibrations do not imply matched responses on each launch.
 
 ## Progress
 
@@ -1233,8 +1233,9 @@
 | [66Q](LocalExchange/splitodds.md) | Can independent receivers reproduce the splitter weights among single marks at every brightness? | At any fixed unbalanced split no useful matched independent quantum receivers can exactly track power among sole marks throughout a coherent brightness interval. |
 | [66R](LocalExchange/onebrightness.md) | Can one fixed coherent brightness hide the failure at every splitter angle? | At one brightness a tuned receiver can match every angular fraction. No useful fixed matched pair can do so at two brightnesses. |
 | [66S](LocalExchange/threepowers.md) | Can a third port expose the mismatch at just one total brightness? | At one fixed brightness an open set of three-way divisions excludes every useful matched independent quantum mimic. At 99% one-photon efficiency a single 1:2:3 split gives a uniform score discrepancy above .000169 with quiet vacuum. |
-| [66T](#from-a-wave-to-a-detector-record) | Screen whether one common fluctuating detector response can restore exact proportionality over an open set of input powers. | Next |
-| [66U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [66T](LocalExchange/samegain.md) | Can identical shared drift restore the exact power ratios for two coherent inputs? | A shared random response identical within each trial cannot give exact power fractions throughout an open region unless there are no sole marks. |
+| [66U](#from-a-wave-to-a-detector-record) | Screen whether distinct but correlated detector efficiencies can give exact sole-mark fractions and characterize the required geometry. | Next |
+| [66V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5220,7 +5221,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 66S.** Three independent blank probabilities and a finite difference replace a brightness sweep.
 
-**Next assignment, 66T.** Screen whether one common fluctuating detector response can restore exact proportionality over an open set of input powers.
+**Decision 1013, 31 December 2026.** [66T](LocalExchange/samegain.md) A shared random response identical within each trial cannot give exact power fractions throughout an open region unless there are no sole marks. Matched average calibrations do not imply matched responses on each launch.
+
+**Simplicity check after 66T.** Squaring Taylor coefficients reduces a shared-noise problem to a factorial bound.
+
+**Next assignment, 66U.** Screen whether distinct but correlated detector efficiencies can give exact sole-mark fractions and characterize the required geometry.
 
 ## Define what light could minimize
 
@@ -7449,6 +7454,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[66R · One brightness can hide the difference at every angle](LocalExchange/onebrightness.md)** At one brightness a tuned receiver can match every angular fraction. No useful fixed matched pair can do so at two brightnesses.
 
 **[66S · What the third lamp changes](LocalExchange/threepowers.md)** At one fixed brightness an open set of three-way divisions excludes every useful matched independent quantum mimic. At 99% one-photon efficiency a single 1:2:3 split gives a uniform score discrepancy above .000169 with quiet vacuum.
+
+**[66T · When both lamps drift together](LocalExchange/samegain.md)** A shared random response identical within each trial cannot give exact power fractions throughout an open region unless there are no sole marks.
 
 ## Decide what survives
 
