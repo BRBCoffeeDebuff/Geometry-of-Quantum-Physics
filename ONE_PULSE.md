@@ -3101,6 +3101,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Two readable tags](OpticalStates/tagcollision.md) · For two identifiable inputs and four or more modes, aligned delivery and joint consistency force independent destinations. Three modes permit perfect avoidance. Different resolved amounts can serve as tags.
 
+## 702. Five mixers test tags
+
+[Five mixers test tags](OpticalStates/finitecollision.md) · Five calibrated settings require a worst collision rate of at least 1.47%. A 223-setting construction uses straight-through alignment alone. The tested 24-basis controls allow perfect avoidance.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

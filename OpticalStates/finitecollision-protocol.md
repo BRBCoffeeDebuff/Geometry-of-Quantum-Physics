@@ -30,3 +30,14 @@ Use four real optical modes first. Try the signed-coordinate Peres family, then 
 9 site:arxiv.org quantum logical indeterminacy principle Gleason finite approximating probabilities orthogonality graphs 2025 2026 noncontextuality measurement noise
 10 site:arxiv.org 24 rays Peres 24 bases dimension 4 vectors orthogonality contextuality symmetric polytopes proof geometry
 ~~~
+
+## Follow-up during construction
+
+The two incompatible axes in the conditional three-dimensional space led to the existing extended Clifton construction. Before solving our explicit programs, checked [Ramanathan et al., Quantum 4 (2020), Theorem 4 and Fig. 5](https://arxiv.org/pdf/1807.00113#page=12), including the overlap 1/3 and iterative construction, and [Optimal Measurement Structures for Contextuality Applications](https://doi.org/10.1038/s41534-023-00728-2). The orthogonality construction is prior. The proposed contribution is its application to conditioned tag destinations, comparison of finite settings and a quantitative collision bound.
+
+~~~text
+11 site:arxiv.org logical indeterminacy 1/3 8 rays Specker bug Clifton gadget two nonorthogonal probability 1 rays frame functions Pitowsky noncontextuality
+12 site:arxiv.org Gleason proof finite orthogonal triples two nonorthogonal rays assigned one probability 1/3 0-1 gadget Clifton Ramanathan
+13 Clifton graph 01 gadget two vectors inner product 1/3 recursion quantum contextuality extended gadgets  Ramanathan et al logical indeterminacy constructive proof
+14 site:arxiv.org Ramanathan '01-gadgets' Kochen Specker inner product Clifton gadget extended 01 proof iterations
+~~~
