@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 62Q.** Screen whether preserving all the dark preparations forces matched contacts. Seek a converse, a finite test using the trine and a counterexample with redundant directions.
+**Current assignment — Note 62R.** Screen a finite randomized reading of a single dark trine port. Bound a smoothed spectral difference between the other two contacts and quantify its sensitivity.
 
 ## Current assessment
 
@@ -112,14 +112,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 62P |
+| Criterion | Assessment after 62Q |
 |---|---|
-| Proof | [62P](LocalExchange/junction.md) Matched leads and preassigned contact maps give a single no-mark probability for the entire instrument, with one common energy per raised bit. Changing one cost can light a different dark port. |
-| Simplicity | One scalar propagation supplies all time dependence, even with a spectator reference. The hidden race and a timed sweep drop out of this implementation. |
-| Measurable distinction | [Design](LocalExchange/junction-protocol.md) and [simulations](LocalExchange/junction-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [62Q](LocalExchange/unlit.md) For the trine, all perpendicular inputs staying dark at all times forces equal energy laws at the contacts. Four directions from two bases can evade the conclusion. |
+| Simplicity | The converse uses the overlap graph, a sum of squared commutators and the source resolvent. |
+| Measurable distinction | [Design](LocalExchange/unlit-protocol.md) and [simulations](LocalExchange/unlit-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Input maps, discrete memories and the quantum probability rule are assumed. A fixed energy is not a derivation of action spacing.
+**Current limit.** Only the accessible energy distributions are fixed. One late or early dark reading cannot certify them.
 
 ## Progress
 
@@ -1080,8 +1080,9 @@
 | [62N](LocalExchange/prefix.md) | Can every finite group of bits settle at finite total energy? | Every fixed group can settle with finite total energy while the entire row has zero completion probability at each finite time. The inverse-square remaining budget has critical coefficient 1/4. |
 | [62O](LocalExchange/veil.md) | Which missing record hides the phase of a superposition? | For equal opposite inputs and coherent access to position, the best probability difference is the square root of the chance the first inaccessible bit is still blank in the writing branch. |
 | [62P](LocalExchange/junction.md) | Can the same static junction give the output weights and a common energy payment? | Matched leads and preassigned contact maps give a single no-mark probability for the entire instrument, with one common energy per raised bit. Changing one cost can light a different dark port. |
-| [62Q](#from-a-wave-to-a-detector-record) | Screen whether preserving all the dark preparations forces matched contacts. Seek a converse, a finite test using the trine and a counterexample with redundant directions. | Next |
-| [62R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [62Q](LocalExchange/unlit.md) | Do silent directions force identical receiver spectra? | For the trine, all perpendicular inputs staying dark at all times forces equal energy laws at the contacts. Four directions from two bases can evade the conclusion. |
+| [62R](#from-a-wave-to-a-detector-record) | Screen a finite randomized reading of a single dark trine port. Bound a smoothed spectral difference between the other two contacts and quantify its sensitivity. | Next |
+| [62S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4624,7 +4625,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 62P.** One scalar propagation supplies all time dependence, even with a spectator reference. The hidden race and a timed sweep drop out of this implementation.
 
-**Next assignment, 62Q.** Screen whether preserving all the dark preparations forces matched contacts. Seek a converse, a finite test using the trine and a counterexample with redundant directions.
+**Decision 906, 31 December 2026.** [62Q](LocalExchange/unlit.md) For the trine, all perpendicular inputs staying dark at all times forces equal energy laws at the contacts. Four directions from two bases can evade the conclusion. Only the accessible energy distributions are fixed. One late or early dark reading cannot certify them.
+
+**Simplicity check after 62Q.** The converse uses the overlap graph, a sum of squared commutators and the source resolvent.
+
+**Next assignment, 62R.** Screen a finite randomized reading of a single dark trine port. Bound a smoothed spectral difference between the other two contacts and quantify its sensitivity.
 
 ## Define what light could minimize
 
@@ -6639,6 +6644,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[62O · The first missing bit bounds recoverable phase](LocalExchange/veil.md)** For equal opposite inputs and coherent access to position, the best probability difference is the square root of the chance the first inaccessible bit is still blank in the writing branch.
 
 **[62P · One junction can implement a whole measurement](LocalExchange/junction.md)** Matched leads and preassigned contact maps give a single no-mark probability for the entire instrument, with one common energy per raised bit. Changing one cost can light a different dark port.
+
+**[62Q · What a dark port tells us about the other arms](LocalExchange/unlit.md)** For the trine, all perpendicular inputs staying dark at all times forces equal energy laws at the contacts. Four directions from two bases can evade the conclusion.
 
 ## Decide what survives
 
