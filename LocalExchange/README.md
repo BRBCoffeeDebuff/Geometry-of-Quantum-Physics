@@ -18,9 +18,9 @@ Notes 60A–60G start from an empty receiver and a calibrated maximum step. Note
 
 **[Short guide · Does the quickest wave always pay the same amount?](what-a-contact-fixes.md)**
 
-[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md) · [60X](filters.md) · [60Y](angles-filter.md) · [60Z](profiles.md) · [61A](shutters.md) · [61B](motion.md) · [61C](leakage.md) · [61D](ordering.md) · [61E](open.md) · [61F](exceptions.md) · [61G](delayed.md) · [61H](memory.md) · [61I](remaining.md) · [61J](coherent.md) · [61K](purity.md) · [61L](two-windows.md) · [61M](budget.md) · [61N](volume.md) · [61O](dark-train.md) · [61P](after-click.md) · [61Q](mixed-ready.md) · [61R](nine-waves.md) · [61S](smallest.md)
+[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md) · [60X](filters.md) · [60Y](angles-filter.md) · [60Z](profiles.md) · [61A](shutters.md) · [61B](motion.md) · [61C](leakage.md) · [61D](ordering.md) · [61E](open.md) · [61F](exceptions.md) · [61G](delayed.md) · [61H](memory.md) · [61I](remaining.md) · [61J](coherent.md) · [61K](purity.md) · [61L](two-windows.md) · [61M](budget.md) · [61N](volume.md) · [61O](dark-train.md) · [61P](after-click.md) · [61Q](mixed-ready.md) · [61R](nine-waves.md) · [61S](smallest.md) · [61T](range.md)
 
-**Next assignment 61T** · Screen a finite-precision version of the two-direction threshold. Seek a sharp bound from acceptance rates and mean-energy errors without assuming a calibrated energy gap. Test extra hidden dimensions.
+**Next assignment 61U** · Screen whether every finite accepting dimension has a high-efficiency regime forcing a fixed receipt. Seek a dimension-independent statement of what fails when a mean hides two energies and retain explicit counterexamples.
 
 ## Replay
 
@@ -31,7 +31,7 @@ python3 -m pip install -r LocalExchange/requirements.txt
 python3 -B LocalExchange/verify.py
 ~~~
 
-The [checker](verify.py) copies the programs into temporary storage and compares 106 tables and 45 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
+The [checker](verify.py) copies the programs into temporary storage and compares 109 tables and 46 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
 
 Each note gives its own design and prior search, code, data, controls, tolerances and decision. Scripts share output conventions in [common.py](common.py). For 61F, run [61E](open.py) first to generate the [exact inputs](open-cells.csv) for [61F](exceptions.py). The checker does this automatically. Time evolutions use the stated inverse angular frequency. In the later studies the meter reading is calibrated independently from the time generator. Grid points are deterministic. The hypotheses concern unitary models and assume the Born readout. Statistical rules below are alternative, individually specified experiments. Choose the test before collecting data. If running several for a single claim, divide the desired family error by the number of tests and recalculate the stated sample sizes. Include missing records in the worst direction. Calibration failures require a separate error allocation.
 
@@ -486,3 +486,13 @@ Two moment equations and a one-direction bound explain the sharp threshold. The 
 [Source 9498e915](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9498e9152a17d0c753563fc4614d7505f604228f) · [Protocol b557a1e1](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b557a1e1bda89bf65b2a66da551a603d56ca580a) · [Prior work and test design](smallest-protocol.md) · [Program](smallest.py) · [Data](smallest-data.csv) · [Controls](smallest-tests.csv) · [Integration](smallest-steps.csv) · [Replay](README.md#replay)
 
 Next step at this checkpoint — Screen a finite-precision version of the two-direction threshold. Seek a sharp bound from acceptance rates and mean-energy errors without assuming a calibrated energy gap. Test extra hidden dimensions.
+
+### [61T · A bound on hidden payment differences](range.md)
+
+Can a nearly constant mean hide widely separated payments? Above one success in eight on four modes, a two-direction receiver cannot conceal an arbitrarily large energy gap in nearly equal means. A common mixed preparation gives a sharp bound for even input dimension.
+
+Directly measuring the receipts is much cheaper than inferring their spread from a family of means. One extra hidden state defeats the four-mode inference at the nominal rates. The sector dimension remains an assumption.
+
+[Source 4837e5c4](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4837e5c4419a8b80f9d60057aa0dd466ef1c5d8c) · [Protocol affe3030](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/affe3030fca7f3bada54e7993038975febfc71db) · [Prior work and test design](range-protocol.md) · [Program](range.py) · [Data](range-data.csv) · [Checks](range-tests.csv) · [Precision](range-probes.csv) · [Replay](README.md#replay)
+
+Next step at this checkpoint — Screen whether every finite accepting dimension has a high-efficiency regime forcing a fixed receipt. Seek a dimension-independent statement of what fails when a mean hides two energies and retain explicit counterexamples.

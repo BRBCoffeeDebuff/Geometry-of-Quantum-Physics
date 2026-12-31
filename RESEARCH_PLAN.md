@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 61T.** Screen a finite-precision version of the two-direction threshold. Seek a sharp bound from acceptance rates and mean-energy errors without assuming a calibrated energy gap. Test extra hidden dimensions.
+**Current assignment — Note 61U.** Screen whether every finite accepting dimension has a high-efficiency regime forcing a fixed receipt. Seek a dimension-independent statement of what fails when a mean hides two energies and retain explicit counterexamples.
 
 ## Current assessment
 
@@ -108,14 +108,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 61S |
+| Criterion | Assessment after 61T |
 |---|---|
-| Proof | [61S](LocalExchange/smallest.md) At one success in eight, two minimum-size, energy-conserving receivers agree on all input means and wave overlaps. One pays two units and one pays one or three. Above that rate, with four inputs and two accepted directions, exact flatness and a common mean force a fixed payment. |
-| Simplicity | Two moment equations and a one-direction bound explain the sharp threshold. |
-| Measurable distinction | [Design](LocalExchange/smallest-protocol.md) and [simulations](LocalExchange/smallest-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [61T](LocalExchange/range.md) Above one success in eight on four modes, a two-direction receiver cannot conceal an arbitrarily large energy gap in nearly equal means. A common mixed preparation gives a sharp bound for even input dimension. |
+| Simplicity | Directly measuring the receipts is much cheaper than inferring their spread from a family of means. |
+| Measurable distinction | [Design](LocalExchange/range-protocol.md) and [simulations](LocalExchange/range-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The accepting dimension is a physical assumption. No fixed action scale or irreversible record is derived.
+**Current limit.** One extra hidden state defeats the four-mode inference at the nominal rates. The sector dimension remains an assumption.
 
 ## Progress
 
@@ -1053,8 +1053,9 @@
 | [61Q](LocalExchange/mixed-ready.md) | How much room does one mark need with a mixed ready state? | At uniform acceptance one in eight on four input modes, two physical absorbing states suffice with a mixed ready state. One is impossible under closed isometric dynamics. |
 | [61R](LocalExchange/nine-waves.md) | Can nine probe waves rule out a single absorbing state without any delay comparison? | Nine fixed binary probabilities near one in eight can rule out one physical accepting state on four input modes without a delay assumption. Any eight exact rates of one in eight admit a one-state fit. |
 | [61S](LocalExchange/smallest.md) | Does the smallest absorbing sector fix the payment on each success? | At one success in eight, two minimum-size, energy-conserving receivers agree on all input means and wave overlaps. One pays two units and one pays one or three. Above that rate, with four inputs and two accepted directions, exact flatness and a common mean force a fixed payment. |
-| [61T](#from-a-wave-to-a-detector-record) | Screen a finite-precision version of the two-direction threshold. Seek a sharp bound from acceptance rates and mean-energy errors without assuming a calibrated energy gap. Test extra hidden dimensions. | Next |
-| [61U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [61T](LocalExchange/range.md) | Can a nearly constant mean hide widely separated payments? | Above one success in eight on four modes, a two-direction receiver cannot conceal an arbitrarily large energy gap in nearly equal means. A common mixed preparation gives a sharp bound for even input dimension. |
+| [61U](#from-a-wave-to-a-detector-record) | Screen whether every finite accepting dimension has a high-efficiency regime forcing a fixed receipt. Seek a dimension-independent statement of what fails when a mean hides two energies and retain explicit counterexamples. | Next |
+| [61V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4503,7 +4504,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 61S.** Two moment equations and a one-direction bound explain the sharp threshold.
 
-**Next assignment, 61T.** Screen a finite-precision version of the two-direction threshold. Seek a sharp bound from acceptance rates and mean-energy errors without assuming a calibrated energy gap. Test extra hidden dimensions.
+**Decision 883, 31 December 2026.** [61T](LocalExchange/range.md) Above one success in eight on four modes, a two-direction receiver cannot conceal an arbitrarily large energy gap in nearly equal means. A common mixed preparation gives a sharp bound for even input dimension. One extra hidden state defeats the four-mode inference at the nominal rates. The sector dimension remains an assumption.
+
+**Simplicity check after 61T.** Directly measuring the receipts is much cheaper than inferring their spread from a family of means.
+
+**Next assignment, 61U.** Screen whether every finite accepting dimension has a high-efficiency regime forcing a fixed receipt. Seek a dimension-independent statement of what fails when a mean hides two energies and retain explicit counterexamples.
 
 ## Define what light could minimize
 
@@ -6472,6 +6477,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[61R · Nine waves rule out one accepting state](LocalExchange/nine-waves.md)** Nine fixed binary probabilities near one in eight can rule out one physical accepting state on four input modes without a delay assumption. Any eight exact rates of one in eight admit a one-state fit.
 
 **[61S · The smallest receiver can still pay two amounts](LocalExchange/smallest.md)** At one success in eight, two minimum-size, energy-conserving receivers agree on all input means and wave overlaps. One pays two units and one pays one or three. Above that rate, with four inputs and two accepted directions, exact flatness and a common mean force a fixed payment.
+
+**[61T · A bound on hidden payment differences](LocalExchange/range.md)** Above one success in eight on four modes, a two-direction receiver cannot conceal an arbitrarily large energy gap in nearly equal means. A common mixed preparation gives a sharp bound for even input dimension.
 
 ## Decide what survives
 
