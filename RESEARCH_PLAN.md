@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 64U.** Screen optimal transport on a circle and test the half-beat limit with every phase difference and translation covariance.
+**Current assignment — Note 64V.** Screen averaged mixer comparisons and test whether a return to balanced amplitudes yields the quantum timing bound with controlled errors.
 
 ## Current assessment
 
@@ -126,14 +126,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 64T |
+| Criterion | Assessment after 64U |
 |---|---|
-| Proof | [64T](LocalExchange/oddclock.md) At 1% color error a loop of 15 phases bounds a chosen half-beat probability by .65613 even without a sinusoid. A spiky clock attains it. |
-| Simplicity | Alternating the observed inequalities replaces a fit to the clock shape. |
-| Measurable distinction | [Design](LocalExchange/oddclock-protocol.md) and [simulations](LocalExchange/oddclock-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [64U](LocalExchange/halfclock.md) At 1% color error all the partial inequalities permit .589504 in one half-beat. An explicit clock reaches it and fails full balance. |
+| Simplicity | Pairing opposite points by weighted arc length gives a sharp bound with a matching construction. |
+| Measurable distinction | [Design](LocalExchange/halfclock-protocol.md) and [simulations](LocalExchange/halfclock-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The limit is sharp for the partial inequalities. Checking all the pure outputs to high precision can be costly.
+**Current limit.** The partial counts discard essential information. The value exceeds the usual .563343 because the extremal clock fails a physical balance test.
 
 ## Progress
 
@@ -1150,8 +1150,9 @@
 | [64R](LocalExchange/tinyripple.md) | How fragile is the four-setting converse? | Every fixed finite list of diagonal phase tests can be nearly exact on all inputs while a sinusoidal detector stays far from every quadratic response. |
 | [64S](LocalExchange/dimclock.md) | Can one time window test joint time and color without reconstructing a detector? | Two partial closed rates cannot together exceed one matched open rate under tag balance. Independent time and color draws exceed it by .05413 in the design. |
 | [64T](LocalExchange/oddclock.md) | Can irregular clock reports hide from the color test? | At 1% color error a loop of 15 phases bounds a chosen half-beat probability by .65613 even without a sinusoid. A spiky clock attains it. |
-| [64U](#from-a-wave-to-a-detector-record) | Screen optimal transport on a circle and test the half-beat limit with every phase difference and translation covariance. | Next |
-| [64V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [64U](LocalExchange/halfclock.md) | How much can the time window hide if every phase is tested? | At 1% color error all the partial inequalities permit .589504 in one half-beat. An explicit clock reaches it and fails full balance. |
+| [64V](#from-a-wave-to-a-detector-record) | Screen averaged mixer comparisons and test whether a return to balanced amplitudes yields the quantum timing bound with controlled errors. | Next |
+| [64W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4925,7 +4926,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 64T.** Alternating the observed inequalities replaces a fit to the clock shape.
 
-**Next assignment, 64U.** Screen optimal transport on a circle and test the half-beat limit with every phase difference and translation covariance.
+**Decision 962, 31 December 2026.** [64U](LocalExchange/halfclock.md) At 1% color error all the partial inequalities permit .589504 in one half-beat. An explicit clock reaches it and fails full balance. The partial counts discard essential information. The value exceeds the usual .563343 because the extremal clock fails a physical balance test.
+
+**Simplicity check after 64U.** Pairing opposite points by weighted arc length gives a sharp bound with a matching construction.
+
+**Next assignment, 64V.** Screen averaged mixer comparisons and test whether a return to balanced amplitudes yields the quantum timing bound with controlled errors.
 
 ## Define what light could minimize
 
@@ -7052,6 +7057,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[64S · How empty can a dim time window be?](LocalExchange/dimclock.md)** Two partial closed rates cannot together exceed one matched open rate under tag balance. Independent time and color draws exceed it by .05413 in the design.
 
 **[64T · Why an odd loop constrains an irregular clock](LocalExchange/oddclock.md)** At 1% color error a loop of 15 phases bounds a chosen half-beat probability by .65613 even without a sinusoid. A spiky clock attains it.
+
+**[64U · The sharp limit when every pair of phases is compared](LocalExchange/halfclock.md)** At 1% color error all the partial inequalities permit .589504 in one half-beat. An explicit clock reaches it and fails full balance.
 
 ## Decide what survives
 

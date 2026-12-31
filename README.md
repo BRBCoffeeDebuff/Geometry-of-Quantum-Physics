@@ -4,7 +4,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Why an odd loop constrains an irregular clock](LocalExchange/oddclock.md) At 1% color error a loop of 15 phases bounds a chosen half-beat probability by .65613 even without a sinusoid. A spiky clock attains it. [Limits and next step](LocalExchange/README.md#research-record)
+**Current finding** · [The sharp limit when every pair of phases is compared](LocalExchange/halfclock.md) At 1% color error all the partial inequalities permit .589504 in one half-beat. An explicit clock reaches it and fails full balance. [Limits and next step](LocalExchange/README.md#research-record)
 
 [Can a detector save yesterday’s light?](LocalExchange/what-a-meter-saves.md) Two analyzer angles test whether a continuous wave can supply the observed energy even when receivers save some for later. Separate comparisons test one amount and one destination. [Proofs and replay](LocalExchange/README.md).
 
@@ -935,6 +935,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [64R · How fragile is the four-setting converse?](LocalExchange/tinyripple.md) | Every fixed finite list of diagonal phase tests can be nearly exact on all inputs while a sinusoidal detector stays far from every quadratic response. |
 | [64S · Can one time window test joint time and color without reconstructing a detector?](LocalExchange/dimclock.md) | Two partial closed rates cannot together exceed one matched open rate under tag balance. Independent time and color draws exceed it by .05413 in the design. |
 | [64T · Can irregular clock reports hide from the color test?](LocalExchange/oddclock.md) | At 1% color error a loop of 15 phases bounds a chosen half-beat probability by .65613 even without a sinusoid. A spiky clock attains it. |
+| [64U · How much can the time window hide if every phase is tested?](LocalExchange/halfclock.md) | At 1% color error all the partial inequalities permit .589504 in one half-beat. An explicit clock reaches it and fails full balance. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
