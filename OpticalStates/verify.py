@@ -561,7 +561,8 @@ def main():
                        "phasebridge.py", "phasebridge_plot.py",
                        "localblank.py", "localblank_plot.py",
                        "sheetstrength.py", "sheetstrength_plot.py",
-                       "extralight.py", "extralight_plot.py"):
+                       "extralight.py", "extralight_plot.py",
+                       "writtenpower.py", "writtenpower_plot.py"):
             subprocess.run([sys.executable, "-B", script], cwd=dest, env=env, check=True)
         actual = hashes(dest)
     changed = sorted(k for k in expected.keys() | actual.keys() if expected.get(k)!=actual.get(k))

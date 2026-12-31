@@ -2981,6 +2981,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [The cost of hiding more light](OpticalStates/extralight.md) · The harmonic interior adds no information to the observed edge. Two opposite weak pulses separate the best classical sheet reader from a standard photon counter. A linear hidden signal has a sharp cost for matching the full response.
 
+## 672. A number written into the surface
+
+[A number written into the surface](OpticalStates/writtenpower.md) · One hidden Gaussian coordinate attains the sharp unlimited-direction price at every power. Its displacement already contains the desired detector response.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
