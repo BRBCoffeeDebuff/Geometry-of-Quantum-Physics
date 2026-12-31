@@ -20,5 +20,14 @@ Compare an ideal filled pair, two independent particles, continuous wave mixture
 ## Queries
 
 ~~~text
-
+1 site:arxiv.org certifying fermion Slater determinant state correlation measurements single setting tomography multiport anti bunching output no collisions tight frame
+2 site:arxiv.org self-testing singlet correlations symmetric informationally complete POVM tetrahedral two particle anti-bunching joint distributions single setting
+3 site:arxiv.org fermionic state certification Slater determinants tomography covariance matrix 2025 2026 fidelity witness occupations
+4 site:arxiv.org full counting statistics determinantal point process reconstruction exclusion projection kernel binary marginals quantum probabilities Gleason orthogonal
+5 site:arxiv.org Hong Ou Mandel single basis certify particle statistics fermion indistinguishability multiport antibunching tomography bosons coincidence suppression 2026
+6 quantum Singapore protocol qubit tetrahedron perfect correlations singlet same outcomes probabilities 1/12 state tomography two qubit tetrahedron EPR
+7 site:arxiv.org tomography tetrahedral SIC 'singlet' anti-correlations 1/12 Singapore protocol qubit tetrahedron self testing antiparallel
+8 site:arxiv.org certifying singlet correlations only four outcomes measurement statistics tetrahedron exclusion no coincidence anti bunching symmetric state bipartite SIC
+9 site:arxiv.org collision-free multiport two-particle tomography self-testing indistinguishability fermion boson symmetric projector design tetrahedron no coincidence antipodal
+10 site:arxiv.org frame function rigidity Gleason two values orthogonal probabilities zero one outcome conditional projection time correlations
 ~~~
