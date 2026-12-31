@@ -67,3 +67,13 @@ A polynomial with one sign forces all the frequencies. A product of identical ro
 [Source b698ddcf](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b698ddcfb2ec4bece8c01c16d292056f061081b1) · [Protocol f8c78b63](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f8c78b63d9063c66bcfb9a31eb7cc54eea329898) · [Prior work and test design](fastest-protocol.md) · [Program](fastest.py) · [Data](fastest-data.csv) · [Controls](fastest-tests.csv) · [Replay](README.md#replay)
 
 Next step — Screen the sharp finite-error bound for passing one maximum step, including before the earliest complete crossing.
+
+### [60F · One launch in four at half time](early.md)
+
+How many receipts can already exceed the step at an early time? With no direct launch coupling past the threshold the crossing probability is at most the fourth power of a sine. One interior equality fixes the wave spectrum.
+
+A straight line subtracted from a rotating phase gives a sharp bound without inferring the whole internal generator. This test uses an independently bounded spectrum and an energy threshold. Both the line and fork pass.
+
+[Source 5e2f9e20](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5e2f9e20b7ef12b66886c99b6ff03f36abd78035) · [Protocol cfe5a92e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/cfe5a92e8e279a38a1f38c31dd608b3c18239b9d) · [Prior work and test design](early-protocol.md) · [Program](early.py) · [Data](early-data.csv) · [Controls](early-tests.csv) · [Search](early-search.csv) · [Replay](README.md#replay)
+
+Next step — Screen whether the fastest complete crossing also maximizes the early delivered fraction for three or more steps.

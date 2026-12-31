@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 60F.** Screen the sharp finite-error bound for passing one maximum step, including before the earliest complete crossing.
+**Current assignment — Note 60G.** Screen whether the fastest complete crossing also maximizes the early delivered fraction for three or more steps.
 
 ## Current assessment
 
@@ -94,14 +94,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 60E |
+| Criterion | Assessment after 60F |
 |---|---|
-| Proof | [60E](LocalExchange/fastest.md) The earliest certain crossing of n steps takes nπ divided by the occupied frequency width. Equality fixes binomial band probabilities at every time and permits different individual receipts. |
-| Simplicity | A polynomial with one sign forces all the frequencies. A product of identical rotations then gives the complete coarse history. |
-| Measurable distinction | [Design](LocalExchange/fastest-protocol.md) and [simulations](LocalExchange/fastest-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [60F](LocalExchange/early.md) With no direct launch coupling past the threshold the crossing probability is at most the fourth power of a sine. One interior equality fixes the wave spectrum. |
+| Simplicity | A straight line subtracted from a rotating phase gives a sharp bound without inferring the whole internal generator. |
+| Measurable distinction | [Design](LocalExchange/early-protocol.md) and [simulations](LocalExchange/early-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The proof requires perfect crossing. No finite sample demonstrates certainty or fixes the energy inside the last band.
+**Current limit.** This test uses an independently bounded spectrum and an energy threshold. Both the line and fork pass.
 
 ## Progress
 
@@ -999,8 +999,9 @@
 | [60C](LocalExchange/alignment.md) | When does an optimal average force a physical ladder? | Zero shortfall forces every occupied derivative direction onto its own energy step. A small shortfall bounds off-ladder readings. Even exact optimality can leave a one-in-nine chance of receiving nothing. |
 | [60D](LocalExchange/angles.md) | Can the whole distance history and power curve identify optimality? | Identical ray distances, spectrum, exchange cap and power can conceal a 0.4608-step difference in the possible average. A three-time interference product separates the two models. |
 | [60E](LocalExchange/fastest.md) | Does the fastest possible transfer to a distant band fix the receipt? | The earliest certain crossing of n steps takes nπ divided by the occupied frequency width. Equality fixes binomial band probabilities at every time and permits different individual receipts. |
-| [60F](#from-a-wave-to-a-detector-record) | Screen the sharp finite-error bound for passing one maximum step, including before the earliest complete crossing. | Next |
-| [60G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [60F](LocalExchange/early.md) | How many receipts can already exceed the step at an early time? | With no direct launch coupling past the threshold the crossing probability is at most the fourth power of a sine. One interior equality fixes the wave spectrum. |
+| [60G](#from-a-wave-to-a-detector-record) | Screen whether the fastest complete crossing also maximizes the early delivered fraction for three or more steps. | Next |
+| [60H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4282,7 +4283,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 60E.** A polynomial with one sign forces all the frequencies. A product of identical rotations then gives the complete coarse history.
 
-**Next assignment, 60F.** Screen the sharp finite-error bound for passing one maximum step, including before the earliest complete crossing.
+**Decision 843, 31 December 2026.** [60F](LocalExchange/early.md) With no direct launch coupling past the threshold the crossing probability is at most the fourth power of a sine. One interior equality fixes the wave spectrum. This test uses an independently bounded spectrum and an energy threshold. Both the line and fork pass.
+
+**Simplicity check after 60F.** A straight line subtracted from a rotating phase gives a sharp bound without inferring the whole internal generator.
+
+**Next assignment, 60G.** Screen whether the fastest complete crossing also maximizes the early delivered fraction for three or more steps.
 
 ## Define what light could minimize
 
@@ -6171,6 +6176,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[60D · All the distances can miss a phase loop](LocalExchange/angles.md)** Identical ray distances, spectrum, exchange cap and power can conceal a 0.4608-step difference in the possible average. A three-time interference product separates the two models.
 
 **[60E · The fastest crossing fixes a band](LocalExchange/fastest.md)** The earliest certain crossing of n steps takes nπ divided by the occupied frequency width. Equality fixes binomial band probabilities at every time and permits different individual receipts.
+
+**[60F · One launch in four at half time](LocalExchange/early.md)** With no direct launch coupling past the threshold the crossing probability is at most the fourth power of a sine. One interior equality fixes the wave spectrum.
 
 ## Decide what survives
 
