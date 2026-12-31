@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 70J.** Screen inference of wave propagation from matches along a moving spherical boundary.
+**Current assignment — Note 70K.** Screen a finite-duration scan using orthogonal phases at calibrated shell spacings, with unrestricted temporal frequencies.
 
 ## Current assessment
 
@@ -186,14 +186,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 70I |
+| Criterion | Assessment after 70J |
 |---|---|
-| Proof | [70I](LocalExchange/beatmass.md) In three dimensions the fraction of beats outside the cone and the short-delay match bound distance to linear dispersion with known bandwidths. Rare aliased lines defeat a bandwidth-free rms inference. |
-| Simplicity | One angular average replaces an exact support test with an error estimate. |
-| Measurable distinction | [Design](LocalExchange/beatmass-protocol.md) and [simulations](LocalExchange/beatmass-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [70J](LocalExchange/fronttrace.md) At fixed radial spectrum, the maximum long-time scaled match on an expanding sphere occurs exactly for a single linear dispersion up to sign and carrier. A line concentration bound survives arbitrary temporal bandwidth. |
+| Simplicity | The bar construction removes the beat cap and replaces a volume scan with a surface average. |
+| Measurable distinction | [Design](LocalExchange/fronttrace-protocol.md) and [simulations](LocalExchange/fronttrace-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The measured spectrum must correspond to the translation law, and weak high-frequency tails matter.
+**Current limit.** The asymptotic score alone gives no uniform observation time or reason for saturation.
 
 ## Progress
 
@@ -1355,8 +1355,9 @@
 | [70G](LocalExchange/roundwave.md) | Does an isotropic match require a spherically symmetric wave spectrum? | For compact spectra, isotropic matches at every delay force joint rotational symmetry after removal of a common carrier. A Poisson sum defeats the unrestricted inference. |
 | [70H](LocalExchange/fastlight.md) | Does the largest possible change in time select the wave law of light? | At fixed radial law, joint isotropy and a bound on beat speeds, maximum change at a single short delay selects linear dispersion up to sign and carrier. A variance estimate quantifies approximate saturation. |
 | [70I](LocalExchange/beatmass.md) | Can imperfect beat measurements constrain a wave law? | In three dimensions the fraction of beats outside the cone and the short-delay match bound distance to linear dispersion with known bandwidths. Rare aliased lines defeat a bandwidth-free rms inference. |
-| [70J](#from-a-wave-to-a-detector-record) | Screen inference of wave propagation from matches along a moving spherical boundary. | Next |
-| [70K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [70J](LocalExchange/fronttrace.md) | Can one expanding spherical boundary identify the wave law? | At fixed radial spectrum, the maximum long-time scaled match on an expanding sphere occurs exactly for a single linear dispersion up to sign and carrier. A line concentration bound survives arbitrary temporal bandwidth. |
+| [70K](#from-a-wave-to-a-detector-record) | Screen a finite-duration scan using orthogonal phases at calibrated shell spacings, with unrestricted temporal frequencies. | Next |
+| [70L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5731,7 +5732,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 70I.** One angular average replaces an exact support test with an error estimate.
 
-**Next assignment, 70J.** Screen inference of wave propagation from matches along a moving spherical boundary.
+**Decision 1107, 31 December 2026.** [70J](LocalExchange/fronttrace.md) At fixed radial spectrum, the maximum long-time scaled match on an expanding sphere occurs exactly for a single linear dispersion up to sign and carrier. A line concentration bound survives arbitrary temporal bandwidth. The asymptotic score alone gives no uniform observation time or reason for saturation.
+
+**Simplicity check after 70J.** The bar construction removes the beat cap and replaces a volume scan with a surface average.
+
+**Next assignment, 70K.** Screen a finite-duration scan using orthogonal phases at calibrated shell spacings, with unrestricted temporal frequencies.
 
 ## Define what light could minimize
 
@@ -8148,6 +8153,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[70H · The shortest wait to a change of state](LocalExchange/fastlight.md)** At fixed radial law, joint isotropy and a bound on beat speeds, maximum change at a single short delay selects linear dispersion up to sign and carrier. A variance estimate quantifies approximate saturation.
 
 **[70I · How much a rare fast beat can hide](LocalExchange/beatmass.md)** In three dimensions the fraction of beats outside the cone and the short-delay match bound distance to linear dispersion with known bandwidths. Rare aliased lines defeat a bandwidth-free rms inference.
+
+**[70J · What an expanding sphere can tell us](LocalExchange/fronttrace.md)** At fixed radial spectrum, the maximum long-time scaled match on an expanding sphere occurs exactly for a single linear dispersion up to sign and carrier. A line concentration bound survives arbitrary temporal bandwidth.
 
 ## Decide what survives
 
