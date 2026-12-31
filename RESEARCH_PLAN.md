@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 60E.** Screen whether a shortest transfer time at fixed frequency bandwidth selects an amount, including transfers into a whole energy band.
+**Current assignment — Note 60F.** Screen the sharp finite-error bound for passing one maximum step, including before the earliest complete crossing.
 
 ## Current assessment
 
@@ -94,14 +94,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 60D |
+| Criterion | Assessment after 60E |
 |---|---|
-| Proof | [60D](LocalExchange/angles.md) Identical ray distances, spectrum, exchange cap and power can conceal a 0.4608-step difference in the possible average. A three-time interference product separates the two models. |
-| Simplicity | Three measured phases around a closed triangle reveal what the pairwise angles lose. |
-| Measurable distinction | [Design](LocalExchange/angles-protocol.md) and [simulations](LocalExchange/angles-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [60E](LocalExchange/fastest.md) The earliest certain crossing of n steps takes nπ divided by the occupied frequency width. Equality fixes binomial band probabilities at every time and permits different individual receipts. |
+| Simplicity | A polynomial with one sign forces all the frequencies. A product of identical rotations then gives the complete coarse history. |
+| Measurable distinction | [Design](LocalExchange/fastest-protocol.md) and [simulations](LocalExchange/fastest-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The phase test distinguishes two histories. Even complete overlaps need a physical rule connecting the wave to the receiver.
+**Current limit.** The proof requires perfect crossing. No finite sample demonstrates certainty or fixes the energy inside the last band.
 
 ## Progress
 
@@ -998,8 +998,9 @@
 | [60B](LocalExchange/reach.md) | What is the sharpest receipt bound given a wave history and a maximum step? | The distance to a span of time derivatives bounds every receipt tail. A conserving chain attains every bound simultaneously, even with a finite budget. |
 | [60C](LocalExchange/alignment.md) | When does an optimal average force a physical ladder? | Zero shortfall forces every occupied derivative direction onto its own energy step. A small shortfall bounds off-ladder readings. Even exact optimality can leave a one-in-nine chance of receiving nothing. |
 | [60D](LocalExchange/angles.md) | Can the whole distance history and power curve identify optimality? | Identical ray distances, spectrum, exchange cap and power can conceal a 0.4608-step difference in the possible average. A three-time interference product separates the two models. |
-| [60E](#from-a-wave-to-a-detector-record) | Screen whether a shortest transfer time at fixed frequency bandwidth selects an amount, including transfers into a whole energy band. | Next |
-| [60F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [60E](LocalExchange/fastest.md) | Does the fastest possible transfer to a distant band fix the receipt? | The earliest certain crossing of n steps takes nπ divided by the occupied frequency width. Equality fixes binomial band probabilities at every time and permits different individual receipts. |
+| [60F](#from-a-wave-to-a-detector-record) | Screen the sharp finite-error bound for passing one maximum step, including before the earliest complete crossing. | Next |
+| [60G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4277,7 +4278,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 60D.** Three measured phases around a closed triangle reveal what the pairwise angles lose.
 
-**Next assignment, 60E.** Screen whether a shortest transfer time at fixed frequency bandwidth selects an amount, including transfers into a whole energy band.
+**Decision 842, 31 December 2026.** [60E](LocalExchange/fastest.md) The earliest certain crossing of n steps takes nπ divided by the occupied frequency width. Equality fixes binomial band probabilities at every time and permits different individual receipts. The proof requires perfect crossing. No finite sample demonstrates certainty or fixes the energy inside the last band.
+
+**Simplicity check after 60E.** A polynomial with one sign forces all the frequencies. A product of identical rotations then gives the complete coarse history.
+
+**Next assignment, 60F.** Screen the sharp finite-error bound for passing one maximum step, including before the earliest complete crossing.
 
 ## Define what light could minimize
 
@@ -6164,6 +6169,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[60C · An optimal average can force equal spacing](LocalExchange/alignment.md)** Zero shortfall forces every occupied derivative direction onto its own energy step. A small shortfall bounds off-ladder readings. Even exact optimality can leave a one-in-nine chance of receiving nothing.
 
 **[60D · All the distances can miss a phase loop](LocalExchange/angles.md)** Identical ray distances, spectrum, exchange cap and power can conceal a 0.4608-step difference in the possible average. A three-time interference product separates the two models.
+
+**[60E · The fastest crossing fixes a band](LocalExchange/fastest.md)** The earliest certain crossing of n steps takes nπ divided by the occupied frequency width. Equality fixes binomial band probabilities at every time and permits different individual receipts.
 
 ## Decide what survives
 

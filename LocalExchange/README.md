@@ -57,3 +57,13 @@ Three measured phases around a closed triangle reveal what the pairwise angles l
 [Source 77a0a323](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/77a0a323c1870b4cc1bde84a93b4ef129b65090c) · [Protocol 0c8750c1](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/0c8750c11627f91137dfbbc106d3e4e9acb737ef) · [Prior work and test design](angles-protocol.md) · [Program](angles.py) · [Data](angles-data.csv) · [Controls](angles-tests.csv) · [Replay](README.md#replay)
 
 Next step — Screen whether a shortest transfer time at fixed frequency bandwidth selects an amount, including transfers into a whole energy band.
+
+### [60E · The fastest crossing fixes a band](fastest.md)
+
+Does the fastest possible transfer to a distant band fix the receipt? The earliest certain crossing of n steps takes nπ divided by the occupied frequency width. Equality fixes binomial band probabilities at every time and permits different individual receipts.
+
+A polynomial with one sign forces all the frequencies. A product of identical rotations then gives the complete coarse history. The proof requires perfect crossing. No finite sample demonstrates certainty or fixes the energy inside the last band.
+
+[Source b698ddcf](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b698ddcfb2ec4bece8c01c16d292056f061081b1) · [Protocol f8c78b63](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f8c78b63d9063c66bcfb9a31eb7cc54eea329898) · [Prior work and test design](fastest-protocol.md) · [Program](fastest.py) · [Data](fastest-data.csv) · [Controls](fastest-tests.csv) · [Replay](README.md#replay)
+
+Next step — Screen the sharp finite-error bound for passing one maximum step, including before the earliest complete crossing.
