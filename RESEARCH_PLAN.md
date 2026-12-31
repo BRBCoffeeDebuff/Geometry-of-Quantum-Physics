@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 69E.** Screen how much route information remains in the marker alone when a finite source pays for it under exact energy conservation. Compare a consumed source with a reusable phase reference and check 65R.
+**Current assignment — Note 69F.** Screen whether a sequence of unreadable markers supplies its own reference under exact energy conservation.
 
 ## Current assessment
 
@@ -178,14 +178,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 69D |
+| Criterion | Assessment after 69E |
 |---|---|
-| Proof | [69D](LocalExchange/meterenergy.md) The same four-route information and identical pulse state allow mean excitations of 0.015770 and 0.056149 spacings on one ladder. Ordered spectra give the least mean under pure controlled writing. |
-| Simplicity | The sign cost and meter energy use the same list of probabilities. |
-| Measurable distinction | [Design](LocalExchange/meterenergy-protocol.md) and [simulations](LocalExchange/meterenergy-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [69E](LocalExchange/supplyphase.md) With identical pulses and energy deposits the best clocked four-route guess is 8.536% after consumption and 6.823% with four usable shift levels. An invariant reader of one such marker gets 6.25%. |
+| Simplicity | One matrix of overlaps gives the optimum for an entire ladder of shifts. |
+| Measurable distinction | [Design](LocalExchange/supplyphase-protocol.md) and [simulations](LocalExchange/supplyphase-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The ladder and a drive are supplied. Neither an action spacing nor an irreversible mark follows.
+**Current limit.** Equal shifts are an apparatus assumption and the clock is a resource.
 
 ## Progress
 
@@ -1316,8 +1316,9 @@
 | [69B](LocalExchange/routeguess.md) | How accurately can an outside reader guess all the interior routes? | At 0.15% negative triples four middle routes can be guessed at most 9.236% of the time. For long trains the exact limit at fixed small error is twice the error rate. |
 | [69C](LocalExchange/routebits.md) | How much information about all the routes can a private meter contain? | At 0.15% negative triples the outside information about four middle routes is at most 0.0532 bits. Pure meter states reach this quantum information bound. |
 | [69D](LocalExchange/meterenergy.md) | How much energy must a pure route marker hold? | The same four-route information and identical pulse state allow mean excitations of 0.015770 and 0.056149 spacings on one ladder. Ordered spectra give the least mean under pure controlled writing. |
-| [69E](#from-a-wave-to-a-detector-record) | Screen how much route information remains in the marker alone when a finite source pays for it under exact energy conservation. Compare a consumed source with a reusable phase reference and check 65R. | Next |
-| [69F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [69E](LocalExchange/supplyphase.md) | What can the marker tell us when a finite source supplies its energy? | With identical pulses and energy deposits the best clocked four-route guess is 8.536% after consumption and 6.823% with four usable shift levels. An invariant reader of one such marker gets 6.25%. |
+| [69F](#from-a-wave-to-a-detector-record) | Screen whether a sequence of unreadable markers supplies its own reference under exact energy conservation. | Next |
+| [69G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5565,7 +5566,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 69D.** The sign cost and meter energy use the same list of probabilities.
 
-**Next assignment, 69E.** Screen how much route information remains in the marker alone when a finite source pays for it under exact energy conservation. Compare a consumed source with a reusable phase reference and check 65R.
+**Decision 1076, 31 December 2026.** [69E](LocalExchange/supplyphase.md) With identical pulses and energy deposits the best clocked four-route guess is 8.536% after consumption and 6.823% with four usable shift levels. An invariant reader of one such marker gets 6.25%. Equal shifts are an apparatus assumption and the clock is a resource.
+
+**Simplicity check after 69E.** One matrix of overlaps gives the optimum for an entire ladder of shifts.
+
+**Next assignment, 69F.** Screen whether a sequence of unreadable markers supplies its own reference under exact energy conservation.
 
 ## Define what light could minimize
 
@@ -7920,6 +7925,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[69C · How much an outside record can hold](LocalExchange/routebits.md)** At 0.15% negative triples the outside information about four middle routes is at most 0.0532 bits. Pure meter states reach this quantum information bound.
 
 **[69D · What the same record can cost](LocalExchange/meterenergy.md)** The same four-route information and identical pulse state allow mean excitations of 0.015770 and 0.056149 spacings on one ladder. Ordered spectra give the least mean under pure controlled writing.
+
+**[69E · What the energy source keeps](LocalExchange/supplyphase.md)** With identical pulses and energy deposits the best clocked four-route guess is 8.536% after consumption and 6.823% with four usable shift levels. An invariant reader of one such marker gets 6.25%.
 
 ## Decide what survives
 
