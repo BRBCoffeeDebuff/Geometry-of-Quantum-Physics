@@ -6,7 +6,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [One mixer and 31 phase patterns](LocalExchange/phasemixer.md) A fixed Fourier mixer with changing phases can retain the 50% absorption comparison. A frozen phase control passes every separate input intensity test and can fake the result. [Limits and next step](LocalExchange/README.md#research-record)
+**Current finding** · [Random quarter-turns and a hidden correlation](LocalExchange/quartermix.md) Four-wise independence of phase choices suffices for a robust wave bound. An explicit control passes every triple check but focuses all energy in two ports. [Limits and next step](LocalExchange/README.md#research-record)
 
 [Can interference and full marks come from the same wave?](LocalExchange/what-interference-costs.md) One switch and a running count of paid marks give a test even when the pulse energy varies. A clipped-meter version failed. [Tests and replay](LocalExchange/README.md).
 
@@ -1036,6 +1036,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [67O · Can one signed reading per lamp be enough?](LocalExchange/opposite.md) | One noisy reading per port can suffice with a penalty for two low readings. Omitting the penalty can turn a .01-unit wave into a false positive. |
 | [67P · Can randomizing the optical basis tolerate half the light escaping?](LocalExchange/brightest.md) | A randomized 31-mode calculation separates a locally funded wave from the photon prediction at 50% absorption. The conservative excess is .02621 per launch. |
 | [67Q · Can one fixed mixer and changing phases replace 32 different routes?](LocalExchange/phasemixer.md) | A fixed Fourier mixer with changing phases can retain the 50% absorption comparison. A frozen phase control passes every separate input intensity test and can fake the result. |
+| [67R · How much randomness does the quarter-turn experiment need?](LocalExchange/quartermix.md) | Four-wise independence of phase choices suffices for a robust wave bound. An explicit control passes every triple check but focuses all energy in two ports. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
