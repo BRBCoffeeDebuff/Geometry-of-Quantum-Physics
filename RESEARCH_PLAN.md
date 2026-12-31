@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 69C.** Screen the maximum information about the same routes retained outside the train.
+**Current assignment — Note 69D.** Screen the least energy needed to hold this information in a calibrated meter.
 
 ## Current assessment
 
@@ -176,14 +176,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 69B |
+| Criterion | Assessment after 69C |
 |---|---|
-| Proof | [69B](LocalExchange/routeguess.md) At 0.15% negative triples four middle routes can be guessed at most 9.236% of the time. For long trains the exact limit at fixed small error is twice the error rate. |
-| Simplicity | Two chains of binary changes replace optimization over every outside reader. |
-| Measurable distinction | [Design](LocalExchange/routeguess-protocol.md) and [simulations](LocalExchange/routeguess-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [69C](LocalExchange/routebits.md) At 0.15% negative triples the outside information about four middle routes is at most 0.0532 bits. Pure meter states reach this quantum information bound. |
+| Simplicity | Two parity counts give the bound without recovering the quantum state. |
+| Measurable distinction | [Design](LocalExchange/routebits-protocol.md) and [simulations](LocalExchange/routebits-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Occasional complete copies survive the mean test.
+**Current limit.** A specific readout can reveal less, and an empty reader is compatible with the signs.
 
 ## Progress
 
@@ -1312,8 +1312,9 @@
 | [68Z](LocalExchange/onecorrelation.md) | Can one perfect correlation force the visible part of a hidden interaction? | A faithful start and a fixed binary isometry with no other outlet force a two-dimensional factor and a common residual unitary if XZX is always positive. A stationary start then fixes every outgoing train. |
 | [69A](LocalExchange/outlet.md) | Does a perfect triple still identify the memory if each use can leak a private signal? | At stationarity a fresh private outlet can couple only to the residual factor when every XZX sign is positive. Separately the average sign error bounds correlations of an interior interval with any outside record. |
 | [69B](LocalExchange/routeguess.md) | How accurately can an outside reader guess all the interior routes? | At 0.15% negative triples four middle routes can be guessed at most 9.236% of the time. For long trains the exact limit at fixed small error is twice the error rate. |
-| [69C](#from-a-wave-to-a-detector-record) | Screen the maximum information about the same routes retained outside the train. | Next |
-| [69D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [69C](LocalExchange/routebits.md) | How much information about all the routes can a private meter contain? | At 0.15% negative triples the outside information about four middle routes is at most 0.0532 bits. Pure meter states reach this quantum information bound. |
+| [69D](#from-a-wave-to-a-detector-record) | Screen the least energy needed to hold this information in a calibrated meter. | Next |
+| [69E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5552,7 +5553,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 69B.** Two chains of binary changes replace optimization over every outside reader.
 
-**Next assignment, 69C.** Screen the maximum information about the same routes retained outside the train.
+**Decision 1074, 31 December 2026.** [69C](LocalExchange/routebits.md) At 0.15% negative triples the outside information about four middle routes is at most 0.0532 bits. Pure meter states reach this quantum information bound. A specific readout can reveal less, and an empty reader is compatible with the signs.
+
+**Simplicity check after 69C.** Two parity counts give the bound without recovering the quantum state.
+
+**Next assignment, 69D.** Screen the least energy needed to hold this information in a calibrated meter.
 
 ## Define what light could minimize
 
@@ -7903,6 +7908,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[69A · A fresh outlet and four protected interior pulses](LocalExchange/outlet.md)** At stationarity a fresh private outlet can couple only to the residual factor when every XZX sign is positive. Separately the average sign error bounds correlations of an interior interval with any outside record.
 
 **[69B · Guessing all the middle routes](LocalExchange/routeguess.md)** At 0.15% negative triples four middle routes can be guessed at most 9.236% of the time. For long trains the exact limit at fixed small error is twice the error rate.
+
+**[69C · How much an outside record can hold](LocalExchange/routebits.md)** At 0.15% negative triples the outside information about four middle routes is at most 0.0532 bits. Pure meter states reach this quantum information bound.
 
 ## Decide what survives
 
