@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 63R.** Screen whether independent preparation and consistent grouping of spectral intervals fix the weights of total-frequency sectors without assuming a quadratic detection law. Compare the earlier optical reconstruction and retain counterexamples.
+**Current assignment — Note 63S.** Screen whether the sum comparison can be weakened to equality between alternative product preparations with the same total spectrum, without equating the single and pair instruments.
 
 ## Current assessment
 
@@ -120,14 +120,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 63Q |
+| Criterion | Assessment after 63R |
 |---|---|
-| Proof | [63Q](LocalExchange/closest.md) Two waveform changes have identical power spectra and exactly equal minimum time-and-phase distance. On two pulses without a launch clock the best decisions score 50% and about 71.81%. |
-| Simplicity | The minimum loses how the alternatives fit together at each total frequency. The full calculation agrees with conventional quantum mechanics. |
-| Measurable distinction | [Design](LocalExchange/closest-protocol.md) and [simulations](LocalExchange/closest-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [63R](LocalExchange/balancebias.md) The discrete Boltzmann characterization extends to finite-width pulses under stability on densities. Consistent sums allow a universal exponential bias in the spectral weights. |
+| Simplicity | A whole response law reduces to one parameter, but zero bias still needs a separate reason. |
+| Measurable distinction | [Design](LocalExchange/balancebias-protocol.md) and [simulations](LocalExchange/balancebias-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A weighted family of angles survives, with its spectral probabilities supplied. This resolves neither the origin of the weights nor individual records or action spacing.
+**Current limit.** This assumes the same response for single and total spectra. The result concerns frequency records, with no dynamical derivation of clicks.
 
 ## Progress
 
@@ -1115,8 +1115,9 @@
 | [63O](LocalExchange/coherence.md) | Do relative timestamps and passive delays exhaust the information in every measurement without a clock? | Independent delay scans and relative arrivals separate exactly the states distinguishable by any invariant receiver. Connected coherence differences suffice for three-copy recovery. A filled power spectrum alone permits arbitrarily long ambiguities. |
 | [63P](LocalExchange/quadrature.md) | Can positive frequency replace the second phase plate, and at what delay cost? | One real delay scan per channel suffices at positive frequencies. Finite scans can be arbitrarily insensitive, or exactly blind without an upper cutoff. |
 | [63Q](LocalExchange/closest.md) | Can the shortest distance between time-shifted waves predict what a receiver can tell? | Two waveform changes have identical power spectra and exactly equal minimum time-and-phase distance. On two pulses without a launch clock the best decisions score 50% and about 71.81%. |
-| [63R](#from-a-wave-to-a-detector-record) | Screen whether independent preparation and consistent grouping of spectral intervals fix the weights of total-frequency sectors without assuming a quadratic detection law. Compare the earlier optical reconstruction and retain counterexamples. | Next |
-| [63S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [63R](LocalExchange/balancebias.md) | Do independence and grouping fix the frequency weights without a quadratic detector law? | The discrete Boltzmann characterization extends to finite-width pulses under stability on densities. Consistent sums allow a universal exponential bias in the spectral weights. |
+| [63S](#from-a-wave-to-a-detector-record) | Screen whether the sum comparison can be weakened to equality between alternative product preparations with the same total spectrum, without equating the single and pair instruments. | Next |
+| [63T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4771,7 +4772,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 63Q.** The minimum loses how the alternatives fit together at each total frequency. The full calculation agrees with conventional quantum mechanics.
 
-**Next assignment, 63R.** Screen whether independent preparation and consistent grouping of spectral intervals fix the weights of total-frequency sectors without assuming a quadratic detection law. Compare the earlier optical reconstruction and retain counterexamples.
+**Decision 933, 31 December 2026.** [63R](LocalExchange/balancebias.md) The discrete Boltzmann characterization extends to finite-width pulses under stability on densities. Consistent sums allow a universal exponential bias in the spectral weights. This assumes the same response for single and total spectra. The result concerns frequency records, with no dynamical derivation of clicks.
+
+**Simplicity check after 63R.** A whole response law reduces to one parameter, but zero bias still needs a separate reason.
+
+**Next assignment, 63S.** Screen whether the sum comparison can be weakened to equality between alternative product preparations with the same total spectrum, without equating the single and pair instruments.
 
 ## Define what light could minimize
 
@@ -6840,6 +6845,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[63P · One phase setting and the cost of a short scan](LocalExchange/quadrature.md)** One real delay scan per channel suffices at positive frequencies. Finite scans can be arbitrarily insensitive, or exactly blind without an upper cutoff.
 
 **[63Q · Equal shortest distances give unequal decisions](LocalExchange/closest.md)** Two waveform changes have identical power spectra and exactly equal minimum time-and-phase distance. On two pulses without a launch clock the best decisions score 50% and about 71.81%.
+
+**[63R · How much does independence fix?](LocalExchange/balancebias.md)** The discrete Boltzmann characterization extends to finite-width pulses under stability on densities. Consistent sums allow a universal exponential bias in the spectral weights.
 
 ## Decide what survives
 
