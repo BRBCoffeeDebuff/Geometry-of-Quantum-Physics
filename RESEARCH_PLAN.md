@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 65W.** Screen the continuous-time obstruction. Can a reversible thermal rate model approach the discrete minimum with arbitrary hidden levels, or do the same measurements force a strictly larger cost?
+**Current assignment — Note 65X.** Screen what all the resting triples reveal together. Find a criterion using both central bit values and test it against the discrete and continuous constructions.
 
 ## Current assessment
 
@@ -152,14 +152,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 65V |
+| Criterion | Assessment after 65W |
 |---|---|
-| Proof | [65V](LocalExchange/restingbit.md) Three stationary bit readings and one delayed written bit give a sharp minimum hidden free energy for a reversible step. The worked bound rises from .22034 to .35688 in thermal units. |
-| Simplicity | One conditional variance captures information missed by ordinary change rates. |
-| Measurable distinction | [Design](LocalExchange/restingbit-protocol.md) and [simulations](LocalExchange/restingbit-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [65W](LocalExchange/continuousbit.md) The same four readings force hidden free energy above .42284 thermal units for continuous reversible rates. The discrete minimum was .35688. Four connected states approach the higher limit. |
+| Simplicity | A reciprocal probability test tells which distributions of change probabilities are possible at one delay. Two numbers fix the cost in the example. |
+| Measurable distinction | [Design](LocalExchange/continuousbit-protocol.md) and [simulations](LocalExchange/continuousbit-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A disturbing verifier can supply the hidden preparation. The saturating step cannot arise from finite continuous-time rates.
+**Current limit.** Fast relaxation and slow equilibration are allowed. This bound uses only the resting triples with a central zero and the total frequency of zeros.
 
 ## Progress
 
@@ -1204,8 +1204,9 @@
 | [65T](LocalExchange/oneexchange.md) | Can one resonant pulse test the joint preparation directly? | One resonant pulse with randomized sign and a coarse energy table detect the four-level entangled example even allowing arbitrary extra levels. A product state with 0.45% outside the table defeats a comparison ignoring those events. |
 | [65U](LocalExchange/keptbit.md) | Do a wave, a writing cost and one delay fix how long a bit lasts? | Identical writing and even the entire first contact map allow 66.875% or 57.5% accuracy at the next delay. A closed hidden gate can also defeat the equilibrium test. |
 | [65V](LocalExchange/restingbit.md) | Can three resting readings price a hidden disturbance after writing? | Three stationary bit readings and one delayed written bit give a sharp minimum hidden free energy for a reversible step. The worked bound rises from .22034 to .35688 in thermal units. |
-| [65W](#from-a-wave-to-a-detector-record) | Screen the continuous-time obstruction. Can a reversible thermal rate model approach the discrete minimum with arbitrary hidden levels, or do the same measurements force a strictly larger cost? | Next |
-| [65X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [65W](LocalExchange/continuousbit.md) | How much extra cost follows from a thermal memory running continuously? | The same four readings force hidden free energy above .42284 thermal units for continuous reversible rates. The discrete minimum was .35688. Four connected states approach the higher limit. |
+| [65X](#from-a-wave-to-a-detector-record) | Screen what all the resting triples reveal together. Find a criterion using both central bit values and test it against the discrete and continuous constructions. | Next |
+| [65Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5096,7 +5097,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 65V.** One conditional variance captures information missed by ordinary change rates.
 
-**Next assignment, 65W.** Screen the continuous-time obstruction. Can a reversible thermal rate model approach the discrete minimum with arbitrary hidden levels, or do the same measurements force a strictly larger cost?
+**Decision 990, 31 December 2026.** [65W](LocalExchange/continuousbit.md) The same four readings force hidden free energy above .42284 thermal units for continuous reversible rates. The discrete minimum was .35688. Four connected states approach the higher limit. Fast relaxation and slow equilibration are allowed. This bound uses only the resting triples with a central zero and the total frequency of zeros.
+
+**Simplicity check after 65W.** A reciprocal probability test tells which distributions of change probabilities are possible at one delay. Two numbers fix the cost in the example.
+
+**Next assignment, 65X.** Screen what all the resting triples reveal together. Find a criterion using both central bit values and test it against the discrete and continuous constructions.
 
 ## Define what light could minimize
 
@@ -7279,6 +7284,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[65U · How long does a detector remember?](LocalExchange/keptbit.md)** Identical writing and even the entire first contact map allow 66.875% or 57.5% accuracy at the next delay. A closed hidden gate can also defeat the equilibrium test.
 
 **[65V · Three resting readings reveal a hidden preparation cost](LocalExchange/restingbit.md)** Three stationary bit readings and one delayed written bit give a sharp minimum hidden free energy for a reversible step. The worked bound rises from .22034 to .35688 in thermal units.
+
+**[65W · When a continuously running memory costs more](LocalExchange/continuousbit.md)** The same four readings force hidden free energy above .42284 thermal units for continuous reversible rates. The discrete minimum was .35688. Four connected states approach the higher limit.
 
 ## Decide what survives
 
