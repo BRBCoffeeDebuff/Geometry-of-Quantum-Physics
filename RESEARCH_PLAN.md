@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 57V.** Screen whether unequal action amounts can coexist with exclusion and joint consistency. Treat two tagged inputs and two empty modes first. Derive the minimum collision probability when the amounts are resolvable. Identify which assumption an indistinguishable-sector exception would need.
+**Current assignment — Note 57W.** Screen a finite-setting inconsistency test for fully labelled, collision-free destinations. Compare a few fixed four-mode mixers with saturated aligned inputs, and tolerate measured errors explicitly. Seek a test requiring fewer hypotheses than full ray consistency.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 57U](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 57V](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [How far can one classical globe explain a qubit?](OpticalStates/what-the-globe-keeps.md) A point on a globe answers every binary question. Three lamps set the sharp contrast limit for arbitrary finite analyzers. [Replay Notes 57H–57P](OpticalStates/README.md#replay).
 
@@ -76,14 +76,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 57U |
+| Criterion | Assessment after 57V |
 |---|---|
-| Proof | [Derivation](OpticalStates/onecalibration-proof.md) and boundary of validity. |
-| Simplicity | Two uses of ordinary Gleason and conditioning replace a full counting postulate. The calibrated full subspace and all-basis access are substantial premises. |
-| Measurable distinction | [Tests](OpticalStates/onecalibration-check.md) and [results](OpticalStates/onecalibration-data.csv). |
+| Proof | [Derivation](OpticalStates/tagcollision-proof.md) and boundary of validity. |
+| Simplicity | One output record can reveal both identities when amounts are resolved. Ordinary multiplication is shorter for the known independent model. |
+| Measurable distinction | [Tests](OpticalStates/tagcollision-check.md) and [results](OpticalStates/tagcollision-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Actual whole counts, the common physical scale and the status of light remain open. Without the extra calibration continuous powers work.
+**Current limit.** The premises exclude tag erasure and require calibrated common mixing. Equal amounts do not imply a universal action scale.
 
 ## Progress
 
@@ -919,8 +919,9 @@
 | [57S](OpticalStates/twoturnmatrix.md) | What clock readings determine the two-particle interference? | Minimal cost, energy and the mean in every channel basis miss a .32 split-rate difference. A second integral of phase speed gives a three-basis identity for clean two-particle drives. |
 | [57T](OpticalStates/turntail.md) | Does a small excess cost rescue the clock formula? | Two drives can agree in clock energy, total squared phase speed and every mean while their split probabilities stay apart as the extra cost vanishes. Harmonic costs of the mixer and transformed analyzer give a stable interval. |
 | [57U](OpticalStates/onecalibration.md) | Can one calibration force every occupation law? | For at least four modes, positive conserved receipts, deterministic full and empty directions and joint consistency force a common variance coefficient. One unsplit mixed output then fixes all the projection determinant probabilities. Three modes can fail. |
-| [57V](#from-a-wave-to-a-detector-record) | Can two distinguishable amounts avoid sharing a detector? | Next |
-| [57W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [57V](OpticalStates/tagcollision.md) | Can unequal intact amounts stay apart? | For two identifiable inputs and four or more modes, aligned delivery and joint consistency force independent destinations. Three modes permit perfect avoidance. Different resolved amounts can serve as tags. |
+| [57W](#from-a-wave-to-a-detector-record) | Can a small set of mixers expose the tag conflict? | Next |
+| [57X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3945,7 +3946,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 57U.** Two uses of ordinary Gleason and conditioning replace a full counting postulate. The calibrated full subspace and all-basis access are substantial premises.
 
-**Next assignment, 57V.** Screen whether unequal action amounts can coexist with exclusion and joint consistency. Treat two tagged inputs and two empty modes first. Derive the minimum collision probability when the amounts are resolvable. Identify which assumption an indistinguishable-sector exception would need.
+**Seven hundred and eighty-first decision, 31 December 2026.** [57V](OpticalStates/tagcollision.md) proves the tagged product law without assuming statistical independence. It excludes unequal, exactly readable amounts only in sectors with exclusion and the other stated assumptions.
+
+**Simplicity check after 57V.** One output record can reveal both identities when amounts are resolved. Ordinary multiplication is shorter for the known independent model.
+
+**Next assignment, 57W.** Screen a finite-setting inconsistency test for fully labelled, collision-free destinations. Compare a few fixed four-mode mixers with saturated aligned inputs, and tolerate measured errors explicitly. Seek a test requiring fewer hypotheses than full ray consistency.
 
 ## Define what light could minimize
 
@@ -5710,6 +5715,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[57T · A small fast ripple](OpticalStates/turntail.md)** Two drives can agree in clock energy, total squared phase speed and every mean while their split probabilities stay apart as the extra cost vanishes. Harmonic costs of the mixer and transformed analyzer give a stable interval.
 
 **[57U · One unsplit calibration](OpticalStates/onecalibration.md)** For at least four modes, positive conserved receipts, deterministic full and empty directions and joint consistency force a common variance coefficient. One unsplit mixed output then fixes all the projection determinant probabilities. Three modes can fail.
+
+**[57V · Two readable tags](OpticalStates/tagcollision.md)** For two identifiable inputs and four or more modes, aligned delivery and joint consistency force independent destinations. Three modes permit perfect avoidance. Different resolved amounts can serve as tags.
 
 ## Decide what survives
 

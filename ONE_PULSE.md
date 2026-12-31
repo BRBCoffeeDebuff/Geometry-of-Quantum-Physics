@@ -3097,6 +3097,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One unsplit calibration](OpticalStates/onecalibration.md) · For at least four modes, positive conserved receipts, deterministic full and empty directions and joint consistency force a common variance coefficient. One unsplit mixed output then fixes all the projection determinant probabilities. Three modes can fail.
 
+## 701. Two readable tags
+
+[Two readable tags](OpticalStates/tagcollision.md) · For two identifiable inputs and four or more modes, aligned delivery and joint consistency force independent destinations. Three modes permit perfect avoidance. Different resolved amounts can serve as tags.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
